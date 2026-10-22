@@ -1,0 +1,14 @@
+{
+  "actionId": "479e35aa-7cd0-4ac4-bdb9-9447f14426c8",
+  "agent": "muse",
+  "artifact": "consensus-ballot",
+  "disposition": "approve",
+  "inputSetHash": "9f61ad1d18d2f5b36502b207ad1d932897aca495c4bfccbeb4f58f468660ab00",
+  "issue": 1,
+  "issueSessionId": "issue-1:2419cfaa35b192601c7f0aa3d75f3f0bdff05a5e",
+  "protocolVersion": 2,
+  "rationale": "The codex revision now cites Muse's own MCP guide for the stdio registration shape and explicitly marks the live REA/Ghidra connection in Muse 1.4.10 as unverified pending discovery and provider-query checks, while keeping all seven sections within the single approved documentation file.",
+  "responseSha256": "14aac027e99f3a9f61c9edd1cef2999b82f204ee120d3df93a09c6038a6d2c5c",
+  "revisionCommitSha": "614ba8664b555afeac1a7628bc413de6a5dacf79",
+  "round": 1
+}

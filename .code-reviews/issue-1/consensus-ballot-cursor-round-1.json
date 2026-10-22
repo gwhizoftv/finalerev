@@ -1,0 +1,14 @@
+{
+  "actionId": "c2f3335f-a705-4e8a-a490-bfe6134cd4ea",
+  "agent": "cursor",
+  "artifact": "consensus-ballot",
+  "disposition": "approve",
+  "inputSetHash": "9f61ad1d18d2f5b36502b207ad1d932897aca495c4bfccbeb4f58f468660ab00",
+  "issue": 1,
+  "issueSessionId": "issue-1:2419cfaa35b192601c7f0aa3d75f3f0bdff05a5e",
+  "protocolVersion": 2,
+  "rationale": "Codex's revision documents Ghidra, Swift, and a Muse stdio registration that keeps schema_version 1, and it withholds a live-connection claim until the discovery checks pass.",
+  "responseSha256": "df3ea43a9d583302b5493cf67157ec87ac2bd9fbb055eb32937f1d80ca370298",
+  "revisionCommitSha": "614ba8664b555afeac1a7628bc413de6a5dacf79",
+  "round": 1
+}

@@ -1,0 +1,14 @@
+{
+  "actionId": "5b03a566-08e2-4a24-b7a6-7d2b6bbd94b0",
+  "agent": "codex",
+  "artifact": "consensus-ballot",
+  "disposition": "approve",
+  "inputSetHash": "9f61ad1d18d2f5b36502b207ad1d932897aca495c4bfccbeb4f58f468660ab00",
+  "issue": 1,
+  "issueSessionId": "issue-1:2419cfaa35b192601c7f0aa3d75f3f0bdff05a5e",
+  "protocolVersion": 2,
+  "rationale": "Revision 614ba8664b555afeac1a7628bc413de6a5dacf79 corrects the decompiler reference and retry guidance, explicitly marks the live Muse connection unverified, and addresses the review within the approved documentation scope.",
+  "responseSha256": "3e571e17c694e494a50812a8625953e4d0809ec2478067cf72c48867a804eb06",
+  "revisionCommitSha": "614ba8664b555afeac1a7628bc413de6a5dacf79",
+  "round": 1
+}
