@@ -1,0 +1,9 @@
+{
+  "protocolVersion": 1,
+  "issue": 1,
+  "issueSessionId": "issue-1:2419cfaa35b192601c7f0aa3d75f3f0bdff05a5e",
+  "agent": "cursor",
+  "artifact": "participation-ready",
+  "baselineSha": "2419cfaa35b192601c7f0aa3d75f3f0bdff05a5e",
+  "automationDigest": "cb384badfd60f4d40db4e09017a2497c92f9d279befdeae3ec2b54aa7fe1b5b3"
+}
