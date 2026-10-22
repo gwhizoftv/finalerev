@@ -138,7 +138,7 @@ configuration being recommended. REA does not install Ghidra or Java for you.
 The native decompiler must also exist for the **host** architecture. On arm64,
 check `Ghidra/Features/Decompiler/os/mac_arm_64/decompile` within the installation.
 If missing, follow the matching release's native-build instructions and REA's
-[native investigation guide](https://github.com/morluto/rea/blob/main/docs/native-investigation.md).
+[macOS arm64 native decompiler guide](https://github.com/morluto/rea/blob/main/docs/installation.md#macos-arm64-native-decompiler).
 For the 12.1.4 make-based source layout, the following is a setup operation that
 builds and installs the helper inside the extracted Ghidra directory. It requires
 Apple's compiler tools from section 3 and a user-writable installation. The
@@ -160,8 +160,11 @@ rea doctor --provider ghidra --json
 ```
 
 Use this only for a missing helper on an arm64 host, not to overwrite an existing
-one. If the release has a different source layout, use its documented build
-procedure. Resolve doctor failures before starting an investigation.
+one. If the compiler rejects the inherited `-mmacosx-version-min=10.6` flag,
+append `ADDITIONAL_FLAGS="-w"` to the `make` command and rerun the block, as the
+linked REA guide instructs. If the release has a different source layout, use
+its documented build procedure. Resolve doctor failures before starting an
+investigation.
 
 Then perform a separate **operational** test against the discovered executable.
 These commands start analysis and can create provider/session outputs:
@@ -247,7 +250,10 @@ GHIDRA_INSTALL_DIR = "/REPLACE_WITH_GHIDRA_ROOT"
 JAVA_HOME = "/REPLACE_WITH_JDK_HOME"
 ```
 
-Muse settings use the following JSON shape. Preserve the existing
+The [Muse MCP guide](https://meta-models.github.io/muse-code-sdk/next/guides/extend/mcp-servers/)
+documents the following stdio configuration. **The live REA/Ghidra connection
+in the installed Muse 1.4.10 remains unverified**: complete the discovery and
+provider-query checks below before treating Muse as connected. Preserve the existing
 `schema_version: 1` and other settings while adding the server. Muse filters
 inherited environment, making the explicit provider variables particularly
 important. Cursor and Antigravity also use a top-level `mcpServers` object with
