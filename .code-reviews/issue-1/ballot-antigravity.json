@@ -1,0 +1,39 @@
+{
+  "actionId": "52683595-579c-467b-93d6-9f0c37bae331",
+  "agent": "antigravity",
+  "artifact": "comparison-ballot",
+  "choice": "codex",
+  "implementations": [
+    {
+      "agent": "antigravity",
+      "commitSha": "2be5e96d2f5b5d303d61894f9b660c7935569eb2",
+      "path": ".signals/issue-1/implementation-ready-antigravity.json"
+    },
+    {
+      "agent": "claude",
+      "commitSha": "424cc080a063b7d38fdf79f41ddefecf071cbbbe",
+      "path": ".signals/issue-1/implementation-ready-claude.json"
+    },
+    {
+      "agent": "codex",
+      "commitSha": "034c7857acf0952a33d5a2559427d6fc26740a07",
+      "path": ".signals/issue-1/implementation-ready-codex.json"
+    },
+    {
+      "agent": "cursor",
+      "commitSha": "69ce7e0ad22cc0add87a98ba6816b8cb6cfdd64e",
+      "path": ".signals/issue-1/implementation-ready-cursor.json"
+    },
+    {
+      "agent": "muse",
+      "commitSha": "b5e6aac33a7f9e8c6498f7426b7e26b14296a077",
+      "path": ".signals/issue-1/implementation-ready-muse.json"
+    }
+  ],
+  "inputSetHash": "3e790a1ee5e1cfb08ab15635045651eeb98a46a5c14bf4c10772d96ee5ba51ba",
+  "issue": 1,
+  "issueSessionId": "issue-1:2419cfaa35b192601c7f0aa3d75f3f0bdff05a5e",
+  "protocolVersion": 2,
+  "rationale": "The codex implementation (034c7857acf0952a33d5a2559427d6fc26740a07) most completely and accurately satisfies the selected plan in docs/SETUP.md with dated host observations, reproducible version pinning, complete Ghidra arm64 decompiler build and operational checks, and sourced MCP registration and live verification instructions across all five coord agents.",
+  "responseSha256": "f2fec6ee5ede6eb6b170c1bc74f5c9c6a401dd3a7ab9b8e886404d75a941b640"
+}

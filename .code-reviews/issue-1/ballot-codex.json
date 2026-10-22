@@ -1,0 +1,39 @@
+{
+  "actionId": "6edfd19a-54e1-4b7e-b8b8-113554adceef",
+  "agent": "codex",
+  "artifact": "comparison-ballot",
+  "choice": "codex",
+  "implementations": [
+    {
+      "agent": "antigravity",
+      "commitSha": "2be5e96d2f5b5d303d61894f9b660c7935569eb2",
+      "path": ".signals/issue-1/implementation-ready-antigravity.json"
+    },
+    {
+      "agent": "claude",
+      "commitSha": "424cc080a063b7d38fdf79f41ddefecf071cbbbe",
+      "path": ".signals/issue-1/implementation-ready-claude.json"
+    },
+    {
+      "agent": "codex",
+      "commitSha": "034c7857acf0952a33d5a2559427d6fc26740a07",
+      "path": ".signals/issue-1/implementation-ready-codex.json"
+    },
+    {
+      "agent": "cursor",
+      "commitSha": "69ce7e0ad22cc0add87a98ba6816b8cb6cfdd64e",
+      "path": ".signals/issue-1/implementation-ready-cursor.json"
+    },
+    {
+      "agent": "muse",
+      "commitSha": "b5e6aac33a7f9e8c6498f7426b7e26b14296a077",
+      "path": ".signals/issue-1/implementation-ready-muse.json"
+    }
+  ],
+  "inputSetHash": "3e790a1ee5e1cfb08ab15635045651eeb98a46a5c14bf4c10772d96ee5ba51ba",
+  "issue": 1,
+  "issueSessionId": "issue-1:2419cfaa35b192601c7f0aa3d75f3f0bdff05a5e",
+  "protocolVersion": 2,
+  "rationale": "Codex provides sourced registration and discovery instructions for all five agents, matches client timeouts to the Ghidra startup allowance, and clearly identifies the live integration and compatibility checks still pending.",
+  "responseSha256": "1b16616476b7b30613d015fbbb34c3af070d8d7919b6b401f984d37d590563b8"
+}

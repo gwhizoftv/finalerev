@@ -1,0 +1,39 @@
+{
+  "actionId": "6c412140-74b8-49f1-894a-556f04b5fc93",
+  "agent": "muse",
+  "artifact": "comparison-ballot",
+  "choice": "cursor",
+  "implementations": [
+    {
+      "agent": "antigravity",
+      "commitSha": "2be5e96d2f5b5d303d61894f9b660c7935569eb2",
+      "path": ".signals/issue-1/implementation-ready-antigravity.json"
+    },
+    {
+      "agent": "claude",
+      "commitSha": "424cc080a063b7d38fdf79f41ddefecf071cbbbe",
+      "path": ".signals/issue-1/implementation-ready-claude.json"
+    },
+    {
+      "agent": "codex",
+      "commitSha": "034c7857acf0952a33d5a2559427d6fc26740a07",
+      "path": ".signals/issue-1/implementation-ready-codex.json"
+    },
+    {
+      "agent": "cursor",
+      "commitSha": "69ce7e0ad22cc0add87a98ba6816b8cb6cfdd64e",
+      "path": ".signals/issue-1/implementation-ready-cursor.json"
+    },
+    {
+      "agent": "muse",
+      "commitSha": "b5e6aac33a7f9e8c6498f7426b7e26b14296a077",
+      "path": ".signals/issue-1/implementation-ready-muse.json"
+    }
+  ],
+  "inputSetHash": "3e790a1ee5e1cfb08ab15635045651eeb98a46a5c14bf4c10772d96ee5ba51ba",
+  "issue": 1,
+  "issueSessionId": "issue-1:2419cfaa35b192601c7f0aa3d75f3f0bdff05a5e",
+  "protocolVersion": 2,
+  "rationale": "The cursor implementation is the only one that pins an exact REA version, transcribes the complete arm64 decompiler build-and-install sequence, and marks Muse's MCP registration as unverified with a precise outstanding check while covering all seven sections in the single approved documentation file.",
+  "responseSha256": "1a1b3f13e3459d45b99a74df3399a982289ddfd14f2829717c500d35f7dc2d9e"
+}
