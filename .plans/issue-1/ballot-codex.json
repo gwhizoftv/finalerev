@@ -1,0 +1,66 @@
+{
+  "actionId": "e2768357-7d06-48a0-9da8-1f60957b7e5c",
+  "agent": "codex",
+  "artifact": "plan-ballot",
+  "choice": "codex",
+  "inputSetHash": "7139efc50198d7a765564060648866d696b0d4101a25370d6e11b412d6d9ca7d",
+  "issue": 1,
+  "issueSessionId": "issue-1:2419cfaa35b192601c7f0aa3d75f3f0bdff05a5e",
+  "plans": [
+    {
+      "agent": "antigravity",
+      "commitSha": "edb6bb823223ce2260298847160b7a989fe3b10b",
+      "path": ".plans/issue-1/plan.md"
+    },
+    {
+      "agent": "claude",
+      "commitSha": "5e9e757c75d1a3a8ee3942b03f61ba4b63b2f95d",
+      "path": ".plans/issue-1/plan.md"
+    },
+    {
+      "agent": "codex",
+      "commitSha": "23558d4985fa5ff846bc0c80fdaa8c405b5fb1da",
+      "path": ".plans/issue-1/plan.md"
+    },
+    {
+      "agent": "cursor",
+      "commitSha": "f772186ed3d7b083f80bf9c79f0dbe7479da4c9d",
+      "path": ".plans/issue-1/plan.md"
+    },
+    {
+      "agent": "muse",
+      "commitSha": "9b1d3a7d78ced3973dc750a2632c844c1f07257f",
+      "path": ".plans/issue-1/plan.md"
+    }
+  ],
+  "protocolVersion": 2,
+  "rationale": "Codex is the strongest basis because it confines work to the existing setup document, requires verified client-specific instructions, and stages file-format compatibility, with Muse's MCP gap kept explicit until a supported registration is established.",
+  "responseSha256": "aa43f354def75a342d9a6de1c08fcf66ea68a91c0d370655046cc4a066feef1d",
+  "reviews": [
+    {
+      "agent": "antigravity",
+      "commitSha": "8e6c48c93fe98ae0585bb29027f9def4a3fbf49a",
+      "path": ".plans/issue-1/review.md"
+    },
+    {
+      "agent": "claude",
+      "commitSha": "05a4bdf3aff9069010d84d0f038026c8dd8148d4",
+      "path": ".plans/issue-1/review.md"
+    },
+    {
+      "agent": "codex",
+      "commitSha": "e3f64a998b28b93c632546a0e1d42242fae2df2a",
+      "path": ".plans/issue-1/review.md"
+    },
+    {
+      "agent": "cursor",
+      "commitSha": "b2a22d8abfb04268491a37e27f6149d51d02a516",
+      "path": ".plans/issue-1/review.md"
+    },
+    {
+      "agent": "muse",
+      "commitSha": "e69b5374e795060bcf805ab8e71a050f4c24aa0d",
+      "path": ".plans/issue-1/review.md"
+    }
+  ]
+}
