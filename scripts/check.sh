@@ -61,4 +61,13 @@ done
 case "$snippet" in *"\"$tmp/tools/rea/node_modules/.bin/rea\""*) ;; *) fail "--mcp-snippet lacks the REA entrypoint" ;; esac
 case "$snippet" in *'"mcp"'*) ;; *) fail "--mcp-snippet lacks the mcp argument" ;; esac
 
+# Relative Markdown links in the docs resolve, and README.md links the process.
+for doc in README.md docs/*.md; do
+  for link in $(grep -oE '\]\([^)]+\)' "$doc" | sed 's/^](//; s/)$//; s/#.*//'); do
+    case "$link" in ''|http://*|https://*|mailto:*) continue ;; esac
+    [ -e "$(dirname "$doc")/$link" ] || fail "$doc links missing $link"
+  done
+done
+grep -q '](docs/PROCESS.md)' README.md || fail "README.md does not link docs/PROCESS.md"
+
 echo "check.sh: all toolchain script tests passed"

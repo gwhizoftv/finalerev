@@ -14,12 +14,14 @@ tools manifest. The machine-readable pins are in `scripts/finale-env.sh`;
 | REA (`rea-agents`) | 6.7.0, npm `--prefix` install | npm integrity `sha512-yhIx2ioJYYT1C/tONfYeitC6LhnKmCh+ZwRUOgYuhSc733lGhkkt73zhug9WmLgxoMdKuqIYGCoBfD4fXkOhFw==`, shasum `11f23ba377303a5c28b3162180cf2bf3f3643708` |
 | Ghidra | 12.1.4, tag `Ghidra_12.1.4_build` | `ghidra_12.1.4_PUBLIC_20260921.zip`, 569649598 bytes, SHA-256 `ddac49f903da9d5bac833e5cc79395098b9c33cfd3279be5f31bd00387d2d4db` |
 | Ghidra arm64 decompiler | built locally from the 12.1.4 source | `os/mac_arm_64/decompile` SHA-256 `c5e9775345e6841c717995a85f0bc33a972acc84b0990ad0d6fbccd6db0ae77d` (rebuilds may differ) |
+| Ghidra arm64 SLEIGH compiler | built locally from the 12.1.4 source (`sleigh_opt`) | `Decompiler/os/mac_arm_64/sleigh` SHA-256 `c5638e492803e004effb690149a9022dc9369d421a4bca7a75c2bae5af8692f9` (rebuilds may differ) |
+| Ghidra arm64 lzfse | built locally from the 12.1.4 `FileFormats/src/lzfse/c` source | `FileFormats/os/mac_arm_64/lzfse` SHA-256 `9fd0edd0cefb6f60b2162449b7645445a00f35b7ba45637f1287371543591f95` (rebuilds may differ) |
 | JDK | 21 (pin is the major version) | Temurin 21.0.2 arm64, `/Library/Java/JavaVirtualMachines/temurin-21.jdk/Contents/Home` |
 | Node / npm | REA engines `^22.19.0 \|\| ^24.11.0 \|\| >=26.0.0` | Node v26.7.0 (nvm), npm 11.19.0 |
 | Xcode / Swift | observed, not pinned | Xcode 26.6 (17F113); Apple Swift 6.3.3 |
 | Finale executable | `/Applications/Finalecopy.app/Contents/MacOS/Finale`, 27.4.1.146, universal x86_64+arm64 | SHA-256 `49a550b033deb1d7d32920db66264a96c12ce65f873aea2ac8ec90eec9df4dc9` |
 | Finale analysis copy | `lipo -thin arm64` of the above | SHA-256 `ae22f1b3604de365256a2e932a3309a06216421ac7975906facc48da952aec8c` |
-| Hopper Disassembler | optional, Homebrew cask `hopper-disassembler` (6.6.0 when checked; auto-updates) | not installed; record the installed version when added |
+| Hopper Disassembler | optional alongside Ghidra, never in place of it; Homebrew cask `hopper-disassembler` (6.6.0 when checked; auto-updates) | not installed; record the installed version when added |
 | Coord clients | observed | Claude Code 2.1.309; codex-cli 0.163.0; Cursor `agent` 2026.10.22-27dcf5f; Antigravity `agy` 1.4.5; Muse Code 1.4.10 |
 
 To change a pin, edit `scripts/finale-env.sh` and update this table in the same
@@ -75,13 +77,23 @@ SETUP.md section 1.3 describes.
 
 **Ghidra arm64 support.** The 12.1.4 release archive ships native helpers only
 for `linux_x86_64` (`decompile`, `sleigh`, FileFormats `lzfse`) and
-`win_x86_64`; it has no macOS natives. Decision: **build the arm64 decompiler
-locally**. `install-tools.sh` built it with the release's make-based source on
-the first attempt with Xcode 26.6, and `rea doctor` accepts it ("mach-o arm64,
-which matches darwin/arm64"). The native `sleigh` compiler and `lzfse` are not
-built. Ghidra compiles SLEIGH specifications with its Java implementation, and
-`lzfse` serves Apple compressed containers, which this app is not.
-`verify-tools.sh` reports both as `WARN` so the limitation stays visible.
+`win_x86_64`; it has no macOS natives. Decision: **build all three arm64
+natives locally**, so none remains a recorded limitation.
+
+- `install-tools.sh` built the decompiler with the release's make-based source
+  on the first attempt with Xcode 26.6. `rea doctor` accepts it ("mach-o arm64,
+  which matches darwin/arm64").
+- On 2026-10-22 it also built `sleigh` from the same Makefile's `sleigh_opt`
+  target, with no `-w` retry needed. It built `lzfse` from
+  `FileFormats/src/lzfse/c` with `xcrun clang -O3 -arch arm64`.
+- A second run reported all three as already present.
+- `sleigh` prints its usage, and `lzfse -encode`/`-decode` round-trips a test
+  file.
+
+Neither of the last two is on the Finale analysis path. Ghidra's release ships
+compiled `.sla` files, and `lzfse` serves Apple compressed containers, which
+this app is not. `verify-tools.sh` still reports `WARN` on a host where either
+is missing.
 Ghidra 12.2 (now the newest tag) was not adopted: the baseline above is
 verified, and REA compatibility with 12.2 is not.
 
@@ -102,13 +114,23 @@ Registrations written by `rea setup` contain neither value; add both to each
 client, or its first Finale query can time out. Within one MCP session the
 import happens once, at the first provider query.
 
-**Hopper.** REA 6.7.0 has a Hopper provider (it looks for
-`/Applications/Hopper Disassembler.app/Contents/MacOS/hopper` or
-`HOPPER_LAUNCHER_PATH`), so both tools can be used together. Ghidra runs
-headless through REA; Hopper is a separate app, usable through REA or directly
-as a second view. Install it with `scripts/install-tools.sh --with-hopper`,
-activate the license as the owner, then rerun `scripts/verify-tools.sh`, which
-runs `rea doctor --provider hopper` once Hopper is installed. Not yet installed.
+**Hopper.** Decision: **Ghidra is required and primary. Hopper is optional and
+is used alongside Ghidra, never in place of it.**
+
+- Hopper is needed only when Ghidra's output for a specific function on
+  Finale's load or save path is unreadable or disputed
+  ([PROCESS.md](PROCESS.md) section 1). Most of the `.musx` work relies on
+  file-level evidence.
+- REA 6.7.0 has a Hopper provider. It looks for
+  `/Applications/Hopper Disassembler.app/Contents/MacOS/hopper` or
+  `HOPPER_LAUNCHER_PATH`, so both tools can be used together. Ghidra runs
+  headless through REA. Hopper is a separate app, usable through REA or
+  directly as a second view.
+- To install it, run `scripts/install-tools.sh --with-hopper`, activate the
+  license as the owner, then rerun `scripts/verify-tools.sh`. Once Hopper is
+  installed, verify also runs `rea doctor --provider hopper`.
+
+Hopper is not installed. `SKIP hopper installed` is the expected result.
 
 **MCP registrations.** Dry runs of `rea setup` (recorded 2026-10-22) for
 `claude_code`, `codex`, `cursor` and `antigravity` each plan to register the
@@ -128,11 +150,13 @@ performs SETUP.md section 1.3's live five-client test. Record those results here
 `sh scripts/check.sh` (hermetic script tests) passes.
 
 `scripts/verify-tools.sh --operational`, 2026-10-22, with the 30-minute
-Ghidra allowance (paths shortened to `~`). `rea inspect` reported the
-segment, procedure and string counts above. `rea search ... entry --kind
-procedures` returned 1,442 matching procedures, for example the IOKit import
-`_IORegistryEntryCreateCFProperty`. An earlier run at REA's 330-second
-default failed the search with `provider_timeout`.
+Ghidra allowance (paths shortened to `~`). This run came after
+`install-tools.sh` built the `sleigh` and `lzfse` helpers, so it has no `WARN`
+lines. `SKIP hopper installed` is the expected result for the optional Hopper.
+`rea inspect` reported the segment, procedure and string counts above.
+`rea search ... entry --kind procedures` returned 1,442 matching procedures,
+for example the IOKit import `_IORegistryEntryCreateCFProperty`. An earlier run
+at REA's 330-second default failed the search with `provider_timeout`.
 
 ```text
 PASS host macOS 26.4.1 build 25E253 (arm64)
@@ -148,13 +172,13 @@ PASS jdk java is arm64
 PASS ghidra analyzeHeadless
 PASS ghidra application.version=12.1.4
 PASS natives Decompiler/os/mac_arm_64/decompile (c5e9775345e6841c717995a85f0bc33a972acc84b0990ad0d6fbccd6db0ae77d)
-WARN natives Decompiler/os/mac_arm_64/sleigh (missing or not arm64; recorded limitation)
-WARN natives FileFormats/os/mac_arm_64/lzfse (missing or not arm64; recorded limitation)
+PASS natives Decompiler/os/mac_arm_64/sleigh (c5638e492803e004effb690149a9022dc9369d421a4bca7a75c2bae5af8692f9)
+PASS natives FileFormats/os/mac_arm_64/lzfse (9fd0edd0cefb6f60b2162449b7645445a00f35b7ba45637f1287371543591f95)
 PASS rea doctor --provider ghidra (~/.local/share/finalerev/work/verify/doctor-ghidra.json)
 SKIP hopper installed (optional; scripts/install-tools.sh --with-hopper)
 PASS operational rea inspect (~/.local/share/finalerev/work/verify/inspect.json)
 PASS operational rea search procedures (~/.local/share/finalerev/work/verify/search-entry.json; confirm it lists procedures)
-exit=0 seconds=634
+exit=0 seconds=625
 ```
 
 ## Inputs for the language decision
@@ -167,8 +191,11 @@ recommendation (Swift for the app and the document model/parser) still stands.
 Nothing found here requires another language. Three inputs remain for the final
 decision on language and third-party libraries:
 
-- the format inventory from SETUP.md section 4 gate 2, which shows whether a
-  parser needs anything beyond Swift's standard library and Foundation;
+- the format inventory and write experiments in [PROCESS.md](PROCESS.md)
+  (SETUP.md section 4 gates 2–5). They show whether a parser needs anything
+  beyond Swift's standard library and Foundation, or should reuse the
+  read-only C++17 [musxdom](https://github.com/openmusx/musxdom) through Swift
+  C++ interoperability (PROCESS.md step 8);
 - the live five-client MCP test above, which completes gate 1;
 - the product questions in SETUP.md section 4 (fonts, playback/MIDI,
   notation rendering), which determine whether any notation, font or MIDI

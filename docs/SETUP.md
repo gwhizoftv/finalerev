@@ -26,7 +26,7 @@ Read-only inspection of this machine found:
 | Node / npm | v26.7.0 / 11.19.0 | Node meets the REA main-branch engine range consulted below. |
 | Java / javac | Temurin 21.0.2, arm64 | A candidate JDK for Ghidra 12.1.4. |
 | Xcode / Swift | Xcode 26.6 (17F113); Swift 6.3.3 | Developer tools respond; no app build was attempted. |
-| REA / Ghidra | `rea` was absent from the current PATH; Ghidra installation was not verified | Provider and live-client checks remain pending. |
+| REA / Ghidra | REA 6.7.0 and Ghidra 12.1.4 installed and verified by `scripts/verify-tools.sh` | See [TOOLING.md](TOOLING.md); the live-client checks remain pending. |
 
 Recheck the host and discover the executable instead of assuming the bundle
 directory itself is a native binary:
@@ -80,11 +80,13 @@ Ghidra and JDK are selected, for example `scripts/finale-env.sh rea --version`.
 
 ### 1.2 Install Ghidra; assess Hopper
 
-**Use Ghidra as the default REA provider.** Its headless analysis fits repeatable
-investigations and shared procedures. [Hopper](https://www.hopperapp.com/) is a
-useful optional commercial macOS GUI for a second view of difficult functions.
-Neither decompiler recovers original source or proves runtime behavior. Add
-Hopper only when that cross-check justifies its license and another tool setup.
+**Ghidra is required and is the primary REA provider.** Its headless analysis
+fits repeatable investigations and shared procedures. [Hopper](https://www.hopperapp.com/)
+is **optional**: a commercial macOS GUI used *alongside* Ghidra, never in place
+of it. It is used for a second view of a specific function whose Ghidra output
+is unreadable or disputed. Neither decompiler recovers original source or proves
+runtime behavior. Add Hopper only when such a function justifies its license and
+another tool setup ([PROCESS.md](PROCESS.md) section 1).
 
 Use the official **Ghidra 12.1.4** release as this guide's concrete baseline:
 download its compiled release archive, extract it outside the repository, and
@@ -117,9 +119,18 @@ from the release's make-based source, following REA's
 `ADDITIONAL_FLAGS="-w"` if the compiler rejects the inherited flags, then
 installed with `install -m 755`. The explicit architecture matters because the
 makefile's Darwin default can be x86_64. It never overwrites an existing helper.
-The build needs Apple's compiler tools from section 3. The other Linux-only
-natives (`sleigh`, `lzfse`) are not needed for REA analysis of this app; see
-[TOOLING.md](TOOLING.md) for the recorded result.
+The build needs Apple's compiler tools from section 3. The script builds the
+other Linux-only natives the same way:
+
+- `Decompiler/os/mac_arm_64/sleigh` comes from the same Makefile's `sleigh_opt`
+  target.
+- `FileFormats/os/mac_arm_64/lzfse` comes from the release's
+  `FileFormats/src/lzfse/c` sources, compiled with
+  `xcrun clang -O3 -arch arm64`.
+
+Neither is needed for REA analysis of this app. They are built so the Ghidra
+installation is complete on arm64. See [TOOLING.md](TOOLING.md) for the
+recorded result.
 
 REA's Ghidra provider rejects a universal Mach-O (`architecture_unsupported`:
 it cannot select a slice on import). The script therefore writes a thin
@@ -279,7 +290,12 @@ performance.
 
 Native Finale compatibility depends on the format evidence, invariants, and
 tests, not on using the language in which Finale was originally written. Defer
-a second core language until a concrete experiment supports it. No application
+a second core language until a concrete experiment supports it. The concrete
+candidate library is now known:
+[musxdom](https://github.com/openmusx/musxdom), a read-only C++17 EnigmaXML
+object model under the MIT license. Using it would be a question of Swift's C++
+interoperability rather than a separate core. [PROCESS.md](PROCESS.md) step 8
+makes that choice from its format evidence. No application
 scaffold or dependency choice is needed to complete this setup document.
 
 ## 3. Establish Xcode when appropriate
@@ -324,9 +340,10 @@ documentation task runs no installers and creates no Xcode project.
 
 ## 4. Remaining project decisions and milestones
 
-Define compatibility before implementing a writer. Treat legacy `.mus` and
-`.musx` as separate investigation tracks, each with an explicit source-version
-range and representative scores. Extensions alone do not establish container
+Define compatibility before implementing a writer. Legacy `.mus` is out of
+scope for now. The `.musx` investigation needs an explicit source-version range
+and representative scores. [PROCESS.md](PROCESS.md) turns gates 2–5 below into
+ordered steps with pass criteria and a results log. Extensions alone do not establish container
 layout, encoding, or version behavior. MusicXML can provide an interchange
 baseline and help compare musical semantics, but successful MusicXML export
 does not demonstrate native Finale fidelity.
@@ -376,8 +393,11 @@ Before expanding the prototype, resolve these product questions:
 | Packaging | What deployment target, signing, notarization, updates and sandbox/file-access behavior will distribution need? |
 | Dependencies and samples | Which licenses permit the intended dependency use and fixture distribution, and which privately supplied scores must stay outside the repository? |
 
-The next deliverable is a recorded setup run and a bounded format inventory,
-followed by a read-only import example. Perfect compatibility, a complete native
+The setup run is recorded in [TOOLING.md](TOOLING.md); only its live
+five-client MCP test remains. The next deliverable is running
+[PROCESS.md](PROCESS.md): first the corpus, container survey, `score.dat`
+decoding and feature inventory, then the write experiments and the
+import/edit/create decision. Perfect compatibility, a complete native
 format specification, redistribution rights, and legal clearance are not
 established by this guide.
 
@@ -385,5 +405,6 @@ Documentation validation covers the numbered sections, shell syntax, JSON/TOML
 syntax, and review against the linked primary sources. Only the stated
 read-only host/tool inspections were executed during authoring. REA and Ghidra
 installation and provider-level verification are now scripted, and
-[TOOLING.md](TOOLING.md) records their results. Live MCP tests in each client,
-Finale execution, and native score round trips remain subsequent work.
+[TOOLING.md](TOOLING.md) records their results. Live MCP tests in each client
+remain subsequent work. Finale execution and native score round trips are
+[PROCESS.md](PROCESS.md) steps 0 and 6.
