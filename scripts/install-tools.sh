@@ -4,8 +4,8 @@
 #   scripts/install-tools.sh [--with-hopper] [--configure-mcp]
 #
 # Installs REA with npm into $FINALEREV_TOOLS/rea, downloads and SHA-256-checks
-# Ghidra into $FINALEREV_TOOLS, and builds the arm64 decompiler helper when the
-# release lacks it. --with-hopper installs the Hopper cask (license is the
+# Ghidra into $FINALEREV_TOOLS, and builds the arm64 decompile, sleigh and lzfse
+# helpers the release lacks. --with-hopper installs the Hopper cask (license is the
 # owner's). --configure-mcp previews `rea setup` for each adapter client and
 # applies only after confirmation on a terminal. Never installs a JDK or Xcode.
 # Each step is skipped when already satisfied.
@@ -72,25 +72,45 @@ else
   rmdir "$staging"
 fi
 
-step "Ghidra arm64 decompiler"
-native_dir="$GHIDRA_INSTALL_DIR/Ghidra/Features/Decompiler/os/mac_arm_64"
+step "Ghidra arm64 natives"
+features="$GHIDRA_INSTALL_DIR/Ghidra/Features"
+cpp="$features/Decompiler/src/decompile/cpp"
+# make_cpp <target>: build a target of the release's make-based decompiler source.
+make_cpp () {
+  [[ -f "$cpp/Makefile" ]] || die "no make-based decompiler source at $cpp; follow this release's native build instructions"
+  if ! (cd "$cpp" && make "$1" ARCH_TYPE='-arch arm64' OSDIR=mac_arm_64); then
+    echo "retrying with ADDITIONAL_FLAGS=-w"
+    (cd "$cpp" && make "$1" ARCH_TYPE='-arch arm64' OSDIR=mac_arm_64 ADDITIONAL_FLAGS="-w")
+  fi
+}
+make_lzfse () {
+  local src="$features/FileFormats/src/lzfse/c"
+  [[ -f "$src/lzfse_main.c" ]] || die "no lzfse source at $src"
+  xcrun clang -O3 -arch arm64 -o "$src/lzfse" "$src"/*.c
+}
+# native <feature/os/mac_arm_64/name> <built file> <build command...>: build and
+# install a helper the release lacks; never overwrite an existing one.
+native () {
+  local name="$1" dest="$features/$1" built="$2"
+  shift 2
+  if [[ -e "$dest" ]]; then
+    file "$dest" | grep -q arm64 || die "$dest exists but is not arm64; not overwriting it"
+    echo "already present: $(file "$dest")"
+    return
+  fi
+  echo "$name missing from the release; building it locally (docs/SETUP.md section 1.2)"
+  "$@"
+  mkdir -p "$(dirname "$dest")"
+  install -m 755 "$built" "$dest"
+  file "$dest"
+  shasum -a 256 "$dest"
+}
 if [[ "$(uname -m)" != arm64 ]]; then
   echo "host is $(uname -m); not needed"
-elif [[ -e "$native_dir/decompile" ]]; then
-  file "$native_dir/decompile" | grep -q arm64 || die "$native_dir/decompile exists but is not arm64; not overwriting it"
-  echo "already present: $(file "$native_dir/decompile")"
 else
-  src="$GHIDRA_INSTALL_DIR/Ghidra/Features/Decompiler/src/decompile/cpp"
-  [[ -f "$src/Makefile" ]] || die "no make-based decompiler source at $src; follow this release's native build instructions"
-  echo "missing from the release; building it locally (docs/SETUP.md section 1.2)"
-  if ! (cd "$src" && make ghidra_opt ARCH_TYPE='-arch arm64' OSDIR=mac_arm_64); then
-    echo "retrying with ADDITIONAL_FLAGS=-w"
-    (cd "$src" && make ghidra_opt ARCH_TYPE='-arch arm64' OSDIR=mac_arm_64 ADDITIONAL_FLAGS="-w")
-  fi
-  mkdir -p "$native_dir"
-  install -m 755 "$src/ghidra_opt" "$native_dir/decompile"
-  file "$native_dir/decompile"
-  shasum -a 256 "$native_dir/decompile"
+  native Decompiler/os/mac_arm_64/decompile "$cpp/ghidra_opt" make_cpp ghidra_opt
+  native Decompiler/os/mac_arm_64/sleigh "$cpp/sleigh_opt" make_cpp sleigh_opt
+  native FileFormats/os/mac_arm_64/lzfse "$features/FileFormats/src/lzfse/c/lzfse" make_lzfse
 fi
 
 step "Finale analysis copy ($FINALE_ANALYSIS_EXECUTABLE)"
