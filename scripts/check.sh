@@ -1,1 +1,64 @@
-exit 0
+#!/bin/sh
+# Project check: hermetic tests for the toolchain scripts. They use a fake tool
+# tree in a temporary directory and never touch the network or a real install.
+set -eu
+cd "$(dirname "$0")/.."
+
+fail () { echo "check.sh: FAIL: $*" >&2; exit 1; }
+
+for script in scripts/finale-env.sh scripts/install-tools.sh scripts/verify-tools.sh; do
+  bash -n "$script" || fail "bash -n $script"
+done
+
+tmp="$(mktemp -d)"
+trap 'rm -rf "$tmp"' EXIT
+mkdir -p "$tmp/tools" "$tmp/Fake.app/Contents/MacOS" "$tmp/jdk/bin"
+: > "$tmp/Fake.app/Contents/MacOS/Fake"
+cat > "$tmp/Fake.app/Contents/Info.plist" <<'EOF'
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict><key>CFBundleExecutable</key><string>Fake</string></dict></plist>
+EOF
+
+# finale_env <tools-dir> <args...>: run finale-env.sh against the fake tree.
+finale_env () {
+  tools="$1"
+  shift
+  env -u GHIDRA_INSTALL_DIR -u FINALE_EXECUTABLE -u FINALE_ANALYSIS_EXECUTABLE FINALEREV_WORK="$tmp/work" \
+    FINALEREV_TOOLS="$tools" FINALE_APP="$tmp/Fake.app" FINALEREV_JAVA_HOME="$tmp/jdk" \
+    JAVA_HOME=/inherited/other-jdk scripts/finale-env.sh "$@"
+}
+
+# Exec mode exports the pinned layout and ignores an inherited JAVA_HOME.
+out="$(finale_env "$tmp/tools" sh -c 'printf "%s\n" "$GHIDRA_INSTALL_DIR" "$FINALE_EXECUTABLE" "$PATH" "$JAVA_HOME" "$FINALE_ANALYSIS_EXECUTABLE"' 2>/dev/null)"
+[ "$(printf '%s\n' "$out" | sed -n 1p)" = "$tmp/tools/ghidra_12.1.4_PUBLIC" ] || fail "GHIDRA_INSTALL_DIR: $out"
+[ "$(printf '%s\n' "$out" | sed -n 2p)" = "$tmp/Fake.app/Contents/MacOS/Fake" ] || fail "FINALE_EXECUTABLE: $out"
+[ "$(printf '%s\n' "$out" | sed -n 5p)" = "$tmp/work/binaries/Fake-$(uname -m)" ] || fail "FINALE_ANALYSIS_EXECUTABLE: $out"
+[ "$(printf '%s\n' "$out" | sed -n 4p)" = "$tmp/jdk" ] || fail "JAVA_HOME: $out"
+case "$(printf '%s\n' "$out" | sed -n 3p)" in
+  "$tmp/tools/rea/node_modules/.bin:"*) ;;
+  *) fail "PATH does not start with the REA bin dir: $out" ;;
+esac
+
+# Command status propagates; missing tools warn instead of failing.
+status=0
+finale_env "$tmp/tools" sh -c 'exit 7' 2>"$tmp/stderr" || status=$?
+[ "$status" -eq 7 ] || fail "exec status $status, expected 7"
+grep -q 'finale-env: warning:' "$tmp/stderr" || fail "no warning for missing tools"
+
+# --exports round-trips through eval, including quotes and spaces in paths.
+odd="$tmp/it's tools"
+exports="$(finale_env "$odd" --exports 2>/dev/null)"
+got="$(env -i HOME="$HOME" sh -c "$exports"'
+printf "%s" "$GHIDRA_INSTALL_DIR"')"
+[ "$got" = "$odd/ghidra_12.1.4_PUBLIC" ] || fail "--exports round trip gave: $got"
+
+# --mcp-snippet is filled in and uses the installed entrypoint, not npx.
+snippet="$(finale_env "$tmp/tools" --mcp-snippet 2>/dev/null)"
+for absent in REPLACE_WITH_ npx @latest rea-agents@; do
+  case "$snippet" in *"$absent"*) fail "--mcp-snippet contains $absent" ;; esac
+done
+case "$snippet" in *"\"$tmp/tools/rea/node_modules/.bin/rea\""*) ;; *) fail "--mcp-snippet lacks the REA entrypoint" ;; esac
+case "$snippet" in *'"mcp"'*) ;; *) fail "--mcp-snippet lacks the mcp argument" ;; esac
+
+echo "check.sh: all toolchain script tests passed"
