@@ -64,39 +64,19 @@ npm releases can differ, so a feature described on main must also appear in
 the installed version's help. See the [package manifest](https://github.com/morluto/rea/blob/main/package.json)
 and [installation guide](https://github.com/morluto/rea/blob/main/docs/installation.md).
 
-Choose one published numeric version, record it, and use it across the agents.
-These commands query npm and then **install software** in npm's global prefix;
-stop on an error and resolve it before continuing:
+The project pins one published version (see [TOOLING.md](TOOLING.md)) and
+installs it with npm into a prefix outside the repository, independent of the
+active nvm Node's global directory. `scripts/install-tools.sh` performs this
+**software installation**; the equivalent command is:
 
 ```bash
-REA_VERSION="$(npm view rea-agents dist-tags.latest)"
-npm view "rea-agents@$REA_VERSION" version engines
-npm install --global "rea-agents@$REA_VERSION"
-rea --version
-rea --help
-rea setup --help
-rea doctor --help
+npm install --prefix "$HOME/.local/share/finalerev/tools/rea" --save-exact rea-agents@6.7.0
 ```
 
-The resolved version, rather than the moving `latest` tag, is the reproducible
-choice. Record Node, npm, REA, Ghidra and JDK versions together. Avoid creating a
-repository `package.json` just to install this analysis tool.
-
-Alternatively, skip the global install and use the same selected version through
-npx. This also downloads and executes the package; it is not an offline check:
-
-```bash
-npx --yes "rea-agents@$REA_VERSION" --version
-npx --yes "rea-agents@$REA_VERSION" setup --help
-```
-
-For the remaining `rea ...` commands, npx users substitute
-`npx --yes "rea-agents@$REA_VERSION" ...`. Keep the chosen value available in
-the shell. In persistent MCP configuration, write the actual numeric version,
-not a shell variable or `@latest`. A globally installed REA setup can register
-its installed entrypoint directly; do not assume its generated config contains
-an npm version string. Use `rea --version` or
-`npm list --global rea-agents --depth=0` to identify that installation.
+npx is not used. The prefix's own `package.json`/lockfile live outside the
+repository; no repository `package.json` is created. Run every `rea ...`
+command in this guide through the project environment so the pinned entrypoint,
+Ghidra and JDK are selected, for example `scripts/finale-env.sh rea --version`.
 
 ### 1.2 Install Ghidra; assess Hopper
 
@@ -116,62 +96,46 @@ compatibility. Sources: [12.1.4 release](https://github.com/NationalSecurityAgen
 [matching Getting Started guide](https://github.com/NationalSecurityAgency/ghidra/blob/Ghidra_12.1.4_build/GhidraDocs/GettingStarted.md),
 and [release Java bounds](https://github.com/NationalSecurityAgency/ghidra/blob/Ghidra_12.1.4_build/Ghidra/application.properties).
 
-Replace the Ghidra path below with the extracted installation root, the directory
-containing `Ghidra/` and `support/`. These exports affect the current shell;
-they do not configure clients launched elsewhere:
+`scripts/install-tools.sh` downloads the release archive, checks its SHA-256
+against the pin in `scripts/finale-env.sh`, and extracts it to
+`~/.local/share/finalerev/tools/ghidra_12.1.4_PUBLIC`. `scripts/finale-env.sh`
+then sets `GHIDRA_INSTALL_DIR` and sets `JAVA_HOME` to JDK 21 from
+`/usr/libexec/java_home -v 21`, ignoring any `JAVA_HOME` a shell profile
+exports (override with `FINALEREV_JAVA_HOME`). On this machine that is
+`/Library/Java/JavaVirtualMachines/temurin-21.jdk/Contents/Home`. An x86_64 JDK
+under Rosetta is not the native arm64 helper configuration being recommended.
+REA does not install Ghidra or Java for you, and neither does the script install
+a JDK.
+
+The native decompiler must also exist for the **host** architecture. The 12.1.4
+release ships native helpers only for `linux_x86_64` and `win_x86_64`, so on
+arm64 the script builds `Ghidra/Features/Decompiler/os/mac_arm_64/decompile`
+from the release's make-based source, following REA's
+[macOS arm64 native decompiler guide](https://github.com/morluto/rea/blob/main/docs/installation.md#macos-arm64-native-decompiler):
+`make ghidra_opt ARCH_TYPE='-arch arm64' OSDIR=mac_arm_64` in
+`Ghidra/Features/Decompiler/src/decompile/cpp`, retried with
+`ADDITIONAL_FLAGS="-w"` if the compiler rejects the inherited flags, then
+installed with `install -m 755`. The explicit architecture matters because the
+makefile's Darwin default can be x86_64. It never overwrites an existing helper.
+The build needs Apple's compiler tools from section 3. The other Linux-only
+natives (`sleigh`, `lzfse`) are not needed for REA analysis of this app; see
+[TOOLING.md](TOOLING.md) for the recorded result.
+
+REA's Ghidra provider rejects a universal Mach-O (`architecture_unsupported`:
+it cannot select a slice on import). The script therefore writes a thin
+host-architecture copy, `~/.local/share/finalerev/work/binaries/Finale-arm64`,
+with `lipo -thin`, leaving the app untouched; `FINALE_ANALYSIS_EXECUTABLE`
+names it.
+
+Then run the checks. `scripts/verify-tools.sh` covers the host, Finale
+identity, Node, REA, JDK, Ghidra layout and natives, and
+`rea doctor --provider ghidra --json`. Its `--operational` option adds the
+**operational** test below, which starts analysis and creates provider/session
+outputs:
 
 ```bash
-export GHIDRA_INSTALL_DIR='/absolute/path/to/ghidra_12.1.4_PUBLIC'
-export JAVA_HOME="$(/usr/libexec/java_home -v 21)"
-test -x "$GHIDRA_INSTALL_DIR/support/analyzeHeadless"
-"$JAVA_HOME/bin/java" -version
-"$JAVA_HOME/bin/javac" -version
-file "$JAVA_HOME/bin/java"
-rea doctor --provider ghidra --json
-```
-
-On this machine the inspected JDK was
-`/Library/Java/JavaVirtualMachines/temurin-21.jdk/Contents/Home`. Check the path
-returned on each host. An x86_64 JDK under Rosetta is not the native arm64 helper
-configuration being recommended. REA does not install Ghidra or Java for you.
-
-The native decompiler must also exist for the **host** architecture. On arm64,
-check `Ghidra/Features/Decompiler/os/mac_arm_64/decompile` within the installation.
-If missing, follow the matching release's native-build instructions and REA's
-[macOS arm64 native decompiler guide](https://github.com/morluto/rea/blob/main/docs/installation.md#macos-arm64-native-decompiler).
-For the 12.1.4 make-based source layout, the following is a setup operation that
-builds and installs the helper inside the extracted Ghidra directory. It requires
-Apple's compiler tools from section 3 and a user-writable installation. The
-explicit architecture matters because the makefile's Darwin default can be
-x86_64:
-
-```bash
-(
-  set -e
-  cd "$GHIDRA_INSTALL_DIR/Ghidra/Features/Decompiler/src/decompile/cpp"
-  make ghidra_opt ARCH_TYPE='-arch arm64' OSDIR=mac_arm_64
-  GHIDRA_NATIVE_DIR="$GHIDRA_INSTALL_DIR/Ghidra/Features/Decompiler/os/mac_arm_64"
-  mkdir -p "$GHIDRA_NATIVE_DIR"
-  test ! -e "$GHIDRA_NATIVE_DIR/decompile"
-  install -m 755 ghidra_opt "$GHIDRA_NATIVE_DIR/decompile"
-)
-file "$GHIDRA_INSTALL_DIR/Ghidra/Features/Decompiler/os/mac_arm_64/decompile"
-rea doctor --provider ghidra --json
-```
-
-Use this only for a missing helper on an arm64 host, not to overwrite an existing
-one. If the compiler rejects the inherited `-mmacosx-version-min=10.6` flag,
-append `ADDITIONAL_FLAGS="-w"` to the `make` command and rerun the block, as the
-linked REA guide instructs. If the release has a different source layout, use
-its documented build procedure. Resolve doctor failures before starting an
-investigation.
-
-Then perform a separate **operational** test against the discovered executable.
-These commands start analysis and can create provider/session outputs:
-
-```bash
-rea inspect "$FINALE_EXECUTABLE" --provider ghidra --json
-rea search "$FINALE_EXECUTABLE" entry --kind procedures --provider ghidra --json
+scripts/finale-env.sh sh -c 'rea inspect "$FINALE_ANALYSIS_EXECUTABLE" --provider ghidra --json'
+scripts/finale-env.sh sh -c 'rea search "$FINALE_ANALYSIS_EXECUTABLE" entry --kind procedures --provider ghidra --json'
 ```
 
 Read the result and use a procedure identifier actually returned by the provider
@@ -196,12 +160,14 @@ These commands **change user configuration** when applied:
 
 ```bash
 REA_CLIENT=codex
-rea setup --client "$REA_CLIENT" --dry-run
-rea setup --client "$REA_CLIENT"
-rea doctor --client "$REA_CLIENT" --json
+scripts/finale-env.sh rea setup --client "$REA_CLIENT" --dry-run
+scripts/finale-env.sh rea setup --client "$REA_CLIENT"
+scripts/finale-env.sh rea doctor --client "$REA_CLIENT" --json
 ```
 
-Repeat with `claude_code`, `cursor`, and `antigravity`. A dry run must identify
+Repeat with `claude_code`, `cursor`, and `antigravity`;
+`scripts/install-tools.sh --configure-mcp` runs this sequence for all four,
+applying each only after confirmation on a terminal. A dry run must identify
 the expected client/configuration scope before applying. If a published version
 lacks the indicated adapter, select a release that documents it or use the
 client's official manual registration; do not silently write a different
@@ -223,62 +189,33 @@ worktrees can access the same installation without adding repository settings.
 
 Pass provider paths explicitly into **each server process**. GUI clients and
 coordinator-launched clients may not inherit shell exports or a Node version
-manager's PATH. Obtain absolute paths with `command -v npx`, `command -v node`
-and `printf '%s\n' "$GHIDRA_INSTALL_DIR" "$JAVA_HOME"`. Ensure npx's child
-process can find the selected Node through PATH. When using setup-generated
-direct-entrypoint registrations, retain that command and its arguments; add or
-verify their environment using the client's supported format.
+manager's PATH. The server command is the pinned entrypoint
+`~/.local/share/finalerev/tools/rea/node_modules/.bin/rea` with argument `mcp`.
+That entrypoint starts with `#!/usr/bin/env node`, so the server's `PATH` must
+contain the Node that installed it. `rea setup` registrations retain this
+command and add `GHIDRA_INSTALL_DIR` and `JAVA_HOME`, but not `PATH`. If a
+client cannot start the server, add the `PATH` entry using the client's
+supported format.
 
-For a manual npx registration, replace **every** `REPLACE_WITH_*` value below:
-use the numeric REA version selected in section 1.1, absolute installation paths,
-and the directory containing the selected Node executable. These are templates,
-not immediately runnable settings; command arguments do not expand shell
-variables. The server command is `npx --yes rea-agents@<numeric-version> mcp`.
+Importing the Finale slice takes about five minutes, close to REA's default
+provider allowance. `scripts/finale-env.sh` therefore sets
+`REA_GHIDRA_STARTUP_TIMEOUT_MS=1800000`. Setup-generated registrations need
+that variable and a tool deadline of at least 1920 seconds added.
 
-Codex TOML, merged into its existing config:
-
-```toml
-[mcp_servers.rea]
-command = "/REPLACE_WITH_NPX_ABSOLUTE_PATH"
-args = ["--yes", "rea-agents@REPLACE_WITH_REA_VERSION", "mcp"]
-startup_timeout_sec = 30
-tool_timeout_sec = 450
-
-[mcp_servers.rea.env]
-PATH = "/REPLACE_WITH_NODE_BIN_DIR:/usr/bin:/bin:/usr/sbin:/sbin"
-GHIDRA_INSTALL_DIR = "/REPLACE_WITH_GHIDRA_ROOT"
-JAVA_HOME = "/REPLACE_WITH_JDK_HOME"
-```
+`scripts/finale-env.sh --mcp-snippet` prints the Codex TOML and Muse JSON
+blocks filled with this host's absolute paths and these timeouts. Merge them into the existing
+configuration instead of copying them over it.
 
 The [Muse MCP guide](https://meta-models.github.io/muse-code-sdk/next/guides/extend/mcp-servers/)
-documents the following stdio configuration. **The live REA/Ghidra connection
-in the installed Muse 1.4.10 remains unverified**: complete the discovery and
-provider-query checks below before treating Muse as connected. Preserve the existing
-`schema_version: 1` and other settings while adding the server. Muse filters
-inherited environment, making the explicit provider variables particularly
-important. Cursor and Antigravity also use a top-level `mcpServers` object with
-`command`, `args`, and `env`; use their setup-generated entries rather than
-copying Muse's schema/version and timeout fields into them.
-
-```json
-{
-  "schema_version": 1,
-  "mcpServers": {
-    "rea": {
-      "type": "stdio",
-      "command": "/REPLACE_WITH_NPX_ABSOLUTE_PATH",
-      "args": ["--yes", "rea-agents@REPLACE_WITH_REA_VERSION", "mcp"],
-      "env": {
-        "PATH": "/REPLACE_WITH_NODE_BIN_DIR:/usr/bin:/bin:/usr/sbin:/sbin",
-        "GHIDRA_INSTALL_DIR": "/REPLACE_WITH_GHIDRA_ROOT",
-        "JAVA_HOME": "/REPLACE_WITH_JDK_HOME"
-      },
-      "startup_timeout_sec": 30,
-      "tool_timeout_sec": 450
-    }
-  }
-}
-```
+documents the stdio configuration printed for Muse. **The live REA/Ghidra
+connection in the installed Muse 1.4.10 remains unverified**: complete the
+discovery and provider-query checks below before treating Muse as connected.
+Preserve the existing `schema_version: 1` and other settings while adding the
+server. Muse filters inherited environment, making the explicit provider
+variables particularly important. Cursor and Antigravity also use a top-level
+`mcpServers` object with `command`, `args`, and `env`; use their
+setup-generated entries rather than copying Muse's schema/version and timeout
+fields into them.
 
 Fully restart each client after editing; Muse's `/new` or `/clear` does not
 reload MCP configuration. `rea doctor --client ...` checks configuration
@@ -294,7 +231,8 @@ Perform this common acceptance test separately in **all five agents**:
    `list_procedures`, and the relevant function-analysis tools. Record client
    and server versions, tool names and any startup errors.
 2. Read the running server's advertised input schema. Call `open_binary` with
-   the absolute executable path and explicit `provider_id: ghidra`, using the
+   the absolute thin analysis copy (`FINALE_ANALYSIS_EXECUTABLE`, section 1.2)
+   and explicit `provider_id: ghidra`, using the
    parameter names required by that schema. An open session alone is
    insufficient: Ghidra import/analysis is lazy and starts with a provider query.
 3. Call `list_procedures` for that session with a small limit; choose an actual
@@ -397,7 +335,8 @@ Progress through these gates:
 
 1. **Verified analysis setup.** Record the executable identity and selected
    architecture, REA/Ghidra/JDK/client versions, successful provider query, and
-   a successful discovery/query sequence from each of the five agents. Check
+   a successful discovery/query sequence from each of the five agents, in
+   [TOOLING.md](TOOLING.md). Check
    Finale's ability to launch and open a copied sample separately if it will
    serve as a behavioral reference.
 2. **Evidence-backed format inventory.** Assemble permitted samples with
@@ -444,6 +383,7 @@ established by this guide.
 
 Documentation validation covers the numbered sections, shell syntax, JSON/TOML
 syntax, and review against the linked primary sources. Only the stated
-read-only host/tool inspections were executed during authoring. REA installation,
-Ghidra analysis, live MCP tests, Finale execution, and native score round trips
-remain subsequent work.
+read-only host/tool inspections were executed during authoring. REA and Ghidra
+installation and provider-level verification are now scripted, and
+[TOOLING.md](TOOLING.md) records their results. Live MCP tests in each client,
+Finale execution, and native score round trips remain subsequent work.

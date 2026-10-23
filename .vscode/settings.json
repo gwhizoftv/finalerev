@@ -1,0 +1,10 @@
+{
+  "terminal.integrated.profiles.osx": {
+    "finalerev": {
+      "path": "/bin/bash",
+      "args": ["--rcfile", "${workspaceFolder}/scripts/finale-env.sh", "-i"],
+      "env": { "FINALEREV_LOGIN_RC": "1" }
+    }
+  },
+  "terminal.integrated.defaultProfile.osx": "finalerev"
+}
