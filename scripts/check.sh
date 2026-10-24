@@ -70,4 +70,9 @@ for doc in README.md docs/*.md; do
 done
 grep -q '](docs/PROCESS.md)' README.md || fail "README.md does not link docs/PROCESS.md"
 
-echo "check.sh: all toolchain script tests passed"
+# The Swift package under app/ builds and its tests pass.
+command -v swift >/dev/null || fail "swift is not installed"
+swift build --package-path app || fail "swift build"
+swift test --package-path app || fail "swift test"
+
+echo "check.sh: all toolchain script and app tests passed"
