@@ -70,6 +70,10 @@ for doc in README.md docs/*.md; do
 done
 grep -q '](docs/PROCESS.md)' README.md || fail "README.md does not link docs/PROCESS.md"
 
+# Investigation checks use synthetic data and a fake UI; never drive the desktop.
+PYTHONDONTWRITEBYTECODE=1 python3 scripts/test_finale_fixtures.py || fail "fixture validator tests"
+node --test scripts/finale-gui.test.mjs || fail "GUI ownership guard tests"
+
 # The Swift package under app/ builds and its tests pass.
 command -v swift >/dev/null || fail "swift is not installed"
 swift build --package-path app || fail "swift build"

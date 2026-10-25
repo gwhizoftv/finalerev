@@ -293,6 +293,190 @@ For each option, weigh step 4's coverage, the writing that step 6 requires
 (musxdom is read-only), the build cost (C++17, `cmake`) and the licence terms.
 Feed the decision into SETUP.md section 2.
 
+### Repeatable core Finale GUI fixtures (issue #12)
+
+This is an attended macOS/Finale 27 investigation, not an application writer or
+an unattended desktop service. Run one case at a time. The checked-in helpers
+prepare copies, record Computer Use observations, guard cleanup, and validate
+decoded differences. They do not generate the musical edits.
+
+#### Prepare and preflight
+
+From the repo root:
+
+```bash
+scripts/finale-env.sh scripts/verify-tools.sh
+RUN="$(scripts/finale-env.sh python3 scripts/finale-fixtures.py prepare)"
+printf '%s\n' "$RUN"
+```
+
+`prepare` creates a unique `$FINALEREV_WORK/issue-12/run-*` directory. It checks
+the two stock-source SHA-256 pins, copies Tutorial 2a and Finale Maestro Font
+Default, and writes `source-manifest.json`. A changed/missing stock source is a
+failure; investigate it instead of relaxing the pins. Do not reuse an old run
+directory for another execution or open the stock originals in Finale.
+
+Bind Computer Use to **`/Applications/Finalecopy.app`**, not the display name
+“Finale” (multiple installed versions share it). `verify-tools.sh` checks this
+bundle's executable hash and architecture. Confirm `com.makemusic.Finale27`,
+version 27.4.1.146, and inspect its actual document URL before claiming a copy.
+Keep the app bound throughout the case; do not target another Finale process.
+
+The local operator must enable desktop capture and accessibility/input access
+for the active Computer Use host in macOS Privacy & Security. A permission
+switch is not proof that the current session has access: inspect a screenshot,
+read the accessibility tree, and operate/cancel the app's Open dialog. If the
+OS requests a restart, the operator restarts the host and reruns this preflight.
+Report a permission denial or authorization dialog verbatim as **blocked**;
+do not click through it or continue editing.
+
+Record the Window menu's existing documents before opening any fixture. Preserve
+their names and any visible unsaved state. If a modal dialog already exists,
+stop before opening a test; it is not owned by the test. Reject name collisions
+with existing documents. On this host, a Finale instance with zero document
+windows can return `screen capture size is invalid: (0.0, 0.0)`. This alone is
+not a permission denial: use a neutral Open dialog to inspect the Window menu,
+then cancel it. If the initial app binding itself fails, have the local operator
+open File → Open in that instance and bind again. If that fails, report the
+exact remaining state as blocked.
+
+In the Computer Use JavaScript REPL, after its required API initialization:
+
+```javascript
+// Substitute the absolute repo path and the new RUN path printed above.
+var app = await cua.getApp('/Applications/Finalecopy.app');
+var helpers = await import('/absolute/repo/scripts/finale-gui.mjs');
+var gui = await helpers.createSession(app, '/private/tmp/unique-issue12-evidence');
+var preexisting = await gui.inventory();
+await gui.event({status: 'running', preexistingWindows: preexisting});
+```
+
+Use a fresh evidence directory for each session: observations and screenshots
+refuse overwrites. The optional `/private/tmp` staging directory is needed when
+the UI tool cannot write `$FINALEREV_WORK`; copy it into `RUN/evidence` before
+completion. Keep AX text and images private, outside Git. Images are JPEG bytes.
+
+Open a prepared copy with Cmd-O, Cmd-Shift-G, **set** the `PathTextField` to
+`RUN/`, press Return, select the file by its complete URL, and click Open. The
+Go To dialog can retain its old folder; pasting a path without checking it is
+insufficient. Then call `gui.claim(absoluteCopyPath, preexisting)`. This requires
+the exact document title and URL. Capture the baseline, Cmd-S to author the
+baseline in Finale, and Save As the case's `I12-<case>-edited.musx` in the same
+run directory. Claim that new path too. Save As replaces the active baseline
+window; record that transition in `gui.event` rather than closing a window by
+its old title.
+
+Every helper action takes a fresh full accessibility snapshot and derives new
+element indexes. Pass regexes matching **one** enabled control, for example
+`await gui.click(/button OK$/)` and
+`await gui.set(/text field .*ID: txtMeasure$/, '#1')`. Ambiguous matches fail
+before input. Top-level menus expose submenu items directly in the AX tree;
+click the actual command, not each submenu heading. Inspect screenshots at the
+selection and result checkpoints; AX exposes menus but not the notes themselves.
+Do not reuse screen coordinates or assume a click changed the score.
+
+#### The four recipes
+
+For the pitch, key and time cases, Escape selects the Selection tool. Use
+Edit → Select Region, set both measure fields to **`#1`** (absolute measure,
+including the tutorial pickup), and both staff fields to Voice or Staff 1.
+Check the beat-range checkboxes remain off. Confirm the highlighted target.
+
+| Output | Saved baseline | One intentional edit and visible checkpoint |
+| --- | --- | --- |
+| `I12-pitch-edited.musx` | `I12-tutorial-baseline.musx` | Utilities → Transpose: Up, Diatonically, Second, Plus 0, Preserve Original Notes off. Only the voice pickup moves up one step (entry 129, note 1). |
+| `I12-key-edited.musx` | `I12-default-baseline.musx` | Tools → Key Signature, Return. Select the first Measure radio, from 1 through 1, Major Key, Hold Notes to Original Pitches / Enharmonically. Increment from C to G major once. First measure has one sharp; measure 2 cancels it back to C. |
+| `I12-time-edited.musx` | `I12-default-baseline.musx` | Tools → Time Signature, Return. First Measure radio, 1 through 1, Number of Beats 3, Quarter Note, Rebar Music off. First measure shows 3/4, next measure 4/4. |
+| `I12-tuplet-edited.musx` | `I12-tutorial-baseline.musx` | Tools → Simple Entry → Eighth note. Use Simple → Simple Navigation Commands to select the **second bass eighth** in the first full measure, entry 352. Simple → Simple Edit Commands → Change Duration → Create User-Defined Tuplet: 3 Use Current in space of 2 Use Current; Save as Default off. A “3” bracket spans entries 352–354. |
+
+For the tuplet, starting from the opening caret, Selection Right One Entry,
+Selection Down twice, and Selection Right One Entry reached the target in the
+accepted runs. Selection state can persist: inspect the purple notehead and
+adjust with Selection Left/Right One Entry before applying the edit. The first
+bass eighth is entry **351**, an explicitly rejected target. A visible bracket
+alone cannot establish the correct fixture; the decoded target must be 352.
+The [Finale Simple Entry documentation](https://usermanuals.finalemusic.com/FinaleMac/Content/Finale/Simple_Entry.htm)
+describes the selection/edit distinction. No synthesized score-canvas clicks
+are necessary for these recipes.
+
+Capture each settings dialog, apply it, capture the visible result, Cmd-S, then
+call `await gui.closeOwned(absoluteEditedPath)`. It verifies the URL before
+closing, handles only that disposable document's save alert, and verifies its
+absence in the Window menu. It never quits Finale or uses Close All. Record the
+visual observation and any warning explicitly; a screenshot file's existence
+is not visual acceptance.
+
+#### Failure and interruption cleanup
+
+Use a maximum **30-second Computer Use call**, at most one recovery attempt
+after a fresh observation, and no repeated blind clicks or sleeps. A missed
+selection, no-op, wrong target, or unexpected data change is **failed**. An
+unavailable permission, unknown modal dialog, ambiguous window identity, or
+incomplete cleanup is **blocked**. Preserve failed evidence, including the
+remaining document/dialog and the local action needed. Do not call a run passed
+until both the GUI observations and decoder checks pass and cleanup is verified.
+
+For a dialog that may be left open by an interrupted test, record ownership at
+creation, for example:
+
+```javascript
+await gui.openDialog(ownedPath, 'Select Region', async () => {
+  await gui.click(/^\s*\d+ Edit$/);
+  await gui.click(/Select Region…$/);
+});
+try {
+  throw new Error('intentional interruption');
+} catch (error) {
+  await gui.event({status: 'failed', error: String(error)});
+} finally {
+  await gui.closeOwned(ownedPath);
+}
+```
+
+The cleanup helper cancels only a known dialog opened through `openDialog`,
+rechecks the owning document URL, and stops on unknown/system prompts. If a
+dialog was handled manually, do not leave a stale `openDialog` registration;
+use a new session or complete that case through the cleanup path.
+
+Demonstrate interruption with a separate disposable sentinel opened **before**
+the failed case. Make an unsaved edit in it, record it in `preexisting`, and
+leave it unclaimed by the interrupted session. After cleanup, its window and
+visible edit must remain; a native save prompt followed by Cancel confirms
+that the unsaved state survived. Finally close the sentinel through its own
+owning session, discarding only this explicitly disposable test document.
+Real user documents are never used as the sentinel.
+
+#### Decode, compare, repeat
+
+```bash
+scripts/finale-env.sh python3 scripts/finale-fixtures.py verify "$RUN"
+scripts/finale-env.sh sh scripts/check.sh
+```
+
+`verify` creates a fresh `verification-*` directory, compiles
+`scripts/fixture-decode.swift` with the existing MusxKit sources (120-second
+limit), and decodes each saved input through `MusxArchive`, `MusxFile` and
+`ScoreDatCodec` (30 seconds each). It writes raw decoded XML, reader-model logs,
+commands, all unfiltered ordered XML/container differences, and `result.json`.
+It exits nonzero on failure and independently rejects all four unchanged-save
+controls. The checker allows only these recipes' explained ancillary changes;
+it is not a general-purpose normalization policy for a future writer.
+
+Review `*-changes.json` alongside screenshots. ZIP payloads other than
+`score.dat` and `NotationMetadata.xml` must remain unchanged; metadata changes
+are listed separately. After accounting for the exact musical edits, expected
+cached-entry changes and named spacing fields, every remaining QName, attribute,
+significant text and child order must match. Original stock hashes are rechecked.
+The small synthetic Python and Node tests in `check.sh` do not operate the GUI
+or require proprietary fixtures.
+
+Archive the observation directory and executed helper versions under the run;
+record SHA-256 hashes of the score files, reports and visual evidence. Repeat
+`prepare` and the four recipes in a new directory, then verify again. Existing
+outputs and yesterday's screenshots do not count as the repeat run. See the
+[recorded runs](PROCESS-RESULTS.md#issue-12-controlled-edit-runs) for actual paths,
+outcomes, cleanup evidence and limitations.
+
 ## 4. Results log
 
 | Step | Status | Date | Result and evidence location |
@@ -301,7 +485,7 @@ Feed the decision into SETUP.md section 2.
 | 1. Corpus | pass for selected corpus | 2026-10-25 | 641 copies, 378 distinct hashes, including all seven selected owner files; complete manifest. [Corpus](PROCESS-RESULTS.md#corpus-and-container-survey) |
 | 2. Container survey | pass; preset payload semantics open | 2026-10-25 | Nine layouts; additional `presets/*.preset` entries explicitly recorded. [Survey](PROCESS-RESULTS.md#corpus-and-container-survey) |
 | 3. Decode `score.dat` | decode and codec pass; model-load gate partial | 2026-10-25 | 641 valid XML documents, identical Swift/denigma bytes; exact recompression after matching the gzip OS byte. Eight denigma model-export failures. [Decode](PROCESS-RESULTS.md#decoding-and-re-encoding) |
-| 4. Feature inventory | partial; controlled pairs blocked | 2026-10-25 | Every required row has a read/write status; no unsupported MusicXML or controlled-pair success claimed. [Matrix](PROCESS-RESULTS.md#feature-inventory) |
+| 4. Feature inventory | four core pairs verified twice; matrix partial | 2026-10-25 | Finale-authored pitch, key, time and simple-tuplet pairs pass visible/decoded checks; safe cleanup and negative controls demonstrated. Other rows remain incomplete. [Issue #12](PROCESS-RESULTS.md#issue-12-controlled-edit-runs) |
 | 5. Static analysis | targeted analysis complete; bounded conclusions | 2026-10-25 | REA/Ghidra addresses and dossiers for ZIP, gzip, XML and metadata paths, with runtime probes. [Analysis](PROCESS-RESULTS.md#targeted-static-analysis) |
 | 6. Write experiments | W1–W8 attempted; mixed results | 2026-10-25 | Successful lossless and pretty-printed cases; compact XML loses data; minimal scratch document repairs; malformed inputs reject. [Experiments](PROCESS-RESULTS.md#write-experiments) |
 | 7. Decision (A / B / C) | subset evidence; release acceptance incomplete | 2026-10-25 | Structural import and limited template creation supported; full-feature edit/create acceptance remains gated. [Decisions](PROCESS-RESULTS.md#decisions) |
