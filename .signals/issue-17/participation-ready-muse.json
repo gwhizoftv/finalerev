@@ -1,0 +1,9 @@
+{
+  "protocolVersion": 1,
+  "issue": 17,
+  "issueSessionId": "issue-17:e030a6149ccab877ea82381b5460924a17a6b90f",
+  "agent": "muse",
+  "artifact": "participation-ready",
+  "baselineSha": "e030a6149ccab877ea82381b5460924a17a6b90f",
+  "automationDigest": "73437f99cfcfa7f53041145805aaf073278623a5a0caa0769c8df277715afe0b"
+}
