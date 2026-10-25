@@ -1,4 +1,4 @@
-# `.musx` feasibility results: issues #10 and #12
+# `.musx` feasibility results: issues #10, #12 and #13
 
 Investigation date: **2026-10-25 UTC** (2026-10-24 on the host).
 Scope: [PROCESS.md](PROCESS.md), Finale **2014 and later**, stock scores and
@@ -454,3 +454,113 @@ This decision feeds [SETUP.md section 2](SETUP.md#2-decide-the-new-app-language)
 The additional prerequisites discovered during execution are also reported on
 [issue #10](https://github.com/gwhizoftv/finalerev/issues/10); they are not silently
 added as implementation work here.
+
+## Issue #13 integration boundary
+
+**2026-10-25 UTC: retain Swift for the next tuplet feature.** The
+[package decision](SETUP.md#21-package-decision-for-tuplets-issue-13) records the
+three candidate roles, exact source pins, inspected licenses, notices, build
+requirements and limits. No runtime dependency was added. The only new tracked
+file is the [source-reuse notices](../THIRD-PARTY-NOTICES.md); implementation,
+proof mode and synthetic tests extend the existing reader, inventory and test
+files. No owner or stock score content is committed.
+
+`MusxFile` now retains its original `MusxArchive` and decoded `enigmaXMLData`.
+Those are separate from its inspection DOM and editable value `Score`.
+`Score.tuplets` projects score `tupletDef` start-entry/incident identities and
+four native integer timing fields in source order. `musx-inventory --tuplets`
+joins these definitions to the existing staff/measure/layer entry chains and
+emits JSON. It does not calculate a span or change entry durations. Unknown
+XML and opaque archive data remain available without assuming either DOM or
+semantic-model serialization is lossless. See the concrete
+[ownership and preservation requirements](SETUP.md#22-native-document-and-editable-model-ownership).
+
+Validation evidence is outside Git under
+`$FINALEREV_WORK/issue-13/run-axcykjp9`. `samples.json` identifies every copy and
+its hash; inputs were verified against the pinned issue-10 manifest and both
+issue-12 reports before use, and all 27 hashes remained unchanged afterward.
+The two fixture runs contribute six core files each, including the shared
+baselines. These are **27 copies**, not 27 independent compositions.
+
+| Selected group | Files | Score tuplet definitions / active contexts | Swift read/projection | denigma 3.1 MSS model/export |
+| --- | ---: | ---: | --- | --- |
+| Both verified issue #12 runs | 12 | 2 / 2 | 12 pass, no diagnostics | 12 pass |
+| All previously authorized owner-score copies | 7 | 380 / 380 | 7 pass, no diagnostics | 7 pass |
+| The eight previously failing stock copies | 8 | 8 / 8 | 8 pass, no diagnostics | **8 fail again** |
+
+For all 27 files, the projected ordered definitions/fields match an independent
+XML-tree read of the decoded bytes. Every start resolves to an entry; active
+continuations match the existing model and native `next` links/written durations.
+Swift and denigma decoded XML bytes are equal for every sample. Five owner
+copies contain tuplets, two contain none. The eight stock copies contain eight
+score definitions across the four Tutorial 7c copies; Show Choir and Pit
+Orchestra contribute none. No nested-timing, voice or full-notation correctness
+claim follows from these loading/association checks.
+
+In each edited tuplet fixture the new definition is `(entnum=352, inci=0)`,
+`3 × 512` in the time of `2 × 512`. It resolves to staff 3, absolute measure 2,
+layer 1, with entries 352, 353 and 354 each still 512 written EDU. The proof's
+continuation also contains entry 355 (2048 EDU), explicitly illustrating that
+the emitted chain tail is **not** a tuplet membership calculation. Baselines
+have no definition. Both native fixture validators passed again, including
+pitch/key/time/tuplet comparisons and all four no-op rejections per run:
+`run-20261025T205237Z/verification-it136uv5` and
+`run-thki2svz/verification-1q4yp1b3`, relative to `$FINALEREV_WORK/issue-12`.
+
+**The independent reference-model gate remains incomplete.** Denigma again
+returned exit 1 without an MSS file for Tutorial 7c from all four system
+families, and Show Choir/Pit Orchestra from both Finale 27 support roots.
+Tutorial 7c reports an unexpected `layerAtts` count and staff 1 not mapped to
+an instrument; Show Choir reports staff 8, and Pit Orchestra staff 22, not
+mapped. Separate XML extraction succeeded. No upstream fix, newer-version
+substitution, standalone musxdom success, or repaired model export is claimed.
+The app keeps its narrower working Swift subset; adopting the reference runtime
+would require fixing/retesting these cases or explicitly gating unsupported
+files. XML extraction cannot satisfy that gate.
+
+Actual checks and retained evidence:
+
+- `scripts/finale-env.sh sh scripts/check.sh` returned **0**: seven Python
+  validator tests, three Node ownership tests, toolchain/link checks, the full
+  Swift package build and all **10 Swift tests**. Three new synthetic tests
+  cover tuplet order/multiple incidents/part exclusions/zero values, invalid or
+  missing references, and unchanged source XML/opaque bytes through pitch undo
+  and even inspection-DOM mutation.
+- Both `finale-fixtures.py verify` invocations returned **0**. Logs are
+  `fixture-run1.log` and `fixture-run2.log`.
+- Normal inventory and TSV modes passed on all 27 inputs. Proof mode passed;
+  usage/conflicting flags returned 2, and a missing file followed by a valid
+  file returned 1 while still emitting the valid result.
+- A temporary bundle of the built `FinaleRev` opened the issue-12 tuplet copy
+  in the actual native UI: staff lines, barlines, clefs, keys/meters and notes
+  remained visible. Selecting the first voice note and pressing Up changed
+  `harmLev -3 → -2`; ⌘Z restored `-3`. The Segments view opened normally.
+  `issue13-viewer-*.png` and the raised/undo AX text retain the evidence. The QA
+  app and separately launched unbundled process were closed; no score was saved.
+- The offscreen layout probe checked 251 note positions and the pitch inverse.
+  Its ImageRenderer image did **not** capture the Canvas and is retained as
+  `score.png`, not counted as visual evidence; the native UI screenshots above
+  establish display. The initial integration attempt used `.xml` for denigma
+  output and was rejected as an unsupported format. That failed attempt remains
+  in `run-yodaccca`; the successful run uses the required `.enigmaxml` extension.
+
+`commands.json`, `source-hashes.json`, `results.json`, `summary.json`, per-file
+XML/model/reference logs, inspected `reference-sources.json` and `procedure/`
+retain the exact work. To repeat the host-specific corpus verification from
+the repository root, run
+`scripts/finale-env.sh python3 "$FINALEREV_WORK/issue-13/run-axcykjp9/procedure/investigate.py"`.
+It requires the pinned prior inputs and creates a new `issue-13/run-*` directory;
+it never overwrites the previous run. The portable product proof command and
+expected fixture result are in [PROCESS.md](PROCESS.md#tuplet-integration-proof-issue-13).
+
+| Evidence file in `run-axcykjp9` | SHA-256 |
+| --- | --- |
+| `samples.json` | `931bfc7f4a49cbda394998189ce41b2a8f986ab36ceef22b142e1bc8c7ab3fd3` |
+| `results.json` | `53effd916575ab2857658789206488989993683aae58bd9c04074fc5a26ba1bc` |
+| `summary.json` | `0c6f6ada2976a1a698eee86e868b60f4390058821c6f8cb5cd375b2c3c124ab5` |
+| `observations.json` | `77401d851f435b30d67318e5f978e11da3de159bcda372ce686cfac31cd839c3` |
+| `evidence-sha256.tsv` | `3250e48be2942b2ebc6e829c8d83bca02571d87d576d987dcb5993e6d086388f` |
+
+Effective tuplet timing is the following issue. General serialization, writer
+acceptance, linked-part editing, eight reference-model failures and the wider
+feature matrix remain open.

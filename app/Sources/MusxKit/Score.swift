@@ -16,6 +16,20 @@ public struct Entry: Sendable, Equatable {
     public var notes: [Note]
 }
 
+/// Read-only timing fields of a score `details/tupletDef`, in source record order.
+/// `entryNumber` identifies its start, not its entire span; `incident` distinguishes
+/// multiple definitions at that start. Durations are written EDU, not effective time.
+/// Field meanings: musxdom TupletDef at 1064ccc5abb4058cc5ca48914bdc52de23ad5e2e;
+/// see THIRD-PARTY-NOTICES.md. Span, voice and nested-tuplet interpretation are deferred.
+public struct TupletDefinition: Sendable, Equatable {
+    public let entryNumber: Int
+    public let incident: Int
+    public let symbolicNumber: Int
+    public let symbolicDuration: Int
+    public let referenceNumber: Int
+    public let referenceDuration: Int
+}
+
 /// A key signature from `measSpec/keySig/key`: linear keys hold the mode in bits 8–13 and signed fifths in bits 0–7.
 public struct Key: Sendable, Equatable {
     public let raw: Int
@@ -93,13 +107,16 @@ public struct Score: Sendable {
     public let measures: [Measure]
     /// Middle-C staff position (`clefDef/adjust`) by clef index, in steps from the top line.
     public let clefMiddleC: [Int: Int]
+    /// Includes definitions on inactive/cached entries; join to active entries by `Entry.number`.
+    /// Linked-part overrides are excluded, as with the rest of this score projection.
+    public let tuplets: [TupletDefinition]
     public let diagnostics: [String]
 
     /// Element names, per segment, that the builder reads. Everything else is reported as ignored.
     public static let consumedElements: [String: Set<String>] = [
         "options": ["clefOptions"],
         "others": ["instUsed", "staffSpec", "measSpec", "frameSpec", "clefList"],
-        "details": ["gfhold"],
+        "details": ["gfhold", "tupletDef"],
         "entries": ["entry"],
     ]
 
@@ -107,6 +124,21 @@ public struct Score: Sendable {
         var diagnostics: [String] = []
         func records(_ segment: String, _ name: String) -> [XMLElement] {
             (root.child(segment)?.children(named: name) ?? []).filter(\.isScoreRecord)
+        }
+
+        tuplets = records("details", "tupletDef").compactMap { e in
+            guard let number = e.intAttr("entnum"), number > 0,
+                  let incident = e.intAttr("inci"), incident >= 0,
+                  let symbolicNumber = e.int("symbolicNum"),
+                  let symbolicDuration = e.int("symbolicDur"),
+                  let referenceNumber = e.int("refNum"),
+                  let referenceDuration = e.int("refDur") else {
+                diagnostics.append("tupletDef entnum=\(e.intAttr("entnum").map(String.init) ?? "?"): invalid identity or timing fields; retained in source XML")
+                return nil
+            }
+            return TupletDefinition(entryNumber: number, incident: incident,
+                symbolicNumber: symbolicNumber, symbolicDuration: symbolicDuration,
+                referenceNumber: referenceNumber, referenceDuration: referenceDuration)
         }
 
         var clefMiddleC: [Int: Int] = [:]
@@ -147,6 +179,9 @@ public struct Score: Sendable {
         var entries: [Int: XMLElement] = [:]
         for e in records("entries", "entry") {
             if let number = e.intAttr("entnum") { entries[number] = e }
+        }
+        for tuplet in tuplets where entries[tuplet.entryNumber] == nil {
+            diagnostics.append("tupletDef entnum=\(tuplet.entryNumber): start entry is missing")
         }
         var holds: [Int: [Int: XMLElement]] = [:]
         for e in records("details", "gfhold") {

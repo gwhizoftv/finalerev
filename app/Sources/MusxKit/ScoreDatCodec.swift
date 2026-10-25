@@ -3,7 +3,8 @@ import Foundation
 /// Encoding of the `score.dat` entry of a `.musx` file: a gzip of the EnigmaXML document, XORed with a keystream.
 ///
 /// The algorithm is transcribed from denigma's `src/score_encoder/score_encoder.h`
-/// (https://github.com/openmusx/denigma, MIT licence, Copyright (C) 2024 Robert Patterson),
+/// (https://github.com/openmusx/denigma at 696cdf1ffaf082f0d7b33073e4185d30f2ddbc1c,
+/// MIT licence, Copyright (C) 2024 Robert Patterson; see THIRD-PARTY-NOTICES.md),
 /// which credits Deguerre for working it out. It is symmetric: the same call encodes and decodes.
 public enum ScoreDatCodec {
     static let initialState: UInt32 = 0x2800_6D45

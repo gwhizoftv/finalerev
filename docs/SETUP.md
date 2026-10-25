@@ -308,6 +308,87 @@ or switching to a MusicXML-only product. The application stays read-only while
 the feature-pair, serialization and version-acceptance limits in that report
 remain unresolved.
 
+### 2.1 Package decision for tuplets (issue #13)
+
+**Retain Swift `MusxKit`; use the MIT projects as pinned references and an
+external development tool.** The next feature needs `details/tupletDef` joined
+to entry chains that the app already reads. `Score.tuplets` now exposes the
+four native timing fields and the start-entry/incident identity. The executable
+[proof and results](PROCESS-RESULTS.md#issue-13-integration-boundary) cover both
+issue #12 fixture runs, all seven authorized owner-score copies, and the eight
+stock copies that previously failed denigma model export. This is a read/model
+decision; effective timing and saving are not implemented.
+
+The following exact revisions were inspected on **2026-10-25**. These are
+reference pins, not SwiftPM dependencies; `app/Package.swift` remains unchanged.
+
+| Candidate and pin | Selected role | Verified license/notices | Build requirements and limits |
+| --- | --- | --- | --- |
+| [openmusx/musxdom](https://github.com/openmusx/musxdom/tree/1064ccc5abb4058cc5ca48914bdc52de23ad5e2e), `1064ccc5abb4058cc5ca48914bdc52de23ad5e2e` (denigma v3.1's selected revision) | Development/source reference for tuplet identities and fields; application integration deferred | [MIT](https://github.com/openmusx/musxdom/blob/1064ccc5abb4058cc5ca48914bdc52de23ad5e2e/LICENSE), copyright 2025 Robert G. Patterson; source headers credit Robert Patterson. Notice retained for reference-derived semantics. | CMake ≥3.10, C++ ≥17 (defaults to 23), an XML backend such as pugixml; standalone tests add their own dependencies. Not built independently here. Read-only semantic model; no native writer or lexical XML preservation contract. |
+| [openmusx/denigma](https://github.com/openmusx/denigma/tree/696cdf1ffaf082f0d7b33073e4185d30f2ddbc1c), v3.1 / 3.1.0, `696cdf1ffaf082f0d7b33073e4185d30f2ddbc1c` | External development/reference executable; attributed codec source reuse in `ScoreDatCodec.swift` | Project [MIT](https://github.com/openmusx/denigma/blob/696cdf1ffaf082f0d7b33073e4185d30f2ddbc1c/LICENSE): 2025 Robert G. Patterson, Chris Roode. The reused `score_encoder.h` has a separate MIT header: 2024 Robert Patterson, with credit to Deguerre. That full file notice is retained. | Existing macOS release binary needs no build. Source requires CMake ≥3.22 and **C++23**, and fetches musxdom, mnxdom, smufl-mapping, pugixml 1.15, zlib 1.3.1/minizip and FreeType 2.14.1. Full distribution has additional dependency notices (`--about`). Eight stock model/export failures remain; XML extraction succeeds separately. Experimental encoding does not restore ancillary entries. |
+| [jsawruk/finale-file-parser](https://github.com/jsawruk/finale-file-parser/tree/2ce42f401e25141c1c183b6cbc8537fec2e8ca3a), 0.4.0, `2ce42f401e25141c1c183b6cbc8537fec2e8ca3a` | Deferred; source inspection only, no code copied or package installed | [MIT](https://github.com/jsawruk/finale-file-parser/blob/2ce42f401e25141c1c183b6cbc8537fec2e8ca3a/LICENSE), 2026 jsawruk. Any later reuse must retain its notice and reassess dependency notices. | Python ≥3.12, setuptools ≥77 for builds, defusedxml ≥0.7.1 and Verovio ≥5 at runtime. Verovio is LGPL-3.0; the whole distribution is not MIT-only. Optional PDF adds svglib/reportlab. Its separate Python model and MusicXML conversion do not justify another runtime for this native Swift slice. No corpus claim for this candidate. |
+
+The inspected musxdom [`TupletDef` and ratio helpers](https://github.com/openmusx/musxdom/blob/1064ccc5abb4058cc5ca48914bdc52de23ad5e2e/src/musx/dom/Details.h)
+and [field mappings](https://github.com/openmusx/musxdom/blob/1064ccc5abb4058cc5ca48914bdc52de23ad5e2e/src/musx/factory/FieldPopulatorsDetails.cpp)
+identify `entnum` as the start entry, `inci` as the record incident, and
+`symbolicNum`, `symbolicDur`, `refNum`, `refDur` as the written/reference
+counts and EDU units. The eventual duration multiplier is
+`(refNum × refDur) / (symbolicNum × symbolicDur)`, not always `refNum / symbolicNum`.
+Multiple definitions can start at one entry. musxdom's
+[`Entries.cpp`](https://github.com/openmusx/musxdom/blob/1064ccc5abb4058cc5ca48914bdc52de23ad5e2e/src/musx/dom/Entries.cpp)
+also handles zero-time notation constructs; this proof retains integer values,
+including zero, without claiming to interpret them. Missing or noninteger fields
+and unresolved start entries are diagnosed, with the original record retained.
+
+The Python candidate's [`enigma/tuplet.py`](https://github.com/jsawruk/finale-file-parser/blob/2ce42f401e25141c1c183b6cbc8537fec2e8ca3a/src/finale_file_parser/enigma/tuplet.py)
+has rational duration and chain logic, but rejects nonpositive definition fields.
+This is a useful comparison of assumptions, not evidence of compatibility with
+our selected corpus. No algorithm from it is transcribed. Adding either runtime
+would require converting its model back to `Score`, preserving separate native
+data anyway, and validating the timing behavior. The small Swift projection
+avoids that cost for this feature while keeping the references available.
+
+The full notices needed by current source reuse are in
+[THIRD-PARTY-NOTICES.md](../THIRD-PARTY-NOTICES.md); retain them with redistributed
+source/substantial portions and include them in a future packaged distribution.
+Denigma stays under `$FINALEREV_TOOLS/denigma-v3.1`. Its release ZIP and executable
+hashes are pinned in [the decoding results](PROCESS-RESULTS.md#decoding-and-re-encoding).
+To reproduce source inspection, check out each full SHA above in an external
+checkout; do not substitute a moving `main` or install these into the app.
+
+### 2.2 Native document and editable model ownership
+
+| Owner | Retained data and contract |
+| --- | --- |
+| `MusxFile.archive: MusxArchive` | Owns the original container backing bytes and central-directory order. `data(for:)` reads opaque payloads, including presets, with size/CRC checks; the app does not interpret or rewrite them. |
+| `MusxFile.enigmaXMLData: Data` | Exact decoded source bytes, including record order, unknown elements/attributes, whitespace, comments and lexical forms. Kept separately from the parsed tree and score. |
+| `MusxFile.enigmaXML: XMLDocument` | Inspection tree used to build `SegmentInventory` and `Score`. Foundation nodes are mutable references; mutating this tree updates neither original bytes nor either projection. It is not the preservation authority. |
+| `Score` | Independent editable value projection for the displayed score, with native staff/measure/entry IDs. `PitchEdit` and its inverse change only this value. `NoteRef` is an in-memory index address, not a durable native note identity. |
+| `Score.tuplets` | Read-only score-record projection in XML order, keeping each `(entryNumber, incident)` and the four timing fields. Part overrides remain in the native source. An inactive/cached entry's definition may have no displayed context; this does not mean the record can be discarded. |
+
+`SegmentInventory` counts linked-part records too. Its `consumed` label means
+an element is read at least partially, **not that every field or record is
+implemented**. Tuplet appearance, spans, nested timing, voices and linked-part
+overrides are not consumed by the view. `Entry.duration` stays the written
+duration, and the existing canvas keeps its existing elapsed-EDU positions.
+
+A future writer must map edits to stable native record/note identities and keep
+an explicit change set separate from the source. It must retain untouched XML
+bytes or prove an equally strict lexical-preservation strategy; preserve order,
+unknown records/attributes and whitespace; and preserve opaque archive payloads
+and relevant ZIP metadata. The retained `MusxArchive` is a reader, not a general
+ZIP writer: its public entry metadata alone is insufficient to reproduce local
+headers, extra fields, comments and compression bytes. The raw backing bytes
+remain available internally; an eventual writer needs an explicit copying API.
+
+No DOM or semantic model serialization is assumed lossless. Issue #10's compact
+XML caused silent notation loss. That negative result, the native-edit fixtures,
+unknown-record tests and Finale reopen/save comparisons remain gates for any
+writer. Resolving alternate container rootfile paths, ZIP64/encrypted entries,
+graphics, full note IDs and linked-part semantics also remains outside this
+slice. Keeping the source bytes increases memory use; no large-score memory or
+performance guarantee is made.
+
 ## 3. Establish Xcode when appropriate
 
 Command Line Tools supply compilers and utilities needed for inspection and

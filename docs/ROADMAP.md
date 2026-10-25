@@ -13,6 +13,9 @@ The current slice is read-only.
   elapsed time. This view makes **no engraving or page-layout claim**.
 - It allows pitch edits in memory, with undo. Nothing is saved: writing `.musx`
   is gated on [PROCESS.md](PROCESS.md) step 6 (write experiments W1–W4).
+- Issue #13 exposes raw tuplet definitions and start-entry associations, with
+  written durations unchanged. The [document/model boundary](SETUP.md#22-native-document-and-editable-model-ownership)
+  retains original XML bytes and the archive independently of editable `Score`.
 
 ## Evidence for this slice (2026-10-22)
 
@@ -52,7 +55,7 @@ The status column uses four values:
 | `META-INF/container.xml` | Container `version` and the rootfile `score.dat` | `version` shown | Resolve the rootfile path from this file instead of assuming `score.dat` |
 | `NotationMetadata.xml` | Metadata `version`, key, tempo, duration, `creatorString` | `version` and `creatorString` shown | Step 5 decides whether Finale trusts or regenerates it; a writer depends on that answer |
 | `score.dat` | EnigmaXML, gzipped and XOR-encoded (see `ScoreDatCodec.swift`) | decoded; CRC and length checked; one-file recompression verified in issue #10 | Preserve XML whitespace: compact XML lost entries in Finale; see [write experiments](PROCESS-RESULTS.md#write-experiments) |
-| other entries | Playback `presets/*.preset`; embedded graphics, if any | listed only; issue #10 found presets in 222/641 copies | Preserve opaque entries; preset semantics and graphics fixtures remain open |
+| other entries | Playback `presets/*.preset`; embedded graphics, if any | listed; original archive retained and opaque payloads readable; issue #10 found presets in 222/641 copies | Writer preservation, preset semantics and graphics fixtures remain open |
 
 ## EnigmaXML segments
 
@@ -71,7 +74,8 @@ model reads only score records.
 | `others` | `frameSpec`, `clefList` | Frame entry ranges; mid-measure clef changes | **modelled**; mid-measure clefs only reported | entries; clefs | Draw clef changes at their `xEduPos` |
 | `details` | `gfhold` | Staff × measure → clef and `frame1`–`frame4` | **modelled** | entries; layers | — |
 | `entries` | `entry`, `note` | `dura`, rest or note, grace, `harmLev`, `harmAlt` | **displayed** | pitch, duration, rests, grace notes, layers | Tuplets (`details/tupletDef`), beams, flags, dots, ties, voices |
-| `details` | `tupletDef`, `articAssign`, `chordAssign`, `lyrDataVerse`, `smartShapeEntryMark` | Per-entry attachments | inventoried | tuplets; articulations; chord symbols; lyrics; smart shapes | Step 1, then step 2 below |
+| `details` | `tupletDef` | Start entry/incident and four written/reference timing fields | **partial**; read-only projection and CLI proof, no effective timing or appearance | tuplets | Step 1; spans, rational timing, nesting and voices remain open |
+| `details` | `articAssign`, `chordAssign`, `lyrDataVerse`, `smartShapeEntryMark` | Per-entry attachments | inventoried | articulations; chord symbols; lyrics; smart shapes | Step 2 below |
 | `others` | `smartShape`, `smartShapeMeasMark`, `measExprAssign`, `textExprDef`, `articDef`, `repeatEndingStart`, `repeatBack` | Slurs, hairpins, expressions, articulations, repeats | inventoried | ties and slurs; expressions and dynamics; smart shapes; repeats and endings | Step 2 below |
 | `others` | `staffSystemSpec`, `pageSpec`, `textBlock` | Systems, pages, page text | inventoried | page and system layout; text blocks | Step 3 below |
 | `others` | `chordSuffix`, `fretboardSymbol`, `percussionNoteInfo`, `drumLibName`… | Libraries present in every stock file | inventoried | chord symbols; playback | Read on demand from the records that reference them |
@@ -81,8 +85,9 @@ model reads only score records.
 
 1. **Finish the musical core already on screen.** Confirm key handling against
    the [PROCESS.md](PROCESS.md) step 4 "key and time signatures" pair, then
-   mark keys done. Add tuplets (`details/tupletDef`, in 20 of the 24
-   tutorials), so that positions within a measure are exact. Then add dots,
+   mark keys done. Build effective tuplet timing on the issue #13 projection
+   (`details/tupletDef`, in 20 of the 24 tutorials), so that positions within
+   a measure are exact. Then add dots,
    flags, beams, ties, and mid-measure clef changes.
 2. **Records that carry notation.** In order of how often the Finale 27
    tutorials use them:

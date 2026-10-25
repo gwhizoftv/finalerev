@@ -293,6 +293,46 @@ For each option, weigh step 4's coverage, the writing that step 6 requires
 (musxdom is read-only), the build cost (C++17, `cmake`) and the licence terms.
 Feed the decision into SETUP.md section 2.
 
+### Tuplet integration proof (issue #13)
+
+The [pinned package decision and ownership boundary](SETUP.md#21-package-decision-for-tuplets-issue-13)
+retain the Swift reader. Build the existing inventory target and run its proof
+mode on copies outside Git:
+
+```bash
+scripts/finale-env.sh swift build --package-path app --product musx-inventory
+RUN="$FINALEREV_WORK/issue-12/run-thki2svz"
+app/.build/debug/musx-inventory --tuplets "$RUN/I12-tutorial-baseline.musx" \
+  "$RUN/I12-tuplet-edited.musx"
+```
+
+This emits one JSON object per file. For the verified edited fixture, find
+`startEntry=352`, `incident=0`, `symbolicNumber=3`, `symbolicDuration=512`,
+`referenceNumber=2`, `referenceDuration=512`. Its active context is staff 3,
+measure 2, layer 1; `layerContinuation` starts with entries 352–354, each
+written duration 512, followed by entry 355. The baseline has no definition.
+The continuation deliberately includes the rest of the layer: it is **not a
+computed tuplet span**. Empty contexts identify definitions outside the displayed
+score. Linked-part overrides remain in the source XML. Failed file reads or
+score diagnostics make proof mode exit nonzero; valid empty-tuplet files pass.
+
+For acceptance, check all six core files in **each** verified issue #12 run,
+plus all seven copies selected by the issue-10 owner manifest. Compare the
+projection's ordered identities/four fields against decoded XML and the
+continuations against the existing entry chain, and pin input/output hashes.
+Use `scripts/fixture-decode.swift` for byte extraction and the current model;
+do not introduce a second codec. Re-run `finale-fixtures.py verify` to retain
+the native pitch/key/time/tuplet pair and no-op controls.
+
+Separately retry the eight recorded failing stock copies with the pinned
+denigma executable, writing both `--enigmaxml output.enigmaxml` and
+`--mss output.mss` to a fresh external directory. Its XML output requires the
+`.enigmaxml` extension. Record exit status, stderr, XML-byte comparison, and
+MSS existence separately. Swift loading or equal XML bytes do not repair or
+pass the independent model/export gate. The [issue #13 results](PROCESS-RESULTS.md#issue-13-integration-boundary)
+record the commands, evidence and known failures. Effective timing needs its
+own span/nesting/voice/grace-note tests and Finale comparisons in the next issue.
+
 ### Repeatable core Finale GUI fixtures (issue #12)
 
 This is an attended macOS/Finale 27 investigation, not an application writer or
@@ -489,7 +529,7 @@ outcomes, cleanup evidence and limitations.
 | 5. Static analysis | targeted analysis complete; bounded conclusions | 2026-10-25 | REA/Ghidra addresses and dossiers for ZIP, gzip, XML and metadata paths, with runtime probes. [Analysis](PROCESS-RESULTS.md#targeted-static-analysis) |
 | 6. Write experiments | W1–W8 attempted; mixed results | 2026-10-25 | Successful lossless and pretty-printed cases; compact XML loses data; minimal scratch document repairs; malformed inputs reject. [Experiments](PROCESS-RESULTS.md#write-experiments) |
 | 7. Decision (A / B / C) | subset evidence; release acceptance incomplete | 2026-10-25 | Structural import and limited template creation supported; full-feature edit/create acceptance remains gated. [Decisions](PROCESS-RESULTS.md#decisions) |
-| 8. Implementation path | retain Swift | 2026-10-25 | Compared C++ interop, existing Swift reader and MusicXML-only fallback. [Decision](PROCESS-RESULTS.md#implementation-path) and [SETUP.md](SETUP.md#2-decide-the-new-app-language) |
+| 8. Implementation path | retain Swift; tuplet boundary proved | 2026-10-25 | Issue #13 pins candidate roles/licenses, retains native bytes separately, and exposes tuplet definitions/entry contexts on both fixture runs and all seven owner copies. Eight reference model/export failures remain. [Results](PROCESS-RESULTS.md#issue-13-integration-boundary) and [architecture](SETUP.md#21-package-decision-for-tuplets-issue-13) |
 
 ## 5. Constraints
 
