@@ -9,6 +9,8 @@ The extraction is `nm -jU` followed by `xcrun llvm-cxxfilt`, through the
 [project environment](TOOLING.md). `-U` excludes undefined imports; local
 symbols are retained. Plain `nm -j` has 91,687 rows including 1,392 undefined
 imports, so those rows must not be described as defined Finale functions.
+There is no exact symbol named `StaffCount`; the observed staff-list vocabulary
+is `INSTUSED` and `IULIST`, discussed in the Staff chapter.
 
 The observations below are **name evidence**, not decompiled behavior. A setter
 name identifies a likely responsibility; it does not establish units, ownership,
@@ -49,6 +51,27 @@ only shorten the printed method lists: the complete family still belongs to
 its chapter and remains in the reproducible inventory. Flag adjustment and
 beam calculation families have their own expansions below.
 
+**Scope relative to the selected plan.** This reference deliberately extends
+the selected Cursor plan's placements while keeping its four-file scope and
+top-down outline. The comparison ballot selected this fuller implementation;
+these differences are explicit so maintaining the original plan alone does
+not silently remove the additional coverage:
+
+- `GFHOLD` and `FRAMESPEC` connect staff/measure slots to frames and entries;
+  `HENTRY` methods are grouped with notes, stems and beams rather than left
+  unplaced. The meaning of its H prefix and its storage relationship to
+  `TENTRY` remain unresolved. `TieSpec`, the `edb` entry families, and the other
+  named owners in the chapter tables are also explicit additions.
+- Page text/graphics/ossia drawing methods and the flag renderer supplement
+  the plan's examples. Handler coverage extends to every listed primary tool,
+  not only Simple Entry, Speedy Entry, Note Mover, Staff and Measure.
+- Whole-owner tables, regenerated counts and `--inventory` account for the
+  named families and expose the remainder. Defined-only `nm -jU` extraction
+  replaces the plan's `nm -j` membership source. Section-local required
+  citations and nonempty chapter introductions are part of this reference's
+  validation contract; the checker validates this guide, not arbitrary
+  documents implementing only the original plan.
+
 Repeated `FX_LoadEData`, `FX_SaveEData`, `m_markupMap`, and `GenerateMarkup`
 names suggest database/markup adapters alongside record operations. They are
 not identical APIs on every type. Their presence is grouped by owner rather
@@ -80,6 +103,10 @@ analysis program. It checks each namespace-qualified citation against the
 source, method-family coverage within the proper chapter, individual tool
 handlers and children, and the counts at the end. It does not prove behavioral
 claims. `--inventory` is an evidence export using those same rules.
+The hermetic mode requires both page-margin dialog types and all seven
+controller selectors in their own subsection, rejects unrelated property-sheet
+dialogs in the Page chapter, and runs three focused negative controls for
+missing dialog citations and misplaced property-sheet pages.
 
 
 ## Page

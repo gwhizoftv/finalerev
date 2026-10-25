@@ -87,6 +87,10 @@ SELECTORS = tuple(f"-[FCPageFormatDlgController {selector}]" for selector in (
     "lastValidPageWidth", "lastValidPageHeight", "setLastValidPageWidth:",
     "setLastValidPageHeight:", "lastValidLeftPageLeftMargin",
     "lastValidSystemLeftMargin", "lastValidFirstStaffLeftMargin"))
+PAGE_DIALOG_TYPES = {"fcdlg::FCPgLayoutEditPageMargins", "fcdlg::FCPageLayoutEditSysMargins"}
+# Fixed citations belong to both modes; selectors contain spaces, unlike C++ names.
+REQUIRED = {key: set(value.split()) for key, value in REQUIRED.items()}
+REQUIRED[("Page", "Dialogs that edit page size and margins")] = set(SELECTORS) | PAGE_DIALOG_TYPES
 VERB = re.compile(r"^(Set|Get|Create|Delete|Load|Save|Exist|Count|Insert|Append|Is|Do|Handle)[A-Z]")
 BOILERPLATE = re.compile(r"markup|Markup|FX_|Font|EDT|Convert|SetterFromTag|operator|LibRecord|LibIO")
 
@@ -183,9 +187,7 @@ def read_symbols():
 
 
 def required_names(names):
-    result = {key: set(value.split()) for key, value in REQUIRED.items()}
-    result[("Page", "Dialogs that edit page size and margins")] = set(SELECTORS) | {
-        "fcdlg::FCPgLayoutEditPageMargins", "fcdlg::FCPageLayoutEditSysMargins"}
+    result = {key: set(value) for key, value in REQUIRED.items()}
     for owner, key in VERB_OWNERS.items():
         result.setdefault(key, set()).update(n for n in members(names, owner)
             if VERB.search(n[len(owner) + 2:]) and not BOILERPLATE.search(n[len(owner) + 2:]))
@@ -216,13 +218,35 @@ def check_structure(text, readme):
         require(bool(body), f"Empty required section: {key}")
     require("](docs/SCORE-STRUCTURE.md)" in readme, "README link to SCORE-STRUCTURE.md missing")
     require(SLICE_SHA in text and UNIVERSAL_SHA in text, "Source identities missing")
-    for key, words in REQUIRED.items():
-        missing = set(words.split()) - citations(parsed[key])
+    for key, needed in REQUIRED.items():
+        missing = needed - citations(parsed[key])
         require(not missing, f"Required citations missing in {key}: {sorted(missing)}")
+    page_names = citations("\n".join(body for key, body in parsed.items() if key[0] == "Page"))
+    unrelated = {name for name in page_names if name.startswith("fcdlg::")
+                 and not any(name == owner or is_member(name, owner) for owner in PAGE_DIALOG_TYPES)}
+    require(not unrelated, f"Unrelated property-sheet dialog in Page chapter: {sorted(unrelated)}")
     for section, owners in TOOL_OWNERS.items():
         require(all("ftool::" + o in citations(parsed[("Tools", section)]) for o in owners.split()),
                 f"Tool owners missing in {section}")
     return parsed
+
+
+def check_dialog_regressions(text, readme):
+    """Keep the hermetic check sensitive to the page-dialog review regressions."""
+    missing = "Required citations missing in ('Page', 'Dialogs that edit page size and margins')"
+    cases = (
+        (text.replace("`-[FCPageFormatDlgController lastValidPageWidth]`", "omitted"), missing),
+        (text.replace("`fcdlg::FCPgLayoutEditPageMargins`", "omitted"), missing),
+        (text.replace("### Size and margins", "### Size and margins\n\n`fcdlg::FCFlagsPage`"),
+         "Unrelated property-sheet dialog in Page chapter"),
+    )
+    for mutated, expected in cases:
+        try:
+            check_structure(mutated, readme)
+        except ValueError as error:
+            require(str(error).startswith(expected), f"Dialog regression failed for another reason: {error}")
+        else:
+            raise ValueError(f"Dialog regression was accepted: {expected}")
 
 
 def check_binary(text, parsed, rows, names):
@@ -265,7 +289,9 @@ def main():
         return
     require(DOCUMENT.is_file(), "docs/SCORE-STRUCTURE.md is missing")
     text = DOCUMENT.read_text()
-    parsed = check_structure(text, (ROOT / "README.md").read_text())
+    readme = (ROOT / "README.md").read_text()
+    parsed = check_structure(text, readme)
+    check_dialog_regressions(text, readme)
     if not args.structure_only:
         rows, names = read_symbols()
         check_binary(text, parsed, rows, names)
