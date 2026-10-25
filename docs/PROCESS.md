@@ -12,6 +12,12 @@ Each part ends with one of three answers, each stated with its evidence:
 Legacy `.mus` files are out of scope for now. Template files (`.ftmx`) are
 included only where they are useful as corpus samples.
 
+Issue #10 executes this investigation for **Finale 2014 and later**, using the
+owner-selected Movie Score Mutations folder as well as stock samples. The
+[2026-10-25 results](PROCESS-RESULTS.md) distinguish successful experiments,
+failures, and acceptance checks that remain blocked. They do not authorize a
+production writer or add notation features to the app.
+
 Run every command through the project environment. [SETUP.md](SETUP.md) and
 [TOOLING.md](TOOLING.md) describe that environment and its verified state.
 Section 4 of SETUP.md lists the product questions that remain separate from
@@ -56,13 +62,17 @@ steps below confirm them for the corpus.
   **symmetric** algorithm: the same operation encodes and decodes. If that holds,
   producing a `score.dat` is mechanically possible. Whether Finale *accepts* a
   file it did not write is the open question this process answers.
-- **Prior art.** All of these are MIT-licensed, and all of them are read-only;
-  none writes `.musx`.
+- **Prior art.** These projects use the MIT licence. The original assumption
+  that all three were read-only was corrected by running denigma 3.1.0 in
+  issue #10: its help advertises experimental EnigmaXML-to-`.musx` output,
+  with a warning that ancillary files are not restored. It does **not** offer
+  MusicXML export. Record the installed tool's capabilities, not this earlier
+  assumption.
 
   | Project | What it does |
   | --- | --- |
   | [openmusx/musxdom](https://github.com/openmusx/musxdom) | C++17 object model for EnigmaXML. Its README says it cannot write Finale files. |
-  | [openmusx/denigma](https://github.com/openmusx/denigma) | CLI and libraries that extract EnigmaXML from `.musx` and convert it to MusicXML, MNX, SVG and MSS. Release v3.1 ships a macOS zip. |
+  | [openmusx/denigma](https://github.com/openmusx/denigma/releases/tag/v3.1) | Extracts EnigmaXML; exports MNX, SVG and MSS; offers experimental `.musx` output from EnigmaXML. Its separate `massage` command processes existing MusicXML; it does not export MusicXML from `.musx`. |
   | [jsawruk/finale-file-parser](https://github.com/jsawruk/finale-file-parser) | Python parser for `.mus` and `.musx` with MusicXML export. |
 - **Corpus available on this host.**
   - About 8,400 `.musx`/`.ftmx` files in the MakeMusic support folders under
@@ -87,8 +97,9 @@ whether it passed. Record each result in section 4. Outputs live under
 2. Copy one stock default file to `$FINALEREV_WORK`. Launch
    `/Applications/Finalecopy.app` and open the copy. If Finale 27 opens it, it is
    the **acceptance oracle** for steps 4 and 6.
-3. Repeat the check with the older Finale apps that read `.musx`; these are
-   secondary oracles.
+3. Repeat the check with Finale 2014 and later apps that read `.musx`; these
+   are secondary oracles. An installed app or successful launch request alone
+   does not establish that a score opened.
 
 If no Finale opens files on this host, write-acceptance results are limited to
 reading the output back through musxdom or denigma. Record that limitation;
@@ -193,6 +204,12 @@ For each row:
 3. Record whether musxdom models the change, and whether denigma's MusicXML
    export carries it.
 
+If the pinned denigma has no MusicXML export, mark that column **unavailable**.
+Do not treat its MusicXML `massage` command, successful XML extraction, or
+successful MSS export as a feature-level MusicXML result. A supported MNX
+export can be recorded separately. A generated XML mutation is a step 6 probe,
+not a substitute for a Finale-authored controlled pair.
+
 Read status is **done** when the changed data is identified and interpreted,
 **partial** when it is identified but not fully interpreted, and **unknown**
 otherwise. Write status is filled in by step 6. Pass when every row the first
@@ -246,6 +263,12 @@ For each experiment, record:
 - after Finale re-saves the file, whether the decoded EnigmaXML matches the
   expected document apart from the edit.
 
+Opening alone is not a pass. Issue #10 found that removing inter-element
+whitespace produced a file Finale opened but re-saved with **zero entries**.
+Pretty-printed XML survived the same experiment. Retain failed cases, isolate
+formatting from attribute-order changes, and compare the complete ordered XML
+tree after saving; see [the experiment results](PROCESS-RESULTS.md#write-experiments).
+
 ### Step 7: Decide
 
 | Part | Feasible when | Otherwise |
@@ -274,15 +297,15 @@ Feed the decision into SETUP.md section 2.
 
 | Step | Status | Date | Result and evidence location |
 | --- | --- | --- | --- |
-| 0. Preconditions | not run | | |
-| 1. Corpus | not run | | |
-| 2. Container survey | not run | | |
-| 3. Decode `score.dat` | not run | | |
-| 4. Feature inventory | not run | | |
-| 5. Static analysis | not run | | |
-| 6. Write experiments | not run | | |
-| 7. Decision (A / B / C) | not run | | |
-| 8. Implementation path | not run | | |
+| 0. Preconditions | primary oracle verified; secondary limits | 2026-10-25 | Tool verification has no FAIL; Finale 27 opened and saved stock copies. 2014/2014.5 cannot launch; 25 score acceptance unverified. [Preconditions](PROCESS-RESULTS.md#preconditions) |
+| 1. Corpus | pass for selected corpus | 2026-10-25 | 641 copies, 378 distinct hashes, including all seven selected owner files; complete manifest. [Corpus](PROCESS-RESULTS.md#corpus-and-container-survey) |
+| 2. Container survey | pass; preset payload semantics open | 2026-10-25 | Nine layouts; additional `presets/*.preset` entries explicitly recorded. [Survey](PROCESS-RESULTS.md#corpus-and-container-survey) |
+| 3. Decode `score.dat` | decode and codec pass; model-load gate partial | 2026-10-25 | 641 valid XML documents, identical Swift/denigma bytes; exact recompression after matching the gzip OS byte. Eight denigma model-export failures. [Decode](PROCESS-RESULTS.md#decoding-and-re-encoding) |
+| 4. Feature inventory | partial; controlled pairs blocked | 2026-10-25 | Every required row has a read/write status; no unsupported MusicXML or controlled-pair success claimed. [Matrix](PROCESS-RESULTS.md#feature-inventory) |
+| 5. Static analysis | targeted analysis complete; bounded conclusions | 2026-10-25 | REA/Ghidra addresses and dossiers for ZIP, gzip, XML and metadata paths, with runtime probes. [Analysis](PROCESS-RESULTS.md#targeted-static-analysis) |
+| 6. Write experiments | W1–W8 attempted; mixed results | 2026-10-25 | Successful lossless and pretty-printed cases; compact XML loses data; minimal scratch document repairs; malformed inputs reject. [Experiments](PROCESS-RESULTS.md#write-experiments) |
+| 7. Decision (A / B / C) | subset evidence; release acceptance incomplete | 2026-10-25 | Structural import and limited template creation supported; full-feature edit/create acceptance remains gated. [Decisions](PROCESS-RESULTS.md#decisions) |
+| 8. Implementation path | retain Swift | 2026-10-25 | Compared C++ interop, existing Swift reader and MusicXML-only fallback. [Decision](PROCESS-RESULTS.md#implementation-path) and [SETUP.md](SETUP.md#2-decide-the-new-app-language) |
 
 ## 5. Constraints
 

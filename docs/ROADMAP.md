@@ -25,10 +25,16 @@ The current slice is read-only.
 - **Display.** An offscreen render of `Tutorial 2a.musx` from the Finale 27
   tutorials showed staves, barlines, noteheads, stems, chords, ledger lines and
   accidentals at their expected positions.
-- **Pending: the owner's corpus.** Running the tool over the owner's
-  *Meditations and Airs* scores is still to do. Those files must first be
-  copied to `$FINALEREV_WORK/corpus/owner`; then rerun the tool and re-rank the
-  steps below.
+- **Owner-selected corpus (2026-10-25 UTC).** Issue #10 tested all seven
+  `.musx` files from the owner's selected Movie Score Mutations folder, using
+  copies under `$FINALEREV_WORK/issue-10/corpus/owner`. All decode and build
+  without diagnostics; each has two staves and 38–130 measures. This is the
+  selected folder only, not a claim about other private collections. The
+  [process results](PROCESS-RESULTS.md) record the manifest and evidence.
+  All seven contain smart shapes and expression assignments, six have
+  articulation assignments, and five have tuplets and cross-staff records.
+  These counts support keeping timing and notation-bearing records ahead of
+  layout; presence of a library definition alone is not evidence of use.
 
 The status column uses four values:
 
@@ -45,8 +51,8 @@ The status column uses four values:
 | `mimetype` | `application/vnd.makemusic.notation`; stored, first | read and shown | Check its value and position once [PROCESS.md](PROCESS.md) step 2 shows they are invariant |
 | `META-INF/container.xml` | Container `version` and the rootfile `score.dat` | `version` shown | Resolve the rootfile path from this file instead of assuming `score.dat` |
 | `NotationMetadata.xml` | Metadata `version`, key, tempo, duration, `creatorString` | `version` and `creatorString` shown | Step 5 decides whether Finale trusts or regenerates it; a writer depends on that answer |
-| `score.dat` | EnigmaXML, gzipped and XOR-encoded (see `ScoreDatCodec.swift`) | decoded; CRC and length checked | PROCESS step 3: re-encode an unchanged decode and compare it byte for byte |
-| other entries | Embedded graphics, if any | listed only | PROCESS step 2 lists them; read them once a score uses them |
+| `score.dat` | EnigmaXML, gzipped and XOR-encoded (see `ScoreDatCodec.swift`) | decoded; CRC and length checked; one-file recompression verified in issue #10 | Preserve XML whitespace: compact XML lost entries in Finale; see [write experiments](PROCESS-RESULTS.md#write-experiments) |
+| other entries | Playback `presets/*.preset`; embedded graphics, if any | listed only; issue #10 found presets in 222/641 copies | Preserve opaque entries; preset semantics and graphics fixtures remain open |
 
 ## EnigmaXML segments
 

@@ -34,4 +34,6 @@ status and next step.
 
 [docs/PROCESS.md](docs/PROCESS.md) is the process for deciding whether a new app
 can import, edit and create Finale `.musx` files. Legacy `.mus` is out of scope
-for now. Run its steps in order and record the results in its results log.
+for now. [The issue #10 results](docs/PROCESS-RESULTS.md) record the executed
+corpus, codec, static-analysis and write experiments, including failed cases
+and remaining acceptance checks. The app remains read-only.
