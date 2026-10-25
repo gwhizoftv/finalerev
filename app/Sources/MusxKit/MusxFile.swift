@@ -34,6 +34,8 @@ public struct SegmentInventory: Sendable, Equatable {
 
 /// A `.musx` file opened read-only: container layout, metadata, the decoded EnigmaXML, its inventory and score.
 public struct MusxFile {
+    /// Original container, including opaque entries. Retained independently of the editable score.
+    public let archive: MusxArchive
     public let containerEntries: [MusxArchive.Entry]
     public let mimetype: String?
     public let containerVersion: String?
@@ -41,6 +43,9 @@ public struct MusxFile {
     public let creatorString: String?
     /// The `version` attribute of the EnigmaXML root `finale` element.
     public let enigmaVersion: String?
+    /// Original decoded bytes, including whitespace and unknown records. Never serialize the DOM as a substitute.
+    public let enigmaXMLData: Data
+    /// Inspection tree; mutations do not update `score`, `archive`, or `enigmaXMLData`.
     public let enigmaXML: XMLDocument
     public let inventory: SegmentInventory
     public let score: Score
@@ -51,6 +56,7 @@ public struct MusxFile {
 
     public init(data: Data) throws {
         let archive = try MusxArchive(data: data)
+        self.archive = archive
         containerEntries = archive.entries
         mimetype = try archive.contains("mimetype") ? String(decoding: archive.data(for: "mimetype"), as: UTF8.self) : nil
         let container = try Self.optionalXML(archive, "META-INF/container.xml")
@@ -59,7 +65,8 @@ public struct MusxFile {
         metadataVersion = metadata?.rootElement()?.attribute(forName: "version")?.stringValue
         creatorString = metadata?.rootElement()?.child("fileInfo")?.child("creatorString")?.stringValue
 
-        enigmaXML = try Self.xml(ScoreDatCodec.decodeScoreDat(archive.data(for: "score.dat")), "score.dat")
+        enigmaXMLData = try ScoreDatCodec.decodeScoreDat(archive.data(for: "score.dat"))
+        enigmaXML = try Self.xml(enigmaXMLData, "score.dat")
         guard let root = enigmaXML.rootElement(), root.localName == "finale" else {
             throw MusxError.badXML("score.dat root is not <finale>")
         }

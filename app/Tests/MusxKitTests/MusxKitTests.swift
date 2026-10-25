@@ -109,6 +109,68 @@ final class MusxKitTests: XCTestCase {
         XCTAssertEqual(score.note(at: ref)?.harmLev, 0)
     }
 
+    func testTupletsExposeIdentityAndWrittenTimingWithoutChangingEntries() throws {
+        let xml = Self.enigma.replacingOccurrences(of: "<details>", with: """
+            <details>
+              <tupletDef entnum="1" inci="1"><symbolicNum>3</symbolicNum><symbolicDur>512</symbolicDur><refNum>2</refNum><refDur>512</refDur></tupletDef>
+              <tupletDef entnum="1" inci="0"><symbolicNum>5</symbolicNum><symbolicDur>256</symbolicDur><refNum>1</refNum><refDur>1024</refDur></tupletDef>
+              <tupletDef entnum="1" inci="2"><symbolicNum>1</symbolicNum><symbolicDur>512</symbolicDur><refNum>0</refNum><refDur>512</refDur></tupletDef>
+              <tupletDef entnum="1" inci="0" part="1"><symbolicNum>7</symbolicNum></tupletDef>
+            """)
+        let file = try MusxFile(url: makeMusx(enigma: xml))
+        let tuplets = file.score.tuplets
+        XCTAssertEqual(tuplets.map(\.entryNumber), [1, 1, 1])
+        XCTAssertEqual(tuplets.map(\.incident), [1, 0, 2], "source order and multiple definitions retained")
+        XCTAssertEqual(tuplets.map(\.symbolicNumber), [3, 5, 1])
+        XCTAssertEqual(tuplets.map(\.symbolicDuration), [512, 256, 512])
+        XCTAssertEqual(tuplets.map(\.referenceNumber), [2, 1, 0], "zero-time notation constructs must not be discarded")
+        XCTAssertEqual(tuplets.map(\.referenceDuration), [512, 1024, 512])
+        XCTAssertEqual(file.score.staves[0].measures[0].layers[0].map(\.duration), [1024, 1024, 2048])
+        XCTAssertFalse(file.score.diagnostics.contains { $0.contains("tupletDef") })
+        let item = file.inventory.segments.first { $0.name == "details" }?.items.first { $0.name == "tupletDef" }
+        XCTAssertEqual(item, .init(name: "tupletDef", count: 4, consumed: true), "inventory includes part records; consumed means partially read")
+    }
+
+    func testInvalidAndUnresolvedTupletsAreDiagnosedAndSourceIsRetained() throws {
+        let xml = Self.enigma.replacingOccurrences(of: "<details>", with: """
+            <details>
+              <tupletDef entnum="1" inci="0"><symbolicNum>3</symbolicNum><symbolicDur>512</symbolicDur><refNum>bad</refNum><refDur>512</refDur></tupletDef>
+              <tupletDef entnum="2" inci="0"><symbolicNum>bad</symbolicNum></tupletDef>
+              <tupletDef entnum="999" inci="0"><symbolicNum>3</symbolicNum><symbolicDur>512</symbolicDur><refNum>2</refNum><refDur>512</refDur></tupletDef>
+            """)
+        let file = try MusxFile(url: makeMusx(enigma: xml))
+        XCTAssertEqual(file.score.tuplets.map(\.entryNumber), [999])
+        XCTAssertEqual(file.score.diagnostics.filter { $0.contains("invalid identity or timing") }.count, 2)
+        XCTAssertTrue(file.score.diagnostics.contains { $0.contains("start entry is missing") })
+        XCTAssertEqual(file.enigmaXMLData, Data(xml.utf8))
+    }
+
+    func testSourceBytesAndOpaquePayloadSurviveProjectionAndPitchUndo() throws {
+        let xml = Self.enigma.replacingOccurrences(of: "<fooBar cmper=\"1\"/>", with:
+            "<fooBar cmper=\"1\" unknown=\"keep&#x20;me\">  <!-- preserve -->\n <opaque/>  </fooBar>")
+        let url = try makeMusx(enigma: xml)
+        let opaque = Data([0, 255, 13, 10, 128])
+        try opaque.write(to: dir.appendingPathComponent("opaque.bin"))
+        try run("/usr/bin/zip", ["-X", "-q", url.lastPathComponent, "opaque.bin"])
+        let original = try Data(contentsOf: url)
+        let file = try MusxFile(data: original)
+        let encoded = try file.archive.data(for: "score.dat")
+        var score = file.score
+        let ref = NoteRef(staff: 0, measure: 0, layer: 0, entry: 0, note: 0)
+        let undo = score.raise(note: ref)
+        XCTAssertEqual(file.score.note(at: ref)?.harmLev, 0)
+        XCTAssertEqual(file.enigmaXML.rootElement()?.child("entries")?.child("entry")?.child("note")?.int("harmLev"), 0)
+        score.apply(undo)
+        XCTAssertEqual(score.staves, file.score.staves)
+        // Even mutating the exposed inspection DOM cannot replace the source bytes.
+        file.enigmaXML.rootElement()?.child("others")?.child("fooBar")?.detach()
+        XCTAssertEqual(file.enigmaXMLData, Data(xml.utf8))
+        XCTAssertEqual(try file.archive.data(for: "score.dat"), encoded)
+        XCTAssertEqual(try file.archive.data(for: "opaque.bin"), opaque)
+        XCTAssertEqual(file.archive.entries.map(\.name), file.containerEntries.map(\.name))
+        XCTAssertEqual(try Data(contentsOf: url), original)
+    }
+
     // 7
     func testStockDefaultFileDecodes() throws {
         let url = FileManager.default.homeDirectoryForCurrentUser.appendingPathComponent(

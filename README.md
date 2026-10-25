@@ -25,10 +25,15 @@ setup.
 swift test --package-path app
 swift run --package-path app FinaleRev path/to/score.musx
 swift run --package-path app musx-inventory path/to/score.musx
+swift run --package-path app musx-inventory --tuplets path/to/score.musx
 ```
 
 [docs/ROADMAP.md](docs/ROADMAP.md) maps every segment of the format to its
-status and next step.
+status and next step. The [package and model decision](docs/SETUP.md#21-package-decision-for-tuplets-issue-13)
+keeps Swift with attributed MIT references and no external runtime dependencies.
+`--tuplets` exposes raw definitions and their active entry contexts as JSON;
+effective tuplet timing remains future work. Source reuse notices are in
+[THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 
 ## Next step
 
