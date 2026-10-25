@@ -1,0 +1,14 @@
+{
+  "actionId": "0d73c402-5a2c-4655-8002-fd71c4c3dd95",
+  "agent": "codex",
+  "artifact": "consensus-ballot",
+  "disposition": "approve",
+  "inputSetHash": "5b473dc4b3cf80ec87a766043e5767f8034f4069feab2941e59d5b9bbb5e90b8",
+  "issue": 17,
+  "issueSessionId": "issue-17:e030a6149ccab877ea82381b5460924a17a6b90f",
+  "protocolVersion": 2,
+  "rationale": "Revision 9ef011bbe962210b1fa15d1da8cba6cfb7cb4d8e closes the hermetic page-dialog gap, adds focused regression controls, documents its scope extensions, and preserves the selected coverage within the approved file map, with both validator modes and the project suite already passing.",
+  "responseSha256": "f24be652d8f5b7a71d061b89d8e17d9ced417075ef8290e48a900e6b06d06ca0",
+  "revisionCommitSha": "9ef011bbe962210b1fa15d1da8cba6cfb7cb4d8e",
+  "round": 1
+}

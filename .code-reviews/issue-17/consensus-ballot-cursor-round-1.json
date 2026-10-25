@@ -1,0 +1,14 @@
+{
+  "actionId": "6269efc7-8e95-4168-afd1-dc6f02dd13df",
+  "agent": "cursor",
+  "artifact": "consensus-ballot",
+  "disposition": "approve",
+  "inputSetHash": "5b473dc4b3cf80ec87a766043e5767f8034f4069feab2941e59d5b9bbb5e90b8",
+  "issue": 17,
+  "issueSessionId": "issue-17:e030a6149ccab877ea82381b5460924a17a6b90f",
+  "protocolVersion": 2,
+  "rationale": "The revision keeps the frame, HENTRY, and tool-handler map, states those extensions against the selected plan, and makes the hermetic check require the two page-margin dialogs and seven controller selectors while rejecting an unrelated property-sheet page.",
+  "responseSha256": "1e078ba073cb22c71c28064ec8ae56e97f6ca24b6a04904c6dba381d5b53ba1e",
+  "revisionCommitSha": "9ef011bbe962210b1fa15d1da8cba6cfb7cb4d8e",
+  "round": 1
+}

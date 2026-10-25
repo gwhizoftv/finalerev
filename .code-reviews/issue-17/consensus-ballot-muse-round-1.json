@@ -1,0 +1,14 @@
+{
+  "actionId": "170e4e8f-e1e9-41e8-ba3e-6601c1cd4744",
+  "agent": "muse",
+  "artifact": "consensus-ballot",
+  "disposition": "approve",
+  "inputSetHash": "5b473dc4b3cf80ec87a766043e5767f8034f4069feab2941e59d5b9bbb5e90b8",
+  "issue": 17,
+  "issueSessionId": "issue-17:e030a6149ccab877ea82381b5460924a17a6b90f",
+  "protocolVersion": 2,
+  "rationale": "The revision keeps the selected plan's four-file scope and outline while explicitly recording its fuller GFHOLD/FRAMESPEC/HENTRY, count, and section-local validation contract as a deliberate extension, so the stronger coverage is now the approved contract.",
+  "responseSha256": "864488e8d221b5bb7697defcb5d3a760c3c197c7d8db9175f8a22e7ebfee0dae",
+  "revisionCommitSha": "9ef011bbe962210b1fa15d1da8cba6cfb7cb4d8e",
+  "round": 1
+}
