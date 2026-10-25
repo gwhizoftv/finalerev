@@ -298,6 +298,16 @@ interoperability rather than a separate core. [PROCESS.md](PROCESS.md) step 8
 makes that choice from its format evidence. No application
 scaffold or dependency choice is needed to complete this setup document.
 
+**Issue #10 decision (2026-10-25 UTC): retain the existing Swift path.** The
+[executed feasibility study](PROCESS-RESULTS.md) decoded all 641 selected
+files with the current Swift reader and confirmed a narrowly scoped pitch
+round trip and template-creation experiment in Finale 27. Denigma's model
+export failed on eight stock copies, and compacting otherwise valid XML caused
+Finale to discard notation. No result here justifies adding a C++ dependency
+or switching to a MusicXML-only product. The application stays read-only while
+the feature-pair, serialization and version-acceptance limits in that report
+remain unresolved.
+
 ## 3. Establish Xcode when appropriate
 
 Command Line Tools supply compilers and utilities needed for inspection and
