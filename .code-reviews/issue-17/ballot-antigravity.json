@@ -1,0 +1,39 @@
+{
+  "actionId": "d12d3487-7296-4f36-8d02-349dfe469e9b",
+  "agent": "antigravity",
+  "artifact": "comparison-ballot",
+  "choice": "antigravity",
+  "implementations": [
+    {
+      "agent": "antigravity",
+      "commitSha": "eca3b3956849f87322fb28065c409ec37421ff29",
+      "path": ".signals/issue-17/implementation-ready-antigravity.json"
+    },
+    {
+      "agent": "claude",
+      "commitSha": "c38ede2d15c3e37083275d40225fe40ef095d1e1",
+      "path": ".signals/issue-17/implementation-ready-claude.json"
+    },
+    {
+      "agent": "codex",
+      "commitSha": "d106283ae15767e6770b5a527784f4978c4dc75a",
+      "path": ".signals/issue-17/implementation-ready-codex.json"
+    },
+    {
+      "agent": "cursor",
+      "commitSha": "871cf30d7a9ff8c355931b2086f35987f2cf8916",
+      "path": ".signals/issue-17/implementation-ready-cursor.json"
+    },
+    {
+      "agent": "muse",
+      "commitSha": "3a075846a33d1c7d5b4c86054a0a824cf60a23c2",
+      "path": ".signals/issue-17/implementation-ready-muse.json"
+    }
+  ],
+  "inputSetHash": "4396d66eb7cb17e9cd13c1ee434cf485eef78bcab23c15672c9d06c5e305c240",
+  "issue": 17,
+  "issueSessionId": "issue-17:e030a6149ccab877ea82381b5460924a17a6b90f",
+  "protocolVersion": 2,
+  "rationale": "antigravity's implementation (eca3b3956849f87322fb28065c409ec37421ff29) provides the most complete and readable top-down symbol-table reference (1,199 defined C++ symbols and 7 Objective-C selectors verified against nm -jU across all 56 sections, including all 28 tools' Do/Handle methods, GFHOLD, FRAMESPEC, TENTRY::DrawFlag, and partitioned HENTRY methods) paired with the strongest hermetic and binary validator including built-in negative controls.",
+  "responseSha256": "3f22cd335634482ab8374a7543efe82c271131e6f407d07537785d703092cb95"
+}

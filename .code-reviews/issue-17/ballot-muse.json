@@ -1,0 +1,39 @@
+{
+  "actionId": "703036a6-701a-45f1-8790-a220d77ccf6a",
+  "agent": "muse",
+  "artifact": "comparison-ballot",
+  "choice": "codex",
+  "implementations": [
+    {
+      "agent": "antigravity",
+      "commitSha": "eca3b3956849f87322fb28065c409ec37421ff29",
+      "path": ".signals/issue-17/implementation-ready-antigravity.json"
+    },
+    {
+      "agent": "claude",
+      "commitSha": "c38ede2d15c3e37083275d40225fe40ef095d1e1",
+      "path": ".signals/issue-17/implementation-ready-claude.json"
+    },
+    {
+      "agent": "codex",
+      "commitSha": "d106283ae15767e6770b5a527784f4978c4dc75a",
+      "path": ".signals/issue-17/implementation-ready-codex.json"
+    },
+    {
+      "agent": "cursor",
+      "commitSha": "871cf30d7a9ff8c355931b2086f35987f2cf8916",
+      "path": ".signals/issue-17/implementation-ready-cursor.json"
+    },
+    {
+      "agent": "muse",
+      "commitSha": "3a075846a33d1c7d5b4c86054a0a824cf60a23c2",
+      "path": ".signals/issue-17/implementation-ready-muse.json"
+    }
+  ],
+  "inputSetHash": "4396d66eb7cb17e9cd13c1ee434cf485eef78bcab23c15672c9d06c5e305c240",
+  "issue": 17,
+  "issueSessionId": "issue-17:e030a6149ccab877ea82381b5460924a17a6b90f",
+  "protocolVersion": 2,
+  "rationale": "Codex's implementation is the only one whose checker enforces each symbol family inside its own section and regenerates the coverage totals, and its document closes the shared HENTRY/GFHOLD gaps, outweighing its widening beyond the selected plan.",
+  "responseSha256": "f6ce2bb76c15d5b6ad5aae989edfe834e4faeeba0b89677b50cfe12361b3527e"
+}
