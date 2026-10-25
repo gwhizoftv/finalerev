@@ -1,0 +1,66 @@
+{
+  "actionId": "7b4dbbc8-8ccb-491d-a135-aaf5f5032b79",
+  "agent": "muse",
+  "artifact": "plan-ballot",
+  "choice": "cursor",
+  "inputSetHash": "ade3e1f28fa5c4f4ae481dcf7c4847f2d08a41d545eac22724111524e7db717c",
+  "issue": 17,
+  "issueSessionId": "issue-17:e030a6149ccab877ea82381b5460924a17a6b90f",
+  "plans": [
+    {
+      "agent": "antigravity",
+      "commitSha": "19b30e8c9c10abc2c684eb69be364da7f0bddf5c",
+      "path": ".plans/issue-17/plan.md"
+    },
+    {
+      "agent": "claude",
+      "commitSha": "2148253c3c6c35830dcfd788f24d09f609b229dc",
+      "path": ".plans/issue-17/plan.md"
+    },
+    {
+      "agent": "codex",
+      "commitSha": "e52ab61de79ae563973903adc7538e003e7245e3",
+      "path": ".plans/issue-17/plan.md"
+    },
+    {
+      "agent": "cursor",
+      "commitSha": "45b76ac9a45ae92945bcbf9e14a3efde7a913ba3",
+      "path": ".plans/issue-17/plan.md"
+    },
+    {
+      "agent": "muse",
+      "commitSha": "37a0eb6868ebaa34f78d7be1ef15227f14e495f9",
+      "path": ".plans/issue-17/plan.md"
+    }
+  ],
+  "protocolVersion": 2,
+  "rationale": "Cursor's plan is the only one whose hermetic structure check fails before and passes after while its full mode binds every citation to the SHA-pinned symbol table, and its remaining gaps (HENTRY, GFHOLD/FRAMESPEC, coverage totals, nm -jU count) are small corrections rather than repairs.",
+  "responseSha256": "924ce88826aba504c52f627ce9af24fb3670dbdae98dc2fde91a463dfca8ed81",
+  "reviews": [
+    {
+      "agent": "antigravity",
+      "commitSha": "d4166de9fa340a771afc4492fa54d85a332b121e",
+      "path": ".plans/issue-17/review.md"
+    },
+    {
+      "agent": "claude",
+      "commitSha": "489c7e5af307d4d6909abbee427c0a2a503c4b94",
+      "path": ".plans/issue-17/review.md"
+    },
+    {
+      "agent": "codex",
+      "commitSha": "67e356212dae4395accd417fca52213db1263ab3",
+      "path": ".plans/issue-17/review.md"
+    },
+    {
+      "agent": "cursor",
+      "commitSha": "658509213c9fdd71aeeed6105ec889c16afb4325",
+      "path": ".plans/issue-17/review.md"
+    },
+    {
+      "agent": "muse",
+      "commitSha": "7691a9bd906c8517a5ca2f21329c54f8809ea908",
+      "path": ".plans/issue-17/review.md"
+    }
+  ]
+}
