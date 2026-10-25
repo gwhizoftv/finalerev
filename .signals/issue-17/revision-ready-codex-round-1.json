@@ -1,0 +1,14 @@
+{
+  "protocolVersion": 1,
+  "issue": 17,
+  "issueSessionId": "issue-17:e030a6149ccab877ea82381b5460924a17a6b90f",
+  "agent": "codex",
+  "inputSetHash": "97fa65afb078b5fe9f745d4ab5e9dfc4b076e910f4be2fb2a0d297deb76896a3",
+  "artifact": "revision-ready",
+  "round": 1,
+  "revisedBranchHead": "9ef011bbe962210b1fa15d1da8cba6cfb7cb4d8e",
+  "scopeHash": "03928400426de30ff7c64f49c01fe044f8bd013d4885808a37cca7b9466c01a5",
+  "basedOn": [
+    "d106283ae15767e6770b5a527784f4978c4dc75a"
+  ]
+}
