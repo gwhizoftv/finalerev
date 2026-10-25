@@ -69,6 +69,7 @@ for doc in README.md docs/*.md; do
   done
 done
 grep -q '](docs/PROCESS.md)' README.md || fail "README.md does not link docs/PROCESS.md"
+PYTHONDONTWRITEBYTECODE=1 python3 scripts/test_score_structure.py --structure-only || fail "score structure outline"
 
 # Investigation checks use synthetic data and a fake UI; never drive the desktop.
 PYTHONDONTWRITEBYTECODE=1 python3 scripts/test_finale_fixtures.py || fail "fixture validator tests"

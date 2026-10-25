@@ -42,3 +42,5 @@ can import, edit and create Finale `.musx` files. Legacy `.mus` is out of scope
 for now. [The issue #10 results](docs/PROCESS-RESULTS.md) record the executed
 corpus, codec, static-analysis and write experiments, including failed cases
 and remaining acceptance checks. The app remains read-only.
+The symbol-table map of page, staff, signature, measure, note, and tools is
+[docs/SCORE-STRUCTURE.md](docs/SCORE-STRUCTURE.md).
