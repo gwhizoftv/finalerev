@@ -1,4 +1,4 @@
-# Issue #10: `.musx` feasibility results
+# `.musx` feasibility results: issues #10 and #12
 
 Investigation date: **2026-10-25 UTC** (2026-10-24 on the host).
 Scope: [PROCESS.md](PROCESS.md), Finale **2014 and later**, stock scores and
@@ -9,7 +9,8 @@ upgrade, or original-score changes are included.
 The evidence supports the existing structural reader and a small template-based
 creation experiment. It also demonstrates silent data loss from compact XML.
 These are bounded feasibility results, **not full Finale compatibility or a
-passed release-acceptance gate**. The feature-pair work remains incomplete.
+passed release-acceptance gate**. Issue #12 subsequently verified four core
+Finale-authored pairs; the remaining feature-pair work is still incomplete.
 
 ## Evidence and reproduction
 
@@ -201,11 +202,12 @@ pitch edits. No additional first-release feature set was supplied. Complex
 engraving, playback and linked-part editing remain outside that implemented
 subset. The complete process checklist remains visible below.
 
-**Pair status:** attempted native Finale transpositions saved two files without
-pitch changes. A macOS “osascript wants to make changes” authorization prompt
-was then observed. Those attempts are **not valid controlled pairs**. Local
-authorization was requested; unconfirmed edits have not been credited. W4 is an
-independent XML mutation and is not mislabeled as a Finale-authored pair.
+**Pair status:** the issue-10 transpositions were unchanged saves, followed by
+a macOS authorization prompt; those attempts remain invalid. Issue #12 used
+working Computer Use permissions and native Finale menu commands to verify
+pitch, key, time and simple-tuplet pairs in two fresh directories. See the
+[controlled-edit runs](#issue-12-controlled-edit-runs). W4 remains an independent
+XML mutation and is not mislabeled as a Finale-authored pair.
 
 **Reference coverage:** MSS export confirms a model/export path on 633 files,
 not each feature's semantics. The pinned denigma has **no MusicXML export**;
@@ -224,9 +226,9 @@ before that feature can pass the process's acceptance gate.
 | Document options and fonts | unavailable | `options/*`, `others/fontName` | model load only | unavailable | partial: inventoried | unknown | C; W7 font warning |
 | Staves and instruments | unavailable | `instUsed/inst`, `staffSpec`, `staffGroup` | model load only | unavailable | partial: staff order/lines | template retained only | C; W6 |
 | Measures | unavailable | `measSpec`, `frameSpec`, `gfhold` | model load only | unavailable | partial: structure and raw meter | template retained only | C; W6 |
-| Key and time signatures | unavailable | `measSpec/keySig/key`, `beats`, `divbeat`, `timeUpper/timeLower` | model load only | unavailable | partial: built-in keys, simple meter | unknown | C; W5 does not edit the score key |
+| Key and time signatures | verified: C→G major and 4/4→3/4, measure 1 only; two runs | `measSpec/keySig/key`, `beats`, `divbeat`; dialog `metaKeySig`, `metaTimeSig` | model load only | unavailable | partial: tested built-in key and simple meter identified; composite/custom signatures unverified | native fixtures verified; application writer unknown | C; issue-12 key/time reports; W5 remains metadata-only |
 | Clefs | unavailable | `clefOptions/clefDef`, `staffSpec/defaultClef`, `gfhold/clefID`, `clefList` | model load only | unavailable | partial: modelled, mid-measure display pending | template retained only | C; W6 |
-| Entries: pitch, duration, rests, tuplets, grace, layers, voices | unavailable | `entry/@entnum`, `dura`, `note/harmLev`, `harmAlt`, `gfhold/frame1–4`, `tupletDef` | model load only | unavailable | partial: basic entries; tuplets/voices incomplete | one pitch and new whole-note probe survive; other edits unknown | C; W4; W6 |
+| Entries: pitch, duration, rests, tuplets, grace, layers, voices | verified: one pitch and one 3:2 eighth tuplet; other entry features unavailable | `entry/@entnum`, `note/harmLev`, `tupletStart`, `tupletDef` ratio fields; `dura`, `harmAlt`, `gfhold/frame1–4` retained | model load only | unavailable | partial: pitch and simple tuplet representation identified; application tuplet timing/voices incomplete | native pitch/tuplet fixtures verified; W4/W6 remain limited writer probes | C; W4; W6; issue-12 pitch/tuplet reports |
 | Beams | unavailable | entry beam flags, `beamOptions`, `beamAltPrim*`, `secBeamBreak` | unverified per feature | unavailable | unknown | unknown | C |
 | Ties and slurs | unavailable | note tie flags, `tieAlter*`, `smartShape` | unverified per feature | unavailable | unknown | unknown | C |
 | Articulations | unavailable | `articDef`, `articAssign` | unverified per feature | unavailable | unknown | unknown | C |
@@ -241,6 +243,117 @@ before that feature can pass the process's acceptance gate.
 | Embedded graphics | unavailable | no selected sample; container payloads/graphics records not established | unverified | unavailable | unknown | unknown | container survey |
 | Playback/MIDI data | unavailable | `playbackOptions`, `channelPlayData`, `viSetup`, `presets/*.preset` | unverified per feature | unavailable | unknown | unknown | C; container survey |
 | Plug-in data | unavailable | no identified controlled example | unverified | unavailable | unknown | unknown | open question |
+
+## Issue #12 controlled-edit runs
+
+Executed **2026-10-25 UTC** against `/Applications/Finalecopy.app`,
+27.4.1.146, on macOS 26.4.1 arm64. The executable pin above still matches.
+The primary oracle was bound by its full application path. The local operator
+enabled the desktop permissions; screenshots, AX queries, menus and keyboard
+input then worked. **No missing permission or authorization prompt remained.**
+No restart was needed to complete these runs. Score-canvas clicks were unreliable;
+the accepted recipes use selection dialogs and Simple Entry navigation instead.
+Native automation was authorized as a fallback but was not required.
+
+The [repeatable procedure](PROCESS.md#repeatable-core-finale-gui-fixtures-issue-12)
+uses `finale-env.sh`, a small Computer Use helper, and a Swift CLI wrapper around
+the existing `MusxArchive`, `MusxFile`, `ScoreDatCodec` and `Score` model. The
+wrapper adapts issue 10's archived probe and now propagates decoder failures.
+The Python comparison retains the issue-10 ordered-tree rule, adds expected
+target checks and negative controls, and reports container metadata separately.
+No production reader/writer or notation code changed.
+
+All paths below are relative to `$FINALEREV_WORK/issue-12`:
+
+| Run | Final decoded report | Outcome |
+| --- | --- | --- |
+| `run-20261025T205237Z` | `verification-6syhs8ud/result.json` | Pitch, key, time and tuplet pass; all four no-op controls reject |
+| `run-thki2svz` | `verification-y4t92y1e/result.json` | Independent fresh copies: all four pass; all four no-op controls reject |
+
+Each run retains `source-manifest.json`, the six baseline/edited `.musx` files,
+raw decoded XML, per-file Swift model logs, compilation commands/logs and
+unfiltered `*-changes.json` reports. `evidence/` holds screenshots and AX text;
+`observations.json` records visual acceptance, preflight and cleanup separately
+from machine validation. `evidence-sha256.tsv` pins the retained evidence.
+The final verification reports also contain each score's SHA-256.
+
+Review pins (the manifests include the visual observations, screenshots, logs
+and scripts; compiler caches and decoder binaries are excluded):
+
+| Artifact, relative to `$FINALEREV_WORK/issue-12` | SHA-256 |
+| --- | --- |
+| `run-20261025T205237Z/verification-6syhs8ud/result.json` | `69d93bbe06c5e1a08d4e5d5fcc394ae774a97726d20eb078bf8bb17ca4938dad` |
+| `run-20261025T205237Z/evidence-sha256.tsv` | `d975b99318f8aa28ed37602fecd3fadcb984b57a114987530dc6a93ea03b911f` |
+| `run-thki2svz/verification-y4t92y1e/result.json` | `a94b198e22135103349358311448edd98e9f20d2bdb82df5d772d9cfc86f7630` |
+| `run-thki2svz/evidence-sha256.tsv` | `7525a8bf2819b70fab3cf18136bd2086b13724987c5333a97ddba282a069b2fa` |
+
+| Pair | Intended decoded change | Other recorded native-save effects |
+| --- | --- | --- |
+| Pitch | Entry 129, note 1: `harmLev -3 → -2`; only the voice pickup rises a diatonic second | Measure-1 width/linked-part width override, beat-chart widths and first-system horizontal scale; all 341 entries and other musical fields retained |
+| Key | Score `measSpec cmper=1`: absent/C-major key → `keySig/key=1` (G major); next measure remains C | Matching `metaKeySig cmper=45` dialog settings; measure-1 widths and first-system scale; all entries unchanged |
+| Time | Score measure 1: `beats 4 → 3`, `divbeat=1024` retained; next measure stays 4/4 | Matching `metaTimeSig`; system/measure respacing and removal of redundant system mappings; one cached, non-displayed quarter entry removed as detailed below |
+| Tuplet | New `details/tupletDef entnum=352 inci=0`: `symbolicNum=3`, `symbolicDur=512`, `refNum=2`, `refDur=512`; `tupletStart` added to entry 352 | Matching `metaTuplet`, removal of entry-355 beam flag, measure-2 beat-chart/width and system-scale changes; all entry IDs, links, pitches and written durations preserved |
+
+The tuplet spans the **second through fourth bass eighths** in the tutorial's
+first full measure (absolute measure 2). The existing app's model still reports
+the written durations; this fixture does not implement effective tuplet timing.
+The pitch screenshot and its decoded note agree; the key screenshot shows the
+first-measure sharp and the following cancellation; the time screenshot shows
+3/4 then 4/4; the tuplet screenshot shows the bracket on the specified notes.
+
+The default score displays one empty staff, but contains 124 cached entries
+assigned through `gfhold` to staff **32767**, which is not in the active staff
+order. Changing the first measure to 3/4 with Rebar Music off removes cached
+entry **4**, rewires entries **3/5**, and changes frame 1's end entry from 4 to 3.
+Both active reader models remain empty, on staff 1. This is a recorded scratch
+data change, **not harmless metadata or a license to ignore entry loss**. The
+validator permits exactly this chain change only with the expected inactive
+staff assignment and empty displayed model. Any other entry loss fails.
+
+Both runs preserve every other ZIP payload byte; `NotationMetadata.xml`
+differences are listed separately from the score XML. The comparison allows
+the specific recorded layout fields and verifies the remaining ordered tree,
+including unknown records. These are bounded native-edit results for the pinned
+stock sources, not universal normalization rules for other documents.
+
+**Negative and cleanup evidence:** the repeat run initially selected entry 351
+for the tuplet. `verification-qj74zomw/result.json` correctly fails that pair;
+`rejected-tuplet-at-351.musx` and its screenshots remain. Recreating the edited
+copy from the baseline at entry 352 passed without relaxing the target check.
+Earlier validator-development failures are retained in the first run too.
+The incorrect-folder Open-dialog attempt was detected by its document URL and
+closed before any edit; the procedure now explicitly sets the path field.
+
+`run-thki2svz/evidence/verified/session.jsonl` records successful case cleanup
+and empty Finale Window menus. `evidence/interrupted/` records an intentional
+failure while Select Region was open in `I12-interrupted.musx`. Cleanup cancelled
+that owned dialog and closed only its copy. The preexisting test sentinel
+`I12-preserve-unsaved.musx` remained open with its visible unsaved pitch change;
+the subsequent native save prompt confirmed that state, and was cancelled.
+The sentinel's owning session then discarded and closed that disposable copy.
+Finale's document list was empty at the end. The test-created Finder window was
+also closed; the two preexisting Finder windows remained. Other Finale versions
+and user documents were untouched. Neither failed nor successful paths used
+Quit, Close All, or a guessed response to an authorization prompt.
+
+The original Tutorial 2a SHA-256 remains
+`43c09864c68e45a6f740fcb06eb8518d8379e3203631c80b5b3376f3b36dbd8c`;
+the original default remains
+`5f7260e83511625e78ccd61a2090af64dfb3a6593e501e74bff5f5f283132e81`.
+The interrupted copy and sentinel also retain their pre-test disk hashes.
+
+Validation commands: `scripts/finale-env.sh scripts/verify-tools.sh`, both
+`scripts/finale-env.sh python3 scripts/finale-fixtures.py verify <run>` calls,
+and `scripts/finale-env.sh sh scripts/check.sh` all returned **0**. The latter
+includes seven Python validator tests, three Node ownership-guard tests, the
+toolchain/link checks, Swift build and all seven existing Swift tests. The first
+tool-verification attempt could not write external doctor reports within the
+shell sandbox; rerunning with scoped filesystem access passed. This was separate
+from desktop permissions. Only the two tested matrix rows
+advance. Other controlled pairs, the eight denigma model-export failures,
+MusicXML export, secondary-version acceptance, complete notation semantics and
+production writing remain open. This completes the core-fixture prerequisite
+for issue #13, not issue #13's product/coverage decision.
 
 ## Targeted static analysis
 
@@ -321,7 +434,7 @@ and independently validate every intended feature after an oracle save.
 | Part | Decision and boundary |
 | --- | --- |
 | A. Import | **Feasible for the existing structural subset.** All 641 files decode and load in Swift. Complete notation, exact timing for tuplets/voices, layout, parts and playback remain unverified or unimplemented. The feature matrix is not all “done.” |
-| B. Edit | **Limited pitch-persistence experiment succeeds; release acceptance remains incomplete.** W1/W2, the pretty-print W3 profile, and the single W4 pitch mutation preserve the expected XML in Finale 27. The Finale-authored pair and complete visual/feature validation are blocked; this is not a passed W4 matrix or permission to enable application saving. |
+| B. Edit | **Limited pitch-persistence experiment and four native controlled pairs succeed; release acceptance remains incomplete.** W1/W2, the pretty-print W3 profile, and the single W4 pitch mutation preserve the expected XML in Finale 27. Issue #12 adds visible/decoded native pitch, key, time and tuplet fixtures. The remaining feature matrix is incomplete; no application saving is enabled. |
 | C. Create | **Feasible for the declared one-whole-note template subset in Finale 27.** W6 pretty-print preserves the expected document and displays the new note. W7 is not a successful scratch-score result. No creation claim for secondary Finale versions. |
 
 The existing app remains read-only. Passing a container/codec experiment does
