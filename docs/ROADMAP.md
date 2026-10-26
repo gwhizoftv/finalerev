@@ -1,11 +1,40 @@
-# Roadmap: native playback and `.musx` coverage
+# Roadmap: portable core, native playback and `.musx` coverage
 
-This document records the current native playback strategy and preserves the
-[archived Swift prototype's](../archive/swift/README.md) `.musx` coverage and
-unfinished steps. Issue #40 moves active development toward C++ and
+This document records the portable-core and native playback direction and
+preserves the [archived Swift prototype's](../archive/swift/README.md)
+`.musx` coverage and unfinished steps. Issue #40 moves active development toward C++ and
 Objective-C; coord will decide the application structure and implementation
 plan. [PROCESS.md](PROCESS.md) records the Finale import/edit/create
 feasibility process.
+
+## Portable core and platform milestones
+
+**Owner decision, 2026-10-26: deliver macOS first and preserve as much
+implementation as possible in platform-independent C++ for a later Windows
+application.** Portability applies to file handling, editing/undo, engraving,
+selection/hit testing and performance generation as well as score data. The
+[architecture contract](SETUP.md#portable-c-core) defines the core/adapter
+boundary and the denigma/musxdom model evaluation.
+
+1. **Separate the first functional core from the macOS shell.** Define C++
+   interfaces for platform services and independent CMake core/test targets.
+   Keep Objective-C++ and Apple frameworks in macOS targets. The current
+   Darwin-only toolchain probe is bootstrap infrastructure, not that split.
+2. **Establish Windows core CI at that milestone.** Run the common headless
+   fixtures under Apple Clang and MSVC. Verify record identities, edit/undo,
+   serialization, controlled-font layout geometry and performance events
+   before expanding features. No Windows UI or audio hardware is required
+   for these tests.
+3. **Build macOS adapters against portable outputs.** Translate native input
+   to core commands, draw core-produced geometry, and deliver core-produced
+   events through the AU host. Keep musical calculations out of UI callbacks
+   and Apple sequencer state.
+4. **Add Windows UI and device backends later.** Reuse the same core and
+   fixtures. Select the Windows UI, rendering, audio and plug-in APIs during
+   that work; this direction does not yet select those dependencies or claim
+   a working Windows application.
+
+These are future implementation gates, not executed build or test results.
 
 ## Native playback strategy
 
@@ -35,18 +64,22 @@ usable independently of its outcome.
 1. **Preserve settings while building import, editing, and saving.** Keep
    notation instrument identity separate from playback assignments. Retain
    imported playback records and opaque presets, with unsupported mappings
-   identified. Define persistent note IDs, performance overrides, AU instance
-   state, and routing as described in the
+   identified. Define persistent note IDs, performance overrides, portable
+   routing and logical instance identities, with separate backend bindings
+   and opaque AU state, as described in the
    [native playback architecture](SETUP.md#native-playback-architecture).
 2. **Apple auditioning and basic transport.** Start with a piano instrument
    and note auditioning, then selected-passage play/stop and tempo control.
    Validate sounding pitch/transposition, effective durations, ties, and
    supported tuplets. The archived raw tuplet projection does not yet provide
-   effective timing. Declare unsupported performance features explicitly.
+   effective timing. Generate and test timing/events in the portable core;
+   use the macOS host to schedule them. Declare unsupported performance
+   features explicitly.
 3. **ScoreManager and AU settings.** Use a shared settings model for instrument
    assignments, instance/channel routing, volume, pan, mute/solo, plug-in
    editors, and saved AU state. Restore document settings after reopening and
-   preserve unavailable instruments without preventing score editing.
+   preserve unavailable instruments without preventing score editing,
+   including AU bindings retained when a document is opened on Windows.
 4. **NotePerformer integration.** Establish host requirements with Wallander,
    then validate instrument selection, dynamics/articulation mappings,
    transport reporting, read-ahead/latency compensation, and state restoration
@@ -58,7 +91,8 @@ usable independently of its outcome.
 Later playback work includes broader repeat/ending interpretation, expression
 coverage, and advanced performance controls. AU hosting supplies instruments;
 the app still owns translating its score into correctly timed performance
-events. Keep that translation independent of the selected AU.
+events. Keep that translation independent of both the selected AU and the
+platform audio API. A later Windows backend consumes the same event timeline.
 
 Playback acceptance must cover edit/undo regenerating the expected events,
 play/stop without stuck notes, saved routing/state round trips, and missing

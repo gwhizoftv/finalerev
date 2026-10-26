@@ -12,18 +12,27 @@ setup.
 
 ## Native development
 
-The development direction is **C++ and Objective-C**, with Objective-C++
-available where the languages meet. **CMake + Ninja** provide command-line
-builds with Apple's Clang/macOS SDK; CMake can also generate an Xcode project.
-The application source tree, targets, and implementation plan will be decided through
-coord. There is no replacement application yet.
+The development direction is **macOS first, with a portable C++ core for a
+later Windows application**. Score data, editing/undo, file handling, engraving
+calculations, and performance-event generation belong in C++. Objective-C and
+Objective-C++ implement the macOS UI and platform adapters. The
+[portability contract](docs/SETUP.md#portable-c-core) defines these boundaries
+and the required early Windows core tests.
+
+**CMake + Ninja** currently build a macOS toolchain check with Apple's
+Clang/macOS SDK; CMake can also generate an Xcode project. Independent core
+targets and Windows CI are planned, not implemented. The application source
+tree, targets, and implementation plan will be decided through coord. There
+is no replacement application yet.
 
 The [playback strategy](docs/ROADMAP.md#native-playback-strategy) is **Audio
-Units (AU)**: Apple's sampler for initial auditioning and planned
+Units (AU) on macOS**: Apple's sampler for initial auditioning and planned
 **NotePerformer** integration for expressive performance. NotePerformer
 compatibility with our new host remains to be established. The
 [architecture notes](docs/SETUP.md#native-playback-architecture) describe
-performance events, instrument routing, and saved plug-in state.
+performance events, instrument routing, and saved plug-in state. The portable
+core owns the musical timeline; a later Windows audio backend will consume
+the same events.
 
 Install the build tools with `brew install cmake ninja`, then run:
 

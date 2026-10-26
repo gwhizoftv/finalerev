@@ -1,11 +1,13 @@
 # Finale on macOS: setup and successor strategy
 
-This guide covers analysis of `/Applications/Finalecopy.app` and a future macOS
-application that can read, and eventually write, selected Finale native formats.
-Windows is outside this project's current scope. The recommendations below are
-project decisions; the host observations are dated **2026-10-22**. Installation
-and integration commands are instructions for subsequent setup, not a record
-that those operations have been performed.
+This guide covers analysis of `/Applications/Finalecopy.app` and a successor
+that can read, and eventually write, selected Finale native formats. The first
+application targets macOS; a portable C++ core must support a later Windows
+application. Windows delivery is deferred, but core portability is a current
+requirement. The recommendations below are project decisions; the host
+observations are dated **2026-10-22**. Installation and integration commands
+are instructions for subsequent setup, not a record that those operations have
+been performed.
 
 ## 1. Setup requirements
 
@@ -274,12 +276,15 @@ five-client integration gate.
 
 ## 2. Decide the new app language
 
-**Current direction, issue #40 (2026-10-26): C++ and Objective-C, using
-Objective-C++ at their boundary.** Use Apple's Clang/macOS SDK with CMake and
-Ninja, with a generated Xcode project available for IDE work. The application
-source tree, targets, and implementation plan will be decided through coord. The
-initial workspace checks the toolchain; it does not implement a replacement
-viewer or port the score model.
+**Owner direction, 2026-10-26: macOS first, with as much implementation as
+possible in platform-independent C++ for a later Windows port.** This extends
+issue #40's C++/Objective-C decision: Objective-C and Objective-C++ belong in
+the macOS UI and adapters; score behavior belongs in the portable core. Use
+CMake and Ninja, with Apple's Clang/macOS SDK and an optional generated Xcode
+project for the macOS application. The application source tree, targets, and
+implementation plan will be decided through coord. The initial workspace
+checks the macOS toolchain; it does not implement a replacement viewer, a
+portable core, or Windows support.
 
 The Swift package and investigation decoder are preserved in
 [archive/swift](../archive/swift/README.md). Swift is excluded from default
@@ -287,10 +292,83 @@ builds/checks; `sh scripts/check.sh --with-swift-archive` explicitly builds and
 tests the archive and compiles the decoder. Historical fixture verification
 still uses that decoder. See section 3 for native build commands.
 
+### Portable C++ core
+
+This direction supersedes the earlier statement that Windows portability was
+not a requirement. Preserve both the data model and its behavior in C++; a
+Windows port should reuse musical calculations and editing operations as well
+as file readers.
+
+| Portable C++ responsibility | Platform adapter responsibility |
+| --- | --- |
+| Score records, stable identities, relationships, defaults and linked-part overrides | OS document lifecycle and application windows |
+| Container/codec handling, parsing, source preservation and serialization | File dialogs, permissions and OS document integration |
+| Editing commands, selection state, undo/redo and change notifications | Translate keyboard, pointer, clipboard and MIDI input into core operations |
+| Engraving, spacing, pagination, geometry, hit testing and selection regions | Draw positioned glyphs, lines and curves; provide font services, printing and display surfaces |
+| Pitch/rhythm interpretation, tempo traversal, performance events and musical playback position | Audio-device access, timestamp conversion, event delivery and plug-in hosting |
+| Instrument assignments, routing and document playback settings | Plug-in discovery/editors, capture/restore of opaque plug-in state and machine-specific device preferences |
+
+Core headers and interfaces must use C++ types without Foundation, AppKit,
+Core Graphics, Audio Unit or Windows SDK types. Keep platform implementations
+behind explicit interfaces; UI callbacks call the same editing commands that
+headless tests exercise. Avoid moving musical logic into platform views or
+scattering platform conditionals through score classes.
+
+Layout must produce portable geometry and positioned glyph information,
+including hit-test regions, rather than retain an OS drawing context. Define
+a shared coordinate and font-metrics contract so that both backends use the
+same musical layout rules. Select fonts and metric providers during
+implementation and compare layout using controlled font inputs; using C++
+alone does not guarantee identical text measurements on both systems.
+
+Persistence must define numeric encodings, text encoding and stable record
+identities explicitly. Do not serialize C++ object memory, pointer values or
+compiler-dependent structure packing. Finale's recovered offsets and bit
+fields are evidence for interpreting its records, not a required ABI for our
+objects or our document format. Preserve unimplemented source records and
+archive contents as required by the native-file round-trip work.
+
+The preferred model evaluation is to reuse denigma's extraction/codec code
+and extend musxdom's C++ record model, guided by the
+[recovered field mappings](ENIGMAXML-FIELDS.md) and class behavior analysis.
+Audit transitive platform dependencies and keep extensions portable. Before
+adopting that model for editing, prove insertion/deletion, pitch edit/undo,
+tuplet recalculation and a part-only change through save/reopen fixtures.
+Mutation, derived-data invalidation and serialization still require design;
+these libraries are not a finished editor. If the proof requires a second
+complete authoritative score model or pervasive incompatible changes, compare
+an owned Finale-shaped model before committing the application to the library.
+No dependency, fork, UI framework or new persistence encoding is selected by
+this documentation update.
+
+Build and validation requirements for the first functional core milestone:
+
+- Provide an independent CMake C++ library and headless tests that configure
+  without Objective-C, an Apple SDK, a GUI or an audio device. Enable platform
+  languages/frameworks only for their adapter/application targets.
+- Build and run those tests with Apple Clang on macOS and MSVC on Windows in
+  CI before expanding the feature set. Windows core testing does not wait for
+  a Windows UI; Windows packaging and distribution remain later work.
+- Use common fixtures to compare imported records, edit/undo results,
+  serialized semantics, layout geometry under controlled font inputs, and
+  timed performance events. Test backend contracts with test implementations;
+  platform rendering and audio checks supplement these core tests.
+
+These are planned requirements. The current Darwin-only bootstrap and
+macOS analysis scripts do not establish portability; the bootstrap must be
+separated from the core build when those targets are introduced.
+
+[Maestro](https://maestroscore.app/) is a useful product comparison: its
+[manual](https://maestroscore.app/manual/files/) describes Mac/Windows use,
+direct Finale import, a `.maestro` working format and `.musx` export. Those
+published capabilities have not been tested here and do not establish its
+internal architecture or our compatibility. Finale remains the reference for
+the native-file acceptance experiments.
+
 ### Native playback architecture
 
-**Owner decision, 2026-10-26: playback uses Audio Units (AU), targeting Apple's
-sampler and Wallander NotePerformer.** The
+**Owner decision, 2026-10-26: macOS playback uses Audio Units (AU), targeting
+Apple's sampler and Wallander NotePerformer.** The
 [playback roadmap](ROADMAP.md#native-playback-strategy) defines the milestones
 and acceptance checks. These are planned capabilities, not implemented ones.
 
@@ -304,6 +382,13 @@ route events/audio, and save/restore their state. Apple's
 is a starting reference. Select the initial sound bank and verify availability
 and distribution terms during implementation; the API choice does not select
 sound content.
+
+The C++ core owns musical timing, tempo interpretation and the performance
+event timeline. The macOS adapter schedules those events and reports playback
+progress and latency through a C++ interface. `AVAudioSequencer` tracks and
+AU objects must not become the authoritative score or performance model.
+A later Windows backend must consume the same event representation; its audio
+API, plug-in format and scheduling implementation remain to be selected.
 
 NotePerformer is the planned expressive performance option. Its
 [Finale integration](https://www.noteperformer.com/?page=support_finale)
@@ -321,7 +406,7 @@ The document and preferences should own the following data:
 | --- | --- |
 | Musical score | Instrument identity, clefs, transposition, written notes/durations, voices, ties, and expressive notation remain authoritative, independently of playback availability. |
 | Note/entry performance records | MIDI-related velocity, onset, and duration overrides refer to stable musical IDs. Generate scheduled MIDI events from the score plus overrides; rebuild derived events after edits/undo rather than maintain a second authoritative copy of the notes. |
-| Document playback configuration | AU component and instance identities, instrument assignments, MIDI channels, event/audio routing, volume/pan/mute/solo, tempo/controller timelines, and opaque AU state. Instruments may share an instance; retain those relationships. |
+| Document playback configuration | Portable instrument assignments, logical instance identities, MIDI channels, event/audio routing, volume/pan/mute/solo and tempo/controller timelines. Backend-specific bindings identify the plug-in format/component and retain opaque state, including AU state on macOS. Instruments may share an instance; retain those relationships. |
 | Imported Finale source | Preserve playback records and `presets/*.preset` payloads even when their meaning is unsupported. Retained Finale bytes are not assumed to be loadable AU state; conversion needs separate evidence. |
 | Application preferences | Machine-specific audio device and buffer settings. Missing hardware or plug-ins must not erase document assignments or prevent notation editing. |
 
@@ -333,11 +418,17 @@ is selected here. Reloading a document without a required plug-in must preserve
 its identity/state, report its unavailable status, and allow explicit
 reassignment without silently overwriting the saved configuration.
 
+Opening on Windows must likewise retain an unavailable AU binding and its
+opaque state while allowing score editing. No automatic conversion of AU
+state into another plug-in format is assumed. Keep backend-specific bindings
+separate from the portable musical instrument assignment.
+
 ### Earlier Swift decision (historical)
 
 The following rationale and sections 2.1–2.2 record the archived prototype's
 decisions and ownership contracts. They are evidence for future work, not the
-current native application architecture.
+current native application architecture. Their macOS-only and Swift
+interoperability rationale predates the portable C++ direction above.
 
 **The original choice was Swift for both the macOS application and the document model/parser.**
 Use SwiftUI for ordinary application UI; use AppKit and Core Graphics where a
@@ -350,7 +441,7 @@ performance.
 | Choice | Assessment for this project |
 | --- | --- |
 | Swift / SwiftUI / AppKit | Best initial fit for a macOS-only product and native integration, with one implementation language to maintain. Prototype the notation canvas and large-score behavior early. |
-| C++ / Qt | Consider if an indispensable notation library or a later cross-platform requirement makes it worthwhile. Windows portability is not a current requirement, and a second UI stack adds work now. |
+| C++ / Qt | At the time, deferred until a notation-library or cross-platform requirement justified another UI stack. Windows portability is now required by the direction above; the UI framework remains undecided. |
 | Rust core with Swift UI | Consider only after a required library, measured bottleneck, or parser prototype justifies the language boundary, data conversion, and build complexity. Memory safety alone does not establish format correctness. |
 
 Native Finale compatibility depends on the format evidence, invariants, and
@@ -524,6 +615,10 @@ Its tiny sources are generated under the ignored build directory; the future
 application layout remains open. C++17 is used only for this probe and the
 existing extracted-header checks. The application language standard,
 deployment target, and distribution architectures remain coord decisions.
+The current CMake project requires Darwin and enables Objective-C globally.
+It is a bootstrap check, not the proposed portable build. The
+[core build requirements](#portable-c-core) call for independent C++ targets
+and conditional platform adapters when application implementation begins.
 
 `build/debug/compile_commands.json` supports editor tooling. Generated Ninja
 files and Xcode projects are build outputs; edit CMake inputs and regenerate.
