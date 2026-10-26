@@ -1,10 +1,14 @@
 # `ScoreManagerTreeNode`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 33, destructor 3, constructor 2, template instantiation 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 112 bytes (allocation) | `operator new(112)` before its constructor |
 | Polymorphic | yes: vtable `0x1028ea080`, 24 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -56,44 +60,44 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1001758f0` | `ScoreManagerTreeNode::GetGroupNumber() const` | method | `unknown_return_t` **slot** | none | [82](../../../source-files/082-PartFormatting.cpp.md) |
-| `0x1001758f0` | `ScoreManagerTreeNode::GetMute() const` | method | `unknown_return_t` **slot** | none | [82](../../../source-files/082-PartFormatting.cpp.md) |
-| `0x1001758f0` | `ScoreManagerTreeNode::GetRecord() const` | method | `unknown_return_t` **slot** | none | [82](../../../source-files/082-PartFormatting.cpp.md) |
-| `0x1001758f0` | `ScoreManagerTreeNode::GetSolo() const` | method | `unknown_return_t` **slot** | none | [82](../../../source-files/082-PartFormatting.cpp.md) |
-| `0x1001758f0` | `ScoreManagerTreeNode::GetStyleNumber() const` | method | `unknown_return_t` **slot** | none | [82](../../../source-files/082-PartFormatting.cpp.md) |
-| `0x10017a180` | `ScoreManagerTreeNode::GetStartMeasure() const` | method | `unknown_return_t` **slot** | none | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x1003e9470` | `ScoreManagerTreeNode::GetLayer() const` | template instantiation | `unknown_return_t` **slot** | none | [224](../../../source-files/224-CCPIROTS.CPP.md) |
-| `0x10044b108` | `ScoreManagerTreeNode::ScoreManagerTreeNode(ScoreManagerTreeNode*, FCInstrumentData const*)` | constructor | none | `a1`, `a2` **slots** | [256](../../../source-files/256-ScoreManagerTree.cpp.md) |
-| `0x10044b188` | `ScoreManagerTreeNode::~ScoreManagerTreeNode()` | destructor | none | none | [256](../../../source-files/256-ScoreManagerTree.cpp.md) |
-| `0x10044b25c` | `ScoreManagerTreeNode::UpdatePluginBankList() const` | method | `unknown_return_t` **slot** | none | [256](../../../source-files/256-ScoreManagerTree.cpp.md) |
-| `0x10044b508` | `ScoreManagerTreeNode::SetChildren(std::__1::deque<ScoreManagerTreeNode*, std::__1::allocator<ScoreManagerTreeNode*>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [256](../../../source-files/256-ScoreManagerTree.cpp.md) |
-| `0x10044b5a8` | `ScoreManagerTreeNode::AddChild(ScoreManagerTreeNode*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [256](../../../source-files/256-ScoreManagerTree.cpp.md) |
-| `0x10044b6e0` | `ScoreManagerTreeNode::GetStaffNumber(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [256](../../../source-files/256-ScoreManagerTree.cpp.md) |
-| `0x10044b700` | `ScoreManagerTreeNode::GetRawDeviceList()` | method | `unknown_return_t` **slot** | none | [256](../../../source-files/256-ScoreManagerTree.cpp.md) |
-| `0x10044b870` | `ScoreManagerTreeNode::GetBanksForDevice()` | method | `unknown_return_t` **slot** | none | [256](../../../source-files/256-ScoreManagerTree.cpp.md) |
-| `0x10044ba24` | `ScoreManagerTreeNode::GetVolume() const` | method | `unknown_return_t` **slot** | none | [256](../../../source-files/256-ScoreManagerTree.cpp.md) |
-| `0x10044babc` | `ScoreManagerTreeNode::GetPan() const` | method | `unknown_return_t` **slot** | none | [256](../../../source-files/256-ScoreManagerTree.cpp.md) |
-| `0x10044bb54` | `ScoreManagerTreeNode::GetRecordVirtChannel() const` | method | `unknown_return_t` **slot** | none | [256](../../../source-files/256-ScoreManagerTree.cpp.md) |
-| `0x10044bc44` | `ScoreManagerTreeNode::GetProgramChange() const` | method | `unknown_return_t` **slot** | none | [256](../../../source-files/256-ScoreManagerTree.cpp.md) |
-| `0x10044bd0c` | `ScoreManagerTreeNode::GetFinPatch(FIN_PATCH&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [256](../../../source-files/256-ScoreManagerTree.cpp.md) |
-| `0x10044be28` | `ScoreManagerTreeNode::AreDevicesDifferent(FinUString const&, FinUString const&, ComplexID, ComplexID) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [256](../../../source-files/256-ScoreManagerTree.cpp.md) |
-| `0x10044becc` | `ScoreManagerTreeNode::GetDevice(FinUString&, ComplexID&, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [256](../../../source-files/256-ScoreManagerTree.cpp.md) |
-| `0x10044c148` | `ScoreManagerTreeNode::GetMixedStr()` | method | `unknown_return_t` **slot** | none | [256](../../../source-files/256-ScoreManagerTree.cpp.md) |
-| `0x10044c154` | `ScoreManagerTreeNode::GetChannel(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [256](../../../source-files/256-ScoreManagerTree.cpp.md) |
-| `0x10044c264` | `ScoreManagerTreeNode::GetBank() const` | method | `unknown_return_t` **slot** | none | [256](../../../source-files/256-ScoreManagerTree.cpp.md) |
-| `0x10044c344` | `ScoreManagerTreeNode::IsPercussion() const` | method | `unknown_return_t` **slot** | none | [256](../../../source-files/256-ScoreManagerTree.cpp.md) |
-| `0x10044c3e8` | `ScoreManagerTreeNode::GetPlaybackRoute() const` | method | `unknown_return_t` **slot** | none | [256](../../../source-files/256-ScoreManagerTree.cpp.md) |
-| `0x10044c4bc` | `ScoreManagerTreeNode::IsDeviceMissing()` | method | `unknown_return_t` **slot** | none | [256](../../../source-files/256-ScoreManagerTree.cpp.md) |
-| `0x10044c690` | `ScoreManagerTreeNode::GetNeedsRebuildAfterDeviceChange()` | method | `unknown_return_t` **slot** | none | [256](../../../source-files/256-ScoreManagerTree.cpp.md) |
-| `0x10044c6d4` | `ScoreManagerTreeNode::GetSoundForRawDevice()` | method | `unknown_return_t` **slot** | none | [256](../../../source-files/256-ScoreManagerTree.cpp.md) |
-| `0x10044c7c4` | `ScoreManagerTreeNode::GetEditPlayerStr()` | method | `unknown_return_t` **slot** | none | [256](../../../source-files/256-ScoreManagerTree.cpp.md) |
-| `0x10044c7d0` | `ScoreManagerTreeNode::GetSound()` | method | `unknown_return_t` **slot** | none | [256](../../../source-files/256-ScoreManagerTree.cpp.md) |
-| `0x10044cb0c` | `ScoreManagerTreeNode::GetHideKeySigsShowAccis() const` | method | `unknown_return_t` **slot** | none | [256](../../../source-files/256-ScoreManagerTree.cpp.md) |
-| `0x10044cb74` | `ScoreManagerTreeNode::GetMissingStr()` | method | `unknown_return_t` **slot** | none | [256](../../../source-files/256-ScoreManagerTree.cpp.md) |
-| `0x10044cb80` | `ScoreManagerTreeNode::UpdateForAccidentalsChange() const` | method | `unknown_return_t` **slot** | none | [256](../../../source-files/256-ScoreManagerTree.cpp.md) |
-| `0x10044ee48` | `ScoreManagerTreeNode::GetStaves() const` | method | `unknown_return_t` **slot** | none | [256](../../../source-files/256-ScoreManagerTree.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1001758f0` | `ScoreManagerTreeNode::GetGroupNumber() const` | method | `unknown_return_t` **slot** | none | [82](../../../source-files/082-PartFormatting.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce) | `juce-corroborated-definition; range-inference:82; folded/shared-origins` |
+| `0x1001758f0` | `ScoreManagerTreeNode::GetMute() const` | method | `unknown_return_t` **slot** | none | [82](../../../source-files/082-PartFormatting.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce) | `juce-corroborated-definition; range-inference:82; folded/shared-origins` |
+| `0x1001758f0` | `ScoreManagerTreeNode::GetRecord() const` | method | `unknown_return_t` **slot** | none | [82](../../../source-files/082-PartFormatting.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce) | `juce-corroborated-definition; range-inference:82; folded/shared-origins` |
+| `0x1001758f0` | `ScoreManagerTreeNode::GetSolo() const` | method | `unknown_return_t` **slot** | none | [82](../../../source-files/082-PartFormatting.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce) | `juce-corroborated-definition; range-inference:82; folded/shared-origins` |
+| `0x1001758f0` | `ScoreManagerTreeNode::GetStyleNumber() const` | method | `unknown_return_t` **slot** | none | [82](../../../source-files/082-PartFormatting.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce) | `juce-corroborated-definition; range-inference:82; folded/shared-origins` |
+| `0x10017a180` | `ScoreManagerTreeNode::GetStartMeasure() const` | method | `unknown_return_t` **slot** | none | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce) | `juce-corroborated-definition; range-inference:84; folded/shared-origins` |
+| `0x1003e9470` | `ScoreManagerTreeNode::GetLayer() const` | template instantiation | `unknown_return_t` **slot** | none | [224](../../../source-files/224-CCPIROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:224` |
+| `0x10044b108` | `ScoreManagerTreeNode::ScoreManagerTreeNode(ScoreManagerTreeNode*, FCInstrumentData const*)` | constructor | none | `a1`, `a2` **slots** | [256](../../../source-files/256-ScoreManagerTree.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:256` |
+| `0x10044b188` | `ScoreManagerTreeNode::~ScoreManagerTreeNode()` | destructor | none | none | [256](../../../source-files/256-ScoreManagerTree.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:256` |
+| `0x10044b25c` | `ScoreManagerTreeNode::UpdatePluginBankList() const` | method | `unknown_return_t` **slot** | none | [256](../../../source-files/256-ScoreManagerTree.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:256` |
+| `0x10044b508` | `ScoreManagerTreeNode::SetChildren(std::__1::deque<ScoreManagerTreeNode*, std::__1::allocator<ScoreManagerTreeNode*>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [256](../../../source-files/256-ScoreManagerTree.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:256` |
+| `0x10044b5a8` | `ScoreManagerTreeNode::AddChild(ScoreManagerTreeNode*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [256](../../../source-files/256-ScoreManagerTree.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:256` |
+| `0x10044b6e0` | `ScoreManagerTreeNode::GetStaffNumber(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [256](../../../source-files/256-ScoreManagerTree.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:256` |
+| `0x10044b700` | `ScoreManagerTreeNode::GetRawDeviceList()` | method | `unknown_return_t` **slot** | none | [256](../../../source-files/256-ScoreManagerTree.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:256` |
+| `0x10044b870` | `ScoreManagerTreeNode::GetBanksForDevice()` | method | `unknown_return_t` **slot** | none | [256](../../../source-files/256-ScoreManagerTree.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:256` |
+| `0x10044ba24` | `ScoreManagerTreeNode::GetVolume() const` | method | `unknown_return_t` **slot** | none | [256](../../../source-files/256-ScoreManagerTree.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:256` |
+| `0x10044babc` | `ScoreManagerTreeNode::GetPan() const` | method | `unknown_return_t` **slot** | none | [256](../../../source-files/256-ScoreManagerTree.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:256` |
+| `0x10044bb54` | `ScoreManagerTreeNode::GetRecordVirtChannel() const` | method | `unknown_return_t` **slot** | none | [256](../../../source-files/256-ScoreManagerTree.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:256` |
+| `0x10044bc44` | `ScoreManagerTreeNode::GetProgramChange() const` | method | `unknown_return_t` **slot** | none | [256](../../../source-files/256-ScoreManagerTree.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:256` |
+| `0x10044bd0c` | `ScoreManagerTreeNode::GetFinPatch(FIN_PATCH&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [256](../../../source-files/256-ScoreManagerTree.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:256` |
+| `0x10044be28` | `ScoreManagerTreeNode::AreDevicesDifferent(FinUString const&, FinUString const&, ComplexID, ComplexID) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [256](../../../source-files/256-ScoreManagerTree.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:256` |
+| `0x10044becc` | `ScoreManagerTreeNode::GetDevice(FinUString&, ComplexID&, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [256](../../../source-files/256-ScoreManagerTree.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:256` |
+| `0x10044c148` | `ScoreManagerTreeNode::GetMixedStr()` | method | `unknown_return_t` **slot** | none | [256](../../../source-files/256-ScoreManagerTree.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:256` |
+| `0x10044c154` | `ScoreManagerTreeNode::GetChannel(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [256](../../../source-files/256-ScoreManagerTree.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:256` |
+| `0x10044c264` | `ScoreManagerTreeNode::GetBank() const` | method | `unknown_return_t` **slot** | none | [256](../../../source-files/256-ScoreManagerTree.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:256` |
+| `0x10044c344` | `ScoreManagerTreeNode::IsPercussion() const` | method | `unknown_return_t` **slot** | none | [256](../../../source-files/256-ScoreManagerTree.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:256` |
+| `0x10044c3e8` | `ScoreManagerTreeNode::GetPlaybackRoute() const` | method | `unknown_return_t` **slot** | none | [256](../../../source-files/256-ScoreManagerTree.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:256` |
+| `0x10044c4bc` | `ScoreManagerTreeNode::IsDeviceMissing()` | method | `unknown_return_t` **slot** | none | [256](../../../source-files/256-ScoreManagerTree.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:256` |
+| `0x10044c690` | `ScoreManagerTreeNode::GetNeedsRebuildAfterDeviceChange()` | method | `unknown_return_t` **slot** | none | [256](../../../source-files/256-ScoreManagerTree.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:256` |
+| `0x10044c6d4` | `ScoreManagerTreeNode::GetSoundForRawDevice()` | method | `unknown_return_t` **slot** | none | [256](../../../source-files/256-ScoreManagerTree.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:256` |
+| `0x10044c7c4` | `ScoreManagerTreeNode::GetEditPlayerStr()` | method | `unknown_return_t` **slot** | none | [256](../../../source-files/256-ScoreManagerTree.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:256` |
+| `0x10044c7d0` | `ScoreManagerTreeNode::GetSound()` | method | `unknown_return_t` **slot** | none | [256](../../../source-files/256-ScoreManagerTree.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:256` |
+| `0x10044cb0c` | `ScoreManagerTreeNode::GetHideKeySigsShowAccis() const` | method | `unknown_return_t` **slot** | none | [256](../../../source-files/256-ScoreManagerTree.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:256` |
+| `0x10044cb74` | `ScoreManagerTreeNode::GetMissingStr()` | method | `unknown_return_t` **slot** | none | [256](../../../source-files/256-ScoreManagerTree.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:256` |
+| `0x10044cb80` | `ScoreManagerTreeNode::UpdateForAccidentalsChange() const` | method | `unknown_return_t` **slot** | none | [256](../../../source-files/256-ScoreManagerTree.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:256` |
+| `0x10044ee48` | `ScoreManagerTreeNode::GetStaves() const` | method | `unknown_return_t` **slot** | none | [256](../../../source-files/256-ScoreManagerTree.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:256` |
 
 <a id="header"></a>
 

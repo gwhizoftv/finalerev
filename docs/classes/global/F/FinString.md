@@ -1,10 +1,14 @@
 # `FinString`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 27, constructor 13, operator 7, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 32 bytes (exact) | `std::vector<FinString>` holds `SIZE_MAX / 32` |
 | Polymorphic | yes: vtable `0x102912298`, 2 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -33,51 +37,51 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100aa227c` | `FinString::FinString(TEXT_ENCODING)` | constructor | none | `a1` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) |
-| `0x100aa22a0` | `FinString::Allocate(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) |
-| `0x100aa23dc` | `FinString::FinString(char const*, TEXT_ENCODING)` | constructor | none | `a1`, `a2` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) |
-| `0x100aa24dc` | `FinString::FinString(char const*, int, TEXT_ENCODING)` | constructor | none | `a1`, `a2`, `a3` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) |
-| `0x100aa260c` | `FinString::FinStringFromUTF8String(unsigned char const*, TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) |
-| `0x100aa26e0` | `FinString::operator=(FinString const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) |
-| `0x100aa2820` | `FinString::~FinString()` | destructor | none | none | [621](../../../source-files/621-DYEXPASG.CPP.md) |
-| `0x100aa28b0` | `FinString::FinString(char16_t const*)` | constructor | none | `a1` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) |
-| `0x100aa29dc` | `FinString::CopyStringChars(FinString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) |
-| `0x100aa2b00` | `FinString::FinString(FinString const&)` | constructor | none | `a1` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) |
-| `0x100aa2b48` | `FinString::FinString(FinString const&, TEXT_ENCODING)` | constructor | none | `a1`, `a2` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) |
-| `0x100aa2cf0` | `FinString::FinString(__CFString const*, unsigned int, bool)` | constructor | none | `a1`, `a2`, `a3` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) |
-| `0x100aa2f04` | `FinString::FinString(__CFString const*, char const*, unsigned int, bool)` | constructor | none | `a1`, `a2`, `a3`, `a4` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) |
-| `0x100aa313c` | `FinString::char_to_String(char, TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) |
-| `0x100aa31b8` | `FinString::operator=(char)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) |
-| `0x100aa3224` | `FinString::int_to_String(int, TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) |
-| `0x100aa3260` | `FinString::FormatString(char const*, ...)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) |
-| `0x100aa337c` | `FinString::unsignedInt_to_String(unsigned int, TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) |
-| `0x100aa33b8` | `FinString::long_to_String(long, TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) |
-| `0x100aa33f4` | `FinString::float_to_String(float, TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) |
-| `0x100aa3434` | `FinString::float_to_ScientificString(float, TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) |
-| `0x100aa3474` | `FinString::double_to_ScientificString(double, TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) |
-| `0x100aa34b0` | `FinString::long_to_HexString(long, TEXT_ENCODING, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) |
-| `0x100aa363c` | `FinString::operator+=(char const*)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) |
-| `0x100aa3664` | `FinString::operator+=(FinString const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) |
-| `0x100aa368c` | `FinString::Pos(char const*, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) |
-| `0x100aa3750` | `FinString::Pos(FinString const&, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) |
-| `0x100aa3850` | `FinString::Insert(FinString const&, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) |
-| `0x100aa3974` | `FinString::Insert(char const*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) |
-| `0x100aa3bc0` | `FinString::Delete(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) |
-| `0x100aa3d58` | `FinString::Copy(int, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) |
-| `0x100aa3eec` | `FinString::operator+=(char)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) |
-| `0x100aa3f28` | `FinString::SubstituteText(FinString const&, FinString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) |
-| `0x100aa406c` | `FinString::SubstituteTextAt(FinString const&, FinString const&, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) |
-| `0x100aa4264` | `FinString::NextDelimiter(char const*, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) |
-| `0x100aa431c` | `FinString::LastDelimiter(char const*) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) |
-| `0x100aa43c0` | `FinString::NextToken(char const*, int&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) |
-| `0x100aa44fc` | `FinString::SplitRex(FinString const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) |
-| `0x100aa4a30` | `FinString::GetExtensionPos() const` | method | `unknown_return_t` **slot** | none | [621](../../../source-files/621-DYEXPASG.CPP.md) |
-| `0x100aa4aac` | `FinString::toLower()` | method | `unknown_return_t` **slot** | none | [621](../../../source-files/621-DYEXPASG.CPP.md) |
-| `0x100aa4ba0` | `FinString::Truncate(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) |
-| `0x100aa5298` | `FinString::operator=(char const*)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) |
-| `0x100aa5378` | `FinString::operator=(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100aa227c` | `FinString::FinString(TEXT_ENCODING)` | constructor | none | `a1` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:621` |
+| `0x100aa22a0` | `FinString::Allocate(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:621` |
+| `0x100aa23dc` | `FinString::FinString(char const*, TEXT_ENCODING)` | constructor | none | `a1`, `a2` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:621` |
+| `0x100aa24dc` | `FinString::FinString(char const*, int, TEXT_ENCODING)` | constructor | none | `a1`, `a2`, `a3` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:621` |
+| `0x100aa260c` | `FinString::FinStringFromUTF8String(unsigned char const*, TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:621` |
+| `0x100aa26e0` | `FinString::operator=(FinString const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:621` |
+| `0x100aa2820` | `FinString::~FinString()` | destructor | none | none | [621](../../../source-files/621-DYEXPASG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:621` |
+| `0x100aa28b0` | `FinString::FinString(char16_t const*)` | constructor | none | `a1` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:621` |
+| `0x100aa29dc` | `FinString::CopyStringChars(FinString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:621` |
+| `0x100aa2b00` | `FinString::FinString(FinString const&)` | constructor | none | `a1` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:621` |
+| `0x100aa2b48` | `FinString::FinString(FinString const&, TEXT_ENCODING)` | constructor | none | `a1`, `a2` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:621` |
+| `0x100aa2cf0` | `FinString::FinString(__CFString const*, unsigned int, bool)` | constructor | none | `a1`, `a2`, `a3` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:621` |
+| `0x100aa2f04` | `FinString::FinString(__CFString const*, char const*, unsigned int, bool)` | constructor | none | `a1`, `a2`, `a3`, `a4` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:621` |
+| `0x100aa313c` | `FinString::char_to_String(char, TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:621` |
+| `0x100aa31b8` | `FinString::operator=(char)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:621` |
+| `0x100aa3224` | `FinString::int_to_String(int, TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:621` |
+| `0x100aa3260` | `FinString::FormatString(char const*, ...)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:621` |
+| `0x100aa337c` | `FinString::unsignedInt_to_String(unsigned int, TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:621` |
+| `0x100aa33b8` | `FinString::long_to_String(long, TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:621` |
+| `0x100aa33f4` | `FinString::float_to_String(float, TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:621` |
+| `0x100aa3434` | `FinString::float_to_ScientificString(float, TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:621` |
+| `0x100aa3474` | `FinString::double_to_ScientificString(double, TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:621` |
+| `0x100aa34b0` | `FinString::long_to_HexString(long, TEXT_ENCODING, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:621` |
+| `0x100aa363c` | `FinString::operator+=(char const*)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:621` |
+| `0x100aa3664` | `FinString::operator+=(FinString const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:621` |
+| `0x100aa368c` | `FinString::Pos(char const*, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:621` |
+| `0x100aa3750` | `FinString::Pos(FinString const&, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:621` |
+| `0x100aa3850` | `FinString::Insert(FinString const&, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:621` |
+| `0x100aa3974` | `FinString::Insert(char const*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:621` |
+| `0x100aa3bc0` | `FinString::Delete(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:621` |
+| `0x100aa3d58` | `FinString::Copy(int, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:621` |
+| `0x100aa3eec` | `FinString::operator+=(char)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:621` |
+| `0x100aa3f28` | `FinString::SubstituteText(FinString const&, FinString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:621` |
+| `0x100aa406c` | `FinString::SubstituteTextAt(FinString const&, FinString const&, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:621` |
+| `0x100aa4264` | `FinString::NextDelimiter(char const*, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:621` |
+| `0x100aa431c` | `FinString::LastDelimiter(char const*) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:621` |
+| `0x100aa43c0` | `FinString::NextToken(char const*, int&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:621` |
+| `0x100aa44fc` | `FinString::SplitRex(FinString const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:621` |
+| `0x100aa4a30` | `FinString::GetExtensionPos() const` | method | `unknown_return_t` **slot** | none | [621](../../../source-files/621-DYEXPASG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:621` |
+| `0x100aa4aac` | `FinString::toLower()` | method | `unknown_return_t` **slot** | none | [621](../../../source-files/621-DYEXPASG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:621` |
+| `0x100aa4ba0` | `FinString::Truncate(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:621` |
+| `0x100aa5298` | `FinString::operator=(char const*)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:621` |
+| `0x100aa5378` | `FinString::operator=(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [621](../../../source-files/621-DYEXPASG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:621` |
 
 ## Static members
 

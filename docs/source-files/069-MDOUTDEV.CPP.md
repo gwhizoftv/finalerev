@@ -1,5 +1,7 @@
 # MDOUTDEV.CPP
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 69 of 635 · previous: [GRAPHICS.CPP](068-GRAPHICS.CPP.md) · next: [MENUHANDLER.CPP](070-MENUHANDLER.CPP.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 16 (16 names) |
 | Static initializer | `__GLOBAL__sub_I_MDOUTDEV.CPP` at `0x1001262a0`, 12 bytes |
 | Types | static initializer 1, constructor 1, destructor 3, method 7, C++ function 4 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 16 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 15, file-local 1 |
 | Main owners | `MIDI_OUT_DEV` 9, (unqualified) 5, `VIRTUAL_OUT_DEV` 2 |
 | Cold parts at the end of the code | 0 (0 bytes) |
@@ -22,24 +26,24 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x100125910` | 212 | C++ function | hidden | `IsBundle(__CFURL const*)` | — | 1. `__CFURL const*` |
-| `0x1001259e4` | 44 | C++ function | hidden | `GetAppBundle()` | — | none |
-| `0x100125a10` | 28 | C++ function | hidden | `FSLM_CFURLGetFSRef(__CFURL const*, FSRef*)` | — | 1. `__CFURL const*`<br>2. `FSRef*` |
-| `0x100125a2c` | 140 | C++ function | hidden | `eftoa(double, char*, int, int)` | — | 1. `double`<br>2. `char*`<br>3. `int`<br>4. `int` |
-| `0x100125ab8` | 56 | constructor | hidden | `MIDI_OUT_DEV::MIDI_OUT_DEV()` | none (constructor) | none |
-| `0x100125af0` | 4 | destructor | hidden | `MIDI_OUT_DEV::~MIDI_OUT_DEV()` | none (destructor) | none |
-| `0x100125af4` | 4 | destructor | hidden | `MIDI_OUT_DEV::~MIDI_OUT_DEV()` | none (destructor) | none |
-| `0x100125af8` | 20 | destructor | hidden | `MIDI_OUT_DEV::~MIDI_OUT_DEV()` | none (destructor) | none |
-| `0x100125b0c` | 88 | method | hidden | `MIDI_OUT_DEV::LogKeyEvent(emidi::MIDIPACKET const&)` | — | 1. `emidi::MIDIPACKET const&` |
-| `0x100125b64` | 200 | method | hidden | `MIDI_OUT_DEV::TurnOffAllNotes()` | — | none |
-| `0x100125c2c` | 84 | method | hidden | `VIRTUAL_OUT_DEV::TransmitChannelizedPacket(emidi::MIDIPACKET const&)` | — | 1. `emidi::MIDIPACKET const&` |
-| `0x100125c80` | 220 | method | hidden | `MIDI_OUT_DEV::TurnOffLoggedNotes()` | — | none |
-| `0x100125d5c` | 504 | method | hidden | `MIDI_OUT_DEV::SendNoteOffChannelMsg(bool)` | — | 1. `bool` |
-| `0x100125f54` | 836 | method | hidden | `VIRTUAL_OUT_DEV::TransmitPacket(emidi::MIDIPACKET const&, bool)` | — | 1. `emidi::MIDIPACKET const&`<br>2. `bool` |
-| `0x100126298` | 8 | method | hidden | `MIDI_OUT_DEV::TransmitPacketToOS(emidi::MIDIPACKET const&)` | — | 1. `emidi::MIDIPACKET const&` |
-| `0x1001262a0` | 12 | static initializer | file-local | `__GLOBAL__sub_I_MDOUTDEV.CPP` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x100125910` | 212 | C++ function | hidden | `IsBundle(__CFURL const*)` | — | 1. `__CFURL const*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:69` |
+| `0x1001259e4` | 44 | C++ function | hidden | `GetAppBundle()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:69` |
+| `0x100125a10` | 28 | C++ function | hidden | `FSLM_CFURLGetFSRef(__CFURL const*, FSRef*)` | — | 1. `__CFURL const*`<br>2. `FSRef*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:69` |
+| `0x100125a2c` | 140 | C++ function | hidden | `eftoa(double, char*, int, int)` | — | 1. `double`<br>2. `char*`<br>3. `int`<br>4. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:69` |
+| `0x100125ab8` | 56 | constructor | hidden | `MIDI_OUT_DEV::MIDI_OUT_DEV()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:69` |
+| `0x100125af0` | 4 | destructor | hidden | `MIDI_OUT_DEV::~MIDI_OUT_DEV()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:69` |
+| `0x100125af4` | 4 | destructor | hidden | `MIDI_OUT_DEV::~MIDI_OUT_DEV()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:69` |
+| `0x100125af8` | 20 | destructor | hidden | `MIDI_OUT_DEV::~MIDI_OUT_DEV()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:69` |
+| `0x100125b0c` | 88 | method | hidden | `MIDI_OUT_DEV::LogKeyEvent(emidi::MIDIPACKET const&)` | — | 1. `emidi::MIDIPACKET const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:69` |
+| `0x100125b64` | 200 | method | hidden | `MIDI_OUT_DEV::TurnOffAllNotes()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:69` |
+| `0x100125c2c` | 84 | method | hidden | `VIRTUAL_OUT_DEV::TransmitChannelizedPacket(emidi::MIDIPACKET const&)` | — | 1. `emidi::MIDIPACKET const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:69` |
+| `0x100125c80` | 220 | method | hidden | `MIDI_OUT_DEV::TurnOffLoggedNotes()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:69` |
+| `0x100125d5c` | 504 | method | hidden | `MIDI_OUT_DEV::SendNoteOffChannelMsg(bool)` | — | 1. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:69` |
+| `0x100125f54` | 836 | method | hidden | `VIRTUAL_OUT_DEV::TransmitPacket(emidi::MIDIPACKET const&, bool)` | — | 1. `emidi::MIDIPACKET const&`<br>2. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:69` |
+| `0x100126298` | 8 | method | hidden | `MIDI_OUT_DEV::TransmitPacketToOS(emidi::MIDIPACKET const&)` | — | 1. `emidi::MIDIPACKET const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:69` |
+| `0x1001262a0` | 12 | static initializer | file-local | `__GLOBAL__sub_I_MDOUTDEV.CPP` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:69` |
 
 ## Data in binary order
 

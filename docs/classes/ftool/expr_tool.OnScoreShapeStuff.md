@@ -1,10 +1,14 @@
 # `ftool::expr_tool::OnScoreShapeStuff`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 8, destructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 238 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -33,17 +37,17 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100008e7c` | `ftool::expr_tool::OnScoreShapeStuff::~OnScoreShapeStuff()` | destructor | none | none | [2](../../source-files/002-findata.cpp.md) |
-| `0x10070b6b0` | `ftool::expr_tool::OnScoreShapeStuff::DrawMeasExpression(bool, UpdateRectList*) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [421](../../source-files/421-DYNROTS.CPP.md) |
-| `0x10076eb38` | `ftool::expr_tool::OnScoreShapeStuff::UpdateExpression(bool, UpdateRectList*, ftool::expr_tool::ExprSelection*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [446](../../source-files/446-DYNAMICS.CPP.md) |
-| `0x100772a80` | `ftool::expr_tool::OnScoreShapeStuff::ExitEditShape()` | method | `unknown_return_t` **slot** | none | [446](../../source-files/446-DYNAMICS.CPP.md) |
-| `0x100772ae4` | `ftool::expr_tool::OnScoreShapeStuff::MoveOnScoreShape(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [446](../../source-files/446-DYNAMICS.CPP.md) |
-| `0x100772bc8` | `ftool::expr_tool::OnScoreShapeStuff::OnScoreShapeKeyDownEvent(TM_KEYDOWN_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [446](../../source-files/446-DYNAMICS.CPP.md) |
-| `0x100772d64` | `ftool::expr_tool::OnScoreShapeStuff::AdjustOnScoreShape(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [446](../../source-files/446-DYNAMICS.CPP.md) |
-| `0x100772e74` | `ftool::expr_tool::OnScoreShapeStuff::SaveOnScoreShape()` | method | `unknown_return_t` **slot** | none | [446](../../source-files/446-DYNAMICS.CPP.md) |
-| `0x100772f04` | `ftool::expr_tool::OnScoreShapeStuff::OnScoreShapeMouseClickEvent(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [446](../../source-files/446-DYNAMICS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100008e7c` | `ftool::expr_tool::OnScoreShapeStuff::~OnScoreShapeStuff()` | destructor | none | none | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x10070b6b0` | `ftool::expr_tool::OnScoreShapeStuff::DrawMeasExpression(bool, UpdateRectList*) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [421](../../source-files/421-DYNROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:421` |
+| `0x10076eb38` | `ftool::expr_tool::OnScoreShapeStuff::UpdateExpression(bool, UpdateRectList*, ftool::expr_tool::ExprSelection*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [446](../../source-files/446-DYNAMICS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x100772a80` | `ftool::expr_tool::OnScoreShapeStuff::ExitEditShape()` | method | `unknown_return_t` **slot** | none | [446](../../source-files/446-DYNAMICS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x100772ae4` | `ftool::expr_tool::OnScoreShapeStuff::MoveOnScoreShape(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [446](../../source-files/446-DYNAMICS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x100772bc8` | `ftool::expr_tool::OnScoreShapeStuff::OnScoreShapeKeyDownEvent(TM_KEYDOWN_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [446](../../source-files/446-DYNAMICS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x100772d64` | `ftool::expr_tool::OnScoreShapeStuff::AdjustOnScoreShape(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [446](../../source-files/446-DYNAMICS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x100772e74` | `ftool::expr_tool::OnScoreShapeStuff::SaveOnScoreShape()` | method | `unknown_return_t` **slot** | none | [446](../../source-files/446-DYNAMICS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x100772f04` | `ftool::expr_tool::OnScoreShapeStuff::OnScoreShapeMouseClickEvent(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [446](../../source-files/446-DYNAMICS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:446` |
 
 <a id="header"></a>
 

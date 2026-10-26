@@ -1,10 +1,14 @@
 # `ftool::SmartShapesTool`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 28, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028daae0`, 73 slots in its first group | decoded vtable |
 | Base classes | `ftool::FinaleTool` (public) | typeinfo |
@@ -96,37 +100,37 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10013ab50` | `ftool::SmartShapesTool::~SmartShapesTool()` | destructor | none | none | [72](../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100235014` | `ftool::SmartShapesTool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [129](../../source-files/129-SMRTROTS.CPP.md) |
-| `0x100235264` | `ftool::SmartShapesTool::DoToolExitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [129](../../source-files/129-SMRTROTS.CPP.md) |
-| `0x10023531c` | `ftool::SmartShapesTool::DoKeyDownHandler(TM_KEYDOWN_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [129](../../source-files/129-SMRTROTS.CPP.md) |
-| `0x100236148` | `ftool::SmartShapesTool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [129](../../source-files/129-SMRTROTS.CPP.md) |
-| `0x10023663c` | `ftool::SmartShapesTool::DoRightMouseUpHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [129](../../source-files/129-SMRTROTS.CPP.md) |
-| `0x1002366f0` | `ftool::SmartShapesTool::DoViewPercChangeDoneHandler(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [129](../../source-files/129-SMRTROTS.CPP.md) |
-| `0x1002368b8` | `ftool::SmartShapesTool::DoPreUpdateHandler(ftool::UPDATE_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [129](../../source-files/129-SMRTROTS.CPP.md) |
-| `0x1002368cc` | `ftool::SmartShapesTool::DoUpdateBeginHandler()` | method | `unknown_return_t` **slot** | none | [129](../../source-files/129-SMRTROTS.CPP.md) |
-| `0x1002368e0` | `ftool::SmartShapesTool::DoUpdateDoneHandler()` | method | `unknown_return_t` **slot** | none | [129](../../source-files/129-SMRTROTS.CPP.md) |
-| `0x100236c84` | `ftool::SmartShapesTool::DoPostUpdateHandler()` | method | `unknown_return_t` **slot** | none | [129](../../source-files/129-SMRTROTS.CPP.md) |
-| `0x100236cf8` | `ftool::SmartShapesTool::DoAdjustMenusHandler(EMENU const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [129](../../source-files/129-SMRTROTS.CPP.md) |
-| `0x10023719c` | `ftool::SmartShapesTool::DoMenuGetStateHandler(TM_MENU_GET_STATE_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [129](../../source-files/129-SMRTROTS.CPP.md) |
-| `0x1002371d4` | `ftool::SmartShapesTool::DoMenuHandler(TM_MENU_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [129](../../source-files/129-SMRTROTS.CPP.md) |
-| `0x1002377d8` | `ftool::SmartShapesTool::DoSetCursorHandler(EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [129](../../source-files/129-SMRTROTS.CPP.md) |
-| `0x1002378dc` | `ftool::SmartShapesTool::DoPaletteClickHandler(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [129](../../source-files/129-SMRTROTS.CPP.md) |
-| `0x100237abc` | `ftool::SmartShapesTool::DoPaletteDoubleClickHandler(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [129](../../source-files/129-SMRTROTS.CPP.md) |
-| `0x100237aec` | `ftool::SmartShapesTool::DoSelectItemHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [129](../../source-files/129-SMRTROTS.CPP.md) |
-| `0x100237cbc` | `ftool::SmartShapesTool::DoNudgeItemHandler(TM_ITEM_NUDGE_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [129](../../source-files/129-SMRTROTS.CPP.md) |
-| `0x100238f20` | `ftool::SmartShapesTool::DoDragItemPrepareHandler(TM_ITEM_DRAG_BEGIN_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [129](../../source-files/129-SMRTROTS.CPP.md) |
-| `0x1002391ec` | `ftool::SmartShapesTool::DoDragItemHandler(TM_ITEM_DRAG_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [129](../../source-files/129-SMRTROTS.CPP.md) |
-| `0x100239244` | `ftool::SmartShapesTool::DoDragItemDoneHandler(TM_ITEM_DRAG_END_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [129](../../source-files/129-SMRTROTS.CPP.md) |
-| `0x1002392a8` | `ftool::SmartShapesTool::DoWordExtEditInitHandler()` | method | `unknown_return_t` **slot** | none | [129](../../source-files/129-SMRTROTS.CPP.md) |
-| `0x100239514` | `ftool::SmartShapesTool::DoWordExtDisplayInitHandler()` | method | `unknown_return_t` **slot** | none | [129](../../source-files/129-SMRTROTS.CPP.md) |
-| `0x100239544` | `ftool::SmartShapesTool::DoItemContextMenuDisplayHandler(TM_ITEM_CONTEXTMENU_DISPLAY_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [129](../../source-files/129-SMRTROTS.CPP.md) |
-| `0x10023a15c` | `ftool::SmartShapesTool::DoItemContextMenuCommandHandler(TM_ITEM_CONTEXTMENU_COMMAND_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [129](../../source-files/129-SMRTROTS.CPP.md) |
-| `0x10023b9d8` | `ftool::SmartShapesTool::DoDeleteHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [129](../../source-files/129-SMRTROTS.CPP.md) |
-| `0x10023bc6c` | `ftool::SmartShapesTool::DoClearHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [129](../../source-files/129-SMRTROTS.CPP.md) |
-| `0x10023c458` | `ftool::SmartShapesTool::DoSelectAllHandler()` | method | `unknown_return_t` **slot** | none | [129](../../source-files/129-SMRTROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10013ab50` | `ftool::SmartShapesTool::~SmartShapesTool()` | destructor | none | none | [72](../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../THIRD-PARTY.md#finale), [JUCE](../../THIRD-PARTY.md#juce), [TinyXML](../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x100235014` | `ftool::SmartShapesTool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [129](../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x100235264` | `ftool::SmartShapesTool::DoToolExitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [129](../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x10023531c` | `ftool::SmartShapesTool::DoKeyDownHandler(TM_KEYDOWN_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [129](../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x100236148` | `ftool::SmartShapesTool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [129](../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x10023663c` | `ftool::SmartShapesTool::DoRightMouseUpHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [129](../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x1002366f0` | `ftool::SmartShapesTool::DoViewPercChangeDoneHandler(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [129](../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x1002368b8` | `ftool::SmartShapesTool::DoPreUpdateHandler(ftool::UPDATE_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [129](../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x1002368cc` | `ftool::SmartShapesTool::DoUpdateBeginHandler()` | method | `unknown_return_t` **slot** | none | [129](../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x1002368e0` | `ftool::SmartShapesTool::DoUpdateDoneHandler()` | method | `unknown_return_t` **slot** | none | [129](../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x100236c84` | `ftool::SmartShapesTool::DoPostUpdateHandler()` | method | `unknown_return_t` **slot** | none | [129](../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x100236cf8` | `ftool::SmartShapesTool::DoAdjustMenusHandler(EMENU const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [129](../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x10023719c` | `ftool::SmartShapesTool::DoMenuGetStateHandler(TM_MENU_GET_STATE_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [129](../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x1002371d4` | `ftool::SmartShapesTool::DoMenuHandler(TM_MENU_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [129](../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x1002377d8` | `ftool::SmartShapesTool::DoSetCursorHandler(EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [129](../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x1002378dc` | `ftool::SmartShapesTool::DoPaletteClickHandler(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [129](../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x100237abc` | `ftool::SmartShapesTool::DoPaletteDoubleClickHandler(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [129](../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x100237aec` | `ftool::SmartShapesTool::DoSelectItemHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [129](../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x100237cbc` | `ftool::SmartShapesTool::DoNudgeItemHandler(TM_ITEM_NUDGE_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [129](../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x100238f20` | `ftool::SmartShapesTool::DoDragItemPrepareHandler(TM_ITEM_DRAG_BEGIN_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [129](../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x1002391ec` | `ftool::SmartShapesTool::DoDragItemHandler(TM_ITEM_DRAG_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [129](../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x100239244` | `ftool::SmartShapesTool::DoDragItemDoneHandler(TM_ITEM_DRAG_END_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [129](../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x1002392a8` | `ftool::SmartShapesTool::DoWordExtEditInitHandler()` | method | `unknown_return_t` **slot** | none | [129](../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x100239514` | `ftool::SmartShapesTool::DoWordExtDisplayInitHandler()` | method | `unknown_return_t` **slot** | none | [129](../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x100239544` | `ftool::SmartShapesTool::DoItemContextMenuDisplayHandler(TM_ITEM_CONTEXTMENU_DISPLAY_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [129](../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x10023a15c` | `ftool::SmartShapesTool::DoItemContextMenuCommandHandler(TM_ITEM_CONTEXTMENU_COMMAND_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [129](../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x10023b9d8` | `ftool::SmartShapesTool::DoDeleteHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [129](../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x10023bc6c` | `ftool::SmartShapesTool::DoClearHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [129](../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x10023c458` | `ftool::SmartShapesTool::DoSelectAllHandler()` | method | `unknown_return_t` **slot** | none | [129](../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:129` |
 
 <a id="header"></a>
 

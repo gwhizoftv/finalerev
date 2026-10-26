@@ -1,10 +1,14 @@
 # `LYRDATA`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 33 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 136 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -33,41 +37,41 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1004e794c` | `LYRDATA::LoadMask(LYRDATA&, short, int, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [290](../../../source-files/290-LyricsMarkup.cpp.md) |
-| `0x1004e7a18` | `LYRDATA::GetLyrDataSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [290](../../../source-files/290-LyricsMarkup.cpp.md) |
-| `0x1004e7a84` | `LYRDATA::SetLyricNumber(LYRDATA&, LYRDATA&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [290](../../../source-files/290-LyricsMarkup.cpp.md) |
-| `0x1004e7ac4` | `LYRDATA::SetSyll(LYRDATA&, LYRDATA&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [290](../../../source-files/290-LyricsMarkup.cpp.md) |
-| `0x1004e7af8` | `LYRDATA::SetHorzOff(LYRDATA&, LYRDATA&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [290](../../../source-files/290-LyricsMarkup.cpp.md) |
-| `0x1004e7b2c` | `LYRDATA::SetVertOff(LYRDATA&, LYRDATA&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [290](../../../source-files/290-LyricsMarkup.cpp.md) |
-| `0x1004e7b60` | `LYRDATA::SetWext(LYRDATA&, LYRDATA&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [290](../../../source-files/290-LyricsMarkup.cpp.md) |
-| `0x1004e7b94` | `LYRDATA::SetFloatingHorzOff(LYRDATA&, LYRDATA&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [290](../../../source-files/290-LyricsMarkup.cpp.md) |
-| `0x1004e7bc8` | `LYRDATA::SetDisplayVerseNum(LYRDATA&, LYRDATA&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [290](../../../source-files/290-LyricsMarkup.cpp.md) |
-| `0x1004e7bf0` | `LYRDATA::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [290](../../../source-files/290-LyricsMarkup.cpp.md) |
-| `0x1004e7ed0` | `LYRDATA::CreateLyrData(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [290](../../../source-files/290-LyricsMarkup.cpp.md) |
-| `0x1004e8178` | `LYRDATA::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [290](../../../source-files/290-LyricsMarkup.cpp.md) |
-| `0x1004e822c` | `LYRDATA::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, int, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [290](../../../source-files/290-LyricsMarkup.cpp.md) |
-| `0x100896538` | `LYRDATA::FX_LoadEData(short, EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x10089aae8` | `LYRDATA::FX_SaveEData(short, EDataID&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x10089d940` | `LYRDATA::FX_DeleteEData(short, EDataID const&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x10089f57c` | `LYRDATA::FX_PreviousEData(short, EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x1008a127c` | `LYRDATA::FX_NextEData(short, EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x1008a273c` | `LYRDATA::ConvertPre2011Tag(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x1009c0c6c` | `LYRDATA::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) |
-| `0x1009c0e58` | `LYRDATA::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) |
-| `0x1009c1018` | `LYRDATA::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [584](../../../source-files/584-LibPacket.CPP.md) |
-| `0x100a7b304` | `LYRDATA::LoadLyricData(short, int, short, short*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [613](../../../source-files/613-LYRICS.CPP.md) |
-| `0x100a7b31c` | `LYRDATA::LoadLyricData(short, int, short, short, short*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [613](../../../source-files/613-LYRICS.CPP.md) |
-| `0x100a7b3b8` | `LYRDATA::LoadLyricData_Pre2011(short, int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [613](../../../source-files/613-LYRICS.CPP.md) |
-| `0x100a7b3dc` | `LYRDATA::SaveLyricData(short, int, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [613](../../../source-files/613-LYRICS.CPP.md) |
-| `0x100a7b5f0` | `LYRDATA::SetLinkState(SET_LINK_STATE, short, int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [613](../../../source-files/613-LYRICS.CPP.md) |
-| `0x100a7b6ec` | `LYRDATA::SweepLyricData(short, int&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [613](../../../source-files/613-LYRICS.CPP.md) |
-| `0x100a7b7a8` | `LYRDATA::SweepLyricDataBack(short, int&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [613](../../../source-files/613-LYRICS.CPP.md) |
-| `0x100a7b860` | `LYRDATA::DeleteLyricData(short, int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [613](../../../source-files/613-LYRICS.CPP.md) |
-| `0x100a7b884` | `LYRDATA::CountNumLogicalIncidents(short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [613](../../../source-files/613-LYRICS.CPP.md) |
-| `0x100a7b8b0` | `LYRDATA::ClearFloatingOffsets(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [613](../../../source-files/613-LYRICS.CPP.md) |
-| `0x100a7b9b8` | `LYRDATA::GetLinkState(short, int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [613](../../../source-files/613-LYRICS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1004e794c` | `LYRDATA::LoadMask(LYRDATA&, short, int, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [290](../../../source-files/290-LyricsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:290` |
+| `0x1004e7a18` | `LYRDATA::GetLyrDataSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [290](../../../source-files/290-LyricsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:290` |
+| `0x1004e7a84` | `LYRDATA::SetLyricNumber(LYRDATA&, LYRDATA&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [290](../../../source-files/290-LyricsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:290` |
+| `0x1004e7ac4` | `LYRDATA::SetSyll(LYRDATA&, LYRDATA&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [290](../../../source-files/290-LyricsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:290` |
+| `0x1004e7af8` | `LYRDATA::SetHorzOff(LYRDATA&, LYRDATA&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [290](../../../source-files/290-LyricsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:290` |
+| `0x1004e7b2c` | `LYRDATA::SetVertOff(LYRDATA&, LYRDATA&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [290](../../../source-files/290-LyricsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:290` |
+| `0x1004e7b60` | `LYRDATA::SetWext(LYRDATA&, LYRDATA&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [290](../../../source-files/290-LyricsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:290` |
+| `0x1004e7b94` | `LYRDATA::SetFloatingHorzOff(LYRDATA&, LYRDATA&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [290](../../../source-files/290-LyricsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:290` |
+| `0x1004e7bc8` | `LYRDATA::SetDisplayVerseNum(LYRDATA&, LYRDATA&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [290](../../../source-files/290-LyricsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:290` |
+| `0x1004e7bf0` | `LYRDATA::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [290](../../../source-files/290-LyricsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:290` |
+| `0x1004e7ed0` | `LYRDATA::CreateLyrData(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [290](../../../source-files/290-LyricsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:290` |
+| `0x1004e8178` | `LYRDATA::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [290](../../../source-files/290-LyricsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:290` |
+| `0x1004e822c` | `LYRDATA::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, int, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [290](../../../source-files/290-LyricsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:290` |
+| `0x100896538` | `LYRDATA::FX_LoadEData(short, EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x10089aae8` | `LYRDATA::FX_SaveEData(short, EDataID&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x10089d940` | `LYRDATA::FX_DeleteEData(short, EDataID const&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x10089f57c` | `LYRDATA::FX_PreviousEData(short, EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x1008a127c` | `LYRDATA::FX_NextEData(short, EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x1008a273c` | `LYRDATA::ConvertPre2011Tag(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x1009c0c6c` | `LYRDATA::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:584` |
+| `0x1009c0e58` | `LYRDATA::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:584` |
+| `0x1009c1018` | `LYRDATA::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [584](../../../source-files/584-LibPacket.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:584` |
+| `0x100a7b304` | `LYRDATA::LoadLyricData(short, int, short, short*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [613](../../../source-files/613-LYRICS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:613` |
+| `0x100a7b31c` | `LYRDATA::LoadLyricData(short, int, short, short, short*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [613](../../../source-files/613-LYRICS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:613` |
+| `0x100a7b3b8` | `LYRDATA::LoadLyricData_Pre2011(short, int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [613](../../../source-files/613-LYRICS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:613` |
+| `0x100a7b3dc` | `LYRDATA::SaveLyricData(short, int, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [613](../../../source-files/613-LYRICS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:613` |
+| `0x100a7b5f0` | `LYRDATA::SetLinkState(SET_LINK_STATE, short, int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [613](../../../source-files/613-LYRICS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:613` |
+| `0x100a7b6ec` | `LYRDATA::SweepLyricData(short, int&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [613](../../../source-files/613-LYRICS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:613` |
+| `0x100a7b7a8` | `LYRDATA::SweepLyricDataBack(short, int&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [613](../../../source-files/613-LYRICS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:613` |
+| `0x100a7b860` | `LYRDATA::DeleteLyricData(short, int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [613](../../../source-files/613-LYRICS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:613` |
+| `0x100a7b884` | `LYRDATA::CountNumLogicalIncidents(short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [613](../../../source-files/613-LYRICS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:613` |
+| `0x100a7b8b0` | `LYRDATA::ClearFloatingOffsets(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [613](../../../source-files/613-LYRICS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:613` |
+| `0x100a7b9b8` | `LYRDATA::GetLinkState(short, int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [613](../../../source-files/613-LYRICS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:613` |
 
 ## Static members
 

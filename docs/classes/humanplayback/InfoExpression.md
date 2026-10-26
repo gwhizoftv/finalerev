@@ -1,10 +1,14 @@
 # `humanplayback::InfoExpression`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 4, destructor 2, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 88 bytes | |
 | Polymorphic | yes: vtable `0x1028e9448`, 2 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -46,14 +50,14 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10042708c` | `humanplayback::InfoExpression::InfoExpression()` | constructor | none | none | [237](../../source-files/237-InfoExpression.cpp.md) |
-| `0x1004270e8` | `humanplayback::InfoExpression::~InfoExpression()` | destructor | none | none | [237](../../source-files/237-InfoExpression.cpp.md) |
-| `0x1004270fc` | `humanplayback::InfoExpression::reset()` | method | `unknown_return_t` **slot** | none | [237](../../source-files/237-InfoExpression.cpp.md) |
-| `0x100427150` | `humanplayback::InfoExpression::startsBefore(humanplayback::InfoExpression const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [237](../../source-files/237-InfoExpression.cpp.md) |
-| `0x100427188` | `humanplayback::InfoExpression::intersects(humanplayback::InfoExpression const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [237](../../source-files/237-InfoExpression.cpp.md) |
-| `0x1004271e4` | `humanplayback::InfoExpression::isExactSameLocation(humanplayback::InfoExpression const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [237](../../source-files/237-InfoExpression.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10042708c` | `humanplayback::InfoExpression::InfoExpression()` | constructor | none | none | [237](../../source-files/237-InfoExpression.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:237` |
+| `0x1004270e8` | `humanplayback::InfoExpression::~InfoExpression()` | destructor | none | none | [237](../../source-files/237-InfoExpression.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:237` |
+| `0x1004270fc` | `humanplayback::InfoExpression::reset()` | method | `unknown_return_t` **slot** | none | [237](../../source-files/237-InfoExpression.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:237` |
+| `0x100427150` | `humanplayback::InfoExpression::startsBefore(humanplayback::InfoExpression const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [237](../../source-files/237-InfoExpression.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:237` |
+| `0x100427188` | `humanplayback::InfoExpression::intersects(humanplayback::InfoExpression const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [237](../../source-files/237-InfoExpression.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:237` |
+| `0x1004271e4` | `humanplayback::InfoExpression::isExactSameLocation(humanplayback::InfoExpression const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [237](../../source-files/237-InfoExpression.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:237` |
 
 <a id="header"></a>
 

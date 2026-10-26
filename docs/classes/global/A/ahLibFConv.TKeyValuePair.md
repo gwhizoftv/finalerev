@@ -1,10 +1,14 @@
 # `ahLibFConv::TKeyValuePair`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | constructor 3, method 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 32 bytes (allocation) | `operator new(32)` before its constructor |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -18,12 +22,12 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10082922c` | `ahLibFConv::TKeyValuePair::TKeyValuePair(ahLibFConv::CharString const&)` | constructor | none | `a1` **slots** | [496](../../../source-files/496-NotesAndRestsPage.cpp.md) |
-| `0x1008297e4` | `ahLibFConv::TKeyValuePair::TextStr()` | method | `unknown_return_t` **slot** | none | [496](../../../source-files/496-NotesAndRestsPage.cpp.md) |
-| `0x100829dac` | `ahLibFConv::TKeyValuePair::TKeyValuePair(ahLibFConv::TKeyValuePair const&)` | constructor | none | `a1` **slots** | [496](../../../source-files/496-NotesAndRestsPage.cpp.md) |
-| `0x100829df4` | `ahLibFConv::TKeyValuePair::TKeyValuePair(ahLibFConv::CharString const&, ahLibFConv::CharString const&)` | constructor | none | `a1`, `a2` **slots** | [496](../../../source-files/496-NotesAndRestsPage.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10082922c` | `ahLibFConv::TKeyValuePair::TKeyValuePair(ahLibFConv::CharString const&)` | constructor | none | `a1` **slots** | [496](../../../source-files/496-NotesAndRestsPage.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:496` |
+| `0x1008297e4` | `ahLibFConv::TKeyValuePair::TextStr()` | method | `unknown_return_t` **slot** | none | [496](../../../source-files/496-NotesAndRestsPage.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:496` |
+| `0x100829dac` | `ahLibFConv::TKeyValuePair::TKeyValuePair(ahLibFConv::TKeyValuePair const&)` | constructor | none | `a1` **slots** | [496](../../../source-files/496-NotesAndRestsPage.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:496` |
+| `0x100829df4` | `ahLibFConv::TKeyValuePair::TKeyValuePair(ahLibFConv::CharString const&, ahLibFConv::CharString const&)` | constructor | none | `a1`, `a2` **slots** | [496](../../../source-files/496-NotesAndRestsPage.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:496` |
 
 <a id="header"></a>
 

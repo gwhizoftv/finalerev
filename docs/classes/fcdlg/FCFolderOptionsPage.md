@@ -1,10 +1,14 @@
 # `fcdlg::FCFolderOptionsPage`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 12, destructor 3, constructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 104 bytes | |
 | Polymorphic | yes: vtable `0x1028d81f8`, 86 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinOptionPropertyPage` (public) | typeinfo |
@@ -116,22 +120,22 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1001b9144` | `fcdlg::FCFolderOptionsPage::FCFolderOptionsPage()` | constructor | none | none | [95](../../source-files/095-DRAWREPT.CPP.md) |
-| `0x1001b91c8` | `fcdlg::FCFolderOptionsPage::LoadFolderOptionsSettings()` | method | `unknown_return_t` **slot** | none | [95](../../source-files/095-DRAWREPT.CPP.md) |
-| `0x1001b93a4` | `fcdlg::FCFolderOptionsPage::~FCFolderOptionsPage()` | destructor | none | none | [95](../../source-files/095-DRAWREPT.CPP.md) |
-| `0x1001b93f8` | `fcdlg::FCFolderOptionsPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [95](../../source-files/095-DRAWREPT.CPP.md) |
-| `0x1001b93fc` | `fcdlg::FCFolderOptionsPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [95](../../source-files/095-DRAWREPT.CPP.md) |
-| `0x1001b94bc` | `fcdlg::FCFolderOptionsPage::OnButtonClicked(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [95](../../source-files/095-DRAWREPT.CPP.md) |
-| `0x1001b98a8` | `fcdlg::FCFolderOptionsPage::EnableDependentItems()` | method | `unknown_return_t` **slot** | none | [95](../../source-files/095-DRAWREPT.CPP.md) |
-| `0x1001b9acc` | `fcdlg::FCFolderOptionsPage::OnCheckboxClicked(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [95](../../source-files/095-DRAWREPT.CPP.md) |
-| `0x1001b9de0` | `fcdlg::FCFolderOptionsPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [95](../../source-files/095-DRAWREPT.CPP.md) |
-| `0x1001ba04c` | `fcdlg::FCFolderOptionsPage::OnOK()` | method | `unknown_return_t` **slot** | none | [95](../../source-files/095-DRAWREPT.CPP.md) |
-| `0x1001ba230` | `fcdlg::FCFolderOptionsPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [95](../../source-files/095-DRAWREPT.CPP.md) |
-| `0x1001ba3d4` | `fcdlg::FCFolderOptionsPage::SetDlgFullPaths()` | method | `unknown_return_t` **slot** | none | [95](../../source-files/095-DRAWREPT.CPP.md) |
-| `0x1001baab0` | `fcdlg::FCFolderOptionsPage::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [95](../../source-files/095-DRAWREPT.CPP.md) |
-| `0x1001baab8` | `fcdlg::FCFolderOptionsPage::LoadSettings()` | method | `unknown_return_t` **slot** | none | [95](../../source-files/095-DRAWREPT.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1001b9144` | `fcdlg::FCFolderOptionsPage::FCFolderOptionsPage()` | constructor | none | none | [95](../../source-files/095-DRAWREPT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:95` |
+| `0x1001b91c8` | `fcdlg::FCFolderOptionsPage::LoadFolderOptionsSettings()` | method | `unknown_return_t` **slot** | none | [95](../../source-files/095-DRAWREPT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:95` |
+| `0x1001b93a4` | `fcdlg::FCFolderOptionsPage::~FCFolderOptionsPage()` | destructor | none | none | [95](../../source-files/095-DRAWREPT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:95` |
+| `0x1001b93f8` | `fcdlg::FCFolderOptionsPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [95](../../source-files/095-DRAWREPT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:95` |
+| `0x1001b93fc` | `fcdlg::FCFolderOptionsPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [95](../../source-files/095-DRAWREPT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:95` |
+| `0x1001b94bc` | `fcdlg::FCFolderOptionsPage::OnButtonClicked(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [95](../../source-files/095-DRAWREPT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:95` |
+| `0x1001b98a8` | `fcdlg::FCFolderOptionsPage::EnableDependentItems()` | method | `unknown_return_t` **slot** | none | [95](../../source-files/095-DRAWREPT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:95` |
+| `0x1001b9acc` | `fcdlg::FCFolderOptionsPage::OnCheckboxClicked(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [95](../../source-files/095-DRAWREPT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:95` |
+| `0x1001b9de0` | `fcdlg::FCFolderOptionsPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [95](../../source-files/095-DRAWREPT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:95` |
+| `0x1001ba04c` | `fcdlg::FCFolderOptionsPage::OnOK()` | method | `unknown_return_t` **slot** | none | [95](../../source-files/095-DRAWREPT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:95` |
+| `0x1001ba230` | `fcdlg::FCFolderOptionsPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [95](../../source-files/095-DRAWREPT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:95` |
+| `0x1001ba3d4` | `fcdlg::FCFolderOptionsPage::SetDlgFullPaths()` | method | `unknown_return_t` **slot** | none | [95](../../source-files/095-DRAWREPT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:95` |
+| `0x1001baab0` | `fcdlg::FCFolderOptionsPage::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [95](../../source-files/095-DRAWREPT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:95` |
+| `0x1001baab8` | `fcdlg::FCFolderOptionsPage::LoadSettings()` | method | `unknown_return_t` **slot** | none | [95](../../source-files/095-DRAWREPT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:95` |
 
 <a id="header"></a>
 

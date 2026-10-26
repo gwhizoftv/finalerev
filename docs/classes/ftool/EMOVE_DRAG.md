@@ -1,10 +1,14 @@
 # `ftool::EMOVE_DRAG`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 3, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 228 bytes | |
 | Polymorphic | yes: vtable `0x1028fc840`, 13 slots in its first group | decoded vtable |
 | Base classes | `FinDragger` (public) | typeinfo |
@@ -43,12 +47,12 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100161b00` | `ftool::EMOVE_DRAG::~EMOVE_DRAG()` | destructor | none | none | [78](../../source-files/078-IMRKROTS.CPP.md) |
-| `0x100740d0c` | `ftool::EMOVE_DRAG::UpdateStartDrag()` | method | `unknown_return_t` **slot** | none | [432](../../source-files/432-EMROTS.CPP.md) |
-| `0x100740d3c` | `ftool::EMOVE_DRAG::UpdateEndDrag()` | method | `unknown_return_t` **slot** | none | [432](../../source-files/432-EMROTS.CPP.md) |
-| `0x100740da8` | `ftool::EMOVE_DRAG::UpdateTrackMouseCallback()` | method | `unknown_return_t` **slot** | none | [432](../../source-files/432-EMROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100161b00` | `ftool::EMOVE_DRAG::~EMOVE_DRAG()` | destructor | none | none | [78](../../source-files/078-IMRKROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:78` |
+| `0x100740d0c` | `ftool::EMOVE_DRAG::UpdateStartDrag()` | method | `unknown_return_t` **slot** | none | [432](../../source-files/432-EMROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:432` |
+| `0x100740d3c` | `ftool::EMOVE_DRAG::UpdateEndDrag()` | method | `unknown_return_t` **slot** | none | [432](../../source-files/432-EMROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:432` |
+| `0x100740da8` | `ftool::EMOVE_DRAG::UpdateTrackMouseCallback()` | method | `unknown_return_t` **slot** | none | [432](../../source-files/432-EMROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:432` |
 
 <a id="header"></a>
 

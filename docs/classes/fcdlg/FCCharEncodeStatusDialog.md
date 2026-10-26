@@ -1,10 +1,14 @@
 # `fcdlg::FCCharEncodeStatusDialog`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 4, destructor 2, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 176 bytes | |
 | Polymorphic | yes: vtable `0x1028de608`, 75 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinaleDialog` (public) | typeinfo |
@@ -105,14 +109,14 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1002a50b4` | `fcdlg::FCCharEncodeStatusDialog::~FCCharEncodeStatusDialog()` | destructor | none | none | [148](../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002add84` | `fcdlg::FCCharEncodeStatusDialog::FCCharEncodeStatusDialog(EWND)` | constructor | none | `a1` **slots** | [148](../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002addf8` | `fcdlg::FCCharEncodeStatusDialog::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002addfc` | `fcdlg::FCCharEncodeStatusDialog::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [148](../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002ade04` | `fcdlg::FCCharEncodeStatusDialog::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [148](../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002ae574` | `fcdlg::FCCharEncodeStatusDialog::OnMSG(unsigned int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [148](../../source-files/148-TextEncoding.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1002a50b4` | `fcdlg::FCCharEncodeStatusDialog::~FCCharEncodeStatusDialog()` | destructor | none | none | [148](../../source-files/148-TextEncoding.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002add84` | `fcdlg::FCCharEncodeStatusDialog::FCCharEncodeStatusDialog(EWND)` | constructor | none | `a1` **slots** | [148](../../source-files/148-TextEncoding.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002addf8` | `fcdlg::FCCharEncodeStatusDialog::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../source-files/148-TextEncoding.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002addfc` | `fcdlg::FCCharEncodeStatusDialog::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [148](../../source-files/148-TextEncoding.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002ade04` | `fcdlg::FCCharEncodeStatusDialog::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [148](../../source-files/148-TextEncoding.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002ae574` | `fcdlg::FCCharEncodeStatusDialog::OnMSG(unsigned int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [148](../../source-files/148-TextEncoding.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:148` |
 
 <a id="header"></a>
 

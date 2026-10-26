@@ -1,5 +1,7 @@
 # CLICKOPT.CPP
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 278 of 635 · previous: [MIDIEDIT.CPP](277-MIDIEDIT.CPP.md) · next: [TestHelpersCppUnitLite.cpp](279-TestHelpersCppUnitLite.cpp.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 13 (13 names) |
 | Static initializer | `__GLOBAL__sub_I_CLICKOPT.CPP` at `0x1004c2cf8`, 604 bytes |
 | Types | static initializer 1, method 8, namespace function 4 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 14 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 9, file-local 4 |
 | Main owners | `edlg` 4, `edlg::MIDIDATA_CLICK_STUFF` 4, `edlg::MIDINOTE_CLICK_STUFF` 4, (unqualified) 1 |
 | Cold parts at the end of the code | 1 (64 bytes) |
@@ -22,29 +26,29 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x1004c14c8` | 64 | namespace function | hidden | `edlg::ClickCountoffOptionsDialog(EWND)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
-| `0x1004c1508` | 2,808 | namespace function | file-local | `edlg::ClickCountoffOptionsBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
-| `0x1004c2000` | 352 | method | hidden | `edlg::MIDIDATA_CLICK_STUFF::SetDlgClickData(EDLG, short, short, short, short, short) const` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `short`<br>4. `short`<br>5. `short`<br>6. `short`<br>qualifier `const` |
-| `0x1004c2160` | 280 | method | hidden | `edlg::MIDINOTE_CLICK_STUFF::SetDlgClickData(EDLG, short, short, short, short) const` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `short`<br>4. `short`<br>5. `short`<br>qualifier `const` |
-| `0x1004c2278` | 300 | method | hidden | `edlg::MIDINOTE_CLICK_STUFF::GetDlgClickData(EDLG, HYPERCLICK_TYPE)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `HYPERCLICK_TYPE` |
-| `0x1004c23a4` | 360 | method | hidden | `edlg::MIDIDATA_CLICK_STUFF::GetDlgClickData(EDLG, HYPERCLICK_TYPE)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `HYPERCLICK_TYPE` |
-| `0x1004c250c` | 336 | method | hidden | `edlg::MIDINOTE_CLICK_STUFF::GetOptionsClickData(HYPERCLICK_TYPE)` | — | 1. `HYPERCLICK_TYPE` |
-| `0x1004c265c` | 344 | method | hidden | `edlg::MIDIDATA_CLICK_STUFF::GetOptionsClickData(HYPERCLICK_TYPE)` | — | 1. `HYPERCLICK_TYPE` |
-| `0x1004c27b4` | 136 | method | hidden | `edlg::MIDINOTE_CLICK_STUFF::SetOptionsClickData(PlaybackOptions&, HYPERCLICK_TYPE) const` | — | 1. `PlaybackOptions&`<br>2. `HYPERCLICK_TYPE`<br>qualifier `const` |
-| `0x1004c283c` | 136 | method | hidden | `edlg::MIDIDATA_CLICK_STUFF::SetOptionsClickData(PlaybackOptions&, HYPERCLICK_TYPE) const` | — | 1. `PlaybackOptions&`<br>2. `HYPERCLICK_TYPE`<br>qualifier `const` |
-| `0x1004c28c4` | 788 | namespace function | file-local | `edlg::CheckDependencies(EDLG)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG)) |
-| `0x1004c2bd8` | 288 | namespace function | file-local | `edlg::SetDlgClickData(EDLG, HYPERCLICK_TYPE, HYPERCLICK_DATA_TYPE)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `HYPERCLICK_TYPE`<br>3. `HYPERCLICK_DATA_TYPE` |
-| `0x1004c2cf8` | 604 | static initializer | file-local | `__GLOBAL__sub_I_CLICKOPT.CPP` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1004c14c8` | 64 | namespace function | hidden | `edlg::ClickCountoffOptionsDialog(EWND)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:278` |
+| `0x1004c1508` | 2,808 | namespace function | file-local | `edlg::ClickCountoffOptionsBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:278` |
+| `0x1004c2000` | 352 | method | hidden | `edlg::MIDIDATA_CLICK_STUFF::SetDlgClickData(EDLG, short, short, short, short, short) const` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `short`<br>4. `short`<br>5. `short`<br>6. `short`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:278` |
+| `0x1004c2160` | 280 | method | hidden | `edlg::MIDINOTE_CLICK_STUFF::SetDlgClickData(EDLG, short, short, short, short) const` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `short`<br>4. `short`<br>5. `short`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:278` |
+| `0x1004c2278` | 300 | method | hidden | `edlg::MIDINOTE_CLICK_STUFF::GetDlgClickData(EDLG, HYPERCLICK_TYPE)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `HYPERCLICK_TYPE` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:278` |
+| `0x1004c23a4` | 360 | method | hidden | `edlg::MIDIDATA_CLICK_STUFF::GetDlgClickData(EDLG, HYPERCLICK_TYPE)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `HYPERCLICK_TYPE` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:278` |
+| `0x1004c250c` | 336 | method | hidden | `edlg::MIDINOTE_CLICK_STUFF::GetOptionsClickData(HYPERCLICK_TYPE)` | — | 1. `HYPERCLICK_TYPE` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:278` |
+| `0x1004c265c` | 344 | method | hidden | `edlg::MIDIDATA_CLICK_STUFF::GetOptionsClickData(HYPERCLICK_TYPE)` | — | 1. `HYPERCLICK_TYPE` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:278` |
+| `0x1004c27b4` | 136 | method | hidden | `edlg::MIDINOTE_CLICK_STUFF::SetOptionsClickData(PlaybackOptions&, HYPERCLICK_TYPE) const` | — | 1. `PlaybackOptions&`<br>2. `HYPERCLICK_TYPE`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:278` |
+| `0x1004c283c` | 136 | method | hidden | `edlg::MIDIDATA_CLICK_STUFF::SetOptionsClickData(PlaybackOptions&, HYPERCLICK_TYPE) const` | — | 1. `PlaybackOptions&`<br>2. `HYPERCLICK_TYPE`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:278` |
+| `0x1004c28c4` | 788 | namespace function | file-local | `edlg::CheckDependencies(EDLG)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:278` |
+| `0x1004c2bd8` | 288 | namespace function | file-local | `edlg::SetDlgClickData(EDLG, HYPERCLICK_TYPE, HYPERCLICK_DATA_TYPE)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `HYPERCLICK_TYPE`<br>3. `HYPERCLICK_DATA_TYPE` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:278` |
+| `0x1004c2cf8` | 604 | static initializer | file-local | `__GLOBAL__sub_I_CLICKOPT.CPP` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:278` |
 
 ## Cold parts at the end of the code
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol and parent function |
-| --- | ---: | --- | --- | --- |
-| `0x100b11e9c` | 64 | cold clone | file-local | `edlg::ClickCountoffOptionsBoxProc(EDLG, unsigned int, long, long, void*) (.cold.1)`<br>part of `0x1004c1508` |
+| Address | Size | Type | Linkage | Symbol and parent function | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100b11e9c` | 64 | cold clone | file-local | `edlg::ClickCountoffOptionsBoxProc(EDLG, unsigned int, long, long, void*) (.cold.1)`<br>part of `0x1004c1508` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1004c1508; range-inference:278` |
 
 ## Data in binary order
 

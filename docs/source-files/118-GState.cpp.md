@@ -1,5 +1,7 @@
 # GState.cpp
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 118 of 635 · previous: [ChordOptions.cpp](117-ChordOptions.cpp.md) · next: [HYROTS.CPP](119-HYROTS.CPP.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 40 (42 names) |
 | Static initializer | `__GLOBAL__sub_I_GState.cpp` at `0x100201f78`, 688 bytes |
 | Types | static initializer 1, constructor 2, destructor 6, method 16, operator 1, C++ function 1, C function 4, template instantiation 1, library 8 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 44 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 33, file-local 7 |
 | Main owners | `egraf::GState` 14, `egraf::GScaling` 9, (unqualified) 6, `std::__1::vector<egraf::SavedGState, std::__1::allocator<egraf::SavedGState>>` 4, `FinVector<egraf::SavedGState>` 3 |
 | Cold parts at the end of the code | 4 (144 bytes) |
@@ -22,59 +26,59 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x1002009e4` | 64 | destructor | hidden | `egraf::GState::~GState()` | none (destructor) | none |
-| `0x100200a24` | 4 | destructor | hidden | `egraf::GScaling::~GScaling()` | none (destructor) | none |
-| `0x100200a28` | 160 | constructor | hidden | `egraf::GState::GState(egraf::GState const&)` | none (constructor) | 1. `egraf::GState const&` |
-| `0x100200ac8` | 4 | constructor | hidden | `egraf::GState::GState(egraf::GState const&)` | none (constructor) | 1. `egraf::GState const&` |
-| `0x100200acc` | 64 | destructor | hidden | `egraf::GState::~GState()` | none (destructor) | none |
-| `0x100200b0c` | 204 | operator | hidden | `egraf::GState::operator=(egraf::GState const&)` | — | 1. `egraf::GState const&` |
-| `0x100200bd8` | 28 | method | hidden | `egraf::GState::GetGraphicsContext()` | — | none |
-| `0x100200bf4` | 132 | method | hidden | `egraf::GState::SetOutputState(unsigned short)` | — | 1. `unsigned short` |
-| `0x100200c78` | 36 | method | hidden | `egraf::GState::ResetGraphicsContext()` | — | none |
-| `0x100200c9c` | 332 | method | hidden | `egraf::GState::SetupEnigmaDraw(EDC, double, unsigned short, bool)` | — | 1. `EDC` (layout: [EDC](record-layouts.md#layout-EDC))<br>2. `double`<br>3. `unsigned short`<br>4. `bool` |
-| `0x100200de8` | 216 | method | hidden | `egraf::GState::SetupEnigmaDraw(double, unsigned short, bool)` | — | 1. `double`<br>2. `unsigned short`<br>3. `bool` |
-| `0x100200ec0` | 192 | method | hidden | `egraf::GState::PushState()` | — | none |
-| `0x100200f80` | 112 | method | hidden | `egraf::GState::FinishEnigmaDraw()` | — | none |
-| `0x100200ff0` | 200 | method | hidden | `egraf::GState::PopState()` | — | none |
-| `0x1002010b8` | 12 | method | hidden | `egraf::GState::GetCurGState()` | — | none |
-| `0x1002010c4` | 4 | destructor | hidden | `egraf::GScaling::~GScaling()` | none (destructor) | none |
-| `0x1002010c8` | 48 | method | hidden | `egraf::GScaling::SetDeviceUpperLeft(int, int)` | — | 1. `int`<br>2. `int` |
-| `0x1002010f8` | 48 | method | hidden | `egraf::GScaling::SetDeviceTop(int)` | — | 1. `int` |
-| `0x100201128` | 48 | method | hidden | `egraf::GScaling::SetDeviceLeft(int)` | — | 1. `int` |
-| `0x100201158` | 48 | method | hidden | `egraf::GScaling::SetPageTop(int)` | — | 1. `int` |
-| `0x100201188` | 368 | method | hidden | `egraf::GScaling::SetEnigmaScalingXY_Double(double, double, bool, bool, bool)` | — | 1. `double`<br>2. `double`<br>3. `bool`<br>4. `bool`<br>5. `bool` |
-| `0x1002012f8` | 252 | method | hidden | `egraf::GScaling::SetFontScaling_Double(double, bool)` | — | 1. `double`<br>2. `bool` |
-| `0x1002013f4` | 12 | method | hidden | `egraf::GScaling::GetCurGScaling()` | — | none |
-| `0x100201400` | 1,424 | C++ function | hidden | `SetupScrollViewStyleLeftSide()` | — | none |
-| `0x100201990` | 64 | destructor | hidden | `FinVector<egraf::SavedGState>::~FinVector()` | none (destructor) | none |
-| `0x1002019d0` | 64 | destructor | hidden | `FinVector<egraf::SavedGState>::~FinVector()` | none (destructor) | none |
-| `0x100201a10` | 12 | template instantiation | hidden | `FinVector<egraf::SavedGState>::SetSize(int)` | — | 1. `int` |
-| `0x100201a1c` | 156 | library | hidden | `std::__1::vector<egraf::SavedGState, std::__1::allocator<egraf::SavedGState>>::vector(std::__1::vector<egraf::SavedGState, std::__1::allocator<egraf::SavedGState>> const&)` | — | 1. `std::__1::vector<egraf::SavedGState, std::__1::allocator<egraf::SavedGState>> const&` |
-| `0x100201ab8` | 80 | library | hidden | `std::__1::vector<MappingsMarkupReader::SwitchData, std::__1::allocator<MappingsMarkupReader::SwitchData>>::__vallocate(unsigned long)`<br>also `std::__1::vector<edb::TextNumberRecord, std::__1::allocator<edb::TextNumberRecord>>::__vallocate(unsigned long)`<br>also `std::__1::vector<egraf::SavedGState, std::__1::allocator<egraf::SavedGState>>::__vallocate(unsigned long)` | — | 1. `unsigned long` |
-| `0x100201b08` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` | — | 1. `char const*` |
-| `0x100201b50` | 44 | library | file-local | `std::length_error::length_error(char const*)` | — | 1. `char const*` |
-| `0x100201b7c` | 60 | library | hidden | `std::__1::vector<egraf::SavedGState, std::__1::allocator<egraf::SavedGState>>::resize(unsigned long)` | — | 1. `unsigned long` |
-| `0x100201bb8` | 416 | library | hidden | `std::__1::vector<egraf::SavedGState, std::__1::allocator<egraf::SavedGState>>::__append(unsigned long)` | — | 1. `unsigned long` |
-| `0x100201d58` | 120 | library | hidden | `std::__1::__split_buffer<egraf::SavedGState, std::__1::allocator<egraf::SavedGState>&>::__split_buffer(unsigned long, unsigned long, std::__1::allocator<egraf::SavedGState>&)` | — | 1. `unsigned long`<br>2. `unsigned long`<br>3. `std::__1::allocator<egraf::SavedGState>&` |
-| `0x100201dd0` | 376 | library | hidden | `std::__1::enable_if<__is_cpp17_forward_iterator<egraf::SavedGState*>::value && is_constructible<egraf::SavedGState, std::__1::iterator_traits<egraf::SavedGState*>::reference>::value, void>::type std::__1::vector<egraf::SavedGState, std::__1::allocator<egraf::SavedGState>>::assign<egraf::SavedGState*>(egraf::SavedGState*, egraf::SavedGState*)` | `std::__1::enable_if<__is_cpp17_forward_iterator<egraf::SavedGState*>::value && is_constructible<egraf::SavedGState, std::__1::iterator_traits<egraf::SavedGState*>::reference>::value, void>::type` | 1. `egraf::SavedGState*`<br>2. `egraf::SavedGState*` |
-| `0x100201f48` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
-| `0x100201f58` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
-| `0x100201f68` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
-| `0x100201f70` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
-| `0x100201f78` | 688 | static initializer | file-local | `__GLOBAL__sub_I_GState.cpp` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1002009e4` | 64 | destructor | hidden | `egraf::GState::~GState()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:118` |
+| `0x100200a24` | 4 | destructor | hidden | `egraf::GScaling::~GScaling()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:118` |
+| `0x100200a28` | 160 | constructor | hidden | `egraf::GState::GState(egraf::GState const&)` | none (constructor) | 1. `egraf::GState const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:118` |
+| `0x100200ac8` | 4 | constructor | hidden | `egraf::GState::GState(egraf::GState const&)` | none (constructor) | 1. `egraf::GState const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:118` |
+| `0x100200acc` | 64 | destructor | hidden | `egraf::GState::~GState()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:118` |
+| `0x100200b0c` | 204 | operator | hidden | `egraf::GState::operator=(egraf::GState const&)` | — | 1. `egraf::GState const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:118` |
+| `0x100200bd8` | 28 | method | hidden | `egraf::GState::GetGraphicsContext()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:118` |
+| `0x100200bf4` | 132 | method | hidden | `egraf::GState::SetOutputState(unsigned short)` | — | 1. `unsigned short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:118` |
+| `0x100200c78` | 36 | method | hidden | `egraf::GState::ResetGraphicsContext()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:118` |
+| `0x100200c9c` | 332 | method | hidden | `egraf::GState::SetupEnigmaDraw(EDC, double, unsigned short, bool)` | — | 1. `EDC` (layout: [EDC](record-layouts.md#layout-EDC))<br>2. `double`<br>3. `unsigned short`<br>4. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:118` |
+| `0x100200de8` | 216 | method | hidden | `egraf::GState::SetupEnigmaDraw(double, unsigned short, bool)` | — | 1. `double`<br>2. `unsigned short`<br>3. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:118` |
+| `0x100200ec0` | 192 | method | hidden | `egraf::GState::PushState()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:118` |
+| `0x100200f80` | 112 | method | hidden | `egraf::GState::FinishEnigmaDraw()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:118` |
+| `0x100200ff0` | 200 | method | hidden | `egraf::GState::PopState()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:118` |
+| `0x1002010b8` | 12 | method | hidden | `egraf::GState::GetCurGState()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:118` |
+| `0x1002010c4` | 4 | destructor | hidden | `egraf::GScaling::~GScaling()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:118` |
+| `0x1002010c8` | 48 | method | hidden | `egraf::GScaling::SetDeviceUpperLeft(int, int)` | — | 1. `int`<br>2. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:118` |
+| `0x1002010f8` | 48 | method | hidden | `egraf::GScaling::SetDeviceTop(int)` | — | 1. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:118` |
+| `0x100201128` | 48 | method | hidden | `egraf::GScaling::SetDeviceLeft(int)` | — | 1. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:118` |
+| `0x100201158` | 48 | method | hidden | `egraf::GScaling::SetPageTop(int)` | — | 1. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:118` |
+| `0x100201188` | 368 | method | hidden | `egraf::GScaling::SetEnigmaScalingXY_Double(double, double, bool, bool, bool)` | — | 1. `double`<br>2. `double`<br>3. `bool`<br>4. `bool`<br>5. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:118` |
+| `0x1002012f8` | 252 | method | hidden | `egraf::GScaling::SetFontScaling_Double(double, bool)` | — | 1. `double`<br>2. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:118` |
+| `0x1002013f4` | 12 | method | hidden | `egraf::GScaling::GetCurGScaling()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:118` |
+| `0x100201400` | 1,424 | C++ function | hidden | `SetupScrollViewStyleLeftSide()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:118` |
+| `0x100201990` | 64 | destructor | hidden | `FinVector<egraf::SavedGState>::~FinVector()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:118` |
+| `0x1002019d0` | 64 | destructor | hidden | `FinVector<egraf::SavedGState>::~FinVector()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:118` |
+| `0x100201a10` | 12 | template instantiation | hidden | `FinVector<egraf::SavedGState>::SetSize(int)` | — | 1. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:118` |
+| `0x100201a1c` | 156 | library | hidden | `std::__1::vector<egraf::SavedGState, std::__1::allocator<egraf::SavedGState>>::vector(std::__1::vector<egraf::SavedGState, std::__1::allocator<egraf::SavedGState>> const&)` | — | 1. `std::__1::vector<egraf::SavedGState, std::__1::allocator<egraf::SavedGState>> const&` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100201ab8` | 80 | library | hidden | `std::__1::vector<MappingsMarkupReader::SwitchData, std::__1::allocator<MappingsMarkupReader::SwitchData>>::__vallocate(unsigned long)`<br>also `std::__1::vector<edb::TextNumberRecord, std::__1::allocator<edb::TextNumberRecord>>::__vallocate(unsigned long)`<br>also `std::__1::vector<egraf::SavedGState, std::__1::allocator<egraf::SavedGState>>::__vallocate(unsigned long)` | — | 1. `unsigned long` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100201b08` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` | — | 1. `char const*` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100201b50` | 44 | library | file-local | `std::length_error::length_error(char const*)` | — | 1. `char const*` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100201b7c` | 60 | library | hidden | `std::__1::vector<egraf::SavedGState, std::__1::allocator<egraf::SavedGState>>::resize(unsigned long)` | — | 1. `unsigned long` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100201bb8` | 416 | library | hidden | `std::__1::vector<egraf::SavedGState, std::__1::allocator<egraf::SavedGState>>::__append(unsigned long)` | — | 1. `unsigned long` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100201d58` | 120 | library | hidden | `std::__1::__split_buffer<egraf::SavedGState, std::__1::allocator<egraf::SavedGState>&>::__split_buffer(unsigned long, unsigned long, std::__1::allocator<egraf::SavedGState>&)` | — | 1. `unsigned long`<br>2. `unsigned long`<br>3. `std::__1::allocator<egraf::SavedGState>&` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100201dd0` | 376 | library | hidden | `std::__1::enable_if<__is_cpp17_forward_iterator<egraf::SavedGState*>::value && is_constructible<egraf::SavedGState, std::__1::iterator_traits<egraf::SavedGState*>::reference>::value, void>::type std::__1::vector<egraf::SavedGState, std::__1::allocator<egraf::SavedGState>>::assign<egraf::SavedGState*>(egraf::SavedGState*, egraf::SavedGState*)` | `std::__1::enable_if<__is_cpp17_forward_iterator<egraf::SavedGState*>::value && is_constructible<egraf::SavedGState, std::__1::iterator_traits<egraf::SavedGState*>::reference>::value, void>::type` | 1. `egraf::SavedGState*`<br>2. `egraf::SavedGState*` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100201f48` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:118` |
+| `0x100201f58` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:118` |
+| `0x100201f68` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:118` |
+| `0x100201f70` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:118` |
+| `0x100201f78` | 688 | static initializer | file-local | `__GLOBAL__sub_I_GState.cpp` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:118` |
 
 ## Cold parts at the end of the code
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol and parent function |
-| --- | ---: | --- | --- | --- |
-| `0x100b0abd0` | 36 | cold clone | file-local | `SetupScrollViewStyleLeftSide() (.cold.1)`<br>part of `0x100201400` |
-| `0x100b0abf4` | 36 | cold clone | file-local | `SetupScrollViewStyleLeftSide() (.cold.2)`<br>part of `0x100201400` |
-| `0x100b0ac18` | 36 | cold clone | file-local | `SetupScrollViewStyleLeftSide() (.cold.3)`<br>part of `0x100201400` |
-| `0x100b0ac3c` | 36 | cold clone | file-local | `SetupScrollViewStyleLeftSide() (.cold.4)`<br>part of `0x100201400` |
+| Address | Size | Type | Linkage | Symbol and parent function | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100b0abd0` | 36 | cold clone | file-local | `SetupScrollViewStyleLeftSide() (.cold.1)`<br>part of `0x100201400` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100201400; range-inference:118` |
+| `0x100b0abf4` | 36 | cold clone | file-local | `SetupScrollViewStyleLeftSide() (.cold.2)`<br>part of `0x100201400` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100201400; range-inference:118` |
+| `0x100b0ac18` | 36 | cold clone | file-local | `SetupScrollViewStyleLeftSide() (.cold.3)`<br>part of `0x100201400` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100201400; range-inference:118` |
+| `0x100b0ac3c` | 36 | cold clone | file-local | `SetupScrollViewStyleLeftSide() (.cold.4)`<br>part of `0x100201400` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100201400; range-inference:118` |
 
 ## Data in binary order
 

@@ -1,10 +1,14 @@
 # `TGroupInfo`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 1, destructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 32 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -27,10 +31,10 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1005e91e0` | `TGroupInfo::group_scaling(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [338](../../../source-files/338-HyperContDataDlg.cpp.md) |
-| `0x1005ea5e4` | `TGroupInfo::~TGroupInfo()` | destructor | none | none | [338](../../../source-files/338-HyperContDataDlg.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1005e91e0` | `TGroupInfo::group_scaling(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [338](../../../source-files/338-HyperContDataDlg.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:338` |
+| `0x1005ea5e4` | `TGroupInfo::~TGroupInfo()` | destructor | none | none | [338](../../../source-files/338-HyperContDataDlg.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:338` |
 
 <a id="header"></a>
 

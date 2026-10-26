@@ -1,5 +1,7 @@
 # SplitMeasMarkup.cpp
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 258 of 635 · previous: [PerformanceLogger.cpp](257-PerformanceLogger.cpp.md) · next: [GFHoldMarkup.cpp](259-GFHoldMarkup.cpp.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 14 (14 names) |
 | Static initializer | `__GLOBAL__sub_I_SplitMeasMarkup.cpp` at `0x100452528`, 184 bytes |
 | Types | static initializer 1, method 6, qualified function 1, C++ function 4, library 2 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 14 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 11, file-local 3 |
 | Main owners | `SPLITMEAS` 6, (unqualified) 5, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1, `SplitMeasTags` 1, `std::__1` 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
@@ -22,22 +26,22 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x100451e3c` | 4 | C++ function | hidden | `inttoasc(short, unsigned short*)` | — | 1. `short`<br>2. `unsigned short*` |
-| `0x100451e40` | 220 | C++ function | hidden | `short inttoasc<unsigned short>(short, unsigned short*)` | — | 1. `short`<br>2. `unsigned short*` |
-| `0x100451f1c` | 4 | C++ function | hidden | `inttoasc(short, char*)` | — | 1. `short`<br>2. `char*` |
-| `0x100451f20` | 216 | C++ function | hidden | `short inttoasc<char>(short, char*)` | — | 1. `short`<br>2. `char*` |
-| `0x100451ff8` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` |
-| `0x100452094` | 88 | qualified function | hidden | `SplitMeasTags::GetInstance()` | — | none |
-| `0x1004520ec` | 68 | method | hidden | `SPLITMEAS::GetSplitMeasureSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | — | 1. `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&` |
-| `0x100452130` | 180 | method | hidden | `SPLITMEAS::CreateMarkupMap()` | — | none |
-| `0x1004521e4` | 40 | library | file-local | `std::__1::map<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(short*, MarkupElement const&), std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, void (*)(short*, MarkupElement const&)>>>::~map()` | — | — |
-| `0x10045220c` | 72 | method | hidden | `SPLITMEAS::SetData(short*, MarkupElement const&)` | — | 1. `short*`<br>2. `MarkupElement const&` |
-| `0x100452254` | 280 | method | hidden | `SPLITMEAS::CreateSplitMeas(MarkupElement const&, void*)` | — | 1. `MarkupElement const&`<br>2. `void*` |
-| `0x10045236c` | 140 | method | hidden | `SPLITMEAS::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | — | 1. `std::__1::basic_ostream<char, std::__1::char_traits<char>>&`<br>2. `edb::eOtherKey const&` |
-| `0x1004523f8` | 304 | method | hidden | `SPLITMEAS::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, short const*, int)` | — | 1. `std::__1::basic_ostream<char, std::__1::char_traits<char>>&`<br>2. `short`<br>3. `short const*`<br>4. `int` |
-| `0x100452528` | 184 | static initializer | file-local | `__GLOBAL__sub_I_SplitMeasMarkup.cpp` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x100451e3c` | 4 | C++ function | hidden | `inttoasc(short, unsigned short*)` | — | 1. `short`<br>2. `unsigned short*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:258` |
+| `0x100451e40` | 220 | C++ function | hidden | `short inttoasc<unsigned short>(short, unsigned short*)` | — | 1. `short`<br>2. `unsigned short*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:258` |
+| `0x100451f1c` | 4 | C++ function | hidden | `inttoasc(short, char*)` | — | 1. `short`<br>2. `char*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:258` |
+| `0x100451f20` | 216 | C++ function | hidden | `short inttoasc<char>(short, char*)` | — | 1. `short`<br>2. `char*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:258` |
+| `0x100451ff8` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100452094` | 88 | qualified function | hidden | `SplitMeasTags::GetInstance()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:258` |
+| `0x1004520ec` | 68 | method | hidden | `SPLITMEAS::GetSplitMeasureSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | — | 1. `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:258` |
+| `0x100452130` | 180 | method | hidden | `SPLITMEAS::CreateMarkupMap()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:258` |
+| `0x1004521e4` | 40 | library | file-local | `std::__1::map<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(short*, MarkupElement const&), std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, void (*)(short*, MarkupElement const&)>>>::~map()` | — | — | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x10045220c` | 72 | method | hidden | `SPLITMEAS::SetData(short*, MarkupElement const&)` | — | 1. `short*`<br>2. `MarkupElement const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:258` |
+| `0x100452254` | 280 | method | hidden | `SPLITMEAS::CreateSplitMeas(MarkupElement const&, void*)` | — | 1. `MarkupElement const&`<br>2. `void*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:258` |
+| `0x10045236c` | 140 | method | hidden | `SPLITMEAS::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | — | 1. `std::__1::basic_ostream<char, std::__1::char_traits<char>>&`<br>2. `edb::eOtherKey const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:258` |
+| `0x1004523f8` | 304 | method | hidden | `SPLITMEAS::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, short const*, int)` | — | 1. `std::__1::basic_ostream<char, std::__1::char_traits<char>>&`<br>2. `short`<br>3. `short const*`<br>4. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:258` |
+| `0x100452528` | 184 | static initializer | file-local | `__GLOBAL__sub_I_SplitMeasMarkup.cpp` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:258` |
 
 ## Data in binary order
 

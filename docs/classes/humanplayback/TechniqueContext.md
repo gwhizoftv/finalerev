@@ -1,10 +1,14 @@
 # `humanplayback::TechniqueContext`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 13, destructor 2, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 340 bytes | |
 | Polymorphic | yes: vtable `0x1028db148`, 2 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -58,23 +62,23 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10024d1f4` | `humanplayback::TechniqueContext::TechniqueContext()` | constructor | none | none | [130](../../source-files/130-Technique.cpp.md) |
-| `0x10024d240` | `humanplayback::TechniqueContext::~TechniqueContext()` | destructor | none | none | [130](../../source-files/130-Technique.cpp.md) |
-| `0x10024d2a0` | `humanplayback::TechniqueContext::reset()` | method | `unknown_return_t` **slot** | none | [130](../../source-files/130-Technique.cpp.md) |
-| `0x10024d2c0` | `humanplayback::TechniqueContext::cleanUpTechniqueIDs()` | method | `unknown_return_t` **slot** | none | [130](../../source-files/130-Technique.cpp.md) |
-| `0x10024d344` | `humanplayback::TechniqueContext::getTechniqueDefIDfromBit()` | method | `unknown_return_t` **slot** | none | [130](../../source-files/130-Technique.cpp.md) |
-| `0x10024d4c4` | `humanplayback::TechniqueContext::getCurrentTechniqueDefID()` | method | `unknown_return_t` **slot** | none | [130](../../source-files/130-Technique.cpp.md) |
-| `0x10024d4cc` | `humanplayback::TechniqueContext::halfToneTrillIsAvailable()` | method | `unknown_return_t` **slot** | none | [130](../../source-files/130-Technique.cpp.md) |
-| `0x10024d4dc` | `humanplayback::TechniqueContext::wholeToneTrillIsAvailable()` | method | `unknown_return_t` **slot** | none | [130](../../source-files/130-Technique.cpp.md) |
-| `0x10024d4ec` | `humanplayback::TechniqueContext::tremoloIsAvailable()` | method | `unknown_return_t` **slot** | none | [130](../../source-files/130-Technique.cpp.md) |
-| `0x10024d4fc` | `humanplayback::TechniqueContext::tremoloTriggeredIsAvailable()` | method | `unknown_return_t` **slot** | none | [130](../../source-files/130-Technique.cpp.md) |
-| `0x10024d50c` | `humanplayback::TechniqueContext::fluttertongueIsAvailable()` | method | `unknown_return_t` **slot** | none | [130](../../source-files/130-Technique.cpp.md) |
-| `0x10024d51c` | `humanplayback::TechniqueContext::percussionRollIsAvailable()` | method | `unknown_return_t` **slot** | none | [130](../../source-files/130-Technique.cpp.md) |
-| `0x10024d52c` | `humanplayback::TechniqueContext::doitAvailable()` | method | `unknown_return_t` **slot** | none | [130](../../source-files/130-Technique.cpp.md) |
-| `0x10024d53c` | `humanplayback::TechniqueContext::legatoAvailable()` | method | `unknown_return_t` **slot** | none | [130](../../source-files/130-Technique.cpp.md) |
-| `0x10024d54c` | `humanplayback::TechniqueContext::compare(humanplayback::TechniqueContext const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [130](../../source-files/130-Technique.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10024d1f4` | `humanplayback::TechniqueContext::TechniqueContext()` | constructor | none | none | [130](../../source-files/130-Technique.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:130` |
+| `0x10024d240` | `humanplayback::TechniqueContext::~TechniqueContext()` | destructor | none | none | [130](../../source-files/130-Technique.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:130` |
+| `0x10024d2a0` | `humanplayback::TechniqueContext::reset()` | method | `unknown_return_t` **slot** | none | [130](../../source-files/130-Technique.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:130` |
+| `0x10024d2c0` | `humanplayback::TechniqueContext::cleanUpTechniqueIDs()` | method | `unknown_return_t` **slot** | none | [130](../../source-files/130-Technique.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:130` |
+| `0x10024d344` | `humanplayback::TechniqueContext::getTechniqueDefIDfromBit()` | method | `unknown_return_t` **slot** | none | [130](../../source-files/130-Technique.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:130` |
+| `0x10024d4c4` | `humanplayback::TechniqueContext::getCurrentTechniqueDefID()` | method | `unknown_return_t` **slot** | none | [130](../../source-files/130-Technique.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:130` |
+| `0x10024d4cc` | `humanplayback::TechniqueContext::halfToneTrillIsAvailable()` | method | `unknown_return_t` **slot** | none | [130](../../source-files/130-Technique.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:130` |
+| `0x10024d4dc` | `humanplayback::TechniqueContext::wholeToneTrillIsAvailable()` | method | `unknown_return_t` **slot** | none | [130](../../source-files/130-Technique.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:130` |
+| `0x10024d4ec` | `humanplayback::TechniqueContext::tremoloIsAvailable()` | method | `unknown_return_t` **slot** | none | [130](../../source-files/130-Technique.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:130` |
+| `0x10024d4fc` | `humanplayback::TechniqueContext::tremoloTriggeredIsAvailable()` | method | `unknown_return_t` **slot** | none | [130](../../source-files/130-Technique.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:130` |
+| `0x10024d50c` | `humanplayback::TechniqueContext::fluttertongueIsAvailable()` | method | `unknown_return_t` **slot** | none | [130](../../source-files/130-Technique.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:130` |
+| `0x10024d51c` | `humanplayback::TechniqueContext::percussionRollIsAvailable()` | method | `unknown_return_t` **slot** | none | [130](../../source-files/130-Technique.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:130` |
+| `0x10024d52c` | `humanplayback::TechniqueContext::doitAvailable()` | method | `unknown_return_t` **slot** | none | [130](../../source-files/130-Technique.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:130` |
+| `0x10024d53c` | `humanplayback::TechniqueContext::legatoAvailable()` | method | `unknown_return_t` **slot** | none | [130](../../source-files/130-Technique.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:130` |
+| `0x10024d54c` | `humanplayback::TechniqueContext::compare(humanplayback::TechniqueContext const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [130](../../source-files/130-Technique.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:130` |
 
 <a id="header"></a>
 

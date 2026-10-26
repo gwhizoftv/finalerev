@@ -1,10 +1,14 @@
 # `DeprecatedSelectionHandle`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 16, constructor 4, destructor 2, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 88 bytes (exact) | `std::vector<DeprecatedSelectionHandle>` holds `SIZE_MAX / 88` |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -37,28 +41,28 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1008080fc` | `DeprecatedSelectionHandle::DeprecatedSelectionHandle()` | constructor | none | none | [487](../../../source-files/487-DeprecatedSelectionHandle.cpp.md) |
-| `0x100808174` | `DeprecatedSelectionHandle::DeprecatedSelectionHandle(DeprecatedSelectionHandle const&)` | constructor | none | `a1` **slots** | [487](../../../source-files/487-DeprecatedSelectionHandle.cpp.md) |
-| `0x10080821c` | `DeprecatedSelectionHandle::operator=(DeprecatedSelectionHandle const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [487](../../../source-files/487-DeprecatedSelectionHandle.cpp.md) |
-| `0x1008082dc` | `DeprecatedSelectionHandle::~DeprecatedSelectionHandle()` | destructor | none | none | [487](../../../source-files/487-DeprecatedSelectionHandle.cpp.md) |
-| `0x100808344` | `DeprecatedSelectionHandle::SetEntryNumber(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [487](../../../source-files/487-DeprecatedSelectionHandle.cpp.md) |
-| `0x100808354` | `DeprecatedSelectionHandle::GetEntryNumber() const` | method | `unknown_return_t` **slot** | none | [487](../../../source-files/487-DeprecatedSelectionHandle.cpp.md) |
-| `0x100808368` | `DeprecatedSelectionHandle::InvalSelBackground()` | method | `unknown_return_t` **slot** | none | [487](../../../source-files/487-DeprecatedSelectionHandle.cpp.md) |
-| `0x10080836c` | `DeprecatedSelectionHandle::GetAuxDataPtr()` | method | `unknown_return_t` **slot** | none | [487](../../../source-files/487-DeprecatedSelectionHandle.cpp.md) |
-| `0x100808374` | `DeprecatedSelectionHandle::GetAuxDataPtr() const` | method | `unknown_return_t` **slot** | none | [487](../../../source-files/487-DeprecatedSelectionHandle.cpp.md) |
-| `0x10080837c` | `DeprecatedSelectionHandle::GetAuxData(SelectionHandleAuxData&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [487](../../../source-files/487-DeprecatedSelectionHandle.cpp.md) |
-| `0x1008083b8` | `DeprecatedSelectionHandle::SetAuxData(SelectionHandleAuxData const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [487](../../../source-files/487-DeprecatedSelectionHandle.cpp.md) |
-| `0x100808400` | `DeprecatedSelectionHandle::SetEPoint(int, int, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [487](../../../source-files/487-DeprecatedSelectionHandle.cpp.md) |
-| `0x100808474` | `DeprecatedSelectionHandle::DrawSelectHandle(EDC)` | method | `unknown_return_t` **slot** | `a1` **slots** | [487](../../../source-files/487-DeprecatedSelectionHandle.cpp.md) |
-| `0x100808480` | `DeprecatedSelectionHandle::doDrawSelectHandle(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [487](../../../source-files/487-DeprecatedSelectionHandle.cpp.md) |
-| `0x100808be0` | `DeprecatedSelectionHandle::sel_hdlrect(int, int, D32RECT&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [487](../../../source-files/487-DeprecatedSelectionHandle.cpp.md) |
-| `0x100808cac` | `DeprecatedSelectionHandle::doEraseSelectHandle(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [487](../../../source-files/487-DeprecatedSelectionHandle.cpp.md) |
-| `0x100808d90` | `DeprecatedSelectionHandle::GetSelectionPointNative() const` | method | `unknown_return_t` **slot** | none | [487](../../../source-files/487-DeprecatedSelectionHandle.cpp.md) |
-| `0x100808dc8` | `DeprecatedSelectionHandle::IsInMusicWindow() const` | method | `unknown_return_t` **slot** | none | [487](../../../source-files/487-DeprecatedSelectionHandle.cpp.md) |
-| `0x100808e6c` | `DeprecatedSelectionHandle::MoveSelectHandle(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [487](../../../source-files/487-DeprecatedSelectionHandle.cpp.md) |
-| `0x100808e88` | `DeprecatedSelectionHandle::hi_sel(EWND, EHRECT const&, bool, UpdateRectList*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [487](../../../source-files/487-DeprecatedSelectionHandle.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1008080fc` | `DeprecatedSelectionHandle::DeprecatedSelectionHandle()` | constructor | none | none | [487](../../../source-files/487-DeprecatedSelectionHandle.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:487` |
+| `0x100808174` | `DeprecatedSelectionHandle::DeprecatedSelectionHandle(DeprecatedSelectionHandle const&)` | constructor | none | `a1` **slots** | [487](../../../source-files/487-DeprecatedSelectionHandle.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:487` |
+| `0x10080821c` | `DeprecatedSelectionHandle::operator=(DeprecatedSelectionHandle const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [487](../../../source-files/487-DeprecatedSelectionHandle.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:487` |
+| `0x1008082dc` | `DeprecatedSelectionHandle::~DeprecatedSelectionHandle()` | destructor | none | none | [487](../../../source-files/487-DeprecatedSelectionHandle.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:487` |
+| `0x100808344` | `DeprecatedSelectionHandle::SetEntryNumber(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [487](../../../source-files/487-DeprecatedSelectionHandle.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:487` |
+| `0x100808354` | `DeprecatedSelectionHandle::GetEntryNumber() const` | method | `unknown_return_t` **slot** | none | [487](../../../source-files/487-DeprecatedSelectionHandle.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:487` |
+| `0x100808368` | `DeprecatedSelectionHandle::InvalSelBackground()` | method | `unknown_return_t` **slot** | none | [487](../../../source-files/487-DeprecatedSelectionHandle.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:487` |
+| `0x10080836c` | `DeprecatedSelectionHandle::GetAuxDataPtr()` | method | `unknown_return_t` **slot** | none | [487](../../../source-files/487-DeprecatedSelectionHandle.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:487` |
+| `0x100808374` | `DeprecatedSelectionHandle::GetAuxDataPtr() const` | method | `unknown_return_t` **slot** | none | [487](../../../source-files/487-DeprecatedSelectionHandle.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:487` |
+| `0x10080837c` | `DeprecatedSelectionHandle::GetAuxData(SelectionHandleAuxData&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [487](../../../source-files/487-DeprecatedSelectionHandle.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:487` |
+| `0x1008083b8` | `DeprecatedSelectionHandle::SetAuxData(SelectionHandleAuxData const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [487](../../../source-files/487-DeprecatedSelectionHandle.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:487` |
+| `0x100808400` | `DeprecatedSelectionHandle::SetEPoint(int, int, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [487](../../../source-files/487-DeprecatedSelectionHandle.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:487` |
+| `0x100808474` | `DeprecatedSelectionHandle::DrawSelectHandle(EDC)` | method | `unknown_return_t` **slot** | `a1` **slots** | [487](../../../source-files/487-DeprecatedSelectionHandle.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:487` |
+| `0x100808480` | `DeprecatedSelectionHandle::doDrawSelectHandle(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [487](../../../source-files/487-DeprecatedSelectionHandle.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:487` |
+| `0x100808be0` | `DeprecatedSelectionHandle::sel_hdlrect(int, int, D32RECT&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [487](../../../source-files/487-DeprecatedSelectionHandle.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:487` |
+| `0x100808cac` | `DeprecatedSelectionHandle::doEraseSelectHandle(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [487](../../../source-files/487-DeprecatedSelectionHandle.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:487` |
+| `0x100808d90` | `DeprecatedSelectionHandle::GetSelectionPointNative() const` | method | `unknown_return_t` **slot** | none | [487](../../../source-files/487-DeprecatedSelectionHandle.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:487` |
+| `0x100808dc8` | `DeprecatedSelectionHandle::IsInMusicWindow() const` | method | `unknown_return_t` **slot** | none | [487](../../../source-files/487-DeprecatedSelectionHandle.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:487` |
+| `0x100808e6c` | `DeprecatedSelectionHandle::MoveSelectHandle(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [487](../../../source-files/487-DeprecatedSelectionHandle.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:487` |
+| `0x100808e88` | `DeprecatedSelectionHandle::hi_sel(EWND, EHRECT const&, bool, UpdateRectList*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [487](../../../source-files/487-DeprecatedSelectionHandle.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:487` |
 
 <a id="header"></a>
 

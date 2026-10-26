@@ -1,10 +1,14 @@
 # `StaffGroup`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 96, constructor 6, destructor 2, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 116 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -40,110 +44,110 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100657e80` | `StaffGroup::GetStaffGroupSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100657ec4` | `StaffGroup::LoadStaffGroup(unsigned short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100657ef8` | `StaffGroup::SetStartInst(StaffGroup&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100657f30` | `StaffGroup::SetEndInst(StaffGroup&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100657f68` | `StaffGroup::SetStartMeas(StaffGroup&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100657fa0` | `StaffGroup::SetEndMeas(StaffGroup&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100657fd8` | `StaffGroup::SetFullID(StaffGroup&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100658004` | `StaffGroup::SetFullXadj(StaffGroup&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100658030` | `StaffGroup::SetFullYadj(StaffGroup&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x10065805c` | `StaffGroup::SetBarline(StaffGroup&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x1006580bc` | `StaffGroup::SetFullJustify(StaffGroup&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x10065811c` | `StaffGroup::SetBracket(StaffGroup&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100658124` | `StaffGroup::SetAbbrvJustify(StaffGroup&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100658184` | `StaffGroup::SetGroupBarlineStyle(StaffGroup&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x1006581fc` | `StaffGroup::SetOwnBarline(StaffGroup&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100658204` | `StaffGroup::SetFullIndivPos(StaffGroup&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x10065820c` | `StaffGroup::SetAbbrvIndivPos(StaffGroup&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100658214` | `StaffGroup::SetHideName(StaffGroup&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x10065821c` | `StaffGroup::SetAbbrvID(StaffGroup&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100658248` | `StaffGroup::SetAbbrvXadj(StaffGroup&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100658274` | `StaffGroup::SetAbbrvYadj(StaffGroup&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x1006582a0` | `StaffGroup::SetFullHAlign(StaffGroup&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100658300` | `StaffGroup::SetAbbrvHAlign(StaffGroup&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100658360` | `StaffGroup::SetFullExpand(StaffGroup&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100658368` | `StaffGroup::SetAbbrvExpand(StaffGroup&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100658370` | `StaffGroup::SetIsPart(StaffGroup&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100658378` | `StaffGroup::SetOptimize(StaffGroup&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x1006583f0` | `StaffGroup::SetCustomBarShape(StaffGroup&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x10065841c` | `StaffGroup::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100658d38` | `StaffGroup::CreateStaffGroup(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100658f00` | `StaffGroup::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100658f70` | `StaffGroup::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100659684` | `StaffGroup::AddBracketToMarkup(MarkupElement&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x1007cc97c` | `StaffGroup::StaffGroup()` | constructor | none | none | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007cc9ac` | `StaffGroup::LoadStaffGroup(short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007cc9e8` | `StaffGroup::StaffGroup(short)` | constructor | none | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007cca2c` | `StaffGroup::StaffGroup(StaffGroup const&)` | constructor | none | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007cca58` | `StaffGroup::StaffGroup(unsigned short, short, short)` | constructor | none | `a1`, `a2`, `a3` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007cca90` | `StaffGroup::~StaffGroup()` | destructor | none | none | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007cca98` | `StaffGroup::operator=(StaffGroup const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007ccac8` | `StaffGroup::DeepCopy(StaffGroup const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007ccb60` | `StaffGroup::SaveStaffGroup(short, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007ccb8c` | `StaffGroup::SaveStaffGroup(unsigned short, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007ccba4` | `StaffGroup::ResolveUndefinedMeasRanges(short, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007ccd44` | `StaffGroup::SweepGroups(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007ccdac` | `StaffGroup::ConsolidateGroups(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007cd008` | `StaffGroup::AppliesToEntireDoc() const` | method | `unknown_return_t` **slot** | none | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007cd058` | `StaffGroup::DoApplyToEntireDoc()` | method | `unknown_return_t` **slot** | none | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007cd068` | `StaffGroup::ValidateGroupRanges()` | method | `unknown_return_t` **slot** | none | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007cd138` | `StaffGroup::DeleteGroup(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007cd1f4` | `StaffGroup::Compare(StaffGroup const&, bool, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007cd474` | `StaffGroup::OmitRegionFromAllGroups(FINREGION const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007cd5d0` | `StaffGroup::GetSlots(IULIST const&, short&, short&, bool, IULIST const*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007cd7cc` | `StaffGroup::OmitRange(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007cd950` | `StaffGroup::GetNewGroupID()` | method | `unknown_return_t` **slot** | none | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007cd974` | `StaffGroup::GetJustifyFull() const` | method | `unknown_return_t` **slot** | none | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007cd980` | `StaffGroup::GetJustifyAbrv() const` | method | `unknown_return_t` **slot** | none | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007cd98c` | `StaffGroup::SetJustifyFull(JUSTIFY)` | method | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007cd99c` | `StaffGroup::SetJustifyAbrv(JUSTIFY)` | method | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007cd9b4` | `StaffGroup::GetAlignFull() const` | method | `unknown_return_t` **slot** | none | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007cd9c0` | `StaffGroup::GetAlignAbrv() const` | method | `unknown_return_t` **slot** | none | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007cd9cc` | `StaffGroup::SetAlignFull(HRZALIGN)` | method | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007cd9dc` | `StaffGroup::SetAlignAbrv(HRZALIGN)` | method | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007cd9f4` | `StaffGroup::GetIndivPosFull() const` | method | `unknown_return_t` **slot** | none | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007cda00` | `StaffGroup::GetIndivPosAbrv() const` | method | `unknown_return_t` **slot** | none | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007cda0c` | `StaffGroup::SetIndivPosFull(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007cda2c` | `StaffGroup::SetIndivPosAbrv(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007cda4c` | `StaffGroup::GetExpandSingleWordFull() const` | method | `unknown_return_t` **slot** | none | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007cda58` | `StaffGroup::GetExpandSingleWordAbrv() const` | method | `unknown_return_t` **slot** | none | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007cda64` | `StaffGroup::SetExpandSingleWordFull(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007cda80` | `StaffGroup::SetExpandSingleWordAbrv(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007cdaa0` | `StaffGroup::GetBarline() const` | method | `unknown_return_t` **slot** | none | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007cdab0` | `StaffGroup::SetBarline(BARLINE_STYLE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007cdacc` | `StaffGroup::GetCustomBarShape() const` | method | `unknown_return_t` **slot** | none | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007cdad4` | `StaffGroup::SetCustomBarShape(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007cdadc` | `StaffGroup::GetBarlineStyle() const` | method | `unknown_return_t` **slot** | none | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007cdae8` | `StaffGroup::SetBarlineStyle(StaffGroupBarStyle)` | method | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007cdb00` | `StaffGroup::IsIndependentBarline() const` | method | `unknown_return_t` **slot** | none | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007cdb0c` | `StaffGroup::SetIndependentBarline(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007cdb2c` | `StaffGroup::IsNameShowing() const` | method | `unknown_return_t` **slot** | none | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007cdb3c` | `StaffGroup::SetShowName(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007cdb58` | `StaffGroup::IsStaffInGroup(IULIST const&, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007ce170` | `StaffGroup::GetNameID(short&, short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007ce238` | `StaffGroup::GetGroupOptMode() const` | method | `unknown_return_t` **slot** | none | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007ce244` | `StaffGroup::SetGroupOptMode(GROUP_OPT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007ce258` | `StaffGroup::IsPart() const` | method | `unknown_return_t` **slot** | none | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007ce264` | `StaffGroup::SetIsPart(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007ce284` | `StaffGroup::DeleteGroups()` | method | `unknown_return_t` **slot** | none | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007ce2c0` | `StaffGroup::CanDeleteStaffGroupTextBlock(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007ce378` | `StaffGroup::MustShowAllStavesInGroup(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007ce45c` | `StaffGroup::GroupIntersectsMeasRange(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007ce4b0` | `StaffGroup::SweepOldGroupList(unsigned short&, short&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007ce530` | `StaffGroup::SweepGroupsBack(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007ce598` | `StaffGroup::SweepGroupsForMeas(short, short&, StaffGroup*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007ce6b8` | `StaffGroup::AdjustGroupsForInsertedOrDeletedMeasures(short, bool, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007ce7d4` | `StaffGroup::ReplaceShapes(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007ce8b0` | `StaffGroup::SearchShapes(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007ce92c` | `StaffGroup::ModifyShapes(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007cea08` | `StaffGroup::DeleteShapes(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007ceadc` | `StaffGroup::IsTextInUse(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007cfc24` | `StaffGroup::ReorganizeGroupsFor2011AndLater()` | method | `unknown_return_t` **slot** | none | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007d0338` | `StaffGroup::SetToDefaults()` | method | `unknown_return_t` **slot** | none | [474](../../../source-files/474-StaffGroup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100657e80` | `StaffGroup::GetStaffGroupSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100657ec4` | `StaffGroup::LoadStaffGroup(unsigned short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100657ef8` | `StaffGroup::SetStartInst(StaffGroup&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100657f30` | `StaffGroup::SetEndInst(StaffGroup&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100657f68` | `StaffGroup::SetStartMeas(StaffGroup&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100657fa0` | `StaffGroup::SetEndMeas(StaffGroup&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100657fd8` | `StaffGroup::SetFullID(StaffGroup&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100658004` | `StaffGroup::SetFullXadj(StaffGroup&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100658030` | `StaffGroup::SetFullYadj(StaffGroup&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x10065805c` | `StaffGroup::SetBarline(StaffGroup&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x1006580bc` | `StaffGroup::SetFullJustify(StaffGroup&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x10065811c` | `StaffGroup::SetBracket(StaffGroup&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100658124` | `StaffGroup::SetAbbrvJustify(StaffGroup&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100658184` | `StaffGroup::SetGroupBarlineStyle(StaffGroup&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x1006581fc` | `StaffGroup::SetOwnBarline(StaffGroup&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100658204` | `StaffGroup::SetFullIndivPos(StaffGroup&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x10065820c` | `StaffGroup::SetAbbrvIndivPos(StaffGroup&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100658214` | `StaffGroup::SetHideName(StaffGroup&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x10065821c` | `StaffGroup::SetAbbrvID(StaffGroup&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100658248` | `StaffGroup::SetAbbrvXadj(StaffGroup&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100658274` | `StaffGroup::SetAbbrvYadj(StaffGroup&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x1006582a0` | `StaffGroup::SetFullHAlign(StaffGroup&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100658300` | `StaffGroup::SetAbbrvHAlign(StaffGroup&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100658360` | `StaffGroup::SetFullExpand(StaffGroup&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100658368` | `StaffGroup::SetAbbrvExpand(StaffGroup&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100658370` | `StaffGroup::SetIsPart(StaffGroup&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100658378` | `StaffGroup::SetOptimize(StaffGroup&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x1006583f0` | `StaffGroup::SetCustomBarShape(StaffGroup&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x10065841c` | `StaffGroup::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100658d38` | `StaffGroup::CreateStaffGroup(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100658f00` | `StaffGroup::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100658f70` | `StaffGroup::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100659684` | `StaffGroup::AddBracketToMarkup(MarkupElement&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x1007cc97c` | `StaffGroup::StaffGroup()` | constructor | none | none | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007cc9ac` | `StaffGroup::LoadStaffGroup(short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007cc9e8` | `StaffGroup::StaffGroup(short)` | constructor | none | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007cca2c` | `StaffGroup::StaffGroup(StaffGroup const&)` | constructor | none | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007cca58` | `StaffGroup::StaffGroup(unsigned short, short, short)` | constructor | none | `a1`, `a2`, `a3` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007cca90` | `StaffGroup::~StaffGroup()` | destructor | none | none | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007cca98` | `StaffGroup::operator=(StaffGroup const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007ccac8` | `StaffGroup::DeepCopy(StaffGroup const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007ccb60` | `StaffGroup::SaveStaffGroup(short, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007ccb8c` | `StaffGroup::SaveStaffGroup(unsigned short, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007ccba4` | `StaffGroup::ResolveUndefinedMeasRanges(short, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007ccd44` | `StaffGroup::SweepGroups(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007ccdac` | `StaffGroup::ConsolidateGroups(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007cd008` | `StaffGroup::AppliesToEntireDoc() const` | method | `unknown_return_t` **slot** | none | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007cd058` | `StaffGroup::DoApplyToEntireDoc()` | method | `unknown_return_t` **slot** | none | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007cd068` | `StaffGroup::ValidateGroupRanges()` | method | `unknown_return_t` **slot** | none | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007cd138` | `StaffGroup::DeleteGroup(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007cd1f4` | `StaffGroup::Compare(StaffGroup const&, bool, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007cd474` | `StaffGroup::OmitRegionFromAllGroups(FINREGION const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007cd5d0` | `StaffGroup::GetSlots(IULIST const&, short&, short&, bool, IULIST const*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007cd7cc` | `StaffGroup::OmitRange(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007cd950` | `StaffGroup::GetNewGroupID()` | method | `unknown_return_t` **slot** | none | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007cd974` | `StaffGroup::GetJustifyFull() const` | method | `unknown_return_t` **slot** | none | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007cd980` | `StaffGroup::GetJustifyAbrv() const` | method | `unknown_return_t` **slot** | none | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007cd98c` | `StaffGroup::SetJustifyFull(JUSTIFY)` | method | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007cd99c` | `StaffGroup::SetJustifyAbrv(JUSTIFY)` | method | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007cd9b4` | `StaffGroup::GetAlignFull() const` | method | `unknown_return_t` **slot** | none | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007cd9c0` | `StaffGroup::GetAlignAbrv() const` | method | `unknown_return_t` **slot** | none | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007cd9cc` | `StaffGroup::SetAlignFull(HRZALIGN)` | method | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007cd9dc` | `StaffGroup::SetAlignAbrv(HRZALIGN)` | method | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007cd9f4` | `StaffGroup::GetIndivPosFull() const` | method | `unknown_return_t` **slot** | none | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007cda00` | `StaffGroup::GetIndivPosAbrv() const` | method | `unknown_return_t` **slot** | none | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007cda0c` | `StaffGroup::SetIndivPosFull(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007cda2c` | `StaffGroup::SetIndivPosAbrv(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007cda4c` | `StaffGroup::GetExpandSingleWordFull() const` | method | `unknown_return_t` **slot** | none | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007cda58` | `StaffGroup::GetExpandSingleWordAbrv() const` | method | `unknown_return_t` **slot** | none | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007cda64` | `StaffGroup::SetExpandSingleWordFull(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007cda80` | `StaffGroup::SetExpandSingleWordAbrv(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007cdaa0` | `StaffGroup::GetBarline() const` | method | `unknown_return_t` **slot** | none | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007cdab0` | `StaffGroup::SetBarline(BARLINE_STYLE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007cdacc` | `StaffGroup::GetCustomBarShape() const` | method | `unknown_return_t` **slot** | none | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007cdad4` | `StaffGroup::SetCustomBarShape(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007cdadc` | `StaffGroup::GetBarlineStyle() const` | method | `unknown_return_t` **slot** | none | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007cdae8` | `StaffGroup::SetBarlineStyle(StaffGroupBarStyle)` | method | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007cdb00` | `StaffGroup::IsIndependentBarline() const` | method | `unknown_return_t` **slot** | none | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007cdb0c` | `StaffGroup::SetIndependentBarline(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007cdb2c` | `StaffGroup::IsNameShowing() const` | method | `unknown_return_t` **slot** | none | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007cdb3c` | `StaffGroup::SetShowName(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007cdb58` | `StaffGroup::IsStaffInGroup(IULIST const&, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007ce170` | `StaffGroup::GetNameID(short&, short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007ce238` | `StaffGroup::GetGroupOptMode() const` | method | `unknown_return_t` **slot** | none | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007ce244` | `StaffGroup::SetGroupOptMode(GROUP_OPT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007ce258` | `StaffGroup::IsPart() const` | method | `unknown_return_t` **slot** | none | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007ce264` | `StaffGroup::SetIsPart(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007ce284` | `StaffGroup::DeleteGroups()` | method | `unknown_return_t` **slot** | none | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007ce2c0` | `StaffGroup::CanDeleteStaffGroupTextBlock(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007ce378` | `StaffGroup::MustShowAllStavesInGroup(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007ce45c` | `StaffGroup::GroupIntersectsMeasRange(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007ce4b0` | `StaffGroup::SweepOldGroupList(unsigned short&, short&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007ce530` | `StaffGroup::SweepGroupsBack(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007ce598` | `StaffGroup::SweepGroupsForMeas(short, short&, StaffGroup*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007ce6b8` | `StaffGroup::AdjustGroupsForInsertedOrDeletedMeasures(short, bool, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007ce7d4` | `StaffGroup::ReplaceShapes(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007ce8b0` | `StaffGroup::SearchShapes(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007ce92c` | `StaffGroup::ModifyShapes(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007cea08` | `StaffGroup::DeleteShapes(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007ceadc` | `StaffGroup::IsTextInUse(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007cfc24` | `StaffGroup::ReorganizeGroupsFor2011AndLater()` | method | `unknown_return_t` **slot** | none | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007d0338` | `StaffGroup::SetToDefaults()` | method | `unknown_return_t` **slot** | none | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
 
 ## Static members
 

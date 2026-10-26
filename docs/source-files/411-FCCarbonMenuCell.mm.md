@@ -1,5 +1,7 @@
 # FCCarbonMenuCell.mm
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 411 of 635 · previous: [DRAWSTAV.CPP](410-DRAWSTAV.CPP.md) · next: [MusicSpacingOptions.cpp](412-MusicSpacingOptions.cpp.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 33 (33 names) |
 | Static initializer | `__GLOBAL__sub_I_FCCarbonMenuCell.mm` at `0x1006ec7a4`, 688 bytes |
 | Types | static initializer 1, qualified function 8, C++ function 4, C function 2, Objective-C method 18 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 33 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 12, file-local 21 |
 | Main owners | `FCCarbonMenuCell` 18, `SoundFontSelect` 8, (unqualified) 7 |
 | Cold parts at the end of the code | 0 (0 bytes) |
@@ -24,41 +28,41 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x1006eafc8` | 216 | qualified function | hidden | `SoundFontSelect::SetToDefaultSoundFont()` | — | none |
-| `0x1006eb0a0` | 48 | qualified function | hidden | `SoundFontSelect::GetSoundFontFileRep()` | — | none |
-| `0x1006eb0d0` | 96 | qualified function | hidden | `SoundFontSelect::SetSoundFontFileRep(FSRef const&)` | — | 1. `FSRef const&` |
-| `0x1006eb130` | 260 | qualified function | hidden | `SoundFontSelect::SetSoundFontFileRep()` | — | none |
-| `0x1006eb234` | 160 | qualified function | hidden | `SoundFontSelect::GetSoundFontFileName()` | — | none |
-| `0x1006eb2d4` | 120 | qualified function | hidden | `SoundFontSelect::SelectedSoundFontExists()` | — | none |
-| `0x1006eb34c` | 64 | qualified function | hidden | `SoundFontSelect::IsValidSoundFont()` | — | none |
-| `0x1006eb38c` | 180 | qualified function | hidden | `SoundFontSelect::CopySoundFontName()` | — | none |
-| `0x1006eb440` | 676 | C++ function | hidden | `GetPatchPopupMenu(short, short, objc_object*, bool)` | — | 1. `short`<br>2. `short`<br>3. `objc_object*`<br>4. `bool` |
-| `0x1006eb6e4` | 156 | C++ function | hidden | `GetPatchNameForStaff(short, objc_object*)` | — | 1. `short`<br>2. `objc_object*` |
-| `0x1006eb780` | 652 | C++ function | hidden | `GetPatchNameFromPopup(FIN_PATCH const&, short, short, objc_object*)` | — | 1. `FIN_PATCH const&` (layout: [FIN_PATCH](record-layouts.md#layout-FIN_PATCH))<br>2. `short`<br>3. `short`<br>4. `objc_object*` |
-| `0x1006eba0c` | 60 | C++ function | hidden | `ResetPatchPopups()` | — | none |
-| `0x1006eba48` | 128 | Objective-C method | file-local | `-[FCCarbonMenuCell initTextCell:]` | `id` | initTextCell: `id` |
-| `0x1006ebac8` | 52 | Objective-C method | file-local | `-[FCCarbonMenuCell dealloc]` | `void` | none |
-| `0x1006ebafc` | 532 | Objective-C method | file-local | `-[FCCarbonMenuCell drawWithFrame:inView:]` | `void` | drawWithFrame: `struct CGRect` (layout: [CGRect](record-layouts.md#layout-CGRect))<br>inView: `id` |
-| `0x1006ebd10` | 96 | Objective-C method | file-local | `-[FCCarbonMenuCell hitTestForEvent:inRect:ofView:]` | `unsigned long long` | hitTestForEvent: `id`<br>inRect: `struct CGRect` (layout: [CGRect](record-layouts.md#layout-CGRect))<br>ofView: `id` |
-| `0x1006ebd70` | 1,328 | Objective-C method | file-local | `-[FCCarbonMenuCell trackMouse:inRect:ofView:untilMouseUp:]` | `bool` | trackMouse: `id`<br>inRect: `struct CGRect` (layout: [CGRect](record-layouts.md#layout-CGRect))<br>ofView: `id`<br>untilMouseUp: `bool` |
-| `0x1006ec2a0` | 160 | Objective-C method | file-local | `-[FCCarbonMenuCell convertGlobalPointToCarbonPoint:]` | `struct EHPOINT` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT)) | convertGlobalPointToCarbonPoint: `struct CGPoint` (layout: [CGPoint](record-layouts.md#layout-CGPoint)) |
-| `0x1006ec340` | 20 | Objective-C method | file-local | `-[FCCarbonMenuCell setFinPatch:]` | `void` | setFinPatch: `struct FIN_PATCH *` (layout: [FIN_PATCH](record-layouts.md#layout-FIN_PATCH)) |
-| `0x1006ec354` | 16 | Objective-C method | file-local | `-[FCCarbonMenuCell finPatch]` | `const struct FIN_PATCH *` (layout: [FIN_PATCH](record-layouts.md#layout-FIN_PATCH)) | none |
-| `0x1006ec364` | 16 | Objective-C method | file-local | `-[FCCarbonMenuCell setVirtualChannel:]` | `void` | setVirtualChannel: `long long` |
-| `0x1006ec374` | 16 | Objective-C method | file-local | `-[FCCarbonMenuCell virtualChannel]` | `long long` | none |
-| `0x1006ec384` | 16 | Objective-C method | file-local | `-[FCCarbonMenuCell setPlaybackRoute:]` | `void` | setPlaybackRoute: `short` |
-| `0x1006ec394` | 16 | Objective-C method | file-local | `-[FCCarbonMenuCell playbackRoute]` | `short` | none |
-| `0x1006ec3a4` | 12 | Objective-C method | file-local | `-[FCCarbonMenuCell setFinPatchText:]` | `void` | setFinPatchText: `id` |
-| `0x1006ec3b0` | 12 | Objective-C method | file-local | `-[FCCarbonMenuCell finPatchText]` | `id` | none |
-| `0x1006ec3bc` | 576 | Objective-C method | file-local | `-[FCCarbonMenuCell carbonMenuCell:carbonProcessCommand:]` | `void` | carbonMenuCell: `id`<br>carbonProcessCommand: `const struct EHICommand *` (layout: [EHICommand](record-layouts.md#layout-EHICommand)) |
-| `0x1006ec5fc` | 300 | Objective-C method | file-local | `-[FCCarbonMenuCell carbonMenuCell:carbonUpdateCommandStatus:]` | `int` | carbonMenuCell: `id`<br>carbonUpdateCommandStatus: `const struct EHICommand *` (layout: [EHICommand](record-layouts.md#layout-EHICommand)) |
-| `0x1006ec728` | 4 | Objective-C method | file-local | `-[FCCarbonMenuCell .cxx_destruct]` | `void` | none |
-| `0x1006ec72c` | 16 | Objective-C method | file-local | `-[FCCarbonMenuCell .cxx_construct]` | `id` | none |
-| `0x1006ec73c` | 52 | C function | file-local | `___cxx_global_array_dtor` | — | — |
-| `0x1006ec770` | 52 | C function | file-local | `___cxx_global_array_dtor.26` | — | — |
-| `0x1006ec7a4` | 688 | static initializer | file-local | `__GLOBAL__sub_I_FCCarbonMenuCell.mm` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1006eafc8` | 216 | qualified function | hidden | `SoundFontSelect::SetToDefaultSoundFont()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:411` |
+| `0x1006eb0a0` | 48 | qualified function | hidden | `SoundFontSelect::GetSoundFontFileRep()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:411` |
+| `0x1006eb0d0` | 96 | qualified function | hidden | `SoundFontSelect::SetSoundFontFileRep(FSRef const&)` | — | 1. `FSRef const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:411` |
+| `0x1006eb130` | 260 | qualified function | hidden | `SoundFontSelect::SetSoundFontFileRep()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:411` |
+| `0x1006eb234` | 160 | qualified function | hidden | `SoundFontSelect::GetSoundFontFileName()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:411` |
+| `0x1006eb2d4` | 120 | qualified function | hidden | `SoundFontSelect::SelectedSoundFontExists()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:411` |
+| `0x1006eb34c` | 64 | qualified function | hidden | `SoundFontSelect::IsValidSoundFont()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:411` |
+| `0x1006eb38c` | 180 | qualified function | hidden | `SoundFontSelect::CopySoundFontName()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:411` |
+| `0x1006eb440` | 676 | C++ function | hidden | `GetPatchPopupMenu(short, short, objc_object*, bool)` | — | 1. `short`<br>2. `short`<br>3. `objc_object*`<br>4. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:411` |
+| `0x1006eb6e4` | 156 | C++ function | hidden | `GetPatchNameForStaff(short, objc_object*)` | — | 1. `short`<br>2. `objc_object*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:411` |
+| `0x1006eb780` | 652 | C++ function | hidden | `GetPatchNameFromPopup(FIN_PATCH const&, short, short, objc_object*)` | — | 1. `FIN_PATCH const&` (layout: [FIN_PATCH](record-layouts.md#layout-FIN_PATCH))<br>2. `short`<br>3. `short`<br>4. `objc_object*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:411` |
+| `0x1006eba0c` | 60 | C++ function | hidden | `ResetPatchPopups()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:411` |
+| `0x1006eba48` | 128 | Objective-C method | file-local | `-[FCCarbonMenuCell initTextCell:]` | `id` | initTextCell: `id` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:411` |
+| `0x1006ebac8` | 52 | Objective-C method | file-local | `-[FCCarbonMenuCell dealloc]` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:411` |
+| `0x1006ebafc` | 532 | Objective-C method | file-local | `-[FCCarbonMenuCell drawWithFrame:inView:]` | `void` | drawWithFrame: `struct CGRect` (layout: [CGRect](record-layouts.md#layout-CGRect))<br>inView: `id` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:411` |
+| `0x1006ebd10` | 96 | Objective-C method | file-local | `-[FCCarbonMenuCell hitTestForEvent:inRect:ofView:]` | `unsigned long long` | hitTestForEvent: `id`<br>inRect: `struct CGRect` (layout: [CGRect](record-layouts.md#layout-CGRect))<br>ofView: `id` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:411` |
+| `0x1006ebd70` | 1,328 | Objective-C method | file-local | `-[FCCarbonMenuCell trackMouse:inRect:ofView:untilMouseUp:]` | `bool` | trackMouse: `id`<br>inRect: `struct CGRect` (layout: [CGRect](record-layouts.md#layout-CGRect))<br>ofView: `id`<br>untilMouseUp: `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:411` |
+| `0x1006ec2a0` | 160 | Objective-C method | file-local | `-[FCCarbonMenuCell convertGlobalPointToCarbonPoint:]` | `struct EHPOINT` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT)) | convertGlobalPointToCarbonPoint: `struct CGPoint` (layout: [CGPoint](record-layouts.md#layout-CGPoint)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:411` |
+| `0x1006ec340` | 20 | Objective-C method | file-local | `-[FCCarbonMenuCell setFinPatch:]` | `void` | setFinPatch: `struct FIN_PATCH *` (layout: [FIN_PATCH](record-layouts.md#layout-FIN_PATCH)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:411` |
+| `0x1006ec354` | 16 | Objective-C method | file-local | `-[FCCarbonMenuCell finPatch]` | `const struct FIN_PATCH *` (layout: [FIN_PATCH](record-layouts.md#layout-FIN_PATCH)) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:411` |
+| `0x1006ec364` | 16 | Objective-C method | file-local | `-[FCCarbonMenuCell setVirtualChannel:]` | `void` | setVirtualChannel: `long long` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:411` |
+| `0x1006ec374` | 16 | Objective-C method | file-local | `-[FCCarbonMenuCell virtualChannel]` | `long long` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:411` |
+| `0x1006ec384` | 16 | Objective-C method | file-local | `-[FCCarbonMenuCell setPlaybackRoute:]` | `void` | setPlaybackRoute: `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:411` |
+| `0x1006ec394` | 16 | Objective-C method | file-local | `-[FCCarbonMenuCell playbackRoute]` | `short` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:411` |
+| `0x1006ec3a4` | 12 | Objective-C method | file-local | `-[FCCarbonMenuCell setFinPatchText:]` | `void` | setFinPatchText: `id` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:411` |
+| `0x1006ec3b0` | 12 | Objective-C method | file-local | `-[FCCarbonMenuCell finPatchText]` | `id` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:411` |
+| `0x1006ec3bc` | 576 | Objective-C method | file-local | `-[FCCarbonMenuCell carbonMenuCell:carbonProcessCommand:]` | `void` | carbonMenuCell: `id`<br>carbonProcessCommand: `const struct EHICommand *` (layout: [EHICommand](record-layouts.md#layout-EHICommand)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:411` |
+| `0x1006ec5fc` | 300 | Objective-C method | file-local | `-[FCCarbonMenuCell carbonMenuCell:carbonUpdateCommandStatus:]` | `int` | carbonMenuCell: `id`<br>carbonUpdateCommandStatus: `const struct EHICommand *` (layout: [EHICommand](record-layouts.md#layout-EHICommand)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:411` |
+| `0x1006ec728` | 4 | Objective-C method | file-local | `-[FCCarbonMenuCell .cxx_destruct]` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:411` |
+| `0x1006ec72c` | 16 | Objective-C method | file-local | `-[FCCarbonMenuCell .cxx_construct]` | `id` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:411` |
+| `0x1006ec73c` | 52 | C function | file-local | `___cxx_global_array_dtor` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:411` |
+| `0x1006ec770` | 52 | C function | file-local | `___cxx_global_array_dtor.26` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:411` |
+| `0x1006ec7a4` | 688 | static initializer | file-local | `__GLOBAL__sub_I_FCCarbonMenuCell.mm` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:411` |
 
 ## Data in binary order
 

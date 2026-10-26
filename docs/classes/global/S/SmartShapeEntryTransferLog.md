@@ -1,10 +1,14 @@
 # `SmartShapeEntryTransferLog`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 4, destructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 32 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -27,13 +31,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10080a150` | `SmartShapeEntryTransferLog::~SmartShapeEntryTransferLog()` | destructor | none | none | [489](../../../source-files/489-MASSEDIT.CPP.md) |
-| `0x10080a960` | `SmartShapeEntryTransferLog::LogSSEntryTransfer(short, short, TENTRY const&, TENTRY&, LTGRAF&, short, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8` **slots** | [489](../../../source-files/489-MASSEDIT.CPP.md) |
-| `0x10080af08` | `SmartShapeEntryTransferLog::ProcessSSEntryLog()` | method | `unknown_return_t` **slot** | none | [489](../../../source-files/489-MASSEDIT.CPP.md) |
-| `0x10080afe0` | `SmartShapeEntryTransferLog::CopyEntryShapes(unsigned short, TENTRY const&, TENTRY&, short, short, LTGRAF&, bool&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [489](../../../source-files/489-MASSEDIT.CPP.md) |
-| `0x10080b1bc` | `SmartShapeEntryTransferLog::DoLeadingEntryShapes(unsigned short, TENTRY const&, SS_ENTRY_ENDPT const&, SS_ENTRY_ENDPT const&, TENTRY&, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [489](../../../source-files/489-MASSEDIT.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10080a150` | `SmartShapeEntryTransferLog::~SmartShapeEntryTransferLog()` | destructor | none | none | [489](../../../source-files/489-MASSEDIT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:489` |
+| `0x10080a960` | `SmartShapeEntryTransferLog::LogSSEntryTransfer(short, short, TENTRY const&, TENTRY&, LTGRAF&, short, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8` **slots** | [489](../../../source-files/489-MASSEDIT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:489` |
+| `0x10080af08` | `SmartShapeEntryTransferLog::ProcessSSEntryLog()` | method | `unknown_return_t` **slot** | none | [489](../../../source-files/489-MASSEDIT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:489` |
+| `0x10080afe0` | `SmartShapeEntryTransferLog::CopyEntryShapes(unsigned short, TENTRY const&, TENTRY&, short, short, LTGRAF&, bool&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [489](../../../source-files/489-MASSEDIT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:489` |
+| `0x10080b1bc` | `SmartShapeEntryTransferLog::DoLeadingEntryShapes(unsigned short, TENTRY const&, SS_ENTRY_ENDPT const&, SS_ENTRY_ENDPT const&, TENTRY&, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [489](../../../source-files/489-MASSEDIT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:489` |
 
 <a id="header"></a>
 

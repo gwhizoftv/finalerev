@@ -1,10 +1,14 @@
 # `MacFontInfo`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 6, constructor 3, destructor 2, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 56 bytes (exact) | `std::vector<MacFontInfo>` holds `SIZE_MAX / 56` |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -30,18 +34,18 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1000eda48` | `MacFontInfo::MacFontInfo(MacFontInfo const&)` | constructor | none | `a1` **slots** | [57](../../../source-files/057-MacFontMenu.cpp.md) |
-| `0x1000edad8` | `MacFontInfo::operator=(MacFontInfo const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [57](../../../source-files/057-MacFontMenu.cpp.md) |
-| `0x1000edb64` | `MacFontInfo::MacFontInfo(NSString*)` | constructor | none | `a1` **slots** | [57](../../../source-files/057-MacFontMenu.cpp.md) |
-| `0x1000edd74` | `MacFontInfo::SetPostScriptName(NSString*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [57](../../../source-files/057-MacFontMenu.cpp.md) |
-| `0x1000edda8` | `MacFontInfo::~MacFontInfo()` | destructor | none | none | [57](../../../source-files/057-MacFontMenu.cpp.md) |
-| `0x1000ede0c` | `MacFontInfo::GetFontNameForEFONTINFO() const` | method | `unknown_return_t` **slot** | none | [57](../../../source-files/057-MacFontMenu.cpp.md) |
-| `0x1000edef8` | `MacFontInfo::GetDisplayName() const` | method | `unknown_return_t` **slot** | none | [57](../../../source-files/057-MacFontMenu.cpp.md) |
-| `0x1000edf98` | `MacFontInfo::GetFontNameForEFONTINFO(FinUString&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [57](../../../source-files/057-MacFontMenu.cpp.md) |
-| `0x1000ee01c` | `MacFontInfo::GetDisplayName(FinUString&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [57](../../../source-files/057-MacFontMenu.cpp.md) |
-| `0x1000ee0a0` | `MacFontInfo::GetFamilyName(FinUString&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [57](../../../source-files/057-MacFontMenu.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1000eda48` | `MacFontInfo::MacFontInfo(MacFontInfo const&)` | constructor | none | `a1` **slots** | [57](../../../source-files/057-MacFontMenu.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:57` |
+| `0x1000edad8` | `MacFontInfo::operator=(MacFontInfo const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [57](../../../source-files/057-MacFontMenu.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:57` |
+| `0x1000edb64` | `MacFontInfo::MacFontInfo(NSString*)` | constructor | none | `a1` **slots** | [57](../../../source-files/057-MacFontMenu.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:57` |
+| `0x1000edd74` | `MacFontInfo::SetPostScriptName(NSString*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [57](../../../source-files/057-MacFontMenu.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:57` |
+| `0x1000edda8` | `MacFontInfo::~MacFontInfo()` | destructor | none | none | [57](../../../source-files/057-MacFontMenu.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:57` |
+| `0x1000ede0c` | `MacFontInfo::GetFontNameForEFONTINFO() const` | method | `unknown_return_t` **slot** | none | [57](../../../source-files/057-MacFontMenu.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:57` |
+| `0x1000edef8` | `MacFontInfo::GetDisplayName() const` | method | `unknown_return_t` **slot** | none | [57](../../../source-files/057-MacFontMenu.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:57` |
+| `0x1000edf98` | `MacFontInfo::GetFontNameForEFONTINFO(FinUString&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [57](../../../source-files/057-MacFontMenu.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:57` |
+| `0x1000ee01c` | `MacFontInfo::GetDisplayName(FinUString&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [57](../../../source-files/057-MacFontMenu.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:57` |
+| `0x1000ee0a0` | `MacFontInfo::GetFamilyName(FinUString&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [57](../../../source-files/057-MacFontMenu.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:57` |
 
 <a id="header"></a>
 

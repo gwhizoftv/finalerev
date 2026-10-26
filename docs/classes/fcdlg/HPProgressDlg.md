@@ -1,10 +1,14 @@
 # `fcdlg::HPProgressDlg`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 8, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028d9b60`, 75 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinaleDialog` (public) | typeinfo |
@@ -98,17 +102,17 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10017eaf8` | `fcdlg::HPProgressDlg::~HPProgressDlg()` | destructor | none | none | [87](../../source-files/087-FRETITEMSDIALOG.CPP.md) |
-| `0x100224180` | `fcdlg::HPProgressDlg::GetInstance()` | method | `unknown_return_t` **slot** | none | [124](../../source-files/124-HPProgressBar.cpp.md) |
-| `0x100224214` | `fcdlg::HPProgressDlg::ShowWindow(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [124](../../source-files/124-HPProgressBar.cpp.md) |
-| `0x100224310` | `fcdlg::HPProgressDlg::SetProgress(humanplayback::ProgressStage, double)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [124](../../source-files/124-HPProgressBar.cpp.md) |
-| `0x1002246dc` | `fcdlg::HPProgressDlg::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [124](../../source-files/124-HPProgressBar.cpp.md) |
-| `0x1002247b4` | `fcdlg::HPProgressDlg::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [124](../../source-files/124-HPProgressBar.cpp.md) |
-| `0x1002247d8` | `fcdlg::HPProgressDlg::SetTextAndPosition(FinUString const&, double)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [124](../../source-files/124-HPProgressBar.cpp.md) |
-| `0x100224a04` | `fcdlg::HPProgressDlg::AddToPosition(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [124](../../source-files/124-HPProgressBar.cpp.md) |
-| `0x100224ac0` | `fcdlg::HPProgressDlg::UpdateUIElements(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [124](../../source-files/124-HPProgressBar.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10017eaf8` | `fcdlg::HPProgressDlg::~HPProgressDlg()` | destructor | none | none | [87](../../source-files/087-FRETITEMSDIALOG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:87` |
+| `0x100224180` | `fcdlg::HPProgressDlg::GetInstance()` | method | `unknown_return_t` **slot** | none | [124](../../source-files/124-HPProgressBar.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:124` |
+| `0x100224214` | `fcdlg::HPProgressDlg::ShowWindow(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [124](../../source-files/124-HPProgressBar.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:124` |
+| `0x100224310` | `fcdlg::HPProgressDlg::SetProgress(humanplayback::ProgressStage, double)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [124](../../source-files/124-HPProgressBar.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:124` |
+| `0x1002246dc` | `fcdlg::HPProgressDlg::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [124](../../source-files/124-HPProgressBar.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:124` |
+| `0x1002247b4` | `fcdlg::HPProgressDlg::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [124](../../source-files/124-HPProgressBar.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:124` |
+| `0x1002247d8` | `fcdlg::HPProgressDlg::SetTextAndPosition(FinUString const&, double)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [124](../../source-files/124-HPProgressBar.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:124` |
+| `0x100224a04` | `fcdlg::HPProgressDlg::AddToPosition(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [124](../../source-files/124-HPProgressBar.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:124` |
+| `0x100224ac0` | `fcdlg::HPProgressDlg::UpdateUIElements(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [124](../../source-files/124-HPProgressBar.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:124` |
 
 ## Static members
 

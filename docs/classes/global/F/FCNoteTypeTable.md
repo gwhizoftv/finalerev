@@ -1,10 +1,14 @@
 # `FCNoteTypeTable`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | destructor 2, method 2, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x10290e610`, 22 slots in its first group | decoded vtable |
 | Base classes | `FCEditableTable` (public) | typeinfo |
@@ -45,12 +49,12 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1001758bc` | `FCNoteTypeTable::~FCNoteTypeTable()` | destructor | none | none | [82](../../../source-files/082-PartFormatting.cpp.md) |
-| `0x1009c98a4` | `FCNoteTypeTable::FCNoteTypeTable()` | constructor | none | none | [585](../../../source-files/585-ScoreManagerDlgMac.mm.md) |
-| `0x1009c9934` | `FCNoteTypeTable::CalcInitialSize(short&, short&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [585](../../../source-files/585-ScoreManagerDlgMac.mm.md) |
-| `0x1009c9944` | `FCNoteTypeTable::SetInitialOptions()` | method | `unknown_return_t` **slot** | none | [585](../../../source-files/585-ScoreManagerDlgMac.mm.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1001758bc` | `FCNoteTypeTable::~FCNoteTypeTable()` | destructor | none | none | [82](../../../source-files/082-PartFormatting.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:82` |
+| `0x1009c98a4` | `FCNoteTypeTable::FCNoteTypeTable()` | constructor | none | none | [585](../../../source-files/585-ScoreManagerDlgMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:585` |
+| `0x1009c9934` | `FCNoteTypeTable::CalcInitialSize(short&, short&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [585](../../../source-files/585-ScoreManagerDlgMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:585` |
+| `0x1009c9944` | `FCNoteTypeTable::SetInitialOptions()` | method | `unknown_return_t` **slot** | none | [585](../../../source-files/585-ScoreManagerDlgMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:585` |
 
 <a id="header"></a>
 

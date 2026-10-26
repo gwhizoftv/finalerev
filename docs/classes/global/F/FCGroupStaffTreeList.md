@@ -1,10 +1,14 @@
 # `FCGroupStaffTreeList`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 7, destructor 2, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 144 bytes (allocation) | `operator new(144)` before its constructor |
 | Polymorphic | yes: vtable `0x1028f1850`, 2 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -25,17 +29,17 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100572ff4` | `FCGroupStaffTreeList::FCGroupStaffTreeList()` | constructor | none | none | [314](../../../source-files/314-SelectDialog.cpp.md) |
-| `0x100573088` | `FCGroupStaffTreeList::~FCGroupStaffTreeList()` | destructor | none | none | [314](../../../source-files/314-SelectDialog.cpp.md) |
-| `0x100805838` | `FCGroupStaffTreeList::LoadScoreList(FCPartSpec const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [486](../../../source-files/486-ELAPSED.CPP.md) |
-| `0x100805fc4` | `FCGroupStaffTreeList::LoadPartList(FCPartSpec const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [486](../../../source-files/486-ELAPSED.CPP.md) |
-| `0x1008064bc` | `FCGroupStaffTreeList::SavePartList(FCPartSpec&, FCTreeControl const*) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [486](../../../source-files/486-ELAPSED.CPP.md) |
-| `0x1008067d4` | `FCGroupStaffTreeList::ClearSelectedGroupNum(FCTreeControl*) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [486](../../../source-files/486-ELAPSED.CPP.md) |
-| `0x1008068fc` | `FCGroupStaffTreeList::InitializeTreeCtrl(FCTreeControl*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [486](../../../source-files/486-ELAPSED.CPP.md) |
-| `0x100806944` | `FCGroupStaffTreeList::InsertChildren(FCTreeControlItem&, FCGroupStaffTreeItem*, FCTreeControl*, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [486](../../../source-files/486-ELAPSED.CPP.md) |
-| `0x100806a38` | `FCGroupStaffTreeList::InsertGroupStaffTreeItem(FCTreeControlItem&, FCGroupStaffTreeItem*, FCTreeControl*, bool, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [486](../../../source-files/486-ELAPSED.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100572ff4` | `FCGroupStaffTreeList::FCGroupStaffTreeList()` | constructor | none | none | [314](../../../source-files/314-SelectDialog.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x100573088` | `FCGroupStaffTreeList::~FCGroupStaffTreeList()` | destructor | none | none | [314](../../../source-files/314-SelectDialog.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x100805838` | `FCGroupStaffTreeList::LoadScoreList(FCPartSpec const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [486](../../../source-files/486-ELAPSED.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:486` |
+| `0x100805fc4` | `FCGroupStaffTreeList::LoadPartList(FCPartSpec const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [486](../../../source-files/486-ELAPSED.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:486` |
+| `0x1008064bc` | `FCGroupStaffTreeList::SavePartList(FCPartSpec&, FCTreeControl const*) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [486](../../../source-files/486-ELAPSED.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:486` |
+| `0x1008067d4` | `FCGroupStaffTreeList::ClearSelectedGroupNum(FCTreeControl*) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [486](../../../source-files/486-ELAPSED.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:486` |
+| `0x1008068fc` | `FCGroupStaffTreeList::InitializeTreeCtrl(FCTreeControl*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [486](../../../source-files/486-ELAPSED.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:486` |
+| `0x100806944` | `FCGroupStaffTreeList::InsertChildren(FCTreeControlItem&, FCGroupStaffTreeItem*, FCTreeControl*, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [486](../../../source-files/486-ELAPSED.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:486` |
+| `0x100806a38` | `FCGroupStaffTreeList::InsertGroupStaffTreeItem(FCTreeControlItem&, FCGroupStaffTreeItem*, FCTreeControl*, bool, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [486](../../../source-files/486-ELAPSED.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:486` |
 
 <a id="header"></a>
 

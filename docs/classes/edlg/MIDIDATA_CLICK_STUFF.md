@@ -1,10 +1,14 @@
 # `edlg::MIDIDATA_CLICK_STUFF`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 4 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 8 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -28,12 +32,12 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1004c2000` | `edlg::MIDIDATA_CLICK_STUFF::SetDlgClickData(EDLG, short, short, short, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [278](../../source-files/278-CLICKOPT.CPP.md) |
-| `0x1004c23a4` | `edlg::MIDIDATA_CLICK_STUFF::GetDlgClickData(EDLG, HYPERCLICK_TYPE)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [278](../../source-files/278-CLICKOPT.CPP.md) |
-| `0x1004c265c` | `edlg::MIDIDATA_CLICK_STUFF::GetOptionsClickData(HYPERCLICK_TYPE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [278](../../source-files/278-CLICKOPT.CPP.md) |
-| `0x1004c283c` | `edlg::MIDIDATA_CLICK_STUFF::SetOptionsClickData(PlaybackOptions&, HYPERCLICK_TYPE) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [278](../../source-files/278-CLICKOPT.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1004c2000` | `edlg::MIDIDATA_CLICK_STUFF::SetDlgClickData(EDLG, short, short, short, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [278](../../source-files/278-CLICKOPT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:278` |
+| `0x1004c23a4` | `edlg::MIDIDATA_CLICK_STUFF::GetDlgClickData(EDLG, HYPERCLICK_TYPE)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [278](../../source-files/278-CLICKOPT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:278` |
+| `0x1004c265c` | `edlg::MIDIDATA_CLICK_STUFF::GetOptionsClickData(HYPERCLICK_TYPE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [278](../../source-files/278-CLICKOPT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:278` |
+| `0x1004c283c` | `edlg::MIDIDATA_CLICK_STUFF::SetOptionsClickData(PlaybackOptions&, HYPERCLICK_TYPE) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [278](../../source-files/278-CLICKOPT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:278` |
 
 <a id="header"></a>
 

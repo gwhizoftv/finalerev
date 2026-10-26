@@ -1,10 +1,14 @@
 # `humanplayback::InfoMIDIData`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | destructor 2, constructor 1, method 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 60 bytes | |
 | Polymorphic | yes: vtable `0x1029101b0`, 2 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -40,11 +44,11 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100a6ad38` | `humanplayback::InfoMIDIData::InfoMIDIData()` | constructor | none | none | [607](../../source-files/607-FretBoardMarkup.cpp.md) |
-| `0x100a6ad70` | `humanplayback::InfoMIDIData::~InfoMIDIData()` | destructor | none | none | [607](../../source-files/607-FretBoardMarkup.cpp.md) |
-| `0x100a6ad84` | `humanplayback::InfoMIDIData::startsBefore(humanplayback::InfoExpression const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [607](../../source-files/607-FretBoardMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100a6ad38` | `humanplayback::InfoMIDIData::InfoMIDIData()` | constructor | none | none | [607](../../source-files/607-FretBoardMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:607` |
+| `0x100a6ad70` | `humanplayback::InfoMIDIData::~InfoMIDIData()` | destructor | none | none | [607](../../source-files/607-FretBoardMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:607` |
+| `0x100a6ad84` | `humanplayback::InfoMIDIData::startsBefore(humanplayback::InfoExpression const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [607](../../source-files/607-FretBoardMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:607` |
 
 <a id="header"></a>
 

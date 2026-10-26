@@ -1,10 +1,14 @@
 # `MIDI_OUT_DEV`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 6, destructor 3, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028d2ac0`, 10 slots in its first group | decoded vtable |
 | Base classes | `VIRTUAL_OUT_DEV` (public) | typeinfo |
@@ -33,16 +37,16 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100024de8` | `MIDI_OUT_DEV::GetType()` | method | `unknown_return_t` **slot** | none | [13](../../../source-files/013-MusicWindowController.mm.md) |
-| `0x100125ab8` | `MIDI_OUT_DEV::MIDI_OUT_DEV()` | constructor | none | none | [69](../../../source-files/069-MDOUTDEV.CPP.md) |
-| `0x100125af0` | `MIDI_OUT_DEV::~MIDI_OUT_DEV()` | destructor | none | none | [69](../../../source-files/069-MDOUTDEV.CPP.md) |
-| `0x100125b0c` | `MIDI_OUT_DEV::LogKeyEvent(emidi::MIDIPACKET const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [69](../../../source-files/069-MDOUTDEV.CPP.md) |
-| `0x100125b64` | `MIDI_OUT_DEV::TurnOffAllNotes()` | method | `unknown_return_t` **slot** | none | [69](../../../source-files/069-MDOUTDEV.CPP.md) |
-| `0x100125c80` | `MIDI_OUT_DEV::TurnOffLoggedNotes()` | method | `unknown_return_t` **slot** | none | [69](../../../source-files/069-MDOUTDEV.CPP.md) |
-| `0x100125d5c` | `MIDI_OUT_DEV::SendNoteOffChannelMsg(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [69](../../../source-files/069-MDOUTDEV.CPP.md) |
-| `0x100126298` | `MIDI_OUT_DEV::TransmitPacketToOS(emidi::MIDIPACKET const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [69](../../../source-files/069-MDOUTDEV.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100024de8` | `MIDI_OUT_DEV::GetType()` | method | `unknown_return_t` **slot** | none | [13](../../../source-files/013-MusicWindowController.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:13` |
+| `0x100125ab8` | `MIDI_OUT_DEV::MIDI_OUT_DEV()` | constructor | none | none | [69](../../../source-files/069-MDOUTDEV.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:69` |
+| `0x100125af0` | `MIDI_OUT_DEV::~MIDI_OUT_DEV()` | destructor | none | none | [69](../../../source-files/069-MDOUTDEV.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:69` |
+| `0x100125b0c` | `MIDI_OUT_DEV::LogKeyEvent(emidi::MIDIPACKET const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [69](../../../source-files/069-MDOUTDEV.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:69` |
+| `0x100125b64` | `MIDI_OUT_DEV::TurnOffAllNotes()` | method | `unknown_return_t` **slot** | none | [69](../../../source-files/069-MDOUTDEV.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:69` |
+| `0x100125c80` | `MIDI_OUT_DEV::TurnOffLoggedNotes()` | method | `unknown_return_t` **slot** | none | [69](../../../source-files/069-MDOUTDEV.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:69` |
+| `0x100125d5c` | `MIDI_OUT_DEV::SendNoteOffChannelMsg(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [69](../../../source-files/069-MDOUTDEV.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:69` |
+| `0x100126298` | `MIDI_OUT_DEV::TransmitPacketToOS(emidi::MIDIPACKET const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [69](../../../source-files/069-MDOUTDEV.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:69` |
 
 <a id="header"></a>
 

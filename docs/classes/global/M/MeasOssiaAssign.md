@@ -1,10 +1,14 @@
 # `MeasOssiaAssign`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 22 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 136 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -29,30 +33,30 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10036f484` | `MeasOssiaAssign::LoadMeasOssiaAssign(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [204](../../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x10036f4ac` | `MeasOssiaAssign::LoadMeasOssiaAssign(short, short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [204](../../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x10036f4c4` | `MeasOssiaAssign::SaveMeasOssiaAssign(short, short, short, bool, LINK_ITEMS_TYPE) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [204](../../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x10036f6a8` | `MeasOssiaAssign::SetLinkState(SET_LINK_STATE, short, short, short, LINK_ITEMS_TYPE)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [204](../../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x10036f7c0` | `MeasOssiaAssign::Delete(short, short, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [204](../../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x10036f92c` | `MeasOssiaAssign::Sweep(short&, short, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [204](../../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x10036f9ac` | `MeasOssiaAssign::Delete(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [204](../../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x10036f9c4` | `MeasOssiaAssign::CopyReplace(short, short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [204](../../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x10036f9e8` | `MeasOssiaAssign::MoveReplace(short, short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [204](../../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x10036fa0c` | `MeasOssiaAssign::SweepAll(short&, short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [204](../../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x10036fa8c` | `MeasOssiaAssign::GetLinkState(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [204](../../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x10036fb3c` | `MeasOssiaAssign::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [204](../../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x100769a48` | `MeasOssiaAssign::LoadMask(MeasOssiaAssign&, short, short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [444](../../../source-files/444-MeasOssiaAssignMarkup.cpp.md) |
-| `0x100769af4` | `MeasOssiaAssign::GetMeasOssiaAssignSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [444](../../../source-files/444-MeasOssiaAssignMarkup.cpp.md) |
-| `0x100769b60` | `MeasOssiaAssign::SetArbnum(MeasOssiaAssign&, MeasOssiaAssign&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [444](../../../source-files/444-MeasOssiaAssignMarkup.cpp.md) |
-| `0x100769b94` | `MeasOssiaAssign::SetTopAdd(MeasOssiaAssign&, MeasOssiaAssign&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [444](../../../source-files/444-MeasOssiaAssignMarkup.cpp.md) |
-| `0x100769bc8` | `MeasOssiaAssign::SetLeftAdd(MeasOssiaAssign&, MeasOssiaAssign&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [444](../../../source-files/444-MeasOssiaAssignMarkup.cpp.md) |
-| `0x100769bfc` | `MeasOssiaAssign::SetHidden(MeasOssiaAssign&, MeasOssiaAssign&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [444](../../../source-files/444-MeasOssiaAssignMarkup.cpp.md) |
-| `0x100769c28` | `MeasOssiaAssign::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [444](../../../source-files/444-MeasOssiaAssignMarkup.cpp.md) |
-| `0x100769e0c` | `MeasOssiaAssign::CreateMeasOssiaAssign(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [444](../../../source-files/444-MeasOssiaAssignMarkup.cpp.md) |
-| `0x10076a01c` | `MeasOssiaAssign::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [444](../../../source-files/444-MeasOssiaAssignMarkup.cpp.md) |
-| `0x10076a0b0` | `MeasOssiaAssign::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, short, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [444](../../../source-files/444-MeasOssiaAssignMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10036f484` | `MeasOssiaAssign::LoadMeasOssiaAssign(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [204](../../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036f4ac` | `MeasOssiaAssign::LoadMeasOssiaAssign(short, short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [204](../../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036f4c4` | `MeasOssiaAssign::SaveMeasOssiaAssign(short, short, short, bool, LINK_ITEMS_TYPE) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [204](../../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036f6a8` | `MeasOssiaAssign::SetLinkState(SET_LINK_STATE, short, short, short, LINK_ITEMS_TYPE)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [204](../../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036f7c0` | `MeasOssiaAssign::Delete(short, short, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [204](../../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036f92c` | `MeasOssiaAssign::Sweep(short&, short, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [204](../../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036f9ac` | `MeasOssiaAssign::Delete(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [204](../../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036f9c4` | `MeasOssiaAssign::CopyReplace(short, short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [204](../../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036f9e8` | `MeasOssiaAssign::MoveReplace(short, short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [204](../../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036fa0c` | `MeasOssiaAssign::SweepAll(short&, short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [204](../../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036fa8c` | `MeasOssiaAssign::GetLinkState(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [204](../../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036fb3c` | `MeasOssiaAssign::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [204](../../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x100769a48` | `MeasOssiaAssign::LoadMask(MeasOssiaAssign&, short, short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [444](../../../source-files/444-MeasOssiaAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:444` |
+| `0x100769af4` | `MeasOssiaAssign::GetMeasOssiaAssignSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [444](../../../source-files/444-MeasOssiaAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:444` |
+| `0x100769b60` | `MeasOssiaAssign::SetArbnum(MeasOssiaAssign&, MeasOssiaAssign&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [444](../../../source-files/444-MeasOssiaAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:444` |
+| `0x100769b94` | `MeasOssiaAssign::SetTopAdd(MeasOssiaAssign&, MeasOssiaAssign&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [444](../../../source-files/444-MeasOssiaAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:444` |
+| `0x100769bc8` | `MeasOssiaAssign::SetLeftAdd(MeasOssiaAssign&, MeasOssiaAssign&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [444](../../../source-files/444-MeasOssiaAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:444` |
+| `0x100769bfc` | `MeasOssiaAssign::SetHidden(MeasOssiaAssign&, MeasOssiaAssign&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [444](../../../source-files/444-MeasOssiaAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:444` |
+| `0x100769c28` | `MeasOssiaAssign::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [444](../../../source-files/444-MeasOssiaAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:444` |
+| `0x100769e0c` | `MeasOssiaAssign::CreateMeasOssiaAssign(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [444](../../../source-files/444-MeasOssiaAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:444` |
+| `0x10076a01c` | `MeasOssiaAssign::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [444](../../../source-files/444-MeasOssiaAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:444` |
+| `0x10076a0b0` | `MeasOssiaAssign::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, short, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [444](../../../source-files/444-MeasOssiaAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:444` |
 
 ## Static members
 

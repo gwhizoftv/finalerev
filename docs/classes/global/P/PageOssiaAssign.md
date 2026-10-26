@@ -1,10 +1,14 @@
 # `PageOssiaAssign`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 20 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 12 bytes (exact) | `std::vector<PageOssiaAssign>` holds `SIZE_MAX / 12` |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -30,28 +34,28 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10036fb78` | `PageOssiaAssign::LoadPageOssiaAssign(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [204](../../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x10036fb9c` | `PageOssiaAssign::LoadPageOssiaAssign(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [204](../../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x10036fbb0` | `PageOssiaAssign::SavePageOssiaAssign(short, short, bool, LINK_ITEMS_TYPE) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [204](../../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x10036fd9c` | `PageOssiaAssign::SetLinkState(SET_LINK_STATE, short, short, LINK_ITEMS_TYPE)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [204](../../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x10036fec4` | `PageOssiaAssign::Delete(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [204](../../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x10036fed8` | `PageOssiaAssign::Delete(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [204](../../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x10036fee8` | `PageOssiaAssign::Exists(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [204](../../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x10036fef8` | `PageOssiaAssign::Sweep(short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [204](../../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x10036ff60` | `PageOssiaAssign::GetLinkState(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [204](../../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x100888828` | `PageOssiaAssign::GetPageOssiaAssignSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [525](../../../source-files/525-PageOssiaAssignMarkup.cpp.md) |
-| `0x100888894` | `PageOssiaAssign::LoadMask(PageOssiaAssign&, short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [525](../../../source-files/525-PageOssiaAssignMarkup.cpp.md) |
-| `0x100888918` | `PageOssiaAssign::SetArbnum(PageOssiaAssign&, PageOssiaAssign&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [525](../../../source-files/525-PageOssiaAssignMarkup.cpp.md) |
-| `0x10088894c` | `PageOssiaAssign::SetTopAdd(PageOssiaAssign&, PageOssiaAssign&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [525](../../../source-files/525-PageOssiaAssignMarkup.cpp.md) |
-| `0x100888980` | `PageOssiaAssign::SetLeftAdd(PageOssiaAssign&, PageOssiaAssign&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [525](../../../source-files/525-PageOssiaAssignMarkup.cpp.md) |
-| `0x1008889b4` | `PageOssiaAssign::SetMwidth(PageOssiaAssign&, PageOssiaAssign&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [525](../../../source-files/525-PageOssiaAssignMarkup.cpp.md) |
-| `0x1008889e8` | `PageOssiaAssign::SetHidden(PageOssiaAssign&, PageOssiaAssign&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [525](../../../source-files/525-PageOssiaAssignMarkup.cpp.md) |
-| `0x100888a14` | `PageOssiaAssign::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [525](../../../source-files/525-PageOssiaAssignMarkup.cpp.md) |
-| `0x100888c4c` | `PageOssiaAssign::CreatePageOssiaAssign(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [525](../../../source-files/525-PageOssiaAssignMarkup.cpp.md) |
-| `0x100888e28` | `PageOssiaAssign::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [525](../../../source-files/525-PageOssiaAssignMarkup.cpp.md) |
-| `0x100888eb0` | `PageOssiaAssign::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [525](../../../source-files/525-PageOssiaAssignMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10036fb78` | `PageOssiaAssign::LoadPageOssiaAssign(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [204](../../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036fb9c` | `PageOssiaAssign::LoadPageOssiaAssign(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [204](../../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036fbb0` | `PageOssiaAssign::SavePageOssiaAssign(short, short, bool, LINK_ITEMS_TYPE) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [204](../../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036fd9c` | `PageOssiaAssign::SetLinkState(SET_LINK_STATE, short, short, LINK_ITEMS_TYPE)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [204](../../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036fec4` | `PageOssiaAssign::Delete(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [204](../../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036fed8` | `PageOssiaAssign::Delete(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [204](../../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036fee8` | `PageOssiaAssign::Exists(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [204](../../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036fef8` | `PageOssiaAssign::Sweep(short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [204](../../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036ff60` | `PageOssiaAssign::GetLinkState(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [204](../../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x100888828` | `PageOssiaAssign::GetPageOssiaAssignSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [525](../../../source-files/525-PageOssiaAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:525` |
+| `0x100888894` | `PageOssiaAssign::LoadMask(PageOssiaAssign&, short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [525](../../../source-files/525-PageOssiaAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:525` |
+| `0x100888918` | `PageOssiaAssign::SetArbnum(PageOssiaAssign&, PageOssiaAssign&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [525](../../../source-files/525-PageOssiaAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:525` |
+| `0x10088894c` | `PageOssiaAssign::SetTopAdd(PageOssiaAssign&, PageOssiaAssign&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [525](../../../source-files/525-PageOssiaAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:525` |
+| `0x100888980` | `PageOssiaAssign::SetLeftAdd(PageOssiaAssign&, PageOssiaAssign&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [525](../../../source-files/525-PageOssiaAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:525` |
+| `0x1008889b4` | `PageOssiaAssign::SetMwidth(PageOssiaAssign&, PageOssiaAssign&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [525](../../../source-files/525-PageOssiaAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:525` |
+| `0x1008889e8` | `PageOssiaAssign::SetHidden(PageOssiaAssign&, PageOssiaAssign&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [525](../../../source-files/525-PageOssiaAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:525` |
+| `0x100888a14` | `PageOssiaAssign::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [525](../../../source-files/525-PageOssiaAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:525` |
+| `0x100888c4c` | `PageOssiaAssign::CreatePageOssiaAssign(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [525](../../../source-files/525-PageOssiaAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:525` |
+| `0x100888e28` | `PageOssiaAssign::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [525](../../../source-files/525-PageOssiaAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:525` |
+| `0x100888eb0` | `PageOssiaAssign::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [525](../../../source-files/525-PageOssiaAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:525` |
 
 ## Static members
 

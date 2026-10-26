@@ -1,10 +1,14 @@
 # `TupletOptions`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 17 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 38 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -30,25 +34,25 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1004f7c14` | `TupletOptions::GetTupletOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [294](../../../source-files/294-TupletOptions.cpp.md) |
-| `0x1004f7c58` | `TupletOptions::SetTupMaxSlope(TupletOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [294](../../../source-files/294-TupletOptions.cpp.md) |
-| `0x1004f7c84` | `TupletOptions::SetTupLineWidth(TupletOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [294](../../../source-files/294-TupletOptions.cpp.md) |
-| `0x1004f7cb0` | `TupletOptions::SetTupNUpstemOffset(TupletOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [294](../../../source-files/294-TupletOptions.cpp.md) |
-| `0x1004f7cdc` | `TupletOptions::SetTupNDownstemOffset(TupletOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [294](../../../source-files/294-TupletOptions.cpp.md) |
-| `0x1004f7d08` | `TupletOptions::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [294](../../../source-files/294-TupletOptions.cpp.md) |
-| `0x1004f7eec` | `TupletOptions::CreateTupletOptions(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [294](../../../source-files/294-TupletOptions.cpp.md) |
-| `0x1004f80a8` | `TupletOptions::Load()` | method | `unknown_return_t` **slot** | none | [294](../../../source-files/294-TupletOptions.cpp.md) |
-| `0x1004f811c` | `TupletOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [294](../../../source-files/294-TupletOptions.cpp.md) |
-| `0x1004f81ec` | `TupletOptions::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [294](../../../source-files/294-TupletOptions.cpp.md) |
-| `0x1004f83a4` | `TupletOptions::Reset()` | method | `unknown_return_t` **slot** | none | [294](../../../source-files/294-TupletOptions.cpp.md) |
-| `0x1004f83dc` | `TupletOptions::Save() const` | method | `unknown_return_t` **slot** | none | [294](../../../source-files/294-TupletOptions.cpp.md) |
-| `0x1004f842c` | `TupletOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [294](../../../source-files/294-TupletOptions.cpp.md) |
-| `0x1004f86b8` | `TupletOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [294](../../../source-files/294-TupletOptions.cpp.md) |
-| `0x1004f8978` | `TupletOptions::InitializeLibIOList() const` | method | `unknown_return_t` **slot** | none | [294](../../../source-files/294-TupletOptions.cpp.md) |
-| `0x1004f8bf4` | `TupletOptions::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [294](../../../source-files/294-TupletOptions.cpp.md) |
-| `0x1004f8c80` | `TupletOptions::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [294](../../../source-files/294-TupletOptions.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1004f7c14` | `TupletOptions::GetTupletOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [294](../../../source-files/294-TupletOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:294` |
+| `0x1004f7c58` | `TupletOptions::SetTupMaxSlope(TupletOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [294](../../../source-files/294-TupletOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:294` |
+| `0x1004f7c84` | `TupletOptions::SetTupLineWidth(TupletOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [294](../../../source-files/294-TupletOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:294` |
+| `0x1004f7cb0` | `TupletOptions::SetTupNUpstemOffset(TupletOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [294](../../../source-files/294-TupletOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:294` |
+| `0x1004f7cdc` | `TupletOptions::SetTupNDownstemOffset(TupletOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [294](../../../source-files/294-TupletOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:294` |
+| `0x1004f7d08` | `TupletOptions::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [294](../../../source-files/294-TupletOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:294` |
+| `0x1004f7eec` | `TupletOptions::CreateTupletOptions(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [294](../../../source-files/294-TupletOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:294` |
+| `0x1004f80a8` | `TupletOptions::Load()` | method | `unknown_return_t` **slot** | none | [294](../../../source-files/294-TupletOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:294` |
+| `0x1004f811c` | `TupletOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [294](../../../source-files/294-TupletOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:294` |
+| `0x1004f81ec` | `TupletOptions::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [294](../../../source-files/294-TupletOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:294` |
+| `0x1004f83a4` | `TupletOptions::Reset()` | method | `unknown_return_t` **slot** | none | [294](../../../source-files/294-TupletOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:294` |
+| `0x1004f83dc` | `TupletOptions::Save() const` | method | `unknown_return_t` **slot** | none | [294](../../../source-files/294-TupletOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:294` |
+| `0x1004f842c` | `TupletOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [294](../../../source-files/294-TupletOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:294` |
+| `0x1004f86b8` | `TupletOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [294](../../../source-files/294-TupletOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:294` |
+| `0x1004f8978` | `TupletOptions::InitializeLibIOList() const` | method | `unknown_return_t` **slot** | none | [294](../../../source-files/294-TupletOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:294` |
+| `0x1004f8bf4` | `TupletOptions::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [294](../../../source-files/294-TupletOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:294` |
+| `0x1004f8c80` | `TupletOptions::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [294](../../../source-files/294-TupletOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:294` |
 
 ## Static members
 

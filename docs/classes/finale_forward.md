@@ -1,5 +1,7 @@
 # Forward declarations
 
+[Component origins](../THIRD-PARTY.md)
+
 [Class index](../CLASSES.md)
 
 Every type the draft headers name but do not define: Finale classes declared ahead of their own headers, types known only from signatures (written as empty shells when other types are nested in them), and templates with the parameter kinds their uses show.

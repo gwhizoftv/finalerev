@@ -1,10 +1,14 @@
 # `COREMIDI_SERVICE`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 16, destructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 97 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -29,25 +33,25 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100047e98` | `COREMIDI_SERVICE::~COREMIDI_SERVICE()` | destructor | none | none | [18](../../../source-files/018-CMSERVC.cpp.md) |
-| `0x100047f00` | `COREMIDI_SERVICE::SignOut()` | method | `unknown_return_t` **slot** | none | [18](../../../source-files/018-CMSERVC.cpp.md) |
-| `0x100047f3c` | `COREMIDI_SERVICE::SignIn()` | method | `unknown_return_t` **slot** | none | [18](../../../source-files/018-CMSERVC.cpp.md) |
-| `0x10004812c` | `COREMIDI_SERVICE::AddPorts()` | method | `unknown_return_t` **slot** | none | [18](../../../source-files/018-CMSERVC.cpp.md) |
-| `0x1000481ac` | `COREMIDI_SERVICE::InitVirtualSourcesAndDestinations()` | method | `unknown_return_t` **slot** | none | [18](../../../source-files/018-CMSERVC.cpp.md) |
-| `0x100048200` | `COREMIDI_SERVICE::RemoveVirtualSourcesAndDestinations()` | method | `unknown_return_t` **slot** | none | [18](../../../source-files/018-CMSERVC.cpp.md) |
-| `0x100048288` | `COREMIDI_SERVICE::AddVirtualSourcesAndDestinations()` | method | `unknown_return_t` **slot** | none | [18](../../../source-files/018-CMSERVC.cpp.md) |
-| `0x10004842c` | `COREMIDI_SERVICE::SetOkayToInitVirtualSourcesAndDestinations(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [18](../../../source-files/018-CMSERVC.cpp.md) |
-| `0x100048434` | `COREMIDI_SERVICE::EnableVirtualSourcesAndDestinations(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [18](../../../source-files/018-CMSERVC.cpp.md) |
-| `0x10004846c` | `COREMIDI_SERVICE::GetVirtualSource(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [18](../../../source-files/018-CMSERVC.cpp.md) |
-| `0x100048488` | `COREMIDI_SERVICE::GetVirtualDestination(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [18](../../../source-files/018-CMSERVC.cpp.md) |
-| `0x1000484a4` | `COREMIDI_SERVICE::GetVirtualSourceIndex(MIDI_PREF_DEV_INFO*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [18](../../../source-files/018-CMSERVC.cpp.md) |
-| `0x1000485bc` | `COREMIDI_SERVICE::GetVirtualDestinationIndex(MIDI_PREF_DEV_INFO*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [18](../../../source-files/018-CMSERVC.cpp.md) |
-| `0x1000486e4` | `COREMIDI_SERVICE::IsFinaleVirtualSourceOrDestination(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [18](../../../source-files/018-CMSERVC.cpp.md) |
-| `0x1000487c8` | `COREMIDI_SERVICE::CanLaunchAudioMIDISetup()` | method | `unknown_return_t` **slot** | none | [18](../../../source-files/018-CMSERVC.cpp.md) |
-| `0x1000487d0` | `COREMIDI_SERVICE::LaunchAudioMIDISetup()` | method | `unknown_return_t` **slot** | none | [18](../../../source-files/018-CMSERVC.cpp.md) |
-| `0x100048850` | `COREMIDI_SERVICE::SetMIDIReadHook(void (*)(MIDIPacketList const*, void*, void*), long)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [18](../../../source-files/018-CMSERVC.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100047e98` | `COREMIDI_SERVICE::~COREMIDI_SERVICE()` | destructor | none | none | [18](../../../source-files/018-CMSERVC.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:18` |
+| `0x100047f00` | `COREMIDI_SERVICE::SignOut()` | method | `unknown_return_t` **slot** | none | [18](../../../source-files/018-CMSERVC.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:18` |
+| `0x100047f3c` | `COREMIDI_SERVICE::SignIn()` | method | `unknown_return_t` **slot** | none | [18](../../../source-files/018-CMSERVC.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:18` |
+| `0x10004812c` | `COREMIDI_SERVICE::AddPorts()` | method | `unknown_return_t` **slot** | none | [18](../../../source-files/018-CMSERVC.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:18` |
+| `0x1000481ac` | `COREMIDI_SERVICE::InitVirtualSourcesAndDestinations()` | method | `unknown_return_t` **slot** | none | [18](../../../source-files/018-CMSERVC.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:18` |
+| `0x100048200` | `COREMIDI_SERVICE::RemoveVirtualSourcesAndDestinations()` | method | `unknown_return_t` **slot** | none | [18](../../../source-files/018-CMSERVC.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:18` |
+| `0x100048288` | `COREMIDI_SERVICE::AddVirtualSourcesAndDestinations()` | method | `unknown_return_t` **slot** | none | [18](../../../source-files/018-CMSERVC.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:18` |
+| `0x10004842c` | `COREMIDI_SERVICE::SetOkayToInitVirtualSourcesAndDestinations(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [18](../../../source-files/018-CMSERVC.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:18` |
+| `0x100048434` | `COREMIDI_SERVICE::EnableVirtualSourcesAndDestinations(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [18](../../../source-files/018-CMSERVC.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:18` |
+| `0x10004846c` | `COREMIDI_SERVICE::GetVirtualSource(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [18](../../../source-files/018-CMSERVC.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:18` |
+| `0x100048488` | `COREMIDI_SERVICE::GetVirtualDestination(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [18](../../../source-files/018-CMSERVC.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:18` |
+| `0x1000484a4` | `COREMIDI_SERVICE::GetVirtualSourceIndex(MIDI_PREF_DEV_INFO*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [18](../../../source-files/018-CMSERVC.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:18` |
+| `0x1000485bc` | `COREMIDI_SERVICE::GetVirtualDestinationIndex(MIDI_PREF_DEV_INFO*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [18](../../../source-files/018-CMSERVC.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:18` |
+| `0x1000486e4` | `COREMIDI_SERVICE::IsFinaleVirtualSourceOrDestination(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [18](../../../source-files/018-CMSERVC.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:18` |
+| `0x1000487c8` | `COREMIDI_SERVICE::CanLaunchAudioMIDISetup()` | method | `unknown_return_t` **slot** | none | [18](../../../source-files/018-CMSERVC.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:18` |
+| `0x1000487d0` | `COREMIDI_SERVICE::LaunchAudioMIDISetup()` | method | `unknown_return_t` **slot** | none | [18](../../../source-files/018-CMSERVC.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:18` |
+| `0x100048850` | `COREMIDI_SERVICE::SetMIDIReadHook(void (*)(MIDIPacketList const*, void*, void*), long)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [18](../../../source-files/018-CMSERVC.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:18` |
 
 <a id="header"></a>
 

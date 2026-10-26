@@ -1,10 +1,14 @@
 # `ftool::SpecialToolsTool`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 17, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028f7520`, 73 slots in its first group | decoded vtable |
 | Base classes | `ftool::FinaleTool` (public) | typeinfo |
@@ -96,26 +100,26 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10013ab50` | `ftool::SpecialToolsTool::~SpecialToolsTool()` | destructor | none | none | [72](../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10065fae8` | `ftool::SpecialToolsTool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [376](../../source-files/376-STROTS.CPP.md) |
-| `0x10065fca0` | `ftool::SpecialToolsTool::DoToolExitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [376](../../source-files/376-STROTS.CPP.md) |
-| `0x10065fd20` | `ftool::SpecialToolsTool::DoKeyDownHandler(TM_KEYDOWN_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [376](../../source-files/376-STROTS.CPP.md) |
-| `0x100660564` | `ftool::SpecialToolsTool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [376](../../source-files/376-STROTS.CPP.md) |
-| `0x1006607c0` | `ftool::SpecialToolsTool::DoRightMouseUpHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [376](../../source-files/376-STROTS.CPP.md) |
-| `0x100661298` | `ftool::SpecialToolsTool::DoScrollHandler(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [376](../../source-files/376-STROTS.CPP.md) |
-| `0x1006612a0` | `ftool::SpecialToolsTool::DoPreUpdateHandler(ftool::UPDATE_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [376](../../source-files/376-STROTS.CPP.md) |
-| `0x1006612c4` | `ftool::SpecialToolsTool::DoPostUpdateHandler()` | method | `unknown_return_t` **slot** | none | [376](../../source-files/376-STROTS.CPP.md) |
-| `0x10066140c` | `ftool::SpecialToolsTool::DoLayerChangeDoneHandler(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [376](../../source-files/376-STROTS.CPP.md) |
-| `0x100661794` | `ftool::SpecialToolsTool::DoMenuHandler(TM_MENU_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [376](../../source-files/376-STROTS.CPP.md) |
-| `0x100661928` | `ftool::SpecialToolsTool::DoMenuDoneHandler(TM_MENU_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [376](../../source-files/376-STROTS.CPP.md) |
-| `0x1006627b8` | `ftool::SpecialToolsTool::DoAdjustMenusHandler(EMENU const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [376](../../source-files/376-STROTS.CPP.md) |
-| `0x1006629fc` | `ftool::SpecialToolsTool::DoMenuGetStateHandler(TM_MENU_GET_STATE_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [376](../../source-files/376-STROTS.CPP.md) |
-| `0x100662a24` | `ftool::SpecialToolsTool::DoSelectAllHandler()` | method | `unknown_return_t` **slot** | none | [376](../../source-files/376-STROTS.CPP.md) |
-| `0x100662b88` | `ftool::SpecialToolsTool::DoPaletteClickHandler(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [376](../../source-files/376-STROTS.CPP.md) |
-| `0x100662ba0` | `ftool::SpecialToolsTool::DoUndoPrepareHandler(edb::DocUndoInfo const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [376](../../source-files/376-STROTS.CPP.md) |
-| `0x100662d18` | `ftool::SpecialToolsTool::DoRedoPrepareHandler(edb::DocUndoInfo const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [376](../../source-files/376-STROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10013ab50` | `ftool::SpecialToolsTool::~SpecialToolsTool()` | destructor | none | none | [72](../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../THIRD-PARTY.md#finale), [JUCE](../../THIRD-PARTY.md#juce), [TinyXML](../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x10065fae8` | `ftool::SpecialToolsTool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [376](../../source-files/376-STROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:376` |
+| `0x10065fca0` | `ftool::SpecialToolsTool::DoToolExitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [376](../../source-files/376-STROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:376` |
+| `0x10065fd20` | `ftool::SpecialToolsTool::DoKeyDownHandler(TM_KEYDOWN_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [376](../../source-files/376-STROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:376` |
+| `0x100660564` | `ftool::SpecialToolsTool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [376](../../source-files/376-STROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:376` |
+| `0x1006607c0` | `ftool::SpecialToolsTool::DoRightMouseUpHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [376](../../source-files/376-STROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:376` |
+| `0x100661298` | `ftool::SpecialToolsTool::DoScrollHandler(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [376](../../source-files/376-STROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:376` |
+| `0x1006612a0` | `ftool::SpecialToolsTool::DoPreUpdateHandler(ftool::UPDATE_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [376](../../source-files/376-STROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:376` |
+| `0x1006612c4` | `ftool::SpecialToolsTool::DoPostUpdateHandler()` | method | `unknown_return_t` **slot** | none | [376](../../source-files/376-STROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:376` |
+| `0x10066140c` | `ftool::SpecialToolsTool::DoLayerChangeDoneHandler(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [376](../../source-files/376-STROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:376` |
+| `0x100661794` | `ftool::SpecialToolsTool::DoMenuHandler(TM_MENU_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [376](../../source-files/376-STROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:376` |
+| `0x100661928` | `ftool::SpecialToolsTool::DoMenuDoneHandler(TM_MENU_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [376](../../source-files/376-STROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:376` |
+| `0x1006627b8` | `ftool::SpecialToolsTool::DoAdjustMenusHandler(EMENU const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [376](../../source-files/376-STROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:376` |
+| `0x1006629fc` | `ftool::SpecialToolsTool::DoMenuGetStateHandler(TM_MENU_GET_STATE_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [376](../../source-files/376-STROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:376` |
+| `0x100662a24` | `ftool::SpecialToolsTool::DoSelectAllHandler()` | method | `unknown_return_t` **slot** | none | [376](../../source-files/376-STROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:376` |
+| `0x100662b88` | `ftool::SpecialToolsTool::DoPaletteClickHandler(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [376](../../source-files/376-STROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:376` |
+| `0x100662ba0` | `ftool::SpecialToolsTool::DoUndoPrepareHandler(edb::DocUndoInfo const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [376](../../source-files/376-STROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:376` |
+| `0x100662d18` | `ftool::SpecialToolsTool::DoRedoPrepareHandler(edb::DocUndoInfo const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [376](../../source-files/376-STROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:376` |
 
 <a id="header"></a>
 

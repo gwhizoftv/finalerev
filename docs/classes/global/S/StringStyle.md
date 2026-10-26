@@ -1,10 +1,14 @@
 # `StringStyle`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 16, constructor 2, destructor 2, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 72 bytes (allocation) | `operator new(72)` before its constructor |
 | Polymorphic | yes: vtable `0x1028db6b8`, 2 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -38,28 +42,28 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100257cb8` | `StringStyle::StringStyle()` | constructor | none | none | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x100257cf4` | `StringStyle::~StringStyle()` | destructor | none | none | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x100257d6c` | `StringStyle::IsNeutral() const` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x100257db4` | `StringStyle::StringStyle(StringStyle const&)` | constructor | none | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x100257e30` | `StringStyle::operator=(StringStyle const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x100257ea8` | `StringStyle::setCharsetAndOS(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x100257eb0` | `StringStyle::getFontId() const` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x100257eb8` | `StringStyle::setFontId(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x100257ec0` | `StringStyle::getSize() const` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x100257ec8` | `StringStyle::setSize(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x100257ed0` | `StringStyle::getEffects() const` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x100257ed8` | `StringStyle::setEffects(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x100257ee0` | `StringStyle::getEffectsMask() const` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x100257ee8` | `StringStyle::setEffectsMask(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x100257ef0` | `StringStyle::getFlag() const` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x100257ef8` | `StringStyle::setFlagBits(unsigned short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x100257f18` | `StringStyle::getFontName() const` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x100257f20` | `StringStyle::setFontName(char const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x100257fc4` | `StringStyle::setStyleAndFont(ENIGMAFONT const&, TEXT_STYLE_MASK const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x100258378` | `StringStyle::getStyleMask() const` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100257cb8` | `StringStyle::StringStyle()` | constructor | none | none | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x100257cf4` | `StringStyle::~StringStyle()` | destructor | none | none | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x100257d6c` | `StringStyle::IsNeutral() const` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x100257db4` | `StringStyle::StringStyle(StringStyle const&)` | constructor | none | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x100257e30` | `StringStyle::operator=(StringStyle const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x100257ea8` | `StringStyle::setCharsetAndOS(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x100257eb0` | `StringStyle::getFontId() const` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x100257eb8` | `StringStyle::setFontId(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x100257ec0` | `StringStyle::getSize() const` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x100257ec8` | `StringStyle::setSize(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x100257ed0` | `StringStyle::getEffects() const` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x100257ed8` | `StringStyle::setEffects(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x100257ee0` | `StringStyle::getEffectsMask() const` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x100257ee8` | `StringStyle::setEffectsMask(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x100257ef0` | `StringStyle::getFlag() const` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x100257ef8` | `StringStyle::setFlagBits(unsigned short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x100257f18` | `StringStyle::getFontName() const` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x100257f20` | `StringStyle::setFontName(char const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x100257fc4` | `StringStyle::setStyleAndFont(ENIGMAFONT const&, TEXT_STYLE_MASK const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x100258378` | `StringStyle::getStyleMask() const` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
 
 <a id="header"></a>
 

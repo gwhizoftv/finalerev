@@ -1,10 +1,14 @@
 # `FC_ChannelPlayData`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 11 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 106 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -30,19 +34,19 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10040c75c` | `FC_ChannelPlayData::GetChannelPlayDataSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [234](../../../source-files/234-PlayDataMarkup.cpp.md) |
-| `0x10040c7a0` | `FC_ChannelPlayData::SetVolControlLevel(FC_ChannelPlayData&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [234](../../../source-files/234-PlayDataMarkup.cpp.md) |
-| `0x10040c7cc` | `FC_ChannelPlayData::SetVolControlSaveFlags(FC_ChannelPlayData&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [234](../../../source-files/234-PlayDataMarkup.cpp.md) |
-| `0x10040c814` | `FC_ChannelPlayData::SetPanControlLevel(FC_ChannelPlayData&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [234](../../../source-files/234-PlayDataMarkup.cpp.md) |
-| `0x10040c840` | `FC_ChannelPlayData::SetPanControlSaveFlags(FC_ChannelPlayData&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [234](../../../source-files/234-PlayDataMarkup.cpp.md) |
-| `0x10040c888` | `FC_ChannelPlayData::SetRevControlLevel(FC_ChannelPlayData&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [234](../../../source-files/234-PlayDataMarkup.cpp.md) |
-| `0x10040c8b4` | `FC_ChannelPlayData::SetRevControlSaveFlags(FC_ChannelPlayData&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [234](../../../source-files/234-PlayDataMarkup.cpp.md) |
-| `0x10040c8fc` | `FC_ChannelPlayData::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [234](../../../source-files/234-PlayDataMarkup.cpp.md) |
-| `0x10040cb88` | `FC_ChannelPlayData::CreateChannelPlayData(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [234](../../../source-files/234-PlayDataMarkup.cpp.md) |
-| `0x10040cc9c` | `FC_ChannelPlayData::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [234](../../../source-files/234-PlayDataMarkup.cpp.md) |
-| `0x10040ccf8` | `FC_ChannelPlayData::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [234](../../../source-files/234-PlayDataMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10040c75c` | `FC_ChannelPlayData::GetChannelPlayDataSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [234](../../../source-files/234-PlayDataMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:234` |
+| `0x10040c7a0` | `FC_ChannelPlayData::SetVolControlLevel(FC_ChannelPlayData&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [234](../../../source-files/234-PlayDataMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:234` |
+| `0x10040c7cc` | `FC_ChannelPlayData::SetVolControlSaveFlags(FC_ChannelPlayData&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [234](../../../source-files/234-PlayDataMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:234` |
+| `0x10040c814` | `FC_ChannelPlayData::SetPanControlLevel(FC_ChannelPlayData&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [234](../../../source-files/234-PlayDataMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:234` |
+| `0x10040c840` | `FC_ChannelPlayData::SetPanControlSaveFlags(FC_ChannelPlayData&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [234](../../../source-files/234-PlayDataMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:234` |
+| `0x10040c888` | `FC_ChannelPlayData::SetRevControlLevel(FC_ChannelPlayData&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [234](../../../source-files/234-PlayDataMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:234` |
+| `0x10040c8b4` | `FC_ChannelPlayData::SetRevControlSaveFlags(FC_ChannelPlayData&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [234](../../../source-files/234-PlayDataMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:234` |
+| `0x10040c8fc` | `FC_ChannelPlayData::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [234](../../../source-files/234-PlayDataMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:234` |
+| `0x10040cb88` | `FC_ChannelPlayData::CreateChannelPlayData(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [234](../../../source-files/234-PlayDataMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:234` |
+| `0x10040cc9c` | `FC_ChannelPlayData::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [234](../../../source-files/234-PlayDataMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:234` |
+| `0x10040ccf8` | `FC_ChannelPlayData::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [234](../../../source-files/234-PlayDataMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:234` |
 
 ## Static members
 

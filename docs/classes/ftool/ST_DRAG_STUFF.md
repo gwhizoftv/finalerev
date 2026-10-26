@@ -1,10 +1,14 @@
 # `ftool::ST_DRAG_STUFF`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 6, destructor 2, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 504 bytes | |
 | Polymorphic | yes: vtable `0x1028f7850`, 13 slots in its first group | decoded vtable |
 | Base classes | `FinDragger` (public) | typeinfo |
@@ -54,16 +58,16 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100662d38` | `ftool::ST_DRAG_STUFF::do_Track_Sel_drag(int, int, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [376](../../source-files/376-STROTS.CPP.md) |
-| `0x100662d74` | `ftool::ST_DRAG_STUFF::DoDragAdjust(int, int, int, int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [376](../../source-files/376-STROTS.CPP.md) |
-| `0x100665b00` | `ftool::ST_DRAG_STUFF::InitTieDragData(bool, EHPOINT const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [376](../../source-files/376-STROTS.CPP.md) |
-| `0x100668688` | `ftool::ST_DRAG_STUFF::~ST_DRAG_STUFF()` | destructor | none | none | [376](../../source-files/376-STROTS.CPP.md) |
-| `0x1006686bc` | `ftool::ST_DRAG_STUFF::ST_DRAG_STUFF(DeprecatedSelectionHandle*, ECNTL)` | constructor | none | `a1`, `a2` **slots** | [376](../../source-files/376-STROTS.CPP.md) |
-| `0x1006687f0` | `ftool::ST_DRAG_STUFF::DrawInitialBackground(EDC)` | method | `unknown_return_t` **slot** | `a1` **slots** | [376](../../source-files/376-STROTS.CPP.md) |
-| `0x1006688f8` | `ftool::ST_DRAG_STUFF::UpdateStartDrag()` | method | `unknown_return_t` **slot** | none | [376](../../source-files/376-STROTS.CPP.md) |
-| `0x100668948` | `ftool::ST_DRAG_STUFF::UpdateTrackMouseCallback()` | method | `unknown_return_t` **slot** | none | [376](../../source-files/376-STROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100662d38` | `ftool::ST_DRAG_STUFF::do_Track_Sel_drag(int, int, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [376](../../source-files/376-STROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:376` |
+| `0x100662d74` | `ftool::ST_DRAG_STUFF::DoDragAdjust(int, int, int, int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [376](../../source-files/376-STROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:376` |
+| `0x100665b00` | `ftool::ST_DRAG_STUFF::InitTieDragData(bool, EHPOINT const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [376](../../source-files/376-STROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:376` |
+| `0x100668688` | `ftool::ST_DRAG_STUFF::~ST_DRAG_STUFF()` | destructor | none | none | [376](../../source-files/376-STROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:376` |
+| `0x1006686bc` | `ftool::ST_DRAG_STUFF::ST_DRAG_STUFF(DeprecatedSelectionHandle*, ECNTL)` | constructor | none | `a1`, `a2` **slots** | [376](../../source-files/376-STROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:376` |
+| `0x1006687f0` | `ftool::ST_DRAG_STUFF::DrawInitialBackground(EDC)` | method | `unknown_return_t` **slot** | `a1` **slots** | [376](../../source-files/376-STROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:376` |
+| `0x1006688f8` | `ftool::ST_DRAG_STUFF::UpdateStartDrag()` | method | `unknown_return_t` **slot** | none | [376](../../source-files/376-STROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:376` |
+| `0x100668948` | `ftool::ST_DRAG_STUFF::UpdateTrackMouseCallback()` | method | `unknown_return_t` **slot** | none | [376](../../source-files/376-STROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:376` |
 
 <a id="header"></a>
 

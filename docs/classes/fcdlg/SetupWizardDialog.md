@@ -1,10 +1,14 @@
 # `fcdlg::SetupWizardDialog`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | destructor 3, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1029130b0`, 46 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinPropertySheet` (public) | typeinfo |
@@ -69,10 +73,10 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100ab91ec` | `fcdlg::SetupWizardDialog::~SetupWizardDialog()` | destructor | none | none | [623](../../source-files/623-SETUPWIZ.CPP.md) |
-| `0x100ab95fc` | `fcdlg::SetupWizardDialog::SetupWizardDialog(FinINIFile const&, FinINIFile&, DirectoryContentsList*)` | constructor | none | `a1`, `a2`, `a3` **slots** | [623](../../source-files/623-SETUPWIZ.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100ab91ec` | `fcdlg::SetupWizardDialog::~SetupWizardDialog()` | destructor | none | none | [623](../../source-files/623-SETUPWIZ.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:623` |
+| `0x100ab95fc` | `fcdlg::SetupWizardDialog::SetupWizardDialog(FinINIFile const&, FinINIFile&, DirectoryContentsList*)` | constructor | none | `a1`, `a2`, `a3` **slots** | [623](../../source-files/623-SETUPWIZ.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:623` |
 
 <a id="header"></a>
 

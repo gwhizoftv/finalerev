@@ -1,10 +1,14 @@
 # `TableColumn`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 10, constructor 3, destructor 3, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 48 bytes (exact) | `std::vector<TableColumn>` holds `SIZE_MAX / 48` |
 | Polymorphic | yes: vtable `0x1028cffa8`, 2 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -36,22 +40,22 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10009c7f8` | `TableColumn::TableColumn()` | constructor | none | none | [35](../../../source-files/035-FCBaselineView.mm.md) |
-| `0x10009c81c` | `TableColumn::~TableColumn()` | destructor | none | none | [35](../../../source-files/035-FCBaselineView.mm.md) |
-| `0x10009c864` | `TableColumn::ClearData()` | method | `unknown_return_t` **slot** | none | [35](../../../source-files/035-FCBaselineView.mm.md) |
-| `0x10009c8e4` | `TableColumn::TableColumn(TableColumn const&)` | constructor | none | `a1` **slots** | [35](../../../source-files/035-FCBaselineView.mm.md) |
-| `0x10009c9e8` | `TableColumn::SetText(char const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [35](../../../source-files/035-FCBaselineView.mm.md) |
-| `0x10009ca70` | `TableColumn::SetTextUTF8(unsigned char const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [35](../../../source-files/035-FCBaselineView.mm.md) |
-| `0x10009cafc` | `TableColumn::SetNSImageID(TableCellNSImageID)` | method | `unknown_return_t` **slot** | `a1` **slots** | [35](../../../source-files/035-FCBaselineView.mm.md) |
-| `0x10009cb5c` | `TableColumn::operator=(TableColumn const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [35](../../../source-files/035-FCBaselineView.mm.md) |
-| `0x10009cc54` | `TableColumn::GetText() const` | method | `unknown_return_t` **slot** | none | [35](../../../source-files/035-FCBaselineView.mm.md) |
-| `0x10009cc70` | `TableColumn::GetTextUTF8() const` | method | `unknown_return_t` **slot** | none | [35](../../../source-files/035-FCBaselineView.mm.md) |
-| `0x10009cc8c` | `TableColumn::GetNSImageID() const` | method | `unknown_return_t` **slot** | none | [35](../../../source-files/035-FCBaselineView.mm.md) |
-| `0x10009cca8` | `TableColumn::GetCBValue() const` | method | `unknown_return_t` **slot** | none | [35](../../../source-files/035-FCBaselineView.mm.md) |
-| `0x10009ccd0` | `TableColumn::SetCBValue(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [35](../../../source-files/035-FCBaselineView.mm.md) |
-| `0x10009cd18` | `TableColumn::SetUserData(void*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [35](../../../source-files/035-FCBaselineView.mm.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10009c7f8` | `TableColumn::TableColumn()` | constructor | none | none | [35](../../../source-files/035-FCBaselineView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:35` |
+| `0x10009c81c` | `TableColumn::~TableColumn()` | destructor | none | none | [35](../../../source-files/035-FCBaselineView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:35` |
+| `0x10009c864` | `TableColumn::ClearData()` | method | `unknown_return_t` **slot** | none | [35](../../../source-files/035-FCBaselineView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:35` |
+| `0x10009c8e4` | `TableColumn::TableColumn(TableColumn const&)` | constructor | none | `a1` **slots** | [35](../../../source-files/035-FCBaselineView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:35` |
+| `0x10009c9e8` | `TableColumn::SetText(char const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [35](../../../source-files/035-FCBaselineView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:35` |
+| `0x10009ca70` | `TableColumn::SetTextUTF8(unsigned char const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [35](../../../source-files/035-FCBaselineView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:35` |
+| `0x10009cafc` | `TableColumn::SetNSImageID(TableCellNSImageID)` | method | `unknown_return_t` **slot** | `a1` **slots** | [35](../../../source-files/035-FCBaselineView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:35` |
+| `0x10009cb5c` | `TableColumn::operator=(TableColumn const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [35](../../../source-files/035-FCBaselineView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:35` |
+| `0x10009cc54` | `TableColumn::GetText() const` | method | `unknown_return_t` **slot** | none | [35](../../../source-files/035-FCBaselineView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:35` |
+| `0x10009cc70` | `TableColumn::GetTextUTF8() const` | method | `unknown_return_t` **slot** | none | [35](../../../source-files/035-FCBaselineView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:35` |
+| `0x10009cc8c` | `TableColumn::GetNSImageID() const` | method | `unknown_return_t` **slot** | none | [35](../../../source-files/035-FCBaselineView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:35` |
+| `0x10009cca8` | `TableColumn::GetCBValue() const` | method | `unknown_return_t` **slot** | none | [35](../../../source-files/035-FCBaselineView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:35` |
+| `0x10009ccd0` | `TableColumn::SetCBValue(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [35](../../../source-files/035-FCBaselineView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:35` |
+| `0x10009cd18` | `TableColumn::SetUserData(void*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [35](../../../source-files/035-FCBaselineView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:35` |
 
 <a id="header"></a>
 

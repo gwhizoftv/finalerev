@@ -1,10 +1,14 @@
 # `ftool::chord_tool::OverlayChordEditTextDraw`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | destructor 2, method 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 16 bytes | |
 | Polymorphic | yes: vtable `0x102908798`, 4 slots in its first group | decoded vtable |
 | Base classes | `OverlayDrawing` (public) | typeinfo |
@@ -33,11 +37,11 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10013ab50` | `ftool::chord_tool::OverlayChordEditTextDraw::~OverlayChordEditTextDraw()` | destructor | none | none | [72](../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x1009272d0` | `ftool::chord_tool::OverlayChordEditTextDraw::GetInstance()` | method | `unknown_return_t` **slot** | none | [558](../../source-files/558-ChordKeydown.cpp.md) |
-| `0x10092732c` | `ftool::chord_tool::OverlayChordEditTextDraw::DrawOverlayObject(MusView*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [558](../../source-files/558-ChordKeydown.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10013ab50` | `ftool::chord_tool::OverlayChordEditTextDraw::~OverlayChordEditTextDraw()` | destructor | none | none | [72](../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../THIRD-PARTY.md#finale), [JUCE](../../THIRD-PARTY.md#juce), [TinyXML](../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x1009272d0` | `ftool::chord_tool::OverlayChordEditTextDraw::GetInstance()` | method | `unknown_return_t` **slot** | none | [558](../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:558` |
+| `0x10092732c` | `ftool::chord_tool::OverlayChordEditTextDraw::DrawOverlayObject(MusView*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [558](../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:558` |
 
 <a id="header"></a>
 

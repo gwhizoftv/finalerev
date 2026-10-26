@@ -1,5 +1,7 @@
 # HANDGRABBERTOOLHANDLER.CPP
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 29 of 635 · previous: [FINDLG.CPP](028-FINDLG.CPP.md) · next: [MusicDocumentManager.cpp](030-MusicDocumentManager.cpp.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 6 (6 names) |
 | Static initializer | `__GLOBAL__sub_I_HANDGRABBERTOOLHANDLER.CPP` at `0x1000870fc`, 44 bytes |
 | Types | static initializer 1, destructor 2, method 3 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 6 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 5, file-local 1 |
 | Main owners | `ftool::HandGrabberTool` 5, (unqualified) 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
@@ -22,14 +26,14 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x100087074` | 8 | method | hidden | `ftool::HandGrabberTool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` | — | 1. `ftool::TOOL_INIT_MODE` |
-| `0x10008707c` | 56 | method | hidden | `ftool::HandGrabberTool::DoSetCursorHandler(EHPOINT const&)` | — | 1. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT)) |
-| `0x1000870b4` | 64 | method | hidden | `ftool::HandGrabberTool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` | — | 1. `TM_MOUSECLICK_DATA const&` (layout: [TM_MOUSECLICK_DATA](record-layouts.md#layout-TM_MOUSECLICK_DATA)) |
-| `0x1000870f4` | 4 | destructor | hidden | `ftool::HandGrabberTool::~HandGrabberTool()` | none (destructor) | none |
-| `0x1000870f8` | 4 | destructor | hidden | `ftool::HandGrabberTool::~HandGrabberTool()` | none (destructor) | none |
-| `0x1000870fc` | 44 | static initializer | file-local | `__GLOBAL__sub_I_HANDGRABBERTOOLHANDLER.CPP` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x100087074` | 8 | method | hidden | `ftool::HandGrabberTool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` | — | 1. `ftool::TOOL_INIT_MODE` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:29` |
+| `0x10008707c` | 56 | method | hidden | `ftool::HandGrabberTool::DoSetCursorHandler(EHPOINT const&)` | — | 1. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:29` |
+| `0x1000870b4` | 64 | method | hidden | `ftool::HandGrabberTool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` | — | 1. `TM_MOUSECLICK_DATA const&` (layout: [TM_MOUSECLICK_DATA](record-layouts.md#layout-TM_MOUSECLICK_DATA)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:29` |
+| `0x1000870f4` | 4 | destructor | hidden | `ftool::HandGrabberTool::~HandGrabberTool()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:29` |
+| `0x1000870f8` | 4 | destructor | hidden | `ftool::HandGrabberTool::~HandGrabberTool()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:29` |
+| `0x1000870fc` | 44 | static initializer | file-local | `__GLOBAL__sub_I_HANDGRABBERTOOLHANDLER.CPP` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:29` |
 
 ## Data in binary order
 

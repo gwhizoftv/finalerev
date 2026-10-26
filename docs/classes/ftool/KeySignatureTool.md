@@ -1,10 +1,14 @@
 # `ftool::KeySignatureTool`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 11, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x10290ce10`, 73 slots in its first group | decoded vtable |
 | Base classes | `ftool::EditSelectTool` (public) | typeinfo |
@@ -96,20 +100,20 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10013ab50` | `ftool::KeySignatureTool::~KeySignatureTool()` | destructor | none | none | [72](../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x1009b4e6c` | `ftool::KeySignatureTool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../source-files/584-LibPacket.CPP.md) |
-| `0x1009b515c` | `ftool::KeySignatureTool::DoToolExitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../source-files/584-LibPacket.CPP.md) |
-| `0x1009b517c` | `ftool::KeySignatureTool::DoUpdateBeginHandler()` | method | `unknown_return_t` **slot** | none | [584](../../source-files/584-LibPacket.CPP.md) |
-| `0x1009b5198` | `ftool::KeySignatureTool::DoUpdateDoneHandler()` | method | `unknown_return_t` **slot** | none | [584](../../source-files/584-LibPacket.CPP.md) |
-| `0x1009b51b4` | `ftool::KeySignatureTool::DoSelectItemHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../source-files/584-LibPacket.CPP.md) |
-| `0x1009b56bc` | `ftool::KeySignatureTool::DoItemContextMenuDisplayHandler(TM_ITEM_CONTEXTMENU_DISPLAY_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../source-files/584-LibPacket.CPP.md) |
-| `0x1009b57bc` | `ftool::KeySignatureTool::DoItemContextMenuCommandHandler(TM_ITEM_CONTEXTMENU_COMMAND_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../source-files/584-LibPacket.CPP.md) |
-| `0x1009b5e6c` | `ftool::KeySignatureTool::DoPaletteClickHandler(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../source-files/584-LibPacket.CPP.md) |
-| `0x1009b5e74` | `ftool::KeySignatureTool::DoKeyDownHandler(TM_KEYDOWN_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../source-files/584-LibPacket.CPP.md) |
-| `0x1009b62fc` | `ftool::KeySignatureTool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../source-files/584-LibPacket.CPP.md) |
-| `0x1009b63d0` | `ftool::KeySignatureTool::DoRightMouseUpHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../source-files/584-LibPacket.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10013ab50` | `ftool::KeySignatureTool::~KeySignatureTool()` | destructor | none | none | [72](../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../THIRD-PARTY.md#finale), [JUCE](../../THIRD-PARTY.md#juce), [TinyXML](../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x1009b4e6c` | `ftool::KeySignatureTool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../source-files/584-LibPacket.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:584` |
+| `0x1009b515c` | `ftool::KeySignatureTool::DoToolExitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../source-files/584-LibPacket.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:584` |
+| `0x1009b517c` | `ftool::KeySignatureTool::DoUpdateBeginHandler()` | method | `unknown_return_t` **slot** | none | [584](../../source-files/584-LibPacket.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:584` |
+| `0x1009b5198` | `ftool::KeySignatureTool::DoUpdateDoneHandler()` | method | `unknown_return_t` **slot** | none | [584](../../source-files/584-LibPacket.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:584` |
+| `0x1009b51b4` | `ftool::KeySignatureTool::DoSelectItemHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../source-files/584-LibPacket.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:584` |
+| `0x1009b56bc` | `ftool::KeySignatureTool::DoItemContextMenuDisplayHandler(TM_ITEM_CONTEXTMENU_DISPLAY_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../source-files/584-LibPacket.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:584` |
+| `0x1009b57bc` | `ftool::KeySignatureTool::DoItemContextMenuCommandHandler(TM_ITEM_CONTEXTMENU_COMMAND_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../source-files/584-LibPacket.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:584` |
+| `0x1009b5e6c` | `ftool::KeySignatureTool::DoPaletteClickHandler(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../source-files/584-LibPacket.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:584` |
+| `0x1009b5e74` | `ftool::KeySignatureTool::DoKeyDownHandler(TM_KEYDOWN_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../source-files/584-LibPacket.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:584` |
+| `0x1009b62fc` | `ftool::KeySignatureTool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../source-files/584-LibPacket.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:584` |
+| `0x1009b63d0` | `ftool::KeySignatureTool::DoRightMouseUpHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../source-files/584-LibPacket.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:584` |
 
 <a id="header"></a>
 

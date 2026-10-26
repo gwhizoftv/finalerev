@@ -1,10 +1,14 @@
 # `fcdlg::StaffListSetupDlg`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 9, destructor 3, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 433 bytes | |
 | Polymorphic | yes: vtable `0x1028d5f08`, 75 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinaleDialog` (public) | typeinfo |
@@ -121,19 +125,19 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10017437c` | `fcdlg::StaffListSetupDlg::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [82](../../source-files/082-PartFormatting.cpp.md) |
-| `0x1001743cc` | `fcdlg::StaffListSetupDlg::OnStaffListPopupSelChange()` | method | `unknown_return_t` **slot** | none | [82](../../source-files/082-PartFormatting.cpp.md) |
-| `0x1001743fc` | `fcdlg::StaffListSetupDlg::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [82](../../source-files/082-PartFormatting.cpp.md) |
-| `0x100174400` | `fcdlg::StaffListSetupDlg::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [82](../../source-files/082-PartFormatting.cpp.md) |
-| `0x100174434` | `fcdlg::StaffListSetupDlg::InitPartsList()` | method | `unknown_return_t` **slot** | none | [82](../../source-files/082-PartFormatting.cpp.md) |
-| `0x10017476c` | `fcdlg::StaffListSetupDlg::InitStaffListsPopup()` | method | `unknown_return_t` **slot** | none | [82](../../source-files/082-PartFormatting.cpp.md) |
-| `0x10017482c` | `fcdlg::StaffListSetupDlg::UpdatePartControls()` | method | `unknown_return_t` **slot** | none | [82](../../source-files/082-PartFormatting.cpp.md) |
-| `0x100174af4` | `fcdlg::StaffListSetupDlg::SaveCurrentStaffList()` | method | `unknown_return_t` **slot** | none | [82](../../source-files/082-PartFormatting.cpp.md) |
-| `0x100174dbc` | `fcdlg::StaffListSetupDlg::OnOK()` | method | `unknown_return_t` **slot** | none | [82](../../source-files/082-PartFormatting.cpp.md) |
-| `0x1001758f8` | `fcdlg::StaffListSetupDlg::~StaffListSetupDlg()` | destructor | none | none | [82](../../source-files/082-PartFormatting.cpp.md) |
-| `0x1002c0350` | `fcdlg::StaffListSetupDlg::StaffListSetupDlg(EWND)` | constructor | none | `a1` **slots** | [149](../../source-files/149-CategoryDesignerDlg.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10017437c` | `fcdlg::StaffListSetupDlg::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [82](../../source-files/082-PartFormatting.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:82` |
+| `0x1001743cc` | `fcdlg::StaffListSetupDlg::OnStaffListPopupSelChange()` | method | `unknown_return_t` **slot** | none | [82](../../source-files/082-PartFormatting.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:82` |
+| `0x1001743fc` | `fcdlg::StaffListSetupDlg::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [82](../../source-files/082-PartFormatting.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:82` |
+| `0x100174400` | `fcdlg::StaffListSetupDlg::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [82](../../source-files/082-PartFormatting.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:82` |
+| `0x100174434` | `fcdlg::StaffListSetupDlg::InitPartsList()` | method | `unknown_return_t` **slot** | none | [82](../../source-files/082-PartFormatting.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:82` |
+| `0x10017476c` | `fcdlg::StaffListSetupDlg::InitStaffListsPopup()` | method | `unknown_return_t` **slot** | none | [82](../../source-files/082-PartFormatting.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:82` |
+| `0x10017482c` | `fcdlg::StaffListSetupDlg::UpdatePartControls()` | method | `unknown_return_t` **slot** | none | [82](../../source-files/082-PartFormatting.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:82` |
+| `0x100174af4` | `fcdlg::StaffListSetupDlg::SaveCurrentStaffList()` | method | `unknown_return_t` **slot** | none | [82](../../source-files/082-PartFormatting.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:82` |
+| `0x100174dbc` | `fcdlg::StaffListSetupDlg::OnOK()` | method | `unknown_return_t` **slot** | none | [82](../../source-files/082-PartFormatting.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:82` |
+| `0x1001758f8` | `fcdlg::StaffListSetupDlg::~StaffListSetupDlg()` | destructor | none | none | [82](../../source-files/082-PartFormatting.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:82` |
+| `0x1002c0350` | `fcdlg::StaffListSetupDlg::StaffListSetupDlg(EWND)` | constructor | none | `a1` **slots** | [149](../../source-files/149-CategoryDesignerDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:149` |
 
 <a id="header"></a>
 

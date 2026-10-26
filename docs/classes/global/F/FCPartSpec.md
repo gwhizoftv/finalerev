@@ -1,10 +1,14 @@
 # `FCPartSpec`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 9, constructor 1, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 56 bytes (exact) | `std::vector<FCPartSpec>` holds `SIZE_MAX / 56` |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -29,19 +33,19 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10001754c` | `FCPartSpec::FCPartSpec(FCPartSpec const&)` | constructor | none | `a1` **slots** | [6](../../../source-files/006-MCMWindowController.mm.md) |
-| `0x100734bd4` | `FCPartSpec::operator=(FCPartSpec const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x100734c38` | `FCPartSpec::IsStaffInPart(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x100734dc0` | `FCPartSpec::UpdatePartNodes(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x1007353a4` | `FCPartSpec::UpdateIUListStavesAndGroups(unsigned short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x1007356b0` | `FCPartSpec::FindGroupByStartAndEndStaff(FCPartNodeGroup, FCPartNodeGroup&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x100735a78` | `FCPartSpec::FindGroupByFamilyAndInstID(FCPartNodeGroup, FCPartNodeGroup&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x100735c80` | `FCPartSpec::SetGroupNodeInstAndFamilyIDs()` | method | `unknown_return_t` **slot** | none | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x100735e14` | `FCPartSpec::CreatePartNode(FinVector<short>&, FinVector<short>&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x100735f48` | `FCPartSpec::AddPartNodeGroup(FinVector<short> const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x100736098` | `FCPartSpec::CreateMultiStaffInstrumentNode(FCInstrumentData&, FinVector<short> const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10001754c` | `FCPartSpec::FCPartSpec(FCPartSpec const&)` | constructor | none | `a1` **slots** | [6](../../../source-files/006-MCMWindowController.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:6` |
+| `0x100734bd4` | `FCPartSpec::operator=(FCPartSpec const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x100734c38` | `FCPartSpec::IsStaffInPart(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x100734dc0` | `FCPartSpec::UpdatePartNodes(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x1007353a4` | `FCPartSpec::UpdateIUListStavesAndGroups(unsigned short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x1007356b0` | `FCPartSpec::FindGroupByStartAndEndStaff(FCPartNodeGroup, FCPartNodeGroup&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x100735a78` | `FCPartSpec::FindGroupByFamilyAndInstID(FCPartNodeGroup, FCPartNodeGroup&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x100735c80` | `FCPartSpec::SetGroupNodeInstAndFamilyIDs()` | method | `unknown_return_t` **slot** | none | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x100735e14` | `FCPartSpec::CreatePartNode(FinVector<short>&, FinVector<short>&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x100735f48` | `FCPartSpec::AddPartNodeGroup(FinVector<short> const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x100736098` | `FCPartSpec::CreateMultiStaffInstrumentNode(FCInstrumentData&, FinVector<short> const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
 
 <a id="header"></a>
 

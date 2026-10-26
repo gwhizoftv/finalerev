@@ -1,10 +1,14 @@
 # `PROGRESSDATA`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 4, constructor 1, destructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 728 bytes (allocation) | `operator new(728)` before its constructor |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -27,14 +31,14 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100022288` | `PROGRESSDATA::EditProgress(unsigned short, short, short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [11](../../../source-files/011-FCPlaybackPalette.mm.md) |
-| `0x100022498` | `PROGRESSDATA::StartMassEdit(FINREGION const*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [11](../../../source-files/011-FCPlaybackPalette.mm.md) |
-| `0x1000225c4` | `PROGRESSDATA::EndMassEdit(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [11](../../../source-files/011-FCPlaybackPalette.mm.md) |
-| `0x100062a30` | `PROGRESSDATA::PROGRESSDATA()` | constructor | none | none | [25](../../../source-files/025-midi_rots.cpp.md) |
-| `0x100062ae8` | `PROGRESSDATA::Clear()` | method | `unknown_return_t` **slot** | none | [25](../../../source-files/025-midi_rots.cpp.md) |
-| `0x100062b3c` | `PROGRESSDATA::~PROGRESSDATA()` | destructor | none | none | [25](../../../source-files/025-midi_rots.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100022288` | `PROGRESSDATA::EditProgress(unsigned short, short, short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [11](../../../source-files/011-FCPlaybackPalette.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:11` |
+| `0x100022498` | `PROGRESSDATA::StartMassEdit(FINREGION const*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [11](../../../source-files/011-FCPlaybackPalette.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:11` |
+| `0x1000225c4` | `PROGRESSDATA::EndMassEdit(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [11](../../../source-files/011-FCPlaybackPalette.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:11` |
+| `0x100062a30` | `PROGRESSDATA::PROGRESSDATA()` | constructor | none | none | [25](../../../source-files/025-midi_rots.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x100062ae8` | `PROGRESSDATA::Clear()` | method | `unknown_return_t` **slot** | none | [25](../../../source-files/025-midi_rots.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x100062b3c` | `PROGRESSDATA::~PROGRESSDATA()` | destructor | none | none | [25](../../../source-files/025-midi_rots.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:25` |
 
 <a id="header"></a>
 

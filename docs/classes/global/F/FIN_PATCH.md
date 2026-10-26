@@ -1,10 +1,14 @@
 # `FIN_PATCH`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 10, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 4 bytes (layout) | Objective-C type encoding ([record layout](../../../source-files/record-layouts.md#layout-FIN_PATCH)) |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -25,19 +29,19 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100178b28` | `FIN_PATCH::operator=(FIN_PATCH const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x100178b44` | `FIN_PATCH::GetPatchType() const` | method | `unknown_return_t` **slot** | none | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x100178b4c` | `FIN_PATCH::SetPatchType(PATCH_TYPE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x100178b54` | `FIN_PATCH::GetPatchPC() const` | method | `unknown_return_t` **slot** | none | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x100178b5c` | `FIN_PATCH::SetPatchPC(unsigned char)` | method | `unknown_return_t` **slot** | `a1` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x100178b64` | `FIN_PATCH::GetPatchMSB() const` | method | `unknown_return_t` **slot** | none | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x100178b6c` | `FIN_PATCH::SetPatchMSB(unsigned char)` | method | `unknown_return_t` **slot** | `a1` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x100178b74` | `FIN_PATCH::GetPatchLSB() const` | method | `unknown_return_t` **slot** | none | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x100178b7c` | `FIN_PATCH::SetPatchLSB(unsigned char)` | method | `unknown_return_t` **slot** | `a1` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x100178b84` | `FIN_PATCH::SetFinPatch(PATCH_TYPE, unsigned char, unsigned char, unsigned char)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x100178bcc` | `FIN_PATCH::GetFinPatchText(FinString&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100178b28` | `FIN_PATCH::operator=(FIN_PATCH const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:84` |
+| `0x100178b44` | `FIN_PATCH::GetPatchType() const` | method | `unknown_return_t` **slot** | none | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:84` |
+| `0x100178b4c` | `FIN_PATCH::SetPatchType(PATCH_TYPE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:84` |
+| `0x100178b54` | `FIN_PATCH::GetPatchPC() const` | method | `unknown_return_t` **slot** | none | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:84` |
+| `0x100178b5c` | `FIN_PATCH::SetPatchPC(unsigned char)` | method | `unknown_return_t` **slot** | `a1` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:84` |
+| `0x100178b64` | `FIN_PATCH::GetPatchMSB() const` | method | `unknown_return_t` **slot** | none | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:84` |
+| `0x100178b6c` | `FIN_PATCH::SetPatchMSB(unsigned char)` | method | `unknown_return_t` **slot** | `a1` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:84` |
+| `0x100178b74` | `FIN_PATCH::GetPatchLSB() const` | method | `unknown_return_t` **slot** | none | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:84` |
+| `0x100178b7c` | `FIN_PATCH::SetPatchLSB(unsigned char)` | method | `unknown_return_t` **slot** | `a1` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:84` |
+| `0x100178b84` | `FIN_PATCH::SetFinPatch(PATCH_TYPE, unsigned char, unsigned char, unsigned char)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:84` |
+| `0x100178bcc` | `FIN_PATCH::GetFinPatchText(FinString&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:84` |
 
 <a id="header"></a>
 

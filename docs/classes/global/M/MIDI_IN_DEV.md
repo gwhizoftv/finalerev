@@ -1,10 +1,14 @@
 # `MIDI_IN_DEV`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | destructor 3, method 3, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028d0ba8`, 6 slots in its first group | decoded vtable |
 | Base classes | `MIDI_DEV` (public) | typeinfo |
@@ -29,13 +33,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1000bd348` | `MIDI_IN_DEV::MIDI_IN_DEV()` | constructor | none | none | [42](../../../source-files/042-Utilities.cpp.md) |
-| `0x1000bd36c` | `MIDI_IN_DEV::~MIDI_IN_DEV()` | destructor | none | none | [42](../../../source-files/042-Utilities.cpp.md) |
-| `0x1000bd388` | `MIDI_IN_DEV::ReceivePacket(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [42](../../../source-files/042-Utilities.cpp.md) |
-| `0x1000bd4f8` | `MIDI_IN_DEV::GetType()` | method | `unknown_return_t` **slot** | none | [42](../../../source-files/042-Utilities.cpp.md) |
-| `0x1000bd500` | `MIDI_IN_DEV::GetPacketParts(void*, char, unsigned char*, char*, unsigned char*, int*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [42](../../../source-files/042-Utilities.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1000bd348` | `MIDI_IN_DEV::MIDI_IN_DEV()` | constructor | none | none | [42](../../../source-files/042-Utilities.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:42` |
+| `0x1000bd36c` | `MIDI_IN_DEV::~MIDI_IN_DEV()` | destructor | none | none | [42](../../../source-files/042-Utilities.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:42` |
+| `0x1000bd388` | `MIDI_IN_DEV::ReceivePacket(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [42](../../../source-files/042-Utilities.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:42` |
+| `0x1000bd4f8` | `MIDI_IN_DEV::GetType()` | method | `unknown_return_t` **slot** | none | [42](../../../source-files/042-Utilities.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:42` |
+| `0x1000bd500` | `MIDI_IN_DEV::GetPacketParts(void*, char, unsigned char*, char*, unsigned char*, int*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [42](../../../source-files/042-Utilities.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:42` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `edlg::STAFFLINES_DATA`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 11, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 276 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -49,20 +53,20 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1008e452c` | `edlg::STAFFLINES_DATA::InitStaffSetupDialog()` | method | `unknown_return_t` **slot** | none | [542](../../source-files/542-SADLG.CPP.md) |
-| `0x1008e4740` | `edlg::STAFFLINES_DATA::SetDlgItemsToCurrent() const` | method | `unknown_return_t` **slot** | none | [542](../../source-files/542-SADLG.CPP.md) |
-| `0x1008e4954` | `edlg::STAFFLINES_DATA::PaintStaffSetupFrame(ECNTL)` | method | `unknown_return_t` **slot** | `a1` **slots** | [542](../../source-files/542-SADLG.CPP.md) |
-| `0x1008e4a28` | `edlg::STAFFLINES_DATA::PaintStaffSetupFrameGuts(ECNTL, EDC)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [542](../../source-files/542-SADLG.CPP.md) |
-| `0x1008e550c` | `edlg::STAFFLINES_DATA::CreateSelectionHandles() const` | method | `unknown_return_t` **slot** | none | [542](../../source-files/542-SADLG.CPP.md) |
-| `0x1008e55d0` | `edlg::STAFFLINES_DATA::PositionSelectionHandles() const` | method | `unknown_return_t` **slot** | none | [542](../../source-files/542-SADLG.CPP.md) |
-| `0x1008e57c4` | `edlg::STAFFLINES_DATA::ClickHandle(EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [542](../../source-files/542-SADLG.CPP.md) |
-| `0x1008e59dc` | `edlg::STAFFLINES_DATA::CommitEditText(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [542](../../source-files/542-SADLG.CPP.md) |
-| `0x1008e5e88` | `edlg::STAFFLINES_DATA::ExtractEditTextItems()` | method | `unknown_return_t` **slot** | none | [542](../../source-files/542-SADLG.CPP.md) |
-| `0x1008e5fdc` | `edlg::STAFFLINES_DATA::SetFactoryDefaults(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [542](../../source-files/542-SADLG.CPP.md) |
-| `0x1008e6044` | `edlg::STAFFLINES_DATA::SetUnitsDependentControls() const` | method | `unknown_return_t` **slot** | none | [542](../../source-files/542-SADLG.CPP.md) |
-| `0x1008e6b78` | `edlg::STAFFLINES_DATA::STAFFLINES_DATA()` | constructor | none | none | [542](../../source-files/542-SADLG.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1008e452c` | `edlg::STAFFLINES_DATA::InitStaffSetupDialog()` | method | `unknown_return_t` **slot** | none | [542](../../source-files/542-SADLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:542` |
+| `0x1008e4740` | `edlg::STAFFLINES_DATA::SetDlgItemsToCurrent() const` | method | `unknown_return_t` **slot** | none | [542](../../source-files/542-SADLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:542` |
+| `0x1008e4954` | `edlg::STAFFLINES_DATA::PaintStaffSetupFrame(ECNTL)` | method | `unknown_return_t` **slot** | `a1` **slots** | [542](../../source-files/542-SADLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:542` |
+| `0x1008e4a28` | `edlg::STAFFLINES_DATA::PaintStaffSetupFrameGuts(ECNTL, EDC)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [542](../../source-files/542-SADLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:542` |
+| `0x1008e550c` | `edlg::STAFFLINES_DATA::CreateSelectionHandles() const` | method | `unknown_return_t` **slot** | none | [542](../../source-files/542-SADLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:542` |
+| `0x1008e55d0` | `edlg::STAFFLINES_DATA::PositionSelectionHandles() const` | method | `unknown_return_t` **slot** | none | [542](../../source-files/542-SADLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:542` |
+| `0x1008e57c4` | `edlg::STAFFLINES_DATA::ClickHandle(EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [542](../../source-files/542-SADLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:542` |
+| `0x1008e59dc` | `edlg::STAFFLINES_DATA::CommitEditText(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [542](../../source-files/542-SADLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:542` |
+| `0x1008e5e88` | `edlg::STAFFLINES_DATA::ExtractEditTextItems()` | method | `unknown_return_t` **slot** | none | [542](../../source-files/542-SADLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:542` |
+| `0x1008e5fdc` | `edlg::STAFFLINES_DATA::SetFactoryDefaults(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [542](../../source-files/542-SADLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:542` |
+| `0x1008e6044` | `edlg::STAFFLINES_DATA::SetUnitsDependentControls() const` | method | `unknown_return_t` **slot** | none | [542](../../source-files/542-SADLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:542` |
+| `0x1008e6b78` | `edlg::STAFFLINES_DATA::STAFFLINES_DATA()` | constructor | none | none | [542](../../source-files/542-SADLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:542` |
 
 <a id="header"></a>
 

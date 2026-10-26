@@ -1,10 +1,14 @@
 # `fcdlg::HomeUploadedDocumentNoSharePage`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 3, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028d1f10`, 84 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::MusicSharingPropertyPageLayout` (public) | typeinfo |
@@ -107,12 +111,12 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1000fa334` | `fcdlg::HomeUploadedDocumentNoSharePage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [60](../../source-files/060-GlobalDocState.cpp.md) |
-| `0x1000fa3c8` | `fcdlg::HomeUploadedDocumentNoSharePage::OnShareClicked()` | method | `unknown_return_t` **slot** | none | [60](../../source-files/060-GlobalDocState.cpp.md) |
-| `0x1000fa42c` | `fcdlg::HomeUploadedDocumentNoSharePage::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [60](../../source-files/060-GlobalDocState.cpp.md) |
-| `0x1000fa434` | `fcdlg::HomeUploadedDocumentNoSharePage::~HomeUploadedDocumentNoSharePage()` | destructor | none | none | [60](../../source-files/060-GlobalDocState.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1000fa334` | `fcdlg::HomeUploadedDocumentNoSharePage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [60](../../source-files/060-GlobalDocState.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:60` |
+| `0x1000fa3c8` | `fcdlg::HomeUploadedDocumentNoSharePage::OnShareClicked()` | method | `unknown_return_t` **slot** | none | [60](../../source-files/060-GlobalDocState.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:60` |
+| `0x1000fa42c` | `fcdlg::HomeUploadedDocumentNoSharePage::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [60](../../source-files/060-GlobalDocState.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:60` |
+| `0x1000fa434` | `fcdlg::HomeUploadedDocumentNoSharePage::~HomeUploadedDocumentNoSharePage()` | destructor | none | none | [60](../../source-files/060-GlobalDocState.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:60` |
 
 <a id="header"></a>
 

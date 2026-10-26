@@ -1,10 +1,14 @@
 # `SoundmapPriority`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 72 bytes (allocation) | `operator new(72)` before its constructor |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -24,9 +28,9 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10047b700` | `SoundmapPriority::SoundmapPriority()` | constructor | none | none | [264](../../../source-files/264-PerfDataMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10047b700` | `SoundmapPriority::SoundmapPriority()` | constructor | none | none | [264](../../../source-files/264-PerfDataMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:264` |
 
 <a id="header"></a>
 

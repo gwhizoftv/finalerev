@@ -1,5 +1,7 @@
 # HP_Options_Tempo.cpp
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 232 of 635 · previous: [NoteShapesListMarkup.cpp](231-NoteShapesListMarkup.cpp.md) · next: [NoteAlter.cpp](233-NoteAlter.cpp.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 12 (12 names) |
 | Static initializer | `__GLOBAL__sub_I_HP_Options_Tempo.cpp` at `0x100405cdc`, 536 bytes |
 | Types | static initializer 1, Objective-C method 11 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 12 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | file-local 12 |
 | Main owners | `HP_Tempo_Tab_Controller` 11, (unqualified) 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
@@ -24,20 +28,20 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x1004059c8` | 64 | Objective-C method | file-local | `-[HP_Tempo_Tab_Controller init]` | `id` | none |
-| `0x100405a08` | 124 | Objective-C method | file-local | `-[HP_Tempo_Tab_Controller dealloc]` | `void` | none |
-| `0x100405a84` | 204 | Objective-C method | file-local | `-[HP_Tempo_Tab_Controller SetPrefs:]` | `void` | SetPrefs: `void *` |
-| `0x100405b50` | 112 | Objective-C method | file-local | `-[HP_Tempo_Tab_Controller LockPref:]` | `void` | LockPref: `bool` |
-| `0x100405bc0` | 200 | Objective-C method | file-local | `-[HP_Tempo_Tab_Controller UpdatePref]` | `void` | none |
-| `0x100405c88` | 16 | Objective-C method | file-local | `-[HP_Tempo_Tab_Controller FermataText]` | `id` | none |
-| `0x100405c98` | 12 | Objective-C method | file-local | `-[HP_Tempo_Tab_Controller setFermataText:]` | `void` | setFermataText: `id` |
-| `0x100405ca4` | 16 | Objective-C method | file-local | `-[HP_Tempo_Tab_Controller FermataRitButton]` | `id` | none |
-| `0x100405cb4` | 12 | Objective-C method | file-local | `-[HP_Tempo_Tab_Controller setFermataRitButton:]` | `void` | setFermataRitButton: `id` |
-| `0x100405cc0` | 16 | Objective-C method | file-local | `-[HP_Tempo_Tab_Controller RandomizeTempoButton]` | `id` | none |
-| `0x100405cd0` | 12 | Objective-C method | file-local | `-[HP_Tempo_Tab_Controller setRandomizeTempoButton:]` | `void` | setRandomizeTempoButton: `id` |
-| `0x100405cdc` | 536 | static initializer | file-local | `__GLOBAL__sub_I_HP_Options_Tempo.cpp` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1004059c8` | 64 | Objective-C method | file-local | `-[HP_Tempo_Tab_Controller init]` | `id` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:232` |
+| `0x100405a08` | 124 | Objective-C method | file-local | `-[HP_Tempo_Tab_Controller dealloc]` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:232` |
+| `0x100405a84` | 204 | Objective-C method | file-local | `-[HP_Tempo_Tab_Controller SetPrefs:]` | `void` | SetPrefs: `void *` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:232` |
+| `0x100405b50` | 112 | Objective-C method | file-local | `-[HP_Tempo_Tab_Controller LockPref:]` | `void` | LockPref: `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:232` |
+| `0x100405bc0` | 200 | Objective-C method | file-local | `-[HP_Tempo_Tab_Controller UpdatePref]` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:232` |
+| `0x100405c88` | 16 | Objective-C method | file-local | `-[HP_Tempo_Tab_Controller FermataText]` | `id` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:232` |
+| `0x100405c98` | 12 | Objective-C method | file-local | `-[HP_Tempo_Tab_Controller setFermataText:]` | `void` | setFermataText: `id` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:232` |
+| `0x100405ca4` | 16 | Objective-C method | file-local | `-[HP_Tempo_Tab_Controller FermataRitButton]` | `id` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:232` |
+| `0x100405cb4` | 12 | Objective-C method | file-local | `-[HP_Tempo_Tab_Controller setFermataRitButton:]` | `void` | setFermataRitButton: `id` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:232` |
+| `0x100405cc0` | 16 | Objective-C method | file-local | `-[HP_Tempo_Tab_Controller RandomizeTempoButton]` | `id` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:232` |
+| `0x100405cd0` | 12 | Objective-C method | file-local | `-[HP_Tempo_Tab_Controller setRandomizeTempoButton:]` | `void` | setRandomizeTempoButton: `id` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:232` |
+| `0x100405cdc` | 536 | static initializer | file-local | `__GLOBAL__sub_I_HP_Options_Tempo.cpp` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:232` |
 
 ## Data in binary order
 

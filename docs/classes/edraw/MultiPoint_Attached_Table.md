@@ -1,10 +1,14 @@
 # `edraw::MultiPoint_Attached_Table`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 18, destructor 1, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 264 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -32,28 +36,28 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1007f66cc` | `edraw::MultiPoint_Attached_Table::~MultiPoint_Attached_Table()` | destructor | none | none | [482](../../source-files/482-EPageMgr.cpp.md) |
-| `0x100932408` | `edraw::MultiPoint_Attached_Table::MultiPoint_Attached_Table()` | constructor | none | none | [559](../../source-files/559-REPORTS.CPP.md) |
-| `0x1009324c0` | `edraw::MultiPoint_Attached_Table::Clear()` | method | `unknown_return_t` **slot** | none | [559](../../source-files/559-REPORTS.CPP.md) |
-| `0x100932588` | `edraw::MultiPoint_Attached_Table::HitTest(ERECT const&, unsigned int, FinVector<edraw::HitList_Item>&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [559](../../source-files/559-REPORTS.CPP.md) |
-| `0x100932a54` | `edraw::MultiPoint_Attached_Table::AddReportObject(edraw::Meas_Att_Smartshape_Object const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) |
-| `0x100932ae8` | `edraw::MultiPoint_Attached_Table::AddReportObject(edraw::Entry_Att_Smartshape_Object const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) |
-| `0x100932b80` | `edraw::MultiPoint_Attached_Table::AddReportObject(edraw::Tuplet_Object const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) |
-| `0x100932c70` | `edraw::MultiPoint_Attached_Table::AddReportObject(edraw::Group_Repeat_Object const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) |
-| `0x100932d2c` | `edraw::MultiPoint_Attached_Table::AddReportObject(edraw::Group_Name_Object const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) |
-| `0x100932dfc` | `edraw::MultiPoint_Attached_Table::AddReportObject(edraw::Group_Bracket_Object const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) |
-| `0x100932ecc` | `edraw::MultiPoint_Attached_Table::AddReportObject(edraw::Tie_Object const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) |
-| `0x100932f7c` | `edraw::MultiPoint_Attached_Table::AddReportObject(edraw::Note_Att_Smartshape_Object const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) |
-| `0x100933014` | `edraw::MultiPoint_Attached_Table::AddReportObject(edraw::Lyric_Att_Smartshape_Object const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) |
-| `0x1009330ac` | `edraw::MultiPoint_Attached_Table::FindReportObject(edraw::Meas_Att_Smartshape_Object const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) |
-| `0x100933118` | `edraw::MultiPoint_Attached_Table::FindReportObject(edraw::Entry_Att_Smartshape_Object const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) |
-| `0x100933270` | `edraw::MultiPoint_Attached_Table::FindReportObject(edraw::Tie_Object const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) |
-| `0x1009332ec` | `edraw::MultiPoint_Attached_Table::FindReportObject(edraw::Note_Att_Smartshape_Object const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) |
-| `0x10093335c` | `edraw::MultiPoint_Attached_Table::FindReportObject(edraw::Lyric_Att_Smartshape_Object const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) |
-| `0x1009333cc` | `edraw::MultiPoint_Attached_Table::FindReportObject(edraw::MultiPoint_Report_Obj const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) |
-| `0x10093395c` | `edraw::MultiPoint_Attached_Table::DeleteReportObject(edraw::MultiPoint_Report_Obj const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1007f66cc` | `edraw::MultiPoint_Attached_Table::~MultiPoint_Attached_Table()` | destructor | none | none | [482](../../source-files/482-EPageMgr.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:482` |
+| `0x100932408` | `edraw::MultiPoint_Attached_Table::MultiPoint_Attached_Table()` | constructor | none | none | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
+| `0x1009324c0` | `edraw::MultiPoint_Attached_Table::Clear()` | method | `unknown_return_t` **slot** | none | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
+| `0x100932588` | `edraw::MultiPoint_Attached_Table::HitTest(ERECT const&, unsigned int, FinVector<edraw::HitList_Item>&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
+| `0x100932a54` | `edraw::MultiPoint_Attached_Table::AddReportObject(edraw::Meas_Att_Smartshape_Object const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
+| `0x100932ae8` | `edraw::MultiPoint_Attached_Table::AddReportObject(edraw::Entry_Att_Smartshape_Object const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
+| `0x100932b80` | `edraw::MultiPoint_Attached_Table::AddReportObject(edraw::Tuplet_Object const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
+| `0x100932c70` | `edraw::MultiPoint_Attached_Table::AddReportObject(edraw::Group_Repeat_Object const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
+| `0x100932d2c` | `edraw::MultiPoint_Attached_Table::AddReportObject(edraw::Group_Name_Object const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
+| `0x100932dfc` | `edraw::MultiPoint_Attached_Table::AddReportObject(edraw::Group_Bracket_Object const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
+| `0x100932ecc` | `edraw::MultiPoint_Attached_Table::AddReportObject(edraw::Tie_Object const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
+| `0x100932f7c` | `edraw::MultiPoint_Attached_Table::AddReportObject(edraw::Note_Att_Smartshape_Object const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
+| `0x100933014` | `edraw::MultiPoint_Attached_Table::AddReportObject(edraw::Lyric_Att_Smartshape_Object const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
+| `0x1009330ac` | `edraw::MultiPoint_Attached_Table::FindReportObject(edraw::Meas_Att_Smartshape_Object const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
+| `0x100933118` | `edraw::MultiPoint_Attached_Table::FindReportObject(edraw::Entry_Att_Smartshape_Object const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
+| `0x100933270` | `edraw::MultiPoint_Attached_Table::FindReportObject(edraw::Tie_Object const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
+| `0x1009332ec` | `edraw::MultiPoint_Attached_Table::FindReportObject(edraw::Note_Att_Smartshape_Object const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
+| `0x10093335c` | `edraw::MultiPoint_Attached_Table::FindReportObject(edraw::Lyric_Att_Smartshape_Object const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
+| `0x1009333cc` | `edraw::MultiPoint_Attached_Table::FindReportObject(edraw::MultiPoint_Report_Obj const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
+| `0x10093395c` | `edraw::MultiPoint_Attached_Table::DeleteReportObject(edraw::MultiPoint_Report_Obj const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
 
 <a id="header"></a>
 

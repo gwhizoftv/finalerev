@@ -1,10 +1,14 @@
 # `StemAdjust`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 30 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 10 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -26,38 +30,38 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100155b50` | `StemAdjust::LoadStemAdjust(short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x100155b90` | `StemAdjust::LoadStemAdjustForPart(short, int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x100155bc4` | `StemAdjust::IsValidTag(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x100155bdc` | `StemAdjust::SaveStemAdjust(short, int, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x100155bf0` | `StemAdjust::SaveStemAdjustForPart(short, int, short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x100155dcc` | `StemAdjust::SetLinkState(short, int, short, SET_LINK_STATE)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x100155f10` | `StemAdjust::Exists(short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x100155f3c` | `StemAdjust::CreateStemAdjust(short, int, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x10015606c` | `StemAdjust::Sweep(short, int&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x1001560ec` | `StemAdjust::SweepBack(short, int&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x10015616c` | `StemAdjust::Delete(short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x10015618c` | `StemAdjust::GetLinkState(short, int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x100156230` | `StemAdjust::FX_LoadEData(unsigned int, EDataID const&, void*, int const&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x10015631c` | `StemAdjust::FX_SaveEData(unsigned int, EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x1001563d4` | `StemAdjust::FX_CreateEData(unsigned int, EDataID&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x10015641c` | `StemAdjust::FX_DeleteEData(unsigned int, EDataID const&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x100156480` | `StemAdjust::FX_PreviousEData(unsigned int, EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x1001564fc` | `StemAdjust::FX_NextEData(unsigned int, EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x1007b0528` | `StemAdjust::GetStemAdjustSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) |
-| `0x1007b07c8` | `StemAdjust::SetUpVertAdjust(StemAdjust&, StemAdjust&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) |
-| `0x1007b080c` | `StemAdjust::SetDownVertAdjust(StemAdjust&, StemAdjust&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) |
-| `0x1007b0850` | `StemAdjust::SetUpHorzAdjust(StemAdjust&, StemAdjust&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) |
-| `0x1007b089c` | `StemAdjust::SetDownHorzAdjust(StemAdjust&, StemAdjust&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) |
-| `0x1007b08e8` | `StemAdjust::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) |
-| `0x1007b0acc` | `StemAdjust::CreateStemAdjust(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) |
-| `0x1007b0b68` | `StemAdjust::CreateStemAdjust(short, MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) |
-| `0x1007b0c8c` | `StemAdjust::CreateBeamStemAdjust(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) |
-| `0x1007b0d28` | `StemAdjust::LoadMask(short, int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) |
-| `0x1007b0dd8` | `StemAdjust::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) |
-| `0x1007b0e44` | `StemAdjust::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, int, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100155b50` | `StemAdjust::LoadStemAdjust(short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x100155b90` | `StemAdjust::LoadStemAdjustForPart(short, int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x100155bc4` | `StemAdjust::IsValidTag(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x100155bdc` | `StemAdjust::SaveStemAdjust(short, int, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x100155bf0` | `StemAdjust::SaveStemAdjustForPart(short, int, short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x100155dcc` | `StemAdjust::SetLinkState(short, int, short, SET_LINK_STATE)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x100155f10` | `StemAdjust::Exists(short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x100155f3c` | `StemAdjust::CreateStemAdjust(short, int, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x10015606c` | `StemAdjust::Sweep(short, int&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x1001560ec` | `StemAdjust::SweepBack(short, int&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x10015616c` | `StemAdjust::Delete(short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x10015618c` | `StemAdjust::GetLinkState(short, int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x100156230` | `StemAdjust::FX_LoadEData(unsigned int, EDataID const&, void*, int const&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x10015631c` | `StemAdjust::FX_SaveEData(unsigned int, EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x1001563d4` | `StemAdjust::FX_CreateEData(unsigned int, EDataID&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x10015641c` | `StemAdjust::FX_DeleteEData(unsigned int, EDataID const&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x100156480` | `StemAdjust::FX_PreviousEData(unsigned int, EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x1001564fc` | `StemAdjust::FX_NextEData(unsigned int, EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x1007b0528` | `StemAdjust::GetStemAdjustSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:464` |
+| `0x1007b07c8` | `StemAdjust::SetUpVertAdjust(StemAdjust&, StemAdjust&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:464` |
+| `0x1007b080c` | `StemAdjust::SetDownVertAdjust(StemAdjust&, StemAdjust&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:464` |
+| `0x1007b0850` | `StemAdjust::SetUpHorzAdjust(StemAdjust&, StemAdjust&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:464` |
+| `0x1007b089c` | `StemAdjust::SetDownHorzAdjust(StemAdjust&, StemAdjust&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:464` |
+| `0x1007b08e8` | `StemAdjust::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:464` |
+| `0x1007b0acc` | `StemAdjust::CreateStemAdjust(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:464` |
+| `0x1007b0b68` | `StemAdjust::CreateStemAdjust(short, MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:464` |
+| `0x1007b0c8c` | `StemAdjust::CreateBeamStemAdjust(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:464` |
+| `0x1007b0d28` | `StemAdjust::LoadMask(short, int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:464` |
+| `0x1007b0dd8` | `StemAdjust::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:464` |
+| `0x1007b0e44` | `StemAdjust::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, int, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:464` |
 
 ## Static members
 

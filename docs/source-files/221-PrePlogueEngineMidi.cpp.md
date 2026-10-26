@@ -1,5 +1,7 @@
 # PrePlogueEngineMidi.cpp
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 221 of 635 · previous: [TextRepeatAssignMarkup.cpp](220-TextRepeatAssignMarkup.cpp.md) · next: [DRUMMAP.CPP](222-DRUMMAP.CPP.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 3 (3 names) |
 | Static initializer | `__GLOBAL__sub_I_PrePlogueEngineMidi.cpp` at `0x1003c9fa4`, 196 bytes |
 | Types | static initializer 1, C++ function 2 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 3 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 2, file-local 1 |
 | Main owners | (unqualified) 3 |
 | Cold parts at the end of the code | 0 (0 bytes) |
@@ -22,11 +26,11 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x1003c9b10` | 352 | C++ function | hidden | `PrePlogueEngineProcessMIDIData(short, int, int, int, int, int)` | — | 1. `short`<br>2. `int`<br>3. `int`<br>4. `int`<br>5. `int`<br>6. `int` |
-| `0x1003c9c70` | 820 | C++ function | hidden | `ProcessMidiData(PEMIDIEvents*, PEMIDIEvents*, double)` | — | 1. `PEMIDIEvents*`<br>2. `PEMIDIEvents*`<br>3. `double` |
-| `0x1003c9fa4` | 196 | static initializer | file-local | `__GLOBAL__sub_I_PrePlogueEngineMidi.cpp` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1003c9b10` | 352 | C++ function | hidden | `PrePlogueEngineProcessMIDIData(short, int, int, int, int, int)` | — | 1. `short`<br>2. `int`<br>3. `int`<br>4. `int`<br>5. `int`<br>6. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:221` |
+| `0x1003c9c70` | 820 | C++ function | hidden | `ProcessMidiData(PEMIDIEvents*, PEMIDIEvents*, double)` | — | 1. `PEMIDIEvents*`<br>2. `PEMIDIEvents*`<br>3. `double` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:221` |
+| `0x1003c9fa4` | 196 | static initializer | file-local | `__GLOBAL__sub_I_PrePlogueEngineMidi.cpp` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:221` |
 
 ## Data in binary order
 

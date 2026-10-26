@@ -1,10 +1,14 @@
 # `EWND`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 8 bytes (layout) | Objective-C type encoding ([record layout](../../../source-files/record-layouts.md#layout-EWND)) |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -24,9 +28,9 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1000e3454` | `EWND::operator==(EWND const&) const` | operator | `unknown_return_t` **slot** | `a1` **slots** | [53](../../../source-files/053-FCMultiMeasureRestDlgController.mm.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1000e3454` | `EWND::operator==(EWND const&) const` | operator | `unknown_return_t` **slot** | `a1` **slots** | [53](../../../source-files/053-FCMultiMeasureRestDlgController.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:53` |
 
 <a id="header"></a>
 

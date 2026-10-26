@@ -1,10 +1,14 @@
 # `fcdlg::FCPartsTable`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 13, destructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 140 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | `FCEditableTable` (public) | typeinfo |
@@ -29,22 +33,22 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10013ab50` | `fcdlg::FCPartsTable::HandleCheckboxState(FCPartDefinition&, bool, int) const` | destructor | none | `a1`, `a2`, `a3` **slots** | [72](../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10060c69c` | `fcdlg::FCPartsTable::SetInitialOptions()` | method | `unknown_return_t` **slot** | none | [350](../../source-files/350-LinkedPartsTables.cpp.md) |
-| `0x10060c700` | `fcdlg::FCPartsTable::BuildPartsList()` | method | `unknown_return_t` **slot** | none | [350](../../source-files/350-LinkedPartsTables.cpp.md) |
-| `0x10060c96c` | `fcdlg::FCPartsTable::AddAllCheckbox(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [350](../../source-files/350-LinkedPartsTables.cpp.md) |
-| `0x10060cac8` | `fcdlg::FCPartsTable::AddPartToList(FCPartDefinition const&, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [350](../../source-files/350-LinkedPartsTables.cpp.md) |
-| `0x10060cd58` | `fcdlg::FCPartsTable::SaveCheckboxState(FCPartDefinition&, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [350](../../source-files/350-LinkedPartsTables.cpp.md) |
-| `0x10060cdb0` | `fcdlg::FCPartsTable::SavePartsList() const` | method | `unknown_return_t` **slot** | none | [350](../../source-files/350-LinkedPartsTables.cpp.md) |
-| `0x10060cf90` | `fcdlg::FCPartsTable::OnOKDialog()` | method | `unknown_return_t` **slot** | none | [350](../../source-files/350-LinkedPartsTables.cpp.md) |
-| `0x10060d2b4` | `fcdlg::FCPartsTable::SetupColumns()` | method | `unknown_return_t` **slot** | none | [350](../../source-files/350-LinkedPartsTables.cpp.md) |
-| `0x10060d2b8` | `fcdlg::FCPartsTable::GetColumnType(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [350](../../source-files/350-LinkedPartsTables.cpp.md) |
-| `0x10060d2dc` | `fcdlg::FCPartsTable::OnInitDialog(EDLG, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [350](../../source-files/350-LinkedPartsTables.cpp.md) |
-| `0x10060d33c` | `fcdlg::FCPartsTable::CheckCurrent()` | method | `unknown_return_t` **slot** | none | [350](../../source-files/350-LinkedPartsTables.cpp.md) |
-| `0x10060d3b4` | `fcdlg::FCPartsTable::PopulateLinkedPartsList(FinVector<FCPartSpec>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [350](../../source-files/350-LinkedPartsTables.cpp.md) |
-| `0x10060d3f4` | `fcdlg::FCPartsTable::CalcInitialSize(short&, short&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [350](../../source-files/350-LinkedPartsTables.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10013ab50` | `fcdlg::FCPartsTable::HandleCheckboxState(FCPartDefinition&, bool, int) const` | destructor | none | `a1`, `a2`, `a3` **slots** | [72](../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../THIRD-PARTY.md#finale), [JUCE](../../THIRD-PARTY.md#juce), [TinyXML](../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x10060c69c` | `fcdlg::FCPartsTable::SetInitialOptions()` | method | `unknown_return_t` **slot** | none | [350](../../source-files/350-LinkedPartsTables.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:350` |
+| `0x10060c700` | `fcdlg::FCPartsTable::BuildPartsList()` | method | `unknown_return_t` **slot** | none | [350](../../source-files/350-LinkedPartsTables.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:350` |
+| `0x10060c96c` | `fcdlg::FCPartsTable::AddAllCheckbox(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [350](../../source-files/350-LinkedPartsTables.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:350` |
+| `0x10060cac8` | `fcdlg::FCPartsTable::AddPartToList(FCPartDefinition const&, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [350](../../source-files/350-LinkedPartsTables.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:350` |
+| `0x10060cd58` | `fcdlg::FCPartsTable::SaveCheckboxState(FCPartDefinition&, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [350](../../source-files/350-LinkedPartsTables.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:350` |
+| `0x10060cdb0` | `fcdlg::FCPartsTable::SavePartsList() const` | method | `unknown_return_t` **slot** | none | [350](../../source-files/350-LinkedPartsTables.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:350` |
+| `0x10060cf90` | `fcdlg::FCPartsTable::OnOKDialog()` | method | `unknown_return_t` **slot** | none | [350](../../source-files/350-LinkedPartsTables.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:350` |
+| `0x10060d2b4` | `fcdlg::FCPartsTable::SetupColumns()` | method | `unknown_return_t` **slot** | none | [350](../../source-files/350-LinkedPartsTables.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:350` |
+| `0x10060d2b8` | `fcdlg::FCPartsTable::GetColumnType(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [350](../../source-files/350-LinkedPartsTables.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:350` |
+| `0x10060d2dc` | `fcdlg::FCPartsTable::OnInitDialog(EDLG, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [350](../../source-files/350-LinkedPartsTables.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:350` |
+| `0x10060d33c` | `fcdlg::FCPartsTable::CheckCurrent()` | method | `unknown_return_t` **slot** | none | [350](../../source-files/350-LinkedPartsTables.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:350` |
+| `0x10060d3b4` | `fcdlg::FCPartsTable::PopulateLinkedPartsList(FinVector<FCPartSpec>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [350](../../source-files/350-LinkedPartsTables.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:350` |
+| `0x10060d3f4` | `fcdlg::FCPartsTable::CalcInitialSize(short&, short&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [350](../../source-files/350-LinkedPartsTables.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:350` |
 
 <a id="header"></a>
 

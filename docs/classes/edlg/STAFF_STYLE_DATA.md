@@ -1,10 +1,14 @@
 # `edlg::STAFF_STYLE_DATA`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 21, constructor 1, destructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 475 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -48,31 +52,31 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10038d7d0` | `edlg::STAFF_STYLE_DATA::StaffStyleBoxProc(EDLG, unsigned int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [211](../../source-files/211-SetupWizardTemplate.cpp.md) |
-| `0x10038e950` | `edlg::STAFF_STYLE_DATA::InitStaffStyleDialog()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) |
-| `0x10038ea6c` | `edlg::STAFF_STYLE_DATA::LoadStaffStyle(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [211](../../source-files/211-SetupWizardTemplate.cpp.md) |
-| `0x10038ed40` | `edlg::STAFF_STYLE_DATA::SaveStaffStyle()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) |
-| `0x10038eebc` | `edlg::STAFF_STYLE_DATA::DoNewStyle()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) |
-| `0x10038f5a4` | `edlg::STAFF_STYLE_DATA::DoDeleteStyleButton()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) |
-| `0x10038f6f4` | `edlg::STAFF_STYLE_DATA::UpdateStyleName()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) |
-| `0x10038f8e4` | `edlg::STAFF_STYLE_DATA::DoPositionButton(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [211](../../source-files/211-SetupWizardTemplate.cpp.md) |
-| `0x10038f9d8` | `edlg::STAFF_STYLE_DATA::DoTransposeButton()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) |
-| `0x10038fad4` | `edlg::STAFF_STYLE_DATA::DoFloatMusicFontButton()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) |
-| `0x10038fba8` | `edlg::STAFF_STYLE_DATA::DoFloatShapeButton()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) |
-| `0x10038fca0` | `edlg::STAFF_STYLE_DATA::UpdateChordCheckboxAndData(TRISTATE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [211](../../source-files/211-SetupWizardTemplate.cpp.md) |
-| `0x10038fd28` | `edlg::STAFF_STYLE_DATA::UpdateFretboardCheckboxAndData(TRISTATE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [211](../../source-files/211-SetupWizardTemplate.cpp.md) |
-| `0x10038fdb0` | `edlg::STAFF_STYLE_DATA::DoStaffSetupButton()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) |
-| `0x10038fe6c` | `edlg::STAFF_STYLE_DATA::UpdateStaffSetupPopup()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) |
-| `0x10038fef0` | `edlg::STAFF_STYLE_DATA::ExtractHideStaffSettings()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) |
-| `0x10039004c` | `edlg::STAFF_STYLE_DATA::DoStaffSpin(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [211](../../source-files/211-SetupWizardTemplate.cpp.md) |
-| `0x1003900f4` | `edlg::STAFF_STYLE_DATA::BuildStaffStylePopup()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) |
-| `0x1003901f8` | `edlg::STAFF_STYLE_DATA::UpdateDialogBoxControls()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) |
-| `0x100390b68` | `edlg::STAFF_STYLE_DATA::InstallHideStaffControls()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) |
-| `0x100390c84` | `edlg::STAFF_STYLE_DATA::UpdateStylePopupItem()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) |
-| `0x100391090` | `edlg::STAFF_STYLE_DATA::STAFF_STYLE_DATA()` | constructor | none | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) |
-| `0x100391158` | `edlg::STAFF_STYLE_DATA::~STAFF_STYLE_DATA()` | destructor | none | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10038d7d0` | `edlg::STAFF_STYLE_DATA::StaffStyleBoxProc(EDLG, unsigned int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [211](../../source-files/211-SetupWizardTemplate.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:211` |
+| `0x10038e950` | `edlg::STAFF_STYLE_DATA::InitStaffStyleDialog()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:211` |
+| `0x10038ea6c` | `edlg::STAFF_STYLE_DATA::LoadStaffStyle(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [211](../../source-files/211-SetupWizardTemplate.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:211` |
+| `0x10038ed40` | `edlg::STAFF_STYLE_DATA::SaveStaffStyle()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:211` |
+| `0x10038eebc` | `edlg::STAFF_STYLE_DATA::DoNewStyle()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:211` |
+| `0x10038f5a4` | `edlg::STAFF_STYLE_DATA::DoDeleteStyleButton()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:211` |
+| `0x10038f6f4` | `edlg::STAFF_STYLE_DATA::UpdateStyleName()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:211` |
+| `0x10038f8e4` | `edlg::STAFF_STYLE_DATA::DoPositionButton(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [211](../../source-files/211-SetupWizardTemplate.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:211` |
+| `0x10038f9d8` | `edlg::STAFF_STYLE_DATA::DoTransposeButton()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:211` |
+| `0x10038fad4` | `edlg::STAFF_STYLE_DATA::DoFloatMusicFontButton()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:211` |
+| `0x10038fba8` | `edlg::STAFF_STYLE_DATA::DoFloatShapeButton()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:211` |
+| `0x10038fca0` | `edlg::STAFF_STYLE_DATA::UpdateChordCheckboxAndData(TRISTATE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [211](../../source-files/211-SetupWizardTemplate.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:211` |
+| `0x10038fd28` | `edlg::STAFF_STYLE_DATA::UpdateFretboardCheckboxAndData(TRISTATE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [211](../../source-files/211-SetupWizardTemplate.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:211` |
+| `0x10038fdb0` | `edlg::STAFF_STYLE_DATA::DoStaffSetupButton()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:211` |
+| `0x10038fe6c` | `edlg::STAFF_STYLE_DATA::UpdateStaffSetupPopup()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:211` |
+| `0x10038fef0` | `edlg::STAFF_STYLE_DATA::ExtractHideStaffSettings()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:211` |
+| `0x10039004c` | `edlg::STAFF_STYLE_DATA::DoStaffSpin(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [211](../../source-files/211-SetupWizardTemplate.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:211` |
+| `0x1003900f4` | `edlg::STAFF_STYLE_DATA::BuildStaffStylePopup()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:211` |
+| `0x1003901f8` | `edlg::STAFF_STYLE_DATA::UpdateDialogBoxControls()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:211` |
+| `0x100390b68` | `edlg::STAFF_STYLE_DATA::InstallHideStaffControls()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:211` |
+| `0x100390c84` | `edlg::STAFF_STYLE_DATA::UpdateStylePopupItem()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:211` |
+| `0x100391090` | `edlg::STAFF_STYLE_DATA::STAFF_STYLE_DATA()` | constructor | none | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:211` |
+| `0x100391158` | `edlg::STAFF_STYLE_DATA::~STAFF_STYLE_DATA()` | destructor | none | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:211` |
 
 <a id="header"></a>
 

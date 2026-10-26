@@ -1,10 +1,14 @@
 # `fcdlg::FCEditOptionsPage`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 12, destructor 3, constructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 104 bytes | |
 | Polymorphic | yes: vtable `0x1028f2f18`, 86 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinOptionPropertyPage` (public) | typeinfo |
@@ -118,22 +122,22 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1005d9eb8` | `fcdlg::FCEditOptionsPage::FCEditOptionsPage()` | constructor | none | none | [335](../../source-files/335-InstUsedMarkup.cpp.md) |
-| `0x1005d9f40` | `fcdlg::FCEditOptionsPage::LoadEditOptionsSettings()` | method | `unknown_return_t` **slot** | none | [335](../../source-files/335-InstUsedMarkup.cpp.md) |
-| `0x1005da06c` | `fcdlg::FCEditOptionsPage::~FCEditOptionsPage()` | destructor | none | none | [335](../../source-files/335-InstUsedMarkup.cpp.md) |
-| `0x1005da0bc` | `fcdlg::FCEditOptionsPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [335](../../source-files/335-InstUsedMarkup.cpp.md) |
-| `0x1005da0c0` | `fcdlg::FCEditOptionsPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [335](../../source-files/335-InstUsedMarkup.cpp.md) |
-| `0x1005da13c` | `fcdlg::FCEditOptionsPage::OnAllowUndoClicked()` | method | `unknown_return_t` **slot** | none | [335](../../source-files/335-InstUsedMarkup.cpp.md) |
-| `0x1005da1c0` | `fcdlg::FCEditOptionsPage::OnFontAnnotationClicked()` | method | `unknown_return_t` **slot** | none | [335](../../source-files/335-InstUsedMarkup.cpp.md) |
-| `0x1005da214` | `fcdlg::FCEditOptionsPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [335](../../source-files/335-InstUsedMarkup.cpp.md) |
-| `0x1005da4dc` | `fcdlg::FCEditOptionsPage::DisplayUndoMessage()` | method | `unknown_return_t` **slot** | none | [335](../../source-files/335-InstUsedMarkup.cpp.md) |
-| `0x1005da580` | `fcdlg::FCEditOptionsPage::OnOK()` | method | `unknown_return_t` **slot** | none | [335](../../source-files/335-InstUsedMarkup.cpp.md) |
-| `0x1005da6f4` | `fcdlg::FCEditOptionsPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [335](../../source-files/335-InstUsedMarkup.cpp.md) |
-| `0x1005daa4c` | `fcdlg::FCEditOptionsPage::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [335](../../source-files/335-InstUsedMarkup.cpp.md) |
-| `0x1005daa54` | `fcdlg::FCEditOptionsPage::LoadSettings()` | method | `unknown_return_t` **slot** | none | [335](../../source-files/335-InstUsedMarkup.cpp.md) |
-| `0x1005daa58` | `fcdlg::FCEditOptionsPage::OnValueModified()` | method | `unknown_return_t` **slot** | none | [335](../../source-files/335-InstUsedMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1005d9eb8` | `fcdlg::FCEditOptionsPage::FCEditOptionsPage()` | constructor | none | none | [335](../../source-files/335-InstUsedMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:335` |
+| `0x1005d9f40` | `fcdlg::FCEditOptionsPage::LoadEditOptionsSettings()` | method | `unknown_return_t` **slot** | none | [335](../../source-files/335-InstUsedMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:335` |
+| `0x1005da06c` | `fcdlg::FCEditOptionsPage::~FCEditOptionsPage()` | destructor | none | none | [335](../../source-files/335-InstUsedMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:335` |
+| `0x1005da0bc` | `fcdlg::FCEditOptionsPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [335](../../source-files/335-InstUsedMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:335` |
+| `0x1005da0c0` | `fcdlg::FCEditOptionsPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [335](../../source-files/335-InstUsedMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:335` |
+| `0x1005da13c` | `fcdlg::FCEditOptionsPage::OnAllowUndoClicked()` | method | `unknown_return_t` **slot** | none | [335](../../source-files/335-InstUsedMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:335` |
+| `0x1005da1c0` | `fcdlg::FCEditOptionsPage::OnFontAnnotationClicked()` | method | `unknown_return_t` **slot** | none | [335](../../source-files/335-InstUsedMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:335` |
+| `0x1005da214` | `fcdlg::FCEditOptionsPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [335](../../source-files/335-InstUsedMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:335` |
+| `0x1005da4dc` | `fcdlg::FCEditOptionsPage::DisplayUndoMessage()` | method | `unknown_return_t` **slot** | none | [335](../../source-files/335-InstUsedMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:335` |
+| `0x1005da580` | `fcdlg::FCEditOptionsPage::OnOK()` | method | `unknown_return_t` **slot** | none | [335](../../source-files/335-InstUsedMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:335` |
+| `0x1005da6f4` | `fcdlg::FCEditOptionsPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [335](../../source-files/335-InstUsedMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:335` |
+| `0x1005daa4c` | `fcdlg::FCEditOptionsPage::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [335](../../source-files/335-InstUsedMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:335` |
+| `0x1005daa54` | `fcdlg::FCEditOptionsPage::LoadSettings()` | method | `unknown_return_t` **slot** | none | [335](../../source-files/335-InstUsedMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:335` |
+| `0x1005daa58` | `fcdlg::FCEditOptionsPage::OnValueModified()` | method | `unknown_return_t` **slot** | none | [335](../../source-files/335-InstUsedMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:335` |
 
 <a id="header"></a>
 

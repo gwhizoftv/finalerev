@@ -1,10 +1,14 @@
 # `DefStaffOrGroupNamePos`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 17, constructor 3 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 6 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -26,27 +30,27 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1001bdb44` | `DefStaffOrGroupNamePos::GetDefGroupPosSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [96](../../../source-files/096-StaffOptions.cpp.md) |
-| `0x1001bdb88` | `DefStaffOrGroupNamePos::SetHorzOff(DefStaffOrGroupNamePos&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [96](../../../source-files/096-StaffOptions.cpp.md) |
-| `0x1001bdbb4` | `DefStaffOrGroupNamePos::SetVertOff(DefStaffOrGroupNamePos&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [96](../../../source-files/096-StaffOptions.cpp.md) |
-| `0x1001bdbe0` | `DefStaffOrGroupNamePos::SetJustify(DefStaffOrGroupNamePos&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [96](../../../source-files/096-StaffOptions.cpp.md) |
-| `0x1001bdc40` | `DefStaffOrGroupNamePos::SetHalign(DefStaffOrGroupNamePos&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [96](../../../source-files/096-StaffOptions.cpp.md) |
-| `0x1001bdca0` | `DefStaffOrGroupNamePos::SetExpand(DefStaffOrGroupNamePos&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [96](../../../source-files/096-StaffOptions.cpp.md) |
-| `0x1001bdca8` | `DefStaffOrGroupNamePos::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [96](../../../source-files/096-StaffOptions.cpp.md) |
-| `0x1001bdee0` | `DefStaffOrGroupNamePos::AddToMarkup(MarkupElement&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [96](../../../source-files/096-StaffOptions.cpp.md) |
-| `0x1007cfac0` | `DefStaffOrGroupNamePos::GetOffsets(short&, short&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007cfad4` | `DefStaffOrGroupNamePos::GetJustify() const` | method | `unknown_return_t` **slot** | none | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007cfae0` | `DefStaffOrGroupNamePos::GetAlign() const` | method | `unknown_return_t` **slot** | none | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007cfaec` | `DefStaffOrGroupNamePos::GetExpandSingleWord() const` | method | `unknown_return_t` **slot** | none | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007cfaf8` | `DefStaffOrGroupNamePos::DefStaffOrGroupNamePos()` | constructor | none | none | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007cfb04` | `DefStaffOrGroupNamePos::SetJustify(JUSTIFY)` | method | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007cfb14` | `DefStaffOrGroupNamePos::SetAlign(HRZALIGN)` | method | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007cfb2c` | `DefStaffOrGroupNamePos::SetExpandSingleWord(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007cfb48` | `DefStaffOrGroupNamePos::DefStaffOrGroupNamePos(NAMEPOS const&)` | constructor | none | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007cfbd4` | `DefStaffOrGroupNamePos::ResetToDefaults()` | method | `unknown_return_t` **slot** | none | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007cfbe8` | `DefStaffOrGroupNamePos::SetOffsets(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1001bdb44` | `DefStaffOrGroupNamePos::GetDefGroupPosSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [96](../../../source-files/096-StaffOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:96` |
+| `0x1001bdb88` | `DefStaffOrGroupNamePos::SetHorzOff(DefStaffOrGroupNamePos&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [96](../../../source-files/096-StaffOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:96` |
+| `0x1001bdbb4` | `DefStaffOrGroupNamePos::SetVertOff(DefStaffOrGroupNamePos&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [96](../../../source-files/096-StaffOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:96` |
+| `0x1001bdbe0` | `DefStaffOrGroupNamePos::SetJustify(DefStaffOrGroupNamePos&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [96](../../../source-files/096-StaffOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:96` |
+| `0x1001bdc40` | `DefStaffOrGroupNamePos::SetHalign(DefStaffOrGroupNamePos&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [96](../../../source-files/096-StaffOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:96` |
+| `0x1001bdca0` | `DefStaffOrGroupNamePos::SetExpand(DefStaffOrGroupNamePos&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [96](../../../source-files/096-StaffOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:96` |
+| `0x1001bdca8` | `DefStaffOrGroupNamePos::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [96](../../../source-files/096-StaffOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:96` |
+| `0x1001bdee0` | `DefStaffOrGroupNamePos::AddToMarkup(MarkupElement&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [96](../../../source-files/096-StaffOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:96` |
+| `0x1007cfac0` | `DefStaffOrGroupNamePos::GetOffsets(short&, short&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007cfad4` | `DefStaffOrGroupNamePos::GetJustify() const` | method | `unknown_return_t` **slot** | none | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007cfae0` | `DefStaffOrGroupNamePos::GetAlign() const` | method | `unknown_return_t` **slot** | none | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007cfaec` | `DefStaffOrGroupNamePos::GetExpandSingleWord() const` | method | `unknown_return_t` **slot** | none | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007cfaf8` | `DefStaffOrGroupNamePos::DefStaffOrGroupNamePos()` | constructor | none | none | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007cfb04` | `DefStaffOrGroupNamePos::SetJustify(JUSTIFY)` | method | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007cfb14` | `DefStaffOrGroupNamePos::SetAlign(HRZALIGN)` | method | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007cfb2c` | `DefStaffOrGroupNamePos::SetExpandSingleWord(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007cfb48` | `DefStaffOrGroupNamePos::DefStaffOrGroupNamePos(NAMEPOS const&)` | constructor | none | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007cfbd4` | `DefStaffOrGroupNamePos::ResetToDefaults()` | method | `unknown_return_t` **slot** | none | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007cfbe8` | `DefStaffOrGroupNamePos::SetOffsets(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
 
 ## Static members
 

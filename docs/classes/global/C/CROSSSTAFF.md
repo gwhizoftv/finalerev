@@ -1,10 +1,14 @@
 # `CROSSSTAFF`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 8 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 134 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -27,16 +31,16 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100744668` | `CROSSSTAFF::GetCrossStaffSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [434](../../../source-files/434-CrossStaffMarkup.cpp.md) |
-| `0x1007446ac` | `CROSSSTAFF::SetNoteID(CROSSSTAFF&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [434](../../../source-files/434-CrossStaffMarkup.cpp.md) |
-| `0x1007446d8` | `CROSSSTAFF::SetInstrument(CROSSSTAFF&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [434](../../../source-files/434-CrossStaffMarkup.cpp.md) |
-| `0x100744704` | `CROSSSTAFF::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [434](../../../source-files/434-CrossStaffMarkup.cpp.md) |
-| `0x100744840` | `CROSSSTAFF::CreateCrossStaff(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [434](../../../source-files/434-CrossStaffMarkup.cpp.md) |
-| `0x100744948` | `CROSSSTAFF::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [434](../../../source-files/434-CrossStaffMarkup.cpp.md) |
-| `0x1007449dc` | `CROSSSTAFF::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, int, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [434](../../../source-files/434-CrossStaffMarkup.cpp.md) |
-| `0x10081086c` | `CROSSSTAFF::LoadCrossStaff(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [489](../../../source-files/489-MASSEDIT.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100744668` | `CROSSSTAFF::GetCrossStaffSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [434](../../../source-files/434-CrossStaffMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:434` |
+| `0x1007446ac` | `CROSSSTAFF::SetNoteID(CROSSSTAFF&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [434](../../../source-files/434-CrossStaffMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:434` |
+| `0x1007446d8` | `CROSSSTAFF::SetInstrument(CROSSSTAFF&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [434](../../../source-files/434-CrossStaffMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:434` |
+| `0x100744704` | `CROSSSTAFF::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [434](../../../source-files/434-CrossStaffMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:434` |
+| `0x100744840` | `CROSSSTAFF::CreateCrossStaff(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [434](../../../source-files/434-CrossStaffMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:434` |
+| `0x100744948` | `CROSSSTAFF::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [434](../../../source-files/434-CrossStaffMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:434` |
+| `0x1007449dc` | `CROSSSTAFF::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, int, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [434](../../../source-files/434-CrossStaffMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:434` |
+| `0x10081086c` | `CROSSSTAFF::LoadCrossStaff(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [489](../../../source-files/489-MASSEDIT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:489` |
 
 ## Static members
 

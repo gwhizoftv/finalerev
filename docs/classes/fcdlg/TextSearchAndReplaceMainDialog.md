@@ -1,10 +1,14 @@
 # `fcdlg::TextSearchAndReplaceMainDialog`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 20, destructor 3, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 80 bytes (allocation) | `operator new(80)` before its constructor |
 | Polymorphic | yes: vtable `0x1028ec050`, 76 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinaleDialog` (public, offset 0); `ProcessObserver` (public, offset 64) | typeinfo |
@@ -99,30 +103,30 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1004b6858` | `fcdlg::TextSearchAndReplaceMainDialog::TextSearchAndReplaceMainDialog(EWND)` | constructor | none | `a1` **slots** | [276](../../source-files/276-VolumeBehavior.cpp.md) |
-| `0x1004b68dc` | `fcdlg::TextSearchAndReplaceMainDialog::~TextSearchAndReplaceMainDialog()` | destructor | none | none | [276](../../source-files/276-VolumeBehavior.cpp.md) |
-| `0x1004b69d4` | `fcdlg::TextSearchAndReplaceMainDialog::Open(EWND)` | method | `unknown_return_t` **slot** | `a1` **slots** | [276](../../source-files/276-VolumeBehavior.cpp.md) |
-| `0x1004b6bcc` | `fcdlg::TextSearchAndReplaceMainDialog::GetInstance(EWND)` | method | `unknown_return_t` **slot** | `a1` **slots** | [276](../../source-files/276-VolumeBehavior.cpp.md) |
-| `0x1004b6cd8` | `fcdlg::TextSearchAndReplaceMainDialog::DestroyInstance()` | method | `unknown_return_t` **slot** | none | [276](../../source-files/276-VolumeBehavior.cpp.md) |
-| `0x1004b6d38` | `fcdlg::TextSearchAndReplaceMainDialog::TimerReceiver(__CFRunLoopTimer*, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [276](../../source-files/276-VolumeBehavior.cpp.md) |
-| `0x1004b6e24` | `fcdlg::TextSearchAndReplaceMainDialog::DoModeless(EWND)` | method | `unknown_return_t` **slot** | `a1` **slots** | [276](../../source-files/276-VolumeBehavior.cpp.md) |
-| `0x1004b6e4c` | `fcdlg::TextSearchAndReplaceMainDialog::EndModeless()` | method | `unknown_return_t` **slot** | none | [276](../../source-files/276-VolumeBehavior.cpp.md) |
-| `0x1004b6e50` | `fcdlg::TextSearchAndReplaceMainDialog::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [276](../../source-files/276-VolumeBehavior.cpp.md) |
-| `0x1004b6e68` | `fcdlg::TextSearchAndReplaceMainDialog::Setup()` | method | `unknown_return_t` **slot** | none | [276](../../source-files/276-VolumeBehavior.cpp.md) |
-| `0x1004b6ed0` | `fcdlg::TextSearchAndReplaceMainDialog::OnOK()` | method | `unknown_return_t` **slot** | none | [276](../../source-files/276-VolumeBehavior.cpp.md) |
-| `0x1004b6f34` | `fcdlg::TextSearchAndReplaceMainDialog::OnCancel()` | method | `unknown_return_t` **slot** | none | [276](../../source-files/276-VolumeBehavior.cpp.md) |
-| `0x1004b6f7c` | `fcdlg::TextSearchAndReplaceMainDialog::ProcessUpdateReceived(FinUString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [276](../../source-files/276-VolumeBehavior.cpp.md) |
-| `0x1004b6fa4` | `fcdlg::TextSearchAndReplaceMainDialog::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [276](../../source-files/276-VolumeBehavior.cpp.md) |
-| `0x1004b7048` | `fcdlg::TextSearchAndReplaceMainDialog::OnReplaceAll()` | method | `unknown_return_t` **slot** | none | [276](../../source-files/276-VolumeBehavior.cpp.md) |
-| `0x1004b71e8` | `fcdlg::TextSearchAndReplaceMainDialog::OnOpenStyleSearchDialog()` | method | `unknown_return_t` **slot** | none | [276](../../source-files/276-VolumeBehavior.cpp.md) |
-| `0x1004b7360` | `fcdlg::TextSearchAndReplaceMainDialog::OnOpenStyleReplaceDialog()` | method | `unknown_return_t` **slot** | none | [276](../../source-files/276-VolumeBehavior.cpp.md) |
-| `0x1004b74d8` | `fcdlg::TextSearchAndReplaceMainDialog::OnToggleInterface()` | method | `unknown_return_t` **slot** | none | [276](../../source-files/276-VolumeBehavior.cpp.md) |
-| `0x1004b754c` | `fcdlg::TextSearchAndReplaceMainDialog::UpdateInterfaceState()` | method | `unknown_return_t` **slot** | none | [276](../../source-files/276-VolumeBehavior.cpp.md) |
-| `0x1004b7754` | `fcdlg::TextSearchAndReplaceMainDialog::SetInterfaceFromOptions()` | method | `unknown_return_t` **slot** | none | [276](../../source-files/276-VolumeBehavior.cpp.md) |
-| `0x1004b7a74` | `fcdlg::TextSearchAndReplaceMainDialog::UpdateStyleStaticTexts()` | method | `unknown_return_t` **slot** | none | [276](../../source-files/276-VolumeBehavior.cpp.md) |
-| `0x1004b7b08` | `fcdlg::TextSearchAndReplaceMainDialog::UpdateOptionsFromInterface()` | method | `unknown_return_t` **slot** | none | [276](../../source-files/276-VolumeBehavior.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1004b6858` | `fcdlg::TextSearchAndReplaceMainDialog::TextSearchAndReplaceMainDialog(EWND)` | constructor | none | `a1` **slots** | [276](../../source-files/276-VolumeBehavior.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:276` |
+| `0x1004b68dc` | `fcdlg::TextSearchAndReplaceMainDialog::~TextSearchAndReplaceMainDialog()` | destructor | none | none | [276](../../source-files/276-VolumeBehavior.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:276` |
+| `0x1004b69d4` | `fcdlg::TextSearchAndReplaceMainDialog::Open(EWND)` | method | `unknown_return_t` **slot** | `a1` **slots** | [276](../../source-files/276-VolumeBehavior.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:276` |
+| `0x1004b6bcc` | `fcdlg::TextSearchAndReplaceMainDialog::GetInstance(EWND)` | method | `unknown_return_t` **slot** | `a1` **slots** | [276](../../source-files/276-VolumeBehavior.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:276` |
+| `0x1004b6cd8` | `fcdlg::TextSearchAndReplaceMainDialog::DestroyInstance()` | method | `unknown_return_t` **slot** | none | [276](../../source-files/276-VolumeBehavior.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:276` |
+| `0x1004b6d38` | `fcdlg::TextSearchAndReplaceMainDialog::TimerReceiver(__CFRunLoopTimer*, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [276](../../source-files/276-VolumeBehavior.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:276` |
+| `0x1004b6e24` | `fcdlg::TextSearchAndReplaceMainDialog::DoModeless(EWND)` | method | `unknown_return_t` **slot** | `a1` **slots** | [276](../../source-files/276-VolumeBehavior.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:276` |
+| `0x1004b6e4c` | `fcdlg::TextSearchAndReplaceMainDialog::EndModeless()` | method | `unknown_return_t` **slot** | none | [276](../../source-files/276-VolumeBehavior.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:276` |
+| `0x1004b6e50` | `fcdlg::TextSearchAndReplaceMainDialog::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [276](../../source-files/276-VolumeBehavior.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:276` |
+| `0x1004b6e68` | `fcdlg::TextSearchAndReplaceMainDialog::Setup()` | method | `unknown_return_t` **slot** | none | [276](../../source-files/276-VolumeBehavior.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:276` |
+| `0x1004b6ed0` | `fcdlg::TextSearchAndReplaceMainDialog::OnOK()` | method | `unknown_return_t` **slot** | none | [276](../../source-files/276-VolumeBehavior.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:276` |
+| `0x1004b6f34` | `fcdlg::TextSearchAndReplaceMainDialog::OnCancel()` | method | `unknown_return_t` **slot** | none | [276](../../source-files/276-VolumeBehavior.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:276` |
+| `0x1004b6f7c` | `fcdlg::TextSearchAndReplaceMainDialog::ProcessUpdateReceived(FinUString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [276](../../source-files/276-VolumeBehavior.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:276` |
+| `0x1004b6fa4` | `fcdlg::TextSearchAndReplaceMainDialog::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [276](../../source-files/276-VolumeBehavior.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:276` |
+| `0x1004b7048` | `fcdlg::TextSearchAndReplaceMainDialog::OnReplaceAll()` | method | `unknown_return_t` **slot** | none | [276](../../source-files/276-VolumeBehavior.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:276` |
+| `0x1004b71e8` | `fcdlg::TextSearchAndReplaceMainDialog::OnOpenStyleSearchDialog()` | method | `unknown_return_t` **slot** | none | [276](../../source-files/276-VolumeBehavior.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:276` |
+| `0x1004b7360` | `fcdlg::TextSearchAndReplaceMainDialog::OnOpenStyleReplaceDialog()` | method | `unknown_return_t` **slot** | none | [276](../../source-files/276-VolumeBehavior.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:276` |
+| `0x1004b74d8` | `fcdlg::TextSearchAndReplaceMainDialog::OnToggleInterface()` | method | `unknown_return_t` **slot** | none | [276](../../source-files/276-VolumeBehavior.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:276` |
+| `0x1004b754c` | `fcdlg::TextSearchAndReplaceMainDialog::UpdateInterfaceState()` | method | `unknown_return_t` **slot** | none | [276](../../source-files/276-VolumeBehavior.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:276` |
+| `0x1004b7754` | `fcdlg::TextSearchAndReplaceMainDialog::SetInterfaceFromOptions()` | method | `unknown_return_t` **slot** | none | [276](../../source-files/276-VolumeBehavior.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:276` |
+| `0x1004b7a74` | `fcdlg::TextSearchAndReplaceMainDialog::UpdateStyleStaticTexts()` | method | `unknown_return_t` **slot** | none | [276](../../source-files/276-VolumeBehavior.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:276` |
+| `0x1004b7b08` | `fcdlg::TextSearchAndReplaceMainDialog::UpdateOptionsFromInterface()` | method | `unknown_return_t` **slot** | none | [276](../../source-files/276-VolumeBehavior.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:276` |
 
 ## Static members
 

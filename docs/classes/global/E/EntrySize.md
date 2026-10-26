@@ -1,10 +1,14 @@
 # `EntrySize`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 6 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 4 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -24,14 +28,14 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100809b10` | `EntrySize::GetEntrySizeSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [488](../../../source-files/488-EntrySizeMarkup.cpp.md) |
-| `0x100809b54` | `EntrySize::SetPercent(EntrySize&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [488](../../../source-files/488-EntrySizeMarkup.cpp.md) |
-| `0x100809b8c` | `EntrySize::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [488](../../../source-files/488-EntrySizeMarkup.cpp.md) |
-| `0x100809c68` | `EntrySize::CreateEntrySize(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [488](../../../source-files/488-EntrySizeMarkup.cpp.md) |
-| `0x100809d54` | `EntrySize::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [488](../../../source-files/488-EntrySizeMarkup.cpp.md) |
-| `0x100809dbc` | `EntrySize::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [488](../../../source-files/488-EntrySizeMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100809b10` | `EntrySize::GetEntrySizeSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [488](../../../source-files/488-EntrySizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:488` |
+| `0x100809b54` | `EntrySize::SetPercent(EntrySize&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [488](../../../source-files/488-EntrySizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:488` |
+| `0x100809b8c` | `EntrySize::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [488](../../../source-files/488-EntrySizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:488` |
+| `0x100809c68` | `EntrySize::CreateEntrySize(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [488](../../../source-files/488-EntrySizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:488` |
+| `0x100809d54` | `EntrySize::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [488](../../../source-files/488-EntrySizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:488` |
+| `0x100809dbc` | `EntrySize::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [488](../../../source-files/488-EntrySizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:488` |
 
 ## Static members
 

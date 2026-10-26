@@ -1,10 +1,14 @@
 # `COMPTIMESIG`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 17, constructor 1, destructor 1, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 268 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -35,28 +39,28 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100924df4` | `COMPTIMESIG::COMPTIMESIG()` | constructor | none | none | [558](../../../source-files/558-ChordKeydown.cpp.md) |
-| `0x100924e28` | `COMPTIMESIG::~COMPTIMESIG()` | destructor | none | none | [558](../../../source-files/558-ChordKeydown.cpp.md) |
-| `0x100924e2c` | `COMPTIMESIG::Clear()` | method | `unknown_return_t` **slot** | none | [558](../../../source-files/558-ChordKeydown.cpp.md) |
-| `0x100924e60` | `COMPTIMESIG::ClearUpper()` | method | `unknown_return_t` **slot** | none | [558](../../../source-files/558-ChordKeydown.cpp.md) |
-| `0x100924e9c` | `COMPTIMESIG::ClearLower()` | method | `unknown_return_t` **slot** | none | [558](../../../source-files/558-ChordKeydown.cpp.md) |
-| `0x100924f10` | `COMPTIMESIG::LoadCompositeTimeSig(TIMESIG const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [558](../../../source-files/558-ChordKeydown.cpp.md) |
-| `0x1009252a4` | `COMPTIMESIG::countTUgroups()` | method | `unknown_return_t` **slot** | none | [558](../../../source-files/558-ChordKeydown.cpp.md) |
-| `0x1009252fc` | `COMPTIMESIG::countTLgroups()` | method | `unknown_return_t` **slot** | none | [558](../../../source-files/558-ChordKeydown.cpp.md) |
-| `0x100925354` | `COMPTIMESIG::GetLowerGroupSize(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [558](../../../source-files/558-ChordKeydown.cpp.md) |
-| `0x100925380` | `COMPTIMESIG::GetUpper(short, short, TUDATA&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [558](../../../source-files/558-ChordKeydown.cpp.md) |
-| `0x1009253d0` | `COMPTIMESIG::AddUpper(short, short, TUDATA const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [558](../../../source-files/558-ChordKeydown.cpp.md) |
-| `0x100925438` | `COMPTIMESIG::GetLower(short, short, TLDATA&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [558](../../../source-files/558-ChordKeydown.cpp.md) |
-| `0x10092547c` | `COMPTIMESIG::AddLower(short, short, TLDATA const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [558](../../../source-files/558-ChordKeydown.cpp.md) |
-| `0x1009254e4` | `COMPTIMESIG::GetUpperGroupSize(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [558](../../../source-files/558-ChordKeydown.cpp.md) |
-| `0x100925510` | `COMPTIMESIG::SaveUpper(unsigned short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [558](../../../source-files/558-ChordKeydown.cpp.md) |
-| `0x100925544` | `COMPTIMESIG::SaveLower(unsigned short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [558](../../../source-files/558-ChordKeydown.cpp.md) |
-| `0x100925570` | `COMPTIMESIG::UseEDUs() const` | method | `unknown_return_t` **slot** | none | [558](../../../source-files/558-ChordKeydown.cpp.md) |
-| `0x1009255c0` | `COMPTIMESIG::operator==(COMPTIMESIG const&) const` | operator | `unknown_return_t` **slot** | `a1` **slots** | [558](../../../source-files/558-ChordKeydown.cpp.md) |
-| `0x1009256e0` | `COMPTIMESIG::DrawCompositeUpper(short, int, int, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [558](../../../source-files/558-ChordKeydown.cpp.md) |
-| `0x100925998` | `COMPTIMESIG::DrawCompositeLower(short, int, int, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [558](../../../source-files/558-ChordKeydown.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100924df4` | `COMPTIMESIG::COMPTIMESIG()` | constructor | none | none | [558](../../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:558` |
+| `0x100924e28` | `COMPTIMESIG::~COMPTIMESIG()` | destructor | none | none | [558](../../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:558` |
+| `0x100924e2c` | `COMPTIMESIG::Clear()` | method | `unknown_return_t` **slot** | none | [558](../../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:558` |
+| `0x100924e60` | `COMPTIMESIG::ClearUpper()` | method | `unknown_return_t` **slot** | none | [558](../../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:558` |
+| `0x100924e9c` | `COMPTIMESIG::ClearLower()` | method | `unknown_return_t` **slot** | none | [558](../../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:558` |
+| `0x100924f10` | `COMPTIMESIG::LoadCompositeTimeSig(TIMESIG const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [558](../../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:558` |
+| `0x1009252a4` | `COMPTIMESIG::countTUgroups()` | method | `unknown_return_t` **slot** | none | [558](../../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:558` |
+| `0x1009252fc` | `COMPTIMESIG::countTLgroups()` | method | `unknown_return_t` **slot** | none | [558](../../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:558` |
+| `0x100925354` | `COMPTIMESIG::GetLowerGroupSize(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [558](../../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:558` |
+| `0x100925380` | `COMPTIMESIG::GetUpper(short, short, TUDATA&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [558](../../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:558` |
+| `0x1009253d0` | `COMPTIMESIG::AddUpper(short, short, TUDATA const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [558](../../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:558` |
+| `0x100925438` | `COMPTIMESIG::GetLower(short, short, TLDATA&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [558](../../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:558` |
+| `0x10092547c` | `COMPTIMESIG::AddLower(short, short, TLDATA const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [558](../../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:558` |
+| `0x1009254e4` | `COMPTIMESIG::GetUpperGroupSize(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [558](../../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:558` |
+| `0x100925510` | `COMPTIMESIG::SaveUpper(unsigned short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [558](../../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:558` |
+| `0x100925544` | `COMPTIMESIG::SaveLower(unsigned short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [558](../../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:558` |
+| `0x100925570` | `COMPTIMESIG::UseEDUs() const` | method | `unknown_return_t` **slot** | none | [558](../../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:558` |
+| `0x1009255c0` | `COMPTIMESIG::operator==(COMPTIMESIG const&) const` | operator | `unknown_return_t` **slot** | `a1` **slots** | [558](../../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:558` |
+| `0x1009256e0` | `COMPTIMESIG::DrawCompositeUpper(short, int, int, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [558](../../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:558` |
+| `0x100925998` | `COMPTIMESIG::DrawCompositeLower(short, int, int, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [558](../../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:558` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `fcdlg::FCLayerOptionsPage`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 14, constructor 2, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 143 bytes | |
 | Polymorphic | yes: vtable `0x1028f98b0`, 86 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinOptionPropertyPage` (public) | typeinfo |
@@ -116,24 +120,24 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1006acc30` | `fcdlg::FCLayerOptionsPage::FCLayerOptionsPage()` | constructor | none | none | [393](../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006acd28` | `fcdlg::FCLayerOptionsPage::LoadLayerSettings()` | method | `unknown_return_t` **slot** | none | [393](../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006ace30` | `fcdlg::FCLayerOptionsPage::~FCLayerOptionsPage()` | destructor | none | none | [393](../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006ace48` | `fcdlg::FCLayerOptionsPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [393](../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006ace4c` | `fcdlg::FCLayerOptionsPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [393](../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006acf18` | `fcdlg::FCLayerOptionsPage::OnLayerChange()` | method | `unknown_return_t` **slot** | none | [393](../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006acf80` | `fcdlg::FCLayerOptionsPage::OnChangeStemPopup()` | method | `unknown_return_t` **slot** | none | [393](../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006ad00c` | `fcdlg::FCLayerOptionsPage::OnApplyAdjustmentsClicked()` | method | `unknown_return_t` **slot** | none | [393](../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006ad08c` | `fcdlg::FCLayerOptionsPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [393](../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006ad0c8` | `fcdlg::FCLayerOptionsPage::ExtractLayerSettings()` | method | `unknown_return_t` **slot** | none | [393](../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006ad32c` | `fcdlg::FCLayerOptionsPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [393](../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006ad3bc` | `fcdlg::FCLayerOptionsPage::InstallLayerSettings(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [393](../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006ad604` | `fcdlg::FCLayerOptionsPage::OnOK()` | method | `unknown_return_t` **slot** | none | [393](../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006ad7b4` | `fcdlg::FCLayerOptionsPage::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [393](../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006ad7bc` | `fcdlg::FCLayerOptionsPage::CheckItemDependencies()` | method | `unknown_return_t` **slot** | none | [393](../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006ad830` | `fcdlg::FCLayerOptionsPage::LoadSettings()` | method | `unknown_return_t` **slot** | none | [393](../../source-files/393-TXSCRLLR.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1006acc30` | `fcdlg::FCLayerOptionsPage::FCLayerOptionsPage()` | constructor | none | none | [393](../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006acd28` | `fcdlg::FCLayerOptionsPage::LoadLayerSettings()` | method | `unknown_return_t` **slot** | none | [393](../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006ace30` | `fcdlg::FCLayerOptionsPage::~FCLayerOptionsPage()` | destructor | none | none | [393](../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006ace48` | `fcdlg::FCLayerOptionsPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [393](../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006ace4c` | `fcdlg::FCLayerOptionsPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [393](../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006acf18` | `fcdlg::FCLayerOptionsPage::OnLayerChange()` | method | `unknown_return_t` **slot** | none | [393](../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006acf80` | `fcdlg::FCLayerOptionsPage::OnChangeStemPopup()` | method | `unknown_return_t` **slot** | none | [393](../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006ad00c` | `fcdlg::FCLayerOptionsPage::OnApplyAdjustmentsClicked()` | method | `unknown_return_t` **slot** | none | [393](../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006ad08c` | `fcdlg::FCLayerOptionsPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [393](../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006ad0c8` | `fcdlg::FCLayerOptionsPage::ExtractLayerSettings()` | method | `unknown_return_t` **slot** | none | [393](../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006ad32c` | `fcdlg::FCLayerOptionsPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [393](../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006ad3bc` | `fcdlg::FCLayerOptionsPage::InstallLayerSettings(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [393](../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006ad604` | `fcdlg::FCLayerOptionsPage::OnOK()` | method | `unknown_return_t` **slot** | none | [393](../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006ad7b4` | `fcdlg::FCLayerOptionsPage::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [393](../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006ad7bc` | `fcdlg::FCLayerOptionsPage::CheckItemDependencies()` | method | `unknown_return_t` **slot** | none | [393](../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006ad830` | `fcdlg::FCLayerOptionsPage::LoadSettings()` | method | `unknown_return_t` **slot** | none | [393](../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:393` |
 
 <a id="header"></a>
 

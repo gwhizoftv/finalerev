@@ -1,10 +1,14 @@
 # `SplitPointDragger`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | destructor 2, method 1, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 224 bytes | |
 | Polymorphic | yes: vtable `0x102900260`, 13 slots in its first group | decoded vtable |
 | Base classes | `FinDragger` (public) | typeinfo |
@@ -42,11 +46,11 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100161b00` | `SplitPointDragger::~SplitPointDragger()` | destructor | none | none | [78](../../../source-files/078-IMRKROTS.CPP.md) |
-| `0x1007b9d70` | `SplitPointDragger::UpdateTrackMouseCallback()` | method | `unknown_return_t` **slot** | none | [466](../../../source-files/466-BCROTS.CPP.md) |
-| `0x1007bb0f8` | `SplitPointDragger::SplitPointDragger(DeprecatedSelectionHandle*)` | constructor | none | `a1` **slots** | [466](../../../source-files/466-BCROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100161b00` | `SplitPointDragger::~SplitPointDragger()` | destructor | none | none | [78](../../../source-files/078-IMRKROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:78` |
+| `0x1007b9d70` | `SplitPointDragger::UpdateTrackMouseCallback()` | method | `unknown_return_t` **slot** | none | [466](../../../source-files/466-BCROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:466` |
+| `0x1007bb0f8` | `SplitPointDragger::SplitPointDragger(DeprecatedSelectionHandle*)` | constructor | none | `a1` **slots** | [466](../../../source-files/466-BCROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:466` |
 
 <a id="header"></a>
 

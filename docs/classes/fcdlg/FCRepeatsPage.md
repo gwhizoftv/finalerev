@@ -1,10 +1,14 @@
 # `fcdlg::FCRepeatsPage`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 19, destructor 3, constructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 104 bytes | |
 | Polymorphic | yes: vtable `0x102901698`, 86 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinOptionPropertyPage` (public) | typeinfo |
@@ -115,29 +119,29 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1007ed328` | `fcdlg::FCRepeatsPage::FCRepeatsPage()` | constructor | none | none | [481](../../source-files/481-RepeatsPage.cpp.md) |
-| `0x1007ed3d4` | `fcdlg::FCRepeatsPage::LoadRepeatSettings()` | method | `unknown_return_t` **slot** | none | [481](../../source-files/481-RepeatsPage.cpp.md) |
-| `0x1007ed610` | `fcdlg::FCRepeatsPage::~FCRepeatsPage()` | destructor | none | none | [481](../../source-files/481-RepeatsPage.cpp.md) |
-| `0x1007ed684` | `fcdlg::FCRepeatsPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [481](../../source-files/481-RepeatsPage.cpp.md) |
-| `0x1007ed688` | `fcdlg::FCRepeatsPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [481](../../source-files/481-RepeatsPage.cpp.md) |
-| `0x1007ed754` | `fcdlg::FCRepeatsPage::OnCharSelect()` | method | `unknown_return_t` **slot** | none | [481](../../source-files/481-RepeatsPage.cpp.md) |
-| `0x1007ed814` | `fcdlg::FCRepeatsPage::OnRepeatEndings()` | method | `unknown_return_t` **slot** | none | [481](../../source-files/481-RepeatsPage.cpp.md) |
-| `0x1007ed85c` | `fcdlg::FCRepeatsPage::wingStyleButtonsHandler(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [481](../../source-files/481-RepeatsPage.cpp.md) |
-| `0x1007ed8d0` | `fcdlg::FCRepeatsPage::backToBackStyleButtonsHandler(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [481](../../source-files/481-RepeatsPage.cpp.md) |
-| `0x1007ed944` | `fcdlg::FCRepeatsPage::OnDoptShowonChanged()` | method | `unknown_return_t` **slot** | none | [481](../../source-files/481-RepeatsPage.cpp.md) |
-| `0x1007ed9c0` | `fcdlg::FCRepeatsPage::OnDoptShowonEdit()` | method | `unknown_return_t` **slot** | none | [481](../../source-files/481-RepeatsPage.cpp.md) |
-| `0x1007eda5c` | `fcdlg::FCRepeatsPage::OnDoptShowonPopup()` | method | `unknown_return_t` **slot** | none | [481](../../source-files/481-RepeatsPage.cpp.md) |
-| `0x1007edb00` | `fcdlg::FCRepeatsPage::OnOK()` | method | `unknown_return_t` **slot** | none | [481](../../source-files/481-RepeatsPage.cpp.md) |
-| `0x1007edb04` | `fcdlg::FCRepeatsPage::SaveSettings()` | method | `unknown_return_t` **slot** | none | [481](../../source-files/481-RepeatsPage.cpp.md) |
-| `0x1007ede54` | `fcdlg::FCRepeatsPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [481](../../source-files/481-RepeatsPage.cpp.md) |
-| `0x1007ede78` | `fcdlg::FCRepeatsPage::InstallSettings()` | method | `unknown_return_t` **slot** | none | [481](../../source-files/481-RepeatsPage.cpp.md) |
-| `0x1007ee228` | `fcdlg::FCRepeatsPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [481](../../source-files/481-RepeatsPage.cpp.md) |
-| `0x1007ee240` | `fcdlg::FCRepeatsPage::ExtractSettings()` | method | `unknown_return_t` **slot** | none | [481](../../source-files/481-RepeatsPage.cpp.md) |
-| `0x1007ee440` | `fcdlg::FCRepeatsPage::OnReset()` | method | `unknown_return_t` **slot** | none | [481](../../source-files/481-RepeatsPage.cpp.md) |
-| `0x1007ee474` | `fcdlg::FCRepeatsPage::ResetSettings()` | method | `unknown_return_t` **slot** | none | [481](../../source-files/481-RepeatsPage.cpp.md) |
-| `0x1007ee598` | `fcdlg::FCRepeatsPage::LoadSettings()` | method | `unknown_return_t` **slot** | none | [481](../../source-files/481-RepeatsPage.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1007ed328` | `fcdlg::FCRepeatsPage::FCRepeatsPage()` | constructor | none | none | [481](../../source-files/481-RepeatsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:481` |
+| `0x1007ed3d4` | `fcdlg::FCRepeatsPage::LoadRepeatSettings()` | method | `unknown_return_t` **slot** | none | [481](../../source-files/481-RepeatsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:481` |
+| `0x1007ed610` | `fcdlg::FCRepeatsPage::~FCRepeatsPage()` | destructor | none | none | [481](../../source-files/481-RepeatsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:481` |
+| `0x1007ed684` | `fcdlg::FCRepeatsPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [481](../../source-files/481-RepeatsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:481` |
+| `0x1007ed688` | `fcdlg::FCRepeatsPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [481](../../source-files/481-RepeatsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:481` |
+| `0x1007ed754` | `fcdlg::FCRepeatsPage::OnCharSelect()` | method | `unknown_return_t` **slot** | none | [481](../../source-files/481-RepeatsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:481` |
+| `0x1007ed814` | `fcdlg::FCRepeatsPage::OnRepeatEndings()` | method | `unknown_return_t` **slot** | none | [481](../../source-files/481-RepeatsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:481` |
+| `0x1007ed85c` | `fcdlg::FCRepeatsPage::wingStyleButtonsHandler(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [481](../../source-files/481-RepeatsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:481` |
+| `0x1007ed8d0` | `fcdlg::FCRepeatsPage::backToBackStyleButtonsHandler(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [481](../../source-files/481-RepeatsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:481` |
+| `0x1007ed944` | `fcdlg::FCRepeatsPage::OnDoptShowonChanged()` | method | `unknown_return_t` **slot** | none | [481](../../source-files/481-RepeatsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:481` |
+| `0x1007ed9c0` | `fcdlg::FCRepeatsPage::OnDoptShowonEdit()` | method | `unknown_return_t` **slot** | none | [481](../../source-files/481-RepeatsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:481` |
+| `0x1007eda5c` | `fcdlg::FCRepeatsPage::OnDoptShowonPopup()` | method | `unknown_return_t` **slot** | none | [481](../../source-files/481-RepeatsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:481` |
+| `0x1007edb00` | `fcdlg::FCRepeatsPage::OnOK()` | method | `unknown_return_t` **slot** | none | [481](../../source-files/481-RepeatsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:481` |
+| `0x1007edb04` | `fcdlg::FCRepeatsPage::SaveSettings()` | method | `unknown_return_t` **slot** | none | [481](../../source-files/481-RepeatsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:481` |
+| `0x1007ede54` | `fcdlg::FCRepeatsPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [481](../../source-files/481-RepeatsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:481` |
+| `0x1007ede78` | `fcdlg::FCRepeatsPage::InstallSettings()` | method | `unknown_return_t` **slot** | none | [481](../../source-files/481-RepeatsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:481` |
+| `0x1007ee228` | `fcdlg::FCRepeatsPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [481](../../source-files/481-RepeatsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:481` |
+| `0x1007ee240` | `fcdlg::FCRepeatsPage::ExtractSettings()` | method | `unknown_return_t` **slot** | none | [481](../../source-files/481-RepeatsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:481` |
+| `0x1007ee440` | `fcdlg::FCRepeatsPage::OnReset()` | method | `unknown_return_t` **slot** | none | [481](../../source-files/481-RepeatsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:481` |
+| `0x1007ee474` | `fcdlg::FCRepeatsPage::ResetSettings()` | method | `unknown_return_t` **slot** | none | [481](../../source-files/481-RepeatsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:481` |
+| `0x1007ee598` | `fcdlg::FCRepeatsPage::LoadSettings()` | method | `unknown_return_t` **slot** | none | [481](../../source-files/481-RepeatsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:481` |
 
 <a id="header"></a>
 

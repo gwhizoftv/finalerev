@@ -1,10 +1,14 @@
 # `fcdlg::FCBeamOptionsPage`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 9, destructor 3, constructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 184 bytes | |
 | Polymorphic | yes: vtable `0x1028f21d8`, 86 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinOptionPropertyPage` (public) | typeinfo |
@@ -118,19 +122,19 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100587220` | `fcdlg::FCBeamOptionsPage::FCBeamOptionsPage()` | constructor | none | none | [316](../../source-files/316-othertag.cpp.md) |
-| `0x1005872c0` | `fcdlg::FCBeamOptionsPage::LoadBeamSettings()` | method | `unknown_return_t` **slot** | none | [316](../../source-files/316-othertag.cpp.md) |
-| `0x1005873ac` | `fcdlg::FCBeamOptionsPage::~FCBeamOptionsPage()` | destructor | none | none | [316](../../source-files/316-othertag.cpp.md) |
-| `0x10058741c` | `fcdlg::FCBeamOptionsPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [316](../../source-files/316-othertag.cpp.md) |
-| `0x100587420` | `fcdlg::FCBeamOptionsPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [316](../../source-files/316-othertag.cpp.md) |
-| `0x100587500` | `fcdlg::FCBeamOptionsPage::UpdateBeamingPic()` | method | `unknown_return_t` **slot** | none | [316](../../source-files/316-othertag.cpp.md) |
-| `0x1005875f8` | `fcdlg::FCBeamOptionsPage::OnOK()` | method | `unknown_return_t` **slot** | none | [316](../../source-files/316-othertag.cpp.md) |
-| `0x100587818` | `fcdlg::FCBeamOptionsPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [316](../../source-files/316-othertag.cpp.md) |
-| `0x100587a78` | `fcdlg::FCBeamOptionsPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [316](../../source-files/316-othertag.cpp.md) |
-| `0x100587d4c` | `fcdlg::FCBeamOptionsPage::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [316](../../source-files/316-othertag.cpp.md) |
-| `0x100587d54` | `fcdlg::FCBeamOptionsPage::LoadSettings()` | method | `unknown_return_t` **slot** | none | [316](../../source-files/316-othertag.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100587220` | `fcdlg::FCBeamOptionsPage::FCBeamOptionsPage()` | constructor | none | none | [316](../../source-files/316-othertag.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x1005872c0` | `fcdlg::FCBeamOptionsPage::LoadBeamSettings()` | method | `unknown_return_t` **slot** | none | [316](../../source-files/316-othertag.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x1005873ac` | `fcdlg::FCBeamOptionsPage::~FCBeamOptionsPage()` | destructor | none | none | [316](../../source-files/316-othertag.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x10058741c` | `fcdlg::FCBeamOptionsPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [316](../../source-files/316-othertag.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x100587420` | `fcdlg::FCBeamOptionsPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [316](../../source-files/316-othertag.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x100587500` | `fcdlg::FCBeamOptionsPage::UpdateBeamingPic()` | method | `unknown_return_t` **slot** | none | [316](../../source-files/316-othertag.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x1005875f8` | `fcdlg::FCBeamOptionsPage::OnOK()` | method | `unknown_return_t` **slot** | none | [316](../../source-files/316-othertag.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x100587818` | `fcdlg::FCBeamOptionsPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [316](../../source-files/316-othertag.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x100587a78` | `fcdlg::FCBeamOptionsPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [316](../../source-files/316-othertag.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x100587d4c` | `fcdlg::FCBeamOptionsPage::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [316](../../source-files/316-othertag.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x100587d54` | `fcdlg::FCBeamOptionsPage::LoadSettings()` | method | `unknown_return_t` **slot** | none | [316](../../source-files/316-othertag.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:316` |
 
 <a id="header"></a>
 

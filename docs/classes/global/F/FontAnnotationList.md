@@ -1,10 +1,14 @@
 # `FontAnnotationList`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 17, destructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 16 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -25,26 +29,26 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100397474` | `FontAnnotationList::GetFontAnnotation(short, FontAnnotation&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [212](../../../source-files/212-FontAnnotation.cpp.md) |
-| `0x1003975c8` | `FontAnnotationList::SetFontAnnotation(FontAnnotation const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [212](../../../source-files/212-FontAnnotation.cpp.md) |
-| `0x1003977e8` | `FontAnnotationList::FindListOffset(FinUString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [212](../../../source-files/212-FontAnnotation.cpp.md) |
-| `0x1003979d0` | `FontAnnotationList::AppendAutoAnnotatedFontAnnotation(FinUString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [212](../../../source-files/212-FontAnnotation.cpp.md) |
-| `0x100397b58` | `FontAnnotationList::AppendEmptyFontAnnotation(FinUString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [212](../../../source-files/212-FontAnnotation.cpp.md) |
-| `0x100397c14` | `FontAnnotationList::FindListOffset(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [212](../../../source-files/212-FontAnnotation.cpp.md) |
-| `0x100397c90` | `FontAnnotationList::GetCharAnnotation_Private(int, unsigned int, CharAnnotation&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [212](../../../source-files/212-FontAnnotation.cpp.md) |
-| `0x100397d24` | `FontAnnotationList::GetCharAnnotation(short, unsigned int, CharAnnotation&, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [212](../../../source-files/212-FontAnnotation.cpp.md) |
-| `0x100397d70` | `FontAnnotationList::GetStemConnect(short, unsigned int, STEMCONNECT&, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [212](../../../source-files/212-FontAnnotation.cpp.md) |
-| `0x100397dbc` | `FontAnnotationList::GetStemConnect_Private(int, unsigned int, STEMCONNECT&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [212](../../../source-files/212-FontAnnotation.cpp.md) |
-| `0x100397e08` | `FontAnnotationList::GetCanonicalOptionalCharType(short, unsigned int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [212](../../../source-files/212-FontAnnotation.cpp.md) |
-| `0x100397e44` | `FontAnnotationList::GetCanonicalOptionalCharType_Private(int, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [212](../../../source-files/212-FontAnnotation.cpp.md) |
-| `0x100397ec4` | `FontAnnotationList::GetCharForCanonicalOptionalCharType(short, SMuFL::CanonicalOptionalCharType, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [212](../../../source-files/212-FontAnnotation.cpp.md) |
-| `0x100397f00` | `FontAnnotationList::GetCharForCanonicalOptionalCharType_Private(int, SMuFL::CanonicalOptionalCharType)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [212](../../../source-files/212-FontAnnotation.cpp.md) |
-| `0x100397f48` | `FontAnnotationList::ValidateFontAnnotation()` | method | `unknown_return_t` **slot** | none | [212](../../../source-files/212-FontAnnotation.cpp.md) |
-| `0x100398014` | `FontAnnotationList::FontAnnotationFileExists(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [212](../../../source-files/212-FontAnnotation.cpp.md) |
-| `0x1003980e4` | `FontAnnotationList::LoadFiles()` | method | `unknown_return_t` **slot** | none | [212](../../../source-files/212-FontAnnotation.cpp.md) |
-| `0x10064edac` | `FontAnnotationList::~FontAnnotationList()` | destructor | none | none | [370](../../../source-files/370-EGraphicsContext.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100397474` | `FontAnnotationList::GetFontAnnotation(short, FontAnnotation&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [212](../../../source-files/212-FontAnnotation.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:212` |
+| `0x1003975c8` | `FontAnnotationList::SetFontAnnotation(FontAnnotation const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [212](../../../source-files/212-FontAnnotation.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:212` |
+| `0x1003977e8` | `FontAnnotationList::FindListOffset(FinUString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [212](../../../source-files/212-FontAnnotation.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:212` |
+| `0x1003979d0` | `FontAnnotationList::AppendAutoAnnotatedFontAnnotation(FinUString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [212](../../../source-files/212-FontAnnotation.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:212` |
+| `0x100397b58` | `FontAnnotationList::AppendEmptyFontAnnotation(FinUString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [212](../../../source-files/212-FontAnnotation.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:212` |
+| `0x100397c14` | `FontAnnotationList::FindListOffset(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [212](../../../source-files/212-FontAnnotation.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:212` |
+| `0x100397c90` | `FontAnnotationList::GetCharAnnotation_Private(int, unsigned int, CharAnnotation&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [212](../../../source-files/212-FontAnnotation.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:212` |
+| `0x100397d24` | `FontAnnotationList::GetCharAnnotation(short, unsigned int, CharAnnotation&, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [212](../../../source-files/212-FontAnnotation.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:212` |
+| `0x100397d70` | `FontAnnotationList::GetStemConnect(short, unsigned int, STEMCONNECT&, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [212](../../../source-files/212-FontAnnotation.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:212` |
+| `0x100397dbc` | `FontAnnotationList::GetStemConnect_Private(int, unsigned int, STEMCONNECT&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [212](../../../source-files/212-FontAnnotation.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:212` |
+| `0x100397e08` | `FontAnnotationList::GetCanonicalOptionalCharType(short, unsigned int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [212](../../../source-files/212-FontAnnotation.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:212` |
+| `0x100397e44` | `FontAnnotationList::GetCanonicalOptionalCharType_Private(int, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [212](../../../source-files/212-FontAnnotation.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:212` |
+| `0x100397ec4` | `FontAnnotationList::GetCharForCanonicalOptionalCharType(short, SMuFL::CanonicalOptionalCharType, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [212](../../../source-files/212-FontAnnotation.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:212` |
+| `0x100397f00` | `FontAnnotationList::GetCharForCanonicalOptionalCharType_Private(int, SMuFL::CanonicalOptionalCharType)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [212](../../../source-files/212-FontAnnotation.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:212` |
+| `0x100397f48` | `FontAnnotationList::ValidateFontAnnotation()` | method | `unknown_return_t` **slot** | none | [212](../../../source-files/212-FontAnnotation.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:212` |
+| `0x100398014` | `FontAnnotationList::FontAnnotationFileExists(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [212](../../../source-files/212-FontAnnotation.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:212` |
+| `0x1003980e4` | `FontAnnotationList::LoadFiles()` | method | `unknown_return_t` **slot** | none | [212](../../../source-files/212-FontAnnotation.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:212` |
+| `0x10064edac` | `FontAnnotationList::~FontAnnotationList()` | destructor | none | none | [370](../../../source-files/370-EGraphicsContext.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:370` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `fcdlg::MusicSharingDialog`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 13, destructor 3, constructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 168 bytes | |
 | Polymorphic | yes: vtable `0x1028f03c8`, 46 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinPropertySheet` (public) | typeinfo |
@@ -78,23 +82,23 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100565670` | `fcdlg::MusicSharingDialog::MusicSharingDialog()` | constructor | none | none | [312](../../source-files/312-MusicSharingDlg.cpp.md) |
-| `0x100565734` | `fcdlg::MusicSharingDialog::InitializePageLayoutMap()` | method | `unknown_return_t` **slot** | none | [312](../../source-files/312-MusicSharingDlg.cpp.md) |
-| `0x10056619c` | `fcdlg::MusicSharingDialog::AddAllPageLayouts()` | method | `unknown_return_t` **slot** | none | [312](../../source-files/312-MusicSharingDlg.cpp.md) |
-| `0x1005663bc` | `fcdlg::MusicSharingDialog::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [312](../../source-files/312-MusicSharingDlg.cpp.md) |
-| `0x100566424` | `fcdlg::MusicSharingDialog::CalcInitialPage()` | method | `unknown_return_t` **slot** | none | [312](../../source-files/312-MusicSharingDlg.cpp.md) |
-| `0x10056656c` | `fcdlg::MusicSharingDialog::SetMusicSharingActivePage(MSPage)` | method | `unknown_return_t` **slot** | `a1` **slots** | [312](../../source-files/312-MusicSharingDlg.cpp.md) |
-| `0x100566710` | `fcdlg::MusicSharingDialog::CreateControllerForPage(MSPage)` | method | `unknown_return_t` **slot** | `a1` **slots** | [312](../../source-files/312-MusicSharingDlg.cpp.md) |
-| `0x100566a84` | `fcdlg::MusicSharingDialog::ShowLogoutButton(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [312](../../source-files/312-MusicSharingDlg.cpp.md) |
-| `0x100566c24` | `fcdlg::MusicSharingDialog::OnLogout()` | method | `unknown_return_t` **slot** | none | [312](../../source-files/312-MusicSharingDlg.cpp.md) |
-| `0x100566cd0` | `fcdlg::MusicSharingDialog::HandleLogoutException(std::exception const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [312](../../source-files/312-MusicSharingDlg.cpp.md) |
-| `0x100566d48` | `fcdlg::MusicSharingDialog::OnMSG(unsigned int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [312](../../source-files/312-MusicSharingDlg.cpp.md) |
-| `0x100566da8` | `fcdlg::MusicSharingDialog::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [312](../../source-files/312-MusicSharingDlg.cpp.md) |
-| `0x100566dd8` | `fcdlg::MusicSharingDialog::HandleAuthenticationException(std::exception const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [312](../../source-files/312-MusicSharingDlg.cpp.md) |
-| `0x100566e50` | `fcdlg::MusicSharingDialog::~MusicSharingDialog()` | destructor | none | none | [312](../../source-files/312-MusicSharingDlg.cpp.md) |
-| `0x10085591c` | `fcdlg::MusicSharingDialog::SetMusicSharingInstance(std::__1::shared_ptr<MusicSharing>)` | method | `unknown_return_t` **slot** | `a1` **slots** | [509](../../source-files/509-ILACCESS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100565670` | `fcdlg::MusicSharingDialog::MusicSharingDialog()` | constructor | none | none | [312](../../source-files/312-MusicSharingDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:312` |
+| `0x100565734` | `fcdlg::MusicSharingDialog::InitializePageLayoutMap()` | method | `unknown_return_t` **slot** | none | [312](../../source-files/312-MusicSharingDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:312` |
+| `0x10056619c` | `fcdlg::MusicSharingDialog::AddAllPageLayouts()` | method | `unknown_return_t` **slot** | none | [312](../../source-files/312-MusicSharingDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:312` |
+| `0x1005663bc` | `fcdlg::MusicSharingDialog::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [312](../../source-files/312-MusicSharingDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:312` |
+| `0x100566424` | `fcdlg::MusicSharingDialog::CalcInitialPage()` | method | `unknown_return_t` **slot** | none | [312](../../source-files/312-MusicSharingDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:312` |
+| `0x10056656c` | `fcdlg::MusicSharingDialog::SetMusicSharingActivePage(MSPage)` | method | `unknown_return_t` **slot** | `a1` **slots** | [312](../../source-files/312-MusicSharingDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:312` |
+| `0x100566710` | `fcdlg::MusicSharingDialog::CreateControllerForPage(MSPage)` | method | `unknown_return_t` **slot** | `a1` **slots** | [312](../../source-files/312-MusicSharingDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:312` |
+| `0x100566a84` | `fcdlg::MusicSharingDialog::ShowLogoutButton(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [312](../../source-files/312-MusicSharingDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:312` |
+| `0x100566c24` | `fcdlg::MusicSharingDialog::OnLogout()` | method | `unknown_return_t` **slot** | none | [312](../../source-files/312-MusicSharingDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:312` |
+| `0x100566cd0` | `fcdlg::MusicSharingDialog::HandleLogoutException(std::exception const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [312](../../source-files/312-MusicSharingDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:312` |
+| `0x100566d48` | `fcdlg::MusicSharingDialog::OnMSG(unsigned int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [312](../../source-files/312-MusicSharingDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:312` |
+| `0x100566da8` | `fcdlg::MusicSharingDialog::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [312](../../source-files/312-MusicSharingDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:312` |
+| `0x100566dd8` | `fcdlg::MusicSharingDialog::HandleAuthenticationException(std::exception const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [312](../../source-files/312-MusicSharingDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:312` |
+| `0x100566e50` | `fcdlg::MusicSharingDialog::~MusicSharingDialog()` | destructor | none | none | [312](../../source-files/312-MusicSharingDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:312` |
+| `0x10085591c` | `fcdlg::MusicSharingDialog::SetMusicSharingInstance(std::__1::shared_ptr<MusicSharing>)` | method | `unknown_return_t` **slot** | `a1` **slots** | [509](../../source-files/509-ILACCESS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:509` |
 
 ## Static members
 

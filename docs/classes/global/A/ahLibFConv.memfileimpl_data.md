@@ -1,10 +1,14 @@
 # `ahLibFConv::memfileimpl_data`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 5, destructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 48 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -28,14 +32,14 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1007e4a64` | `ahLibFConv::memfileimpl_data::FreeAllBuffers()` | method | `unknown_return_t` **slot** | none | [479](../../../source-files/479-BeamOptions.cpp.md) |
-| `0x1007e4ac8` | `ahLibFConv::memfileimpl_data::AddBuffer()` | method | `unknown_return_t` **slot** | none | [479](../../../source-files/479-BeamOptions.cpp.md) |
-| `0x1007e4bd0` | `ahLibFConv::memfileimpl_data::SetFileSize(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) |
-| `0x1007e4c2c` | `ahLibFConv::memfileimpl_data::ReadData(int, unsigned char*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) |
-| `0x1007e4ce4` | `ahLibFConv::memfileimpl_data::WriteData(int, unsigned char const*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) |
-| `0x1007e73c8` | `ahLibFConv::memfileimpl_data::~memfileimpl_data()` | destructor | none | none | [479](../../../source-files/479-BeamOptions.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1007e4a64` | `ahLibFConv::memfileimpl_data::FreeAllBuffers()` | method | `unknown_return_t` **slot** | none | [479](../../../source-files/479-BeamOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:479` |
+| `0x1007e4ac8` | `ahLibFConv::memfileimpl_data::AddBuffer()` | method | `unknown_return_t` **slot** | none | [479](../../../source-files/479-BeamOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:479` |
+| `0x1007e4bd0` | `ahLibFConv::memfileimpl_data::SetFileSize(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:479` |
+| `0x1007e4c2c` | `ahLibFConv::memfileimpl_data::ReadData(int, unsigned char*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:479` |
+| `0x1007e4ce4` | `ahLibFConv::memfileimpl_data::WriteData(int, unsigned char const*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:479` |
+| `0x1007e73c8` | `ahLibFConv::memfileimpl_data::~memfileimpl_data()` | destructor | none | none | [479](../../../source-files/479-BeamOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:479` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `ahLibFConv::ahAudioFileFormat_MPEG`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 12, destructor 3, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 8,952 bytes (allocation) | `operator new(8952)` before its constructor |
 | Polymorphic | yes: vtable `0x1028fe440`, 23 slots in its first group | decoded vtable |
 | Base classes | `ahLibFConv::ahAudioFileFormat` (public) | typeinfo |
@@ -56,22 +60,22 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10078b338` | `ahLibFConv::ahAudioFileFormat_MPEG::ahAudioFileFormat_MPEG()` | constructor | none | none | [457](../../../source-files/457-DRAWKEY.CPP.md) |
-| `0x10078b3b4` | `ahLibFConv::ahAudioFileFormat_MPEG::~ahAudioFileFormat_MPEG()` | destructor | none | none | [457](../../../source-files/457-DRAWKEY.CPP.md) |
-| `0x10078b430` | `ahLibFConv::ahAudioFileFormat_MPEG::FormatIsSupported(ahLibFConv::ahFile&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) |
-| `0x10078b4b4` | `ahLibFConv::ahAudioFileFormat_MPEG::Create(ahLibFConv::ahFile&, int, float, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) |
-| `0x10078b5a8` | `ahLibFConv::ahAudioFileFormat_MPEG::Open(ahLibFConv::ahFile&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) |
-| `0x10078b75c` | `ahLibFConv::ahAudioFileFormat_MPEG::lame_decode_initfile()` | method | `unknown_return_t` **slot** | none | [457](../../../source-files/457-DRAWKEY.CPP.md) |
-| `0x10078ba04` | `ahLibFConv::ahAudioFileFormat_MPEG::Close()` | method | `unknown_return_t` **slot** | none | [457](../../../source-files/457-DRAWKEY.CPP.md) |
-| `0x10078bb80` | `ahLibFConv::ahAudioFileFormat_MPEG::Read(ahLibFConv::ahAudioBuffer&, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) |
-| `0x10078bd18` | `ahLibFConv::ahAudioFileFormat_MPEG::lame_decode_fromfile()` | method | `unknown_return_t` **slot** | none | [457](../../../source-files/457-DRAWKEY.CPP.md) |
-| `0x10078bdfc` | `ahLibFConv::ahAudioFileFormat_MPEG::Write(ahLibFConv::ahAudioBuffer&, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) |
-| `0x10078c010` | `ahLibFConv::ahAudioFileFormat_MPEG::Skip(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) |
-| `0x10078c198` | `ahLibFConv::ahAudioFileFormat_MPEG::Seek(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) |
-| `0x10078c1f8` | `ahLibFConv::ahAudioFileFormat_MPEG::is_syncword_mp123(void const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) |
-| `0x10078cdfc` | `ahLibFConv::ahAudioFileFormat_MPEG::GetFormatType() const` | method | `unknown_return_t` **slot** | none | [457](../../../source-files/457-DRAWKEY.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10078b338` | `ahLibFConv::ahAudioFileFormat_MPEG::ahAudioFileFormat_MPEG()` | constructor | none | none | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
+| `0x10078b3b4` | `ahLibFConv::ahAudioFileFormat_MPEG::~ahAudioFileFormat_MPEG()` | destructor | none | none | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
+| `0x10078b430` | `ahLibFConv::ahAudioFileFormat_MPEG::FormatIsSupported(ahLibFConv::ahFile&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
+| `0x10078b4b4` | `ahLibFConv::ahAudioFileFormat_MPEG::Create(ahLibFConv::ahFile&, int, float, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
+| `0x10078b5a8` | `ahLibFConv::ahAudioFileFormat_MPEG::Open(ahLibFConv::ahFile&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
+| `0x10078b75c` | `ahLibFConv::ahAudioFileFormat_MPEG::lame_decode_initfile()` | method | `unknown_return_t` **slot** | none | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
+| `0x10078ba04` | `ahLibFConv::ahAudioFileFormat_MPEG::Close()` | method | `unknown_return_t` **slot** | none | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
+| `0x10078bb80` | `ahLibFConv::ahAudioFileFormat_MPEG::Read(ahLibFConv::ahAudioBuffer&, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
+| `0x10078bd18` | `ahLibFConv::ahAudioFileFormat_MPEG::lame_decode_fromfile()` | method | `unknown_return_t` **slot** | none | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
+| `0x10078bdfc` | `ahLibFConv::ahAudioFileFormat_MPEG::Write(ahLibFConv::ahAudioBuffer&, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
+| `0x10078c010` | `ahLibFConv::ahAudioFileFormat_MPEG::Skip(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
+| `0x10078c198` | `ahLibFConv::ahAudioFileFormat_MPEG::Seek(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
+| `0x10078c1f8` | `ahLibFConv::ahAudioFileFormat_MPEG::is_syncword_mp123(void const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
+| `0x10078cdfc` | `ahLibFConv::ahAudioFileFormat_MPEG::GetFormatType() const` | method | `unknown_return_t` **slot** | none | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
 
 <a id="header"></a>
 

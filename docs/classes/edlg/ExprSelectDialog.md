@@ -1,10 +1,14 @@
 # `edlg::ExprSelectDialog`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 44, destructor 3, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 361 bytes | |
 | Polymorphic | yes: vtable `0x1028f1a38`, 45 slots in its first group | decoded vtable |
 | Base classes | `edlg::SelectDialog` (public) | typeinfo |
@@ -81,54 +85,54 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1001c3134` | `edlg::ExprSelectDialog::HandleCreateEdit(SelectionDialogItem&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [99](../../source-files/099-CREATEDT.CPP.md) |
-| `0x100573eb4` | `edlg::ExprSelectDialog::~ExprSelectDialog()` | destructor | none | none | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x1005749c0` | `edlg::ExprSelectDialog::HandleKeyDown(long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x100575784` | `edlg::ExprSelectDialog::UpdateCmperListAfterCreate(SelectionDialogItem const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x100575788` | `edlg::ExprSelectDialog::HandleMessage(unsigned int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x100575790` | `edlg::ExprSelectDialog::DoAssignStavesDlg()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x10057584c` | `edlg::ExprSelectDialog::AddAssignListsToAssignPopup()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x100575a10` | `edlg::ExprSelectDialog::HandleCommandMessage(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x100575b74` | `edlg::ExprSelectDialog::ChangeCategoryView()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x100575e34` | `edlg::ExprSelectDialog::OnEditCategories()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x100575ecc` | `edlg::ExprSelectDialog::OnResetCategory()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x100575f38` | `edlg::ExprSelectDialog::OnResetExpressions()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x1005760ec` | `edlg::ExprSelectDialog::OnCategoryChange()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x1005765d4` | `edlg::ExprSelectDialog::GetCommonCategory() const` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x100576830` | `edlg::ExprSelectDialog::SetCategorySelection(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x1005771c4` | `edlg::ExprSelectDialog::ExprSelectDialog(EWND, SelectionDialogItem const&, bool, short)` | constructor | none | `a1`, `a2`, `a3`, `a4` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x100577410` | `edlg::ExprSelectDialog::InitShSelDlg(EDLG, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x1005777fc` | `edlg::ExprSelectDialog::InitControlBindings()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x100577b98` | `edlg::ExprSelectDialog::HandleDeleteSub(EWND, SelectionDialogItem const&, bool&, DeleteAction&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x100577d38` | `edlg::ExprSelectDialog::PostHandleDelete(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x100577d4c` | `edlg::ExprSelectDialog::PostHandleDuplicate()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x100577d58` | `edlg::ExprSelectDialog::PostHandleMoveItem()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x100577edc` | `edlg::ExprSelectDialog::HandleDuplicateSub(SelectionDialogItem const&, SelectionDialogItem&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x100578bc4` | `edlg::ExprSelectDialog::DrawItems(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x100578fb4` | `edlg::ExprSelectDialog::HiliteItem(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x100578fb8` | `edlg::ExprSelectDialog::SetDescription() const` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x10057928c` | `edlg::ExprSelectDialog::DrawShapeObjectInRect(int, SelectionDialogItem const&, EHRECT const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x100579454` | `edlg::ExprSelectDialog::DrawTextObjectInRect(int, SelectionDialogItem const&, EHRECT const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x10057bce0` | `edlg::ExprSelectDialog::DrawObjectInRect(int, SelectionDialogItem const&, EHRECT&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x10057c744` | `edlg::ExprSelectDialog::CreateCmperListSub()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x10057ca48` | `edlg::ExprSelectDialog::AddCmperToList(SelectionDialogItem const&, SelectionDialogItem const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x10057cca0` | `edlg::ExprSelectDialog::SelectionChanged() const` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x10057cd48` | `edlg::ExprSelectDialog::SetCreateButtonText(unsigned short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x10057d240` | `edlg::ExprSelectDialog::UpdateCommonControls(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x10057dbe4` | `edlg::ExprSelectDialog::GetGridSize(int&, int&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x10057dcac` | `edlg::ExprSelectDialog::InitZoomSettings()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x10057e1d4` | `edlg::ExprSelectDialog::HandleSwapItem(SelectionDialogItem const&, SelectionDialogItem const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x10057e2b8` | `edlg::ExprSelectDialog::SwapMetaTools(SelectionDialogItem const&, SelectionDialogItem const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x10057e518` | `edlg::ExprSelectDialog::GetDialogID() const` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x10057e570` | `edlg::ExprSelectDialog::GetTag() const` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x10057e5b8` | `edlg::ExprSelectDialog::DeleteMetaTool(SelectionDialogItem const&, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x10057e694` | `edlg::ExprSelectDialog::HandleSelectOrCancel(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x10057e790` | `edlg::ExprSelectDialog::SaveWindowPos()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x10057e79c` | `edlg::ExprSelectDialog::SetWindowPos()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x10057e7f0` | `edlg::ExprSelectDialog::SetWindowZoom(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x10057e7fc` | `edlg::ExprSelectDialog::GetWindowZoom() const` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1001c3134` | `edlg::ExprSelectDialog::HandleCreateEdit(SelectionDialogItem&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [99](../../source-files/099-CREATEDT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:99` |
+| `0x100573eb4` | `edlg::ExprSelectDialog::~ExprSelectDialog()` | destructor | none | none | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x1005749c0` | `edlg::ExprSelectDialog::HandleKeyDown(long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x100575784` | `edlg::ExprSelectDialog::UpdateCmperListAfterCreate(SelectionDialogItem const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x100575788` | `edlg::ExprSelectDialog::HandleMessage(unsigned int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x100575790` | `edlg::ExprSelectDialog::DoAssignStavesDlg()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x10057584c` | `edlg::ExprSelectDialog::AddAssignListsToAssignPopup()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x100575a10` | `edlg::ExprSelectDialog::HandleCommandMessage(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x100575b74` | `edlg::ExprSelectDialog::ChangeCategoryView()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x100575e34` | `edlg::ExprSelectDialog::OnEditCategories()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x100575ecc` | `edlg::ExprSelectDialog::OnResetCategory()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x100575f38` | `edlg::ExprSelectDialog::OnResetExpressions()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x1005760ec` | `edlg::ExprSelectDialog::OnCategoryChange()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x1005765d4` | `edlg::ExprSelectDialog::GetCommonCategory() const` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x100576830` | `edlg::ExprSelectDialog::SetCategorySelection(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x1005771c4` | `edlg::ExprSelectDialog::ExprSelectDialog(EWND, SelectionDialogItem const&, bool, short)` | constructor | none | `a1`, `a2`, `a3`, `a4` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x100577410` | `edlg::ExprSelectDialog::InitShSelDlg(EDLG, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x1005777fc` | `edlg::ExprSelectDialog::InitControlBindings()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x100577b98` | `edlg::ExprSelectDialog::HandleDeleteSub(EWND, SelectionDialogItem const&, bool&, DeleteAction&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x100577d38` | `edlg::ExprSelectDialog::PostHandleDelete(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x100577d4c` | `edlg::ExprSelectDialog::PostHandleDuplicate()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x100577d58` | `edlg::ExprSelectDialog::PostHandleMoveItem()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x100577edc` | `edlg::ExprSelectDialog::HandleDuplicateSub(SelectionDialogItem const&, SelectionDialogItem&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x100578bc4` | `edlg::ExprSelectDialog::DrawItems(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x100578fb4` | `edlg::ExprSelectDialog::HiliteItem(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x100578fb8` | `edlg::ExprSelectDialog::SetDescription() const` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x10057928c` | `edlg::ExprSelectDialog::DrawShapeObjectInRect(int, SelectionDialogItem const&, EHRECT const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x100579454` | `edlg::ExprSelectDialog::DrawTextObjectInRect(int, SelectionDialogItem const&, EHRECT const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x10057bce0` | `edlg::ExprSelectDialog::DrawObjectInRect(int, SelectionDialogItem const&, EHRECT&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x10057c744` | `edlg::ExprSelectDialog::CreateCmperListSub()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x10057ca48` | `edlg::ExprSelectDialog::AddCmperToList(SelectionDialogItem const&, SelectionDialogItem const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x10057cca0` | `edlg::ExprSelectDialog::SelectionChanged() const` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x10057cd48` | `edlg::ExprSelectDialog::SetCreateButtonText(unsigned short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x10057d240` | `edlg::ExprSelectDialog::UpdateCommonControls(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x10057dbe4` | `edlg::ExprSelectDialog::GetGridSize(int&, int&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x10057dcac` | `edlg::ExprSelectDialog::InitZoomSettings()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x10057e1d4` | `edlg::ExprSelectDialog::HandleSwapItem(SelectionDialogItem const&, SelectionDialogItem const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x10057e2b8` | `edlg::ExprSelectDialog::SwapMetaTools(SelectionDialogItem const&, SelectionDialogItem const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x10057e518` | `edlg::ExprSelectDialog::GetDialogID() const` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x10057e570` | `edlg::ExprSelectDialog::GetTag() const` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x10057e5b8` | `edlg::ExprSelectDialog::DeleteMetaTool(SelectionDialogItem const&, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x10057e694` | `edlg::ExprSelectDialog::HandleSelectOrCancel(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x10057e790` | `edlg::ExprSelectDialog::SaveWindowPos()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x10057e79c` | `edlg::ExprSelectDialog::SetWindowPos()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x10057e7f0` | `edlg::ExprSelectDialog::SetWindowZoom(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x10057e7fc` | `edlg::ExprSelectDialog::GetWindowZoom() const` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
 
 ## Static members
 

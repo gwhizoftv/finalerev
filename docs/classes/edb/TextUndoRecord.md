@@ -1,10 +1,14 @@
 # `edb::TextUndoRecord`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 6, constructor 3, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 80 bytes (allocation) | `operator new(80)` before its constructor |
 | Polymorphic | yes: vtable `0x1028e1970`, 2 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -35,18 +39,18 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10031da28` | `edb::TextUndoRecord::cmpProc(FinStrictSmartPtr<edb::TextUndoRecord> const*, FinStrictSmartPtr<edb::TextUndoRecord> const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [175](../../source-files/175-edbUndo.CPP.md) |
-| `0x10031da54` | `edb::TextUndoRecord::LogEditText(edb::TextUndoRecord const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [175](../../source-files/175-edbUndo.CPP.md) |
-| `0x10031dd38` | `edb::TextUndoRecord::LogEditText(UNDO_ACTION, short, short, FinString const*, FinString const*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [175](../../source-files/175-edbUndo.CPP.md) |
-| `0x10031dee4` | `edb::TextUndoRecord::~TextUndoRecord()` | destructor | none | none | [175](../../source-files/175-edbUndo.CPP.md) |
-| `0x10031df28` | `edb::TextUndoRecord::UndoEdit(edb::eDocRec&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [175](../../source-files/175-edbUndo.CPP.md) |
-| `0x10031dfc8` | `edb::TextUndoRecord::RedoEdit(edb::eDocRec&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [175](../../source-files/175-edbUndo.CPP.md) |
-| `0x10031e068` | `edb::TextUndoRecord::ReverseUndoTransaction()` | method | `unknown_return_t` **slot** | none | [175](../../source-files/175-edbUndo.CPP.md) |
-| `0x10031e138` | `edb::TextUndoRecord::TextUndoRecord(UNDO_ACTION, short, short)` | constructor | none | `a1`, `a2`, `a3` **slots** | [175](../../source-files/175-edbUndo.CPP.md) |
-| `0x10031e1c4` | `edb::TextUndoRecord::TextUndoRecord(edb::TextUndoRecord const&)` | constructor | none | `a1` **slots** | [175](../../source-files/175-edbUndo.CPP.md) |
-| `0x100320014` | `edb::TextUndoRecord::TextUndoRecord()` | constructor | none | none | [175](../../source-files/175-edbUndo.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10031da28` | `edb::TextUndoRecord::cmpProc(FinStrictSmartPtr<edb::TextUndoRecord> const*, FinStrictSmartPtr<edb::TextUndoRecord> const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [175](../../source-files/175-edbUndo.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:175` |
+| `0x10031da54` | `edb::TextUndoRecord::LogEditText(edb::TextUndoRecord const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [175](../../source-files/175-edbUndo.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:175` |
+| `0x10031dd38` | `edb::TextUndoRecord::LogEditText(UNDO_ACTION, short, short, FinString const*, FinString const*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [175](../../source-files/175-edbUndo.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:175` |
+| `0x10031dee4` | `edb::TextUndoRecord::~TextUndoRecord()` | destructor | none | none | [175](../../source-files/175-edbUndo.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:175` |
+| `0x10031df28` | `edb::TextUndoRecord::UndoEdit(edb::eDocRec&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [175](../../source-files/175-edbUndo.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:175` |
+| `0x10031dfc8` | `edb::TextUndoRecord::RedoEdit(edb::eDocRec&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [175](../../source-files/175-edbUndo.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:175` |
+| `0x10031e068` | `edb::TextUndoRecord::ReverseUndoTransaction()` | method | `unknown_return_t` **slot** | none | [175](../../source-files/175-edbUndo.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:175` |
+| `0x10031e138` | `edb::TextUndoRecord::TextUndoRecord(UNDO_ACTION, short, short)` | constructor | none | `a1`, `a2`, `a3` **slots** | [175](../../source-files/175-edbUndo.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:175` |
+| `0x10031e1c4` | `edb::TextUndoRecord::TextUndoRecord(edb::TextUndoRecord const&)` | constructor | none | `a1` **slots** | [175](../../source-files/175-edbUndo.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:175` |
+| `0x100320014` | `edb::TextUndoRecord::TextUndoRecord()` | constructor | none | none | [175](../../source-files/175-edbUndo.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:175` |
 
 <a id="header"></a>
 

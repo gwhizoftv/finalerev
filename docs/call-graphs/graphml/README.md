@@ -1,5 +1,7 @@
 # Finale's static call graph (LLVM disassembly, GraphML)
 
+[Component origins](../../THIRD-PARTY.md) are recorded separately in [origins.tsv](../origins.tsv), keyed by binary SHA-256 and address. The shared functions.tsv and edges.tsv columns are unchanged.
+
 The static call graph of Finale's main executable, made for
 [issue 33](https://github.com/gwhizoftv/finalerev/issues/33). Its edges come
 only from Apple's LLVM disassembly of the pinned binary; nothing is taken from

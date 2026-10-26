@@ -1,10 +1,14 @@
 # `TPrintSettings`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 4 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 289 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -36,12 +40,12 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100028610` | `TPrintSettings::getJobPages(PrinterPaperDims const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [13](../../../source-files/013-MusicWindowController.mm.md) |
-| `0x1006b7fc0` | `TPrintSettings::setPageRangeString(char const*, unsigned long)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [398](../../../source-files/398-TPrintSettings.cpp.md) |
-| `0x1006b8030` | `TPrintSettings::SetFinPrintSettings(FinPrintSettings&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [398](../../../source-files/398-TPrintSettings.cpp.md) |
-| `0x1006b8178` | `TPrintSettings::setRegFileName(unsigned short const*, unsigned long)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [398](../../../source-files/398-TPrintSettings.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100028610` | `TPrintSettings::getJobPages(PrinterPaperDims const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [13](../../../source-files/013-MusicWindowController.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:13` |
+| `0x1006b7fc0` | `TPrintSettings::setPageRangeString(char const*, unsigned long)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [398](../../../source-files/398-TPrintSettings.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:398` |
+| `0x1006b8030` | `TPrintSettings::SetFinPrintSettings(FinPrintSettings&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [398](../../../source-files/398-TPrintSettings.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:398` |
+| `0x1006b8178` | `TPrintSettings::setRegFileName(unsigned short const*, unsigned long)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [398](../../../source-files/398-TPrintSettings.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:398` |
 
 ## Static members
 

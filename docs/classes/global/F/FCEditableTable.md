@@ -1,10 +1,14 @@
 # `FCEditableTable`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 11 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | `UDlgTable` (public) | typeinfo |
@@ -18,19 +22,19 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100222b48` | `FCEditableTable::SetCellText(UTableCell const&, FinString const&, bool, bool, int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) |
-| `0x100222bc8` | `FCEditableTable::SetCellText(UTableCell const&, FinUString const&, bool, bool, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) |
-| `0x100222c60` | `FCEditableTable::SetCellText(UTableCell const&, char const*, bool, bool, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) |
-| `0x100222cf8` | `FCEditableTable::SetCellText(UTableCell const&, __CFString const*, bool, bool, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) |
-| `0x100222d94` | `FCEditableTable::ExitEdit()` | method | `unknown_return_t` **slot** | none | [123](../../../source-files/123-RepeatBack.cpp.md) |
-| `0x100222e44` | `FCEditableTable::OnOKDialog()` | method | `unknown_return_t` **slot** | none | [123](../../../source-files/123-RepeatBack.cpp.md) |
-| `0x100222e48` | `FCEditableTable::BeginEditSubItem(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) |
-| `0x100222e4c` | `FCEditableTable::EndEditSubItem(int, int, FinString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) |
-| `0x100222e50` | `FCEditableTable::OnInitDialog(EDLG, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) |
-| `0x100223088` | `FCEditableTable::EnforceEditRange(int, int, FinString)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) |
-| `0x1002231ac` | `FCEditableTable::NotifyParentEndEdit(int, int, FinString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100222b48` | `FCEditableTable::SetCellText(UTableCell const&, FinString const&, bool, bool, int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:123` |
+| `0x100222bc8` | `FCEditableTable::SetCellText(UTableCell const&, FinUString const&, bool, bool, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:123` |
+| `0x100222c60` | `FCEditableTable::SetCellText(UTableCell const&, char const*, bool, bool, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:123` |
+| `0x100222cf8` | `FCEditableTable::SetCellText(UTableCell const&, __CFString const*, bool, bool, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:123` |
+| `0x100222d94` | `FCEditableTable::ExitEdit()` | method | `unknown_return_t` **slot** | none | [123](../../../source-files/123-RepeatBack.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:123` |
+| `0x100222e44` | `FCEditableTable::OnOKDialog()` | method | `unknown_return_t` **slot** | none | [123](../../../source-files/123-RepeatBack.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:123` |
+| `0x100222e48` | `FCEditableTable::BeginEditSubItem(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:123` |
+| `0x100222e4c` | `FCEditableTable::EndEditSubItem(int, int, FinString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:123` |
+| `0x100222e50` | `FCEditableTable::OnInitDialog(EDLG, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:123` |
+| `0x100223088` | `FCEditableTable::EnforceEditRange(int, int, FinString)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:123` |
+| `0x1002231ac` | `FCEditableTable::NotifyParentEndEdit(int, int, FinString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:123` |
 
 <a id="header"></a>
 

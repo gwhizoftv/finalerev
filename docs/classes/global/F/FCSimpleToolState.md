@@ -1,10 +1,14 @@
 # `FCSimpleToolState`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 6 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 40 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -30,14 +34,14 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100949a44` | `FCSimpleToolState::SetNotationStyle(NOTATIONSTYLE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [561](../../../source-files/561-SEROTS.CPP.md) |
-| `0x10094a0b4` | `FCSimpleToolState::GetDuration(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [561](../../../source-files/561-SEROTS.CPP.md) |
-| `0x10095530c` | `FCSimpleToolState::ToggleRestState()` | method | `unknown_return_t` **slot** | none | [561](../../../source-files/561-SEROTS.CPP.md) |
-| `0x1009554bc` | `FCSimpleToolState::SetSimpleToolState(ftool::FINTOOLID, bool, bool, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [561](../../../source-files/561-SEROTS.CPP.md) |
-| `0x1009557bc` | `FCSimpleToolState::GetDoTask(unsigned int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [561](../../../source-files/561-SEROTS.CPP.md) |
-| `0x1009557dc` | `FCSimpleToolState::IsToolActive(ftool::FINTOOLID) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [561](../../../source-files/561-SEROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100949a44` | `FCSimpleToolState::SetNotationStyle(NOTATIONSTYLE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [561](../../../source-files/561-SEROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:561` |
+| `0x10094a0b4` | `FCSimpleToolState::GetDuration(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [561](../../../source-files/561-SEROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:561` |
+| `0x10095530c` | `FCSimpleToolState::ToggleRestState()` | method | `unknown_return_t` **slot** | none | [561](../../../source-files/561-SEROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:561` |
+| `0x1009554bc` | `FCSimpleToolState::SetSimpleToolState(ftool::FINTOOLID, bool, bool, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [561](../../../source-files/561-SEROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:561` |
+| `0x1009557bc` | `FCSimpleToolState::GetDoTask(unsigned int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [561](../../../source-files/561-SEROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:561` |
+| `0x1009557dc` | `FCSimpleToolState::IsToolActive(ftool::FINTOOLID) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [561](../../../source-files/561-SEROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:561` |
 
 <a id="header"></a>
 

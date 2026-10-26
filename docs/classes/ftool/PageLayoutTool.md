@@ -1,10 +1,14 @@
 # `ftool::PageLayoutTool`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 14, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028f4f88`, 73 slots in its first group | decoded vtable |
 | Base classes | `ftool::FinaleTool` (public) | typeinfo |
@@ -96,23 +100,23 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10013ab50` | `ftool::PageLayoutTool::~PageLayoutTool()` | destructor | none | none | [72](../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10062ef5c` | `ftool::PageLayoutTool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [362](../../source-files/362-PageLayoutTool.cpp.md) |
-| `0x10062f274` | `ftool::PageLayoutTool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [362](../../source-files/362-PageLayoutTool.cpp.md) |
-| `0x10062f884` | `ftool::PageLayoutTool::DoMenuHandler(TM_MENU_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [362](../../source-files/362-PageLayoutTool.cpp.md) |
-| `0x100630724` | `ftool::PageLayoutTool::DoToolExitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [362](../../source-files/362-PageLayoutTool.cpp.md) |
-| `0x1006308a4` | `ftool::PageLayoutTool::DoUpdateDoneHandler()` | method | `unknown_return_t` **slot** | none | [362](../../source-files/362-PageLayoutTool.cpp.md) |
-| `0x1006308d4` | `ftool::PageLayoutTool::DoKeyDownHandler(TM_KEYDOWN_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [362](../../source-files/362-PageLayoutTool.cpp.md) |
-| `0x100630cc4` | `ftool::PageLayoutTool::DoRightMouseUpHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [362](../../source-files/362-PageLayoutTool.cpp.md) |
-| `0x10063112c` | `ftool::PageLayoutTool::DoAdjustMenusHandler(EMENU const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [362](../../source-files/362-PageLayoutTool.cpp.md) |
-| `0x10063163c` | `ftool::PageLayoutTool::DoMenuGetStateHandler(TM_MENU_GET_STATE_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [362](../../source-files/362-PageLayoutTool.cpp.md) |
-| `0x100631664` | `ftool::PageLayoutTool::DoAltToolInitHandler()` | method | `unknown_return_t` **slot** | none | [362](../../source-files/362-PageLayoutTool.cpp.md) |
-| `0x100631678` | `ftool::PageLayoutTool::DoAltToolExitHandler()` | method | `unknown_return_t` **slot** | none | [362](../../source-files/362-PageLayoutTool.cpp.md) |
-| `0x100631688` | `ftool::PageLayoutTool::DoViewPercChangeDoneHandler(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [362](../../source-files/362-PageLayoutTool.cpp.md) |
-| `0x100631724` | `ftool::PageLayoutTool::DoUndoDoneHandler(edb::DocUndoInfo const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [362](../../source-files/362-PageLayoutTool.cpp.md) |
-| `0x100631778` | `ftool::PageLayoutTool::DoUnitsChangedHandler()` | method | `unknown_return_t` **slot** | none | [362](../../source-files/362-PageLayoutTool.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10013ab50` | `ftool::PageLayoutTool::~PageLayoutTool()` | destructor | none | none | [72](../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../THIRD-PARTY.md#finale), [JUCE](../../THIRD-PARTY.md#juce), [TinyXML](../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x10062ef5c` | `ftool::PageLayoutTool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [362](../../source-files/362-PageLayoutTool.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x10062f274` | `ftool::PageLayoutTool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [362](../../source-files/362-PageLayoutTool.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x10062f884` | `ftool::PageLayoutTool::DoMenuHandler(TM_MENU_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [362](../../source-files/362-PageLayoutTool.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x100630724` | `ftool::PageLayoutTool::DoToolExitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [362](../../source-files/362-PageLayoutTool.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x1006308a4` | `ftool::PageLayoutTool::DoUpdateDoneHandler()` | method | `unknown_return_t` **slot** | none | [362](../../source-files/362-PageLayoutTool.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x1006308d4` | `ftool::PageLayoutTool::DoKeyDownHandler(TM_KEYDOWN_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [362](../../source-files/362-PageLayoutTool.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x100630cc4` | `ftool::PageLayoutTool::DoRightMouseUpHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [362](../../source-files/362-PageLayoutTool.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x10063112c` | `ftool::PageLayoutTool::DoAdjustMenusHandler(EMENU const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [362](../../source-files/362-PageLayoutTool.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x10063163c` | `ftool::PageLayoutTool::DoMenuGetStateHandler(TM_MENU_GET_STATE_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [362](../../source-files/362-PageLayoutTool.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x100631664` | `ftool::PageLayoutTool::DoAltToolInitHandler()` | method | `unknown_return_t` **slot** | none | [362](../../source-files/362-PageLayoutTool.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x100631678` | `ftool::PageLayoutTool::DoAltToolExitHandler()` | method | `unknown_return_t` **slot** | none | [362](../../source-files/362-PageLayoutTool.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x100631688` | `ftool::PageLayoutTool::DoViewPercChangeDoneHandler(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [362](../../source-files/362-PageLayoutTool.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x100631724` | `ftool::PageLayoutTool::DoUndoDoneHandler(edb::DocUndoInfo const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [362](../../source-files/362-PageLayoutTool.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x100631778` | `ftool::PageLayoutTool::DoUnitsChangedHandler()` | method | `unknown_return_t` **slot** | none | [362](../../source-files/362-PageLayoutTool.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:362` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `UniversalString`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 44, operator 21, constructor 12, destructor 3 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 25 bytes | |
 | Polymorphic | yes: vtable `0x1028db6d8`, 2 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -33,80 +37,80 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1002582a0` | `UniversalString::UniversalString(FinUString const&)` | constructor | none | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x1002582a4` | `UniversalString::ToUTF8() const` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x100258374` | `UniversalString::~UniversalString()` | destructor | none | none | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x10025852c` | `UniversalString::UniversalString()` | constructor | none | none | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x1002585b4` | `UniversalString::UniversalString(UniversalString const&)` | constructor | none | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x100258644` | `UniversalString::UniversalString(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | constructor | none | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x1002586e8` | `UniversalString::UniversalString(char const*)` | constructor | none | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x10025877c` | `UniversalString::FromUTF8(char const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x1002587dc` | `UniversalString::UniversalString(unsigned short const*)` | constructor | none | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x100258874` | `UniversalString::FromUTF16(unsigned short const*, long)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x1002589f0` | `UniversalString::operator=(UniversalString const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x100258a80` | `UniversalString::Size() const` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x100258a90` | `UniversalString::operator[](long) const` | operator | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x100258ae0` | `UniversalString::ClearStyle()` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x100258b40` | `UniversalString::operator=(char const*)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x100258b64` | `UniversalString::FromCString(char const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x100258bc8` | `UniversalString::SetString(UniversalString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x100258bdc` | `UniversalString::SetStyle(StringStyle const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x100258c4c` | `UniversalString::GetStyle()` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x100258c54` | `UniversalString::GetStyle() const` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x100258c5c` | `UniversalString::ToCString() const` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x100258d24` | `UniversalString::ToDynString() const` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x100258da8` | `UniversalString::ToUTF16() const` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x100258e28` | `UniversalString::ReleaseBuffer(unsigned short const*) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x100258e48` | `UniversalString::CopyToUTF16Buffer(unsigned short*, long)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x100258eb0` | `UniversalString::GetFinUString() const` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x100258f08` | `UniversalString::ExtractSubstring(long, long) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x100258fd4` | `UniversalString::SearchAndReplace(UniversalString const&, UniversalString const&, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x1002592a4` | `UniversalString::ReplaceSubstring(UniversalString const&, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x100259318` | `UniversalString::Search(UniversalString const&, long, unsigned int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x100259580` | `UniversalString::Search(char const*, long) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x1002595e8` | `UniversalString::SearchEnigmaExpressionAndReplace(UniversalString const&, UniversalString const&, int&, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x10025adac` | `UniversalString::ClearupEnigmaStyle()` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x10025aff4` | `UniversalString::ConvertEFXtoNFX()` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x10025b480` | `UniversalString::GetEnigmaStyle(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x10025ba54` | `UniversalString::CreateEnigmaStyleStringFromStyle()` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x10025bd04` | `UniversalString::operator+(UniversalString const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x10025bd58` | `UniversalString::operator+=(UniversalString const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x10025bd8c` | `UniversalString::ExtractNextInteger(long) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x10025bf18` | `UniversalString::ExtractStringBeforeComma(UniversalString&, long) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x10025bfe8` | `UniversalString::operator+=(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x10025c048` | `UniversalString::operator+=(char const*)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x10025c0a8` | `UniversalString::operator+=(long)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x10025c15c` | `UniversalString::ConvertCodeToCaret()` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x10025c494` | `UniversalString::operator=(unsigned short)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x10025c4d0` | `UniversalString::ConvertCaretToCode()` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x10025c808` | `UniversalString::ConvertUserCaretToCode()` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x10025cbe0` | `UniversalString::operator==(char const*) const` | operator | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x10025cc54` | `UniversalString::ConvertBmpInsertions()` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x10025ce74` | `UniversalString::IsExtendedASCII() const` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x10025cee0` | `UniversalString::MakeRoughForDisplay()` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x10025cfdc` | `UniversalString::MakeLowerCase()` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x10025cfe8` | `UniversalString::RemoveAccents()` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x10025d1bc` | `UniversalString::ConvertCRandLFtoSpace()` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x10025d254` | `UniversalString::AppendLine(UniversalString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x10025d294` | `UniversalString::AppendLine()` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x10025d308` | `UniversalString::IsTruncated() const` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x10025d38c` | `UniversalString::IsTruncatedBefore() const` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x10025d3e8` | `UniversalString::TruncateForDisplay(long, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x10025d500` | `UniversalString::operator+(char const*)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x10025d5dc` | `UniversalString::GetNextIndexedString() const` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x10025d800` | `UniversalString::GetExpression(short, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x10025d9d8` | `UniversalString::operator=(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x10025da0c` | `UniversalString::operator=(long)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x10025da84` | `UniversalString::operator=(DynString const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x10025dab8` | `UniversalString::operator=(FinUString const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x10025daf4` | `UniversalString::operator+=(DynString const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x10025db6c` | `UniversalString::operator==(UniversalString const&) const` | operator | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x10025dba4` | `UniversalString::operator!=(UniversalString const&) const` | operator | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x10025dbdc` | `UniversalString::operator!() const` | operator | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x10025dc08` | `UniversalString::operator\|\|(UniversalString const&) const` | operator | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x10025dd98` | `UniversalString::operator<(UniversalString const&) const` | operator | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1002582a0` | `UniversalString::UniversalString(FinUString const&)` | constructor | none | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x1002582a4` | `UniversalString::ToUTF8() const` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x100258374` | `UniversalString::~UniversalString()` | destructor | none | none | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x10025852c` | `UniversalString::UniversalString()` | constructor | none | none | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x1002585b4` | `UniversalString::UniversalString(UniversalString const&)` | constructor | none | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x100258644` | `UniversalString::UniversalString(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | constructor | none | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x1002586e8` | `UniversalString::UniversalString(char const*)` | constructor | none | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x10025877c` | `UniversalString::FromUTF8(char const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x1002587dc` | `UniversalString::UniversalString(unsigned short const*)` | constructor | none | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x100258874` | `UniversalString::FromUTF16(unsigned short const*, long)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x1002589f0` | `UniversalString::operator=(UniversalString const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x100258a80` | `UniversalString::Size() const` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x100258a90` | `UniversalString::operator[](long) const` | operator | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x100258ae0` | `UniversalString::ClearStyle()` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x100258b40` | `UniversalString::operator=(char const*)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x100258b64` | `UniversalString::FromCString(char const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x100258bc8` | `UniversalString::SetString(UniversalString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x100258bdc` | `UniversalString::SetStyle(StringStyle const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x100258c4c` | `UniversalString::GetStyle()` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x100258c54` | `UniversalString::GetStyle() const` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x100258c5c` | `UniversalString::ToCString() const` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x100258d24` | `UniversalString::ToDynString() const` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x100258da8` | `UniversalString::ToUTF16() const` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x100258e28` | `UniversalString::ReleaseBuffer(unsigned short const*) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x100258e48` | `UniversalString::CopyToUTF16Buffer(unsigned short*, long)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x100258eb0` | `UniversalString::GetFinUString() const` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x100258f08` | `UniversalString::ExtractSubstring(long, long) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x100258fd4` | `UniversalString::SearchAndReplace(UniversalString const&, UniversalString const&, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x1002592a4` | `UniversalString::ReplaceSubstring(UniversalString const&, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x100259318` | `UniversalString::Search(UniversalString const&, long, unsigned int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x100259580` | `UniversalString::Search(char const*, long) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x1002595e8` | `UniversalString::SearchEnigmaExpressionAndReplace(UniversalString const&, UniversalString const&, int&, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x10025adac` | `UniversalString::ClearupEnigmaStyle()` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x10025aff4` | `UniversalString::ConvertEFXtoNFX()` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x10025b480` | `UniversalString::GetEnigmaStyle(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x10025ba54` | `UniversalString::CreateEnigmaStyleStringFromStyle()` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x10025bd04` | `UniversalString::operator+(UniversalString const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x10025bd58` | `UniversalString::operator+=(UniversalString const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x10025bd8c` | `UniversalString::ExtractNextInteger(long) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x10025bf18` | `UniversalString::ExtractStringBeforeComma(UniversalString&, long) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x10025bfe8` | `UniversalString::operator+=(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x10025c048` | `UniversalString::operator+=(char const*)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x10025c0a8` | `UniversalString::operator+=(long)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x10025c15c` | `UniversalString::ConvertCodeToCaret()` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x10025c494` | `UniversalString::operator=(unsigned short)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x10025c4d0` | `UniversalString::ConvertCaretToCode()` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x10025c808` | `UniversalString::ConvertUserCaretToCode()` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x10025cbe0` | `UniversalString::operator==(char const*) const` | operator | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x10025cc54` | `UniversalString::ConvertBmpInsertions()` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x10025ce74` | `UniversalString::IsExtendedASCII() const` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x10025cee0` | `UniversalString::MakeRoughForDisplay()` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x10025cfdc` | `UniversalString::MakeLowerCase()` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x10025cfe8` | `UniversalString::RemoveAccents()` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x10025d1bc` | `UniversalString::ConvertCRandLFtoSpace()` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x10025d254` | `UniversalString::AppendLine(UniversalString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x10025d294` | `UniversalString::AppendLine()` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x10025d308` | `UniversalString::IsTruncated() const` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x10025d38c` | `UniversalString::IsTruncatedBefore() const` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x10025d3e8` | `UniversalString::TruncateForDisplay(long, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x10025d500` | `UniversalString::operator+(char const*)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x10025d5dc` | `UniversalString::GetNextIndexedString() const` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x10025d800` | `UniversalString::GetExpression(short, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x10025d9d8` | `UniversalString::operator=(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x10025da0c` | `UniversalString::operator=(long)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x10025da84` | `UniversalString::operator=(DynString const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x10025dab8` | `UniversalString::operator=(FinUString const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x10025daf4` | `UniversalString::operator+=(DynString const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x10025db6c` | `UniversalString::operator==(UniversalString const&) const` | operator | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x10025dba4` | `UniversalString::operator!=(UniversalString const&) const` | operator | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x10025dbdc` | `UniversalString::operator!() const` | operator | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x10025dc08` | `UniversalString::operator\|\|(UniversalString const&) const` | operator | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x10025dd98` | `UniversalString::operator<(UniversalString const&) const` | operator | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
 
 <a id="header"></a>
 

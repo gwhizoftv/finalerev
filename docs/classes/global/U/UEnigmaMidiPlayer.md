@@ -1,10 +1,14 @@
 # `UEnigmaMidiPlayer`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 10, destructor 2, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 3 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -26,20 +30,20 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1009838cc` | `UEnigmaMidiPlayer::UEnigmaMidiPlayer()` | constructor | none | none | [569](../../../source-files/569-MIDIPLAYER.CPP.md) |
-| `0x1009838d8` | `UEnigmaMidiPlayer::~UEnigmaMidiPlayer()` | destructor | none | none | [569](../../../source-files/569-MIDIPLAYER.CPP.md) |
-| `0x100983924` | `UEnigmaMidiPlayer::StopMidi()` | method | `unknown_return_t` **slot** | none | [569](../../../source-files/569-MIDIPLAYER.CPP.md) |
-| `0x100983954` | `UEnigmaMidiPlayer::GetInstance()` | method | `unknown_return_t` **slot** | none | [569](../../../source-files/569-MIDIPLAYER.CPP.md) |
-| `0x100983994` | `UEnigmaMidiPlayer::Init()` | method | `unknown_return_t` **slot** | none | [569](../../../source-files/569-MIDIPLAYER.CPP.md) |
-| `0x100983ba4` | `UEnigmaMidiPlayer::ReinitInstance()` | method | `unknown_return_t` **slot** | none | [569](../../../source-files/569-MIDIPLAYER.CPP.md) |
-| `0x100983bdc` | `UEnigmaMidiPlayer::DestroyInstance()` | method | `unknown_return_t` **slot** | none | [569](../../../source-files/569-MIDIPLAYER.CPP.md) |
-| `0x100983c0c` | `UEnigmaMidiPlayer::StartMidi()` | method | `unknown_return_t` **slot** | none | [569](../../../source-files/569-MIDIPLAYER.CPP.md) |
-| `0x100983c3c` | `UEnigmaMidiPlayer::SendPatches() const` | method | `unknown_return_t` **slot** | none | [569](../../../source-files/569-MIDIPLAYER.CPP.md) |
-| `0x10098401c` | `UEnigmaMidiPlayer::PlayMidiNote(short, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [569](../../../source-files/569-MIDIPLAYER.CPP.md) |
-| `0x1009840d8` | `UEnigmaMidiPlayer::PlayMidiNotes(short, short, MIDI_NOTE const*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [569](../../../source-files/569-MIDIPLAYER.CPP.md) |
-| `0x1009841ec` | `UEnigmaMidiPlayer::ArpegMidiNotes(short, short, MIDI_NOTE const*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [569](../../../source-files/569-MIDIPLAYER.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1009838cc` | `UEnigmaMidiPlayer::UEnigmaMidiPlayer()` | constructor | none | none | [569](../../../source-files/569-MIDIPLAYER.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:569` |
+| `0x1009838d8` | `UEnigmaMidiPlayer::~UEnigmaMidiPlayer()` | destructor | none | none | [569](../../../source-files/569-MIDIPLAYER.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:569` |
+| `0x100983924` | `UEnigmaMidiPlayer::StopMidi()` | method | `unknown_return_t` **slot** | none | [569](../../../source-files/569-MIDIPLAYER.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:569` |
+| `0x100983954` | `UEnigmaMidiPlayer::GetInstance()` | method | `unknown_return_t` **slot** | none | [569](../../../source-files/569-MIDIPLAYER.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:569` |
+| `0x100983994` | `UEnigmaMidiPlayer::Init()` | method | `unknown_return_t` **slot** | none | [569](../../../source-files/569-MIDIPLAYER.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:569` |
+| `0x100983ba4` | `UEnigmaMidiPlayer::ReinitInstance()` | method | `unknown_return_t` **slot** | none | [569](../../../source-files/569-MIDIPLAYER.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:569` |
+| `0x100983bdc` | `UEnigmaMidiPlayer::DestroyInstance()` | method | `unknown_return_t` **slot** | none | [569](../../../source-files/569-MIDIPLAYER.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:569` |
+| `0x100983c0c` | `UEnigmaMidiPlayer::StartMidi()` | method | `unknown_return_t` **slot** | none | [569](../../../source-files/569-MIDIPLAYER.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:569` |
+| `0x100983c3c` | `UEnigmaMidiPlayer::SendPatches() const` | method | `unknown_return_t` **slot** | none | [569](../../../source-files/569-MIDIPLAYER.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:569` |
+| `0x10098401c` | `UEnigmaMidiPlayer::PlayMidiNote(short, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [569](../../../source-files/569-MIDIPLAYER.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:569` |
+| `0x1009840d8` | `UEnigmaMidiPlayer::PlayMidiNotes(short, short, MIDI_NOTE const*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [569](../../../source-files/569-MIDIPLAYER.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:569` |
+| `0x1009841ec` | `UEnigmaMidiPlayer::ArpegMidiNotes(short, short, MIDI_NOTE const*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [569](../../../source-files/569-MIDIPLAYER.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:569` |
 
 <a id="header"></a>
 

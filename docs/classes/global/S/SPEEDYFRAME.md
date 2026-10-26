@@ -1,10 +1,14 @@
 # `SPEEDYFRAME`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 93, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 712 bytes (allocation) | `operator new(712)` before its constructor |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -55,102 +59,102 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1003c0fb0` | `SPEEDYFRAME::LoadFrame(short, short, bool, short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [218](../../../source-files/218-SPFRAME.CPP.md) |
-| `0x1003c10c4` | `SPEEDYFRAME::CheckSpacing()` | method | `unknown_return_t` **slot** | none | [218](../../../source-files/218-SPFRAME.CPP.md) |
-| `0x1003c115c` | `SPEEDYFRAME::OpenFrame(bool, short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [218](../../../source-files/218-SPFRAME.CPP.md) |
-| `0x1003c1888` | `SPEEDYFRAME::InitGlobals(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [218](../../../source-files/218-SPFRAME.CPP.md) |
-| `0x1003c1b64` | `SPEEDYFRAME::SaveFrame(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [218](../../../source-files/218-SPFRAME.CPP.md) |
-| `0x1003c2324` | `SPEEDYFRAME::TransposeIntervalAdjust(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [218](../../../source-files/218-SPFRAME.CPP.md) |
-| `0x1003c24d0` | `SPEEDYFRAME::StoreFrame(short, short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [218](../../../source-files/218-SPFRAME.CPP.md) |
-| `0x1003c26f0` | `SPEEDYFRAME::fr_chunk(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [218](../../../source-files/218-SPFRAME.CPP.md) |
-| `0x1003c3150` | `SPEEDYFRAME::CloseFrameAndUpdateSpacing(bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [218](../../../source-files/218-SPFRAME.CPP.md) |
-| `0x1003c3244` | `SPEEDYFRAME::ActivateFrame(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [218](../../../source-files/218-SPFRAME.CPP.md) |
-| `0x10064baa8` | `SPEEDYFRAME::SP_MouseClickTask(TM_MOUSECLICK_DATA const&, short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [369](../../../source-files/369-SPROTS.CPP.md) |
-| `0x10064d9c0` | `SPEEDYFRAME::SP_SelectItemTask(edraw::HitList_Item const&, short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [369](../../../source-files/369-SPROTS.CPP.md) |
-| `0x10064e99c` | `SPEEDYFRAME::SPEEDYFRAME()` | constructor | none | none | [369](../../../source-files/369-SPROTS.CPP.md) |
-| `0x1008602c4` | `SPEEDYFRAME::SpeedyMouse(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x100860704` | `SPEEDYFRAME::SpeedyEnharmonicReset() const` | method | `unknown_return_t` **slot** | none | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x100860710` | `SPEEDYFRAME::UpdateSpeedyFrame(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x100860914` | `SPEEDYFRAME::FindSpeedyNote(short, short, short, short, bool, bool&, bool&, bool&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x10086134c` | `SPEEDYFRAME::EndSpeedyEdit(bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x1008615ac` | `SPEEDYFRAME::SpeedyKeys(TM_KEYDOWN_DATA const&, short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x1008615fc` | `SPEEDYFRAME::SpeedyKeys(SPEEDY_COMMAND_ID, bool, short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x100861c0c` | `SPEEDYFRAME::FrameIsLoaded() const` | method | `unknown_return_t` **slot** | none | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x100861c6c` | `SPEEDYFRAME::DoingLockSpeedyDurations() const` | method | `unknown_return_t` **slot** | none | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x100861cc8` | `SPEEDYFRAME::TestForLockSpeedyDurations(bool, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x100861d88` | `SPEEDYFRAME::ProcessSpeedyDurationKey(edraw::IMTRACKER const&, bool, short, bool, short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x100862764` | `SPEEDYFRAME::SpeedyUpDown(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x100862ab0` | `SPEEDYFRAME::SpeedyCommand(SPEEDY_COMMAND_ID, edraw::IMTRACKER const&, short&, short&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x100863188` | `SPEEDYFRAME::AppendSpeedyEntry(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x10086355c` | `SPEEDYFRAME::SpeedyClip(short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x10086363c` | `SPEEDYFRAME::ModifySpeedyEntryPitch(short, short, NOTATIONSTYLE)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x100863978` | `SPEEDYFRAME::CreateSpeedyNote(short, short, NOTATIONSTYLE)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x100863c80` | `SPEEDYFRAME::CreateSpeedyTuplet()` | method | `unknown_return_t` **slot** | none | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x100863ddc` | `SPEEDYFRAME::CalculateSpeedyCursorScaleTone()` | method | `unknown_return_t` **slot** | none | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x100863f98` | `SPEEDYFRAME::SpeedyCommand(SPEEDY_COMMAND_ID, short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x100864064` | `SPEEDYFRAME::SpeedyPrevMeasure(bool, short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x10086411c` | `SPEEDYFRAME::SpeedyNextMeasure(short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x10086434c` | `SPEEDYFRAME::SpeedyLayer(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x10086445c` | `SPEEDYFRAME::SpeedyVoice(short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x100864670` | `SPEEDYFRAME::SpeedyHome()` | method | `unknown_return_t` **slot** | none | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x1008647b8` | `SPEEDYFRAME::SpeedyEnd()` | method | `unknown_return_t` **slot** | none | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x100864a98` | `SPEEDYFRAME::SpeedyFlipHideEntry(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x100864bc8` | `SPEEDYFRAME::SpeedyParen(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x100864cec` | `SPEEDYFRAME::SpeedyStem(bool, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x100864f2c` | `SPEEDYFRAME::SpeedyGrace(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x100865308` | `SPEEDYFRAME::SpeedyFlat(short, short, bool, NOTATIONSTYLE)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x1008653c4` | `SPEEDYFRAME::SpeedySharp(short, short, bool, NOTATIONSTYLE)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x100865480` | `SPEEDYFRAME::SpeedyFlipTieDirection(TIEDIR, short, short, NOTATIONSTYLE)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x10086559c` | `SPEEDYFRAME::SpeedyBeamBreak(short, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x1008656e8` | `SPEEDYFRAME::SpeedyFlatBeam()` | method | `unknown_return_t` **slot** | none | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x100865808` | `SPEEDYFRAME::SpeedySlashGrace(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x1008658a4` | `SPEEDYFRAME::SpeedyTie(short, short, short, NOTATIONSTYLE)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x100865a54` | `SPEEDYFRAME::DeleteSpeedyEntry(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x100866320` | `SPEEDYFRAME::DeleteSpeedyNote(short, short, NOTATIONSTYLE)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x1008664a8` | `SPEEDYFRAME::SpeedyFreezeAccidental(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x10086655c` | `SPEEDYFRAME::SpeedyAccidental(short, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x1008667fc` | `SPEEDYFRAME::SpeedyDurDot(short, short, short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x100866b68` | `SPEEDYFRAME::SpeedyEnharmonic(short, short, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x100866f98` | `SPEEDYFRAME::SpeedyCombineOrSplitRest(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x10086707c` | `SPEEDYFRAME::SpeedyAbsoluteAccidental(short, short, SPEEDY_COMMAND_ID)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x100867228` | `SPEEDYFRAME::SpeedyChangeNoteToRest(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x1008672c4` | `SPEEDYFRAME::SpeedyShowHideCautAcci(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x1008673cc` | `SPEEDYFRAME::FindTEntry(TENTRY*&, SpeedyTgraf*&, bool&, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x10086758c` | `SPEEDYFRAME::ProcessNoteOrRestClick(short, short, TENTRY*, ENOTE const*&, bool, bool, bool&, bool&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x100867704` | `SPEEDYFRAME::GetSpeedyViewPercent() const` | method | `unknown_return_t` **slot** | none | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x10086770c` | `SPEEDYFRAME::UpdateCurLineOrSpaceForPerc(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x1008677b4` | `SPEEDYFRAME::FindSpeedyEntry(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x1008683cc` | `SPEEDYFRAME::PackNotes(LTGRAF&, short, short, short, NOTATIONSTYLE) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x100868c48` | `SPEEDYFRAME::pack_nb(TENTRY*, NOTATIONSTYLE) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x100868e7c` | `SPEEDYFRAME::keys_tcd(LTGRAF&, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x1008691a0` | `SPEEDYFRAME::Midi_KeyBuffer(BitVector*, NOTATIONSTYLE, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x1008694ec` | `SPEEDYFRAME::SaveSpeedyFrame()` | method | `unknown_return_t` **slot** | none | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x1008696ec` | `SPEEDYFRAME::UpdateMeasAndScreen(SpeedyTgraf&, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x1008698e0` | `SPEEDYFRAME::SpeedyLeft(short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x1008699d4` | `SPEEDYFRAME::SpeedyRight(short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x100869c5c` | `SPEEDYFRAME::GetPageForCurrentMeasure() const` | method | `unknown_return_t` **slot** | none | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x100869cc0` | `SPEEDYFRAME::GetPageForNextMeasure() const` | method | `unknown_return_t` **slot** | none | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x100869d2c` | `SPEEDYFRAME::SpeedyMoveToMeasure(short, short, MTM, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x100869ed8` | `SPEEDYFRAME::SpeedyUpStaff(short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x100869f94` | `SPEEDYFRAME::SpeedyDownStaff(short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x10086a050` | `SPEEDYFRAME::SpeedyAlterTCDAMT(TENTRY&, SpeedyTgraf&, short, bool, NOTATIONSTYLE)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x10086a9f0` | `SPEEDYFRAME::FlipTieDirection(TENTRY*, short, TIEDIR) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x10086afe4` | `SPEEDYFRAME::StartMIDITimer()` | method | `unknown_return_t` **slot** | none | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x10086b044` | `SPEEDYFRAME::StopMIDITimer()` | method | `unknown_return_t` **slot** | none | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x10086b08c` | `SPEEDYFRAME::SpeedyMidiBuffer(short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x10086b97c` | `SPEEDYFRAME::DoUpdateSpeedyFrame(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x10086c550` | `SPEEDYFRAME::DoDrawSpeedyCursor()` | method | `unknown_return_t` **slot** | none | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x10086ccdc` | `SPEEDYFRAME::DrawSpeedyLedgerLines(int, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x10086cebc` | `SPEEDYFRAME::DrawSpeedyCursorBar(int, int, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x10086cfbc` | `SPEEDYFRAME::DrawSpeedyAcciFrozen(EHRECT const&, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x10086d138` | `SPEEDYFRAME::CompileMidiChordIntoKeyBuffer()` | method | `unknown_return_t` **slot** | none | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x10086d390` | `SPEEDYFRAME::InitASCIINoteMap()` | method | `unknown_return_t` **slot** | none | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x10086d3b8` | `SPEEDYFRAME::InitSpKeyBuffer() const` | method | `unknown_return_t` **slot** | none | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x10086d420` | `SPEEDYFRAME::FreeSpKeyBuffer() const` | method | `unknown_return_t` **slot** | none | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x10086d460` | `SPEEDYFRAME::GetSpeedyCursorClef() const` | method | `unknown_return_t` **slot** | none | [515](../../../source-files/515-SPWIND.CPP.md) |
-| `0x10086d6bc` | `SPEEDYFRAME::SetSpeedyViewPercent(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1003c0fb0` | `SPEEDYFRAME::LoadFrame(short, short, bool, short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [218](../../../source-files/218-SPFRAME.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:218` |
+| `0x1003c10c4` | `SPEEDYFRAME::CheckSpacing()` | method | `unknown_return_t` **slot** | none | [218](../../../source-files/218-SPFRAME.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:218` |
+| `0x1003c115c` | `SPEEDYFRAME::OpenFrame(bool, short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [218](../../../source-files/218-SPFRAME.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:218` |
+| `0x1003c1888` | `SPEEDYFRAME::InitGlobals(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [218](../../../source-files/218-SPFRAME.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:218` |
+| `0x1003c1b64` | `SPEEDYFRAME::SaveFrame(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [218](../../../source-files/218-SPFRAME.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:218` |
+| `0x1003c2324` | `SPEEDYFRAME::TransposeIntervalAdjust(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [218](../../../source-files/218-SPFRAME.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:218` |
+| `0x1003c24d0` | `SPEEDYFRAME::StoreFrame(short, short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [218](../../../source-files/218-SPFRAME.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:218` |
+| `0x1003c26f0` | `SPEEDYFRAME::fr_chunk(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [218](../../../source-files/218-SPFRAME.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:218` |
+| `0x1003c3150` | `SPEEDYFRAME::CloseFrameAndUpdateSpacing(bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [218](../../../source-files/218-SPFRAME.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:218` |
+| `0x1003c3244` | `SPEEDYFRAME::ActivateFrame(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [218](../../../source-files/218-SPFRAME.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:218` |
+| `0x10064baa8` | `SPEEDYFRAME::SP_MouseClickTask(TM_MOUSECLICK_DATA const&, short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [369](../../../source-files/369-SPROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:369` |
+| `0x10064d9c0` | `SPEEDYFRAME::SP_SelectItemTask(edraw::HitList_Item const&, short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [369](../../../source-files/369-SPROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:369` |
+| `0x10064e99c` | `SPEEDYFRAME::SPEEDYFRAME()` | constructor | none | none | [369](../../../source-files/369-SPROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:369` |
+| `0x1008602c4` | `SPEEDYFRAME::SpeedyMouse(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x100860704` | `SPEEDYFRAME::SpeedyEnharmonicReset() const` | method | `unknown_return_t` **slot** | none | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x100860710` | `SPEEDYFRAME::UpdateSpeedyFrame(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x100860914` | `SPEEDYFRAME::FindSpeedyNote(short, short, short, short, bool, bool&, bool&, bool&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x10086134c` | `SPEEDYFRAME::EndSpeedyEdit(bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x1008615ac` | `SPEEDYFRAME::SpeedyKeys(TM_KEYDOWN_DATA const&, short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x1008615fc` | `SPEEDYFRAME::SpeedyKeys(SPEEDY_COMMAND_ID, bool, short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x100861c0c` | `SPEEDYFRAME::FrameIsLoaded() const` | method | `unknown_return_t` **slot** | none | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x100861c6c` | `SPEEDYFRAME::DoingLockSpeedyDurations() const` | method | `unknown_return_t` **slot** | none | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x100861cc8` | `SPEEDYFRAME::TestForLockSpeedyDurations(bool, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x100861d88` | `SPEEDYFRAME::ProcessSpeedyDurationKey(edraw::IMTRACKER const&, bool, short, bool, short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x100862764` | `SPEEDYFRAME::SpeedyUpDown(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x100862ab0` | `SPEEDYFRAME::SpeedyCommand(SPEEDY_COMMAND_ID, edraw::IMTRACKER const&, short&, short&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x100863188` | `SPEEDYFRAME::AppendSpeedyEntry(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x10086355c` | `SPEEDYFRAME::SpeedyClip(short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x10086363c` | `SPEEDYFRAME::ModifySpeedyEntryPitch(short, short, NOTATIONSTYLE)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x100863978` | `SPEEDYFRAME::CreateSpeedyNote(short, short, NOTATIONSTYLE)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x100863c80` | `SPEEDYFRAME::CreateSpeedyTuplet()` | method | `unknown_return_t` **slot** | none | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x100863ddc` | `SPEEDYFRAME::CalculateSpeedyCursorScaleTone()` | method | `unknown_return_t` **slot** | none | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x100863f98` | `SPEEDYFRAME::SpeedyCommand(SPEEDY_COMMAND_ID, short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x100864064` | `SPEEDYFRAME::SpeedyPrevMeasure(bool, short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x10086411c` | `SPEEDYFRAME::SpeedyNextMeasure(short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x10086434c` | `SPEEDYFRAME::SpeedyLayer(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x10086445c` | `SPEEDYFRAME::SpeedyVoice(short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x100864670` | `SPEEDYFRAME::SpeedyHome()` | method | `unknown_return_t` **slot** | none | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x1008647b8` | `SPEEDYFRAME::SpeedyEnd()` | method | `unknown_return_t` **slot** | none | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x100864a98` | `SPEEDYFRAME::SpeedyFlipHideEntry(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x100864bc8` | `SPEEDYFRAME::SpeedyParen(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x100864cec` | `SPEEDYFRAME::SpeedyStem(bool, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x100864f2c` | `SPEEDYFRAME::SpeedyGrace(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x100865308` | `SPEEDYFRAME::SpeedyFlat(short, short, bool, NOTATIONSTYLE)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x1008653c4` | `SPEEDYFRAME::SpeedySharp(short, short, bool, NOTATIONSTYLE)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x100865480` | `SPEEDYFRAME::SpeedyFlipTieDirection(TIEDIR, short, short, NOTATIONSTYLE)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x10086559c` | `SPEEDYFRAME::SpeedyBeamBreak(short, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x1008656e8` | `SPEEDYFRAME::SpeedyFlatBeam()` | method | `unknown_return_t` **slot** | none | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x100865808` | `SPEEDYFRAME::SpeedySlashGrace(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x1008658a4` | `SPEEDYFRAME::SpeedyTie(short, short, short, NOTATIONSTYLE)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x100865a54` | `SPEEDYFRAME::DeleteSpeedyEntry(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x100866320` | `SPEEDYFRAME::DeleteSpeedyNote(short, short, NOTATIONSTYLE)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x1008664a8` | `SPEEDYFRAME::SpeedyFreezeAccidental(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x10086655c` | `SPEEDYFRAME::SpeedyAccidental(short, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x1008667fc` | `SPEEDYFRAME::SpeedyDurDot(short, short, short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x100866b68` | `SPEEDYFRAME::SpeedyEnharmonic(short, short, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x100866f98` | `SPEEDYFRAME::SpeedyCombineOrSplitRest(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x10086707c` | `SPEEDYFRAME::SpeedyAbsoluteAccidental(short, short, SPEEDY_COMMAND_ID)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x100867228` | `SPEEDYFRAME::SpeedyChangeNoteToRest(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x1008672c4` | `SPEEDYFRAME::SpeedyShowHideCautAcci(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x1008673cc` | `SPEEDYFRAME::FindTEntry(TENTRY*&, SpeedyTgraf*&, bool&, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x10086758c` | `SPEEDYFRAME::ProcessNoteOrRestClick(short, short, TENTRY*, ENOTE const*&, bool, bool, bool&, bool&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x100867704` | `SPEEDYFRAME::GetSpeedyViewPercent() const` | method | `unknown_return_t` **slot** | none | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x10086770c` | `SPEEDYFRAME::UpdateCurLineOrSpaceForPerc(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x1008677b4` | `SPEEDYFRAME::FindSpeedyEntry(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x1008683cc` | `SPEEDYFRAME::PackNotes(LTGRAF&, short, short, short, NOTATIONSTYLE) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x100868c48` | `SPEEDYFRAME::pack_nb(TENTRY*, NOTATIONSTYLE) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x100868e7c` | `SPEEDYFRAME::keys_tcd(LTGRAF&, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x1008691a0` | `SPEEDYFRAME::Midi_KeyBuffer(BitVector*, NOTATIONSTYLE, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x1008694ec` | `SPEEDYFRAME::SaveSpeedyFrame()` | method | `unknown_return_t` **slot** | none | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x1008696ec` | `SPEEDYFRAME::UpdateMeasAndScreen(SpeedyTgraf&, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x1008698e0` | `SPEEDYFRAME::SpeedyLeft(short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x1008699d4` | `SPEEDYFRAME::SpeedyRight(short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x100869c5c` | `SPEEDYFRAME::GetPageForCurrentMeasure() const` | method | `unknown_return_t` **slot** | none | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x100869cc0` | `SPEEDYFRAME::GetPageForNextMeasure() const` | method | `unknown_return_t` **slot** | none | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x100869d2c` | `SPEEDYFRAME::SpeedyMoveToMeasure(short, short, MTM, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x100869ed8` | `SPEEDYFRAME::SpeedyUpStaff(short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x100869f94` | `SPEEDYFRAME::SpeedyDownStaff(short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x10086a050` | `SPEEDYFRAME::SpeedyAlterTCDAMT(TENTRY&, SpeedyTgraf&, short, bool, NOTATIONSTYLE)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x10086a9f0` | `SPEEDYFRAME::FlipTieDirection(TENTRY*, short, TIEDIR) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x10086afe4` | `SPEEDYFRAME::StartMIDITimer()` | method | `unknown_return_t` **slot** | none | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x10086b044` | `SPEEDYFRAME::StopMIDITimer()` | method | `unknown_return_t` **slot** | none | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x10086b08c` | `SPEEDYFRAME::SpeedyMidiBuffer(short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x10086b97c` | `SPEEDYFRAME::DoUpdateSpeedyFrame(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x10086c550` | `SPEEDYFRAME::DoDrawSpeedyCursor()` | method | `unknown_return_t` **slot** | none | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x10086ccdc` | `SPEEDYFRAME::DrawSpeedyLedgerLines(int, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x10086cebc` | `SPEEDYFRAME::DrawSpeedyCursorBar(int, int, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x10086cfbc` | `SPEEDYFRAME::DrawSpeedyAcciFrozen(EHRECT const&, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x10086d138` | `SPEEDYFRAME::CompileMidiChordIntoKeyBuffer()` | method | `unknown_return_t` **slot** | none | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x10086d390` | `SPEEDYFRAME::InitASCIINoteMap()` | method | `unknown_return_t` **slot** | none | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x10086d3b8` | `SPEEDYFRAME::InitSpKeyBuffer() const` | method | `unknown_return_t` **slot** | none | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x10086d420` | `SPEEDYFRAME::FreeSpKeyBuffer() const` | method | `unknown_return_t` **slot** | none | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x10086d460` | `SPEEDYFRAME::GetSpeedyCursorClef() const` | method | `unknown_return_t` **slot** | none | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
+| `0x10086d6bc` | `SPEEDYFRAME::SetSpeedyViewPercent(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [515](../../../source-files/515-SPWIND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:515` |
 
 <a id="header"></a>
 

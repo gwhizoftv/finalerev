@@ -1,10 +1,14 @@
 # `NoteAlterBase`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 36, constructor 2, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 136 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -29,47 +33,47 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10022e2c8` | `NoteAlterBase::operator=(NoteAlterBase const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [127](../../../source-files/127-TGF.CPP.md) |
-| `0x100407d04` | `NoteAlterBase::NoteAlterBase(int, short)` | constructor | none | `a1`, `a2` **slots** | [233](../../../source-files/233-NoteAlter.cpp.md) |
-| `0x100407d4c` | `NoteAlterBase::LoadNoteAlter(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [233](../../../source-files/233-NoteAlter.cpp.md) |
-| `0x100407d60` | `NoteAlterBase::NoteAlterBase(short)` | constructor | none | `a1` **slots** | [233](../../../source-files/233-NoteAlter.cpp.md) |
-| `0x100407d78` | `NoteAlterBase::LoadNoteAlterForPart(int, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [233](../../../source-files/233-NoteAlter.cpp.md) |
-| `0x100407e5c` | `NoteAlterBase::SetDefaultNoteAlter(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [233](../../../source-files/233-NoteAlter.cpp.md) |
-| `0x100407e74` | `NoteAlterBase::LoadNoteAlterByIncident(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [233](../../../source-files/233-NoteAlter.cpp.md) |
-| `0x100407e88` | `NoteAlterBase::LoadNoteAlterByIncidentForPart(int, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [233](../../../source-files/233-NoteAlter.cpp.md) |
-| `0x100407ee4` | `NoteAlterBase::LogInciToPhysInci(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [233](../../../source-files/233-NoteAlter.cpp.md) |
-| `0x100407ef8` | `NoteAlterBase::IsDefaultNoteAlter() const` | method | `unknown_return_t` **slot** | none | [233](../../../source-files/233-NoteAlter.cpp.md) |
-| `0x100407f54` | `NoteAlterBase::IsDefaultNoteAlter(int, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [233](../../../source-files/233-NoteAlter.cpp.md) |
-| `0x10040805c` | `NoteAlterBase::SaveNoteAlter(int, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [233](../../../source-files/233-NoteAlter.cpp.md) |
-| `0x100408070` | `NoteAlterBase::ExistIncident(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [233](../../../source-files/233-NoteAlter.cpp.md) |
-| `0x100408090` | `NoteAlterBase::Sweep(int, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [233](../../../source-files/233-NoteAlter.cpp.md) |
-| `0x1004080f0` | `NoteAlterBase::SweepAll(int&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [233](../../../source-files/233-NoteAlter.cpp.md) |
-| `0x10040818c` | `NoteAlterBase::SweepAllBack(int&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [233](../../../source-files/233-NoteAlter.cpp.md) |
-| `0x100408234` | `NoteAlterBase::GetLinkState(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [233](../../../source-files/233-NoteAlter.cpp.md) |
-| `0x1004082f0` | `NoteAlterBase::SetLinkState(SET_LINK_STATE, int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [233](../../../source-files/233-NoteAlter.cpp.md) |
-| `0x1004083d4` | `NoteAlterBase::CreateDetailKey(int, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [233](../../../source-files/233-NoteAlter.cpp.md) |
-| `0x1004083ec` | `NoteAlterBase::SaveNoteAlterForPart(int, short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [233](../../../source-files/233-NoteAlter.cpp.md) |
-| `0x100408474` | `NoteAlterBase::SaveNoteAlterByIncidentForPart(int, short, short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [233](../../../source-files/233-NoteAlter.cpp.md) |
-| `0x100408704` | `NoteAlterBase::SaveNoteAlterByIncident(int, short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [233](../../../source-files/233-NoteAlter.cpp.md) |
-| `0x10047f098` | `NoteAlterBase::LoadMask(NoteAlterBase&, int, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [266](../../../source-files/266-NoteAlterMarkup.cpp.md) |
-| `0x10047f14c` | `NoteAlterBase::GetNoteAlterSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [266](../../../source-files/266-NoteAlterMarkup.cpp.md) |
-| `0x10047f1b8` | `NoteAlterBase::SetNoteID(NoteAlterBase&, NoteAlterBase&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [266](../../../source-files/266-NoteAlterMarkup.cpp.md) |
-| `0x10047f1fc` | `NoteAlterBase::SetPercent(NoteAlterBase&, NoteAlterBase&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [266](../../../source-files/266-NoteAlterMarkup.cpp.md) |
-| `0x10047f240` | `NoteAlterBase::SetNxdisp(NoteAlterBase&, NoteAlterBase&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [266](../../../source-files/266-NoteAlterMarkup.cpp.md) |
-| `0x10047f284` | `NoteAlterBase::SetAltNhead(NoteAlterBase&, NoteAlterBase&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [266](../../../source-files/266-NoteAlterMarkup.cpp.md) |
-| `0x10047f2dc` | `NoteAlterBase::SetUseOwnFont(NoteAlterBase&, NoteAlterBase&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [266](../../../source-files/266-NoteAlterMarkup.cpp.md) |
-| `0x10047f32c` | `NoteAlterBase::SetAllowVertPos(NoteAlterBase&, NoteAlterBase&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [266](../../../source-files/266-NoteAlterMarkup.cpp.md) |
-| `0x10047f37c` | `NoteAlterBase::SetEnharmonic(NoteAlterBase&, NoteAlterBase&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [266](../../../source-files/266-NoteAlterMarkup.cpp.md) |
-| `0x10047f3cc` | `NoteAlterBase::SetFontID(NoteAlterBase&, NoteAlterBase&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [266](../../../source-files/266-NoteAlterMarkup.cpp.md) |
-| `0x10047f410` | `NoteAlterBase::SetFontSize(NoteAlterBase&, NoteAlterBase&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [266](../../../source-files/266-NoteAlterMarkup.cpp.md) |
-| `0x10047f454` | `NoteAlterBase::SetEfx(NoteAlterBase&, NoteAlterBase&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [266](../../../source-files/266-NoteAlterMarkup.cpp.md) |
-| `0x10047f498` | `NoteAlterBase::SetNydisp(NoteAlterBase&, NoteAlterBase&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [266](../../../source-files/266-NoteAlterMarkup.cpp.md) |
-| `0x10047f4dc` | `NoteAlterBase::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [266](../../../source-files/266-NoteAlterMarkup.cpp.md) |
-| `0x10047f90c` | `NoteAlterBase::CreateNoteAlter(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [266](../../../source-files/266-NoteAlterMarkup.cpp.md) |
-| `0x10047fa8c` | `NoteAlterBase::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [266](../../../source-files/266-NoteAlterMarkup.cpp.md) |
-| `0x10047fb2c` | `NoteAlterBase::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, int, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [266](../../../source-files/266-NoteAlterMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10022e2c8` | `NoteAlterBase::operator=(NoteAlterBase const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [127](../../../source-files/127-TGF.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:127` |
+| `0x100407d04` | `NoteAlterBase::NoteAlterBase(int, short)` | constructor | none | `a1`, `a2` **slots** | [233](../../../source-files/233-NoteAlter.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:233` |
+| `0x100407d4c` | `NoteAlterBase::LoadNoteAlter(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [233](../../../source-files/233-NoteAlter.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:233` |
+| `0x100407d60` | `NoteAlterBase::NoteAlterBase(short)` | constructor | none | `a1` **slots** | [233](../../../source-files/233-NoteAlter.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:233` |
+| `0x100407d78` | `NoteAlterBase::LoadNoteAlterForPart(int, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [233](../../../source-files/233-NoteAlter.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:233` |
+| `0x100407e5c` | `NoteAlterBase::SetDefaultNoteAlter(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [233](../../../source-files/233-NoteAlter.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:233` |
+| `0x100407e74` | `NoteAlterBase::LoadNoteAlterByIncident(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [233](../../../source-files/233-NoteAlter.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:233` |
+| `0x100407e88` | `NoteAlterBase::LoadNoteAlterByIncidentForPart(int, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [233](../../../source-files/233-NoteAlter.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:233` |
+| `0x100407ee4` | `NoteAlterBase::LogInciToPhysInci(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [233](../../../source-files/233-NoteAlter.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:233` |
+| `0x100407ef8` | `NoteAlterBase::IsDefaultNoteAlter() const` | method | `unknown_return_t` **slot** | none | [233](../../../source-files/233-NoteAlter.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:233` |
+| `0x100407f54` | `NoteAlterBase::IsDefaultNoteAlter(int, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [233](../../../source-files/233-NoteAlter.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:233` |
+| `0x10040805c` | `NoteAlterBase::SaveNoteAlter(int, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [233](../../../source-files/233-NoteAlter.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:233` |
+| `0x100408070` | `NoteAlterBase::ExistIncident(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [233](../../../source-files/233-NoteAlter.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:233` |
+| `0x100408090` | `NoteAlterBase::Sweep(int, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [233](../../../source-files/233-NoteAlter.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:233` |
+| `0x1004080f0` | `NoteAlterBase::SweepAll(int&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [233](../../../source-files/233-NoteAlter.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:233` |
+| `0x10040818c` | `NoteAlterBase::SweepAllBack(int&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [233](../../../source-files/233-NoteAlter.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:233` |
+| `0x100408234` | `NoteAlterBase::GetLinkState(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [233](../../../source-files/233-NoteAlter.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:233` |
+| `0x1004082f0` | `NoteAlterBase::SetLinkState(SET_LINK_STATE, int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [233](../../../source-files/233-NoteAlter.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:233` |
+| `0x1004083d4` | `NoteAlterBase::CreateDetailKey(int, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [233](../../../source-files/233-NoteAlter.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:233` |
+| `0x1004083ec` | `NoteAlterBase::SaveNoteAlterForPart(int, short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [233](../../../source-files/233-NoteAlter.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:233` |
+| `0x100408474` | `NoteAlterBase::SaveNoteAlterByIncidentForPart(int, short, short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [233](../../../source-files/233-NoteAlter.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:233` |
+| `0x100408704` | `NoteAlterBase::SaveNoteAlterByIncident(int, short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [233](../../../source-files/233-NoteAlter.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:233` |
+| `0x10047f098` | `NoteAlterBase::LoadMask(NoteAlterBase&, int, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [266](../../../source-files/266-NoteAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:266` |
+| `0x10047f14c` | `NoteAlterBase::GetNoteAlterSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [266](../../../source-files/266-NoteAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:266` |
+| `0x10047f1b8` | `NoteAlterBase::SetNoteID(NoteAlterBase&, NoteAlterBase&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [266](../../../source-files/266-NoteAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:266` |
+| `0x10047f1fc` | `NoteAlterBase::SetPercent(NoteAlterBase&, NoteAlterBase&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [266](../../../source-files/266-NoteAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:266` |
+| `0x10047f240` | `NoteAlterBase::SetNxdisp(NoteAlterBase&, NoteAlterBase&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [266](../../../source-files/266-NoteAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:266` |
+| `0x10047f284` | `NoteAlterBase::SetAltNhead(NoteAlterBase&, NoteAlterBase&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [266](../../../source-files/266-NoteAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:266` |
+| `0x10047f2dc` | `NoteAlterBase::SetUseOwnFont(NoteAlterBase&, NoteAlterBase&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [266](../../../source-files/266-NoteAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:266` |
+| `0x10047f32c` | `NoteAlterBase::SetAllowVertPos(NoteAlterBase&, NoteAlterBase&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [266](../../../source-files/266-NoteAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:266` |
+| `0x10047f37c` | `NoteAlterBase::SetEnharmonic(NoteAlterBase&, NoteAlterBase&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [266](../../../source-files/266-NoteAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:266` |
+| `0x10047f3cc` | `NoteAlterBase::SetFontID(NoteAlterBase&, NoteAlterBase&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [266](../../../source-files/266-NoteAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:266` |
+| `0x10047f410` | `NoteAlterBase::SetFontSize(NoteAlterBase&, NoteAlterBase&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [266](../../../source-files/266-NoteAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:266` |
+| `0x10047f454` | `NoteAlterBase::SetEfx(NoteAlterBase&, NoteAlterBase&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [266](../../../source-files/266-NoteAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:266` |
+| `0x10047f498` | `NoteAlterBase::SetNydisp(NoteAlterBase&, NoteAlterBase&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [266](../../../source-files/266-NoteAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:266` |
+| `0x10047f4dc` | `NoteAlterBase::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [266](../../../source-files/266-NoteAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:266` |
+| `0x10047f90c` | `NoteAlterBase::CreateNoteAlter(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [266](../../../source-files/266-NoteAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:266` |
+| `0x10047fa8c` | `NoteAlterBase::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [266](../../../source-files/266-NoteAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:266` |
+| `0x10047fb2c` | `NoteAlterBase::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, int, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [266](../../../source-files/266-NoteAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:266` |
 
 ## Static members
 

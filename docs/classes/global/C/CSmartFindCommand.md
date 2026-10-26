@@ -1,10 +1,14 @@
 # `CSmartFindCommand`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 10, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 60 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -34,19 +38,19 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100257514` | `CSmartFindCommand::CSmartFindCommand()` | constructor | none | none | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x100257540` | `CSmartFindCommand::MenuSetSmartFindRegion()` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x100257718` | `CSmartFindCommand::SetSmartFindRegion()` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x100257840` | `CSmartFindCommand::MenuDeselectSmartFindRegion()` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x1002578b0` | `CSmartFindCommand::IsSmartFindRegionSet() const` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x100257914` | `CSmartFindCommand::CanSetSmartFindRegion() const` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x100257940` | `CSmartFindCommand::OneStaffSelected() const` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x1002579a4` | `CSmartFindCommand::ApplySmartFind()` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x100257c7c` | `CSmartFindCommand::DeselectSourceRegionIfShortened(FINREGION const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) |
-| `0x1004ad354` | `CSmartFindCommand::DrawSourceRegionBorder()` | method | `unknown_return_t` **slot** | none | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004ad46c` | `CSmartFindCommand::EraseSourceRegionBorder()` | method | `unknown_return_t` **slot** | none | [275](../../../source-files/275-MMROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100257514` | `CSmartFindCommand::CSmartFindCommand()` | constructor | none | none | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x100257540` | `CSmartFindCommand::MenuSetSmartFindRegion()` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x100257718` | `CSmartFindCommand::SetSmartFindRegion()` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x100257840` | `CSmartFindCommand::MenuDeselectSmartFindRegion()` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x1002578b0` | `CSmartFindCommand::IsSmartFindRegionSet() const` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x100257914` | `CSmartFindCommand::CanSetSmartFindRegion() const` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x100257940` | `CSmartFindCommand::OneStaffSelected() const` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x1002579a4` | `CSmartFindCommand::ApplySmartFind()` | method | `unknown_return_t` **slot** | none | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x100257c7c` | `CSmartFindCommand::DeselectSourceRegionIfShortened(FINREGION const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [134](../../../source-files/134-UniversalString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:134` |
+| `0x1004ad354` | `CSmartFindCommand::DrawSourceRegionBorder()` | method | `unknown_return_t` **slot** | none | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004ad46c` | `CSmartFindCommand::EraseSourceRegionBorder()` | method | `unknown_return_t` **slot** | none | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
 
 <a id="header"></a>
 

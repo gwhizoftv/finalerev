@@ -1,10 +1,14 @@
 # `edraw::Page_Table`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 9, constructor 4 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 58 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -31,19 +35,19 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10024ec98` | `edraw::Page_Table::InitPageTable(HPOINT*, HPOINT*, bool, EHRECT const*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [131](../../source-files/131-DrawFinView.cpp.md) |
-| `0x1009385f8` | `edraw::Page_Table::Page_Table()` | constructor | none | none | [559](../../source-files/559-REPORTS.CPP.md) |
-| `0x100938664` | `edraw::Page_Table::Page_Table(short, short, EHRECT const&)` | constructor | none | `a1`, `a2`, `a3` **slots** | [559](../../source-files/559-REPORTS.CPP.md) |
-| `0x100938710` | `edraw::Page_Table::ResetInitParams(short, short, EHRECT const&, EPAGERANGE*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [559](../../source-files/559-REPORTS.CPP.md) |
-| `0x100938820` | `edraw::Page_Table::Clear()` | method | `unknown_return_t` **slot** | none | [559](../../source-files/559-REPORTS.CPP.md) |
-| `0x100938830` | `edraw::Page_Table::SetViewStyle(ViewStyle)` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) |
-| `0x100938838` | `edraw::Page_Table::HitTest(ERECT const&, unsigned int, unsigned short, FinVector<edraw::HitList_Item>&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [559](../../source-files/559-REPORTS.CPP.md) |
-| `0x100938b7c` | `edraw::Page_Table::AddReportObject(edraw::Page_Object const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) |
-| `0x100938ecc` | `edraw::Page_Table::FindReportObject(edraw::Page_Object const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) |
-| `0x100938f3c` | `edraw::Page_Table::GetHardPageRect(short, EHRECT&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [559](../../source-files/559-REPORTS.CPP.md) |
-| `0x100939018` | `edraw::Page_Table::GetPageRange(EPAGERANGE*) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10024ec98` | `edraw::Page_Table::InitPageTable(HPOINT*, HPOINT*, bool, EHRECT const*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [131](../../source-files/131-DrawFinView.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:131` |
+| `0x1009385f8` | `edraw::Page_Table::Page_Table()` | constructor | none | none | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
+| `0x100938664` | `edraw::Page_Table::Page_Table(short, short, EHRECT const&)` | constructor | none | `a1`, `a2`, `a3` **slots** | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
+| `0x100938710` | `edraw::Page_Table::ResetInitParams(short, short, EHRECT const&, EPAGERANGE*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
+| `0x100938820` | `edraw::Page_Table::Clear()` | method | `unknown_return_t` **slot** | none | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
+| `0x100938830` | `edraw::Page_Table::SetViewStyle(ViewStyle)` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
+| `0x100938838` | `edraw::Page_Table::HitTest(ERECT const&, unsigned int, unsigned short, FinVector<edraw::HitList_Item>&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
+| `0x100938b7c` | `edraw::Page_Table::AddReportObject(edraw::Page_Object const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
+| `0x100938ecc` | `edraw::Page_Table::FindReportObject(edraw::Page_Object const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
+| `0x100938f3c` | `edraw::Page_Table::GetHardPageRect(short, EHRECT&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
+| `0x100939018` | `edraw::Page_Table::GetPageRange(EPAGERANGE*) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
 
 <a id="header"></a>
 

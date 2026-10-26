@@ -1,10 +1,14 @@
 # `TEXT_STYLE_LIST`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 7, destructor 2, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028db748`, 3 slots in its first group | decoded vtable |
 | Base classes | `FinVector<TEXTSTYLE_LISTELEM>` (public) | typeinfo |
@@ -26,17 +30,17 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10025fba0` | `TEXT_STYLE_LIST::TEXT_STYLE_LIST()` | constructor | none | none | [138](../../../source-files/138-StaffStyleMarkup.cpp.md) |
-| `0x10025fbb4` | `TEXT_STYLE_LIST::~TEXT_STYLE_LIST()` | destructor | none | none | [138](../../../source-files/138-StaffStyleMarkup.cpp.md) |
-| `0x10025fc34` | `TEXT_STYLE_LIST::FindStyle(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [138](../../../source-files/138-StaffStyleMarkup.cpp.md) |
-| `0x10025fcc4` | `TEXT_STYLE_LIST::FindStyle(short, TEXTSTYLE_LISTELEM&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [138](../../../source-files/138-StaffStyleMarkup.cpp.md) |
-| `0x10025fd10` | `TEXT_STYLE_LIST::FindStylePtr(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [138](../../../source-files/138-StaffStyleMarkup.cpp.md) |
-| `0x10025fd64` | `TEXT_STYLE_LIST::DeleteStyle(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [138](../../../source-files/138-StaffStyleMarkup.cpp.md) |
-| `0x10025fda0` | `TEXT_STYLE_LIST::AddStyle(TEXTSTYLE_LISTELEM const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [138](../../../source-files/138-StaffStyleMarkup.cpp.md) |
-| `0x10025feb4` | `TEXT_STYLE_LIST::MatchStyle(TEXTSTYLE_LISTELEM const&, short&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [138](../../../source-files/138-StaffStyleMarkup.cpp.md) |
-| `0x10025ff34` | `TEXT_STYLE_LIST::NewStyleID() const` | method | `unknown_return_t` **slot** | none | [138](../../../source-files/138-StaffStyleMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10025fba0` | `TEXT_STYLE_LIST::TEXT_STYLE_LIST()` | constructor | none | none | [138](../../../source-files/138-StaffStyleMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:138` |
+| `0x10025fbb4` | `TEXT_STYLE_LIST::~TEXT_STYLE_LIST()` | destructor | none | none | [138](../../../source-files/138-StaffStyleMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:138` |
+| `0x10025fc34` | `TEXT_STYLE_LIST::FindStyle(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [138](../../../source-files/138-StaffStyleMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:138` |
+| `0x10025fcc4` | `TEXT_STYLE_LIST::FindStyle(short, TEXTSTYLE_LISTELEM&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [138](../../../source-files/138-StaffStyleMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:138` |
+| `0x10025fd10` | `TEXT_STYLE_LIST::FindStylePtr(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [138](../../../source-files/138-StaffStyleMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:138` |
+| `0x10025fd64` | `TEXT_STYLE_LIST::DeleteStyle(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [138](../../../source-files/138-StaffStyleMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:138` |
+| `0x10025fda0` | `TEXT_STYLE_LIST::AddStyle(TEXTSTYLE_LISTELEM const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [138](../../../source-files/138-StaffStyleMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:138` |
+| `0x10025feb4` | `TEXT_STYLE_LIST::MatchStyle(TEXTSTYLE_LISTELEM const&, short&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [138](../../../source-files/138-StaffStyleMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:138` |
+| `0x10025ff34` | `TEXT_STYLE_LIST::NewStyleID() const` | method | `unknown_return_t` **slot** | none | [138](../../../source-files/138-StaffStyleMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:138` |
 
 <a id="header"></a>
 

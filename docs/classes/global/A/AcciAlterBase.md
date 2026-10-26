@@ -1,10 +1,14 @@
 # `AcciAlterBase`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 31, operator 1, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 134 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -29,41 +33,41 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10017b804` | `AcciAlterBase::GetAcciAlterSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [85](../../../source-files/085-AcciAlterMarkup.cpp.md) |
-| `0x10017b870` | `AcciAlterBase::SetNoteID(AcciAlterBase&, AcciAlterBase&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [85](../../../source-files/085-AcciAlterMarkup.cpp.md) |
-| `0x10017b8a4` | `AcciAlterBase::SetPercent(AcciAlterBase&, AcciAlterBase&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [85](../../../source-files/085-AcciAlterMarkup.cpp.md) |
-| `0x10017b8e8` | `AcciAlterBase::SetAyDisp(AcciAlterBase&, AcciAlterBase&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [85](../../../source-files/085-AcciAlterMarkup.cpp.md) |
-| `0x10017b92c` | `AcciAlterBase::SetAxDisp(AcciAlterBase&, AcciAlterBase&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [85](../../../source-files/085-AcciAlterMarkup.cpp.md) |
-| `0x10017b970` | `AcciAlterBase::SetAltChar(AcciAlterBase&, AcciAlterBase&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [85](../../../source-files/085-AcciAlterMarkup.cpp.md) |
-| `0x10017b9c8` | `AcciAlterBase::SetFontID(AcciAlterBase&, AcciAlterBase&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [85](../../../source-files/085-AcciAlterMarkup.cpp.md) |
-| `0x10017ba0c` | `AcciAlterBase::SetFontSize(AcciAlterBase&, AcciAlterBase&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [85](../../../source-files/085-AcciAlterMarkup.cpp.md) |
-| `0x10017ba50` | `AcciAlterBase::SetEfx(AcciAlterBase&, AcciAlterBase&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [85](../../../source-files/085-AcciAlterMarkup.cpp.md) |
-| `0x10017ba94` | `AcciAlterBase::SetUseOwnFont(AcciAlterBase&, AcciAlterBase&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [85](../../../source-files/085-AcciAlterMarkup.cpp.md) |
-| `0x10017bae4` | `AcciAlterBase::SetAllowVertPos(AcciAlterBase&, AcciAlterBase&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [85](../../../source-files/085-AcciAlterMarkup.cpp.md) |
-| `0x10017bb34` | `AcciAlterBase::LoadMask(AcciAlterBase&, int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [85](../../../source-files/085-AcciAlterMarkup.cpp.md) |
-| `0x10017bbd8` | `AcciAlterBase::CreateAcciAlter(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [85](../../../source-files/085-AcciAlterMarkup.cpp.md) |
-| `0x10017bdf4` | `AcciAlterBase::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [85](../../../source-files/085-AcciAlterMarkup.cpp.md) |
-| `0x10017be94` | `AcciAlterBase::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, int, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [85](../../../source-files/085-AcciAlterMarkup.cpp.md) |
-| `0x10017c194` | `AcciAlterBase::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [85](../../../source-files/085-AcciAlterMarkup.cpp.md) |
-| `0x10022e2c8` | `AcciAlterBase::operator=(AcciAlterBase const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [127](../../../source-files/127-TGF.CPP.md) |
-| `0x1007435d0` | `AcciAlterBase::AcciAlterBase(int, short)` | constructor | none | `a1`, `a2` **slots** | [433](../../../source-files/433-AcciAlter.cpp.md) |
-| `0x100743618` | `AcciAlterBase::LoadAcciAlter(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [433](../../../source-files/433-AcciAlter.cpp.md) |
-| `0x10074362c` | `AcciAlterBase::LoadAcciAlterForPart(int, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [433](../../../source-files/433-AcciAlter.cpp.md) |
-| `0x1007436e4` | `AcciAlterBase::SetDefaultAcciAlter(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [433](../../../source-files/433-AcciAlter.cpp.md) |
-| `0x1007436fc` | `AcciAlterBase::LoadAcciAlterByIncident(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [433](../../../source-files/433-AcciAlter.cpp.md) |
-| `0x100743710` | `AcciAlterBase::LoadAcciAlterByIncidentForPart(int, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [433](../../../source-files/433-AcciAlter.cpp.md) |
-| `0x10074376c` | `AcciAlterBase::SaveAcciAlter(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [433](../../../source-files/433-AcciAlter.cpp.md) |
-| `0x10074377c` | `AcciAlterBase::SaveAcciAlterForPart(int, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [433](../../../source-files/433-AcciAlter.cpp.md) |
-| `0x1007437dc` | `AcciAlterBase::SaveAcciAlterByIncidentForPart(int, short, short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [433](../../../source-files/433-AcciAlter.cpp.md) |
-| `0x100743904` | `AcciAlterBase::SaveAcciAlterByIncident(int, short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [433](../../../source-files/433-AcciAlter.cpp.md) |
-| `0x1007439c0` | `AcciAlterBase::IsDefaultAcciAlter() const` | method | `unknown_return_t` **slot** | none | [433](../../../source-files/433-AcciAlter.cpp.md) |
-| `0x100743a1c` | `AcciAlterBase::Exist(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [433](../../../source-files/433-AcciAlter.cpp.md) |
-| `0x100743a2c` | `AcciAlterBase::Exist(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [433](../../../source-files/433-AcciAlter.cpp.md) |
-| `0x100743a70` | `AcciAlterBase::Sweep(int, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [433](../../../source-files/433-AcciAlter.cpp.md) |
-| `0x100743ad0` | `AcciAlterBase::SweepAll(int&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [433](../../../source-files/433-AcciAlter.cpp.md) |
-| `0x100743b6c` | `AcciAlterBase::SweepAllBack(int&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [433](../../../source-files/433-AcciAlter.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10017b804` | `AcciAlterBase::GetAcciAlterSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [85](../../../source-files/085-AcciAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:85` |
+| `0x10017b870` | `AcciAlterBase::SetNoteID(AcciAlterBase&, AcciAlterBase&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [85](../../../source-files/085-AcciAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:85` |
+| `0x10017b8a4` | `AcciAlterBase::SetPercent(AcciAlterBase&, AcciAlterBase&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [85](../../../source-files/085-AcciAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:85` |
+| `0x10017b8e8` | `AcciAlterBase::SetAyDisp(AcciAlterBase&, AcciAlterBase&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [85](../../../source-files/085-AcciAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:85` |
+| `0x10017b92c` | `AcciAlterBase::SetAxDisp(AcciAlterBase&, AcciAlterBase&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [85](../../../source-files/085-AcciAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:85` |
+| `0x10017b970` | `AcciAlterBase::SetAltChar(AcciAlterBase&, AcciAlterBase&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [85](../../../source-files/085-AcciAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:85` |
+| `0x10017b9c8` | `AcciAlterBase::SetFontID(AcciAlterBase&, AcciAlterBase&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [85](../../../source-files/085-AcciAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:85` |
+| `0x10017ba0c` | `AcciAlterBase::SetFontSize(AcciAlterBase&, AcciAlterBase&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [85](../../../source-files/085-AcciAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:85` |
+| `0x10017ba50` | `AcciAlterBase::SetEfx(AcciAlterBase&, AcciAlterBase&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [85](../../../source-files/085-AcciAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:85` |
+| `0x10017ba94` | `AcciAlterBase::SetUseOwnFont(AcciAlterBase&, AcciAlterBase&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [85](../../../source-files/085-AcciAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:85` |
+| `0x10017bae4` | `AcciAlterBase::SetAllowVertPos(AcciAlterBase&, AcciAlterBase&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [85](../../../source-files/085-AcciAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:85` |
+| `0x10017bb34` | `AcciAlterBase::LoadMask(AcciAlterBase&, int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [85](../../../source-files/085-AcciAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:85` |
+| `0x10017bbd8` | `AcciAlterBase::CreateAcciAlter(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [85](../../../source-files/085-AcciAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:85` |
+| `0x10017bdf4` | `AcciAlterBase::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [85](../../../source-files/085-AcciAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:85` |
+| `0x10017be94` | `AcciAlterBase::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, int, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [85](../../../source-files/085-AcciAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:85` |
+| `0x10017c194` | `AcciAlterBase::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [85](../../../source-files/085-AcciAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:85` |
+| `0x10022e2c8` | `AcciAlterBase::operator=(AcciAlterBase const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [127](../../../source-files/127-TGF.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:127` |
+| `0x1007435d0` | `AcciAlterBase::AcciAlterBase(int, short)` | constructor | none | `a1`, `a2` **slots** | [433](../../../source-files/433-AcciAlter.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:433` |
+| `0x100743618` | `AcciAlterBase::LoadAcciAlter(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [433](../../../source-files/433-AcciAlter.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:433` |
+| `0x10074362c` | `AcciAlterBase::LoadAcciAlterForPart(int, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [433](../../../source-files/433-AcciAlter.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:433` |
+| `0x1007436e4` | `AcciAlterBase::SetDefaultAcciAlter(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [433](../../../source-files/433-AcciAlter.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:433` |
+| `0x1007436fc` | `AcciAlterBase::LoadAcciAlterByIncident(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [433](../../../source-files/433-AcciAlter.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:433` |
+| `0x100743710` | `AcciAlterBase::LoadAcciAlterByIncidentForPart(int, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [433](../../../source-files/433-AcciAlter.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:433` |
+| `0x10074376c` | `AcciAlterBase::SaveAcciAlter(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [433](../../../source-files/433-AcciAlter.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:433` |
+| `0x10074377c` | `AcciAlterBase::SaveAcciAlterForPart(int, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [433](../../../source-files/433-AcciAlter.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:433` |
+| `0x1007437dc` | `AcciAlterBase::SaveAcciAlterByIncidentForPart(int, short, short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [433](../../../source-files/433-AcciAlter.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:433` |
+| `0x100743904` | `AcciAlterBase::SaveAcciAlterByIncident(int, short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [433](../../../source-files/433-AcciAlter.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:433` |
+| `0x1007439c0` | `AcciAlterBase::IsDefaultAcciAlter() const` | method | `unknown_return_t` **slot** | none | [433](../../../source-files/433-AcciAlter.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:433` |
+| `0x100743a1c` | `AcciAlterBase::Exist(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [433](../../../source-files/433-AcciAlter.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:433` |
+| `0x100743a2c` | `AcciAlterBase::Exist(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [433](../../../source-files/433-AcciAlter.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:433` |
+| `0x100743a70` | `AcciAlterBase::Sweep(int, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [433](../../../source-files/433-AcciAlter.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:433` |
+| `0x100743ad0` | `AcciAlterBase::SweepAll(int&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [433](../../../source-files/433-AcciAlter.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:433` |
+| `0x100743b6c` | `AcciAlterBase::SweepAllBack(int&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [433](../../../source-files/433-AcciAlter.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:433` |
 
 ## Static members
 

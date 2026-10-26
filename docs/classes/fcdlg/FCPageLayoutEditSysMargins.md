@@ -1,10 +1,14 @@
 # `fcdlg::FCPageLayoutEditSysMargins`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 14, destructor 3, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 72 bytes (allocation) | `operator new(72)` before its constructor |
 | Polymorphic | yes: vtable `0x1028e4da8`, 75 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinaleDialog` (public) | typeinfo |
@@ -98,24 +102,24 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100383818` | `fcdlg::FCPageLayoutEditSysMargins::FCPageLayoutEditSysMargins(EWND)` | constructor | none | `a1` **slots** | [210](../../source-files/210-CLEFROTS.CPP.md) |
-| `0x10038386c` | `fcdlg::FCPageLayoutEditSysMargins::~FCPageLayoutEditSysMargins()` | destructor | none | none | [210](../../source-files/210-CLEFROTS.CPP.md) |
-| `0x100383930` | `fcdlg::FCPageLayoutEditSysMargins::ShowWindow(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [210](../../source-files/210-CLEFROTS.CPP.md) |
-| `0x100383a34` | `fcdlg::FCPageLayoutEditSysMargins::SaveWindowPos()` | method | `unknown_return_t` **slot** | none | [210](../../source-files/210-CLEFROTS.CPP.md) |
-| `0x100383ad8` | `fcdlg::FCPageLayoutEditSysMargins::OnMSG(unsigned int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [210](../../source-files/210-CLEFROTS.CPP.md) |
-| `0x100383bac` | `fcdlg::FCPageLayoutEditSysMargins::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [210](../../source-files/210-CLEFROTS.CPP.md) |
-| `0x100383da0` | `fcdlg::FCPageLayoutEditSysMargins::OnSelectAll()` | method | `unknown_return_t` **slot** | none | [210](../../source-files/210-CLEFROTS.CPP.md) |
-| `0x100383de4` | `fcdlg::FCPageLayoutEditSysMargins::OnChangeSysrangeFrom()` | method | `unknown_return_t` **slot** | none | [210](../../source-files/210-CLEFROTS.CPP.md) |
-| `0x100383e78` | `fcdlg::FCPageLayoutEditSysMargins::OnChangeSysrangeTo()` | method | `unknown_return_t` **slot** | none | [210](../../source-files/210-CLEFROTS.CPP.md) |
-| `0x100383f00` | `fcdlg::FCPageLayoutEditSysMargins::OnApplyTo()` | method | `unknown_return_t` **slot** | none | [210](../../source-files/210-CLEFROTS.CPP.md) |
-| `0x1003840a8` | `fcdlg::FCPageLayoutEditSysMargins::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [210](../../source-files/210-CLEFROTS.CPP.md) |
-| `0x1003841e4` | `fcdlg::FCPageLayoutEditSysMargins::UpdateDialog(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [210](../../source-files/210-CLEFROTS.CPP.md) |
-| `0x100384564` | `fcdlg::FCPageLayoutEditSysMargins::OnApply()` | method | `unknown_return_t` **slot** | none | [210](../../source-files/210-CLEFROTS.CPP.md) |
-| `0x1003846fc` | `fcdlg::FCPageLayoutEditSysMargins::OnApply(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [210](../../source-files/210-CLEFROTS.CPP.md) |
-| `0x100384dc0` | `fcdlg::FCPageLayoutEditSysMargins::OnCancel()` | method | `unknown_return_t` **slot** | none | [210](../../source-files/210-CLEFROTS.CPP.md) |
-| `0x100384f64` | `fcdlg::FCPageLayoutEditSysMargins::OnOK()` | method | `unknown_return_t` **slot** | none | [210](../../source-files/210-CLEFROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100383818` | `fcdlg::FCPageLayoutEditSysMargins::FCPageLayoutEditSysMargins(EWND)` | constructor | none | `a1` **slots** | [210](../../source-files/210-CLEFROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:210` |
+| `0x10038386c` | `fcdlg::FCPageLayoutEditSysMargins::~FCPageLayoutEditSysMargins()` | destructor | none | none | [210](../../source-files/210-CLEFROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:210` |
+| `0x100383930` | `fcdlg::FCPageLayoutEditSysMargins::ShowWindow(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [210](../../source-files/210-CLEFROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:210` |
+| `0x100383a34` | `fcdlg::FCPageLayoutEditSysMargins::SaveWindowPos()` | method | `unknown_return_t` **slot** | none | [210](../../source-files/210-CLEFROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:210` |
+| `0x100383ad8` | `fcdlg::FCPageLayoutEditSysMargins::OnMSG(unsigned int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [210](../../source-files/210-CLEFROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:210` |
+| `0x100383bac` | `fcdlg::FCPageLayoutEditSysMargins::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [210](../../source-files/210-CLEFROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:210` |
+| `0x100383da0` | `fcdlg::FCPageLayoutEditSysMargins::OnSelectAll()` | method | `unknown_return_t` **slot** | none | [210](../../source-files/210-CLEFROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:210` |
+| `0x100383de4` | `fcdlg::FCPageLayoutEditSysMargins::OnChangeSysrangeFrom()` | method | `unknown_return_t` **slot** | none | [210](../../source-files/210-CLEFROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:210` |
+| `0x100383e78` | `fcdlg::FCPageLayoutEditSysMargins::OnChangeSysrangeTo()` | method | `unknown_return_t` **slot** | none | [210](../../source-files/210-CLEFROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:210` |
+| `0x100383f00` | `fcdlg::FCPageLayoutEditSysMargins::OnApplyTo()` | method | `unknown_return_t` **slot** | none | [210](../../source-files/210-CLEFROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:210` |
+| `0x1003840a8` | `fcdlg::FCPageLayoutEditSysMargins::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [210](../../source-files/210-CLEFROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:210` |
+| `0x1003841e4` | `fcdlg::FCPageLayoutEditSysMargins::UpdateDialog(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [210](../../source-files/210-CLEFROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:210` |
+| `0x100384564` | `fcdlg::FCPageLayoutEditSysMargins::OnApply()` | method | `unknown_return_t` **slot** | none | [210](../../source-files/210-CLEFROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:210` |
+| `0x1003846fc` | `fcdlg::FCPageLayoutEditSysMargins::OnApply(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [210](../../source-files/210-CLEFROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:210` |
+| `0x100384dc0` | `fcdlg::FCPageLayoutEditSysMargins::OnCancel()` | method | `unknown_return_t` **slot** | none | [210](../../source-files/210-CLEFROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:210` |
+| `0x100384f64` | `fcdlg::FCPageLayoutEditSysMargins::OnOK()` | method | `unknown_return_t` **slot** | none | [210](../../source-files/210-CLEFROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:210` |
 
 ## Static members
 

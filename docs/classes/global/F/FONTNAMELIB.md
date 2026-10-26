@@ -1,10 +1,14 @@
 # `FONTNAMELIB`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 5, constructor 4, destructor 2, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x10290d198`, 6 slots in its first group | decoded vtable |
 | Base classes | `LIBPACKET` (public) | typeinfo |
@@ -29,18 +33,18 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1009b8e3c` | `FONTNAMELIB::FONTNAMELIB()` | constructor | none | none | [584](../../../source-files/584-LibPacket.CPP.md) |
-| `0x1009bd520` | `FONTNAMELIB::FONTNAMELIB(FONTNAMELIB const&)` | constructor | none | `a1` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) |
-| `0x1009bd580` | `FONTNAMELIB::operator=(FONTNAMELIB const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) |
-| `0x1009bd5dc` | `FONTNAMELIB::FONTNAMELIB(short)` | constructor | none | `a1` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) |
-| `0x1009bd650` | `FONTNAMELIB::LoadFontInfo()` | method | `unknown_return_t` **slot** | none | [584](../../../source-files/584-LibPacket.CPP.md) |
-| `0x1009bd6ec` | `FONTNAMELIB::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) |
-| `0x1009bd878` | `FONTNAMELIB::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) |
-| `0x1009bd900` | `FONTNAMELIB::CloneLibPacket() const` | method | `unknown_return_t` **slot** | none | [584](../../../source-files/584-LibPacket.CPP.md) |
-| `0x1009bd974` | `FONTNAMELIB::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [584](../../../source-files/584-LibPacket.CPP.md) |
-| `0x1009c5eb8` | `FONTNAMELIB::~FONTNAMELIB()` | destructor | none | none | [584](../../../source-files/584-LibPacket.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1009b8e3c` | `FONTNAMELIB::FONTNAMELIB()` | constructor | none | none | [584](../../../source-files/584-LibPacket.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:584` |
+| `0x1009bd520` | `FONTNAMELIB::FONTNAMELIB(FONTNAMELIB const&)` | constructor | none | `a1` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:584` |
+| `0x1009bd580` | `FONTNAMELIB::operator=(FONTNAMELIB const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:584` |
+| `0x1009bd5dc` | `FONTNAMELIB::FONTNAMELIB(short)` | constructor | none | `a1` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:584` |
+| `0x1009bd650` | `FONTNAMELIB::LoadFontInfo()` | method | `unknown_return_t` **slot** | none | [584](../../../source-files/584-LibPacket.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:584` |
+| `0x1009bd6ec` | `FONTNAMELIB::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:584` |
+| `0x1009bd878` | `FONTNAMELIB::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:584` |
+| `0x1009bd900` | `FONTNAMELIB::CloneLibPacket() const` | method | `unknown_return_t` **slot** | none | [584](../../../source-files/584-LibPacket.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:584` |
+| `0x1009bd974` | `FONTNAMELIB::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [584](../../../source-files/584-LibPacket.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:584` |
+| `0x1009c5eb8` | `FONTNAMELIB::~FONTNAMELIB()` | destructor | none | none | [584](../../../source-files/584-LibPacket.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:584` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `fcdlg::RegistrationWizardSerialNumPage`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 9, destructor 2, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 96 bytes (allocation) | `operator new(96)` before its constructor |
 | Polymorphic | yes: vtable `0x1028e82d8`, 84 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCWizardPage` (public) | typeinfo |
@@ -107,19 +111,19 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10040a628` | `fcdlg::RegistrationWizardSerialNumPage::RegistrationWizardSerialNumPage()` | constructor | none | none | [234](../../source-files/234-PlayDataMarkup.cpp.md) |
-| `0x10040a650` | `fcdlg::RegistrationWizardSerialNumPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [234](../../source-files/234-PlayDataMarkup.cpp.md) |
-| `0x10040a654` | `fcdlg::RegistrationWizardSerialNumPage::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [234](../../source-files/234-PlayDataMarkup.cpp.md) |
-| `0x10040a6d0` | `fcdlg::RegistrationWizardSerialNumPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [234](../../source-files/234-PlayDataMarkup.cpp.md) |
-| `0x10040a820` | `fcdlg::RegistrationWizardSerialNumPage::OnWizardNext()` | method | `unknown_return_t` **slot** | none | [234](../../source-files/234-PlayDataMarkup.cpp.md) |
-| `0x10040a8a4` | `fcdlg::RegistrationWizardSerialNumPage::ValidateData()` | method | `unknown_return_t` **slot** | none | [234](../../source-files/234-PlayDataMarkup.cpp.md) |
-| `0x10040ab7c` | `fcdlg::RegistrationWizardSerialNumPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [234](../../source-files/234-PlayDataMarkup.cpp.md) |
-| `0x10040abd0` | `fcdlg::RegistrationWizardSerialNumPage::OnSerialNumHelpClicked()` | method | `unknown_return_t` **slot** | none | [234](../../source-files/234-PlayDataMarkup.cpp.md) |
-| `0x10040ac38` | `fcdlg::RegistrationWizardSerialNumPage::OnComputerNameHelpClicked()` | method | `unknown_return_t` **slot** | none | [234](../../source-files/234-PlayDataMarkup.cpp.md) |
-| `0x10040ac8c` | `fcdlg::RegistrationWizardSerialNumPage::OnPrivacyButtonClicked()` | method | `unknown_return_t` **slot** | none | [234](../../source-files/234-PlayDataMarkup.cpp.md) |
-| `0x10040ad1c` | `fcdlg::RegistrationWizardSerialNumPage::~RegistrationWizardSerialNumPage()` | destructor | none | none | [234](../../source-files/234-PlayDataMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10040a628` | `fcdlg::RegistrationWizardSerialNumPage::RegistrationWizardSerialNumPage()` | constructor | none | none | [234](../../source-files/234-PlayDataMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:234` |
+| `0x10040a650` | `fcdlg::RegistrationWizardSerialNumPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [234](../../source-files/234-PlayDataMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:234` |
+| `0x10040a654` | `fcdlg::RegistrationWizardSerialNumPage::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [234](../../source-files/234-PlayDataMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:234` |
+| `0x10040a6d0` | `fcdlg::RegistrationWizardSerialNumPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [234](../../source-files/234-PlayDataMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:234` |
+| `0x10040a820` | `fcdlg::RegistrationWizardSerialNumPage::OnWizardNext()` | method | `unknown_return_t` **slot** | none | [234](../../source-files/234-PlayDataMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:234` |
+| `0x10040a8a4` | `fcdlg::RegistrationWizardSerialNumPage::ValidateData()` | method | `unknown_return_t` **slot** | none | [234](../../source-files/234-PlayDataMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:234` |
+| `0x10040ab7c` | `fcdlg::RegistrationWizardSerialNumPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [234](../../source-files/234-PlayDataMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:234` |
+| `0x10040abd0` | `fcdlg::RegistrationWizardSerialNumPage::OnSerialNumHelpClicked()` | method | `unknown_return_t` **slot** | none | [234](../../source-files/234-PlayDataMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:234` |
+| `0x10040ac38` | `fcdlg::RegistrationWizardSerialNumPage::OnComputerNameHelpClicked()` | method | `unknown_return_t` **slot** | none | [234](../../source-files/234-PlayDataMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:234` |
+| `0x10040ac8c` | `fcdlg::RegistrationWizardSerialNumPage::OnPrivacyButtonClicked()` | method | `unknown_return_t` **slot** | none | [234](../../source-files/234-PlayDataMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:234` |
+| `0x10040ad1c` | `fcdlg::RegistrationWizardSerialNumPage::~RegistrationWizardSerialNumPage()` | destructor | none | none | [234](../../source-files/234-PlayDataMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:234` |
 
 <a id="header"></a>
 

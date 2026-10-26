@@ -1,10 +1,14 @@
 # `ECOLOR`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 20, constructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 8 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -27,29 +31,29 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1000baf0c` | `ECOLOR::GetMacHardColor()` | method | `unknown_return_t` **slot** | none | [41](../../../source-files/041-MissingFontAnnotationFileHandler.cpp.md) |
-| `0x1000baf6c` | `ECOLOR::DoSetMacHardColor(ECOLOR const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [41](../../../source-files/041-MissingFontAnnotationFileHandler.cpp.md) |
-| `0x1000bafac` | `ECOLOR::GetSystemColor(ESYSTEMCOLOR)` | method | `unknown_return_t` **slot** | `a1` **slots** | [41](../../../source-files/041-MissingFontAnnotationFileHandler.cpp.md) |
-| `0x1008ecd24` | `ECOLOR::ECOLOR(NSColor*)` | constructor | none | `a1` **slots** | [544](../../../source-files/544-ECOLOR.CPP.md) |
-| `0x1008ece18` | `ECOLOR::GetSystemHiliteColor()` | method | `unknown_return_t` **slot** | none | [544](../../../source-files/544-ECOLOR.CPP.md) |
-| `0x1008ece20` | `ECOLOR::GetSelectedTextColor(ECOLOR const&, ECOLOR&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [544](../../../source-files/544-ECOLOR.CPP.md) |
-| `0x1008ed0a0` | `ECOLOR::SetEnigmaItemColor(ECOLOR_ITEM, ECOLOR const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [544](../../../source-files/544-ECOLOR.CPP.md) |
-| `0x1008ed0b4` | `ECOLOR::GetTrueEnigmaItemColor(ECOLOR_ITEM, bool, bool, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [544](../../../source-files/544-ECOLOR.CPP.md) |
-| `0x1008ed0e4` | `ECOLOR::GetEnigmaItemColor(ECOLOR_ITEM, bool, bool, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [544](../../../source-files/544-ECOLOR.CPP.md) |
-| `0x1008ed250` | `ECOLOR::LightenColor(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [544](../../../source-files/544-ECOLOR.CPP.md) |
-| `0x1008ed334` | `ECOLOR::SetEnigmaColorFromItem(ECOLOR_ITEM, bool, bool, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [544](../../../source-files/544-ECOLOR.CPP.md) |
-| `0x1008ed3a0` | `ECOLOR::SetTrueEnigmaColorFromItem(ECOLOR_ITEM, bool, bool, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [544](../../../source-files/544-ECOLOR.CPP.md) |
-| `0x1008ed544` | `ECOLOR::SetTrueEnigmaColor(ECOLOR const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [544](../../../source-files/544-ECOLOR.CPP.md) |
-| `0x1008ed5ec` | `ECOLOR::SetEnigmaColorTable(ECOLOR const*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [544](../../../source-files/544-ECOLOR.CPP.md) |
-| `0x1008ed624` | `ECOLOR::GetEnigmaColorTable(ECOLOR*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [544](../../../source-files/544-ECOLOR.CPP.md) |
-| `0x1008ed65c` | `ECOLOR::SetUseEnigmaColoring(bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [544](../../../source-files/544-ECOLOR.CPP.md) |
-| `0x1008ed668` | `ECOLOR::SetFromLinkState(GET_LINK_STATE, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [544](../../../source-files/544-ECOLOR.CPP.md) |
-| `0x1008ed764` | `ECOLOR::GetUseLayerColor()` | method | `unknown_return_t` **slot** | none | [544](../../../source-files/544-ECOLOR.CPP.md) |
-| `0x1008ed770` | `ECOLOR::SetUseLayerColor(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [544](../../../source-files/544-ECOLOR.CPP.md) |
-| `0x1008ed77c` | `ECOLOR::MakeInterpolatedColor(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [544](../../../source-files/544-ECOLOR.CPP.md) |
-| `0x1008ed85c` | `ECOLOR::MakeInterpolatedColor(short, ECOLOR const&, ECOLOR const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [544](../../../source-files/544-ECOLOR.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1000baf0c` | `ECOLOR::GetMacHardColor()` | method | `unknown_return_t` **slot** | none | [41](../../../source-files/041-MissingFontAnnotationFileHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:41` |
+| `0x1000baf6c` | `ECOLOR::DoSetMacHardColor(ECOLOR const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [41](../../../source-files/041-MissingFontAnnotationFileHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:41` |
+| `0x1000bafac` | `ECOLOR::GetSystemColor(ESYSTEMCOLOR)` | method | `unknown_return_t` **slot** | `a1` **slots** | [41](../../../source-files/041-MissingFontAnnotationFileHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:41` |
+| `0x1008ecd24` | `ECOLOR::ECOLOR(NSColor*)` | constructor | none | `a1` **slots** | [544](../../../source-files/544-ECOLOR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:544` |
+| `0x1008ece18` | `ECOLOR::GetSystemHiliteColor()` | method | `unknown_return_t` **slot** | none | [544](../../../source-files/544-ECOLOR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:544` |
+| `0x1008ece20` | `ECOLOR::GetSelectedTextColor(ECOLOR const&, ECOLOR&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [544](../../../source-files/544-ECOLOR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:544` |
+| `0x1008ed0a0` | `ECOLOR::SetEnigmaItemColor(ECOLOR_ITEM, ECOLOR const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [544](../../../source-files/544-ECOLOR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:544` |
+| `0x1008ed0b4` | `ECOLOR::GetTrueEnigmaItemColor(ECOLOR_ITEM, bool, bool, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [544](../../../source-files/544-ECOLOR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:544` |
+| `0x1008ed0e4` | `ECOLOR::GetEnigmaItemColor(ECOLOR_ITEM, bool, bool, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [544](../../../source-files/544-ECOLOR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:544` |
+| `0x1008ed250` | `ECOLOR::LightenColor(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [544](../../../source-files/544-ECOLOR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:544` |
+| `0x1008ed334` | `ECOLOR::SetEnigmaColorFromItem(ECOLOR_ITEM, bool, bool, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [544](../../../source-files/544-ECOLOR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:544` |
+| `0x1008ed3a0` | `ECOLOR::SetTrueEnigmaColorFromItem(ECOLOR_ITEM, bool, bool, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [544](../../../source-files/544-ECOLOR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:544` |
+| `0x1008ed544` | `ECOLOR::SetTrueEnigmaColor(ECOLOR const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [544](../../../source-files/544-ECOLOR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:544` |
+| `0x1008ed5ec` | `ECOLOR::SetEnigmaColorTable(ECOLOR const*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [544](../../../source-files/544-ECOLOR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:544` |
+| `0x1008ed624` | `ECOLOR::GetEnigmaColorTable(ECOLOR*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [544](../../../source-files/544-ECOLOR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:544` |
+| `0x1008ed65c` | `ECOLOR::SetUseEnigmaColoring(bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [544](../../../source-files/544-ECOLOR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:544` |
+| `0x1008ed668` | `ECOLOR::SetFromLinkState(GET_LINK_STATE, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [544](../../../source-files/544-ECOLOR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:544` |
+| `0x1008ed764` | `ECOLOR::GetUseLayerColor()` | method | `unknown_return_t` **slot** | none | [544](../../../source-files/544-ECOLOR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:544` |
+| `0x1008ed770` | `ECOLOR::SetUseLayerColor(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [544](../../../source-files/544-ECOLOR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:544` |
+| `0x1008ed77c` | `ECOLOR::MakeInterpolatedColor(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [544](../../../source-files/544-ECOLOR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:544` |
+| `0x1008ed85c` | `ECOLOR::MakeInterpolatedColor(short, ECOLOR const&, ECOLOR const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [544](../../../source-files/544-ECOLOR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:544` |
 
 ## Static members
 

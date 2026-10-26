@@ -1,10 +1,14 @@
 # `FinaleGetSetPickupValueTest`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | destructor 2, method 1, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028e78c8`, 3 slots in its first group | decoded vtable |
 | Base classes | `Test` (public) | typeinfo |
@@ -26,11 +30,11 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100163a60` | `FinaleGetSetPickupValueTest::~FinaleGetSetPickupValueTest()` | destructor | none | none | [78](../../../source-files/078-IMRKROTS.CPP.md) |
-| `0x1003d03e0` | `FinaleGetSetPickupValueTest::run(TestResult&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [223](../../../source-files/223-DURATION.CPP.md) |
-| `0x1003d3390` | `FinaleGetSetPickupValueTest::FinaleGetSetPickupValueTest()` | constructor | none | none | [223](../../../source-files/223-DURATION.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100163a60` | `FinaleGetSetPickupValueTest::~FinaleGetSetPickupValueTest()` | destructor | none | none | [78](../../../source-files/078-IMRKROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:78` |
+| `0x1003d03e0` | `FinaleGetSetPickupValueTest::run(TestResult&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [223](../../../source-files/223-DURATION.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:223` |
+| `0x1003d3390` | `FinaleGetSetPickupValueTest::FinaleGetSetPickupValueTest()` | constructor | none | none | [223](../../../source-files/223-DURATION.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:223` |
 
 <a id="header"></a>
 

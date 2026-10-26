@@ -1,10 +1,14 @@
 # `ahLibFConv::ahThread_OpaqueThreadData`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | constructor 1, destructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 584 bytes (allocation) | `operator new(584)` before its constructor |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -26,10 +30,10 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1006292a0` | `ahLibFConv::ahThread_OpaqueThreadData::ahThread_OpaqueThreadData(int (*)(void*), void*, _opaque_pthread_t*)` | constructor | none | `a1`, `a2`, `a3` **slots** | [359](../../../source-files/359-ViSetupMarkup.cpp.md) |
-| `0x100629538` | `ahLibFConv::ahThread_OpaqueThreadData::~ahThread_OpaqueThreadData()` | destructor | none | none | [359](../../../source-files/359-ViSetupMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1006292a0` | `ahLibFConv::ahThread_OpaqueThreadData::ahThread_OpaqueThreadData(int (*)(void*), void*, _opaque_pthread_t*)` | constructor | none | `a1`, `a2`, `a3` **slots** | [359](../../../source-files/359-ViSetupMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:359` |
+| `0x100629538` | `ahLibFConv::ahThread_OpaqueThreadData::~ahThread_OpaqueThreadData()` | destructor | none | none | [359](../../../source-files/359-ViSetupMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:359` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `TextEdit`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 9, destructor 3, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 88 bytes | |
 | Polymorphic | yes: vtable `0x1028ce418`, 7 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -42,19 +46,19 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10003f970` | `TextEdit::TextEdit(ECNTL, bool)` | constructor | none | `a1`, `a2` **slots** | [16](../../../source-files/016-StudioView.mm.md) |
-| `0x10003fa6c` | `TextEdit::~TextEdit()` | destructor | none | none | [16](../../../source-files/016-StudioView.mm.md) |
-| `0x10003fab4` | `TextEdit::Activate(unsigned char, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [16](../../../source-files/016-StudioView.mm.md) |
-| `0x10003fad8` | `TextEdit::BecomeCurrentTarget(unsigned char)` | method | `unknown_return_t` **slot** | `a1` **slots** | [16](../../../source-files/016-StudioView.mm.md) |
-| `0x10003fadc` | `TextEdit::GetOwningWindow()` | method | `unknown_return_t` **slot** | none | [16](../../../source-files/016-StudioView.mm.md) |
-| `0x10003fb14` | `TextEdit::SetTarget(Target*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [16](../../../source-files/016-StudioView.mm.md) |
-| `0x10003fb1c` | `TextEdit::GetCText(char*, long)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [16](../../../source-files/016-StudioView.mm.md) |
-| `0x10003fc3c` | `TextEdit::SetCText(char const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [16](../../../source-files/016-StudioView.mm.md) |
-| `0x10004039c` | `TextEdit::IsValid(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [16](../../../source-files/016-StudioView.mm.md) |
-| `0x1000403a4` | `TextEdit::RangeCheck()` | method | `unknown_return_t` **slot** | none | [16](../../../source-files/016-StudioView.mm.md) |
-| `0x1000403ac` | `TextEdit::InvalidAlert()` | method | `unknown_return_t` **slot** | none | [16](../../../source-files/016-StudioView.mm.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10003f970` | `TextEdit::TextEdit(ECNTL, bool)` | constructor | none | `a1`, `a2` **slots** | [16](../../../source-files/016-StudioView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:16` |
+| `0x10003fa6c` | `TextEdit::~TextEdit()` | destructor | none | none | [16](../../../source-files/016-StudioView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:16` |
+| `0x10003fab4` | `TextEdit::Activate(unsigned char, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [16](../../../source-files/016-StudioView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:16` |
+| `0x10003fad8` | `TextEdit::BecomeCurrentTarget(unsigned char)` | method | `unknown_return_t` **slot** | `a1` **slots** | [16](../../../source-files/016-StudioView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:16` |
+| `0x10003fadc` | `TextEdit::GetOwningWindow()` | method | `unknown_return_t` **slot** | none | [16](../../../source-files/016-StudioView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:16` |
+| `0x10003fb14` | `TextEdit::SetTarget(Target*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [16](../../../source-files/016-StudioView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:16` |
+| `0x10003fb1c` | `TextEdit::GetCText(char*, long)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [16](../../../source-files/016-StudioView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:16` |
+| `0x10003fc3c` | `TextEdit::SetCText(char const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [16](../../../source-files/016-StudioView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:16` |
+| `0x10004039c` | `TextEdit::IsValid(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [16](../../../source-files/016-StudioView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:16` |
+| `0x1000403a4` | `TextEdit::RangeCheck()` | method | `unknown_return_t` **slot** | none | [16](../../../source-files/016-StudioView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:16` |
+| `0x1000403ac` | `TextEdit::InvalidAlert()` | method | `unknown_return_t` **slot** | none | [16](../../../source-files/016-StudioView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:16` |
 
 <a id="header"></a>
 

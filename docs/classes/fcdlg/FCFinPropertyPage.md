@@ -1,10 +1,14 @@
 # `fcdlg::FCFinPropertyPage`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 64, destructor 3, constructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028e30a0`, 84 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCMacPropertyPage` (public) | typeinfo |
@@ -107,74 +111,74 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1000078b4` | `fcdlg::FCFinPropertyPage::IsCheckboxChecked(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x10000790c` | `fcdlg::FCFinPropertyPage::IsRadioButtonChecked(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x1000079a0` | `fcdlg::FCFinPropertyPage::CheckFCDlgRadioButton(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100007a30` | `fcdlg::FCFinPropertyPage::CheckFCDlgButton(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100007a88` | `fcdlg::FCFinPropertyPage::SetFCDlgItemText(short, char const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100007ae0` | `fcdlg::FCFinPropertyPage::SetFCDlgItemText(short, char const*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100007b38` | `fcdlg::FCFinPropertyPage::SetFCDlgItemText(short, FinString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100007b90` | `fcdlg::FCFinPropertyPage::SetFCDlgItemText(short, FinUString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100007be8` | `fcdlg::FCFinPropertyPage::SetFCDlgItemText(short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100007c40` | `fcdlg::FCFinPropertyPage::SetFCDlgItemText(short, icu::UnicodeString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100007c98` | `fcdlg::FCFinPropertyPage::SetFCDlgItemText(short, __CFString const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100007cf8` | `fcdlg::FCFinPropertyPage::GetFCDlgItem(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100007d50` | `fcdlg::FCFinPropertyPage::GetFCDlgItemText(short, char*, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100007de4` | `fcdlg::FCFinPropertyPage::GetFCDlgItemText(short, FinString&, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100007e3c` | `fcdlg::FCFinPropertyPage::GetFCDlgItemText(short, FinUString&, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100007e94` | `fcdlg::FCFinPropertyPage::GetFCDlgItemText(short, icu::UnicodeString&, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100007eec` | `fcdlg::FCFinPropertyPage::GetFCDlgItemChar(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100007f44` | `fcdlg::FCFinPropertyPage::GetFCDlgItemCharForFont(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100007f9c` | `fcdlg::FCFinPropertyPage::SetFCDlgItemChar(short, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100007ff4` | `fcdlg::FCFinPropertyPage::SetFCDlgItemCharForFont(short, unsigned int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x10000804c` | `fcdlg::FCFinPropertyPage::EnableFCDlgItem(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x1000080f0` | `fcdlg::FCFinPropertyPage::SetFCDlgItemBlank(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100008148` | `fcdlg::FCFinPropertyPage::IsFCDlgItemBlank(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x1000081a0` | `fcdlg::FCFinPropertyPage::WhichRadioIsChecked(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x10000823c` | `fcdlg::FCFinPropertyPage::SetFCDlgFocus(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100008298` | `fcdlg::FCFinPropertyPage::ResetFCDlgButton(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x1000082f0` | `fcdlg::FCFinPropertyPage::SetFCDlgButton(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100008348` | `fcdlg::FCFinPropertyPage::GetFCDlgItemTwobyte(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x1000083a0` | `fcdlg::FCFinPropertyPage::SetFCDlgItemTwobyte(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x1000083f8` | `fcdlg::FCFinPropertyPage::GetFCDlgItemUtwobyte(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100008450` | `fcdlg::FCFinPropertyPage::SetFCDlgItemUtwobyte(short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x1000084a8` | `fcdlg::FCFinPropertyPage::GetFCDlgItemFourbyte(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100008500` | `fcdlg::FCFinPropertyPage::SetFCDlgItemFourbyte(short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100008558` | `fcdlg::FCFinPropertyPage::GetFCDlgItemUfourbyte(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x1000085b0` | `fcdlg::FCFinPropertyPage::SetFCDlgItemUfourbyte(short, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100008608` | `fcdlg::FCFinPropertyPage::GetFCDlgItemFloat(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100008660` | `fcdlg::FCFinPropertyPage::SetFCDlgItemFloat(short, float, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x1000086b8` | `fcdlg::FCFinPropertyPage::GetFCDlgItemDouble(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100008710` | `fcdlg::FCFinPropertyPage::SetFCDlgItemDouble(short, double, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100008768` | `fcdlg::FCFinPropertyPage::GetFCDlgItemTextLength(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x1000087c0` | `fcdlg::FCFinPropertyPage::SelectFCDlgText(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100008820` | `fcdlg::FCFinPropertyPage::SetFCDlgItemTextLimit(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100008878` | `fcdlg::FCFinPropertyPage::GetEFCDlgButton3State(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x1000088d0` | `fcdlg::FCFinPropertyPage::GetFCDlgItemUser(short, EUNIT) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100008928` | `fcdlg::FCFinPropertyPage::GetFCDlgItemUserEvpu32(short, EUNIT) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100008980` | `fcdlg::FCFinPropertyPage::GetFCDlgItemUserEvpu16(short, EUNIT) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x1000089d8` | `fcdlg::FCFinPropertyPage::GetFCDlgItemUserEfix32(short, EUNIT) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100008a30` | `fcdlg::FCFinPropertyPage::GetFCDlgItemUserEfix16(short, EUNIT) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100008a88` | `fcdlg::FCFinPropertyPage::SetFCDlgItemUser(short, double, EUNIT)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100008ae0` | `fcdlg::FCFinPropertyPage::SetFCDlgItemUserEvpu32(short, int, EUNIT)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100008b38` | `fcdlg::FCFinPropertyPage::SetFCDlgItemUserEvpu16(short, short, EUNIT)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100008b90` | `fcdlg::FCFinPropertyPage::SetFCDlgItemUserEfix32(short, int, EUNIT)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100008be8` | `fcdlg::FCFinPropertyPage::SetFCDlgItemUserEfix16(short, short, EUNIT)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100008c40` | `fcdlg::FCFinPropertyPage::GetControlRect(short, EHRECT&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100008c98` | `fcdlg::FCFinPropertyPage::IsFCDlgItemEnabled(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100340eac` | `fcdlg::FCFinPropertyPage::FCFinPropertyPage(short, unsigned int)` | constructor | none | `a1`, `a2` **slots** | [188](../../source-files/188-ExprAssignMarkup.cpp.md) |
-| `0x100341290` | `fcdlg::FCFinPropertyPage::~FCFinPropertyPage()` | destructor | none | none | [188](../../source-files/188-ExprAssignMarkup.cpp.md) |
-| `0x1003412ec` | `fcdlg::FCFinPropertyPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [188](../../source-files/188-ExprAssignMarkup.cpp.md) |
-| `0x1003412f4` | `fcdlg::FCFinPropertyPage::AdjustMenus()` | method | `unknown_return_t` **slot** | none | [188](../../source-files/188-ExprAssignMarkup.cpp.md) |
-| `0x1003413cc` | `fcdlg::FCFinPropertyPage::ShowFCDlgControl(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [188](../../source-files/188-ExprAssignMarkup.cpp.md) |
-| `0x100341424` | `fcdlg::FCFinPropertyPage::HideFCDlgControl(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [188](../../source-files/188-ExprAssignMarkup.cpp.md) |
-| `0x10034147c` | `fcdlg::FCFinPropertyPage::ShowHideFCDlgControl(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [188](../../source-files/188-ExprAssignMarkup.cpp.md) |
-| `0x1003414d4` | `fcdlg::FCFinPropertyPage::UpdateFCDlgControl(short, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [188](../../source-files/188-ExprAssignMarkup.cpp.md) |
-| `0x10034152c` | `fcdlg::FCFinPropertyPage::DisableFCDlgControl(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [188](../../source-files/188-ExprAssignMarkup.cpp.md) |
-| `0x100341584` | `fcdlg::FCFinPropertyPage::EnableFCDlgControl(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [188](../../source-files/188-ExprAssignMarkup.cpp.md) |
-| `0x1003415dc` | `fcdlg::FCFinPropertyPage::DestroyFCDlgControl(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [188](../../source-files/188-ExprAssignMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1000078b4` | `fcdlg::FCFinPropertyPage::IsCheckboxChecked(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x10000790c` | `fcdlg::FCFinPropertyPage::IsRadioButtonChecked(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x1000079a0` | `fcdlg::FCFinPropertyPage::CheckFCDlgRadioButton(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100007a30` | `fcdlg::FCFinPropertyPage::CheckFCDlgButton(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100007a88` | `fcdlg::FCFinPropertyPage::SetFCDlgItemText(short, char const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100007ae0` | `fcdlg::FCFinPropertyPage::SetFCDlgItemText(short, char const*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100007b38` | `fcdlg::FCFinPropertyPage::SetFCDlgItemText(short, FinString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100007b90` | `fcdlg::FCFinPropertyPage::SetFCDlgItemText(short, FinUString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100007be8` | `fcdlg::FCFinPropertyPage::SetFCDlgItemText(short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100007c40` | `fcdlg::FCFinPropertyPage::SetFCDlgItemText(short, icu::UnicodeString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100007c98` | `fcdlg::FCFinPropertyPage::SetFCDlgItemText(short, __CFString const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100007cf8` | `fcdlg::FCFinPropertyPage::GetFCDlgItem(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100007d50` | `fcdlg::FCFinPropertyPage::GetFCDlgItemText(short, char*, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100007de4` | `fcdlg::FCFinPropertyPage::GetFCDlgItemText(short, FinString&, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100007e3c` | `fcdlg::FCFinPropertyPage::GetFCDlgItemText(short, FinUString&, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100007e94` | `fcdlg::FCFinPropertyPage::GetFCDlgItemText(short, icu::UnicodeString&, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100007eec` | `fcdlg::FCFinPropertyPage::GetFCDlgItemChar(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100007f44` | `fcdlg::FCFinPropertyPage::GetFCDlgItemCharForFont(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100007f9c` | `fcdlg::FCFinPropertyPage::SetFCDlgItemChar(short, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100007ff4` | `fcdlg::FCFinPropertyPage::SetFCDlgItemCharForFont(short, unsigned int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x10000804c` | `fcdlg::FCFinPropertyPage::EnableFCDlgItem(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x1000080f0` | `fcdlg::FCFinPropertyPage::SetFCDlgItemBlank(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100008148` | `fcdlg::FCFinPropertyPage::IsFCDlgItemBlank(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x1000081a0` | `fcdlg::FCFinPropertyPage::WhichRadioIsChecked(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x10000823c` | `fcdlg::FCFinPropertyPage::SetFCDlgFocus(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100008298` | `fcdlg::FCFinPropertyPage::ResetFCDlgButton(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x1000082f0` | `fcdlg::FCFinPropertyPage::SetFCDlgButton(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100008348` | `fcdlg::FCFinPropertyPage::GetFCDlgItemTwobyte(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x1000083a0` | `fcdlg::FCFinPropertyPage::SetFCDlgItemTwobyte(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x1000083f8` | `fcdlg::FCFinPropertyPage::GetFCDlgItemUtwobyte(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100008450` | `fcdlg::FCFinPropertyPage::SetFCDlgItemUtwobyte(short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x1000084a8` | `fcdlg::FCFinPropertyPage::GetFCDlgItemFourbyte(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100008500` | `fcdlg::FCFinPropertyPage::SetFCDlgItemFourbyte(short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100008558` | `fcdlg::FCFinPropertyPage::GetFCDlgItemUfourbyte(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x1000085b0` | `fcdlg::FCFinPropertyPage::SetFCDlgItemUfourbyte(short, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100008608` | `fcdlg::FCFinPropertyPage::GetFCDlgItemFloat(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100008660` | `fcdlg::FCFinPropertyPage::SetFCDlgItemFloat(short, float, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x1000086b8` | `fcdlg::FCFinPropertyPage::GetFCDlgItemDouble(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100008710` | `fcdlg::FCFinPropertyPage::SetFCDlgItemDouble(short, double, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100008768` | `fcdlg::FCFinPropertyPage::GetFCDlgItemTextLength(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x1000087c0` | `fcdlg::FCFinPropertyPage::SelectFCDlgText(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100008820` | `fcdlg::FCFinPropertyPage::SetFCDlgItemTextLimit(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100008878` | `fcdlg::FCFinPropertyPage::GetEFCDlgButton3State(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x1000088d0` | `fcdlg::FCFinPropertyPage::GetFCDlgItemUser(short, EUNIT) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100008928` | `fcdlg::FCFinPropertyPage::GetFCDlgItemUserEvpu32(short, EUNIT) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100008980` | `fcdlg::FCFinPropertyPage::GetFCDlgItemUserEvpu16(short, EUNIT) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x1000089d8` | `fcdlg::FCFinPropertyPage::GetFCDlgItemUserEfix32(short, EUNIT) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100008a30` | `fcdlg::FCFinPropertyPage::GetFCDlgItemUserEfix16(short, EUNIT) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100008a88` | `fcdlg::FCFinPropertyPage::SetFCDlgItemUser(short, double, EUNIT)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100008ae0` | `fcdlg::FCFinPropertyPage::SetFCDlgItemUserEvpu32(short, int, EUNIT)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100008b38` | `fcdlg::FCFinPropertyPage::SetFCDlgItemUserEvpu16(short, short, EUNIT)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100008b90` | `fcdlg::FCFinPropertyPage::SetFCDlgItemUserEfix32(short, int, EUNIT)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100008be8` | `fcdlg::FCFinPropertyPage::SetFCDlgItemUserEfix16(short, short, EUNIT)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100008c40` | `fcdlg::FCFinPropertyPage::GetControlRect(short, EHRECT&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100008c98` | `fcdlg::FCFinPropertyPage::IsFCDlgItemEnabled(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100340eac` | `fcdlg::FCFinPropertyPage::FCFinPropertyPage(short, unsigned int)` | constructor | none | `a1`, `a2` **slots** | [188](../../source-files/188-ExprAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:188` |
+| `0x100341290` | `fcdlg::FCFinPropertyPage::~FCFinPropertyPage()` | destructor | none | none | [188](../../source-files/188-ExprAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:188` |
+| `0x1003412ec` | `fcdlg::FCFinPropertyPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [188](../../source-files/188-ExprAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:188` |
+| `0x1003412f4` | `fcdlg::FCFinPropertyPage::AdjustMenus()` | method | `unknown_return_t` **slot** | none | [188](../../source-files/188-ExprAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:188` |
+| `0x1003413cc` | `fcdlg::FCFinPropertyPage::ShowFCDlgControl(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [188](../../source-files/188-ExprAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:188` |
+| `0x100341424` | `fcdlg::FCFinPropertyPage::HideFCDlgControl(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [188](../../source-files/188-ExprAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:188` |
+| `0x10034147c` | `fcdlg::FCFinPropertyPage::ShowHideFCDlgControl(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [188](../../source-files/188-ExprAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:188` |
+| `0x1003414d4` | `fcdlg::FCFinPropertyPage::UpdateFCDlgControl(short, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [188](../../source-files/188-ExprAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:188` |
+| `0x10034152c` | `fcdlg::FCFinPropertyPage::DisableFCDlgControl(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [188](../../source-files/188-ExprAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:188` |
+| `0x100341584` | `fcdlg::FCFinPropertyPage::EnableFCDlgControl(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [188](../../source-files/188-ExprAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:188` |
+| `0x1003415dc` | `fcdlg::FCFinPropertyPage::DestroyFCDlgControl(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [188](../../source-files/188-ExprAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:188` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `TEXT_SEGMENT_LIST`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 10, destructor 2, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x10290cae8`, 3 slots in its first group | decoded vtable |
 | Base classes | `FinVector<TEXTSEGMENT>` (public) | typeinfo |
@@ -26,20 +30,20 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1009a97ec` | `TEXT_SEGMENT_LIST::TEXT_SEGMENT_LIST()` | constructor | none | none | [581](../../../source-files/581-ChordSuffixPlayMarkup.cpp.md) |
-| `0x1009a9800` | `TEXT_SEGMENT_LIST::~TEXT_SEGMENT_LIST()` | destructor | none | none | [581](../../../source-files/581-ChordSuffixPlayMarkup.cpp.md) |
-| `0x1009a9880` | `TEXT_SEGMENT_LIST::AddSegment(int, int, int, int, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [581](../../../source-files/581-ChordSuffixPlayMarkup.cpp.md) |
-| `0x1009a9a6c` | `TEXT_SEGMENT_LIST::AdjustTextIndexes(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [581](../../../source-files/581-ChordSuffixPlayMarkup.cpp.md) |
-| `0x1009a9b40` | `TEXT_SEGMENT_LIST::FindSegmentPtr(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [581](../../../source-files/581-ChordSuffixPlayMarkup.cpp.md) |
-| `0x1009a9ba0` | `TEXT_SEGMENT_LIST::SyncBoundsBottoms(int, int, bool, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [581](../../../source-files/581-ChordSuffixPlayMarkup.cpp.md) |
-| `0x1009a9d0c` | `TEXT_SEGMENT_LIST::GetSegmentTextEnd(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [581](../../../source-files/581-ChordSuffixPlayMarkup.cpp.md) |
-| `0x1009a9d94` | `TEXT_SEGMENT_LIST::FindSegment(int, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [581](../../../source-files/581-ChordSuffixPlayMarkup.cpp.md) |
-| `0x1009a9f24` | `TEXT_SEGMENT_LIST::BuildSegmentRegion(int, int, int, int, RECTLIST&, ERECT const*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [581](../../../source-files/581-ChordSuffixPlayMarkup.cpp.md) |
-| `0x1009aa180` | `TEXT_SEGMENT_LIST::GetExtentHorz(int&, int&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [581](../../../source-files/581-ChordSuffixPlayMarkup.cpp.md) |
-| `0x1009aa3b8` | `TEXT_SEGMENT_LIST::GetTop() const` | method | `unknown_return_t` **slot** | none | [581](../../../source-files/581-ChordSuffixPlayMarkup.cpp.md) |
-| `0x1009aa47c` | `TEXT_SEGMENT_LIST::GetBottom() const` | method | `unknown_return_t` **slot** | none | [581](../../../source-files/581-ChordSuffixPlayMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1009a97ec` | `TEXT_SEGMENT_LIST::TEXT_SEGMENT_LIST()` | constructor | none | none | [581](../../../source-files/581-ChordSuffixPlayMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:581` |
+| `0x1009a9800` | `TEXT_SEGMENT_LIST::~TEXT_SEGMENT_LIST()` | destructor | none | none | [581](../../../source-files/581-ChordSuffixPlayMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:581` |
+| `0x1009a9880` | `TEXT_SEGMENT_LIST::AddSegment(int, int, int, int, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [581](../../../source-files/581-ChordSuffixPlayMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:581` |
+| `0x1009a9a6c` | `TEXT_SEGMENT_LIST::AdjustTextIndexes(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [581](../../../source-files/581-ChordSuffixPlayMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:581` |
+| `0x1009a9b40` | `TEXT_SEGMENT_LIST::FindSegmentPtr(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [581](../../../source-files/581-ChordSuffixPlayMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:581` |
+| `0x1009a9ba0` | `TEXT_SEGMENT_LIST::SyncBoundsBottoms(int, int, bool, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [581](../../../source-files/581-ChordSuffixPlayMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:581` |
+| `0x1009a9d0c` | `TEXT_SEGMENT_LIST::GetSegmentTextEnd(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [581](../../../source-files/581-ChordSuffixPlayMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:581` |
+| `0x1009a9d94` | `TEXT_SEGMENT_LIST::FindSegment(int, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [581](../../../source-files/581-ChordSuffixPlayMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:581` |
+| `0x1009a9f24` | `TEXT_SEGMENT_LIST::BuildSegmentRegion(int, int, int, int, RECTLIST&, ERECT const*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [581](../../../source-files/581-ChordSuffixPlayMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:581` |
+| `0x1009aa180` | `TEXT_SEGMENT_LIST::GetExtentHorz(int&, int&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [581](../../../source-files/581-ChordSuffixPlayMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:581` |
+| `0x1009aa3b8` | `TEXT_SEGMENT_LIST::GetTop() const` | method | `unknown_return_t` **slot** | none | [581](../../../source-files/581-ChordSuffixPlayMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:581` |
+| `0x1009aa47c` | `TEXT_SEGMENT_LIST::GetBottom() const` | method | `unknown_return_t` **slot** | none | [581](../../../source-files/581-ChordSuffixPlayMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:581` |
 
 <a id="header"></a>
 

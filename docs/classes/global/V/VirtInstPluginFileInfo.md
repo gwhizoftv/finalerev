@@ -1,10 +1,14 @@
 # `VirtInstPluginFileInfo`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | constructor 4, destructor 3, method 1, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 85 bytes | |
 | Polymorphic | yes: vtable `0x1028e0730`, 2 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -36,13 +40,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1002ed8f8` | `VirtInstPluginFileInfo::VirtInstPluginFileInfo()` | constructor | none | none | [162](../../../source-files/162-AudioClip.cpp.md) |
-| `0x1002ed988` | `VirtInstPluginFileInfo::Clear()` | method | `unknown_return_t` **slot** | none | [162](../../../source-files/162-AudioClip.cpp.md) |
-| `0x1002ed9cc` | `VirtInstPluginFileInfo::~VirtInstPluginFileInfo()` | destructor | none | none | [162](../../../source-files/162-AudioClip.cpp.md) |
-| `0x1002eda28` | `VirtInstPluginFileInfo::VirtInstPluginFileInfo(VirtInstPluginFileInfo const&)` | constructor | none | `a1` **slots** | [162](../../../source-files/162-AudioClip.cpp.md) |
-| `0x1002edad4` | `VirtInstPluginFileInfo::operator=(VirtInstPluginFileInfo const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [162](../../../source-files/162-AudioClip.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1002ed8f8` | `VirtInstPluginFileInfo::VirtInstPluginFileInfo()` | constructor | none | none | [162](../../../source-files/162-AudioClip.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:162` |
+| `0x1002ed988` | `VirtInstPluginFileInfo::Clear()` | method | `unknown_return_t` **slot** | none | [162](../../../source-files/162-AudioClip.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:162` |
+| `0x1002ed9cc` | `VirtInstPluginFileInfo::~VirtInstPluginFileInfo()` | destructor | none | none | [162](../../../source-files/162-AudioClip.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:162` |
+| `0x1002eda28` | `VirtInstPluginFileInfo::VirtInstPluginFileInfo(VirtInstPluginFileInfo const&)` | constructor | none | `a1` **slots** | [162](../../../source-files/162-AudioClip.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:162` |
+| `0x1002edad4` | `VirtInstPluginFileInfo::operator=(VirtInstPluginFileInfo const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [162](../../../source-files/162-AudioClip.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:162` |
 
 <a id="header"></a>
 

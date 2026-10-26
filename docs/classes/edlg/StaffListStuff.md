@@ -1,10 +1,14 @@
 # `edlg::StaffListStuff`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 11, constructor 1, destructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 240 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -44,21 +48,21 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1006d3000` | `edlg::StaffListStuff::StaffListBoxProc(unsigned int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [404](../../source-files/404-DYSTFLST.CPP.md) |
-| `0x1006d3630` | `edlg::StaffListStuff::PrepDYFrameBoxes()` | method | `unknown_return_t` **slot** | none | [404](../../source-files/404-DYSTFLST.CPP.md) |
-| `0x1006d3888` | `edlg::StaffListStuff::LoadStaffList()` | method | `unknown_return_t` **slot** | none | [404](../../source-files/404-DYSTFLST.CPP.md) |
-| `0x1006d3a64` | `edlg::StaffListStuff::SaveStaffList()` | method | `unknown_return_t` **slot** | none | [404](../../source-files/404-DYSTFLST.CPP.md) |
-| `0x1006d3b90` | `edlg::StaffListStuff::DeleteStaffList()` | method | `unknown_return_t` **slot** | none | [404](../../source-files/404-DYSTFLST.CPP.md) |
-| `0x1006d3cfc` | `edlg::StaffListStuff::DoSpin(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [404](../../source-files/404-DYSTFLST.CPP.md) |
-| `0x1006d3eac` | `edlg::StaffListStuff::StaffListFrameProc(ECNTL, unsigned int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [404](../../source-files/404-DYSTFLST.CPP.md) |
-| `0x1006d404c` | `edlg::StaffListStuff::draw_dlidisp(ECNTL, EDC) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [404](../../source-files/404-DYSTFLST.CPP.md) |
-| `0x1006d438c` | `edlg::StaffListStuff::dl_click(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [404](../../source-files/404-DYSTFLST.CPP.md) |
-| `0x1006d4494` | `edlg::StaffListStuff::incScoreBits(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [404](../../source-files/404-DYSTFLST.CPP.md) |
-| `0x1006d44ec` | `edlg::StaffListStuff::incPartBits(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [404](../../source-files/404-DYSTFLST.CPP.md) |
-| `0x1006d492c` | `edlg::StaffListStuff::StaffListStuff()` | constructor | none | none | [404](../../source-files/404-DYSTFLST.CPP.md) |
-| `0x1006d4a00` | `edlg::StaffListStuff::~StaffListStuff()` | destructor | none | none | [404](../../source-files/404-DYSTFLST.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1006d3000` | `edlg::StaffListStuff::StaffListBoxProc(unsigned int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [404](../../source-files/404-DYSTFLST.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:404` |
+| `0x1006d3630` | `edlg::StaffListStuff::PrepDYFrameBoxes()` | method | `unknown_return_t` **slot** | none | [404](../../source-files/404-DYSTFLST.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:404` |
+| `0x1006d3888` | `edlg::StaffListStuff::LoadStaffList()` | method | `unknown_return_t` **slot** | none | [404](../../source-files/404-DYSTFLST.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:404` |
+| `0x1006d3a64` | `edlg::StaffListStuff::SaveStaffList()` | method | `unknown_return_t` **slot** | none | [404](../../source-files/404-DYSTFLST.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:404` |
+| `0x1006d3b90` | `edlg::StaffListStuff::DeleteStaffList()` | method | `unknown_return_t` **slot** | none | [404](../../source-files/404-DYSTFLST.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:404` |
+| `0x1006d3cfc` | `edlg::StaffListStuff::DoSpin(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [404](../../source-files/404-DYSTFLST.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:404` |
+| `0x1006d3eac` | `edlg::StaffListStuff::StaffListFrameProc(ECNTL, unsigned int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [404](../../source-files/404-DYSTFLST.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:404` |
+| `0x1006d404c` | `edlg::StaffListStuff::draw_dlidisp(ECNTL, EDC) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [404](../../source-files/404-DYSTFLST.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:404` |
+| `0x1006d438c` | `edlg::StaffListStuff::dl_click(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [404](../../source-files/404-DYSTFLST.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:404` |
+| `0x1006d4494` | `edlg::StaffListStuff::incScoreBits(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [404](../../source-files/404-DYSTFLST.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:404` |
+| `0x1006d44ec` | `edlg::StaffListStuff::incPartBits(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [404](../../source-files/404-DYSTFLST.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:404` |
+| `0x1006d492c` | `edlg::StaffListStuff::StaffListStuff()` | constructor | none | none | [404](../../source-files/404-DYSTFLST.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:404` |
+| `0x1006d4a00` | `edlg::StaffListStuff::~StaffListStuff()` | destructor | none | none | [404](../../source-files/404-DYSTFLST.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:404` |
 
 <a id="header"></a>
 

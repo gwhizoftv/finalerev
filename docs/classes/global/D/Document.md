@@ -1,10 +1,14 @@
 # `Document`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 8 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 8 bytes (layout) | Objective-C type encoding ([record layout](../../../source-files/record-layouts.md#layout-Document)) |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -24,16 +28,16 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100091268` | `Document::EnigmaDocumentDirtyFlagChanged(EDIRTYFLAG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [32](../../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x100091284` | `Document::SaveToFile()` | method | `unknown_return_t` **slot** | none | [32](../../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x1000912dc` | `Document::CopyCFDescriptor() const` | method | `unknown_return_t` **slot** | none | [32](../../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x100091304` | `Document::GetFSRef(FSRef&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [32](../../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x100091340` | `Document::OpenDocument(Document*&, ENIGMAFILE&, bool, fileOpenMode, unsigned char, unsigned char, unsigned char, unsigned char, unsigned char)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9` **slots** | [32](../../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x100091664` | `Document::GetDocument(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [32](../../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x10009168c` | `Document::DoSaveVirtualInstrumentInfo()` | method | `unknown_return_t` **slot** | none | [32](../../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x1000917b8` | `Document::SetCocoaFileURL(__CFURL const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [32](../../../source-files/032-UDOCUMENT.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100091268` | `Document::EnigmaDocumentDirtyFlagChanged(EDIRTYFLAG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [32](../../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x100091284` | `Document::SaveToFile()` | method | `unknown_return_t` **slot** | none | [32](../../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x1000912dc` | `Document::CopyCFDescriptor() const` | method | `unknown_return_t` **slot** | none | [32](../../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x100091304` | `Document::GetFSRef(FSRef&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [32](../../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x100091340` | `Document::OpenDocument(Document*&, ENIGMAFILE&, bool, fileOpenMode, unsigned char, unsigned char, unsigned char, unsigned char, unsigned char)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9` **slots** | [32](../../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x100091664` | `Document::GetDocument(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [32](../../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x10009168c` | `Document::DoSaveVirtualInstrumentInfo()` | method | `unknown_return_t` **slot** | none | [32](../../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x1000917b8` | `Document::SetCocoaFileURL(__CFURL const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [32](../../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:32` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `ExportNativeGraphic`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 8, destructor 2, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 272 bytes (allocation) | `operator new(272)` before its constructor |
 | Polymorphic | yes: vtable `0x102906ba0`, 12 slots in its first group | decoded vtable |
 | Base classes | `ExportGraphic` (public) | typeinfo |
@@ -43,18 +47,18 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1008e93ec` | `ExportNativeGraphic::ExportNativeGraphic(ERECT*, ERECT*, EFILE_TYPE, ExportGraphicSettings const&)` | constructor | none | `a1`, `a2`, `a3`, `a4` **slots** | [544](../../../source-files/544-ECOLOR.CPP.md) |
-| `0x1008e9428` | `ExportNativeGraphic::~ExportNativeGraphic()` | destructor | none | none | [544](../../../source-files/544-ECOLOR.CPP.md) |
-| `0x1008e94d8` | `ExportNativeGraphic::IsError(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [544](../../../source-files/544-ECOLOR.CPP.md) |
-| `0x1008e94e0` | `ExportNativeGraphic::OpenFile(EWND)` | method | `unknown_return_t` **slot** | `a1` **slots** | [544](../../../source-files/544-ECOLOR.CPP.md) |
-| `0x1008e96c0` | `ExportNativeGraphic::CloseFile()` | method | `unknown_return_t` **slot** | none | [544](../../../source-files/544-ECOLOR.CPP.md) |
-| `0x1008e9784` | `ExportNativeGraphic::StartPage()` | method | `unknown_return_t` **slot** | none | [544](../../../source-files/544-ECOLOR.CPP.md) |
-| `0x1008e9df8` | `ExportNativeGraphic::WritePage()` | method | `unknown_return_t` **slot** | none | [544](../../../source-files/544-ECOLOR.CPP.md) |
-| `0x1008e9e24` | `ExportNativeGraphic::DrawCurrentPage()` | method | `unknown_return_t` **slot** | none | [544](../../../source-files/544-ECOLOR.CPP.md) |
-| `0x1008e9f04` | `ExportNativeGraphic::EndPage()` | method | `unknown_return_t` **slot** | none | [544](../../../source-files/544-ECOLOR.CPP.md) |
-| `0x1008e9f7c` | `ExportNativeGraphic::CopyCFName() const` | method | `unknown_return_t` **slot** | none | [544](../../../source-files/544-ECOLOR.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1008e93ec` | `ExportNativeGraphic::ExportNativeGraphic(ERECT*, ERECT*, EFILE_TYPE, ExportGraphicSettings const&)` | constructor | none | `a1`, `a2`, `a3`, `a4` **slots** | [544](../../../source-files/544-ECOLOR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:544` |
+| `0x1008e9428` | `ExportNativeGraphic::~ExportNativeGraphic()` | destructor | none | none | [544](../../../source-files/544-ECOLOR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:544` |
+| `0x1008e94d8` | `ExportNativeGraphic::IsError(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [544](../../../source-files/544-ECOLOR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:544` |
+| `0x1008e94e0` | `ExportNativeGraphic::OpenFile(EWND)` | method | `unknown_return_t` **slot** | `a1` **slots** | [544](../../../source-files/544-ECOLOR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:544` |
+| `0x1008e96c0` | `ExportNativeGraphic::CloseFile()` | method | `unknown_return_t` **slot** | none | [544](../../../source-files/544-ECOLOR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:544` |
+| `0x1008e9784` | `ExportNativeGraphic::StartPage()` | method | `unknown_return_t` **slot** | none | [544](../../../source-files/544-ECOLOR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:544` |
+| `0x1008e9df8` | `ExportNativeGraphic::WritePage()` | method | `unknown_return_t` **slot** | none | [544](../../../source-files/544-ECOLOR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:544` |
+| `0x1008e9e24` | `ExportNativeGraphic::DrawCurrentPage()` | method | `unknown_return_t` **slot** | none | [544](../../../source-files/544-ECOLOR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:544` |
+| `0x1008e9f04` | `ExportNativeGraphic::EndPage()` | method | `unknown_return_t` **slot** | none | [544](../../../source-files/544-ECOLOR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:544` |
+| `0x1008e9f7c` | `ExportNativeGraphic::CopyCFName() const` | method | `unknown_return_t` **slot** | none | [544](../../../source-files/544-ECOLOR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:544` |
 
 <a id="header"></a>
 

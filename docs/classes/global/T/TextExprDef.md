@@ -1,10 +1,14 @@
 # `TextExprDef`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 50, constructor 5, destructor 2, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 108 bytes | |
 | Polymorphic | yes: vtable `0x10290c548`, 4 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -49,64 +53,64 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10013ab50` | `TextExprDef::~TextExprDef()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100989204` | `TextExprDef::TextExprDef()` | constructor | none | none | [572](../../../source-files/572-DRAWDTXT.CPP.md) |
-| `0x100989230` | `TextExprDef::TextExprDef(char const*)` | constructor | none | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) |
-| `0x100989254` | `TextExprDef::TextExprDef(unsigned short)` | constructor | none | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) |
-| `0x1009892c0` | `TextExprDef::TextExprDef(TextExprDef const&)` | constructor | none | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) |
-| `0x1009892e8` | `TextExprDef::operator=(TextExprDef const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) |
-| `0x10098930c` | `TextExprDef::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [572](../../../source-files/572-DRAWDTXT.CPP.md) |
-| `0x1009893ac` | `TextExprDef::LoadTextExpression(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) |
-| `0x1009893ec` | `TextExprDef::SaveTextExpression(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) |
-| `0x10098944c` | `TextExprDef::IsPlaybackTypeForTimeChanged() const` | method | `unknown_return_t` **slot** | none | [572](../../../source-files/572-DRAWDTXT.CPP.md) |
-| `0x100989474` | `TextExprDef::SetPlaybackType(eplay::PP_TYPE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) |
-| `0x1009894d4` | `TextExprDef::GetValueDisplay() const` | method | `unknown_return_t` **slot** | none | [572](../../../source-files/572-DRAWDTXT.CPP.md) |
-| `0x100989568` | `TextExprDef::GetMeasExprAlign() const` | method | `unknown_return_t` **slot** | none | [572](../../../source-files/572-DRAWDTXT.CPP.md) |
-| `0x1009895a0` | `TextExprDef::SetMeasExprAlign(MeasExprAlign const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) |
-| `0x1009895d8` | `TextExprDef::SetNoteExprAlign(NoteExprAlign const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) |
-| `0x100989610` | `TextExprDef::Exist(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) |
-| `0x100989620` | `TextExprDef::Sweep(unsigned short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) |
-| `0x10098967c` | `TextExprDef::SweepBack(unsigned short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) |
-| `0x1009896d8` | `TextExprDef::GetNewTextExpressionCmper()` | method | `unknown_return_t` **slot** | none | [572](../../../source-files/572-DRAWDTXT.CPP.md) |
-| `0x1009896ec` | `TextExprDef::IsEquivalent(TextExprDef const&, TextExprDef const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) |
-| `0x100989a2c` | `TextExprDef::ReplaceLibAssign(unsigned short, unsigned short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) |
-| `0x100989af0` | `TextExprDef::SearchLibAssign(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) |
-| `0x100989bd8` | `TextExprDef::ModifyLibAssign(unsigned short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) |
-| `0x100989c88` | `TextExprDef::CanDeleteLibAssign()` | method | `unknown_return_t` **slot** | none | [572](../../../source-files/572-DRAWDTXT.CPP.md) |
-| `0x100989c90` | `TextExprDef::DeleteLibAssign(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) |
-| `0x100989d6c` | `TextExprDef::IsTextInUse(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) |
-| `0x10098b4f8` | `TextExprDef::GetCategoryID() const` | method | `unknown_return_t` **slot** | none | [572](../../../source-files/572-DRAWDTXT.CPP.md) |
-| `0x10098ba7c` | `TextExprDef::SetCategoryID(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) |
-| `0x100a33d44` | `TextExprDef::GetTextExprDefSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [599](../../../source-files/599-TextExprDefMarkup.cpp.md) |
-| `0x100a33d88` | `TextExprDef::SetTextIDKey(TextExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [599](../../../source-files/599-TextExprDefMarkup.cpp.md) |
-| `0x100a33dc0` | `TextExprDef::SetCategoryID(TextExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [599](../../../source-files/599-TextExprDefMarkup.cpp.md) |
-| `0x100a33e04` | `TextExprDef::SetRehearsalMarkStyle(TextExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [599](../../../source-files/599-TextExprDefMarkup.cpp.md) |
-| `0x100a33e74` | `TextExprDef::SetValue(TextExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [599](../../../source-files/599-TextExprDefMarkup.cpp.md) |
-| `0x100a33eb8` | `TextExprDef::SetExecShape(TextExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [599](../../../source-files/599-TextExprDefMarkup.cpp.md) |
-| `0x100a33efc` | `TextExprDef::SetAuxdata1(TextExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [599](../../../source-files/599-TextExprDefMarkup.cpp.md) |
-| `0x100a33f28` | `TextExprDef::SetPlayPass(TextExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [599](../../../source-files/599-TextExprDefMarkup.cpp.md) |
-| `0x100a33f54` | `TextExprDef::SetHideMeasureNum(TextExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [599](../../../source-files/599-TextExprDefMarkup.cpp.md) |
-| `0x100a33f64` | `TextExprDef::SetMatchPlayback(TextExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [599](../../../source-files/599-TextExprDefMarkup.cpp.md) |
-| `0x100a33f74` | `TextExprDef::SetUseAuxData(TextExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [599](../../../source-files/599-TextExprDefMarkup.cpp.md) |
-| `0x100a33f84` | `TextExprDef::SetNewEnclosure(TextExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [599](../../../source-files/599-TextExprDefMarkup.cpp.md) |
-| `0x100a33f94` | `TextExprDef::SetBreakMmRest(TextExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [599](../../../source-files/599-TextExprDefMarkup.cpp.md) |
-| `0x100a33fa4` | `TextExprDef::SetCreatedByHp(TextExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [599](../../../source-files/599-TextExprDefMarkup.cpp.md) |
-| `0x100a33fb4` | `TextExprDef::SetPlayType(TextExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [599](../../../source-files/599-TextExprDefMarkup.cpp.md) |
-| `0x100a34014` | `TextExprDef::SetHorzMeasExprAlign(TextExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [599](../../../source-files/599-TextExprDefMarkup.cpp.md) |
-| `0x100a3406c` | `TextExprDef::SetHorzExprAlign(TextExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [599](../../../source-files/599-TextExprDefMarkup.cpp.md) |
-| `0x100a340c4` | `TextExprDef::SetMeasXAdjust(TextExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [599](../../../source-files/599-TextExprDefMarkup.cpp.md) |
-| `0x100a340f0` | `TextExprDef::SetVertMeasExprAlign(TextExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [599](../../../source-files/599-TextExprDefMarkup.cpp.md) |
-| `0x100a34148` | `TextExprDef::SetYAdjustBaseline(TextExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [599](../../../source-files/599-TextExprDefMarkup.cpp.md) |
-| `0x100a34174` | `TextExprDef::SetYAdjustEntry(TextExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [599](../../../source-files/599-TextExprDefMarkup.cpp.md) |
-| `0x100a341a0` | `TextExprDef::SetUseCategoryFonts(TextExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [599](../../../source-files/599-TextExprDefMarkup.cpp.md) |
-| `0x100a341b0` | `TextExprDef::SetUseCategoryPos(TextExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [599](../../../source-files/599-TextExprDefMarkup.cpp.md) |
-| `0x100a341c0` | `TextExprDef::SetDescStr(TextExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [599](../../../source-files/599-TextExprDefMarkup.cpp.md) |
-| `0x100a34218` | `TextExprDef::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [599](../../../source-files/599-TextExprDefMarkup.cpp.md) |
-| `0x100a34a38` | `TextExprDef::CreateTextExprDef(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [599](../../../source-files/599-TextExprDefMarkup.cpp.md) |
-| `0x100a34c74` | `TextExprDef::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [599](../../../source-files/599-TextExprDefMarkup.cpp.md) |
-| `0x100a34d14` | `TextExprDef::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short, FinUString const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [599](../../../source-files/599-TextExprDefMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10013ab50` | `TextExprDef::~TextExprDef()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce), [TinyXML](../../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x100989204` | `TextExprDef::TextExprDef()` | constructor | none | none | [572](../../../source-files/572-DRAWDTXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:572` |
+| `0x100989230` | `TextExprDef::TextExprDef(char const*)` | constructor | none | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:572` |
+| `0x100989254` | `TextExprDef::TextExprDef(unsigned short)` | constructor | none | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:572` |
+| `0x1009892c0` | `TextExprDef::TextExprDef(TextExprDef const&)` | constructor | none | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:572` |
+| `0x1009892e8` | `TextExprDef::operator=(TextExprDef const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:572` |
+| `0x10098930c` | `TextExprDef::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [572](../../../source-files/572-DRAWDTXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:572` |
+| `0x1009893ac` | `TextExprDef::LoadTextExpression(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:572` |
+| `0x1009893ec` | `TextExprDef::SaveTextExpression(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:572` |
+| `0x10098944c` | `TextExprDef::IsPlaybackTypeForTimeChanged() const` | method | `unknown_return_t` **slot** | none | [572](../../../source-files/572-DRAWDTXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:572` |
+| `0x100989474` | `TextExprDef::SetPlaybackType(eplay::PP_TYPE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:572` |
+| `0x1009894d4` | `TextExprDef::GetValueDisplay() const` | method | `unknown_return_t` **slot** | none | [572](../../../source-files/572-DRAWDTXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:572` |
+| `0x100989568` | `TextExprDef::GetMeasExprAlign() const` | method | `unknown_return_t` **slot** | none | [572](../../../source-files/572-DRAWDTXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:572` |
+| `0x1009895a0` | `TextExprDef::SetMeasExprAlign(MeasExprAlign const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:572` |
+| `0x1009895d8` | `TextExprDef::SetNoteExprAlign(NoteExprAlign const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:572` |
+| `0x100989610` | `TextExprDef::Exist(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:572` |
+| `0x100989620` | `TextExprDef::Sweep(unsigned short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:572` |
+| `0x10098967c` | `TextExprDef::SweepBack(unsigned short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:572` |
+| `0x1009896d8` | `TextExprDef::GetNewTextExpressionCmper()` | method | `unknown_return_t` **slot** | none | [572](../../../source-files/572-DRAWDTXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:572` |
+| `0x1009896ec` | `TextExprDef::IsEquivalent(TextExprDef const&, TextExprDef const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:572` |
+| `0x100989a2c` | `TextExprDef::ReplaceLibAssign(unsigned short, unsigned short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:572` |
+| `0x100989af0` | `TextExprDef::SearchLibAssign(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:572` |
+| `0x100989bd8` | `TextExprDef::ModifyLibAssign(unsigned short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:572` |
+| `0x100989c88` | `TextExprDef::CanDeleteLibAssign()` | method | `unknown_return_t` **slot** | none | [572](../../../source-files/572-DRAWDTXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:572` |
+| `0x100989c90` | `TextExprDef::DeleteLibAssign(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:572` |
+| `0x100989d6c` | `TextExprDef::IsTextInUse(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:572` |
+| `0x10098b4f8` | `TextExprDef::GetCategoryID() const` | method | `unknown_return_t` **slot** | none | [572](../../../source-files/572-DRAWDTXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:572` |
+| `0x10098ba7c` | `TextExprDef::SetCategoryID(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:572` |
+| `0x100a33d44` | `TextExprDef::GetTextExprDefSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [599](../../../source-files/599-TextExprDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:599` |
+| `0x100a33d88` | `TextExprDef::SetTextIDKey(TextExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [599](../../../source-files/599-TextExprDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:599` |
+| `0x100a33dc0` | `TextExprDef::SetCategoryID(TextExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [599](../../../source-files/599-TextExprDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:599` |
+| `0x100a33e04` | `TextExprDef::SetRehearsalMarkStyle(TextExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [599](../../../source-files/599-TextExprDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:599` |
+| `0x100a33e74` | `TextExprDef::SetValue(TextExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [599](../../../source-files/599-TextExprDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:599` |
+| `0x100a33eb8` | `TextExprDef::SetExecShape(TextExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [599](../../../source-files/599-TextExprDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:599` |
+| `0x100a33efc` | `TextExprDef::SetAuxdata1(TextExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [599](../../../source-files/599-TextExprDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:599` |
+| `0x100a33f28` | `TextExprDef::SetPlayPass(TextExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [599](../../../source-files/599-TextExprDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:599` |
+| `0x100a33f54` | `TextExprDef::SetHideMeasureNum(TextExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [599](../../../source-files/599-TextExprDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:599` |
+| `0x100a33f64` | `TextExprDef::SetMatchPlayback(TextExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [599](../../../source-files/599-TextExprDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:599` |
+| `0x100a33f74` | `TextExprDef::SetUseAuxData(TextExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [599](../../../source-files/599-TextExprDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:599` |
+| `0x100a33f84` | `TextExprDef::SetNewEnclosure(TextExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [599](../../../source-files/599-TextExprDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:599` |
+| `0x100a33f94` | `TextExprDef::SetBreakMmRest(TextExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [599](../../../source-files/599-TextExprDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:599` |
+| `0x100a33fa4` | `TextExprDef::SetCreatedByHp(TextExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [599](../../../source-files/599-TextExprDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:599` |
+| `0x100a33fb4` | `TextExprDef::SetPlayType(TextExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [599](../../../source-files/599-TextExprDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:599` |
+| `0x100a34014` | `TextExprDef::SetHorzMeasExprAlign(TextExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [599](../../../source-files/599-TextExprDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:599` |
+| `0x100a3406c` | `TextExprDef::SetHorzExprAlign(TextExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [599](../../../source-files/599-TextExprDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:599` |
+| `0x100a340c4` | `TextExprDef::SetMeasXAdjust(TextExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [599](../../../source-files/599-TextExprDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:599` |
+| `0x100a340f0` | `TextExprDef::SetVertMeasExprAlign(TextExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [599](../../../source-files/599-TextExprDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:599` |
+| `0x100a34148` | `TextExprDef::SetYAdjustBaseline(TextExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [599](../../../source-files/599-TextExprDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:599` |
+| `0x100a34174` | `TextExprDef::SetYAdjustEntry(TextExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [599](../../../source-files/599-TextExprDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:599` |
+| `0x100a341a0` | `TextExprDef::SetUseCategoryFonts(TextExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [599](../../../source-files/599-TextExprDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:599` |
+| `0x100a341b0` | `TextExprDef::SetUseCategoryPos(TextExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [599](../../../source-files/599-TextExprDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:599` |
+| `0x100a341c0` | `TextExprDef::SetDescStr(TextExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [599](../../../source-files/599-TextExprDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:599` |
+| `0x100a34218` | `TextExprDef::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [599](../../../source-files/599-TextExprDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:599` |
+| `0x100a34a38` | `TextExprDef::CreateTextExprDef(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [599](../../../source-files/599-TextExprDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:599` |
+| `0x100a34c74` | `TextExprDef::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [599](../../../source-files/599-TextExprDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:599` |
+| `0x100a34d14` | `TextExprDef::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short, FinUString const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [599](../../../source-files/599-TextExprDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:599` |
 
 ## Static members
 

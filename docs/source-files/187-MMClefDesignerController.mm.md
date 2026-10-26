@@ -1,5 +1,7 @@
 # MMClefDesignerController.mm
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 187 of 635 · previous: [PlogueEngineMidiOutDevice.cpp](186-PlogueEngineMidiOutDevice.cpp.md) · next: [ExprAssignMarkup.cpp](188-ExprAssignMarkup.cpp.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 35 (35 names) |
 | Static initializer | `__GLOBAL__sub_I_MMClefDesignerController.mm` at `0x10033f63c`, 596 bytes |
 | Types | static initializer 1, C function 8, Objective-C method 23, block 2, library 1 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 42 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 2, file-local 33 |
 | Main owners | `MMClefDesignerController` 23, (unqualified) 11, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1 |
 | Cold parts at the end of the code | 7 (340 bytes) |
@@ -24,57 +28,57 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x10033e728` | 80 | Objective-C method | file-local | `-[MMClefDesignerController dealloc]` | `void` | none |
-| `0x10033e778` | 40 | Objective-C method | file-local | `-[MMClefDesignerController activeClefDef]` | `struct CLEFDEF *` (layout: [CLEFDEF](record-layouts.md#layout-CLEFDEF)) | none |
-| `0x10033e7a0` | 36 | Objective-C method | file-local | `-[MMClefDesignerController activeClefObject]` | `id` | none |
-| `0x10033e7c4` | 680 | Objective-C method | file-local | `-[MMClefDesignerController viewDidLoad]` | `void` | none |
-| `0x10033ea6c` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` |
-| `0x10033eb08` | 780 | Objective-C method | file-local | `-[MMClefDesignerController okayButtonPressed:]` | `void` | okayButtonPressed: `id` |
-| `0x10033ee14` | 64 | Objective-C method | file-local | `-[MMClefDesignerController cancelButtonPressed:]` | `void` | cancelButtonPressed: `id` |
-| `0x10033ee54` | 372 | Objective-C method | file-local | `-[MMClefDesignerController selectClefFont:]` | `void` | selectClefFont: `id` |
-| `0x10033efc8` | 348 | Objective-C method | file-local | `-[MMClefDesignerController selectClefCharacter:]` | `void` | selectClefCharacter: `id` |
-| `0x10033f124` | 228 | Objective-C method | file-local | `-[MMClefDesignerController editShape:]` | `void` | editShape: `id` |
-| `0x10033f208` | 156 | Objective-C method | file-local | `-[MMClefDesignerController editShape:harmonicLevel:]` | `bool` | editShape: `short *`<br>harmonicLevel: `short` |
-| `0x10033f2a4` | 220 | Objective-C method | file-local | `-[MMClefDesignerController selectShape:]` | `void` | selectShape: `id` |
-| `0x10033f380` | 192 | block | file-local | `___40-[MMClefDesignerController selectShape:]_block_invoke` | — | — |
-| `0x10033f440` | 60 | C function | hidden | `___copy_helper_block_e8_32o40r` | — | — |
-| `0x10033f47c` | 48 | C function | hidden | `___destroy_helper_block_e8_32o40r` | — | — |
-| `0x10033f4ac` | 36 | Objective-C method | file-local | `-[MMClefDesignerController resetClef:]` | `void` | resetClef: `id` |
-| `0x10033f4d0` | 100 | Objective-C method | file-local | `-[MMClefDesignerController resetAll:]` | `void` | resetAll: `id` |
-| `0x10033f534` | 16 | block | file-local | `___37-[MMClefDesignerController resetAll:]_block_invoke` | — | — |
-| `0x10033f544` | 16 | Objective-C method | file-local | `-[MMClefDesignerController clefSelectionHostingView]` | `id` | none |
-| `0x10033f554` | 16 | Objective-C method | file-local | `-[MMClefDesignerController setClefSelectionHostingView:]` | `void` | setClefSelectionHostingView: `id` |
-| `0x10033f564` | 16 | Objective-C method | file-local | `-[MMClefDesignerController selectionData]` | `struct OpaqueClefSelectionData *` | none |
-| `0x10033f574` | 16 | Objective-C method | file-local | `-[MMClefDesignerController setSelectionData:]` | `void` | setSelectionData: `struct OpaqueClefSelectionData *` |
-| `0x10033f584` | 16 | Objective-C method | file-local | `-[MMClefDesignerController clefSelectionViewController]` | `id` | none |
-| `0x10033f594` | 12 | Objective-C method | file-local | `-[MMClefDesignerController setClefSelectionViewController:]` | `void` | setClefSelectionViewController: `id` |
-| `0x10033f5a0` | 20 | Objective-C method | file-local | `-[MMClefDesignerController enableResetButton]` | `bool` | none |
-| `0x10033f5b4` | 16 | Objective-C method | file-local | `-[MMClefDesignerController setEnableResetButton:]` | `void` | setEnableResetButton: `bool` |
-| `0x10033f5c4` | 20 | Objective-C method | file-local | `-[MMClefDesignerController enableEditShape]` | `bool` | none |
-| `0x10033f5d8` | 16 | Objective-C method | file-local | `-[MMClefDesignerController setEnableEditShape:]` | `void` | setEnableEditShape: `bool` |
-| `0x10033f5e8` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
-| `0x10033f5f8` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
-| `0x10033f608` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
-| `0x10033f610` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
-| `0x10033f618` | 24 | C function | file-local | `_OUTLINED_FUNCTION_4` | — | — |
-| `0x10033f630` | 12 | C function | file-local | `_OUTLINED_FUNCTION_5` | — | — |
-| `0x10033f63c` | 596 | static initializer | file-local | `__GLOBAL__sub_I_MMClefDesignerController.mm` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10033e728` | 80 | Objective-C method | file-local | `-[MMClefDesignerController dealloc]` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:187` |
+| `0x10033e778` | 40 | Objective-C method | file-local | `-[MMClefDesignerController activeClefDef]` | `struct CLEFDEF *` (layout: [CLEFDEF](record-layouts.md#layout-CLEFDEF)) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:187` |
+| `0x10033e7a0` | 36 | Objective-C method | file-local | `-[MMClefDesignerController activeClefObject]` | `id` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:187` |
+| `0x10033e7c4` | 680 | Objective-C method | file-local | `-[MMClefDesignerController viewDidLoad]` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:187` |
+| `0x10033ea6c` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x10033eb08` | 780 | Objective-C method | file-local | `-[MMClefDesignerController okayButtonPressed:]` | `void` | okayButtonPressed: `id` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:187` |
+| `0x10033ee14` | 64 | Objective-C method | file-local | `-[MMClefDesignerController cancelButtonPressed:]` | `void` | cancelButtonPressed: `id` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:187` |
+| `0x10033ee54` | 372 | Objective-C method | file-local | `-[MMClefDesignerController selectClefFont:]` | `void` | selectClefFont: `id` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:187` |
+| `0x10033efc8` | 348 | Objective-C method | file-local | `-[MMClefDesignerController selectClefCharacter:]` | `void` | selectClefCharacter: `id` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:187` |
+| `0x10033f124` | 228 | Objective-C method | file-local | `-[MMClefDesignerController editShape:]` | `void` | editShape: `id` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:187` |
+| `0x10033f208` | 156 | Objective-C method | file-local | `-[MMClefDesignerController editShape:harmonicLevel:]` | `bool` | editShape: `short *`<br>harmonicLevel: `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:187` |
+| `0x10033f2a4` | 220 | Objective-C method | file-local | `-[MMClefDesignerController selectShape:]` | `void` | selectShape: `id` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:187` |
+| `0x10033f380` | 192 | block | file-local | `___40-[MMClefDesignerController selectShape:]_block_invoke` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:187` |
+| `0x10033f440` | 60 | C function | hidden | `___copy_helper_block_e8_32o40r` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:187` |
+| `0x10033f47c` | 48 | C function | hidden | `___destroy_helper_block_e8_32o40r` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:187` |
+| `0x10033f4ac` | 36 | Objective-C method | file-local | `-[MMClefDesignerController resetClef:]` | `void` | resetClef: `id` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:187` |
+| `0x10033f4d0` | 100 | Objective-C method | file-local | `-[MMClefDesignerController resetAll:]` | `void` | resetAll: `id` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:187` |
+| `0x10033f534` | 16 | block | file-local | `___37-[MMClefDesignerController resetAll:]_block_invoke` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:187` |
+| `0x10033f544` | 16 | Objective-C method | file-local | `-[MMClefDesignerController clefSelectionHostingView]` | `id` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:187` |
+| `0x10033f554` | 16 | Objective-C method | file-local | `-[MMClefDesignerController setClefSelectionHostingView:]` | `void` | setClefSelectionHostingView: `id` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:187` |
+| `0x10033f564` | 16 | Objective-C method | file-local | `-[MMClefDesignerController selectionData]` | `struct OpaqueClefSelectionData *` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:187` |
+| `0x10033f574` | 16 | Objective-C method | file-local | `-[MMClefDesignerController setSelectionData:]` | `void` | setSelectionData: `struct OpaqueClefSelectionData *` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:187` |
+| `0x10033f584` | 16 | Objective-C method | file-local | `-[MMClefDesignerController clefSelectionViewController]` | `id` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:187` |
+| `0x10033f594` | 12 | Objective-C method | file-local | `-[MMClefDesignerController setClefSelectionViewController:]` | `void` | setClefSelectionViewController: `id` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:187` |
+| `0x10033f5a0` | 20 | Objective-C method | file-local | `-[MMClefDesignerController enableResetButton]` | `bool` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:187` |
+| `0x10033f5b4` | 16 | Objective-C method | file-local | `-[MMClefDesignerController setEnableResetButton:]` | `void` | setEnableResetButton: `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:187` |
+| `0x10033f5c4` | 20 | Objective-C method | file-local | `-[MMClefDesignerController enableEditShape]` | `bool` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:187` |
+| `0x10033f5d8` | 16 | Objective-C method | file-local | `-[MMClefDesignerController setEnableEditShape:]` | `void` | setEnableEditShape: `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:187` |
+| `0x10033f5e8` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:187` |
+| `0x10033f5f8` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:187` |
+| `0x10033f608` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:187` |
+| `0x10033f610` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:187` |
+| `0x10033f618` | 24 | C function | file-local | `_OUTLINED_FUNCTION_4` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:187` |
+| `0x10033f630` | 12 | C function | file-local | `_OUTLINED_FUNCTION_5` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:187` |
+| `0x10033f63c` | 596 | static initializer | file-local | `__GLOBAL__sub_I_MMClefDesignerController.mm` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:187` |
 
 ## Cold parts at the end of the code
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol and parent function |
-| --- | ---: | --- | --- | --- |
-| `0x100b0d4d0` | 80 | cold clone | file-local | `-[MMClefDesignerController viewDidLoad].cold.1`<br>part of `0x10033e7c4` |
-| `0x100b0d520` | 36 | cold clone | file-local | `-[MMClefDesignerController viewDidLoad].cold.2`<br>part of `0x10033e7c4` |
-| `0x100b0d544` | 80 | cold clone | file-local | `-[MMClefDesignerController okayButtonPressed:].cold.1`<br>part of `0x10033eb08` |
-| `0x100b0d594` | 36 | cold clone | file-local | `-[MMClefDesignerController okayButtonPressed:].cold.2`<br>part of `0x10033eb08` |
-| `0x100b0d5b8` | 36 | cold clone | file-local | `-[MMClefDesignerController okayButtonPressed:].cold.3`<br>part of `0x10033eb08` |
-| `0x100b0d5dc` | 36 | cold clone | file-local | `-[MMClefDesignerController selectClefFont:].cold.1`<br>part of `0x10033ee54` |
-| `0x100b0d600` | 36 | cold clone | file-local | `-[MMClefDesignerController selectClefCharacter:].cold.1`<br>part of `0x10033efc8` |
+| Address | Size | Type | Linkage | Symbol and parent function | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100b0d4d0` | 80 | cold clone | file-local | `-[MMClefDesignerController viewDidLoad].cold.1`<br>part of `0x10033e7c4` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10033e7c4; range-inference:187` |
+| `0x100b0d520` | 36 | cold clone | file-local | `-[MMClefDesignerController viewDidLoad].cold.2`<br>part of `0x10033e7c4` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10033e7c4; range-inference:187` |
+| `0x100b0d544` | 80 | cold clone | file-local | `-[MMClefDesignerController okayButtonPressed:].cold.1`<br>part of `0x10033eb08` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10033eb08; range-inference:187` |
+| `0x100b0d594` | 36 | cold clone | file-local | `-[MMClefDesignerController okayButtonPressed:].cold.2`<br>part of `0x10033eb08` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10033eb08; range-inference:187` |
+| `0x100b0d5b8` | 36 | cold clone | file-local | `-[MMClefDesignerController okayButtonPressed:].cold.3`<br>part of `0x10033eb08` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10033eb08; range-inference:187` |
+| `0x100b0d5dc` | 36 | cold clone | file-local | `-[MMClefDesignerController selectClefFont:].cold.1`<br>part of `0x10033ee54` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10033ee54; range-inference:187` |
+| `0x100b0d600` | 36 | cold clone | file-local | `-[MMClefDesignerController selectClefCharacter:].cold.1`<br>part of `0x10033efc8` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10033efc8; range-inference:187` |
 
 ## Data in binary order
 

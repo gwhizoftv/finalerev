@@ -1,10 +1,14 @@
 # `CenterShape`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 17 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 114 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -26,25 +30,25 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100169fd4` | `CenterShape::GetCenterShapeSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [79](../../../source-files/079-CenterShapeMarkup.cpp.md) |
-| `0x10016a018` | `CenterShape::SetStartBreakAdj(CenterShape&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [79](../../../source-files/079-CenterShapeMarkup.cpp.md) |
-| `0x10016a040` | `CenterShape::SetEndBreakAdj(CenterShape&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [79](../../../source-files/079-CenterShapeMarkup.cpp.md) |
-| `0x10016a06c` | `CenterShape::SetCtlPtAdj(CenterShape&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [79](../../../source-files/079-CenterShapeMarkup.cpp.md) |
-| `0x10016a098` | `CenterShape::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [79](../../../source-files/079-CenterShapeMarkup.cpp.md) |
-| `0x10016a228` | `CenterShape::CreateCenterShape(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [79](../../../source-files/079-CenterShapeMarkup.cpp.md) |
-| `0x10016a370` | `CenterShape::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [79](../../../source-files/079-CenterShapeMarkup.cpp.md) |
-| `0x10016a3cc` | `CenterShape::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short, unsigned short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [79](../../../source-files/079-CenterShapeMarkup.cpp.md) |
-| `0x100466858` | `CenterShape::LoadCenterSmartShape(unsigned short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) |
-| `0x10046a080` | `CenterShape::SweepCenterShapes(unsigned short, unsigned short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) |
-| `0x10046a0ec` | `CenterShape::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [263](../../../source-files/263-MergerReportDialog.cpp.md) |
-| `0x10046a174` | `CenterShape::NewCenterSmartShapeNum(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) |
-| `0x10046a184` | `CenterShape::LoadCenterSmartShape(unsigned short, unsigned short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) |
-| `0x10046a1c4` | `CenterShape::SaveCenterSmartShape(unsigned short, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) |
-| `0x10046a1f0` | `CenterShape::SaveCenterSmartShape(unsigned short, unsigned short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) |
-| `0x10046a210` | `CenterShape::DeleteCenterSmartShape(unsigned short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) |
-| `0x10046a228` | `CenterShape::CopyCenterSmartShape(unsigned short, unsigned short, unsigned short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100169fd4` | `CenterShape::GetCenterShapeSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [79](../../../source-files/079-CenterShapeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:79` |
+| `0x10016a018` | `CenterShape::SetStartBreakAdj(CenterShape&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [79](../../../source-files/079-CenterShapeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:79` |
+| `0x10016a040` | `CenterShape::SetEndBreakAdj(CenterShape&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [79](../../../source-files/079-CenterShapeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:79` |
+| `0x10016a06c` | `CenterShape::SetCtlPtAdj(CenterShape&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [79](../../../source-files/079-CenterShapeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:79` |
+| `0x10016a098` | `CenterShape::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [79](../../../source-files/079-CenterShapeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:79` |
+| `0x10016a228` | `CenterShape::CreateCenterShape(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [79](../../../source-files/079-CenterShapeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:79` |
+| `0x10016a370` | `CenterShape::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [79](../../../source-files/079-CenterShapeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:79` |
+| `0x10016a3cc` | `CenterShape::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short, unsigned short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [79](../../../source-files/079-CenterShapeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:79` |
+| `0x100466858` | `CenterShape::LoadCenterSmartShape(unsigned short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:263` |
+| `0x10046a080` | `CenterShape::SweepCenterShapes(unsigned short, unsigned short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:263` |
+| `0x10046a0ec` | `CenterShape::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [263](../../../source-files/263-MergerReportDialog.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:263` |
+| `0x10046a174` | `CenterShape::NewCenterSmartShapeNum(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:263` |
+| `0x10046a184` | `CenterShape::LoadCenterSmartShape(unsigned short, unsigned short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:263` |
+| `0x10046a1c4` | `CenterShape::SaveCenterSmartShape(unsigned short, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:263` |
+| `0x10046a1f0` | `CenterShape::SaveCenterSmartShape(unsigned short, unsigned short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:263` |
+| `0x10046a210` | `CenterShape::DeleteCenterSmartShape(unsigned short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:263` |
+| `0x10046a228` | `CenterShape::CopyCenterSmartShape(unsigned short, unsigned short, unsigned short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:263` |
 
 ## Static members
 

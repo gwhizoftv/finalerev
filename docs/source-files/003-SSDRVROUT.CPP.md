@@ -1,5 +1,7 @@
 # SSDRVROUT.CPP
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 3 of 635 · previous: [findata.cpp](002-findata.cpp.md) · next: [InternalSound.cpp](004-InternalSound.cpp.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 22 (22 names) |
 | Static initializer | `__GLOBAL__sub_I_SSDRVROUT.CPP` at `0x100011e4c`, 60 bytes |
 | Types | static initializer 1, constructor 2, destructor 3, method 14, template instantiation 2 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 22 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 21, file-local 1 |
 | Main owners | `SOFTSYNTH_DEV` 19, `ahLibFConv::ahList<ahLibFConv::CharString*, 16>` 2, (unqualified) 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
@@ -22,30 +26,30 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x100011728` | 48 | constructor | hidden | `SOFTSYNTH_DEV::SOFTSYNTH_DEV()` | none (constructor) | none |
-| `0x100011758` | 48 | constructor | hidden | `SOFTSYNTH_DEV::SOFTSYNTH_DEV()` | none (constructor) | none |
-| `0x100011788` | 104 | destructor | hidden | `SOFTSYNTH_DEV::~SOFTSYNTH_DEV()` | none (destructor) | none |
-| `0x1000117f0` | 4 | destructor | hidden | `SOFTSYNTH_DEV::~SOFTSYNTH_DEV()` | none (destructor) | none |
-| `0x1000117f4` | 20 | destructor | hidden | `SOFTSYNTH_DEV::~SOFTSYNTH_DEV()` | none (destructor) | none |
-| `0x100011808` | 52 | method | hidden | `SOFTSYNTH_DEV::ISOFTSYNTH_DEV()` | — | none |
-| `0x10001183c` | 64 | method | hidden | `SOFTSYNTH_DEV::SetSoundFont()` | — | none |
-| `0x10001187c` | 48 | method | hidden | `SOFTSYNTH_DEV::Enable()` | — | none |
-| `0x1000118ac` | 28 | method | hidden | `SOFTSYNTH_DEV::Disable()` | — | none |
-| `0x1000118c8` | 48 | method | hidden | `SOFTSYNTH_DEV::SetSourceVolume(long)` | — | 1. `long` |
-| `0x1000118f8` | 48 | method | hidden | `SOFTSYNTH_DEV::SetOutputSource(long)` | — | 1. `long` |
-| `0x100011928` | 72 | method | hidden | `SOFTSYNTH_DEV::GetSourceVolume()` | — | none |
-| `0x100011970` | 72 | method | hidden | `SOFTSYNTH_DEV::GetOutputSource()` | — | none |
-| `0x1000119b8` | 72 | method | hidden | `SOFTSYNTH_DEV::GetLatency()` | — | none |
-| `0x100011a00` | 284 | method | hidden | `SOFTSYNTH_DEV::GetOutputSources(ahLibFConv::ahList<ahLibFConv::CharString*, 16>&)` | — | 1. `ahLibFConv::ahList<ahLibFConv::CharString*, 16>&` |
-| `0x100011b1c` | 192 | method | hidden | `SOFTSYNTH_DEV::GetMidnamNameDoc(ENIGMAFILE&)` | — | 1. `ENIGMAFILE&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE)) |
-| `0x100011bdc` | 256 | method | hidden | `SOFTSYNTH_DEV::TransmitPacketToOS(emidi::MIDIPACKET const&)` | — | 1. `emidi::MIDIPACKET const&` |
-| `0x100011cdc` | 12 | method | hidden | `SOFTSYNTH_DEV::GetExtraLatency()` | — | none |
-| `0x100011ce8` | 12 | method | hidden | `SOFTSYNTH_DEV::SetExtraLatency(long)` | — | 1. `long` |
-| `0x100011cf4` | 144 | template instantiation | hidden | `ahLibFConv::ahList<ahLibFConv::CharString*, 16>::InsertAt(int, ahLibFConv::CharString*)` | — | 1. `int`<br>2. `ahLibFConv::CharString*` |
-| `0x100011d84` | 200 | template instantiation | hidden | `ahLibFConv::ahList<ahLibFConv::CharString*, 16>::SetAllocationSize(int)` | — | 1. `int` |
-| `0x100011e4c` | 60 | static initializer | file-local | `__GLOBAL__sub_I_SSDRVROUT.CPP` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x100011728` | 48 | constructor | hidden | `SOFTSYNTH_DEV::SOFTSYNTH_DEV()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:3` |
+| `0x100011758` | 48 | constructor | hidden | `SOFTSYNTH_DEV::SOFTSYNTH_DEV()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:3` |
+| `0x100011788` | 104 | destructor | hidden | `SOFTSYNTH_DEV::~SOFTSYNTH_DEV()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:3` |
+| `0x1000117f0` | 4 | destructor | hidden | `SOFTSYNTH_DEV::~SOFTSYNTH_DEV()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:3` |
+| `0x1000117f4` | 20 | destructor | hidden | `SOFTSYNTH_DEV::~SOFTSYNTH_DEV()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:3` |
+| `0x100011808` | 52 | method | hidden | `SOFTSYNTH_DEV::ISOFTSYNTH_DEV()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:3` |
+| `0x10001183c` | 64 | method | hidden | `SOFTSYNTH_DEV::SetSoundFont()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:3` |
+| `0x10001187c` | 48 | method | hidden | `SOFTSYNTH_DEV::Enable()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:3` |
+| `0x1000118ac` | 28 | method | hidden | `SOFTSYNTH_DEV::Disable()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:3` |
+| `0x1000118c8` | 48 | method | hidden | `SOFTSYNTH_DEV::SetSourceVolume(long)` | — | 1. `long` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:3` |
+| `0x1000118f8` | 48 | method | hidden | `SOFTSYNTH_DEV::SetOutputSource(long)` | — | 1. `long` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:3` |
+| `0x100011928` | 72 | method | hidden | `SOFTSYNTH_DEV::GetSourceVolume()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:3` |
+| `0x100011970` | 72 | method | hidden | `SOFTSYNTH_DEV::GetOutputSource()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:3` |
+| `0x1000119b8` | 72 | method | hidden | `SOFTSYNTH_DEV::GetLatency()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:3` |
+| `0x100011a00` | 284 | method | hidden | `SOFTSYNTH_DEV::GetOutputSources(ahLibFConv::ahList<ahLibFConv::CharString*, 16>&)` | — | 1. `ahLibFConv::ahList<ahLibFConv::CharString*, 16>&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:3` |
+| `0x100011b1c` | 192 | method | hidden | `SOFTSYNTH_DEV::GetMidnamNameDoc(ENIGMAFILE&)` | — | 1. `ENIGMAFILE&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:3` |
+| `0x100011bdc` | 256 | method | hidden | `SOFTSYNTH_DEV::TransmitPacketToOS(emidi::MIDIPACKET const&)` | — | 1. `emidi::MIDIPACKET const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:3` |
+| `0x100011cdc` | 12 | method | hidden | `SOFTSYNTH_DEV::GetExtraLatency()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:3` |
+| `0x100011ce8` | 12 | method | hidden | `SOFTSYNTH_DEV::SetExtraLatency(long)` | — | 1. `long` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:3` |
+| `0x100011cf4` | 144 | template instantiation | hidden | `ahLibFConv::ahList<ahLibFConv::CharString*, 16>::InsertAt(int, ahLibFConv::CharString*)` | — | 1. `int`<br>2. `ahLibFConv::CharString*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:3` |
+| `0x100011d84` | 200 | template instantiation | hidden | `ahLibFConv::ahList<ahLibFConv::CharString*, 16>::SetAllocationSize(int)` | — | 1. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:3` |
+| `0x100011e4c` | 60 | static initializer | file-local | `__GLOBAL__sub_I_SSDRVROUT.CPP` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:3` |
 
 ## Data in binary order
 

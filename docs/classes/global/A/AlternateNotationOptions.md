@@ -1,10 +1,14 @@
 # `AlternateNotationOptions`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 34, constructor 2, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 32 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -32,45 +36,45 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1001e4e50` | `AlternateNotationOptions::AlternateNotationOptions()` | constructor | none | none | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) |
-| `0x1001e4e5c` | `AlternateNotationOptions::Load()` | method | `unknown_return_t` **slot** | none | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) |
-| `0x1001e4ea4` | `AlternateNotationOptions::Reset()` | method | `unknown_return_t` **slot** | none | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) |
-| `0x1001e4f0c` | `AlternateNotationOptions::Save() const` | method | `unknown_return_t` **slot** | none | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) |
-| `0x1001e4f5c` | `AlternateNotationOptions::SetHalfSlashLift(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) |
-| `0x1001e4f64` | `AlternateNotationOptions::SetWholeSlashLift(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) |
-| `0x1001e4f6c` | `AlternateNotationOptions::SetDblWholeSlashLift(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) |
-| `0x1001e4f74` | `AlternateNotationOptions::SetHalfSlashStemLift(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) |
-| `0x1001e4f7c` | `AlternateNotationOptions::SetQuartSlashStemLift(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) |
-| `0x1001e4f84` | `AlternateNotationOptions::SetQuartSlashLift(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) |
-| `0x1001e4f8c` | `AlternateNotationOptions::SetTwoMeasNumLift(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) |
-| `0x1001e4f94` | `AlternateNotationOptions::GetHalfSlashLift() const` | method | `unknown_return_t` **slot** | none | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) |
-| `0x1001e4f9c` | `AlternateNotationOptions::GetWholeSlashLift() const` | method | `unknown_return_t` **slot** | none | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) |
-| `0x1001e4fa4` | `AlternateNotationOptions::GetDblWholeSlashLift() const` | method | `unknown_return_t` **slot** | none | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) |
-| `0x1001e4fac` | `AlternateNotationOptions::GetHalfSlashStemLift() const` | method | `unknown_return_t` **slot** | none | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) |
-| `0x1001e4fb4` | `AlternateNotationOptions::GetQuartSlashStemLift() const` | method | `unknown_return_t` **slot** | none | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) |
-| `0x1001e4fbc` | `AlternateNotationOptions::GetQuartSlashLift() const` | method | `unknown_return_t` **slot** | none | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) |
-| `0x1001e4fc4` | `AlternateNotationOptions::GetTwoMeasNumLift() const` | method | `unknown_return_t` **slot** | none | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) |
-| `0x1001e4fcc` | `AlternateNotationOptions::AlternateNotationOptions(AlternateNotationOptions const&)` | constructor | none | `a1` **slots** | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) |
-| `0x1001e4ff0` | `AlternateNotationOptions::operator=(AlternateNotationOptions const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) |
-| `0x1001e5014` | `AlternateNotationOptions::GetAlternateNotationOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) |
-| `0x1001e5058` | `AlternateNotationOptions::SetHalfSlashLift(AlternateNotationOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) |
-| `0x1001e5084` | `AlternateNotationOptions::SetWholeSlashLift(AlternateNotationOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) |
-| `0x1001e50b0` | `AlternateNotationOptions::SetDblWholeSlashLift(AlternateNotationOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) |
-| `0x1001e50dc` | `AlternateNotationOptions::SetHalfSlashStemLift(AlternateNotationOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) |
-| `0x1001e5108` | `AlternateNotationOptions::SetQuartSlashStemLift(AlternateNotationOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) |
-| `0x1001e5134` | `AlternateNotationOptions::SetQuartSlashLift(AlternateNotationOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) |
-| `0x1001e5160` | `AlternateNotationOptions::SetTwoMeasNumLift(AlternateNotationOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) |
-| `0x1001e518c` | `AlternateNotationOptions::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) |
-| `0x1001e546c` | `AlternateNotationOptions::CreateAlternateNotationOptions(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) |
-| `0x1001e5674` | `AlternateNotationOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) |
-| `0x1001e5744` | `AlternateNotationOptions::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) |
-| `0x1001e596c` | `AlternateNotationOptions::InitializeLibIOList() const` | method | `unknown_return_t` **slot** | none | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) |
-| `0x1001e5ae0` | `AlternateNotationOptions::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) |
-| `0x1001e5b6c` | `AlternateNotationOptions::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) |
-| `0x1001e5bf8` | `AlternateNotationOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) |
-| `0x1001e5ce8` | `AlternateNotationOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1001e4e50` | `AlternateNotationOptions::AlternateNotationOptions()` | constructor | none | none | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:108` |
+| `0x1001e4e5c` | `AlternateNotationOptions::Load()` | method | `unknown_return_t` **slot** | none | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:108` |
+| `0x1001e4ea4` | `AlternateNotationOptions::Reset()` | method | `unknown_return_t` **slot** | none | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:108` |
+| `0x1001e4f0c` | `AlternateNotationOptions::Save() const` | method | `unknown_return_t` **slot** | none | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:108` |
+| `0x1001e4f5c` | `AlternateNotationOptions::SetHalfSlashLift(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:108` |
+| `0x1001e4f64` | `AlternateNotationOptions::SetWholeSlashLift(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:108` |
+| `0x1001e4f6c` | `AlternateNotationOptions::SetDblWholeSlashLift(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:108` |
+| `0x1001e4f74` | `AlternateNotationOptions::SetHalfSlashStemLift(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:108` |
+| `0x1001e4f7c` | `AlternateNotationOptions::SetQuartSlashStemLift(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:108` |
+| `0x1001e4f84` | `AlternateNotationOptions::SetQuartSlashLift(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:108` |
+| `0x1001e4f8c` | `AlternateNotationOptions::SetTwoMeasNumLift(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:108` |
+| `0x1001e4f94` | `AlternateNotationOptions::GetHalfSlashLift() const` | method | `unknown_return_t` **slot** | none | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:108` |
+| `0x1001e4f9c` | `AlternateNotationOptions::GetWholeSlashLift() const` | method | `unknown_return_t` **slot** | none | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:108` |
+| `0x1001e4fa4` | `AlternateNotationOptions::GetDblWholeSlashLift() const` | method | `unknown_return_t` **slot** | none | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:108` |
+| `0x1001e4fac` | `AlternateNotationOptions::GetHalfSlashStemLift() const` | method | `unknown_return_t` **slot** | none | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:108` |
+| `0x1001e4fb4` | `AlternateNotationOptions::GetQuartSlashStemLift() const` | method | `unknown_return_t` **slot** | none | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:108` |
+| `0x1001e4fbc` | `AlternateNotationOptions::GetQuartSlashLift() const` | method | `unknown_return_t` **slot** | none | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:108` |
+| `0x1001e4fc4` | `AlternateNotationOptions::GetTwoMeasNumLift() const` | method | `unknown_return_t` **slot** | none | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:108` |
+| `0x1001e4fcc` | `AlternateNotationOptions::AlternateNotationOptions(AlternateNotationOptions const&)` | constructor | none | `a1` **slots** | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:108` |
+| `0x1001e4ff0` | `AlternateNotationOptions::operator=(AlternateNotationOptions const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:108` |
+| `0x1001e5014` | `AlternateNotationOptions::GetAlternateNotationOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:108` |
+| `0x1001e5058` | `AlternateNotationOptions::SetHalfSlashLift(AlternateNotationOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:108` |
+| `0x1001e5084` | `AlternateNotationOptions::SetWholeSlashLift(AlternateNotationOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:108` |
+| `0x1001e50b0` | `AlternateNotationOptions::SetDblWholeSlashLift(AlternateNotationOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:108` |
+| `0x1001e50dc` | `AlternateNotationOptions::SetHalfSlashStemLift(AlternateNotationOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:108` |
+| `0x1001e5108` | `AlternateNotationOptions::SetQuartSlashStemLift(AlternateNotationOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:108` |
+| `0x1001e5134` | `AlternateNotationOptions::SetQuartSlashLift(AlternateNotationOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:108` |
+| `0x1001e5160` | `AlternateNotationOptions::SetTwoMeasNumLift(AlternateNotationOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:108` |
+| `0x1001e518c` | `AlternateNotationOptions::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:108` |
+| `0x1001e546c` | `AlternateNotationOptions::CreateAlternateNotationOptions(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:108` |
+| `0x1001e5674` | `AlternateNotationOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:108` |
+| `0x1001e5744` | `AlternateNotationOptions::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:108` |
+| `0x1001e596c` | `AlternateNotationOptions::InitializeLibIOList() const` | method | `unknown_return_t` **slot** | none | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:108` |
+| `0x1001e5ae0` | `AlternateNotationOptions::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:108` |
+| `0x1001e5b6c` | `AlternateNotationOptions::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:108` |
+| `0x1001e5bf8` | `AlternateNotationOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:108` |
+| `0x1001e5ce8` | `AlternateNotationOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [108](../../../source-files/108-AlternateNotationOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:108` |
 
 ## Static members
 

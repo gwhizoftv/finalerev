@@ -1,10 +1,14 @@
 # `StaffSpecBase_Pre2010b23`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 18, constructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 72 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -38,27 +42,27 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100a5fb04` | `StaffSpecBase_Pre2010b23::StaffSpecBase_Pre2010b23()` | constructor | none | none | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a5fc20` | `StaffSpecBase_Pre2010b23::LoadStaffSpecBase(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a5fc78` | `StaffSpecBase_Pre2010b23::InitStaffSpecToDefaults(IU_TRACK_TYPE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a5fdd0` | `StaffSpecBase_Pre2010b23::SetCustomStaffLines(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a5fde8` | `StaffSpecBase_Pre2010b23::GetAlternateNotationStuff() const` | method | `unknown_return_t` **slot** | none | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a5fe30` | `StaffSpecBase_Pre2010b23::SetAlternateNotationStuff(ALTNOTSTUFF_Pre2010 const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a5feb8` | `StaffSpecBase_Pre2010b23::SetNormalStaffLines(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a5fec4` | `StaffSpecBase_Pre2010b23::CountStaffLines() const` | method | `unknown_return_t` **slot** | none | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a5ffe8` | `StaffSpecBase_Pre2010b23::GetBottomBarlineOffset() const` | method | `unknown_return_t` **slot** | none | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a5fff0` | `StaffSpecBase_Pre2010b23::GetTopBarlineOffset() const` | method | `unknown_return_t` **slot** | none | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a5fff8` | `StaffSpecBase_Pre2010b23::SetBottomBarlineOffset(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a60000` | `StaffSpecBase_Pre2010b23::SetTopBarlineOffset(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a60008` | `StaffSpecBase_Pre2010b23::GetStemDirection() const` | method | `unknown_return_t` **slot** | none | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a6002c` | `StaffSpecBase_Pre2010b23::SetStemDirection(STEM_DIRECTION)` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a60064` | `StaffSpecBase_Pre2010b23::GetCustomStaffLines() const` | method | `unknown_return_t` **slot** | none | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a60070` | `StaffSpecBase_Pre2010b23::ComputeHasStaffStyles(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a60130` | `StaffSpecBase_Pre2010b23::Sweep(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a6018c` | `StaffSpecBase_Pre2010b23::Load_Pre2K3v2(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a601a8` | `StaffSpecBase_Pre2010b23::ConvertToFin2K3v2(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100a5fb04` | `StaffSpecBase_Pre2010b23::StaffSpecBase_Pre2010b23()` | constructor | none | none | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a5fc20` | `StaffSpecBase_Pre2010b23::LoadStaffSpecBase(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a5fc78` | `StaffSpecBase_Pre2010b23::InitStaffSpecToDefaults(IU_TRACK_TYPE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a5fdd0` | `StaffSpecBase_Pre2010b23::SetCustomStaffLines(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a5fde8` | `StaffSpecBase_Pre2010b23::GetAlternateNotationStuff() const` | method | `unknown_return_t` **slot** | none | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a5fe30` | `StaffSpecBase_Pre2010b23::SetAlternateNotationStuff(ALTNOTSTUFF_Pre2010 const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a5feb8` | `StaffSpecBase_Pre2010b23::SetNormalStaffLines(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a5fec4` | `StaffSpecBase_Pre2010b23::CountStaffLines() const` | method | `unknown_return_t` **slot** | none | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a5ffe8` | `StaffSpecBase_Pre2010b23::GetBottomBarlineOffset() const` | method | `unknown_return_t` **slot** | none | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a5fff0` | `StaffSpecBase_Pre2010b23::GetTopBarlineOffset() const` | method | `unknown_return_t` **slot** | none | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a5fff8` | `StaffSpecBase_Pre2010b23::SetBottomBarlineOffset(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a60000` | `StaffSpecBase_Pre2010b23::SetTopBarlineOffset(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a60008` | `StaffSpecBase_Pre2010b23::GetStemDirection() const` | method | `unknown_return_t` **slot** | none | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a6002c` | `StaffSpecBase_Pre2010b23::SetStemDirection(STEM_DIRECTION)` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a60064` | `StaffSpecBase_Pre2010b23::GetCustomStaffLines() const` | method | `unknown_return_t` **slot** | none | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a60070` | `StaffSpecBase_Pre2010b23::ComputeHasStaffStyles(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a60130` | `StaffSpecBase_Pre2010b23::Sweep(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a6018c` | `StaffSpecBase_Pre2010b23::Load_Pre2K3v2(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a601a8` | `StaffSpecBase_Pre2010b23::ConvertToFin2K3v2(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
 
 <a id="header"></a>
 

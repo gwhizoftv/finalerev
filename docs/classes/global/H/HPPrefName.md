@@ -1,10 +1,14 @@
 # `HPPrefName`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 7, constructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 106 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -24,16 +28,16 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1003744c0` | `HPPrefName::SaveHPPrefName(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [206](../../../source-files/206-HPPreferences.cpp.md) |
-| `0x100374738` | `HPPrefName::HPPrefName(unsigned short)` | constructor | none | `a1` **slots** | [206](../../../source-files/206-HPPreferences.cpp.md) |
-| `0x10097677c` | `HPPrefName::GetHPPrefNameSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [565](../../../source-files/565-HPPrefNameMarkup.cpp.md) |
-| `0x1009767c0` | `HPPrefName::SetName(HPPrefName&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [565](../../../source-files/565-HPPrefNameMarkup.cpp.md) |
-| `0x100976824` | `HPPrefName::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [565](../../../source-files/565-HPPrefNameMarkup.cpp.md) |
-| `0x100976900` | `HPPrefName::CreateHPPrefName(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [565](../../../source-files/565-HPPrefNameMarkup.cpp.md) |
-| `0x1009769f8` | `HPPrefName::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [565](../../../source-files/565-HPPrefNameMarkup.cpp.md) |
-| `0x100976a58` | `HPPrefName::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [565](../../../source-files/565-HPPrefNameMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1003744c0` | `HPPrefName::SaveHPPrefName(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [206](../../../source-files/206-HPPreferences.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:206` |
+| `0x100374738` | `HPPrefName::HPPrefName(unsigned short)` | constructor | none | `a1` **slots** | [206](../../../source-files/206-HPPreferences.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:206` |
+| `0x10097677c` | `HPPrefName::GetHPPrefNameSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [565](../../../source-files/565-HPPrefNameMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:565` |
+| `0x1009767c0` | `HPPrefName::SetName(HPPrefName&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [565](../../../source-files/565-HPPrefNameMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:565` |
+| `0x100976824` | `HPPrefName::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [565](../../../source-files/565-HPPrefNameMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:565` |
+| `0x100976900` | `HPPrefName::CreateHPPrefName(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [565](../../../source-files/565-HPPrefNameMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:565` |
+| `0x1009769f8` | `HPPrefName::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [565](../../../source-files/565-HPPrefNameMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:565` |
+| `0x100976a58` | `HPPrefName::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [565](../../../source-files/565-HPPrefNameMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:565` |
 
 ## Static members
 

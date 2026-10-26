@@ -1,10 +1,14 @@
 # `HENTRY`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 103 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 132 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -38,111 +42,111 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10026edb8` | `HENTRY::ConvertFinEntry(int, edb::FinEntry const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [144](../../../source-files/144-edbEntries.cpp.md) |
-| `0x1004309f4` | `HENTRY::MatchTCD(short, FETCH_TCD_PARAMS const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) |
-| `0x100430a58` | `HENTRY::MatchMIDIKeyNum(short, EKeySig const&, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) |
-| `0x100430b70` | `HENTRY::NoteToRest()` | method | `unknown_return_t` **slot** | none | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) |
-| `0x100430bac` | `HENTRY::MatchScaleTone(EKeySig const&, short, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) |
-| `0x100430cac` | `HENTRY::GetNoteOffset(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) |
-| `0x100430cec` | `HENTRY::GetLinkState(int, EntryUnlinkableItems)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) |
-| `0x100430cf0` | `HENTRY::SetLinkState(int, SET_LINK_STATE, EntryUnlinkableItems)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) |
-| `0x100430cf4` | `HENTRY::ClearPosition(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) |
-| `0x100680c9c` | `HENTRY::GetEntrySetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100680ce0` | `HENTRY::SetDura(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100680d18` | `HENTRY::SetNumNotes(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100680d50` | `HENTRY::SetPosi(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100680d7c` | `HENTRY::SetIsValid(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100680d8c` | `HENTRY::SetIsNote(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100680d9c` | `HENTRY::SetController(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100680dac` | `HENTRY::SetV2(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100680dbc` | `HENTRY::SetCreatedByHP(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100680dcc` | `HENTRY::SetPlayDisabledByHP(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100680ddc` | `HENTRY::SetFloatRest(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100680dec` | `HENTRY::SetGraceNote(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100680dfc` | `HENTRY::SetNoteDetail(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100680e0c` | `HENTRY::SetArticDetail(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100680e1c` | `HENTRY::SetLyricDetail(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100680e2c` | `HENTRY::SetTupletStart(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100680e3c` | `HENTRY::SetSplitRest(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100680e4c` | `HENTRY::SetPerformanceData(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100680e5c` | `HENTRY::SetIgnore(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100680e6c` | `HENTRY::SetBeamExt(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100680e7c` | `HENTRY::SetFlipTie(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100680e8c` | `HENTRY::SetDotTieAlt(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100680e9c` | `HENTRY::SetBeam(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100680eac` | `HENTRY::SetSecBeam(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100680ebc` | `HENTRY::SetFreezeStem(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100680ecc` | `HENTRY::SetStemDetail(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100680edc` | `HENTRY::SetCrossStaff(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100680eec` | `HENTRY::SetReverseUpStem(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100680efc` | `HENTRY::SetReverseDownStem(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100680f0c` | `HENTRY::SetDoubleStem(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100680f1c` | `HENTRY::SetSplitStem(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100680f2c` | `HENTRY::SetUpStem(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100680f3c` | `HENTRY::SetCheckAccisForConverter(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100680f4c` | `HENTRY::SetDummy(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100680f5c` | `HENTRY::SetSmartShapeDetail(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100680f6c` | `HENTRY::SetNoLeger(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100680f7c` | `HENTRY::SetSorted(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100680f8c` | `HENTRY::SetSlashGrace(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100680f9c` | `HENTRY::SetFlatBeam(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100680fac` | `HENTRY::SetNoPlayback(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100680fbc` | `HENTRY::SetNoSpacing(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100680fcc` | `HENTRY::SetFreezeBeam(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100680fdc` | `HENTRY::SetNote(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x10068103c` | `HENTRY::IsFloatRest() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100681048` | `HENTRY::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x1006817f8` | `HENTRY::CreateTagToFlagGetVec()` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100683fd8` | `HENTRY::IsValidEntry() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100683fe4` | `HENTRY::IsNote() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100683ff0` | `HENTRY::IsVoice2Controller() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100683ffc` | `HENTRY::IsVoice2() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100684008` | `HENTRY::IsCreatedByHP() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100684014` | `HENTRY::IsPlayDisabledByHP() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100684020` | `HENTRY::IsGraceNote() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x10068402c` | `HENTRY::HasNoteDetail() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100684038` | `HENTRY::HasArticulations() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100684044` | `HENTRY::HasLyrics() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100684050` | `HENTRY::IsTupletStart() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x10068405c` | `HENTRY::IsSplitRest() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100684068` | `HENTRY::GetHasPerformanceData() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100684074` | `HENTRY::GetIgnore() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100684080` | `HENTRY::GetBeamExt() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x10068408c` | `HENTRY::GetFlipTie() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100684098` | `HENTRY::GetDotTieAlt() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x1006840a4` | `HENTRY::GetBeam() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x1006840b0` | `HENTRY::GetSecBeam() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x1006840bc` | `HENTRY::GetFreezeStem() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x1006840c8` | `HENTRY::GetStemDetail() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x1006840d4` | `HENTRY::GetCrossStaff() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x1006840e0` | `HENTRY::GetReverseUpStem() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x1006840ec` | `HENTRY::GetReverseDownStem() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x1006840f8` | `HENTRY::GetDoubleStem() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100684104` | `HENTRY::GetSplitStem() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100684110` | `HENTRY::GetUpStem() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x10068411c` | `HENTRY::GetIsDummy() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100684128` | `HENTRY::GetSmartShapeDetail() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100684134` | `HENTRY::GetNoLedger() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100684140` | `HENTRY::GetEntryIsSorted() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x10068414c` | `HENTRY::GetSlashGrace() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100684158` | `HENTRY::GetFlatBeam() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100684164` | `HENTRY::GetNoPlayback() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100684170` | `HENTRY::GetNoSpacing() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x10068417c` | `HENTRY::GetFreezeBeam() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x10068418c` | `HENTRY::CreateEntry(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100684344` | `HENTRY::AddMarkupElementsFromFlags(MarkupElement&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x1006843bc` | `HENTRY::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) |
-| `0x100690560` | `HENTRY::CreateEntry()` | method | `unknown_return_t` **slot** | none | [388](../../../source-files/388-edbDocList.cpp.md) |
-| `0x100690570` | `HENTRY::DeleteEntry(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [388](../../../source-files/388-edbDocList.cpp.md) |
-| `0x10069059c` | `HENTRY::ExistEntry(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [388](../../../source-files/388-edbDocList.cpp.md) |
-| `0x1006905ac` | `HENTRY::LoadEntry(int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [388](../../../source-files/388-edbDocList.cpp.md) |
-| `0x1006905fc` | `HENTRY::LoadEntryForPart(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [388](../../../source-files/388-edbDocList.cpp.md) |
-| `0x10069064c` | `HENTRY::SaveEntry(bool, EntryUnlinkableItems) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [388](../../../source-files/388-edbDocList.cpp.md) |
-| `0x100690650` | `HENTRY::SaveEntryForPart(short, bool, EntryUnlinkableItems) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [388](../../../source-files/388-edbDocList.cpp.md) |
-| `0x100690654` | `HENTRY::SaveEntryScore() const` | method | `unknown_return_t` **slot** | none | [388](../../../source-files/388-edbDocList.cpp.md) |
-| `0x1009aac30` | `HENTRY::ClipEntry()` | method | `unknown_return_t` **slot** | none | [581](../../../source-files/581-ChordSuffixPlayMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10026edb8` | `HENTRY::ConvertFinEntry(int, edb::FinEntry const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [144](../../../source-files/144-edbEntries.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:144` |
+| `0x1004309f4` | `HENTRY::MatchTCD(short, FETCH_TCD_PARAMS const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:246` |
+| `0x100430a58` | `HENTRY::MatchMIDIKeyNum(short, EKeySig const&, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:246` |
+| `0x100430b70` | `HENTRY::NoteToRest()` | method | `unknown_return_t` **slot** | none | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:246` |
+| `0x100430bac` | `HENTRY::MatchScaleTone(EKeySig const&, short, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:246` |
+| `0x100430cac` | `HENTRY::GetNoteOffset(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:246` |
+| `0x100430cec` | `HENTRY::GetLinkState(int, EntryUnlinkableItems)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:246` |
+| `0x100430cf0` | `HENTRY::SetLinkState(int, SET_LINK_STATE, EntryUnlinkableItems)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:246` |
+| `0x100430cf4` | `HENTRY::ClearPosition(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:246` |
+| `0x100680c9c` | `HENTRY::GetEntrySetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100680ce0` | `HENTRY::SetDura(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100680d18` | `HENTRY::SetNumNotes(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100680d50` | `HENTRY::SetPosi(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100680d7c` | `HENTRY::SetIsValid(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100680d8c` | `HENTRY::SetIsNote(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100680d9c` | `HENTRY::SetController(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100680dac` | `HENTRY::SetV2(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100680dbc` | `HENTRY::SetCreatedByHP(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100680dcc` | `HENTRY::SetPlayDisabledByHP(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100680ddc` | `HENTRY::SetFloatRest(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100680dec` | `HENTRY::SetGraceNote(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100680dfc` | `HENTRY::SetNoteDetail(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100680e0c` | `HENTRY::SetArticDetail(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100680e1c` | `HENTRY::SetLyricDetail(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100680e2c` | `HENTRY::SetTupletStart(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100680e3c` | `HENTRY::SetSplitRest(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100680e4c` | `HENTRY::SetPerformanceData(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100680e5c` | `HENTRY::SetIgnore(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100680e6c` | `HENTRY::SetBeamExt(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100680e7c` | `HENTRY::SetFlipTie(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100680e8c` | `HENTRY::SetDotTieAlt(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100680e9c` | `HENTRY::SetBeam(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100680eac` | `HENTRY::SetSecBeam(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100680ebc` | `HENTRY::SetFreezeStem(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100680ecc` | `HENTRY::SetStemDetail(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100680edc` | `HENTRY::SetCrossStaff(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100680eec` | `HENTRY::SetReverseUpStem(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100680efc` | `HENTRY::SetReverseDownStem(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100680f0c` | `HENTRY::SetDoubleStem(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100680f1c` | `HENTRY::SetSplitStem(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100680f2c` | `HENTRY::SetUpStem(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100680f3c` | `HENTRY::SetCheckAccisForConverter(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100680f4c` | `HENTRY::SetDummy(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100680f5c` | `HENTRY::SetSmartShapeDetail(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100680f6c` | `HENTRY::SetNoLeger(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100680f7c` | `HENTRY::SetSorted(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100680f8c` | `HENTRY::SetSlashGrace(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100680f9c` | `HENTRY::SetFlatBeam(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100680fac` | `HENTRY::SetNoPlayback(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100680fbc` | `HENTRY::SetNoSpacing(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100680fcc` | `HENTRY::SetFreezeBeam(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100680fdc` | `HENTRY::SetNote(HENTRY&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x10068103c` | `HENTRY::IsFloatRest() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100681048` | `HENTRY::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x1006817f8` | `HENTRY::CreateTagToFlagGetVec()` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100683fd8` | `HENTRY::IsValidEntry() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100683fe4` | `HENTRY::IsNote() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100683ff0` | `HENTRY::IsVoice2Controller() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100683ffc` | `HENTRY::IsVoice2() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100684008` | `HENTRY::IsCreatedByHP() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100684014` | `HENTRY::IsPlayDisabledByHP() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100684020` | `HENTRY::IsGraceNote() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x10068402c` | `HENTRY::HasNoteDetail() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100684038` | `HENTRY::HasArticulations() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100684044` | `HENTRY::HasLyrics() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100684050` | `HENTRY::IsTupletStart() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x10068405c` | `HENTRY::IsSplitRest() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100684068` | `HENTRY::GetHasPerformanceData() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100684074` | `HENTRY::GetIgnore() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100684080` | `HENTRY::GetBeamExt() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x10068408c` | `HENTRY::GetFlipTie() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100684098` | `HENTRY::GetDotTieAlt() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x1006840a4` | `HENTRY::GetBeam() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x1006840b0` | `HENTRY::GetSecBeam() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x1006840bc` | `HENTRY::GetFreezeStem() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x1006840c8` | `HENTRY::GetStemDetail() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x1006840d4` | `HENTRY::GetCrossStaff() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x1006840e0` | `HENTRY::GetReverseUpStem() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x1006840ec` | `HENTRY::GetReverseDownStem() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x1006840f8` | `HENTRY::GetDoubleStem() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100684104` | `HENTRY::GetSplitStem() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100684110` | `HENTRY::GetUpStem() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x10068411c` | `HENTRY::GetIsDummy() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100684128` | `HENTRY::GetSmartShapeDetail() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100684134` | `HENTRY::GetNoLedger() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100684140` | `HENTRY::GetEntryIsSorted() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x10068414c` | `HENTRY::GetSlashGrace() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100684158` | `HENTRY::GetFlatBeam() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100684164` | `HENTRY::GetNoPlayback() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100684170` | `HENTRY::GetNoSpacing() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x10068417c` | `HENTRY::GetFreezeBeam() const` | method | `unknown_return_t` **slot** | none | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x10068418c` | `HENTRY::CreateEntry(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100684344` | `HENTRY::AddMarkupElementsFromFlags(MarkupElement&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x1006843bc` | `HENTRY::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [385](../../../source-files/385-EntryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:385` |
+| `0x100690560` | `HENTRY::CreateEntry()` | method | `unknown_return_t` **slot** | none | [388](../../../source-files/388-edbDocList.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:388` |
+| `0x100690570` | `HENTRY::DeleteEntry(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [388](../../../source-files/388-edbDocList.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:388` |
+| `0x10069059c` | `HENTRY::ExistEntry(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [388](../../../source-files/388-edbDocList.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:388` |
+| `0x1006905ac` | `HENTRY::LoadEntry(int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [388](../../../source-files/388-edbDocList.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:388` |
+| `0x1006905fc` | `HENTRY::LoadEntryForPart(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [388](../../../source-files/388-edbDocList.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:388` |
+| `0x10069064c` | `HENTRY::SaveEntry(bool, EntryUnlinkableItems) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [388](../../../source-files/388-edbDocList.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:388` |
+| `0x100690650` | `HENTRY::SaveEntryForPart(short, bool, EntryUnlinkableItems) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [388](../../../source-files/388-edbDocList.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:388` |
+| `0x100690654` | `HENTRY::SaveEntryScore() const` | method | `unknown_return_t` **slot** | none | [388](../../../source-files/388-edbDocList.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:388` |
+| `0x1009aac30` | `HENTRY::ClipEntry()` | method | `unknown_return_t` **slot** | none | [581](../../../source-files/581-ChordSuffixPlayMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:581` |
 
 ## Static members
 

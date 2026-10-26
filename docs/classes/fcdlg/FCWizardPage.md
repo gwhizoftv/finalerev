@@ -1,10 +1,14 @@
 # `fcdlg::FCWizardPage`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | `fcdlg::FCFinPropertyPage` (public) | typeinfo |
@@ -18,9 +22,9 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100858d60` | `fcdlg::FCWizardPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100858d60` | `fcdlg::FCWizardPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:511` |
 
 <a id="header"></a>
 

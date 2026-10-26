@@ -1,10 +1,14 @@
 # `UMacFloatingWindow`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 17, destructor 3, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 56 bytes | |
 | Polymorphic | yes: vtable `0x1028d2e50`, 16 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -52,27 +56,27 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100127a84` | `UMacFloatingWindow::~UMacFloatingWindow()` | destructor | none | none | [71](../../../source-files/071-UFloatingWindow.cpp.md) |
-| `0x100127a88` | `UMacFloatingWindow::UMacFloatingWindow(short, AppWindowKind, bool, bool, bool)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [71](../../../source-files/071-UFloatingWindow.cpp.md) |
-| `0x100127c24` | `UMacFloatingWindow::GetMacDialogPtr()` | method | `unknown_return_t` **slot** | none | [71](../../../source-files/071-UFloatingWindow.cpp.md) |
-| `0x100127ce8` | `UMacFloatingWindow::IsVisible()` | method | `unknown_return_t` **slot** | none | [71](../../../source-files/071-UFloatingWindow.cpp.md) |
-| `0x100127d10` | `UMacFloatingWindow::GetMacWindowPtr()` | method | `unknown_return_t` **slot** | none | [71](../../../source-files/071-UFloatingWindow.cpp.md) |
-| `0x100127d44` | `UMacFloatingWindow::Close()` | method | `unknown_return_t` **slot** | none | [71](../../../source-files/071-UFloatingWindow.cpp.md) |
-| `0x100127d5c` | `UMacFloatingWindow::Show(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [71](../../../source-files/071-UFloatingWindow.cpp.md) |
-| `0x100127e24` | `UMacFloatingWindow::PrepareToShow()` | method | `unknown_return_t` **slot** | none | [71](../../../source-files/071-UFloatingWindow.cpp.md) |
-| `0x100127e28` | `UMacFloatingWindow::PrepareToHide()` | method | `unknown_return_t` **slot** | none | [71](../../../source-files/071-UFloatingWindow.cpp.md) |
-| `0x100127e2c` | `UMacFloatingWindow::AdjustContent()` | method | `unknown_return_t` **slot** | none | [71](../../../source-files/071-UFloatingWindow.cpp.md) |
-| `0x100127e30` | `UMacFloatingWindow::ResizeContent()` | method | `unknown_return_t` **slot** | none | [71](../../../source-files/071-UFloatingWindow.cpp.md) |
-| `0x100127e34` | `UMacFloatingWindow::DoContentClick(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [71](../../../source-files/071-UFloatingWindow.cpp.md) |
-| `0x100127e38` | `UMacFloatingWindow::DoKeyDownEvent(OpaqueCocoaEvent*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [71](../../../source-files/071-UFloatingWindow.cpp.md) |
-| `0x1001281c8` | `UMacFloatingWindow::GetFinaleCallBack()` | method | `unknown_return_t` **slot** | none | [71](../../../source-files/071-UFloatingWindow.cpp.md) |
-| `0x1001281d0` | `UMacFloatingWindow::BoundsChanging(EHRECT*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [71](../../../source-files/071-UFloatingWindow.cpp.md) |
-| `0x1001281d8` | `UMacFloatingWindow::BoundsChanged(unsigned int, Rect const&, Rect const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [71](../../../source-files/071-UFloatingWindow.cpp.md) |
-| `0x1001281dc` | `UMacFloatingWindow::GetMinimumSize()` | method | `unknown_return_t` **slot** | none | [71](../../../source-files/071-UFloatingWindow.cpp.md) |
-| `0x1001281e4` | `UMacFloatingWindow::GetMaximumSize()` | method | `unknown_return_t` **slot** | none | [71](../../../source-files/071-UFloatingWindow.cpp.md) |
-| `0x1001281ec` | `UMacFloatingWindow::SyncWithCurrentDocument()` | method | `unknown_return_t` **slot** | none | [71](../../../source-files/071-UFloatingWindow.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100127a84` | `UMacFloatingWindow::~UMacFloatingWindow()` | destructor | none | none | [71](../../../source-files/071-UFloatingWindow.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:71` |
+| `0x100127a88` | `UMacFloatingWindow::UMacFloatingWindow(short, AppWindowKind, bool, bool, bool)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [71](../../../source-files/071-UFloatingWindow.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:71` |
+| `0x100127c24` | `UMacFloatingWindow::GetMacDialogPtr()` | method | `unknown_return_t` **slot** | none | [71](../../../source-files/071-UFloatingWindow.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:71` |
+| `0x100127ce8` | `UMacFloatingWindow::IsVisible()` | method | `unknown_return_t` **slot** | none | [71](../../../source-files/071-UFloatingWindow.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:71` |
+| `0x100127d10` | `UMacFloatingWindow::GetMacWindowPtr()` | method | `unknown_return_t` **slot** | none | [71](../../../source-files/071-UFloatingWindow.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:71` |
+| `0x100127d44` | `UMacFloatingWindow::Close()` | method | `unknown_return_t` **slot** | none | [71](../../../source-files/071-UFloatingWindow.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:71` |
+| `0x100127d5c` | `UMacFloatingWindow::Show(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [71](../../../source-files/071-UFloatingWindow.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:71` |
+| `0x100127e24` | `UMacFloatingWindow::PrepareToShow()` | method | `unknown_return_t` **slot** | none | [71](../../../source-files/071-UFloatingWindow.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:71` |
+| `0x100127e28` | `UMacFloatingWindow::PrepareToHide()` | method | `unknown_return_t` **slot** | none | [71](../../../source-files/071-UFloatingWindow.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:71` |
+| `0x100127e2c` | `UMacFloatingWindow::AdjustContent()` | method | `unknown_return_t` **slot** | none | [71](../../../source-files/071-UFloatingWindow.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:71` |
+| `0x100127e30` | `UMacFloatingWindow::ResizeContent()` | method | `unknown_return_t` **slot** | none | [71](../../../source-files/071-UFloatingWindow.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:71` |
+| `0x100127e34` | `UMacFloatingWindow::DoContentClick(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [71](../../../source-files/071-UFloatingWindow.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:71` |
+| `0x100127e38` | `UMacFloatingWindow::DoKeyDownEvent(OpaqueCocoaEvent*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [71](../../../source-files/071-UFloatingWindow.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:71` |
+| `0x1001281c8` | `UMacFloatingWindow::GetFinaleCallBack()` | method | `unknown_return_t` **slot** | none | [71](../../../source-files/071-UFloatingWindow.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:71` |
+| `0x1001281d0` | `UMacFloatingWindow::BoundsChanging(EHRECT*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [71](../../../source-files/071-UFloatingWindow.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:71` |
+| `0x1001281d8` | `UMacFloatingWindow::BoundsChanged(unsigned int, Rect const&, Rect const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [71](../../../source-files/071-UFloatingWindow.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:71` |
+| `0x1001281dc` | `UMacFloatingWindow::GetMinimumSize()` | method | `unknown_return_t` **slot** | none | [71](../../../source-files/071-UFloatingWindow.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:71` |
+| `0x1001281e4` | `UMacFloatingWindow::GetMaximumSize()` | method | `unknown_return_t` **slot** | none | [71](../../../source-files/071-UFloatingWindow.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:71` |
+| `0x1001281ec` | `UMacFloatingWindow::SyncWithCurrentDocument()` | method | `unknown_return_t` **slot** | none | [71](../../../source-files/071-UFloatingWindow.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:71` |
 
 <a id="header"></a>
 

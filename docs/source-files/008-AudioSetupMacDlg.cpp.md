@@ -1,5 +1,7 @@
 # AudioSetupMacDlg.cpp
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 8 of 635 · previous: [DOPROGRAMOPTIONS.CPP](007-DOPROGRAMOPTIONS.CPP.md) · next: [FINFOCUS.CPP](009-FINFOCUS.CPP.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 32 (32 names) |
 | Static initializer | `__GLOBAL__sub_I_AudioSetupMacDlg.cpp` at `0x10001cb04`, 512 bytes |
 | Types | static initializer 1, C++ function 11, Objective-C method 19, library 1 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 32 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 8, file-local 24 |
 | Main owners | (unqualified) 12, `FCFinaleUndoManager` 10, `NSFont(FCExtensions)` 3, `NSScreen(FCExtensions)` 3, `NSView(FCExtensions)` 3 |
 | Cold parts at the end of the code | 0 (0 bytes) |
@@ -24,40 +28,40 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x100019e00` | 144 | Objective-C method | file-local | `-[FCFinaleUndoManager canUndo]` | `bool` | none |
-| `0x100019e90` | 144 | Objective-C method | file-local | `-[FCFinaleUndoManager canRedo]` | `bool` | none |
-| `0x100019f20` | 96 | Objective-C method | file-local | `-[FCFinaleUndoManager undo]` | `void` | none |
-| `0x100019f80` | 96 | Objective-C method | file-local | `-[FCFinaleUndoManager redo]` | `void` | none |
-| `0x100019fe0` | 248 | Objective-C method | file-local | `-[FCFinaleUndoManager undoActionName]` | `id` | none |
-| `0x10001a0d8` | 248 | Objective-C method | file-local | `-[FCFinaleUndoManager redoActionName]` | `id` | none |
-| `0x10001a1d0` | 224 | Objective-C method | file-local | `-[FCFinaleUndoManager undoMenuItemTitle]` | `id` | none |
-| `0x10001a2b0` | 224 | Objective-C method | file-local | `-[FCFinaleUndoManager redoMenuItemTitle]` | `id` | none |
-| `0x10001a390` | 68 | Objective-C method | file-local | `-[FCFinaleUndoManager useFinaleUndoManager]` | `bool` | none |
-| `0x10001a3d4` | 152 | Objective-C method | file-local | `+[FCFinaleUndoManager firstResponderShouldHandleUndoViaCocoa:]` | `bool` | firstResponderShouldHandleUndoViaCocoa: `id` |
-| `0x10001a46c` | 316 | Objective-C method | file-local | `-[NSFont(FCExtensions) italicFont]` | `id` | none |
-| `0x10001a5a8` | 344 | Objective-C method | file-local | `-[NSFont(FCExtensions) unitalicFont]` | `id` | none |
-| `0x10001a700` | 696 | Objective-C method | file-local | `-[NSFont(FCExtensions) isItalic]` | `bool` | none |
-| `0x10001a9b8` | 160 | C++ function | hidden | `FSLM_GetCurrentKeyModifiers()` | — | none |
-| `0x10001aa58` | 52 | C++ function | hidden | `NSModifiersToEventModifiers(unsigned long)` | — | 1. `unsigned long` |
-| `0x10001aa8c` | 24 | C++ function | hidden | `CmdKeyIsDown()` | — | none |
-| `0x10001aaa4` | 24 | C++ function | hidden | `ShiftKeyIsDown()` | — | none |
-| `0x10001aabc` | 124 | C++ function | hidden | `ForceMacEvent()` | — | none |
-| `0x10001ab38` | 352 | Objective-C method | file-local | `+[NSScreen(FCExtensions) screenThatContainsPoint:]` | `id` | screenThatContainsPoint: `struct CGPoint` (layout: [CGPoint](record-layouts.md#layout-CGPoint)) |
-| `0x10001ac98` | 544 | Objective-C method | file-local | `-[NSScreen(FCExtensions) visibleFrameInsideSnappedPalettes]` | `struct CGRect` (layout: [CGRect](record-layouts.md#layout-CGRect)) | none |
-| `0x10001aeb8` | 148 | Objective-C method | file-local | `-[NSScreen(FCExtensions) visibleFrameQD]` | `struct Rect` (layout: [Rect](record-layouts.md#layout-Rect)) | none |
-| `0x10001af4c` | 372 | Objective-C method | file-local | `-[NSView(FCExtensions) allSubviews]` | `id` | none |
-| `0x10001b0c0` | 528 | Objective-C method | file-local | `-[NSView(FCExtensions) addOverlayWindowForRect:withContentViewClass:]` | `id` | addOverlayWindowForRect: `struct CGRect` (layout: [CGRect](record-layouts.md#layout-CGRect))<br>withContentViewClass: `Class` |
-| `0x10001b2d0` | 84 | Objective-C method | file-local | `-[NSView(FCExtensions) viewOrLayerNeedsDisplay]` | `bool` | none |
-| `0x10001b324` | 168 | C++ function | hidden | `AudioSetupDlgSetup()` | — | none |
-| `0x10001b3cc` | 3,752 | C++ function | file-local | `AudioSetupDlgSetupProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
-| `0x10001c274` | 1,028 | C++ function | hidden | `DrawLevelMeter(EHRECT&, int, bool, bool)` | — | 1. `EHRECT&` (layout: [EHRECT](record-layouts.md#layout-EHRECT))<br>2. `int`<br>3. `bool`<br>4. `bool` |
-| `0x10001c678` | 740 | C++ function | file-local | `UpdateDevicePopup(EDLG)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG)) |
-| `0x10001c95c` | 48 | C++ function | file-local | `DrawLevelMeterProc(EDLG, short, EHRECT)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `EHRECT` (layout: [EHRECT](record-layouts.md#layout-EHRECT)) |
-| `0x10001c98c` | 272 | C++ function | file-local | `UpdateSampleRateLabel(EDLG)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG)) |
-| `0x10001ca9c` | 104 | library | hidden | `std::__1::__vector_base<FinUString, std::__1::allocator<FinUString>>::~__vector_base()` | — | none |
-| `0x10001cb04` | 512 | static initializer | file-local | `__GLOBAL__sub_I_AudioSetupMacDlg.cpp` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x100019e00` | 144 | Objective-C method | file-local | `-[FCFinaleUndoManager canUndo]` | `bool` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:8` |
+| `0x100019e90` | 144 | Objective-C method | file-local | `-[FCFinaleUndoManager canRedo]` | `bool` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:8` |
+| `0x100019f20` | 96 | Objective-C method | file-local | `-[FCFinaleUndoManager undo]` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:8` |
+| `0x100019f80` | 96 | Objective-C method | file-local | `-[FCFinaleUndoManager redo]` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:8` |
+| `0x100019fe0` | 248 | Objective-C method | file-local | `-[FCFinaleUndoManager undoActionName]` | `id` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:8` |
+| `0x10001a0d8` | 248 | Objective-C method | file-local | `-[FCFinaleUndoManager redoActionName]` | `id` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:8` |
+| `0x10001a1d0` | 224 | Objective-C method | file-local | `-[FCFinaleUndoManager undoMenuItemTitle]` | `id` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:8` |
+| `0x10001a2b0` | 224 | Objective-C method | file-local | `-[FCFinaleUndoManager redoMenuItemTitle]` | `id` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:8` |
+| `0x10001a390` | 68 | Objective-C method | file-local | `-[FCFinaleUndoManager useFinaleUndoManager]` | `bool` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:8` |
+| `0x10001a3d4` | 152 | Objective-C method | file-local | `+[FCFinaleUndoManager firstResponderShouldHandleUndoViaCocoa:]` | `bool` | firstResponderShouldHandleUndoViaCocoa: `id` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:8` |
+| `0x10001a46c` | 316 | Objective-C method | file-local | `-[NSFont(FCExtensions) italicFont]` | `id` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:8` |
+| `0x10001a5a8` | 344 | Objective-C method | file-local | `-[NSFont(FCExtensions) unitalicFont]` | `id` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:8` |
+| `0x10001a700` | 696 | Objective-C method | file-local | `-[NSFont(FCExtensions) isItalic]` | `bool` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:8` |
+| `0x10001a9b8` | 160 | C++ function | hidden | `FSLM_GetCurrentKeyModifiers()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:8` |
+| `0x10001aa58` | 52 | C++ function | hidden | `NSModifiersToEventModifiers(unsigned long)` | — | 1. `unsigned long` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:8` |
+| `0x10001aa8c` | 24 | C++ function | hidden | `CmdKeyIsDown()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:8` |
+| `0x10001aaa4` | 24 | C++ function | hidden | `ShiftKeyIsDown()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:8` |
+| `0x10001aabc` | 124 | C++ function | hidden | `ForceMacEvent()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:8` |
+| `0x10001ab38` | 352 | Objective-C method | file-local | `+[NSScreen(FCExtensions) screenThatContainsPoint:]` | `id` | screenThatContainsPoint: `struct CGPoint` (layout: [CGPoint](record-layouts.md#layout-CGPoint)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:8` |
+| `0x10001ac98` | 544 | Objective-C method | file-local | `-[NSScreen(FCExtensions) visibleFrameInsideSnappedPalettes]` | `struct CGRect` (layout: [CGRect](record-layouts.md#layout-CGRect)) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:8` |
+| `0x10001aeb8` | 148 | Objective-C method | file-local | `-[NSScreen(FCExtensions) visibleFrameQD]` | `struct Rect` (layout: [Rect](record-layouts.md#layout-Rect)) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:8` |
+| `0x10001af4c` | 372 | Objective-C method | file-local | `-[NSView(FCExtensions) allSubviews]` | `id` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:8` |
+| `0x10001b0c0` | 528 | Objective-C method | file-local | `-[NSView(FCExtensions) addOverlayWindowForRect:withContentViewClass:]` | `id` | addOverlayWindowForRect: `struct CGRect` (layout: [CGRect](record-layouts.md#layout-CGRect))<br>withContentViewClass: `Class` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:8` |
+| `0x10001b2d0` | 84 | Objective-C method | file-local | `-[NSView(FCExtensions) viewOrLayerNeedsDisplay]` | `bool` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:8` |
+| `0x10001b324` | 168 | C++ function | hidden | `AudioSetupDlgSetup()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:8` |
+| `0x10001b3cc` | 3,752 | C++ function | file-local | `AudioSetupDlgSetupProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:8` |
+| `0x10001c274` | 1,028 | C++ function | hidden | `DrawLevelMeter(EHRECT&, int, bool, bool)` | — | 1. `EHRECT&` (layout: [EHRECT](record-layouts.md#layout-EHRECT))<br>2. `int`<br>3. `bool`<br>4. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:8` |
+| `0x10001c678` | 740 | C++ function | file-local | `UpdateDevicePopup(EDLG)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:8` |
+| `0x10001c95c` | 48 | C++ function | file-local | `DrawLevelMeterProc(EDLG, short, EHRECT)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `EHRECT` (layout: [EHRECT](record-layouts.md#layout-EHRECT)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:8` |
+| `0x10001c98c` | 272 | C++ function | file-local | `UpdateSampleRateLabel(EDLG)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:8` |
+| `0x10001ca9c` | 104 | library | hidden | `std::__1::__vector_base<FinUString, std::__1::allocator<FinUString>>::~__vector_base()` | — | none | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x10001cb04` | 512 | static initializer | file-local | `__GLOBAL__sub_I_AudioSetupMacDlg.cpp` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:8` |
 
 ## Data in binary order
 

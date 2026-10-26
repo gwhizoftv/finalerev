@@ -1,10 +1,14 @@
 # `MIDI_SYS`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 24, destructor 3, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 152 bytes (allocation) | `operator new(152)` before its constructor |
 | Polymorphic | yes: vtable `0x1028ceaa0`, 7 slots in its first group | decoded vtable |
 | Base classes | `FINOBJECT` (public) | typeinfo |
@@ -30,34 +34,34 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100012fa0` | `MIDI_SYS::GetInternalSoundDevice() const` | method | `unknown_return_t` **slot** | none | [4](../../../source-files/004-InternalSound.cpp.md) |
-| `0x100059c00` | `MIDI_SYS::MIDI_SYS()` | constructor | none | none | [24](../../../source-files/024-MDSYS.CPP.md) |
-| `0x100059c98` | `MIDI_SYS::~MIDI_SYS()` | destructor | none | none | [24](../../../source-files/024-MDSYS.CPP.md) |
-| `0x100059d58` | `MIDI_SYS::Dispose()` | method | `unknown_return_t` **slot** | none | [24](../../../source-files/024-MDSYS.CPP.md) |
-| `0x100059dc0` | `MIDI_SYS::Deactivate()` | method | `unknown_return_t` **slot** | none | [24](../../../source-files/024-MDSYS.CPP.md) |
-| `0x100059e9c` | `MIDI_SYS::IMIDI_SYS()` | method | `unknown_return_t` **slot** | none | [24](../../../source-files/024-MDSYS.CPP.md) |
-| `0x100059f30` | `MIDI_SYS::AddUnknownDeviceFromPref(MIDI_PREF_DEV_INFO*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [24](../../../source-files/024-MDSYS.CPP.md) |
-| `0x100059f38` | `MIDI_SYS::ReceivePacket(emidi::MIDIPACKET&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [24](../../../source-files/024-MDSYS.CPP.md) |
-| `0x10005a5d8` | `MIDI_SYS::GetMIDITime()` | method | `unknown_return_t` **slot** | none | [24](../../../source-files/024-MDSYS.CPP.md) |
-| `0x10005a71c` | `MIDI_SYS::TransmitPacketNow(emidi::MIDIPACKET const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [24](../../../source-files/024-MDSYS.CPP.md) |
-| `0x10005a7d4` | `MIDI_SYS::AllNotesOff(bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [24](../../../source-files/024-MDSYS.CPP.md) |
-| `0x10005a898` | `MIDI_SYS::DoBackgroundTasks()` | method | `unknown_return_t` **slot** | none | [24](../../../source-files/024-MDSYS.CPP.md) |
-| `0x10005a958` | `MIDI_SYS::SetMIDITimer(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [24](../../../source-files/024-MDSYS.CPP.md) |
-| `0x10005a9f8` | `MIDI_SYS::StartMIDI(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [24](../../../source-files/024-MDSYS.CPP.md) |
-| `0x10005aaac` | `MIDI_SYS::Activate()` | method | `unknown_return_t` **slot** | none | [24](../../../source-files/024-MDSYS.CPP.md) |
-| `0x10005abc4` | `MIDI_SYS::StopMIDI()` | method | `unknown_return_t` **slot** | none | [24](../../../source-files/024-MDSYS.CPP.md) |
-| `0x10005ac4c` | `MIDI_SYS::Reset()` | method | `unknown_return_t` **slot** | none | [24](../../../source-files/024-MDSYS.CPP.md) |
-| `0x10005aca4` | `MIDI_SYS::GetFirstDeviceIDForVirtChan(short, short*, int*, ComplexID*, short*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [24](../../../source-files/024-MDSYS.CPP.md) |
-| `0x10005ae18` | `MIDI_SYS::GetCountOfDevicesForVirtChannel(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [24](../../../source-files/024-MDSYS.CPP.md) |
-| `0x10005aecc` | `MIDI_SYS::VirtChanMapsToDeviceID(short, int, short*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [24](../../../source-files/024-MDSYS.CPP.md) |
-| `0x10005af78` | `MIDI_SYS::GetVirtualChannel(short*, short, int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [24](../../../source-files/024-MDSYS.CPP.md) |
-| `0x10005b064` | `MIDI_SYS::ResetOutputState()` | method | `unknown_return_t` **slot** | none | [24](../../../source-files/024-MDSYS.CPP.md) |
-| `0x10005b068` | `MIDI_SYS::Engage()` | method | `unknown_return_t` **slot** | none | [24](../../../source-files/024-MDSYS.CPP.md) |
-| `0x10005b070` | `MIDI_SYS::Disengage()` | method | `unknown_return_t` **slot** | none | [24](../../../source-files/024-MDSYS.CPP.md) |
-| `0x10005b074` | `MIDI_SYS::OKToSend()` | method | `unknown_return_t` **slot** | none | [24](../../../source-files/024-MDSYS.CPP.md) |
-| `0x10005b07c` | `MIDI_SYS::CheckDeviceConnections(CHECKDEVICE_ALERT_TYPE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [24](../../../source-files/024-MDSYS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100012fa0` | `MIDI_SYS::GetInternalSoundDevice() const` | method | `unknown_return_t` **slot** | none | [4](../../../source-files/004-InternalSound.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:4` |
+| `0x100059c00` | `MIDI_SYS::MIDI_SYS()` | constructor | none | none | [24](../../../source-files/024-MDSYS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x100059c98` | `MIDI_SYS::~MIDI_SYS()` | destructor | none | none | [24](../../../source-files/024-MDSYS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x100059d58` | `MIDI_SYS::Dispose()` | method | `unknown_return_t` **slot** | none | [24](../../../source-files/024-MDSYS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x100059dc0` | `MIDI_SYS::Deactivate()` | method | `unknown_return_t` **slot** | none | [24](../../../source-files/024-MDSYS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x100059e9c` | `MIDI_SYS::IMIDI_SYS()` | method | `unknown_return_t` **slot** | none | [24](../../../source-files/024-MDSYS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x100059f30` | `MIDI_SYS::AddUnknownDeviceFromPref(MIDI_PREF_DEV_INFO*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [24](../../../source-files/024-MDSYS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x100059f38` | `MIDI_SYS::ReceivePacket(emidi::MIDIPACKET&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [24](../../../source-files/024-MDSYS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x10005a5d8` | `MIDI_SYS::GetMIDITime()` | method | `unknown_return_t` **slot** | none | [24](../../../source-files/024-MDSYS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x10005a71c` | `MIDI_SYS::TransmitPacketNow(emidi::MIDIPACKET const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [24](../../../source-files/024-MDSYS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x10005a7d4` | `MIDI_SYS::AllNotesOff(bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [24](../../../source-files/024-MDSYS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x10005a898` | `MIDI_SYS::DoBackgroundTasks()` | method | `unknown_return_t` **slot** | none | [24](../../../source-files/024-MDSYS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x10005a958` | `MIDI_SYS::SetMIDITimer(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [24](../../../source-files/024-MDSYS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x10005a9f8` | `MIDI_SYS::StartMIDI(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [24](../../../source-files/024-MDSYS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x10005aaac` | `MIDI_SYS::Activate()` | method | `unknown_return_t` **slot** | none | [24](../../../source-files/024-MDSYS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x10005abc4` | `MIDI_SYS::StopMIDI()` | method | `unknown_return_t` **slot** | none | [24](../../../source-files/024-MDSYS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x10005ac4c` | `MIDI_SYS::Reset()` | method | `unknown_return_t` **slot** | none | [24](../../../source-files/024-MDSYS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x10005aca4` | `MIDI_SYS::GetFirstDeviceIDForVirtChan(short, short*, int*, ComplexID*, short*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [24](../../../source-files/024-MDSYS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x10005ae18` | `MIDI_SYS::GetCountOfDevicesForVirtChannel(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [24](../../../source-files/024-MDSYS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x10005aecc` | `MIDI_SYS::VirtChanMapsToDeviceID(short, int, short*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [24](../../../source-files/024-MDSYS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x10005af78` | `MIDI_SYS::GetVirtualChannel(short*, short, int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [24](../../../source-files/024-MDSYS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x10005b064` | `MIDI_SYS::ResetOutputState()` | method | `unknown_return_t` **slot** | none | [24](../../../source-files/024-MDSYS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x10005b068` | `MIDI_SYS::Engage()` | method | `unknown_return_t` **slot** | none | [24](../../../source-files/024-MDSYS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x10005b070` | `MIDI_SYS::Disengage()` | method | `unknown_return_t` **slot** | none | [24](../../../source-files/024-MDSYS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x10005b074` | `MIDI_SYS::OKToSend()` | method | `unknown_return_t` **slot** | none | [24](../../../source-files/024-MDSYS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x10005b07c` | `MIDI_SYS::CheckDeviceConnections(CHECKDEVICE_ALERT_TYPE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [24](../../../source-files/024-MDSYS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:24` |
 
 <a id="header"></a>
 

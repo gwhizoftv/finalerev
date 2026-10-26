@@ -1,10 +1,14 @@
 # `FC_2012ConversionFileHandler`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 4, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 220 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -25,13 +29,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100054d4c` | `FC_2012ConversionFileHandler::FC_2012ConversionFileHandler()` | constructor | none | none | [19](../../../source-files/019-DOMENUCOMMAND.CPP.md) |
-| `0x1002ce73c` | `FC_2012ConversionFileHandler::ConvertFileToFinale2012Markup(ENIGMAFILE&, bool, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [154](../../../source-files/154-PLAYBACK.CPP.md) |
-| `0x1002cea0c` | `FC_2012ConversionFileHandler::IsConverterFileType(EFILE_TYPE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [154](../../../source-files/154-PLAYBACK.CPP.md) |
-| `0x1002cea30` | `FC_2012ConversionFileHandler::CleanUp(ENIGMAFILE&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [154](../../../source-files/154-PLAYBACK.CPP.md) |
-| `0x1002ceb8c` | `FC_2012ConversionFileHandler::ExportCurrentDocumentToFinale2012()` | method | `unknown_return_t` **slot** | none | [154](../../../source-files/154-PLAYBACK.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100054d4c` | `FC_2012ConversionFileHandler::FC_2012ConversionFileHandler()` | constructor | none | none | [19](../../../source-files/019-DOMENUCOMMAND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:19` |
+| `0x1002ce73c` | `FC_2012ConversionFileHandler::ConvertFileToFinale2012Markup(ENIGMAFILE&, bool, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [154](../../../source-files/154-PLAYBACK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:154` |
+| `0x1002cea0c` | `FC_2012ConversionFileHandler::IsConverterFileType(EFILE_TYPE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [154](../../../source-files/154-PLAYBACK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:154` |
+| `0x1002cea30` | `FC_2012ConversionFileHandler::CleanUp(ENIGMAFILE&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [154](../../../source-files/154-PLAYBACK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:154` |
+| `0x1002ceb8c` | `FC_2012ConversionFileHandler::ExportCurrentDocumentToFinale2012()` | method | `unknown_return_t` **slot** | none | [154](../../../source-files/154-PLAYBACK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:154` |
 
 <a id="header"></a>
 

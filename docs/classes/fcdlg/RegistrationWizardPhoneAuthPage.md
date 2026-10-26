@@ -1,10 +1,14 @@
 # `fcdlg::RegistrationWizardPhoneAuthPage`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 8, destructor 2, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 120 bytes (allocation) | `operator new(120)` before its constructor |
 | Polymorphic | yes: vtable `0x1028ec388`, 84 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCWizardPage` (public) | typeinfo |
@@ -107,18 +111,18 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1004b87cc` | `fcdlg::RegistrationWizardPhoneAuthPage::RegistrationWizardPhoneAuthPage()` | constructor | none | none | [277](../../source-files/277-MIDIEDIT.CPP.md) |
-| `0x1004b87fc` | `fcdlg::RegistrationWizardPhoneAuthPage::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [277](../../source-files/277-MIDIEDIT.CPP.md) |
-| `0x1004b8804` | `fcdlg::RegistrationWizardPhoneAuthPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [277](../../source-files/277-MIDIEDIT.CPP.md) |
-| `0x1004b8808` | `fcdlg::RegistrationWizardPhoneAuthPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [277](../../source-files/277-MIDIEDIT.CPP.md) |
-| `0x1004b8954` | `fcdlg::RegistrationWizardPhoneAuthPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [277](../../source-files/277-MIDIEDIT.CPP.md) |
-| `0x1004b895c` | `fcdlg::RegistrationWizardPhoneAuthPage::OnWizardFinish()` | method | `unknown_return_t` **slot** | none | [277](../../source-files/277-MIDIEDIT.CPP.md) |
-| `0x1004b8b48` | `fcdlg::RegistrationWizardPhoneAuthPage::OnCancel()` | method | `unknown_return_t` **slot** | none | [277](../../source-files/277-MIDIEDIT.CPP.md) |
-| `0x1004b8b4c` | `fcdlg::RegistrationWizardPhoneAuthPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [277](../../source-files/277-MIDIEDIT.CPP.md) |
-| `0x1004b8b80` | `fcdlg::RegistrationWizardPhoneAuthPage::OnUrlButtonClicked()` | method | `unknown_return_t` **slot** | none | [277](../../source-files/277-MIDIEDIT.CPP.md) |
-| `0x1004b8c10` | `fcdlg::RegistrationWizardPhoneAuthPage::~RegistrationWizardPhoneAuthPage()` | destructor | none | none | [277](../../source-files/277-MIDIEDIT.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1004b87cc` | `fcdlg::RegistrationWizardPhoneAuthPage::RegistrationWizardPhoneAuthPage()` | constructor | none | none | [277](../../source-files/277-MIDIEDIT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:277` |
+| `0x1004b87fc` | `fcdlg::RegistrationWizardPhoneAuthPage::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [277](../../source-files/277-MIDIEDIT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:277` |
+| `0x1004b8804` | `fcdlg::RegistrationWizardPhoneAuthPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [277](../../source-files/277-MIDIEDIT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:277` |
+| `0x1004b8808` | `fcdlg::RegistrationWizardPhoneAuthPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [277](../../source-files/277-MIDIEDIT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:277` |
+| `0x1004b8954` | `fcdlg::RegistrationWizardPhoneAuthPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [277](../../source-files/277-MIDIEDIT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:277` |
+| `0x1004b895c` | `fcdlg::RegistrationWizardPhoneAuthPage::OnWizardFinish()` | method | `unknown_return_t` **slot** | none | [277](../../source-files/277-MIDIEDIT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:277` |
+| `0x1004b8b48` | `fcdlg::RegistrationWizardPhoneAuthPage::OnCancel()` | method | `unknown_return_t` **slot** | none | [277](../../source-files/277-MIDIEDIT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:277` |
+| `0x1004b8b4c` | `fcdlg::RegistrationWizardPhoneAuthPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [277](../../source-files/277-MIDIEDIT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:277` |
+| `0x1004b8b80` | `fcdlg::RegistrationWizardPhoneAuthPage::OnUrlButtonClicked()` | method | `unknown_return_t` **slot** | none | [277](../../source-files/277-MIDIEDIT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:277` |
+| `0x1004b8c10` | `fcdlg::RegistrationWizardPhoneAuthPage::~RegistrationWizardPhoneAuthPage()` | destructor | none | none | [277](../../source-files/277-MIDIEDIT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:277` |
 
 <a id="header"></a>
 

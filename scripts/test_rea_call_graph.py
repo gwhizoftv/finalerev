@@ -1,10 +1,14 @@
 """Focused hermetic checks for REA evidence normalization, not a product suite."""
 import unittest
+from unittest.mock import patch
+import hashlib
+import io
 import json
+import tarfile
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
-from rea_call_graph import BASELINE, Graph, SLICE_SHA, apply_notes, cells, extract_evidence, read_notes, reference_edges, sha256, unpack
+from rea_call_graph import BASELINE, Graph, SLICE_SHA, apply_notes, baseline_documents, cells, extract_evidence, read_notes, reference_edges, sha256, unpack
 
 
 def identity(address):
@@ -30,6 +34,29 @@ def response(operation, args, data, coverage=None):
 
 
 class ReaGraphTests(unittest.TestCase):
+    def test_documentation_reads_and_verifies_the_pinned_git_blobs(self):
+        name, content = 'docs/CLASSES.md', b'# Original pinned facts\n'
+        digest = hashlib.sha1(f'blob {len(content)}\0'.encode() + content).hexdigest()
+        archive = io.BytesIO()
+        with tarfile.open(fileobj=archive, mode='w') as tar:
+            member = tarfile.TarInfo(name)
+            member.size = len(content)
+            tar.addfile(member, io.BytesIO(content))
+        tree = f'100644 blob {digest}\t{name}\n'
+        baseline_documents.cache_clear()
+        try:
+            with patch('rea_call_graph.subprocess.check_output', side_effect=[tree, archive.getvalue()]), \
+                    patch('rea_call_graph.ROOT', Path('/nonexistent-working-copy')):
+                docs, hashes = baseline_documents()
+                self.assertEqual(docs[name], content)
+                self.assertEqual(hashes[name], digest)
+            baseline_documents.cache_clear()
+            with patch('rea_call_graph.subprocess.check_output', side_effect=[tree.replace(digest, '0' * 40), archive.getvalue()]):
+                with self.assertRaisesRegex(ValueError, 'Documentation differs from pinned baseline'):
+                    baseline_documents()
+        finally:
+            baseline_documents.cache_clear()
+
     def graph(self):
         return Graph({"functions": [{"address": "0x1000", "aliases": ["first"]},
                                      {"address": "0x2000", "aliases": ["template<A>", "template<B>"]}]})

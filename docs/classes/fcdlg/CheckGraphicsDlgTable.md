@@ -1,10 +1,14 @@
 # `fcdlg::CheckGraphicsDlgTable`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 9, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x10290a958`, 21 slots in its first group | decoded vtable |
 | Base classes | `UDlgTable` (public) | typeinfo |
@@ -44,18 +48,18 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1001758bc` | `fcdlg::CheckGraphicsDlgTable::~CheckGraphicsDlgTable()` | destructor | none | none | [82](../../source-files/082-PartFormatting.cpp.md) |
-| `0x100940778` | `fcdlg::CheckGraphicsDlgTable::CanDoAttributes(UTableCell const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../source-files/560-DocumentOptions.cpp.md) |
-| `0x100940940` | `fcdlg::CheckGraphicsDlgTable::DoDoubleClick(UTableCell const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../source-files/560-DocumentOptions.cpp.md) |
-| `0x100940a1c` | `fcdlg::CheckGraphicsDlgTable::EditCell(UTableCell const&, bool, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [560](../../source-files/560-DocumentOptions.cpp.md) |
-| `0x100940da0` | `fcdlg::CheckGraphicsDlgTable::CalcInitialSize(short&, short&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [560](../../source-files/560-DocumentOptions.cpp.md) |
-| `0x100940db0` | `fcdlg::CheckGraphicsDlgTable::SetColumnWidths()` | method | `unknown_return_t` **slot** | none | [560](../../source-files/560-DocumentOptions.cpp.md) |
-| `0x100940e60` | `fcdlg::CheckGraphicsDlgTable::SetInitialOptions()` | method | `unknown_return_t` **slot** | none | [560](../../source-files/560-DocumentOptions.cpp.md) |
-| `0x100940e90` | `fcdlg::CheckGraphicsDlgTable::SetInitialTitles()` | method | `unknown_return_t` **slot** | none | [560](../../source-files/560-DocumentOptions.cpp.md) |
-| `0x100940ee0` | `fcdlg::CheckGraphicsDlgTable::IsLinkedOrMissing(UTableCell const&, bool&, bool&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [560](../../source-files/560-DocumentOptions.cpp.md) |
-| `0x100940ff8` | `fcdlg::CheckGraphicsDlgTable::SetRowFromGraphic(short, XGraphic const&, GraphicID const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [560](../../source-files/560-DocumentOptions.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1001758bc` | `fcdlg::CheckGraphicsDlgTable::~CheckGraphicsDlgTable()` | destructor | none | none | [82](../../source-files/082-PartFormatting.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:82` |
+| `0x100940778` | `fcdlg::CheckGraphicsDlgTable::CanDoAttributes(UTableCell const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x100940940` | `fcdlg::CheckGraphicsDlgTable::DoDoubleClick(UTableCell const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x100940a1c` | `fcdlg::CheckGraphicsDlgTable::EditCell(UTableCell const&, bool, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [560](../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x100940da0` | `fcdlg::CheckGraphicsDlgTable::CalcInitialSize(short&, short&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [560](../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x100940db0` | `fcdlg::CheckGraphicsDlgTable::SetColumnWidths()` | method | `unknown_return_t` **slot** | none | [560](../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x100940e60` | `fcdlg::CheckGraphicsDlgTable::SetInitialOptions()` | method | `unknown_return_t` **slot** | none | [560](../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x100940e90` | `fcdlg::CheckGraphicsDlgTable::SetInitialTitles()` | method | `unknown_return_t` **slot** | none | [560](../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x100940ee0` | `fcdlg::CheckGraphicsDlgTable::IsLinkedOrMissing(UTableCell const&, bool&, bool&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [560](../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x100940ff8` | `fcdlg::CheckGraphicsDlgTable::SetRowFromGraphic(short, XGraphic const&, GraphicID const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [560](../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:560` |
 
 <a id="header"></a>
 

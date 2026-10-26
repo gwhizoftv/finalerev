@@ -1,10 +1,14 @@
 # `VirtualInstrumentSetupState`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | constructor 4, destructor 2, method 2, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 10,452 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -31,14 +35,14 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10088ef68` | `VirtualInstrumentSetupState::VirtualInstrumentSetupState()` | constructor | none | none | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x10088f1d0` | `VirtualInstrumentSetupState::~VirtualInstrumentSetupState()` | destructor | none | none | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x10088f240` | `VirtualInstrumentSetupState::VirtualInstrumentSetupState(VirtualInstrumentSetupState const&)` | constructor | none | `a1` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x10088f588` | `VirtualInstrumentSetupState::operator=(VirtualInstrumentSetupState const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x10088f788` | `VirtualInstrumentSetupState::LoadFromDatabase()` | method | `unknown_return_t` **slot** | none | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x10088f850` | `VirtualInstrumentSetupState::GetFxInfoSet()` | method | `unknown_return_t` **slot** | none | [530](../../../source-files/530-EXDATA.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10088ef68` | `VirtualInstrumentSetupState::VirtualInstrumentSetupState()` | constructor | none | none | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x10088f1d0` | `VirtualInstrumentSetupState::~VirtualInstrumentSetupState()` | destructor | none | none | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x10088f240` | `VirtualInstrumentSetupState::VirtualInstrumentSetupState(VirtualInstrumentSetupState const&)` | constructor | none | `a1` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x10088f588` | `VirtualInstrumentSetupState::operator=(VirtualInstrumentSetupState const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x10088f788` | `VirtualInstrumentSetupState::LoadFromDatabase()` | method | `unknown_return_t` **slot** | none | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x10088f850` | `VirtualInstrumentSetupState::GetFxInfoSet()` | method | `unknown_return_t` **slot** | none | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
 
 <a id="header"></a>
 

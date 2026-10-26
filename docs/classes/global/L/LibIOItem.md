@@ -1,10 +1,14 @@
 # `LibIOItem`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | template instantiation 2, constructor 1, destructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 64 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -25,12 +29,12 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1007ad4c8` | `LibIOItem::LibIOItem<FinUString>(FinUString, unsigned long)` | template instantiation | `unknown_return_t` **slot** | `a1`, `a2` **slots** (not declared: it is an instantiation of a member template) | [463](../../../source-files/463-LyricOptions.cpp.md) |
-| `0x100a4f0d8` | `LibIOItem::LibIOItem<GuideList>(GuideList, unsigned long)` | template instantiation | `unknown_return_t` **slot** | `a1`, `a2` **slots** (not declared: it is an instantiation of a member template) | [603](../../../source-files/603-GridGuideOptions.cpp.md) |
-| `0x100ab7308` | `LibIOItem::LibIOItem(unsigned long, unsigned long)` | constructor | none | `a1`, `a2` **slots** | [622](../../../source-files/622-AugmentationDotOptions.cpp.md) |
-| `0x100ab79c8` | `LibIOItem::~LibIOItem()` | destructor | none | none | [622](../../../source-files/622-AugmentationDotOptions.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1007ad4c8` | `LibIOItem::LibIOItem<FinUString>(FinUString, unsigned long)` | template instantiation | `unknown_return_t` **slot** | `a1`, `a2` **slots** (not declared: it is an instantiation of a member template) | [463](../../../source-files/463-LyricOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:463` |
+| `0x100a4f0d8` | `LibIOItem::LibIOItem<GuideList>(GuideList, unsigned long)` | template instantiation | `unknown_return_t` **slot** | `a1`, `a2` **slots** (not declared: it is an instantiation of a member template) | [603](../../../source-files/603-GridGuideOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:603` |
+| `0x100ab7308` | `LibIOItem::LibIOItem(unsigned long, unsigned long)` | constructor | none | `a1`, `a2` **slots** | [622](../../../source-files/622-AugmentationDotOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:622` |
+| `0x100ab79c8` | `LibIOItem::~LibIOItem()` | destructor | none | none | [622](../../../source-files/622-AugmentationDotOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:622` |
 
 <a id="header"></a>
 

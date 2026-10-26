@@ -1,10 +1,14 @@
 # `edlg::SlurPlacementData`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 12, constructor 1, destructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 5,452 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -48,22 +52,22 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1004b9c44` | `edlg::SlurPlacementData::RestoreDocConnectStyles() const` | method | `unknown_return_t` **slot** | none | [277](../../source-files/277-MIDIEDIT.CPP.md) |
-| `0x1004b9df8` | `edlg::SlurPlacementData::CheckDependencies() const` | method | `unknown_return_t` **slot** | none | [277](../../source-files/277-MIDIEDIT.CPP.md) |
-| `0x1004ba180` | `edlg::SlurPlacementData::PaintSlurEditFrame(ECNTL)` | method | `unknown_return_t` **slot** | `a1` **slots** | [277](../../source-files/277-MIDIEDIT.CPP.md) |
-| `0x1004ba240` | `edlg::SlurPlacementData::PaintSlurEditFrame2(ECNTL)` | method | `unknown_return_t` **slot** | `a1` **slots** | [277](../../source-files/277-MIDIEDIT.CPP.md) |
-| `0x1004bafdc` | `edlg::SlurPlacementData::GetSafeIndex() const` | method | `unknown_return_t` **slot** | none | [277](../../source-files/277-MIDIEDIT.CPP.md) |
-| `0x1004bb0ac` | `edlg::SlurPlacementData::SetCurrentDrawContext()` | method | `unknown_return_t` **slot** | none | [277](../../source-files/277-MIDIEDIT.CPP.md) |
-| `0x1004bb32c` | `edlg::SlurPlacementData::CommitEditText(short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [277](../../source-files/277-MIDIEDIT.CPP.md) |
-| `0x1004bb554` | `edlg::SlurPlacementData::DisplayDefaultsForCurrentPict() const` | method | `unknown_return_t` **slot** | none | [277](../../source-files/277-MIDIEDIT.CPP.md) |
-| `0x1004bb768` | `edlg::SlurPlacementData::SetDescriptionText() const` | method | `unknown_return_t` **slot** | none | [277](../../source-files/277-MIDIEDIT.CPP.md) |
-| `0x1004bb9d4` | `edlg::SlurPlacementData::ExtractDefaultsForCurrentPict() const` | method | `unknown_return_t` **slot** | none | [277](../../source-files/277-MIDIEDIT.CPP.md) |
-| `0x1004bba28` | `edlg::SlurPlacementData::SaveDocConnectStyles()` | method | `unknown_return_t` **slot** | none | [277](../../source-files/277-MIDIEDIT.CPP.md) |
-| `0x1004bbc04` | `edlg::SlurPlacementData::ResetOneConnectStyle() const` | method | `unknown_return_t` **slot** | none | [277](../../source-files/277-MIDIEDIT.CPP.md) |
-| `0x1004bc694` | `edlg::SlurPlacementData::SlurPlacementData()` | constructor | none | none | [277](../../source-files/277-MIDIEDIT.CPP.md) |
-| `0x1004bc8d0` | `edlg::SlurPlacementData::~SlurPlacementData()` | destructor | none | none | [277](../../source-files/277-MIDIEDIT.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1004b9c44` | `edlg::SlurPlacementData::RestoreDocConnectStyles() const` | method | `unknown_return_t` **slot** | none | [277](../../source-files/277-MIDIEDIT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:277` |
+| `0x1004b9df8` | `edlg::SlurPlacementData::CheckDependencies() const` | method | `unknown_return_t` **slot** | none | [277](../../source-files/277-MIDIEDIT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:277` |
+| `0x1004ba180` | `edlg::SlurPlacementData::PaintSlurEditFrame(ECNTL)` | method | `unknown_return_t` **slot** | `a1` **slots** | [277](../../source-files/277-MIDIEDIT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:277` |
+| `0x1004ba240` | `edlg::SlurPlacementData::PaintSlurEditFrame2(ECNTL)` | method | `unknown_return_t` **slot** | `a1` **slots** | [277](../../source-files/277-MIDIEDIT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:277` |
+| `0x1004bafdc` | `edlg::SlurPlacementData::GetSafeIndex() const` | method | `unknown_return_t` **slot** | none | [277](../../source-files/277-MIDIEDIT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:277` |
+| `0x1004bb0ac` | `edlg::SlurPlacementData::SetCurrentDrawContext()` | method | `unknown_return_t` **slot** | none | [277](../../source-files/277-MIDIEDIT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:277` |
+| `0x1004bb32c` | `edlg::SlurPlacementData::CommitEditText(short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [277](../../source-files/277-MIDIEDIT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:277` |
+| `0x1004bb554` | `edlg::SlurPlacementData::DisplayDefaultsForCurrentPict() const` | method | `unknown_return_t` **slot** | none | [277](../../source-files/277-MIDIEDIT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:277` |
+| `0x1004bb768` | `edlg::SlurPlacementData::SetDescriptionText() const` | method | `unknown_return_t` **slot** | none | [277](../../source-files/277-MIDIEDIT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:277` |
+| `0x1004bb9d4` | `edlg::SlurPlacementData::ExtractDefaultsForCurrentPict() const` | method | `unknown_return_t` **slot** | none | [277](../../source-files/277-MIDIEDIT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:277` |
+| `0x1004bba28` | `edlg::SlurPlacementData::SaveDocConnectStyles()` | method | `unknown_return_t` **slot** | none | [277](../../source-files/277-MIDIEDIT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:277` |
+| `0x1004bbc04` | `edlg::SlurPlacementData::ResetOneConnectStyle() const` | method | `unknown_return_t` **slot** | none | [277](../../source-files/277-MIDIEDIT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:277` |
+| `0x1004bc694` | `edlg::SlurPlacementData::SlurPlacementData()` | constructor | none | none | [277](../../source-files/277-MIDIEDIT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:277` |
+| `0x1004bc8d0` | `edlg::SlurPlacementData::~SlurPlacementData()` | destructor | none | none | [277](../../source-files/277-MIDIEDIT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:277` |
 
 <a id="header"></a>
 

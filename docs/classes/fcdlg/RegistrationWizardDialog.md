@@ -1,10 +1,14 @@
 # `fcdlg::RegistrationWizardDialog`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | destructor 3, constructor 1, method 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 144 bytes | |
 | Polymorphic | yes: vtable `0x1028da3e8`, 46 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinPropertySheet` (public) | typeinfo |
@@ -76,11 +80,11 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10022fba4` | `fcdlg::RegistrationWizardDialog::RegistrationWizardDialog()` | constructor | none | none | [128](../../source-files/128-OPNPLAMB.CPP.md) |
-| `0x10022fc60` | `fcdlg::RegistrationWizardDialog::~RegistrationWizardDialog()` | destructor | none | none | [128](../../source-files/128-OPNPLAMB.CPP.md) |
-| `0x100230098` | `fcdlg::RegistrationWizardDialog::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [128](../../source-files/128-OPNPLAMB.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10022fba4` | `fcdlg::RegistrationWizardDialog::RegistrationWizardDialog()` | constructor | none | none | [128](../../source-files/128-OPNPLAMB.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:128` |
+| `0x10022fc60` | `fcdlg::RegistrationWizardDialog::~RegistrationWizardDialog()` | destructor | none | none | [128](../../source-files/128-OPNPLAMB.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:128` |
+| `0x100230098` | `fcdlg::RegistrationWizardDialog::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [128](../../source-files/128-OPNPLAMB.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:128` |
 
 <a id="header"></a>
 

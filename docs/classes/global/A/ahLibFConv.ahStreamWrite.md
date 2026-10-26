@@ -1,10 +1,14 @@
 # `ahLibFConv::ahStreamWrite`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 8, constructor 2, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 104 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -34,18 +38,18 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100153418` | `ahLibFConv::ahStreamWrite::ahStreamWrite()` | constructor | none | none | [75](../../../source-files/075-TBDESDLG.CPP.md) |
-| `0x1001534f4` | `ahLibFConv::ahStreamWrite::~ahStreamWrite()` | destructor | none | none | [75](../../../source-files/075-TBDESDLG.CPP.md) |
-| `0x100153564` | `ahLibFConv::ahStreamWrite::Close()` | method | `unknown_return_t` **slot** | none | [75](../../../source-files/075-TBDESDLG.CPP.md) |
-| `0x1001537d8` | `ahLibFConv::ahStreamWrite::OpenForWrite(ahLibFConv::ahFile*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [75](../../../source-files/075-TBDESDLG.CPP.md) |
-| `0x100153a08` | `ahLibFConv::ahStreamWrite::ptStreamThread(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [75](../../../source-files/075-TBDESDLG.CPP.md) |
-| `0x100153a74` | `ahLibFConv::ahStreamWrite::OpenForRead(ahLibFConv::ahFile*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [75](../../../source-files/075-TBDESDLG.CPP.md) |
-| `0x100153c94` | `ahLibFConv::ahStreamWrite::DoStreamRead()` | method | `unknown_return_t` **slot** | none | [75](../../../source-files/075-TBDESDLG.CPP.md) |
-| `0x100153e14` | `ahLibFConv::ahStreamWrite::Write(unsigned char const*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [75](../../../source-files/075-TBDESDLG.CPP.md) |
-| `0x100153fd4` | `ahLibFConv::ahStreamWrite::Read(unsigned char*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [75](../../../source-files/075-TBDESDLG.CPP.md) |
-| `0x100154160` | `ahLibFConv::ahStreamWrite::DoStreamWrite()` | method | `unknown_return_t` **slot** | none | [75](../../../source-files/075-TBDESDLG.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100153418` | `ahLibFConv::ahStreamWrite::ahStreamWrite()` | constructor | none | none | [75](../../../source-files/075-TBDESDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:75` |
+| `0x1001534f4` | `ahLibFConv::ahStreamWrite::~ahStreamWrite()` | destructor | none | none | [75](../../../source-files/075-TBDESDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:75` |
+| `0x100153564` | `ahLibFConv::ahStreamWrite::Close()` | method | `unknown_return_t` **slot** | none | [75](../../../source-files/075-TBDESDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:75` |
+| `0x1001537d8` | `ahLibFConv::ahStreamWrite::OpenForWrite(ahLibFConv::ahFile*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [75](../../../source-files/075-TBDESDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:75` |
+| `0x100153a08` | `ahLibFConv::ahStreamWrite::ptStreamThread(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [75](../../../source-files/075-TBDESDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:75` |
+| `0x100153a74` | `ahLibFConv::ahStreamWrite::OpenForRead(ahLibFConv::ahFile*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [75](../../../source-files/075-TBDESDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:75` |
+| `0x100153c94` | `ahLibFConv::ahStreamWrite::DoStreamRead()` | method | `unknown_return_t` **slot** | none | [75](../../../source-files/075-TBDESDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:75` |
+| `0x100153e14` | `ahLibFConv::ahStreamWrite::Write(unsigned char const*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [75](../../../source-files/075-TBDESDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:75` |
+| `0x100153fd4` | `ahLibFConv::ahStreamWrite::Read(unsigned char*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [75](../../../source-files/075-TBDESDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:75` |
+| `0x100154160` | `ahLibFConv::ahStreamWrite::DoStreamWrite()` | method | `unknown_return_t` **slot** | none | [75](../../../source-files/075-TBDESDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:75` |
 
 <a id="header"></a>
 

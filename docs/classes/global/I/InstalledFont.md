@@ -1,10 +1,14 @@
 # `InstalledFont`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | destructor 3, method 3, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028eefd0`, 4 slots in its first group | decoded vtable |
 | Base classes | `std::__1::enable_shared_from_this<InstalledFont>` (public, offset 8) | typeinfo |
@@ -27,13 +31,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1005071c4` | `InstalledFont::~InstalledFont()` | destructor | none | none | [301](../../../source-files/301-READMIDI.CPP.md) |
-| `0x100a66f64` | `InstalledFont::InstalledFont(InstalledFont::ProtectedConstructionParams const&)` | constructor | none | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a6701c` | `InstalledFont::setInstalledFontContext() const` | method | `unknown_return_t` **slot** | none | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a670b4` | `InstalledFont::isCodePointInLegacyFontSymbolPUA(unsigned int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a670c8` | `InstalledFont::isCodePointInASCIIRange(unsigned int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1005071c4` | `InstalledFont::~InstalledFont()` | destructor | none | none | [301](../../../source-files/301-READMIDI.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x100a66f64` | `InstalledFont::InstalledFont(InstalledFont::ProtectedConstructionParams const&)` | constructor | none | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a6701c` | `InstalledFont::setInstalledFontContext() const` | method | `unknown_return_t` **slot** | none | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a670b4` | `InstalledFont::isCodePointInLegacyFontSymbolPUA(unsigned int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a670c8` | `InstalledFont::isCodePointInASCIIRange(unsigned int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
 
 <a id="header"></a>
 

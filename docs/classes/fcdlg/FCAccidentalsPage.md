@@ -1,10 +1,14 @@
 # `fcdlg::FCAccidentalsPage`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 15, destructor 3, constructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 105 bytes | |
 | Polymorphic | yes: vtable `0x102905db8`, 86 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinOptionPropertyPage` (public) | typeinfo |
@@ -116,25 +120,25 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1008a882c` | `fcdlg::FCAccidentalsPage::FCAccidentalsPage()` | constructor | none | none | [531](../../source-files/531-accidentals.cpp.md) |
-| `0x1008a88ac` | `fcdlg::FCAccidentalsPage::LoadAccidentalSettings()` | method | `unknown_return_t` **slot** | none | [531](../../source-files/531-accidentals.cpp.md) |
-| `0x1008a8ce0` | `fcdlg::FCAccidentalsPage::~FCAccidentalsPage()` | destructor | none | none | [531](../../source-files/531-accidentals.cpp.md) |
-| `0x1008a8d40` | `fcdlg::FCAccidentalsPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [531](../../source-files/531-accidentals.cpp.md) |
-| `0x1008a8d44` | `fcdlg::FCAccidentalsPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [531](../../source-files/531-accidentals.cpp.md) |
-| `0x1008a8e1c` | `fcdlg::FCAccidentalsPage::OnSelectCharsButton()` | method | `unknown_return_t` **slot** | none | [531](../../source-files/531-accidentals.cpp.md) |
-| `0x1008a8f70` | `fcdlg::FCAccidentalsPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [531](../../source-files/531-accidentals.cpp.md) |
-| `0x1008a8f88` | `fcdlg::FCAccidentalsPage::ExtractSettings()` | method | `unknown_return_t` **slot** | none | [531](../../source-files/531-accidentals.cpp.md) |
-| `0x1008a905c` | `fcdlg::FCAccidentalsPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [531](../../source-files/531-accidentals.cpp.md) |
-| `0x1008a9080` | `fcdlg::FCAccidentalsPage::InstallSettings()` | method | `unknown_return_t` **slot** | none | [531](../../source-files/531-accidentals.cpp.md) |
-| `0x1008a9218` | `fcdlg::FCAccidentalsPage::OnOK()` | method | `unknown_return_t` **slot** | none | [531](../../source-files/531-accidentals.cpp.md) |
-| `0x1008a921c` | `fcdlg::FCAccidentalsPage::SaveSettings()` | method | `unknown_return_t` **slot** | none | [531](../../source-files/531-accidentals.cpp.md) |
-| `0x1008a97c4` | `fcdlg::FCAccidentalsPage::GetParenAccisAsString() const` | method | `unknown_return_t` **slot** | none | [531](../../source-files/531-accidentals.cpp.md) |
-| `0x1008a990c` | `fcdlg::FCAccidentalsPage::UpdateDependencies() const` | method | `unknown_return_t` **slot** | none | [531](../../source-files/531-accidentals.cpp.md) |
-| `0x1008a9a10` | `fcdlg::FCAccidentalsPage::ProcessParenAccisAsStringCheckbox(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [531](../../source-files/531-accidentals.cpp.md) |
-| `0x1008a9de4` | `fcdlg::FCAccidentalsPage::LoadSettings()` | method | `unknown_return_t` **slot** | none | [531](../../source-files/531-accidentals.cpp.md) |
-| `0x1008a9de8` | `fcdlg::FCAccidentalsPage::RemoveManualAcciPos() const` | method | `unknown_return_t` **slot** | none | [531](../../source-files/531-accidentals.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1008a882c` | `fcdlg::FCAccidentalsPage::FCAccidentalsPage()` | constructor | none | none | [531](../../source-files/531-accidentals.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:531` |
+| `0x1008a88ac` | `fcdlg::FCAccidentalsPage::LoadAccidentalSettings()` | method | `unknown_return_t` **slot** | none | [531](../../source-files/531-accidentals.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:531` |
+| `0x1008a8ce0` | `fcdlg::FCAccidentalsPage::~FCAccidentalsPage()` | destructor | none | none | [531](../../source-files/531-accidentals.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:531` |
+| `0x1008a8d40` | `fcdlg::FCAccidentalsPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [531](../../source-files/531-accidentals.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:531` |
+| `0x1008a8d44` | `fcdlg::FCAccidentalsPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [531](../../source-files/531-accidentals.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:531` |
+| `0x1008a8e1c` | `fcdlg::FCAccidentalsPage::OnSelectCharsButton()` | method | `unknown_return_t` **slot** | none | [531](../../source-files/531-accidentals.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:531` |
+| `0x1008a8f70` | `fcdlg::FCAccidentalsPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [531](../../source-files/531-accidentals.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:531` |
+| `0x1008a8f88` | `fcdlg::FCAccidentalsPage::ExtractSettings()` | method | `unknown_return_t` **slot** | none | [531](../../source-files/531-accidentals.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:531` |
+| `0x1008a905c` | `fcdlg::FCAccidentalsPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [531](../../source-files/531-accidentals.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:531` |
+| `0x1008a9080` | `fcdlg::FCAccidentalsPage::InstallSettings()` | method | `unknown_return_t` **slot** | none | [531](../../source-files/531-accidentals.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:531` |
+| `0x1008a9218` | `fcdlg::FCAccidentalsPage::OnOK()` | method | `unknown_return_t` **slot** | none | [531](../../source-files/531-accidentals.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:531` |
+| `0x1008a921c` | `fcdlg::FCAccidentalsPage::SaveSettings()` | method | `unknown_return_t` **slot** | none | [531](../../source-files/531-accidentals.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:531` |
+| `0x1008a97c4` | `fcdlg::FCAccidentalsPage::GetParenAccisAsString() const` | method | `unknown_return_t` **slot** | none | [531](../../source-files/531-accidentals.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:531` |
+| `0x1008a990c` | `fcdlg::FCAccidentalsPage::UpdateDependencies() const` | method | `unknown_return_t` **slot** | none | [531](../../source-files/531-accidentals.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:531` |
+| `0x1008a9a10` | `fcdlg::FCAccidentalsPage::ProcessParenAccisAsStringCheckbox(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [531](../../source-files/531-accidentals.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:531` |
+| `0x1008a9de4` | `fcdlg::FCAccidentalsPage::LoadSettings()` | method | `unknown_return_t` **slot** | none | [531](../../source-files/531-accidentals.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:531` |
+| `0x1008a9de8` | `fcdlg::FCAccidentalsPage::RemoveManualAcciPos() const` | method | `unknown_return_t` **slot** | none | [531](../../source-files/531-accidentals.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:531` |
 
 ## Static members
 

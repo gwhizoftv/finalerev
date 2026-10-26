@@ -1,10 +1,14 @@
 # `MetatoolOptions`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 9, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 32 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -25,18 +29,18 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1001afed4` | `MetatoolOptions::MetatoolOptions()` | constructor | none | none | [91](../../../source-files/091-MetatoolOptions.cpp.md) |
-| `0x1001afee0` | `MetatoolOptions::GetMetatoolOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [91](../../../source-files/091-MetatoolOptions.cpp.md) |
-| `0x1001aff24` | `MetatoolOptions::SetMetatool(MetatoolOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [91](../../../source-files/091-MetatoolOptions.cpp.md) |
-| `0x1001aff5c` | `MetatoolOptions::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [91](../../../source-files/091-MetatoolOptions.cpp.md) |
-| `0x1001b0038` | `MetatoolOptions::CreateMetatoolOptions(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [91](../../../source-files/091-MetatoolOptions.cpp.md) |
-| `0x1001b01fc` | `MetatoolOptions::Load()` | method | `unknown_return_t` **slot** | none | [91](../../../source-files/091-MetatoolOptions.cpp.md) |
-| `0x1001b0244` | `MetatoolOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [91](../../../source-files/091-MetatoolOptions.cpp.md) |
-| `0x1001b0310` | `MetatoolOptions::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [91](../../../source-files/091-MetatoolOptions.cpp.md) |
-| `0x1001b04b4` | `MetatoolOptions::Reset()` | method | `unknown_return_t` **slot** | none | [91](../../../source-files/091-MetatoolOptions.cpp.md) |
-| `0x1001b050c` | `MetatoolOptions::Save() const` | method | `unknown_return_t` **slot** | none | [91](../../../source-files/091-MetatoolOptions.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1001afed4` | `MetatoolOptions::MetatoolOptions()` | constructor | none | none | [91](../../../source-files/091-MetatoolOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:91` |
+| `0x1001afee0` | `MetatoolOptions::GetMetatoolOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [91](../../../source-files/091-MetatoolOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:91` |
+| `0x1001aff24` | `MetatoolOptions::SetMetatool(MetatoolOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [91](../../../source-files/091-MetatoolOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:91` |
+| `0x1001aff5c` | `MetatoolOptions::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [91](../../../source-files/091-MetatoolOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:91` |
+| `0x1001b0038` | `MetatoolOptions::CreateMetatoolOptions(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [91](../../../source-files/091-MetatoolOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:91` |
+| `0x1001b01fc` | `MetatoolOptions::Load()` | method | `unknown_return_t` **slot** | none | [91](../../../source-files/091-MetatoolOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:91` |
+| `0x1001b0244` | `MetatoolOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [91](../../../source-files/091-MetatoolOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:91` |
+| `0x1001b0310` | `MetatoolOptions::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [91](../../../source-files/091-MetatoolOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:91` |
+| `0x1001b04b4` | `MetatoolOptions::Reset()` | method | `unknown_return_t` **slot** | none | [91](../../../source-files/091-MetatoolOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:91` |
+| `0x1001b050c` | `MetatoolOptions::Save() const` | method | `unknown_return_t` **slot** | none | [91](../../../source-files/091-MetatoolOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:91` |
 
 ## Static members
 

@@ -1,10 +1,14 @@
 # `MIDIPlayList`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 28, destructor 3, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 264 bytes (allocation) | `operator new(264)` before its constructor |
 | Polymorphic | yes: vtable `0x1028fd800`, 17 slots in its first group | decoded vtable |
 | Base classes | `IMIDIPacketSink` (public, offset 0); `IMIDIEventSource` (public, offset 8) | typeinfo |
@@ -40,38 +44,38 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10063d260` | `MIDIPlayList::MIDIPlayList(short)` | constructor | none | `a1` **slots** | [363](../../../source-files/363-PlogueEngineGoverness.cpp.md) |
-| `0x10074edb4` | `MIDIPlayList::~MIDIPlayList()` | destructor | none | none | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) |
-| `0x10074eea8` | `MIDIPlayList::MIDIReset()` | method | `unknown_return_t` **slot** | none | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) |
-| `0x10074eec8` | `MIDIPlayList::GetTempoAtTime(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) |
-| `0x10074f010` | `MIDIPlayList::MillisecondsToScorePPQ(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) |
-| `0x10074f130` | `MIDIPlayList::GetNextPacketIndexAtMillisecond(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) |
-| `0x10074f1e4` | `MIDIPlayList::ScoreTimeToMilliseconds(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) |
-| `0x10074f2d4` | `MIDIPlayList::GetNextPacketIndexAtPPQ(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) |
-| `0x10074f3bc` | `MIDIPlayList::AddMIDIPacketToOutput(PEMIDIEvents*, int, emidi::MIDIPACKET&, double)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) |
-| `0x10074f428` | `MIDIPlayList::SendAllNotesOff(PEMIDIEvents*, int, double)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) |
-| `0x10074f4b8` | `MIDIPlayList::ResetControllersAtPPQ(PEMIDIEvents*, int, double, double)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) |
-| `0x10074f630` | `MIDIPlayList::ResetControllersAtMilliseconds(PEMIDIEvents*, int, double, double)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) |
-| `0x10074f79c` | `MIDIPlayList::RenderRegionPPQ(PEMIDIEvents*, int, double, double, double, double)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) |
-| `0x10074f8bc` | `MIDIPlayList::RenderRegionMilliseconds(PEMIDIEvents*, int, double, double, double)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) |
-| `0x10074f9a4` | `MIDIPlayList::MIDIRender(PEMIDIEvents*, int, PESyncInfo*, double, int, double, int*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) |
-| `0x10074f9c4` | `MIDIPlayList::MIDIRenderPPQ(PEMIDIEvents*, int, PESyncInfo*, double, int, double, int*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) |
-| `0x10074fc34` | `MIDIPlayList::MIDIRenderMilliseconds(PEMIDIEvents*, int, PESyncInfo*, double, int, double, int*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) |
-| `0x10074feac` | `MIDIPlayList::MIDIComplete()` | method | `unknown_return_t` **slot** | none | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) |
-| `0x10074feb4` | `MIDIPlayList::GetMeasureReferenceAtPPQ(double, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) |
-| `0x10074ff6c` | `MIDIPlayList::GetMeasureAndPassReferenceAtPPQ(double, short&, int&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) |
-| `0x100750160` | `MIDIPlayList::GetMillisecondsAtMeasurePass(int, int, int, double&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) |
-| `0x100750230` | `MIDIPlayList::GetLastRenderedScorePPQ()` | method | `unknown_return_t` **slot** | none | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) |
-| `0x1007502c4` | `MIDIPlayList::GetLastRenderedMilliseconds()` | method | `unknown_return_t` **slot** | none | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) |
-| `0x10075034c` | `MIDIPlayList::GetPPQFromScoreTimeAtTempo(double, double)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) |
-| `0x1007503c8` | `MIDIPlayList::MillisecondsToScoreTime(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) |
-| `0x100750404` | `MIDIPlayList::LogMIDIPacketReset()` | method | `unknown_return_t` **slot** | none | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) |
-| `0x100750474` | `MIDIPlayList::LogMIDIPacket(emidi::MIDIPACKET&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) |
-| `0x1007505d8` | `MIDIPlayList::LogMIDIPacketComplete()` | method | `unknown_return_t` **slot** | none | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) |
-| `0x1007509b8` | `MIDIPlayList::GetDocID()` | method | `unknown_return_t` **slot** | none | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) |
-| `0x1007509c0` | `MIDIPlayList::SetClockMode(IMIDIEventSource::ECLOCKMODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10063d260` | `MIDIPlayList::MIDIPlayList(short)` | constructor | none | `a1` **slots** | [363](../../../source-files/363-PlogueEngineGoverness.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:363` |
+| `0x10074edb4` | `MIDIPlayList::~MIDIPlayList()` | destructor | none | none | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:440` |
+| `0x10074eea8` | `MIDIPlayList::MIDIReset()` | method | `unknown_return_t` **slot** | none | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:440` |
+| `0x10074eec8` | `MIDIPlayList::GetTempoAtTime(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:440` |
+| `0x10074f010` | `MIDIPlayList::MillisecondsToScorePPQ(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:440` |
+| `0x10074f130` | `MIDIPlayList::GetNextPacketIndexAtMillisecond(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:440` |
+| `0x10074f1e4` | `MIDIPlayList::ScoreTimeToMilliseconds(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:440` |
+| `0x10074f2d4` | `MIDIPlayList::GetNextPacketIndexAtPPQ(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:440` |
+| `0x10074f3bc` | `MIDIPlayList::AddMIDIPacketToOutput(PEMIDIEvents*, int, emidi::MIDIPACKET&, double)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:440` |
+| `0x10074f428` | `MIDIPlayList::SendAllNotesOff(PEMIDIEvents*, int, double)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:440` |
+| `0x10074f4b8` | `MIDIPlayList::ResetControllersAtPPQ(PEMIDIEvents*, int, double, double)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:440` |
+| `0x10074f630` | `MIDIPlayList::ResetControllersAtMilliseconds(PEMIDIEvents*, int, double, double)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:440` |
+| `0x10074f79c` | `MIDIPlayList::RenderRegionPPQ(PEMIDIEvents*, int, double, double, double, double)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:440` |
+| `0x10074f8bc` | `MIDIPlayList::RenderRegionMilliseconds(PEMIDIEvents*, int, double, double, double)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:440` |
+| `0x10074f9a4` | `MIDIPlayList::MIDIRender(PEMIDIEvents*, int, PESyncInfo*, double, int, double, int*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:440` |
+| `0x10074f9c4` | `MIDIPlayList::MIDIRenderPPQ(PEMIDIEvents*, int, PESyncInfo*, double, int, double, int*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:440` |
+| `0x10074fc34` | `MIDIPlayList::MIDIRenderMilliseconds(PEMIDIEvents*, int, PESyncInfo*, double, int, double, int*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:440` |
+| `0x10074feac` | `MIDIPlayList::MIDIComplete()` | method | `unknown_return_t` **slot** | none | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:440` |
+| `0x10074feb4` | `MIDIPlayList::GetMeasureReferenceAtPPQ(double, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:440` |
+| `0x10074ff6c` | `MIDIPlayList::GetMeasureAndPassReferenceAtPPQ(double, short&, int&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:440` |
+| `0x100750160` | `MIDIPlayList::GetMillisecondsAtMeasurePass(int, int, int, double&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:440` |
+| `0x100750230` | `MIDIPlayList::GetLastRenderedScorePPQ()` | method | `unknown_return_t` **slot** | none | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:440` |
+| `0x1007502c4` | `MIDIPlayList::GetLastRenderedMilliseconds()` | method | `unknown_return_t` **slot** | none | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:440` |
+| `0x10075034c` | `MIDIPlayList::GetPPQFromScoreTimeAtTempo(double, double)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:440` |
+| `0x1007503c8` | `MIDIPlayList::MillisecondsToScoreTime(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:440` |
+| `0x100750404` | `MIDIPlayList::LogMIDIPacketReset()` | method | `unknown_return_t` **slot** | none | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:440` |
+| `0x100750474` | `MIDIPlayList::LogMIDIPacket(emidi::MIDIPACKET&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:440` |
+| `0x1007505d8` | `MIDIPlayList::LogMIDIPacketComplete()` | method | `unknown_return_t` **slot** | none | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:440` |
+| `0x1007509b8` | `MIDIPlayList::GetDocID()` | method | `unknown_return_t` **slot** | none | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:440` |
+| `0x1007509c0` | `MIDIPlayList::SetClockMode(IMIDIEventSource::ECLOCKMODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:440` |
 
 <a id="header"></a>
 

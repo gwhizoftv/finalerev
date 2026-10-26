@@ -1,10 +1,14 @@
 # `MeasNumbRegion_Fin2010b23`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 4, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 244 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -48,13 +52,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100762c5c` | `MeasNumbRegion_Fin2010b23::MeasNumbRegion_Fin2010b23(MeasNumbRegion_PreFin2010b23 const&)` | constructor | none | `a1` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
-| `0x100762f4c` | `MeasNumbRegion_Fin2010b23::SetPrefix(char const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
-| `0x100762f54` | `MeasNumbRegion_Fin2010b23::SetSuffix(char const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
-| `0x100762f5c` | `MeasNumbRegion_Fin2010b23::SetMeasureNumberStyle(MN_STYLE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
-| `0x10076300c` | `MeasNumbRegion_Fin2010b23::SetMeasureNumberTimeStyle(MN_TIME_STYLE, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100762c5c` | `MeasNumbRegion_Fin2010b23::MeasNumbRegion_Fin2010b23(MeasNumbRegion_PreFin2010b23 const&)` | constructor | none | `a1` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
+| `0x100762f4c` | `MeasNumbRegion_Fin2010b23::SetPrefix(char const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
+| `0x100762f54` | `MeasNumbRegion_Fin2010b23::SetSuffix(char const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
+| `0x100762f5c` | `MeasNumbRegion_Fin2010b23::SetMeasureNumberStyle(MN_STYLE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
+| `0x10076300c` | `MeasNumbRegion_Fin2010b23::SetMeasureNumberTimeStyle(MN_TIME_STYLE, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
 
 <a id="header"></a>
 

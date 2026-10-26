@@ -1,10 +1,14 @@
 # `ahLibFConv`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | qualified function 21, template instantiation 5, operator 3 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 40 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -26,37 +30,37 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100153dd8` | `void ahLibFConv::deletePtr<ahLibFConv::ahStreamBuffer>(ahLibFConv::ahStreamBuffer*&)` | template instantiation | `void` | `a1` **slots** (not declared: it is an instantiation of a member template) | [75](../../../source-files/075-TBDESDLG.CPP.md) |
-| `0x1005ea990` | `void ahLibFConv::deletePtr<ahLibFConv::ahMutex_OpaqueMutexData>(ahLibFConv::ahMutex_OpaqueMutexData*&)` | template instantiation | `void` | `a1` **slots** (not declared: it is an instantiation of a member template) | [338](../../../source-files/338-HyperContDataDlg.cpp.md) |
-| `0x100628f6c` | `void ahLibFConv::deletePtr<ahLibFConv::ahThread_OpaqueThreadData>(ahLibFConv::ahThread_OpaqueThreadData*&)` | template instantiation | `void` | `a1` **slots** (not declared: it is an instantiation of a member template) | [359](../../../source-files/359-ViSetupMarkup.cpp.md) |
-| `0x100629058` | `ahLibFConv::ahThread_PrivateCreateThread(ahLibFConv::ahThread_OpaqueThreadData*, int)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [359](../../../source-files/359-ViSetupMarkup.cpp.md) |
-| `0x100629410` | `ahLibFConv::ahThread_PrivateEntry(void*)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [359](../../../source-files/359-ViSetupMarkup.cpp.md) |
-| `0x10065cda0` | `ahLibFConv::delay(long)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [374](../../../source-files/374-HP_Options_Garritan.cpp.md) |
-| `0x10065ce04` | `ahLibFConv::GetOSVersionString()` | qualified function | `unknown_return_t` **slot** | none | [374](../../../source-files/374-HP_Options_Garritan.cpp.md) |
-| `0x10065cfc8` | `ahLibFConv::GetProcessorString()` | qualified function | `unknown_return_t` **slot** | none | [374](../../../source-files/374-HP_Options_Garritan.cpp.md) |
-| `0x10065d19c` | `ahLibFConv::GetCPUSpeed()` | qualified function | `unknown_return_t` **slot** | none | [374](../../../source-files/374-HP_Options_Garritan.cpp.md) |
-| `0x1006c1ef4` | `ahLibFConv::operator+(ahLibFConv::CharString const&, ahLibFConv::CharString const&)` | operator | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [402](../../../source-files/402-ahString.cpp.md) |
-| `0x1006c2008` | `ahLibFConv::operator+(ahLibFConv::CharString const&, char const*)` | operator | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [402](../../../source-files/402-ahString.cpp.md) |
-| `0x1006c2120` | `ahLibFConv::operator+(char const*, ahLibFConv::CharString const&)` | operator | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [402](../../../source-files/402-ahString.cpp.md) |
-| `0x10078a3d8` | `void ahLibFConv::deletePtr<ahLibFConv::ahAudioBufferConverter>(ahLibFConv::ahAudioBufferConverter*&)` | template instantiation | `void` | `a1` **slots** (not declared: it is an instantiation of a member template) | [457](../../../source-files/457-DRAWKEY.CPP.md) |
-| `0x10078a740` | `void ahLibFConv::deletePtr<ahLibFConv::MMFile>(ahLibFConv::MMFile*&)` | template instantiation | `void` | `a1` **slots** (not declared: it is an instantiation of a member template) | [457](../../../source-files/457-DRAWKEY.CPP.md) |
-| `0x1007e281c` | `ahLibFConv::GetAppParentURLRef()` | qualified function | `unknown_return_t` **slot** | none | [479](../../../source-files/479-BeamOptions.cpp.md) |
-| `0x1007e287c` | `ahLibFConv::GetSystemDirectory(ahLibFConv::ahFile&, ahLibFConv::ahFileDirectoryType)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) |
-| `0x1007e2c34` | `ahLibFConv::ahFileFromCFURL(__CFURL const*)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) |
-| `0x1007e2c8c` | `ahLibFConv::ahFileFromFSRef(FSRef const&)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) |
-| `0x1007e2d0c` | `ahLibFConv::ahFileFromFSRefUniStr(FSRef const&, HFSUniStr255 const*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) |
-| `0x1007e2dcc` | `ahLibFConv::ahFileFromCFURLUniStr(__CFURL const*, HFSUniStr255 const*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) |
-| `0x1007e2e88` | `ahLibFConv::ahFileCreateCFURLRef(ahLibFConv::ahFile const&, __CFURL const*&, bool*, bool*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) |
-| `0x1007e3160` | `ahLibFConv::ahFileGetFSRef(ahLibFConv::ahFile const&, FSRef*, bool*, bool*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) |
-| `0x1007e33a4` | `ahLibFConv::ahFileCreateCFURLRef(ahLibFConv::ahFileImpl const&, __CFURL const*&, bool*, bool*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) |
-| `0x1007e38cc` | `ahLibFConv::ExtractDirectory(ahLibFConv::CharString const&)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) |
-| `0x1007e44e4` | `ahLibFConv::ExtractFilePart(ahLibFConv::CharString const&)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) |
-| `0x1007e455c` | `ahLibFConv::ExtractFileExtension(ahLibFConv::CharString const&)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) |
-| `0x1007e5644` | `ahLibFConv::ExtractFileName(ahLibFConv::CharString const&)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) |
-| `0x1007e56b4` | `ahLibFConv::MakeFilePath(ahLibFConv::CharString const&, ahLibFConv::CharString const&)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) |
-| `0x1007e57a0` | `ahLibFConv::GetTempDirectory()` | qualified function | `unknown_return_t` **slot** | none | [479](../../../source-files/479-BeamOptions.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100153dd8` | `void ahLibFConv::deletePtr<ahLibFConv::ahStreamBuffer>(ahLibFConv::ahStreamBuffer*&)` | template instantiation | `void` | `a1` **slots** (not declared: it is an instantiation of a member template) | [75](../../../source-files/075-TBDESDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:75` |
+| `0x1005ea990` | `void ahLibFConv::deletePtr<ahLibFConv::ahMutex_OpaqueMutexData>(ahLibFConv::ahMutex_OpaqueMutexData*&)` | template instantiation | `void` | `a1` **slots** (not declared: it is an instantiation of a member template) | [338](../../../source-files/338-HyperContDataDlg.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:338` |
+| `0x100628f6c` | `void ahLibFConv::deletePtr<ahLibFConv::ahThread_OpaqueThreadData>(ahLibFConv::ahThread_OpaqueThreadData*&)` | template instantiation | `void` | `a1` **slots** (not declared: it is an instantiation of a member template) | [359](../../../source-files/359-ViSetupMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:359` |
+| `0x100629058` | `ahLibFConv::ahThread_PrivateCreateThread(ahLibFConv::ahThread_OpaqueThreadData*, int)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [359](../../../source-files/359-ViSetupMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:359` |
+| `0x100629410` | `ahLibFConv::ahThread_PrivateEntry(void*)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [359](../../../source-files/359-ViSetupMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:359` |
+| `0x10065cda0` | `ahLibFConv::delay(long)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [374](../../../source-files/374-HP_Options_Garritan.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:374` |
+| `0x10065ce04` | `ahLibFConv::GetOSVersionString()` | qualified function | `unknown_return_t` **slot** | none | [374](../../../source-files/374-HP_Options_Garritan.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:374` |
+| `0x10065cfc8` | `ahLibFConv::GetProcessorString()` | qualified function | `unknown_return_t` **slot** | none | [374](../../../source-files/374-HP_Options_Garritan.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:374` |
+| `0x10065d19c` | `ahLibFConv::GetCPUSpeed()` | qualified function | `unknown_return_t` **slot** | none | [374](../../../source-files/374-HP_Options_Garritan.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:374` |
+| `0x1006c1ef4` | `ahLibFConv::operator+(ahLibFConv::CharString const&, ahLibFConv::CharString const&)` | operator | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [402](../../../source-files/402-ahString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:402` |
+| `0x1006c2008` | `ahLibFConv::operator+(ahLibFConv::CharString const&, char const*)` | operator | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [402](../../../source-files/402-ahString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:402` |
+| `0x1006c2120` | `ahLibFConv::operator+(char const*, ahLibFConv::CharString const&)` | operator | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [402](../../../source-files/402-ahString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:402` |
+| `0x10078a3d8` | `void ahLibFConv::deletePtr<ahLibFConv::ahAudioBufferConverter>(ahLibFConv::ahAudioBufferConverter*&)` | template instantiation | `void` | `a1` **slots** (not declared: it is an instantiation of a member template) | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
+| `0x10078a740` | `void ahLibFConv::deletePtr<ahLibFConv::MMFile>(ahLibFConv::MMFile*&)` | template instantiation | `void` | `a1` **slots** (not declared: it is an instantiation of a member template) | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
+| `0x1007e281c` | `ahLibFConv::GetAppParentURLRef()` | qualified function | `unknown_return_t` **slot** | none | [479](../../../source-files/479-BeamOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:479` |
+| `0x1007e287c` | `ahLibFConv::GetSystemDirectory(ahLibFConv::ahFile&, ahLibFConv::ahFileDirectoryType)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:479` |
+| `0x1007e2c34` | `ahLibFConv::ahFileFromCFURL(__CFURL const*)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:479` |
+| `0x1007e2c8c` | `ahLibFConv::ahFileFromFSRef(FSRef const&)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:479` |
+| `0x1007e2d0c` | `ahLibFConv::ahFileFromFSRefUniStr(FSRef const&, HFSUniStr255 const*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:479` |
+| `0x1007e2dcc` | `ahLibFConv::ahFileFromCFURLUniStr(__CFURL const*, HFSUniStr255 const*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:479` |
+| `0x1007e2e88` | `ahLibFConv::ahFileCreateCFURLRef(ahLibFConv::ahFile const&, __CFURL const*&, bool*, bool*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:479` |
+| `0x1007e3160` | `ahLibFConv::ahFileGetFSRef(ahLibFConv::ahFile const&, FSRef*, bool*, bool*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:479` |
+| `0x1007e33a4` | `ahLibFConv::ahFileCreateCFURLRef(ahLibFConv::ahFileImpl const&, __CFURL const*&, bool*, bool*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:479` |
+| `0x1007e38cc` | `ahLibFConv::ExtractDirectory(ahLibFConv::CharString const&)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:479` |
+| `0x1007e44e4` | `ahLibFConv::ExtractFilePart(ahLibFConv::CharString const&)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:479` |
+| `0x1007e455c` | `ahLibFConv::ExtractFileExtension(ahLibFConv::CharString const&)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:479` |
+| `0x1007e5644` | `ahLibFConv::ExtractFileName(ahLibFConv::CharString const&)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:479` |
+| `0x1007e56b4` | `ahLibFConv::MakeFilePath(ahLibFConv::CharString const&, ahLibFConv::CharString const&)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:479` |
+| `0x1007e57a0` | `ahLibFConv::GetTempDirectory()` | qualified function | `unknown_return_t` **slot** | none | [479](../../../source-files/479-BeamOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:479` |
 
 <a id="header"></a>
 

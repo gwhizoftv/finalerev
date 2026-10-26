@@ -1,10 +1,14 @@
 # `fcdlg::FCConvertNoteTypesDlg`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 10, destructor 3, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 284 bytes | |
 | Polymorphic | yes: vtable `0x1029143c0`, 75 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinaleDialog` (public) | typeinfo |
@@ -112,20 +116,20 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100acfb38` | `fcdlg::FCConvertNoteTypesDlg::~FCConvertNoteTypesDlg()` | destructor | none | none | [631](../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100acfb3c` | `fcdlg::FCConvertNoteTypesDlg::FCConvertNoteTypesDlg(EWND)` | constructor | none | `a1` **slots** | [631](../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100acfc10` | `fcdlg::FCConvertNoteTypesDlg::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [631](../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100acfca8` | `fcdlg::FCConvertNoteTypesDlg::OnLayoutMenuSelchange()` | method | `unknown_return_t` **slot** | none | [631](../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100acfd20` | `fcdlg::FCConvertNoteTypesDlg::OnApply()` | method | `unknown_return_t` **slot** | none | [631](../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100acfd98` | `fcdlg::FCConvertNoteTypesDlg::OnValueModified()` | method | `unknown_return_t` **slot** | none | [631](../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100acfdf4` | `fcdlg::FCConvertNoteTypesDlg::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [631](../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100acfe9c` | `fcdlg::FCConvertNoteTypesDlg::InitLayoutMenu()` | method | `unknown_return_t` **slot** | none | [631](../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100acff98` | `fcdlg::FCConvertNoteTypesDlg::DisablePercLayoutControls()` | method | `unknown_return_t` **slot** | none | [631](../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad0084` | `fcdlg::FCConvertNoteTypesDlg::OnOK()` | method | `unknown_return_t` **slot** | none | [631](../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad00f8` | `fcdlg::FCConvertNoteTypesDlg::UpdateCurrentMapName()` | method | `unknown_return_t` **slot** | none | [631](../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad0164` | `fcdlg::FCConvertNoteTypesDlg::UpdateCurrentDrumLibData()` | method | `unknown_return_t` **slot** | none | [631](../../source-files/631-StaffSizeMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100acfb38` | `fcdlg::FCConvertNoteTypesDlg::~FCConvertNoteTypesDlg()` | destructor | none | none | [631](../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100acfb3c` | `fcdlg::FCConvertNoteTypesDlg::FCConvertNoteTypesDlg(EWND)` | constructor | none | `a1` **slots** | [631](../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100acfc10` | `fcdlg::FCConvertNoteTypesDlg::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [631](../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100acfca8` | `fcdlg::FCConvertNoteTypesDlg::OnLayoutMenuSelchange()` | method | `unknown_return_t` **slot** | none | [631](../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100acfd20` | `fcdlg::FCConvertNoteTypesDlg::OnApply()` | method | `unknown_return_t` **slot** | none | [631](../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100acfd98` | `fcdlg::FCConvertNoteTypesDlg::OnValueModified()` | method | `unknown_return_t` **slot** | none | [631](../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100acfdf4` | `fcdlg::FCConvertNoteTypesDlg::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [631](../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100acfe9c` | `fcdlg::FCConvertNoteTypesDlg::InitLayoutMenu()` | method | `unknown_return_t` **slot** | none | [631](../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100acff98` | `fcdlg::FCConvertNoteTypesDlg::DisablePercLayoutControls()` | method | `unknown_return_t` **slot** | none | [631](../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad0084` | `fcdlg::FCConvertNoteTypesDlg::OnOK()` | method | `unknown_return_t` **slot** | none | [631](../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad00f8` | `fcdlg::FCConvertNoteTypesDlg::UpdateCurrentMapName()` | method | `unknown_return_t` **slot** | none | [631](../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad0164` | `fcdlg::FCConvertNoteTypesDlg::UpdateCurrentDrumLibData()` | method | `unknown_return_t` **slot** | none | [631](../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:631` |
 
 <a id="header"></a>
 

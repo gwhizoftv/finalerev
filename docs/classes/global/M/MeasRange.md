@@ -1,10 +1,14 @@
 # `MeasRange`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 9, operator 5, constructor 3 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 12 bytes (exact) | `std::vector<MeasRange>` holds `SIZE_MAX / 12` |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -27,24 +31,24 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1004c4f58` | `MeasRange::MeasRange(MeasPoint const&, MeasPoint const&)` | constructor | none | `a1`, `a2` **slots** | [281](../../../source-files/281-KeySignatureMarkup.cpp.md) |
-| `0x1004c4f7c` | `MeasRange::MeasRange(FINREGION const&)` | constructor | none | `a1` **slots** | [281](../../../source-files/281-KeySignatureMarkup.cpp.md) |
-| `0x1004c4fe4` | `MeasRange::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [281](../../../source-files/281-KeySignatureMarkup.cpp.md) |
-| `0x1004c5018` | `MeasRange::operator==(MeasRange const&) const` | operator | `unknown_return_t` **slot** | `a1` **slots** | [281](../../../source-files/281-KeySignatureMarkup.cpp.md) |
-| `0x1004c5064` | `MeasRange::operator!=(MeasRange const&) const` | operator | `unknown_return_t` **slot** | `a1` **slots** | [281](../../../source-files/281-KeySignatureMarkup.cpp.md) |
-| `0x1004c50b0` | `MeasRange::operator<(MeasRange const&) const` | operator | `unknown_return_t` **slot** | `a1` **slots** | [281](../../../source-files/281-KeySignatureMarkup.cpp.md) |
-| `0x1004c510c` | `MeasRange::operator<=(MeasRange const&) const` | operator | `unknown_return_t` **slot** | `a1` **slots** | [281](../../../source-files/281-KeySignatureMarkup.cpp.md) |
-| `0x1004c5158` | `MeasRange::operator>(MeasRange const&) const` | operator | `unknown_return_t` **slot** | `a1` **slots** | [281](../../../source-files/281-KeySignatureMarkup.cpp.md) |
-| `0x1004c5170` | `MeasRange::CalcRangeDuration() const` | method | `unknown_return_t` **slot** | none | [281](../../../source-files/281-KeySignatureMarkup.cpp.md) |
-| `0x1004c5258` | `MeasRange::CalcMusicRange(MeasPoint const&, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [281](../../../source-files/281-KeySignatureMarkup.cpp.md) |
-| `0x1004c52c4` | `MeasRange::SplitRange(MeasPoint const&, MeasRange&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [281](../../../source-files/281-KeySignatureMarkup.cpp.md) |
-| `0x1004c5370` | `MeasRange::Intersect(MeasRange const&, MeasRange const&, MeasRange*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [281](../../../source-files/281-KeySignatureMarkup.cpp.md) |
-| `0x1004c545c` | `MeasRange::Intersect(FINREGION const&, MeasRange&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [281](../../../source-files/281-KeySignatureMarkup.cpp.md) |
-| `0x1004c54bc` | `MeasRange::Contains(MeasRange const&, MeasRange const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [281](../../../source-files/281-KeySignatureMarkup.cpp.md) |
-| `0x1004c5514` | `MeasRange::Adjacent(MeasRange const&, MeasRange const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [281](../../../source-files/281-KeySignatureMarkup.cpp.md) |
-| `0x1004c55e4` | `MeasRange::Union(MeasRange const&, MeasRange const&, MeasRange*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [281](../../../source-files/281-KeySignatureMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1004c4f58` | `MeasRange::MeasRange(MeasPoint const&, MeasPoint const&)` | constructor | none | `a1`, `a2` **slots** | [281](../../../source-files/281-KeySignatureMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:281` |
+| `0x1004c4f7c` | `MeasRange::MeasRange(FINREGION const&)` | constructor | none | `a1` **slots** | [281](../../../source-files/281-KeySignatureMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:281` |
+| `0x1004c4fe4` | `MeasRange::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [281](../../../source-files/281-KeySignatureMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:281` |
+| `0x1004c5018` | `MeasRange::operator==(MeasRange const&) const` | operator | `unknown_return_t` **slot** | `a1` **slots** | [281](../../../source-files/281-KeySignatureMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:281` |
+| `0x1004c5064` | `MeasRange::operator!=(MeasRange const&) const` | operator | `unknown_return_t` **slot** | `a1` **slots** | [281](../../../source-files/281-KeySignatureMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:281` |
+| `0x1004c50b0` | `MeasRange::operator<(MeasRange const&) const` | operator | `unknown_return_t` **slot** | `a1` **slots** | [281](../../../source-files/281-KeySignatureMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:281` |
+| `0x1004c510c` | `MeasRange::operator<=(MeasRange const&) const` | operator | `unknown_return_t` **slot** | `a1` **slots** | [281](../../../source-files/281-KeySignatureMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:281` |
+| `0x1004c5158` | `MeasRange::operator>(MeasRange const&) const` | operator | `unknown_return_t` **slot** | `a1` **slots** | [281](../../../source-files/281-KeySignatureMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:281` |
+| `0x1004c5170` | `MeasRange::CalcRangeDuration() const` | method | `unknown_return_t` **slot** | none | [281](../../../source-files/281-KeySignatureMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:281` |
+| `0x1004c5258` | `MeasRange::CalcMusicRange(MeasPoint const&, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [281](../../../source-files/281-KeySignatureMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:281` |
+| `0x1004c52c4` | `MeasRange::SplitRange(MeasPoint const&, MeasRange&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [281](../../../source-files/281-KeySignatureMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:281` |
+| `0x1004c5370` | `MeasRange::Intersect(MeasRange const&, MeasRange const&, MeasRange*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [281](../../../source-files/281-KeySignatureMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:281` |
+| `0x1004c545c` | `MeasRange::Intersect(FINREGION const&, MeasRange&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [281](../../../source-files/281-KeySignatureMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:281` |
+| `0x1004c54bc` | `MeasRange::Contains(MeasRange const&, MeasRange const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [281](../../../source-files/281-KeySignatureMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:281` |
+| `0x1004c5514` | `MeasRange::Adjacent(MeasRange const&, MeasRange const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [281](../../../source-files/281-KeySignatureMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:281` |
+| `0x1004c55e4` | `MeasRange::Union(MeasRange const&, MeasRange const&, MeasRange*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [281](../../../source-files/281-KeySignatureMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:281` |
 
 <a id="header"></a>
 

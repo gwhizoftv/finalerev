@@ -1,10 +1,14 @@
 # `eplay::PLAYFILE`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 6, destructor 2, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 1,144 bytes | |
 | Polymorphic | yes: vtable `0x1028e2a78`, 15 slots in its first group | decoded vtable |
 | Base classes | `ENIGMAFILE` (public) | typeinfo |
@@ -46,16 +50,16 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1000b94f4` | `eplay::PLAYFILE::GetPlaybackFileName(eplay::PLAYMODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [40](../../source-files/040-MACFILE.CPP.md) |
-| `0x100232458` | `eplay::PLAYFILE::GetPlayPacket(eplay::GPP_COMMAND, eplay::PLAYPACKET&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [128](../../source-files/128-OPNPLAMB.CPP.md) |
-| `0x1002325d8` | `eplay::PLAYFILE::LoadPlayDiskBuffers()` | method | `unknown_return_t` **slot** | none | [128](../../source-files/128-OPNPLAMB.CPP.md) |
-| `0x100339350` | `eplay::PLAYFILE::~PLAYFILE()` | destructor | none | none | [185](../../source-files/185-MIDIFILE.CPP.md) |
-| `0x10033c580` | `eplay::PLAYFILE::PLAYFILE()` | constructor | none | none | [185](../../source-files/185-MIDIFILE.CPP.md) |
-| `0x1005ba7c4` | `eplay::PLAYFILE::LoadPlayFileFromPlayList()` | method | `unknown_return_t` **slot** | none | [327](../../source-files/327-EdbPlay.CPP.md) |
-| `0x1005e1240` | `eplay::PLAYFILE::do_InitDiskPlayback(bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [337](../../source-files/337-PLAYDISK.CPP.md) |
-| `0x1005e1354` | `eplay::PLAYFILE::InitDiskPlayback(bool, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [337](../../source-files/337-PLAYDISK.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1000b94f4` | `eplay::PLAYFILE::GetPlaybackFileName(eplay::PLAYMODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [40](../../source-files/040-MACFILE.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:40` |
+| `0x100232458` | `eplay::PLAYFILE::GetPlayPacket(eplay::GPP_COMMAND, eplay::PLAYPACKET&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [128](../../source-files/128-OPNPLAMB.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:128` |
+| `0x1002325d8` | `eplay::PLAYFILE::LoadPlayDiskBuffers()` | method | `unknown_return_t` **slot** | none | [128](../../source-files/128-OPNPLAMB.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:128` |
+| `0x100339350` | `eplay::PLAYFILE::~PLAYFILE()` | destructor | none | none | [185](../../source-files/185-MIDIFILE.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:185` |
+| `0x10033c580` | `eplay::PLAYFILE::PLAYFILE()` | constructor | none | none | [185](../../source-files/185-MIDIFILE.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:185` |
+| `0x1005ba7c4` | `eplay::PLAYFILE::LoadPlayFileFromPlayList()` | method | `unknown_return_t` **slot** | none | [327](../../source-files/327-EdbPlay.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:327` |
+| `0x1005e1240` | `eplay::PLAYFILE::do_InitDiskPlayback(bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [337](../../source-files/337-PLAYDISK.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:337` |
+| `0x1005e1354` | `eplay::PLAYFILE::InitDiskPlayback(bool, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [337](../../source-files/337-PLAYDISK.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:337` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `METACHORD`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 11, destructor 2, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028ffed8`, 4 slots in its first group | decoded vtable |
 | Base classes | `METATOOL` (public) | typeinfo |
@@ -27,21 +31,21 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100480c50` | `METACHORD::CreateMetaChord(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [268](../../../source-files/268-OssiaHeaderMarkup.cpp.md) |
-| `0x100480dc0` | `METACHORD::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [268](../../../source-files/268-OssiaHeaderMarkup.cpp.md) |
-| `0x100480e28` | `METACHORD::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [268](../../../source-files/268-OssiaHeaderMarkup.cpp.md) |
-| `0x1007aeb18` | `METACHORD::METACHORD()` | constructor | none | none | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) |
-| `0x1007aeb4c` | `METACHORD::~METACHORD()` | destructor | none | none | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) |
-| `0x1007aeb54` | `METACHORD::LoadMetaToolRecord(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) |
-| `0x1007aeb84` | `METACHORD::SaveMetaToolRecord(unsigned short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) |
-| `0x1007aec1c` | `METACHORD::DeleteMetaToolRecord(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) |
-| `0x1007aec7c` | `METACHORD::SearchForMetaTool(ChordAssign const&, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) |
-| `0x1007aedb0` | `METACHORD::SwapSuffixCMPERS(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) |
-| `0x1007aeedc` | `METACHORD::DeleteAtSuffix(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) |
-| `0x1007aefe8` | `METACHORD::SwapFretIncis(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) |
-| `0x1007af13c` | `METACHORD::DeleteAtFretInci(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100480c50` | `METACHORD::CreateMetaChord(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [268](../../../source-files/268-OssiaHeaderMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:268` |
+| `0x100480dc0` | `METACHORD::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [268](../../../source-files/268-OssiaHeaderMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:268` |
+| `0x100480e28` | `METACHORD::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [268](../../../source-files/268-OssiaHeaderMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:268` |
+| `0x1007aeb18` | `METACHORD::METACHORD()` | constructor | none | none | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:464` |
+| `0x1007aeb4c` | `METACHORD::~METACHORD()` | destructor | none | none | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:464` |
+| `0x1007aeb54` | `METACHORD::LoadMetaToolRecord(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:464` |
+| `0x1007aeb84` | `METACHORD::SaveMetaToolRecord(unsigned short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:464` |
+| `0x1007aec1c` | `METACHORD::DeleteMetaToolRecord(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:464` |
+| `0x1007aec7c` | `METACHORD::SearchForMetaTool(ChordAssign const&, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:464` |
+| `0x1007aedb0` | `METACHORD::SwapSuffixCMPERS(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:464` |
+| `0x1007aeedc` | `METACHORD::DeleteAtSuffix(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:464` |
+| `0x1007aefe8` | `METACHORD::SwapFretIncis(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:464` |
+| `0x1007af13c` | `METACHORD::DeleteAtFretInci(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:464` |
 
 <a id="header"></a>
 

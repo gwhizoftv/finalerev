@@ -1,10 +1,14 @@
 # `UsageTracking`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | namespace | qualified function 9 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Functions | 9 in 2 file ranges | [574](../../source-files/574-EventTrackingStrings.cpp.md) (5), [260](../../source-files/260-PercLayoutDesigner.cpp.md) (4) |
 | Declared in the header | 9 functions; 0 commented out with a reason | |
 | Static members | 348 | data placement |
@@ -14,17 +18,17 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10045d54c` | `UsageTracking::CheckForInitalPrefState()` | qualified function | `unknown_return_t` **slot** | none | [260](../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x10045dab8` | `UsageTracking::UpdateStatusWithDialog()` | qualified function | `unknown_return_t` **slot** | none | [260](../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x10045df84` | `UsageTracking::InitalizeUsageTracking()` | qualified function | `unknown_return_t` **slot** | none | [260](../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x10045e0c8` | `UsageTracking::CreateUsageTrackingException(NSException*)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [260](../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x10098f4c4` | `UsageTracking::logTelerikDialogEvent(int, bool)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [574](../../source-files/574-EventTrackingStrings.cpp.md) |
-| `0x10098f908` | `UsageTracking::initCategories()` | qualified function | `unknown_return_t` **slot** | none | [574](../../source-files/574-EventTrackingStrings.cpp.md) |
-| `0x10098fb4c` | `UsageTracking::initNibNameCategoryMap()` | qualified function | `unknown_return_t` **slot** | none | [574](../../source-files/574-EventTrackingStrings.cpp.md) |
-| `0x10099879c` | `UsageTracking::getAsciiStrValue(unsigned int)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [574](../../source-files/574-EventTrackingStrings.cpp.md) |
-| `0x100998eac` | `UsageTracking::getCurrKeyModifierValue()` | qualified function | `unknown_return_t` **slot** | none | [574](../../source-files/574-EventTrackingStrings.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10045d54c` | `UsageTracking::CheckForInitalPrefState()` | qualified function | `unknown_return_t` **slot** | none | [260](../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x10045dab8` | `UsageTracking::UpdateStatusWithDialog()` | qualified function | `unknown_return_t` **slot** | none | [260](../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x10045df84` | `UsageTracking::InitalizeUsageTracking()` | qualified function | `unknown_return_t` **slot** | none | [260](../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x10045e0c8` | `UsageTracking::CreateUsageTrackingException(NSException*)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [260](../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x10098f4c4` | `UsageTracking::logTelerikDialogEvent(int, bool)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [574](../../source-files/574-EventTrackingStrings.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:574` |
+| `0x10098f908` | `UsageTracking::initCategories()` | qualified function | `unknown_return_t` **slot** | none | [574](../../source-files/574-EventTrackingStrings.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:574` |
+| `0x10098fb4c` | `UsageTracking::initNibNameCategoryMap()` | qualified function | `unknown_return_t` **slot** | none | [574](../../source-files/574-EventTrackingStrings.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:574` |
+| `0x10099879c` | `UsageTracking::getAsciiStrValue(unsigned int)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [574](../../source-files/574-EventTrackingStrings.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:574` |
+| `0x100998eac` | `UsageTracking::getCurrKeyModifierValue()` | qualified function | `unknown_return_t` **slot** | none | [574](../../source-files/574-EventTrackingStrings.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:574` |
 
 ## Static members
 

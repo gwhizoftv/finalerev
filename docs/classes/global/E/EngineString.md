@@ -1,10 +1,14 @@
 # `EngineString`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | constructor 8, method 1, operator 1, destructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 8 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -24,15 +28,15 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1000fdfc0` | `EngineString::EngineString()` | constructor | none | none | [62](../../../source-files/062-INITAPP.CPP.md) |
-| `0x1000fe00c` | `EngineString::EngineString(char16_t const*)` | constructor | none | `a1` **slots** | [62](../../../source-files/062-INITAPP.CPP.md) |
-| `0x1000fe068` | `EngineString::EngineString(EngineString const&)` | constructor | none | `a1` **slots** | [62](../../../source-files/062-INITAPP.CPP.md) |
-| `0x1000fe0d0` | `EngineString::c_str() const` | method | `unknown_return_t` **slot** | none | [62](../../../source-files/062-INITAPP.CPP.md) |
-| `0x1000fe0e0` | `EngineString::EngineString(FinUString const&)` | constructor | none | `a1` **slots** | [62](../../../source-files/062-INITAPP.CPP.md) |
-| `0x1000fe13c` | `EngineString::operator=(EngineString const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [62](../../../source-files/062-INITAPP.CPP.md) |
-| `0x1000fe168` | `EngineString::~EngineString()` | destructor | none | none | [62](../../../source-files/062-INITAPP.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1000fdfc0` | `EngineString::EngineString()` | constructor | none | none | [62](../../../source-files/062-INITAPP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:62` |
+| `0x1000fe00c` | `EngineString::EngineString(char16_t const*)` | constructor | none | `a1` **slots** | [62](../../../source-files/062-INITAPP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:62` |
+| `0x1000fe068` | `EngineString::EngineString(EngineString const&)` | constructor | none | `a1` **slots** | [62](../../../source-files/062-INITAPP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:62` |
+| `0x1000fe0d0` | `EngineString::c_str() const` | method | `unknown_return_t` **slot** | none | [62](../../../source-files/062-INITAPP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:62` |
+| `0x1000fe0e0` | `EngineString::EngineString(FinUString const&)` | constructor | none | `a1` **slots** | [62](../../../source-files/062-INITAPP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:62` |
+| `0x1000fe13c` | `EngineString::operator=(EngineString const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [62](../../../source-files/062-INITAPP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:62` |
+| `0x1000fe168` | `EngineString::~EngineString()` | destructor | none | none | [62](../../../source-files/062-INITAPP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:62` |
 
 <a id="header"></a>
 

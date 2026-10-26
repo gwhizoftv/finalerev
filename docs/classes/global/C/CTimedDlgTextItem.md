@@ -1,10 +1,14 @@
 # `CTimedDlgTextItem`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class or namespace | qualified function 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 58 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -29,10 +33,10 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10071d42c` | `CTimedDlgTextItem::TimeForStatus()` | qualified function | `unknown_return_t` **slot** | none | [427](../../../source-files/427-FDLGUTIL.CPP.md) |
-| `0x10071d4a8` | `CTimedDlgTextItem::SetControlBlank()` | qualified function | `unknown_return_t` **slot** | none | [427](../../../source-files/427-FDLGUTIL.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10071d42c` | `CTimedDlgTextItem::TimeForStatus()` | qualified function | `unknown_return_t` **slot** | none | [427](../../../source-files/427-FDLGUTIL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:427` |
+| `0x10071d4a8` | `CTimedDlgTextItem::SetControlBlank()` | qualified function | `unknown_return_t` **slot** | none | [427](../../../source-files/427-FDLGUTIL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:427` |
 
 <a id="header"></a>
 

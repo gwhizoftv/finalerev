@@ -1,5 +1,7 @@
 # TBDESDLG.CPP
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 75 of 635 · previous: [CHTYPE.CPP](074-CHTYPE.CPP.md) · next: [MeasSpecMarkup.cpp](076-MeasSpecMarkup.cpp.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 26 (26 names) |
 | Static initializer | `__GLOBAL__sub_I_TBDESDLG.CPP` at `0x1001558fc`, 596 bytes |
 | Types | static initializer 1, constructor 3, destructor 3, method 11, namespace function 7, template instantiation 1 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 26 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 20, file-local 6 |
 | Main owners | `ahLibFConv::ahStreamWrite` 12, `edlg` 7, `edlg::TBLDStuff` 4, `ahLibFConv::ahQueue<ahLibFConv::ahStreamBuffer*>` 1, `ahLibFConv` 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
@@ -22,34 +26,34 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x100153418` | 172 | constructor | hidden | `ahLibFConv::ahStreamWrite::ahStreamWrite()` | none (constructor) | none |
-| `0x1001534c4` | 44 | destructor | hidden | `ahLibFConv::ahQueue<ahLibFConv::ahStreamBuffer*>::~ahQueue()` | none (destructor) | none |
-| `0x1001534f0` | 4 | constructor | hidden | `ahLibFConv::ahStreamWrite::ahStreamWrite()` | none (constructor) | none |
-| `0x1001534f4` | 112 | destructor | hidden | `ahLibFConv::ahStreamWrite::~ahStreamWrite()` | none (destructor) | none |
-| `0x100153564` | 624 | method | hidden | `ahLibFConv::ahStreamWrite::Close()` | — | none |
-| `0x1001537d4` | 4 | destructor | hidden | `ahLibFConv::ahStreamWrite::~ahStreamWrite()` | none (destructor) | none |
-| `0x1001537d8` | 560 | method | hidden | `ahLibFConv::ahStreamWrite::OpenForWrite(ahLibFConv::ahFile*, int)` | — | 1. `ahLibFConv::ahFile*`<br>2. `int` |
-| `0x100153a08` | 108 | method | hidden | `ahLibFConv::ahStreamWrite::ptStreamThread(void*)` | — | 1. `void*` |
-| `0x100153a74` | 544 | method | hidden | `ahLibFConv::ahStreamWrite::OpenForRead(ahLibFConv::ahFile*, int)` | — | 1. `ahLibFConv::ahFile*`<br>2. `int` |
-| `0x100153c94` | 324 | method | hidden | `ahLibFConv::ahStreamWrite::DoStreamRead()` | — | none |
-| `0x100153dd8` | 60 | template instantiation | hidden | `void ahLibFConv::deletePtr<ahLibFConv::ahStreamBuffer>(ahLibFConv::ahStreamBuffer*&)` | `void` | 1. `ahLibFConv::ahStreamBuffer*&` |
-| `0x100153e14` | 448 | method | hidden | `ahLibFConv::ahStreamWrite::Write(unsigned char const*, int)` | — | 1. `unsigned char const*`<br>2. `int` |
-| `0x100153fd4` | 396 | method | hidden | `ahLibFConv::ahStreamWrite::Read(unsigned char*, int)` | — | 1. `unsigned char*`<br>2. `int` |
-| `0x100154160` | 248 | method | hidden | `ahLibFConv::ahStreamWrite::DoStreamWrite()` | — | none |
-| `0x100154258` | 152 | namespace function | hidden | `edlg::CustomFrameDialog(EWND, ETextBlock&)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `ETextBlock&` |
-| `0x1001542f0` | 1,604 | namespace function | file-local | `edlg::CustomFrameBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
-| `0x100154934` | 852 | method | hidden | `edlg::TBLDStuff::PaintTBDESFrame()` | — | none |
-| `0x100154c88` | 484 | method | hidden | `edlg::TBLDStuff::ShowTBDESBoxes()` | — | none |
-| `0x100154e6c` | 120 | method | hidden | `edlg::TBLDStuff::NewViewPercent(EDLG, short)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short` |
-| `0x100154ee4` | 116 | namespace function | hidden | `edlg::LineSpacingDialog(EWND, bool&, short&)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `bool&`<br>3. `short&` |
-| `0x100154f58` | 1,268 | namespace function | file-local | `edlg::LineSpacingBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
-| `0x10015544c` | 88 | constructor | hidden | `edlg::TBLDStuff::TBLDStuff()` | none (constructor) | none |
-| `0x1001554a4` | 324 | namespace function | file-local | `edlg::TBDESFrameProc(ECNTL, unsigned int, long, long, void*)` | — | 1. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
-| `0x1001555e8` | 376 | namespace function | file-local | `edlg::Track_TBFrame_drag(ECNTL, EHPOINT const&, EHPOINT const&, int, int, int, int, int, int, EHRECT const&, void*, short)` | — | 1. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL))<br>2. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT))<br>3. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT))<br>4. `int`<br>5. `int`<br>6. `int`<br>7. `int`<br>8. `int`<br>9. `int`<br>10. `EHRECT const&` (layout: [EHRECT](record-layouts.md#layout-EHRECT))<br>11. `void*`<br>12. `short` |
-| `0x100155760` | 412 | namespace function | file-local | `edlg::CheckLineSpacingDependencies(EDLG)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG)) |
-| `0x1001558fc` | 596 | static initializer | file-local | `__GLOBAL__sub_I_TBDESDLG.CPP` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x100153418` | 172 | constructor | hidden | `ahLibFConv::ahStreamWrite::ahStreamWrite()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:75` |
+| `0x1001534c4` | 44 | destructor | hidden | `ahLibFConv::ahQueue<ahLibFConv::ahStreamBuffer*>::~ahQueue()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:75` |
+| `0x1001534f0` | 4 | constructor | hidden | `ahLibFConv::ahStreamWrite::ahStreamWrite()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:75` |
+| `0x1001534f4` | 112 | destructor | hidden | `ahLibFConv::ahStreamWrite::~ahStreamWrite()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:75` |
+| `0x100153564` | 624 | method | hidden | `ahLibFConv::ahStreamWrite::Close()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:75` |
+| `0x1001537d4` | 4 | destructor | hidden | `ahLibFConv::ahStreamWrite::~ahStreamWrite()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:75` |
+| `0x1001537d8` | 560 | method | hidden | `ahLibFConv::ahStreamWrite::OpenForWrite(ahLibFConv::ahFile*, int)` | — | 1. `ahLibFConv::ahFile*`<br>2. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:75` |
+| `0x100153a08` | 108 | method | hidden | `ahLibFConv::ahStreamWrite::ptStreamThread(void*)` | — | 1. `void*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:75` |
+| `0x100153a74` | 544 | method | hidden | `ahLibFConv::ahStreamWrite::OpenForRead(ahLibFConv::ahFile*, int)` | — | 1. `ahLibFConv::ahFile*`<br>2. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:75` |
+| `0x100153c94` | 324 | method | hidden | `ahLibFConv::ahStreamWrite::DoStreamRead()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:75` |
+| `0x100153dd8` | 60 | template instantiation | hidden | `void ahLibFConv::deletePtr<ahLibFConv::ahStreamBuffer>(ahLibFConv::ahStreamBuffer*&)` | `void` | 1. `ahLibFConv::ahStreamBuffer*&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:75` |
+| `0x100153e14` | 448 | method | hidden | `ahLibFConv::ahStreamWrite::Write(unsigned char const*, int)` | — | 1. `unsigned char const*`<br>2. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:75` |
+| `0x100153fd4` | 396 | method | hidden | `ahLibFConv::ahStreamWrite::Read(unsigned char*, int)` | — | 1. `unsigned char*`<br>2. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:75` |
+| `0x100154160` | 248 | method | hidden | `ahLibFConv::ahStreamWrite::DoStreamWrite()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:75` |
+| `0x100154258` | 152 | namespace function | hidden | `edlg::CustomFrameDialog(EWND, ETextBlock&)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `ETextBlock&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:75` |
+| `0x1001542f0` | 1,604 | namespace function | file-local | `edlg::CustomFrameBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:75` |
+| `0x100154934` | 852 | method | hidden | `edlg::TBLDStuff::PaintTBDESFrame()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:75` |
+| `0x100154c88` | 484 | method | hidden | `edlg::TBLDStuff::ShowTBDESBoxes()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:75` |
+| `0x100154e6c` | 120 | method | hidden | `edlg::TBLDStuff::NewViewPercent(EDLG, short)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:75` |
+| `0x100154ee4` | 116 | namespace function | hidden | `edlg::LineSpacingDialog(EWND, bool&, short&)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `bool&`<br>3. `short&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:75` |
+| `0x100154f58` | 1,268 | namespace function | file-local | `edlg::LineSpacingBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:75` |
+| `0x10015544c` | 88 | constructor | hidden | `edlg::TBLDStuff::TBLDStuff()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:75` |
+| `0x1001554a4` | 324 | namespace function | file-local | `edlg::TBDESFrameProc(ECNTL, unsigned int, long, long, void*)` | — | 1. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:75` |
+| `0x1001555e8` | 376 | namespace function | file-local | `edlg::Track_TBFrame_drag(ECNTL, EHPOINT const&, EHPOINT const&, int, int, int, int, int, int, EHRECT const&, void*, short)` | — | 1. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL))<br>2. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT))<br>3. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT))<br>4. `int`<br>5. `int`<br>6. `int`<br>7. `int`<br>8. `int`<br>9. `int`<br>10. `EHRECT const&` (layout: [EHRECT](record-layouts.md#layout-EHRECT))<br>11. `void*`<br>12. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:75` |
+| `0x100155760` | 412 | namespace function | file-local | `edlg::CheckLineSpacingDependencies(EDLG)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:75` |
+| `0x1001558fc` | 596 | static initializer | file-local | `__GLOBAL__sub_I_TBDESDLG.CPP` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:75` |
 
 ## Data in binary order
 

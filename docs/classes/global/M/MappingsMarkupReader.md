@@ -1,10 +1,14 @@
 # `MappingsMarkupReader`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 15 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -18,23 +22,23 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10039fd3c` | `MappingsMarkupReader::GetInstance()` | method | `unknown_return_t` **slot** | none | [213](../../../source-files/213-MappingsMarkup.cpp.md) |
-| `0x10039fd94` | `MappingsMarkupReader::ClearMaps()` | method | `unknown_return_t` **slot** | none | [213](../../../source-files/213-MappingsMarkup.cpp.md) |
-| `0x10039fe00` | `MappingsMarkupReader::HasMoveMappings()` | method | `unknown_return_t` **slot** | none | [213](../../../source-files/213-MappingsMarkup.cpp.md) |
-| `0x10039fe20` | `MappingsMarkupReader::GetMoveMapForTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [213](../../../source-files/213-MappingsMarkup.cpp.md) |
-| `0x10039fe90` | `MappingsMarkupReader::HasEnumMappings()` | method | `unknown_return_t` **slot** | none | [213](../../../source-files/213-MappingsMarkup.cpp.md) |
-| `0x10039feb0` | `MappingsMarkupReader::GetEnumMapForTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [213](../../../source-files/213-MappingsMarkup.cpp.md) |
-| `0x10039ff20` | `MappingsMarkupReader::HasSwitchMappings()` | method | `unknown_return_t` **slot** | none | [213](../../../source-files/213-MappingsMarkup.cpp.md) |
-| `0x10039ff40` | `MappingsMarkupReader::CountSwitchMappingsForParent(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [213](../../../source-files/213-MappingsMarkup.cpp.md) |
-| `0x10039ff90` | `MappingsMarkupReader::ApplySwitchMapping(MarkupElement&, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [213](../../../source-files/213-MappingsMarkup.cpp.md) |
-| `0x1003a0104` | `MappingsMarkupReader::DoApplySwitchMapping(MarkupElement&, MappingsMarkupReader::SwitchData const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [213](../../../source-files/213-MappingsMarkup.cpp.md) |
-| `0x1003a01f0` | `MappingsMarkupReader::MapGroupOutOfRange(MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [213](../../../source-files/213-MappingsMarkup.cpp.md) |
-| `0x1003a03a0` | `MappingsMarkupReader::CreateMappingsFromGroup(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [213](../../../source-files/213-MappingsMarkup.cpp.md) |
-| `0x1003a0798` | `MappingsMarkupReader::AddToMoveMap(MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [213](../../../source-files/213-MappingsMarkup.cpp.md) |
-| `0x1003a0f68` | `MappingsMarkupReader::AddToSwitchMap(MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [213](../../../source-files/213-MappingsMarkup.cpp.md) |
-| `0x1003a18f8` | `MappingsMarkupReader::AddToEnumMap(MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [213](../../../source-files/213-MappingsMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10039fd3c` | `MappingsMarkupReader::GetInstance()` | method | `unknown_return_t` **slot** | none | [213](../../../source-files/213-MappingsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:213` |
+| `0x10039fd94` | `MappingsMarkupReader::ClearMaps()` | method | `unknown_return_t` **slot** | none | [213](../../../source-files/213-MappingsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:213` |
+| `0x10039fe00` | `MappingsMarkupReader::HasMoveMappings()` | method | `unknown_return_t` **slot** | none | [213](../../../source-files/213-MappingsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:213` |
+| `0x10039fe20` | `MappingsMarkupReader::GetMoveMapForTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [213](../../../source-files/213-MappingsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:213` |
+| `0x10039fe90` | `MappingsMarkupReader::HasEnumMappings()` | method | `unknown_return_t` **slot** | none | [213](../../../source-files/213-MappingsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:213` |
+| `0x10039feb0` | `MappingsMarkupReader::GetEnumMapForTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [213](../../../source-files/213-MappingsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:213` |
+| `0x10039ff20` | `MappingsMarkupReader::HasSwitchMappings()` | method | `unknown_return_t` **slot** | none | [213](../../../source-files/213-MappingsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:213` |
+| `0x10039ff40` | `MappingsMarkupReader::CountSwitchMappingsForParent(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [213](../../../source-files/213-MappingsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:213` |
+| `0x10039ff90` | `MappingsMarkupReader::ApplySwitchMapping(MarkupElement&, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [213](../../../source-files/213-MappingsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:213` |
+| `0x1003a0104` | `MappingsMarkupReader::DoApplySwitchMapping(MarkupElement&, MappingsMarkupReader::SwitchData const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [213](../../../source-files/213-MappingsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:213` |
+| `0x1003a01f0` | `MappingsMarkupReader::MapGroupOutOfRange(MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [213](../../../source-files/213-MappingsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:213` |
+| `0x1003a03a0` | `MappingsMarkupReader::CreateMappingsFromGroup(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [213](../../../source-files/213-MappingsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:213` |
+| `0x1003a0798` | `MappingsMarkupReader::AddToMoveMap(MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [213](../../../source-files/213-MappingsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:213` |
+| `0x1003a0f68` | `MappingsMarkupReader::AddToSwitchMap(MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [213](../../../source-files/213-MappingsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:213` |
+| `0x1003a18f8` | `MappingsMarkupReader::AddToEnumMap(MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [213](../../../source-files/213-MappingsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:213` |
 
 ## Static members
 

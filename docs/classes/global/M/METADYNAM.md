@@ -1,10 +1,14 @@
 # `METADYNAM`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 12, constructor 2, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028ffe48`, 4 slots in its first group | decoded vtable |
 | Base classes | `METATOOL` (public) | typeinfo |
@@ -27,23 +31,23 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1007ae2c4` | `METADYNAM::METADYNAM()` | constructor | none | none | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) |
-| `0x1007ae2d8` | `METADYNAM::METADYNAM(unsigned short, bool)` | constructor | none | `a1`, `a2` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) |
-| `0x1007ae2f4` | `METADYNAM::~METADYNAM()` | destructor | none | none | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) |
-| `0x1007ae2fc` | `METADYNAM::LoadMetaToolRecord(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) |
-| `0x1007ae310` | `METADYNAM::SaveMetaToolRecord(unsigned short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) |
-| `0x1007ae39c` | `METADYNAM::DeleteMetaToolRecord(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) |
-| `0x1007ae3fc` | `METADYNAM::SearchForMetaTool(unsigned short, bool, unsigned short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) |
-| `0x1007ae4e4` | `METADYNAM::SweepMetaTool(unsigned short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) |
-| `0x100847030` | `METADYNAM::GetMetaDynamSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [504](../../../source-files/504-MetaDynamMarkup.cpp.md) |
-| `0x100847074` | `METADYNAM::SetNumber(METADYNAM&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [504](../../../source-files/504-MetaDynamMarkup.cpp.md) |
-| `0x1008470ac` | `METADYNAM::SetIsTextExpr(METADYNAM&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [504](../../../source-files/504-MetaDynamMarkup.cpp.md) |
-| `0x1008470b8` | `METADYNAM::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [504](../../../source-files/504-MetaDynamMarkup.cpp.md) |
-| `0x1008471f4` | `METADYNAM::CreateMetaDynam(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [504](../../../source-files/504-MetaDynamMarkup.cpp.md) |
-| `0x100847330` | `METADYNAM::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [504](../../../source-files/504-MetaDynamMarkup.cpp.md) |
-| `0x100847398` | `METADYNAM::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [504](../../../source-files/504-MetaDynamMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1007ae2c4` | `METADYNAM::METADYNAM()` | constructor | none | none | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:464` |
+| `0x1007ae2d8` | `METADYNAM::METADYNAM(unsigned short, bool)` | constructor | none | `a1`, `a2` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:464` |
+| `0x1007ae2f4` | `METADYNAM::~METADYNAM()` | destructor | none | none | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:464` |
+| `0x1007ae2fc` | `METADYNAM::LoadMetaToolRecord(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:464` |
+| `0x1007ae310` | `METADYNAM::SaveMetaToolRecord(unsigned short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:464` |
+| `0x1007ae39c` | `METADYNAM::DeleteMetaToolRecord(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:464` |
+| `0x1007ae3fc` | `METADYNAM::SearchForMetaTool(unsigned short, bool, unsigned short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:464` |
+| `0x1007ae4e4` | `METADYNAM::SweepMetaTool(unsigned short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:464` |
+| `0x100847030` | `METADYNAM::GetMetaDynamSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [504](../../../source-files/504-MetaDynamMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:504` |
+| `0x100847074` | `METADYNAM::SetNumber(METADYNAM&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [504](../../../source-files/504-MetaDynamMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:504` |
+| `0x1008470ac` | `METADYNAM::SetIsTextExpr(METADYNAM&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [504](../../../source-files/504-MetaDynamMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:504` |
+| `0x1008470b8` | `METADYNAM::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [504](../../../source-files/504-MetaDynamMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:504` |
+| `0x1008471f4` | `METADYNAM::CreateMetaDynam(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [504](../../../source-files/504-MetaDynamMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:504` |
+| `0x100847330` | `METADYNAM::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [504](../../../source-files/504-MetaDynamMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:504` |
+| `0x100847398` | `METADYNAM::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [504](../../../source-files/504-MetaDynamMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:504` |
 
 ## Static members
 

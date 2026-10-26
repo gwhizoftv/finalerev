@@ -1,5 +1,7 @@
 # BankInfoMarkup.cpp
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 386 of 635 · previous: [EntryMarkup.cpp](385-EntryMarkup.cpp.md) · next: [MeasNumbIndivPosMarkup.cpp](387-MeasNumbIndivPosMarkup.cpp.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 23 (23 names) |
 | Static initializer | `__GLOBAL__sub_I_BankInfoMarkup.cpp` at `0x10068561c`, 408 bytes |
 | Types | static initializer 1, constructor 1, method 17, library 4 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 23 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 18, file-local 5 |
 | Main owners | `BankInfo` 14, `BankInfoTags` 2, `BankInfoTagMarkup` 2, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1, `std::__1::map<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, short, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, short>>>` 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
@@ -22,31 +26,31 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x100684bec` | 140 | constructor | hidden | `BankInfoTags::BankInfoTags()` | none (constructor) | none |
-| `0x100684c78` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` |
-| `0x100684d14` | 80 | method | hidden | `BankInfoTags::GetInstance()` | — | none |
-| `0x100684d64` | 160 | method | hidden | `BankInfoTagMarkup::CreateMarkupTagMap()` | — | none |
-| `0x100684e04` | 40 | library | file-local | `std::__1::map<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, short, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, short>>>::~map()` | — | none |
-| `0x100684e2c` | 60 | method | hidden | `BankInfoTagMarkup::GetMarkupTextFromBankInfoTag(short)` | — | 1. `short` |
-| `0x100684e68` | 16 | method | hidden | `BankInfo::GetVSTMarkupTagName()` | — | none |
-| `0x100684e78` | 68 | method | hidden | `BankInfo::GetBankInfoSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | — | 1. `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&` |
-| `0x100684ebc` | 16 | method | hidden | `BankInfo::GetAudioUnitMarkupTagName()` | — | none |
-| `0x100684ecc` | 44 | method | hidden | `BankInfo::SetPluginID_Primary(BankInfo&, MarkupElement const&)` | — | 1. `BankInfo&`<br>2. `MarkupElement const&` |
-| `0x100684ef8` | 44 | method | hidden | `BankInfo::SetPluginID_Secondary(BankInfo&, MarkupElement const&)` | — | 1. `BankInfo&`<br>2. `MarkupElement const&` |
-| `0x100684f24` | 88 | method | hidden | `BankInfo::SetPluginName(BankInfo&, MarkupElement const&)` | — | 1. `BankInfo&`<br>2. `MarkupElement const&` |
-| `0x100684f7c` | 360 | method | hidden | `BankInfo::CreateMarkupMap()` | — | none |
-| `0x1006850e4` | 40 | library | file-local | `std::__1::map<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(BankInfo&, MarkupElement const&), std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, void (*)(BankInfo&, MarkupElement const&)>>>::~map()` | — | — |
-| `0x10068510c` | 16 | method | hidden | `BankInfo::CreateVSTBankInfo(MarkupElement const&, void*)` | — | 1. `MarkupElement const&`<br>2. `void*` |
-| `0x10068511c` | 324 | method | hidden | `BankInfo::CreateBankInfo(short, MarkupElement const&, void*)` | — | 1. `short`<br>2. `MarkupElement const&`<br>3. `void*` |
-| `0x100685260` | 16 | method | hidden | `BankInfo::CreateAudioUnitBankInfo(MarkupElement const&, void*)` | — | 1. `MarkupElement const&`<br>2. `void*` |
-| `0x100685270` | 192 | method | hidden | `BankInfo::LoadBankInfo(short, unsigned short)` | — | 1. `short`<br>2. `unsigned short` |
-| `0x100685330` | 124 | method | hidden | `BankInfo::SaveBankInfo(short, unsigned short)` | — | 1. `short`<br>2. `unsigned short` |
-| `0x1006853ac` | 100 | method | hidden | `BankInfo::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | — | 1. `std::__1::basic_ostream<char, std::__1::char_traits<char>>&`<br>2. `edb::eOtherKey const&` |
-| `0x100685410` | 396 | method | hidden | `BankInfo::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, unsigned short) const` | — | 1. `std::__1::basic_ostream<char, std::__1::char_traits<char>>&`<br>2. `short`<br>3. `unsigned short`<br>qualifier `const` |
-| `0x10068559c` | 128 | library | file-local | `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::operator()(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` | — | none<br>qualifier `(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` |
-| `0x10068561c` | 408 | static initializer | file-local | `__GLOBAL__sub_I_BankInfoMarkup.cpp` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x100684bec` | 140 | constructor | hidden | `BankInfoTags::BankInfoTags()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:386` |
+| `0x100684c78` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100684d14` | 80 | method | hidden | `BankInfoTags::GetInstance()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:386` |
+| `0x100684d64` | 160 | method | hidden | `BankInfoTagMarkup::CreateMarkupTagMap()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:386` |
+| `0x100684e04` | 40 | library | file-local | `std::__1::map<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, short, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, short>>>::~map()` | — | none | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100684e2c` | 60 | method | hidden | `BankInfoTagMarkup::GetMarkupTextFromBankInfoTag(short)` | — | 1. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:386` |
+| `0x100684e68` | 16 | method | hidden | `BankInfo::GetVSTMarkupTagName()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:386` |
+| `0x100684e78` | 68 | method | hidden | `BankInfo::GetBankInfoSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | — | 1. `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:386` |
+| `0x100684ebc` | 16 | method | hidden | `BankInfo::GetAudioUnitMarkupTagName()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:386` |
+| `0x100684ecc` | 44 | method | hidden | `BankInfo::SetPluginID_Primary(BankInfo&, MarkupElement const&)` | — | 1. `BankInfo&`<br>2. `MarkupElement const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:386` |
+| `0x100684ef8` | 44 | method | hidden | `BankInfo::SetPluginID_Secondary(BankInfo&, MarkupElement const&)` | — | 1. `BankInfo&`<br>2. `MarkupElement const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:386` |
+| `0x100684f24` | 88 | method | hidden | `BankInfo::SetPluginName(BankInfo&, MarkupElement const&)` | — | 1. `BankInfo&`<br>2. `MarkupElement const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:386` |
+| `0x100684f7c` | 360 | method | hidden | `BankInfo::CreateMarkupMap()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:386` |
+| `0x1006850e4` | 40 | library | file-local | `std::__1::map<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(BankInfo&, MarkupElement const&), std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, void (*)(BankInfo&, MarkupElement const&)>>>::~map()` | — | — | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x10068510c` | 16 | method | hidden | `BankInfo::CreateVSTBankInfo(MarkupElement const&, void*)` | — | 1. `MarkupElement const&`<br>2. `void*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:386` |
+| `0x10068511c` | 324 | method | hidden | `BankInfo::CreateBankInfo(short, MarkupElement const&, void*)` | — | 1. `short`<br>2. `MarkupElement const&`<br>3. `void*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:386` |
+| `0x100685260` | 16 | method | hidden | `BankInfo::CreateAudioUnitBankInfo(MarkupElement const&, void*)` | — | 1. `MarkupElement const&`<br>2. `void*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:386` |
+| `0x100685270` | 192 | method | hidden | `BankInfo::LoadBankInfo(short, unsigned short)` | — | 1. `short`<br>2. `unsigned short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:386` |
+| `0x100685330` | 124 | method | hidden | `BankInfo::SaveBankInfo(short, unsigned short)` | — | 1. `short`<br>2. `unsigned short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:386` |
+| `0x1006853ac` | 100 | method | hidden | `BankInfo::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | — | 1. `std::__1::basic_ostream<char, std::__1::char_traits<char>>&`<br>2. `edb::eOtherKey const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:386` |
+| `0x100685410` | 396 | method | hidden | `BankInfo::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, unsigned short) const` | — | 1. `std::__1::basic_ostream<char, std::__1::char_traits<char>>&`<br>2. `short`<br>3. `unsigned short`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:386` |
+| `0x10068559c` | 128 | library | file-local | `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::operator()(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` | — | none<br>qualifier `(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x10068561c` | 408 | static initializer | file-local | `__GLOBAL__sub_I_BankInfoMarkup.cpp` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:386` |
 
 ## Data in binary order
 

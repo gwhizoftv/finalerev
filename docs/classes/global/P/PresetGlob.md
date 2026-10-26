@@ -1,10 +1,14 @@
 # `PresetGlob`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | destructor 3, method 2, constructor 1, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 24 bytes (allocation) | `operator new(24)` before its constructor |
 | Polymorphic | yes: vtable `0x1028f1368`, 3 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -33,13 +37,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10056d1e4` | `PresetGlob::PresetGlob()` | constructor | none | none | [313](../../../source-files/313-LyricMouse.cpp.md) |
-| `0x10056d1f8` | `PresetGlob::operator=(PresetGlob const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [313](../../../source-files/313-LyricMouse.cpp.md) |
-| `0x10056d248` | `PresetGlob::~PresetGlob()` | destructor | none | none | [313](../../../source-files/313-LyricMouse.cpp.md) |
-| `0x10056d2f8` | `PresetGlob::Allocate(unsigned long)` | method | `unknown_return_t` **slot** | `a1` **slots** | [313](../../../source-files/313-LyricMouse.cpp.md) |
-| `0x10056d344` | `PresetGlob::SetGlob(unsigned char const*, unsigned long)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [313](../../../source-files/313-LyricMouse.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10056d1e4` | `PresetGlob::PresetGlob()` | constructor | none | none | [313](../../../source-files/313-LyricMouse.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:313` |
+| `0x10056d1f8` | `PresetGlob::operator=(PresetGlob const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [313](../../../source-files/313-LyricMouse.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:313` |
+| `0x10056d248` | `PresetGlob::~PresetGlob()` | destructor | none | none | [313](../../../source-files/313-LyricMouse.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:313` |
+| `0x10056d2f8` | `PresetGlob::Allocate(unsigned long)` | method | `unknown_return_t` **slot** | `a1` **slots** | [313](../../../source-files/313-LyricMouse.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:313` |
+| `0x10056d344` | `PresetGlob::SetGlob(unsigned char const*, unsigned long)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [313](../../../source-files/313-LyricMouse.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:313` |
 
 <a id="header"></a>
 

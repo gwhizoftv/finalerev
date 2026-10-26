@@ -1,10 +1,14 @@
 # `FINMUSICPOINT`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 10 bytes (exact) | `std::vector<FINMUSICPOINT>` holds `SIZE_MAX / 10` |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -27,10 +31,10 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10058db74` | `FINMUSICPOINT::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x10058dba8` | `FINMUSICPOINT::GetInst() const` | method | `unknown_return_t` **slot** | none | [318](../../../source-files/318-eregion.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10058db74` | `FINMUSICPOINT::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x10058dba8` | `FINMUSICPOINT::GetInst() const` | method | `unknown_return_t` **slot** | none | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
 
 <a id="header"></a>
 

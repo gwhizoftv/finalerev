@@ -1,10 +1,14 @@
 # `Efix32BoundRect`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 12, constructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 16 bytes (exact) | `std::vector<Efix32BoundRect>` holds `SIZE_MAX / 16` |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -27,21 +31,21 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10055a0a4` | `Efix32BoundRect::Efix32BoundRect(EDRECT const&)` | constructor | none | `a1` **slots** | [308](../../../source-files/308-DELTGFEN.CPP.md) |
-| `0x10055a0f4` | `Efix32BoundRect::FScaleRect(double, double)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [308](../../../source-files/308-DELTGFEN.CPP.md) |
-| `0x10055a1d4` | `Efix32BoundRect::FScaleRect(double, double, double, double)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [308](../../../source-files/308-DELTGFEN.CPP.md) |
-| `0x10055a308` | `Efix32BoundRect::Union(Efix32BoundRect const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [308](../../../source-files/308-DELTGFEN.CPP.md) |
-| `0x10055a35c` | `Efix32BoundRect::Contains(Efix32BoundRect const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [308](../../../source-files/308-DELTGFEN.CPP.md) |
-| `0x10055a4b8` | `Efix32BoundRect::Hilite(HILITE_TYPE, ECOLOR const*, UpdateRectList*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [308](../../../source-files/308-DELTGFEN.CPP.md) |
-| `0x10055a52c` | `Efix32BoundRect::Hilite(HILITE_TYPE, StHiliteGraphicsState&, ECOLOR const*, UpdateRectList*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [308](../../../source-files/308-DELTGFEN.CPP.md) |
-| `0x10055a894` | `Efix32BoundRect::Efix32ToDeviceRect(EHRECT&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [308](../../../source-files/308-DELTGFEN.CPP.md) |
-| `0x10055a92c` | `Efix32BoundRect::Efix32ToDeviceRect(D32RECT&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [308](../../../source-files/308-DELTGFEN.CPP.md) |
-| `0x10055a9c0` | `Efix32BoundRect::Efix32ToHardRect(D32RECT&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [308](../../../source-files/308-DELTGFEN.CPP.md) |
-| `0x10055aa2c` | `Efix32BoundRect::HardToEfix32Rect(D32RECT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [308](../../../source-files/308-DELTGFEN.CPP.md) |
-| `0x10055aa98` | `Efix32BoundRect::DeviceToEfix32Rect(EHRECT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [308](../../../source-files/308-DELTGFEN.CPP.md) |
-| `0x10055ab2c` | `Efix32BoundRect::RectsIntersectHorizontally(Efix32BoundRect const&, Efix32BoundRect const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [308](../../../source-files/308-DELTGFEN.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10055a0a4` | `Efix32BoundRect::Efix32BoundRect(EDRECT const&)` | constructor | none | `a1` **slots** | [308](../../../source-files/308-DELTGFEN.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:308` |
+| `0x10055a0f4` | `Efix32BoundRect::FScaleRect(double, double)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [308](../../../source-files/308-DELTGFEN.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:308` |
+| `0x10055a1d4` | `Efix32BoundRect::FScaleRect(double, double, double, double)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [308](../../../source-files/308-DELTGFEN.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:308` |
+| `0x10055a308` | `Efix32BoundRect::Union(Efix32BoundRect const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [308](../../../source-files/308-DELTGFEN.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:308` |
+| `0x10055a35c` | `Efix32BoundRect::Contains(Efix32BoundRect const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [308](../../../source-files/308-DELTGFEN.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:308` |
+| `0x10055a4b8` | `Efix32BoundRect::Hilite(HILITE_TYPE, ECOLOR const*, UpdateRectList*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [308](../../../source-files/308-DELTGFEN.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:308` |
+| `0x10055a52c` | `Efix32BoundRect::Hilite(HILITE_TYPE, StHiliteGraphicsState&, ECOLOR const*, UpdateRectList*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [308](../../../source-files/308-DELTGFEN.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:308` |
+| `0x10055a894` | `Efix32BoundRect::Efix32ToDeviceRect(EHRECT&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [308](../../../source-files/308-DELTGFEN.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:308` |
+| `0x10055a92c` | `Efix32BoundRect::Efix32ToDeviceRect(D32RECT&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [308](../../../source-files/308-DELTGFEN.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:308` |
+| `0x10055a9c0` | `Efix32BoundRect::Efix32ToHardRect(D32RECT&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [308](../../../source-files/308-DELTGFEN.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:308` |
+| `0x10055aa2c` | `Efix32BoundRect::HardToEfix32Rect(D32RECT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [308](../../../source-files/308-DELTGFEN.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:308` |
+| `0x10055aa98` | `Efix32BoundRect::DeviceToEfix32Rect(EHRECT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [308](../../../source-files/308-DELTGFEN.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:308` |
+| `0x10055ab2c` | `Efix32BoundRect::RectsIntersectHorizontally(Efix32BoundRect const&, Efix32BoundRect const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [308](../../../source-files/308-DELTGFEN.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:308` |
 
 <a id="header"></a>
 

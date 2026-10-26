@@ -1,5 +1,7 @@
 # FNGRBRD.CPP
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 473 of 635 · previous: [MetaClefMarkup.cpp](472-MetaClefMarkup.cpp.md) · next: [StaffGroup.cpp](474-StaffGroup.cpp.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 20 (20 names) |
 | Static initializer | `__GLOBAL__sub_I_FNGRBRD.CPP` at `0x1007cc57c`, 592 bytes |
 | Types | static initializer 1, method 3, C++ function 5, C function 4, template instantiation 1, library 6 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 26 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 11, file-local 9 |
 | Main owners | (unqualified) 10, `std::__1::vector<Efix32BoundRect, std::__1::allocator<Efix32BoundRect>>` 4, `ChordAssign` 3, `FinVector<Efix32BoundRect>` 1, `std::__1` 1 |
 | Cold parts at the end of the code | 6 (216 bytes) |
@@ -22,41 +26,41 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x1007caaac` | 340 | C++ function | hidden | `find_pound(char*, int&, short)` | — | 1. `char*`<br>2. `int&`<br>3. `short` |
-| `0x1007cac00` | 1,732 | C++ function | hidden | `DrawUpFlag(int, double, double, double, bool, FinVector<Efix32BoundRect>&)` | — | 1. `int`<br>2. `double`<br>3. `double`<br>4. `double`<br>5. `bool`<br>6. `FinVector<Efix32BoundRect>&` |
-| `0x1007cb2c4` | 160 | template instantiation | hidden | `FinVector<Efix32BoundRect>::InsertItem(int, Efix32BoundRect const&)` | — | 1. `int`<br>2. `Efix32BoundRect const&` |
-| `0x1007cb364` | 1,616 | C++ function | hidden | `DrawDownFlag(int, double, double, double, bool, FinVector<Efix32BoundRect>&)` | — | 1. `int`<br>2. `double`<br>3. `double`<br>4. `double`<br>5. `bool`<br>6. `FinVector<Efix32BoundRect>&` |
-| `0x1007cb9b4` | 312 | library | file-local | `std::__1::vector<Efix32BoundRect, std::__1::allocator<Efix32BoundRect>>::push_back(Efix32BoundRect const&)` | — | 1. `Efix32BoundRect const&` |
-| `0x1007cbaec` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` | — | 1. `char const*` |
-| `0x1007cbb34` | 44 | library | file-local | `std::length_error::length_error(char const*)` | — | 1. `char const*` |
-| `0x1007cbb60` | 544 | library | hidden | `std::__1::vector<Efix32BoundRect, std::__1::allocator<Efix32BoundRect>>::insert(std::__1::__wrap_iter<Efix32BoundRect const*>, Efix32BoundRect const&)` | — | 1. `std::__1::__wrap_iter<Efix32BoundRect const*>`<br>2. `Efix32BoundRect const&` |
-| `0x1007cbd80` | 64 | library | hidden | `std::__1::vector<Efix32BoundRect, std::__1::allocator<Efix32BoundRect>>::__move_range(Efix32BoundRect*, Efix32BoundRect*, Efix32BoundRect*)` | — | 1. `Efix32BoundRect*`<br>2. `Efix32BoundRect*`<br>3. `Efix32BoundRect*` |
-| `0x1007cbdc0` | 144 | library | hidden | `std::__1::vector<Efix32BoundRect, std::__1::allocator<Efix32BoundRect>>::__swap_out_circular_buffer(std::__1::__split_buffer<Efix32BoundRect, std::__1::allocator<Efix32BoundRect>&>&, Efix32BoundRect*)` | — | 1. `std::__1::__split_buffer<Efix32BoundRect, std::__1::allocator<Efix32BoundRect>&>&`<br>2. `Efix32BoundRect*` |
-| `0x1007cbe50` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
-| `0x1007cbe60` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
-| `0x1007cbe70` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
-| `0x1007cbe78` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
-| `0x1007cbe80` | 440 | method | hidden | `ChordAssign::fingerboard(int, int, EKeySig const&, ObjectPosition*, bool) const` | — | 1. `int`<br>2. `int`<br>3. `EKeySig const&`<br>4. `ObjectPosition*`<br>5. `bool`<br>qualifier `const` |
-| `0x1007cc038` | 924 | method | hidden | `ChordAssign::GetFingerboardID(EKeySig const&) const` | — | 1. `EKeySig const&`<br>qualifier `const` |
-| `0x1007cc3d4` | 376 | C++ function | hidden | `discrete_MIDIkeys(short*, short, short, EKeySig const&)` | — | 1. `short*`<br>2. `short`<br>3. `short`<br>4. `EKeySig const&` |
-| `0x1007cc54c` | 32 | method | hidden | `ChordAssign::GetFretGroupCmper() const` | — | none<br>qualifier `const` |
-| `0x1007cc56c` | 16 | C++ function | file-local | `twobCompare(void const*, void const*)` | — | 1. `void const*`<br>2. `void const*` |
-| `0x1007cc57c` | 592 | static initializer | file-local | `__GLOBAL__sub_I_FNGRBRD.CPP` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1007caaac` | 340 | C++ function | hidden | `find_pound(char*, int&, short)` | — | 1. `char*`<br>2. `int&`<br>3. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:473` |
+| `0x1007cac00` | 1,732 | C++ function | hidden | `DrawUpFlag(int, double, double, double, bool, FinVector<Efix32BoundRect>&)` | — | 1. `int`<br>2. `double`<br>3. `double`<br>4. `double`<br>5. `bool`<br>6. `FinVector<Efix32BoundRect>&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:473` |
+| `0x1007cb2c4` | 160 | template instantiation | hidden | `FinVector<Efix32BoundRect>::InsertItem(int, Efix32BoundRect const&)` | — | 1. `int`<br>2. `Efix32BoundRect const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:473` |
+| `0x1007cb364` | 1,616 | C++ function | hidden | `DrawDownFlag(int, double, double, double, bool, FinVector<Efix32BoundRect>&)` | — | 1. `int`<br>2. `double`<br>3. `double`<br>4. `double`<br>5. `bool`<br>6. `FinVector<Efix32BoundRect>&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:473` |
+| `0x1007cb9b4` | 312 | library | file-local | `std::__1::vector<Efix32BoundRect, std::__1::allocator<Efix32BoundRect>>::push_back(Efix32BoundRect const&)` | — | 1. `Efix32BoundRect const&` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1007cbaec` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` | — | 1. `char const*` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1007cbb34` | 44 | library | file-local | `std::length_error::length_error(char const*)` | — | 1. `char const*` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1007cbb60` | 544 | library | hidden | `std::__1::vector<Efix32BoundRect, std::__1::allocator<Efix32BoundRect>>::insert(std::__1::__wrap_iter<Efix32BoundRect const*>, Efix32BoundRect const&)` | — | 1. `std::__1::__wrap_iter<Efix32BoundRect const*>`<br>2. `Efix32BoundRect const&` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1007cbd80` | 64 | library | hidden | `std::__1::vector<Efix32BoundRect, std::__1::allocator<Efix32BoundRect>>::__move_range(Efix32BoundRect*, Efix32BoundRect*, Efix32BoundRect*)` | — | 1. `Efix32BoundRect*`<br>2. `Efix32BoundRect*`<br>3. `Efix32BoundRect*` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1007cbdc0` | 144 | library | hidden | `std::__1::vector<Efix32BoundRect, std::__1::allocator<Efix32BoundRect>>::__swap_out_circular_buffer(std::__1::__split_buffer<Efix32BoundRect, std::__1::allocator<Efix32BoundRect>&>&, Efix32BoundRect*)` | — | 1. `std::__1::__split_buffer<Efix32BoundRect, std::__1::allocator<Efix32BoundRect>&>&`<br>2. `Efix32BoundRect*` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1007cbe50` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:473` |
+| `0x1007cbe60` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:473` |
+| `0x1007cbe70` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:473` |
+| `0x1007cbe78` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:473` |
+| `0x1007cbe80` | 440 | method | hidden | `ChordAssign::fingerboard(int, int, EKeySig const&, ObjectPosition*, bool) const` | — | 1. `int`<br>2. `int`<br>3. `EKeySig const&`<br>4. `ObjectPosition*`<br>5. `bool`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:473` |
+| `0x1007cc038` | 924 | method | hidden | `ChordAssign::GetFingerboardID(EKeySig const&) const` | — | 1. `EKeySig const&`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:473` |
+| `0x1007cc3d4` | 376 | C++ function | hidden | `discrete_MIDIkeys(short*, short, short, EKeySig const&)` | — | 1. `short*`<br>2. `short`<br>3. `short`<br>4. `EKeySig const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:473` |
+| `0x1007cc54c` | 32 | method | hidden | `ChordAssign::GetFretGroupCmper() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:473` |
+| `0x1007cc56c` | 16 | C++ function | file-local | `twobCompare(void const*, void const*)` | — | 1. `void const*`<br>2. `void const*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:473` |
+| `0x1007cc57c` | 592 | static initializer | file-local | `__GLOBAL__sub_I_FNGRBRD.CPP` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:473` |
 
 ## Cold parts at the end of the code
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol and parent function |
-| --- | ---: | --- | --- | --- |
-| `0x100b19300` | 36 | cold clone | file-local | `DrawUpFlag(int, double, double, double, bool, FinVector<Efix32BoundRect>&) (.cold.1)`<br>part of `0x1007cac00` |
-| `0x100b19324` | 36 | cold clone | file-local | `DrawUpFlag(int, double, double, double, bool, FinVector<Efix32BoundRect>&) (.cold.2)`<br>part of `0x1007cac00` |
-| `0x100b19348` | 36 | cold clone | file-local | `DrawUpFlag(int, double, double, double, bool, FinVector<Efix32BoundRect>&) (.cold.3)`<br>part of `0x1007cac00` |
-| `0x100b1936c` | 36 | cold clone | file-local | `DrawDownFlag(int, double, double, double, bool, FinVector<Efix32BoundRect>&) (.cold.1)`<br>part of `0x1007cb364` |
-| `0x100b19390` | 36 | cold clone | file-local | `DrawDownFlag(int, double, double, double, bool, FinVector<Efix32BoundRect>&) (.cold.2)`<br>part of `0x1007cb364` |
-| `0x100b193b4` | 36 | cold clone | file-local | `DrawDownFlag(int, double, double, double, bool, FinVector<Efix32BoundRect>&) (.cold.3)`<br>part of `0x1007cb364` |
+| Address | Size | Type | Linkage | Symbol and parent function | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100b19300` | 36 | cold clone | file-local | `DrawUpFlag(int, double, double, double, bool, FinVector<Efix32BoundRect>&) (.cold.1)`<br>part of `0x1007cac00` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1007cac00; range-inference:473` |
+| `0x100b19324` | 36 | cold clone | file-local | `DrawUpFlag(int, double, double, double, bool, FinVector<Efix32BoundRect>&) (.cold.2)`<br>part of `0x1007cac00` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1007cac00; range-inference:473` |
+| `0x100b19348` | 36 | cold clone | file-local | `DrawUpFlag(int, double, double, double, bool, FinVector<Efix32BoundRect>&) (.cold.3)`<br>part of `0x1007cac00` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1007cac00; range-inference:473` |
+| `0x100b1936c` | 36 | cold clone | file-local | `DrawDownFlag(int, double, double, double, bool, FinVector<Efix32BoundRect>&) (.cold.1)`<br>part of `0x1007cb364` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1007cb364; range-inference:473` |
+| `0x100b19390` | 36 | cold clone | file-local | `DrawDownFlag(int, double, double, double, bool, FinVector<Efix32BoundRect>&) (.cold.2)`<br>part of `0x1007cb364` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1007cb364; range-inference:473` |
+| `0x100b193b4` | 36 | cold clone | file-local | `DrawDownFlag(int, double, double, double, bool, FinVector<Efix32BoundRect>&) (.cold.3)`<br>part of `0x1007cb364` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1007cb364; range-inference:473` |
 
 ## Data in binary order
 

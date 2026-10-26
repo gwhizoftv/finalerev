@@ -1,10 +1,14 @@
 # `IULIST`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 33, constructor 3, destructor 2, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 40 bytes (allocation) | `operator new(40)` before its constructor |
 | Polymorphic | yes: vtable `0x10290b870`, 3 slots in its first group | decoded vtable |
 | Base classes | `FinVector<INSTUSED>` (public) | typeinfo |
@@ -26,45 +30,45 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1004a35f0` | `IULIST::IULIST(unsigned short)` | constructor | none | `a1` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004a3658` | `IULIST::LoadIUlist(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004a377c` | `IULIST::IULIST(IULIST const&)` | constructor | none | `a1` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004a37d0` | `IULIST::operator=(IULIST const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004a3814` | `IULIST::Exist(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004a3824` | `IULIST::Sweep(unsigned short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004a3890` | `IULIST::SweepBack(unsigned short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004a38e8` | `IULIST::LoadIUlistPart(unsigned short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004a3a10` | `IULIST::SaveIUlist() const` | method | `unknown_return_t` **slot** | none | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004a3a1c` | `IULIST::SaveIUlist(unsigned short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004a3b68` | `IULIST::GetInstFromIUSlot(short, IU_TRACK_TYPE, INSTUSED*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004a3c10` | `IULIST::SetInstUsed(short, INSTUSED const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004a3c70` | `IULIST::GetIUSlotFromInst(short, IU_TRACK_TYPE, INSTUSED*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004a3d3c` | `IULIST::SortByDistanceFromTop()` | method | `unknown_return_t` **slot** | none | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004a3e40` | `IULIST::ResetDistanceFromTopValues()` | method | `unknown_return_t` **slot** | none | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004a3eac` | `IULIST::GetTopStaffDistanceFromTop() const` | method | `unknown_return_t` **slot** | none | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004a3f04` | `IULIST::GetBottomStaffRefLine(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004a402c` | `IULIST::GetStaffSystemBottom(short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004a41a0` | `IULIST::GetInstAtVertPos(int, IU_TRACK_TYPE*) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004a427c` | `IULIST::CountInstruments(IU_TRACK_TYPE) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004a43b4` | `IULIST::InsertIU(short, INSTUSED const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004a4718` | `IULIST::AppendIU(INSTUSED const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004a480c` | `IULIST::GetDistanceFromTopStaffLineAbove(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004a4878` | `IULIST::SetDistanceFromTopStaffLineAbove(short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004a48dc` | `IULIST::GetDistanceToTopStaffLineBelow(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004a493c` | `IULIST::ShowInst(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004a4be0` | `IULIST::GetSlotBeforeHiddenStaff(short, IULIST const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004a4c60` | `IULIST::GetSlotAfterHiddenStaff(short, IULIST const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004a4cf4` | `IULIST::GetDistanceFromTop(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004a4d3c` | `IULIST::SetDistanceFromTop(short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004a4dcc` | `IULIST::AlterDistances(int, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004a4e24` | `IULIST::GetAlterDistanceMaxValues(short, short, int&, int&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004a4fa0` | `IULIST::ConvertSlotToMasterSlot(short, IULIST const*) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004a507c` | `IULIST::GetInstrumentIDList(FinVector<int>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004a5138` | `IULIST::GetLinkedPartsForInst(short, bool, FinVector<short>&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004a52e8` | `IULIST::GetVoicedLinkedPartsForInst(short, FinVector<short>&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x100959200` | `IULIST::~IULIST()` | destructor | none | none | [561](../../../source-files/561-SEROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1004a35f0` | `IULIST::IULIST(unsigned short)` | constructor | none | `a1` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004a3658` | `IULIST::LoadIUlist(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004a377c` | `IULIST::IULIST(IULIST const&)` | constructor | none | `a1` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004a37d0` | `IULIST::operator=(IULIST const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004a3814` | `IULIST::Exist(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004a3824` | `IULIST::Sweep(unsigned short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004a3890` | `IULIST::SweepBack(unsigned short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004a38e8` | `IULIST::LoadIUlistPart(unsigned short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004a3a10` | `IULIST::SaveIUlist() const` | method | `unknown_return_t` **slot** | none | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004a3a1c` | `IULIST::SaveIUlist(unsigned short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004a3b68` | `IULIST::GetInstFromIUSlot(short, IU_TRACK_TYPE, INSTUSED*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004a3c10` | `IULIST::SetInstUsed(short, INSTUSED const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004a3c70` | `IULIST::GetIUSlotFromInst(short, IU_TRACK_TYPE, INSTUSED*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004a3d3c` | `IULIST::SortByDistanceFromTop()` | method | `unknown_return_t` **slot** | none | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004a3e40` | `IULIST::ResetDistanceFromTopValues()` | method | `unknown_return_t` **slot** | none | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004a3eac` | `IULIST::GetTopStaffDistanceFromTop() const` | method | `unknown_return_t` **slot** | none | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004a3f04` | `IULIST::GetBottomStaffRefLine(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004a402c` | `IULIST::GetStaffSystemBottom(short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004a41a0` | `IULIST::GetInstAtVertPos(int, IU_TRACK_TYPE*) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004a427c` | `IULIST::CountInstruments(IU_TRACK_TYPE) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004a43b4` | `IULIST::InsertIU(short, INSTUSED const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004a4718` | `IULIST::AppendIU(INSTUSED const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004a480c` | `IULIST::GetDistanceFromTopStaffLineAbove(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004a4878` | `IULIST::SetDistanceFromTopStaffLineAbove(short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004a48dc` | `IULIST::GetDistanceToTopStaffLineBelow(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004a493c` | `IULIST::ShowInst(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004a4be0` | `IULIST::GetSlotBeforeHiddenStaff(short, IULIST const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004a4c60` | `IULIST::GetSlotAfterHiddenStaff(short, IULIST const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004a4cf4` | `IULIST::GetDistanceFromTop(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004a4d3c` | `IULIST::SetDistanceFromTop(short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004a4dcc` | `IULIST::AlterDistances(int, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004a4e24` | `IULIST::GetAlterDistanceMaxValues(short, short, int&, int&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004a4fa0` | `IULIST::ConvertSlotToMasterSlot(short, IULIST const*) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004a507c` | `IULIST::GetInstrumentIDList(FinVector<int>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004a5138` | `IULIST::GetLinkedPartsForInst(short, bool, FinVector<short>&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004a52e8` | `IULIST::GetVoicedLinkedPartsForInst(short, FinVector<short>&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x100959200` | `IULIST::~IULIST()` | destructor | none | none | [561](../../../source-files/561-SEROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:561` |
 
 <a id="header"></a>
 

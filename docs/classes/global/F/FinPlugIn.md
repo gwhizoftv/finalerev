@@ -1,10 +1,14 @@
 # `FinPlugIn`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 12, constructor 4, destructor 2, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 216 bytes (exact) | `std::vector<FinPlugIn>` holds `SIZE_MAX / 216` |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -38,25 +42,25 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1001db3ac` | `FinPlugIn::FinPlugIn()` | constructor | none | none | [107](../../../source-files/107-FINEXMAN.CPP.md) |
-| `0x1001db418` | `FinPlugIn::FinPlugIn(ENIGMAFILE const&)` | constructor | none | `a1` **slots** | [107](../../../source-files/107-FINEXMAN.CPP.md) |
-| `0x1001db488` | `FinPlugIn::FinPlugIn(FinPlugIn const&)` | constructor | none | `a1` **slots** | [107](../../../source-files/107-FINEXMAN.CPP.md) |
-| `0x1001db548` | `FinPlugIn::operator=(FinPlugIn const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [107](../../../source-files/107-FINEXMAN.CPP.md) |
-| `0x1001db5d0` | `FinPlugIn::~FinPlugIn()` | destructor | none | none | [107](../../../source-files/107-FINEXMAN.CPP.md) |
-| `0x1001db670` | `FinPlugIn::Enumerate(EWND)` | method | `unknown_return_t` **slot** | `a1` **slots** | [107](../../../source-files/107-FINEXMAN.CPP.md) |
-| `0x1001dba28` | `FinPlugIn::Unload(EWND)` | method | `unknown_return_t` **slot** | `a1` **slots** | [107](../../../source-files/107-FINEXMAN.CPP.md) |
-| `0x1001dba74` | `FinPlugIn::Terminate(EWND)` | method | `unknown_return_t` **slot** | `a1` **slots** | [107](../../../source-files/107-FINEXMAN.CPP.md) |
-| `0x1001dbae8` | `FinPlugIn::LoadPluginCode()` | method | `unknown_return_t` **slot** | none | [107](../../../source-files/107-FINEXMAN.CPP.md) |
-| `0x1001dbb34` | `FinPlugIn::GetExtInfo()` | method | `unknown_return_t` **slot** | none | [107](../../../source-files/107-FINEXMAN.CPP.md) |
-| `0x1001dbba0` | `FinPlugIn::InitPlugin(EWND)` | method | `unknown_return_t` **slot** | `a1` **slots** | [107](../../../source-files/107-FINEXMAN.CPP.md) |
-| `0x1001dbc5c` | `FinPlugIn::GetMenuStatus(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [107](../../../source-files/107-FINEXMAN.CPP.md) |
-| `0x1001dbcbc` | `FinPlugIn::Invoke(short, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [107](../../../source-files/107-FINEXMAN.CPP.md) |
-| `0x1001dc5e4` | `FinPlugIn::GetMenuItem(short, FinPlugInMenuItem&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [107](../../../source-files/107-FINEXMAN.CPP.md) |
-| `0x1001dc664` | `FinPlugIn::ConstructEventTrackingStr(FXT_MENUSTRING_PACKET_UTF16 const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [107](../../../source-files/107-FINEXMAN.CPP.md) |
-| `0x1001dca4c` | `FinPlugIn::AdjustMenuItems(EMENU, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [107](../../../source-files/107-FINEXMAN.CPP.md) |
-| `0x1001dcb44` | `FinPlugIn::AppendMenuItemList(short, std::__1::vector<FinPlugInMenuSortItem, std::__1::allocator<FinPlugInMenuSortItem>>&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [107](../../../source-files/107-FINEXMAN.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1001db3ac` | `FinPlugIn::FinPlugIn()` | constructor | none | none | [107](../../../source-files/107-FINEXMAN.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:107` |
+| `0x1001db418` | `FinPlugIn::FinPlugIn(ENIGMAFILE const&)` | constructor | none | `a1` **slots** | [107](../../../source-files/107-FINEXMAN.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:107` |
+| `0x1001db488` | `FinPlugIn::FinPlugIn(FinPlugIn const&)` | constructor | none | `a1` **slots** | [107](../../../source-files/107-FINEXMAN.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:107` |
+| `0x1001db548` | `FinPlugIn::operator=(FinPlugIn const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [107](../../../source-files/107-FINEXMAN.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:107` |
+| `0x1001db5d0` | `FinPlugIn::~FinPlugIn()` | destructor | none | none | [107](../../../source-files/107-FINEXMAN.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:107` |
+| `0x1001db670` | `FinPlugIn::Enumerate(EWND)` | method | `unknown_return_t` **slot** | `a1` **slots** | [107](../../../source-files/107-FINEXMAN.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:107` |
+| `0x1001dba28` | `FinPlugIn::Unload(EWND)` | method | `unknown_return_t` **slot** | `a1` **slots** | [107](../../../source-files/107-FINEXMAN.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:107` |
+| `0x1001dba74` | `FinPlugIn::Terminate(EWND)` | method | `unknown_return_t` **slot** | `a1` **slots** | [107](../../../source-files/107-FINEXMAN.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:107` |
+| `0x1001dbae8` | `FinPlugIn::LoadPluginCode()` | method | `unknown_return_t` **slot** | none | [107](../../../source-files/107-FINEXMAN.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:107` |
+| `0x1001dbb34` | `FinPlugIn::GetExtInfo()` | method | `unknown_return_t` **slot** | none | [107](../../../source-files/107-FINEXMAN.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:107` |
+| `0x1001dbba0` | `FinPlugIn::InitPlugin(EWND)` | method | `unknown_return_t` **slot** | `a1` **slots** | [107](../../../source-files/107-FINEXMAN.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:107` |
+| `0x1001dbc5c` | `FinPlugIn::GetMenuStatus(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [107](../../../source-files/107-FINEXMAN.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:107` |
+| `0x1001dbcbc` | `FinPlugIn::Invoke(short, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [107](../../../source-files/107-FINEXMAN.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:107` |
+| `0x1001dc5e4` | `FinPlugIn::GetMenuItem(short, FinPlugInMenuItem&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [107](../../../source-files/107-FINEXMAN.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:107` |
+| `0x1001dc664` | `FinPlugIn::ConstructEventTrackingStr(FXT_MENUSTRING_PACKET_UTF16 const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [107](../../../source-files/107-FINEXMAN.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:107` |
+| `0x1001dca4c` | `FinPlugIn::AdjustMenuItems(EMENU, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [107](../../../source-files/107-FINEXMAN.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:107` |
+| `0x1001dcb44` | `FinPlugIn::AppendMenuItemList(short, std::__1::vector<FinPlugInMenuSortItem, std::__1::allocator<FinPlugInMenuSortItem>>&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [107](../../../source-files/107-FINEXMAN.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:107` |
 
 ## Static members
 

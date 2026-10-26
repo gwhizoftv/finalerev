@@ -1,10 +1,14 @@
 # `GlobalDocState`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | destructor 3, method 2, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 80 bytes (allocation) | `operator new(80)` before its constructor |
 | Polymorphic | yes: vtable `0x1028d2228`, 2 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -37,12 +41,12 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1000fb5b4` | `GlobalDocState::push(MusicViewProperties*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [60](../../../source-files/060-GlobalDocState.cpp.md) |
-| `0x1000fb614` | `GlobalDocState::pop()` | method | `unknown_return_t` **slot** | none | [60](../../../source-files/060-GlobalDocState.cpp.md) |
-| `0x1000fb668` | `GlobalDocState::GlobalDocState(MusicViewProperties*)` | constructor | none | `a1` **slots** | [60](../../../source-files/060-GlobalDocState.cpp.md) |
-| `0x1000fb788` | `GlobalDocState::~GlobalDocState()` | destructor | none | none | [60](../../../source-files/060-GlobalDocState.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1000fb5b4` | `GlobalDocState::push(MusicViewProperties*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [60](../../../source-files/060-GlobalDocState.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:60` |
+| `0x1000fb614` | `GlobalDocState::pop()` | method | `unknown_return_t` **slot** | none | [60](../../../source-files/060-GlobalDocState.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:60` |
+| `0x1000fb668` | `GlobalDocState::GlobalDocState(MusicViewProperties*)` | constructor | none | `a1` **slots** | [60](../../../source-files/060-GlobalDocState.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:60` |
+| `0x1000fb788` | `GlobalDocState::~GlobalDocState()` | destructor | none | none | [60](../../../source-files/060-GlobalDocState.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:60` |
 
 ## Static members
 

@@ -1,5 +1,7 @@
 # LEGALDUR.CPP
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 115 of 635 · previous: [SHDESDLG.CPP](114-SHDESDLG.CPP.md) · next: [FilePath.cpp](116-FilePath.cpp.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 4 (4 names) |
 | Static initializer | `__GLOBAL__sub_I_LEGALDUR.CPP` at `0x1001fa9dc`, 60 bytes |
 | Types | static initializer 1, constructor 1, method 1, namespace function 1 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 4 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 3, file-local 1 |
 | Main owners | `FinalelegaldurTest` 2, `escrb` 1, (unqualified) 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
@@ -22,12 +26,12 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x1001fa7cc` | 148 | namespace function | hidden | `escrb::legaldur(int, int*, bool)` | — | 1. `int`<br>2. `int*`<br>3. `bool` |
-| `0x1001fa860` | 272 | method | hidden | `FinalelegaldurTest::run(TestResult&)` | — | 1. `TestResult&` |
-| `0x1001fa970` | 108 | constructor | hidden | `FinalelegaldurTest::FinalelegaldurTest()` | none (constructor) | none |
-| `0x1001fa9dc` | 60 | static initializer | file-local | `__GLOBAL__sub_I_LEGALDUR.CPP` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1001fa7cc` | 148 | namespace function | hidden | `escrb::legaldur(int, int*, bool)` | — | 1. `int`<br>2. `int*`<br>3. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:115` |
+| `0x1001fa860` | 272 | method | hidden | `FinalelegaldurTest::run(TestResult&)` | — | 1. `TestResult&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:115` |
+| `0x1001fa970` | 108 | constructor | hidden | `FinalelegaldurTest::FinalelegaldurTest()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:115` |
+| `0x1001fa9dc` | 60 | static initializer | file-local | `__GLOBAL__sub_I_LEGALDUR.CPP` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:115` |
 
 ## Data in binary order
 

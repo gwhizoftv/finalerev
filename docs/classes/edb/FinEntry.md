@@ -1,10 +1,14 @@
 # `edb::FinEntry`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 6, constructor 3, destructor 2, operator 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028dc078`, 6 slots in its first group | decoded vtable |
 | Base classes | `edb::eDatabaseObject` (public) | typeinfo |
@@ -29,18 +33,18 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1001758f0` | `edb::FinEntry::GetObjectSlack() const` | method | `unknown_return_t` **slot** | none | [82](../../source-files/082-PartFormatting.cpp.md) |
-| `0x10017a180` | `edb::FinEntry::GetObjectCount() const` | method | `unknown_return_t` **slot** | none | [84](../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x10017a180` | `edb::FinEntry::GetRecordCount() const` | method | `unknown_return_t` **slot** | none | [84](../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x10026db54` | `edb::FinEntry::FinEntry(edb::FinEntry const&)` | constructor | none | `a1` **slots** | [144](../../source-files/144-edbEntries.cpp.md) |
-| `0x10026dc70` | `edb::FinEntry::FinEntry(HENTRY const&)` | constructor | none | `a1` **slots** | [144](../../source-files/144-edbEntries.cpp.md) |
-| `0x10026dd98` | `edb::FinEntry::~FinEntry()` | destructor | none | none | [144](../../source-files/144-edbEntries.cpp.md) |
-| `0x10026de10` | `edb::FinEntry::operator=(edb::FinEntry const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [144](../../source-files/144-edbEntries.cpp.md) |
-| `0x10026df34` | `edb::FinEntry::Clear()` | method | `unknown_return_t` **slot** | none | [144](../../source-files/144-edbEntries.cpp.md) |
-| `0x10026df70` | `edb::FinEntry::IsClear() const` | method | `unknown_return_t` **slot** | none | [144](../../source-files/144-edbEntries.cpp.md) |
-| `0x10026f100` | `edb::FinEntry::GetObjectSize() const` | method | `unknown_return_t` **slot** | none | [144](../../source-files/144-edbEntries.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1001758f0` | `edb::FinEntry::GetObjectSlack() const` | method | `unknown_return_t` **slot** | none | [82](../../source-files/082-PartFormatting.cpp.md) | [Finale](../../THIRD-PARTY.md#finale), [JUCE](../../THIRD-PARTY.md#juce) | `juce-corroborated-definition; range-inference:82; folded/shared-origins` |
+| `0x10017a180` | `edb::FinEntry::GetObjectCount() const` | method | `unknown_return_t` **slot** | none | [84](../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../THIRD-PARTY.md#finale), [JUCE](../../THIRD-PARTY.md#juce) | `juce-corroborated-definition; range-inference:84; folded/shared-origins` |
+| `0x10017a180` | `edb::FinEntry::GetRecordCount() const` | method | `unknown_return_t` **slot** | none | [84](../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../THIRD-PARTY.md#finale), [JUCE](../../THIRD-PARTY.md#juce) | `juce-corroborated-definition; range-inference:84; folded/shared-origins` |
+| `0x10026db54` | `edb::FinEntry::FinEntry(edb::FinEntry const&)` | constructor | none | `a1` **slots** | [144](../../source-files/144-edbEntries.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:144` |
+| `0x10026dc70` | `edb::FinEntry::FinEntry(HENTRY const&)` | constructor | none | `a1` **slots** | [144](../../source-files/144-edbEntries.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:144` |
+| `0x10026dd98` | `edb::FinEntry::~FinEntry()` | destructor | none | none | [144](../../source-files/144-edbEntries.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:144` |
+| `0x10026de10` | `edb::FinEntry::operator=(edb::FinEntry const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [144](../../source-files/144-edbEntries.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:144` |
+| `0x10026df34` | `edb::FinEntry::Clear()` | method | `unknown_return_t` **slot** | none | [144](../../source-files/144-edbEntries.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:144` |
+| `0x10026df70` | `edb::FinEntry::IsClear() const` | method | `unknown_return_t` **slot** | none | [144](../../source-files/144-edbEntries.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:144` |
+| `0x10026f100` | `edb::FinEntry::GetObjectSize() const` | method | `unknown_return_t` **slot** | none | [144](../../source-files/144-edbEntries.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:144` |
 
 <a id="header"></a>
 

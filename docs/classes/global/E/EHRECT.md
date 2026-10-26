@@ -1,10 +1,14 @@
 # `EHRECT`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 12, constructor 2, operator 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 16 bytes (exact) | `std::vector<EHRECT>` holds `SIZE_MAX / 16` |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -27,24 +31,24 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10067c858` | `EHRECT::EHRECT(D32RECT const&)` | constructor | none | `a1` **slots** | [384](../../../source-files/384-DRAWFRBR.CPP.md) |
-| `0x10067c864` | `EHRECT::ERECTtoEHRECT(ERECT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [384](../../../source-files/384-DRAWFRBR.CPP.md) |
-| `0x10067c8f8` | `EHRECT::EHRECT(ERECT const&)` | constructor | none | `a1` **slots** | [384](../../../source-files/384-DRAWFRBR.CPP.md) |
-| `0x10067c91c` | `EHRECT::operator=(D32RECT const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [384](../../../source-files/384-DRAWFRBR.CPP.md) |
-| `0x10067c928` | `EHRECT::PtInEHRECT(EHPOINT const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [384](../../../source-files/384-DRAWFRBR.CPP.md) |
-| `0x10067c970` | `EHRECT::PtInEHRECT(int, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [384](../../../source-files/384-DRAWFRBR.CPP.md) |
-| `0x10067c9b0` | `EHRECT::PtInEHRECT(HPOINT const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [384](../../../source-files/384-DRAWFRBR.CPP.md) |
-| `0x10067c9f8` | `EHRECT::InsetEHRECT(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [384](../../../source-files/384-DRAWFRBR.CPP.md) |
-| `0x10067ca2c` | `EHRECT::InflateEHRECT(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [384](../../../source-files/384-DRAWFRBR.CPP.md) |
-| `0x10067ca60` | `EHRECT::InflateEHRECTToTileBoundaries(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [384](../../../source-files/384-DRAWFRBR.CPP.md) |
-| `0x10067cadc` | `EHRECT::IntersectEHRECTs(EHRECT const&, EHRECT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [384](../../../source-files/384-DRAWFRBR.CPP.md) |
-| `0x10067cbec` | `EHRECT::UnionEHRECTs(EHRECT const&, EHRECT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [384](../../../source-files/384-DRAWFRBR.CPP.md) |
-| `0x10067ccec` | `EHRECT::operator Rect()` | operator | `unknown_return_t` **slot** | none | [384](../../../source-files/384-DRAWFRBR.CPP.md) |
-| `0x1009262c4` | `EHRECT::Invert() const` | method | `unknown_return_t` **slot** | none | [558](../../../source-files/558-ChordKeydown.cpp.md) |
-| `0x100926370` | `EHRECT::Hilite(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [558](../../../source-files/558-ChordKeydown.cpp.md) |
-| `0x100926418` | `EHRECT::Frame(ECOLOR const*) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [558](../../../source-files/558-ChordKeydown.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10067c858` | `EHRECT::EHRECT(D32RECT const&)` | constructor | none | `a1` **slots** | [384](../../../source-files/384-DRAWFRBR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:384` |
+| `0x10067c864` | `EHRECT::ERECTtoEHRECT(ERECT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [384](../../../source-files/384-DRAWFRBR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:384` |
+| `0x10067c8f8` | `EHRECT::EHRECT(ERECT const&)` | constructor | none | `a1` **slots** | [384](../../../source-files/384-DRAWFRBR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:384` |
+| `0x10067c91c` | `EHRECT::operator=(D32RECT const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [384](../../../source-files/384-DRAWFRBR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:384` |
+| `0x10067c928` | `EHRECT::PtInEHRECT(EHPOINT const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [384](../../../source-files/384-DRAWFRBR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:384` |
+| `0x10067c970` | `EHRECT::PtInEHRECT(int, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [384](../../../source-files/384-DRAWFRBR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:384` |
+| `0x10067c9b0` | `EHRECT::PtInEHRECT(HPOINT const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [384](../../../source-files/384-DRAWFRBR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:384` |
+| `0x10067c9f8` | `EHRECT::InsetEHRECT(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [384](../../../source-files/384-DRAWFRBR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:384` |
+| `0x10067ca2c` | `EHRECT::InflateEHRECT(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [384](../../../source-files/384-DRAWFRBR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:384` |
+| `0x10067ca60` | `EHRECT::InflateEHRECTToTileBoundaries(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [384](../../../source-files/384-DRAWFRBR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:384` |
+| `0x10067cadc` | `EHRECT::IntersectEHRECTs(EHRECT const&, EHRECT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [384](../../../source-files/384-DRAWFRBR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:384` |
+| `0x10067cbec` | `EHRECT::UnionEHRECTs(EHRECT const&, EHRECT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [384](../../../source-files/384-DRAWFRBR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:384` |
+| `0x10067ccec` | `EHRECT::operator Rect()` | operator | `unknown_return_t` **slot** | none | [384](../../../source-files/384-DRAWFRBR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:384` |
+| `0x1009262c4` | `EHRECT::Invert() const` | method | `unknown_return_t` **slot** | none | [558](../../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:558` |
+| `0x100926370` | `EHRECT::Hilite(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [558](../../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:558` |
+| `0x100926418` | `EHRECT::Frame(ECOLOR const*) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [558](../../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:558` |
 
 <a id="header"></a>
 

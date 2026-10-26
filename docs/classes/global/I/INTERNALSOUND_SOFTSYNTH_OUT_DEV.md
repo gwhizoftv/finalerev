@@ -1,10 +1,14 @@
 # `INTERNALSOUND_SOFTSYNTH_OUT_DEV`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 10, destructor 2, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 16,440 bytes (allocation) | `operator new(16440)` before its constructor |
 | Polymorphic | yes: vtable `0x1028cd1c0`, 19 slots in its first group | decoded vtable |
 | Base classes | `INTERNALSOUND_OUT_DEV` (public, offset 0); `SOFTSYNTH_DEV` (public, offset 16424) | typeinfo |
@@ -42,20 +46,20 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1000134d8` | `INTERNALSOUND_SOFTSYNTH_OUT_DEV::INTERNALSOUND_SOFTSYNTH_OUT_DEV()` | constructor | none | none | [4](../../../source-files/004-InternalSound.cpp.md) |
-| `0x100013548` | `INTERNALSOUND_SOFTSYNTH_OUT_DEV::~INTERNALSOUND_SOFTSYNTH_OUT_DEV()` | destructor | none | none | [4](../../../source-files/004-InternalSound.cpp.md) |
-| `0x1000135f8` | `INTERNALSOUND_SOFTSYNTH_OUT_DEV::Alloc()` | method | `unknown_return_t` **slot** | none | [4](../../../source-files/004-InternalSound.cpp.md) |
-| `0x100013628` | `INTERNALSOUND_SOFTSYNTH_OUT_DEV::Free()` | method | `unknown_return_t` **slot** | none | [4](../../../source-files/004-InternalSound.cpp.md) |
-| `0x100013644` | `INTERNALSOUND_SOFTSYNTH_OUT_DEV::Init()` | method | `unknown_return_t` **slot** | none | [4](../../../source-files/004-InternalSound.cpp.md) |
-| `0x100013648` | `INTERNALSOUND_SOFTSYNTH_OUT_DEV::Exit()` | method | `unknown_return_t` **slot** | none | [4](../../../source-files/004-InternalSound.cpp.md) |
-| `0x100013654` | `INTERNALSOUND_SOFTSYNTH_OUT_DEV::Reset()` | method | `unknown_return_t` **slot** | none | [4](../../../source-files/004-InternalSound.cpp.md) |
-| `0x1000136d0` | `INTERNALSOUND_SOFTSYNTH_OUT_DEV::SetPatches(MIDICHANNELSTATE const*, bool const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [4](../../../source-files/004-InternalSound.cpp.md) |
-| `0x1000138d4` | `INTERNALSOUND_SOFTSYNTH_OUT_DEV::SetPatch(long, long, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [4](../../../source-files/004-InternalSound.cpp.md) |
-| `0x1000138d8` | `INTERNALSOUND_SOFTSYNTH_OUT_DEV::TransmitPacketToOS(emidi::MIDIPACKET const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [4](../../../source-files/004-InternalSound.cpp.md) |
-| `0x100013914` | `INTERNALSOUND_SOFTSYNTH_OUT_DEV::SetPlaybackZeroTimestamp()` | method | `unknown_return_t` **slot** | none | [4](../../../source-files/004-InternalSound.cpp.md) |
-| `0x100013954` | `INTERNALSOUND_SOFTSYNTH_OUT_DEV::IsSoftSynth()` | method | `unknown_return_t` **slot** | none | [4](../../../source-files/004-InternalSound.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1000134d8` | `INTERNALSOUND_SOFTSYNTH_OUT_DEV::INTERNALSOUND_SOFTSYNTH_OUT_DEV()` | constructor | none | none | [4](../../../source-files/004-InternalSound.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:4` |
+| `0x100013548` | `INTERNALSOUND_SOFTSYNTH_OUT_DEV::~INTERNALSOUND_SOFTSYNTH_OUT_DEV()` | destructor | none | none | [4](../../../source-files/004-InternalSound.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:4` |
+| `0x1000135f8` | `INTERNALSOUND_SOFTSYNTH_OUT_DEV::Alloc()` | method | `unknown_return_t` **slot** | none | [4](../../../source-files/004-InternalSound.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:4` |
+| `0x100013628` | `INTERNALSOUND_SOFTSYNTH_OUT_DEV::Free()` | method | `unknown_return_t` **slot** | none | [4](../../../source-files/004-InternalSound.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:4` |
+| `0x100013644` | `INTERNALSOUND_SOFTSYNTH_OUT_DEV::Init()` | method | `unknown_return_t` **slot** | none | [4](../../../source-files/004-InternalSound.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:4` |
+| `0x100013648` | `INTERNALSOUND_SOFTSYNTH_OUT_DEV::Exit()` | method | `unknown_return_t` **slot** | none | [4](../../../source-files/004-InternalSound.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:4` |
+| `0x100013654` | `INTERNALSOUND_SOFTSYNTH_OUT_DEV::Reset()` | method | `unknown_return_t` **slot** | none | [4](../../../source-files/004-InternalSound.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:4` |
+| `0x1000136d0` | `INTERNALSOUND_SOFTSYNTH_OUT_DEV::SetPatches(MIDICHANNELSTATE const*, bool const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [4](../../../source-files/004-InternalSound.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:4` |
+| `0x1000138d4` | `INTERNALSOUND_SOFTSYNTH_OUT_DEV::SetPatch(long, long, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [4](../../../source-files/004-InternalSound.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:4` |
+| `0x1000138d8` | `INTERNALSOUND_SOFTSYNTH_OUT_DEV::TransmitPacketToOS(emidi::MIDIPACKET const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [4](../../../source-files/004-InternalSound.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:4` |
+| `0x100013914` | `INTERNALSOUND_SOFTSYNTH_OUT_DEV::SetPlaybackZeroTimestamp()` | method | `unknown_return_t` **slot** | none | [4](../../../source-files/004-InternalSound.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:4` |
+| `0x100013954` | `INTERNALSOUND_SOFTSYNTH_OUT_DEV::IsSoftSynth()` | method | `unknown_return_t` **slot** | none | [4](../../../source-files/004-InternalSound.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:4` |
 
 <a id="header"></a>
 

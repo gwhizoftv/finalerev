@@ -1,10 +1,14 @@
 # `FixedSizeEData`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 4, destructor 2, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 60 bytes | |
 | Polymorphic | yes: vtable `0x102905250`, 15 slots in its first group | decoded vtable |
 | Base classes | `EData` (public) | typeinfo |
@@ -45,14 +49,14 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1008901e0` | `FixedSizeEData::GetLoadDataBuf(EDataBuf const&, EDataBuf&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x10089022c` | `FixedSizeEData::ReleaseDataBuf(EDataBuf&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x100890230` | `FixedSizeEData::GetSaveDataBuf(EDataBuf const&, EDataBuf&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x10089023c` | `FixedSizeEData::SizeData(EDataSpec const&, int&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x100890360` | `FixedSizeEData::FixedSizeEData(EDataID const&, short, unsigned short, int, void*, FinVersion const&)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x100b098c4` | `FixedSizeEData::~FixedSizeEData()` | destructor | none | none | [635](../../../source-files/635-after-last-initializer.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1008901e0` | `FixedSizeEData::GetLoadDataBuf(EDataBuf const&, EDataBuf&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x10089022c` | `FixedSizeEData::ReleaseDataBuf(EDataBuf&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x100890230` | `FixedSizeEData::GetSaveDataBuf(EDataBuf const&, EDataBuf&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x10089023c` | `FixedSizeEData::SizeData(EDataSpec const&, int&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x100890360` | `FixedSizeEData::FixedSizeEData(EDataID const&, short, unsigned short, int, void*, FinVersion const&)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x100b098c4` | `FixedSizeEData::~FixedSizeEData()` | destructor | none | none | [635](../../../source-files/635-after-last-initializer.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:635` |
 
 <a id="header"></a>
 

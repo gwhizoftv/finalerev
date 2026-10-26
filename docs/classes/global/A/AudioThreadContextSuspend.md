@@ -1,10 +1,14 @@
 # `AudioThreadContextSuspend`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | destructor 3, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 9 bytes | |
 | Polymorphic | yes: vtable `0x1028db628`, 2 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -31,10 +35,10 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100255b34` | `AudioThreadContextSuspend::AudioThreadContextSuspend()` | constructor | none | none | [132](../../../source-files/132-VirtualInstrumentHost.cpp.md) |
-| `0x100255b98` | `AudioThreadContextSuspend::~AudioThreadContextSuspend()` | destructor | none | none | [132](../../../source-files/132-VirtualInstrumentHost.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100255b34` | `AudioThreadContextSuspend::AudioThreadContextSuspend()` | constructor | none | none | [132](../../../source-files/132-VirtualInstrumentHost.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:132` |
+| `0x100255b98` | `AudioThreadContextSuspend::~AudioThreadContextSuspend()` | destructor | none | none | [132](../../../source-files/132-VirtualInstrumentHost.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:132` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `humanplayback::HumanPlaybackWrapper`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 14, destructor 3, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 80 bytes (allocation) | `operator new(80)` before its constructor |
 | Polymorphic | yes: vtable `0x1028e2380`, 11 slots in its first group | decoded vtable |
 | Base classes | `humanplayback::HumanPlaybackInterface` (public) | typeinfo |
@@ -34,24 +38,24 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10032e8c4` | `humanplayback::HumanPlaybackWrapper::HumanPlaybackWrapper()` | constructor | none | none | [180](../../source-files/180-HumanPlaybackWrapper.cpp.md) |
-| `0x10032edc8` | `humanplayback::HumanPlaybackWrapper::~HumanPlaybackWrapper()` | destructor | none | none | [180](../../source-files/180-HumanPlaybackWrapper.cpp.md) |
-| `0x10032ee30` | `humanplayback::HumanPlaybackWrapper::GetInstance()` | method | `unknown_return_t` **slot** | none | [180](../../source-files/180-HumanPlaybackWrapper.cpp.md) |
-| `0x10032ee80` | `humanplayback::HumanPlaybackWrapper::DestroyInstance()` | method | `unknown_return_t` **slot** | none | [180](../../source-files/180-HumanPlaybackWrapper.cpp.md) |
-| `0x10032eeb4` | `humanplayback::HumanPlaybackWrapper::SetupForPlayback()` | method | `unknown_return_t` **slot** | none | [180](../../source-files/180-HumanPlaybackWrapper.cpp.md) |
-| `0x10032eef8` | `humanplayback::HumanPlaybackWrapper::ProcessScore()` | method | `unknown_return_t` **slot** | none | [180](../../source-files/180-HumanPlaybackWrapper.cpp.md) |
-| `0x10032ef58` | `humanplayback::HumanPlaybackWrapper::ProcessScore(FINREGION const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [180](../../source-files/180-HumanPlaybackWrapper.cpp.md) |
-| `0x10032ef7c` | `humanplayback::HumanPlaybackWrapper::InvokeHumanPlayback(FINREGION const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [180](../../source-files/180-HumanPlaybackWrapper.cpp.md) |
-| `0x10032f10c` | `humanplayback::HumanPlaybackWrapper::ProcessScoreForAHP(HP_OPTIONS const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [180](../../source-files/180-HumanPlaybackWrapper.cpp.md) |
-| `0x10032f234` | `humanplayback::HumanPlaybackWrapper::CleanUpAfterHP()` | method | `unknown_return_t` **slot** | none | [180](../../source-files/180-HumanPlaybackWrapper.cpp.md) |
-| `0x10032f244` | `humanplayback::HumanPlaybackWrapper::CleanUpAfterHP(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [180](../../source-files/180-HumanPlaybackWrapper.cpp.md) |
-| `0x10032f2d0` | `humanplayback::HumanPlaybackWrapper::UpdateOptions()` | method | `unknown_return_t` **slot** | none | [180](../../source-files/180-HumanPlaybackWrapper.cpp.md) |
-| `0x10032f2dc` | `humanplayback::HumanPlaybackWrapper::SetPan()` | method | `unknown_return_t` **slot** | none | [180](../../source-files/180-HumanPlaybackWrapper.cpp.md) |
-| `0x10032f870` | `humanplayback::HumanPlaybackWrapper::LoadPreferences()` | method | `unknown_return_t` **slot** | none | [180](../../source-files/180-HumanPlaybackWrapper.cpp.md) |
-| `0x10032f994` | `humanplayback::HumanPlaybackWrapper::CreateHumanPlayback(FINREGION const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [180](../../source-files/180-HumanPlaybackWrapper.cpp.md) |
-| `0x10032f9e4` | `humanplayback::HumanPlaybackWrapper::GetPreferences()` | method | `unknown_return_t` **slot** | none | [180](../../source-files/180-HumanPlaybackWrapper.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10032e8c4` | `humanplayback::HumanPlaybackWrapper::HumanPlaybackWrapper()` | constructor | none | none | [180](../../source-files/180-HumanPlaybackWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:180` |
+| `0x10032edc8` | `humanplayback::HumanPlaybackWrapper::~HumanPlaybackWrapper()` | destructor | none | none | [180](../../source-files/180-HumanPlaybackWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:180` |
+| `0x10032ee30` | `humanplayback::HumanPlaybackWrapper::GetInstance()` | method | `unknown_return_t` **slot** | none | [180](../../source-files/180-HumanPlaybackWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:180` |
+| `0x10032ee80` | `humanplayback::HumanPlaybackWrapper::DestroyInstance()` | method | `unknown_return_t` **slot** | none | [180](../../source-files/180-HumanPlaybackWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:180` |
+| `0x10032eeb4` | `humanplayback::HumanPlaybackWrapper::SetupForPlayback()` | method | `unknown_return_t` **slot** | none | [180](../../source-files/180-HumanPlaybackWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:180` |
+| `0x10032eef8` | `humanplayback::HumanPlaybackWrapper::ProcessScore()` | method | `unknown_return_t` **slot** | none | [180](../../source-files/180-HumanPlaybackWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:180` |
+| `0x10032ef58` | `humanplayback::HumanPlaybackWrapper::ProcessScore(FINREGION const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [180](../../source-files/180-HumanPlaybackWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:180` |
+| `0x10032ef7c` | `humanplayback::HumanPlaybackWrapper::InvokeHumanPlayback(FINREGION const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [180](../../source-files/180-HumanPlaybackWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:180` |
+| `0x10032f10c` | `humanplayback::HumanPlaybackWrapper::ProcessScoreForAHP(HP_OPTIONS const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [180](../../source-files/180-HumanPlaybackWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:180` |
+| `0x10032f234` | `humanplayback::HumanPlaybackWrapper::CleanUpAfterHP()` | method | `unknown_return_t` **slot** | none | [180](../../source-files/180-HumanPlaybackWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:180` |
+| `0x10032f244` | `humanplayback::HumanPlaybackWrapper::CleanUpAfterHP(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [180](../../source-files/180-HumanPlaybackWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:180` |
+| `0x10032f2d0` | `humanplayback::HumanPlaybackWrapper::UpdateOptions()` | method | `unknown_return_t` **slot** | none | [180](../../source-files/180-HumanPlaybackWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:180` |
+| `0x10032f2dc` | `humanplayback::HumanPlaybackWrapper::SetPan()` | method | `unknown_return_t` **slot** | none | [180](../../source-files/180-HumanPlaybackWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:180` |
+| `0x10032f870` | `humanplayback::HumanPlaybackWrapper::LoadPreferences()` | method | `unknown_return_t` **slot** | none | [180](../../source-files/180-HumanPlaybackWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:180` |
+| `0x10032f994` | `humanplayback::HumanPlaybackWrapper::CreateHumanPlayback(FINREGION const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [180](../../source-files/180-HumanPlaybackWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:180` |
+| `0x10032f9e4` | `humanplayback::HumanPlaybackWrapper::GetPreferences()` | method | `unknown_return_t` **slot** | none | [180](../../source-files/180-HumanPlaybackWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:180` |
 
 ## Static members
 

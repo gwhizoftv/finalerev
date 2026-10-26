@@ -1,5 +1,7 @@
 # MIDIHandler.cpp
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 121 of 635 · previous: [SmartShapeOptions.cpp](120-SmartShapeOptions.cpp.md) · next: [MeasNumbRegionMarkup.cpp](122-MeasNumbRegionMarkup.cpp.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 13 (13 names) |
 | Static initializer | `__GLOBAL__sub_I_MIDIHandler.cpp` at `0x10021e2a0`, 596 bytes |
 | Types | static initializer 1, constructor 1, method 9, C++ function 2 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 14 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 12, file-local 1 |
 | Main owners | `FCMidiHandler` 9, (unqualified) 3, `FCMidiNoteChannel` 1 |
 | Cold parts at the end of the code | 1 (64 bytes) |
@@ -22,29 +26,29 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x10021d2c4` | 144 | method | hidden | `FCMidiHandler::StartMIDI()` | — | none |
-| `0x10021d354` | 104 | method | hidden | `FCMidiHandler::InitMIDIKeyBuffer()` | — | none |
-| `0x10021d3bc` | 52 | method | hidden | `FCMidiHandler::ClearMIDIKeyBuffer()` | — | none |
-| `0x10021d3f0` | 88 | method | hidden | `FCMidiHandler::StopMIDI()` | — | none |
-| `0x10021d448` | 60 | method | hidden | `FCMidiHandler::FlushMIDI()` | — | none |
-| `0x10021d484` | 408 | method | hidden | `FCMidiHandler::CaptureMidiChord(NOTATIONSTYLE)` | — | 1. `NOTATIONSTYLE` |
-| `0x10021d61c` | 24 | constructor | hidden | `FCMidiNoteChannel::FCMidiNoteChannel(emidi::MIDIPACKET const&)` | none (constructor) | 1. `emidi::MIDIPACKET const&` |
-| `0x10021d634` | 1,812 | method | hidden | `FCMidiHandler::MIDIToEntry(TGRAF&, short, short, short, short, EKeySig const&, StaffSpec const&)` | — | 1. `TGRAF&`<br>2. `short`<br>3. `short`<br>4. `short`<br>5. `short`<br>6. `EKeySig const&`<br>7. `StaffSpec const&` |
-| `0x10021dd48` | 496 | method | hidden | `FCMidiHandler::GetMIDINotes(TENTRY*, short, short, EKeySig const&, STAFF_TRANSPOSITION const&)` | — | 1. `TENTRY*`<br>2. `short`<br>3. `short`<br>4. `EKeySig const&`<br>5. `STAFF_TRANSPOSITION const&` |
-| `0x10021df38` | 848 | method | hidden | `FCMidiHandler::TranslateMIDINotes(TGRAF&, short, short, short)` | — | 1. `TGRAF&`<br>2. `short`<br>3. `short`<br>4. `short` |
-| `0x10021e288` | 12 | C++ function | hidden | `GetTransposeMIDIOnInput()` | — | none |
-| `0x10021e294` | 12 | C++ function | hidden | `SetTransposeMIDIOnInput(bool)` | — | 1. `bool` |
-| `0x10021e2a0` | 596 | static initializer | file-local | `__GLOBAL__sub_I_MIDIHandler.cpp` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10021d2c4` | 144 | method | hidden | `FCMidiHandler::StartMIDI()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:121` |
+| `0x10021d354` | 104 | method | hidden | `FCMidiHandler::InitMIDIKeyBuffer()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:121` |
+| `0x10021d3bc` | 52 | method | hidden | `FCMidiHandler::ClearMIDIKeyBuffer()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:121` |
+| `0x10021d3f0` | 88 | method | hidden | `FCMidiHandler::StopMIDI()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:121` |
+| `0x10021d448` | 60 | method | hidden | `FCMidiHandler::FlushMIDI()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:121` |
+| `0x10021d484` | 408 | method | hidden | `FCMidiHandler::CaptureMidiChord(NOTATIONSTYLE)` | — | 1. `NOTATIONSTYLE` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:121` |
+| `0x10021d61c` | 24 | constructor | hidden | `FCMidiNoteChannel::FCMidiNoteChannel(emidi::MIDIPACKET const&)` | none (constructor) | 1. `emidi::MIDIPACKET const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:121` |
+| `0x10021d634` | 1,812 | method | hidden | `FCMidiHandler::MIDIToEntry(TGRAF&, short, short, short, short, EKeySig const&, StaffSpec const&)` | — | 1. `TGRAF&`<br>2. `short`<br>3. `short`<br>4. `short`<br>5. `short`<br>6. `EKeySig const&`<br>7. `StaffSpec const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:121` |
+| `0x10021dd48` | 496 | method | hidden | `FCMidiHandler::GetMIDINotes(TENTRY*, short, short, EKeySig const&, STAFF_TRANSPOSITION const&)` | — | 1. `TENTRY*`<br>2. `short`<br>3. `short`<br>4. `EKeySig const&`<br>5. `STAFF_TRANSPOSITION const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:121` |
+| `0x10021df38` | 848 | method | hidden | `FCMidiHandler::TranslateMIDINotes(TGRAF&, short, short, short)` | — | 1. `TGRAF&`<br>2. `short`<br>3. `short`<br>4. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:121` |
+| `0x10021e288` | 12 | C++ function | hidden | `GetTransposeMIDIOnInput()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:121` |
+| `0x10021e294` | 12 | C++ function | hidden | `SetTransposeMIDIOnInput(bool)` | — | 1. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:121` |
+| `0x10021e2a0` | 596 | static initializer | file-local | `__GLOBAL__sub_I_MIDIHandler.cpp` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:121` |
 
 ## Cold parts at the end of the code
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol and parent function |
-| --- | ---: | --- | --- | --- |
-| `0x100b0b140` | 64 | cold clone | file-local | `FCMidiHandler::GetMIDINotes(TENTRY*, short, short, EKeySig const&, STAFF_TRANSPOSITION const&) (.cold.1)`<br>part of `0x10021dd48` |
+| Address | Size | Type | Linkage | Symbol and parent function | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100b0b140` | 64 | cold clone | file-local | `FCMidiHandler::GetMIDINotes(TENTRY*, short, short, EKeySig const&, STAFF_TRANSPOSITION const&) (.cold.1)`<br>part of `0x10021dd48` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10021dd48; range-inference:121` |
 
 ## Data in binary order
 

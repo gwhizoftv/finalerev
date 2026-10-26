@@ -1,10 +1,14 @@
 # `fcdlg::FCTrackChannelMappingToStavesDialog`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 11, destructor 2, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 192 bytes | |
 | Polymorphic | yes: vtable `0x1028f7fc0`, 75 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinaleDialog` (public) | typeinfo |
@@ -104,21 +108,21 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100671be4` | `fcdlg::FCTrackChannelMappingToStavesDialog::FCTrackChannelMappingToStavesDialog(EWND)` | constructor | none | `a1` **slots** | [381](../../source-files/381-TMIDIDLG.CPP.md) |
-| `0x100671c70` | `fcdlg::FCTrackChannelMappingToStavesDialog::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [381](../../source-files/381-TMIDIDLG.CPP.md) |
-| `0x100671c74` | `fcdlg::FCTrackChannelMappingToStavesDialog::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [381](../../source-files/381-TMIDIDLG.CPP.md) |
-| `0x100671d2c` | `fcdlg::FCTrackChannelMappingToStavesDialog::OnLoad()` | method | `unknown_return_t` **slot** | none | [381](../../source-files/381-TMIDIDLG.CPP.md) |
-| `0x1006722b8` | `fcdlg::FCTrackChannelMappingToStavesDialog::OnSave()` | method | `unknown_return_t` **slot** | none | [381](../../source-files/381-TMIDIDLG.CPP.md) |
-| `0x1006724f8` | `fcdlg::FCTrackChannelMappingToStavesDialog::OnSetDist()` | method | `unknown_return_t` **slot** | none | [381](../../source-files/381-TMIDIDLG.CPP.md) |
-| `0x10067267c` | `fcdlg::FCTrackChannelMappingToStavesDialog::OnAutoTrack()` | method | `unknown_return_t` **slot** | none | [381](../../source-files/381-TMIDIDLG.CPP.md) |
-| `0x1006726ec` | `fcdlg::FCTrackChannelMappingToStavesDialog::OnAutoChan()` | method | `unknown_return_t` **slot** | none | [381](../../source-files/381-TMIDIDLG.CPP.md) |
-| `0x10067275c` | `fcdlg::FCTrackChannelMappingToStavesDialog::OnSweep()` | method | `unknown_return_t` **slot** | none | [381](../../source-files/381-TMIDIDLG.CPP.md) |
-| `0x1006727e0` | `fcdlg::FCTrackChannelMappingToStavesDialog::OnDblclkList()` | method | `unknown_return_t` **slot** | none | [381](../../source-files/381-TMIDIDLG.CPP.md) |
-| `0x10067293c` | `fcdlg::FCTrackChannelMappingToStavesDialog::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [381](../../source-files/381-TMIDIDLG.CPP.md) |
-| `0x1006729b4` | `fcdlg::FCTrackChannelMappingToStavesDialog::BuildList()` | method | `unknown_return_t` **slot** | none | [381](../../source-files/381-TMIDIDLG.CPP.md) |
-| `0x1006730ec` | `fcdlg::FCTrackChannelMappingToStavesDialog::~FCTrackChannelMappingToStavesDialog()` | destructor | none | none | [381](../../source-files/381-TMIDIDLG.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100671be4` | `fcdlg::FCTrackChannelMappingToStavesDialog::FCTrackChannelMappingToStavesDialog(EWND)` | constructor | none | `a1` **slots** | [381](../../source-files/381-TMIDIDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:381` |
+| `0x100671c70` | `fcdlg::FCTrackChannelMappingToStavesDialog::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [381](../../source-files/381-TMIDIDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:381` |
+| `0x100671c74` | `fcdlg::FCTrackChannelMappingToStavesDialog::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [381](../../source-files/381-TMIDIDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:381` |
+| `0x100671d2c` | `fcdlg::FCTrackChannelMappingToStavesDialog::OnLoad()` | method | `unknown_return_t` **slot** | none | [381](../../source-files/381-TMIDIDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:381` |
+| `0x1006722b8` | `fcdlg::FCTrackChannelMappingToStavesDialog::OnSave()` | method | `unknown_return_t` **slot** | none | [381](../../source-files/381-TMIDIDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:381` |
+| `0x1006724f8` | `fcdlg::FCTrackChannelMappingToStavesDialog::OnSetDist()` | method | `unknown_return_t` **slot** | none | [381](../../source-files/381-TMIDIDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:381` |
+| `0x10067267c` | `fcdlg::FCTrackChannelMappingToStavesDialog::OnAutoTrack()` | method | `unknown_return_t` **slot** | none | [381](../../source-files/381-TMIDIDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:381` |
+| `0x1006726ec` | `fcdlg::FCTrackChannelMappingToStavesDialog::OnAutoChan()` | method | `unknown_return_t` **slot** | none | [381](../../source-files/381-TMIDIDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:381` |
+| `0x10067275c` | `fcdlg::FCTrackChannelMappingToStavesDialog::OnSweep()` | method | `unknown_return_t` **slot** | none | [381](../../source-files/381-TMIDIDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:381` |
+| `0x1006727e0` | `fcdlg::FCTrackChannelMappingToStavesDialog::OnDblclkList()` | method | `unknown_return_t` **slot** | none | [381](../../source-files/381-TMIDIDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:381` |
+| `0x10067293c` | `fcdlg::FCTrackChannelMappingToStavesDialog::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [381](../../source-files/381-TMIDIDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:381` |
+| `0x1006729b4` | `fcdlg::FCTrackChannelMappingToStavesDialog::BuildList()` | method | `unknown_return_t` **slot** | none | [381](../../source-files/381-TMIDIDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:381` |
+| `0x1006730ec` | `fcdlg::FCTrackChannelMappingToStavesDialog::~FCTrackChannelMappingToStavesDialog()` | destructor | none | none | [381](../../source-files/381-TMIDIDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:381` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `icu::UnicodeString`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 59, constructor 14, destructor 3, operator 3 |
+| Origin | [ICU](../../../THIRD-PARTY.md#icu) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 64 bytes (exact) | `std::vector<icu::UnicodeString>` holds `SIZE_MAX / 64` |
 | Polymorphic | yes: vtable `0x1028d3640`, 11 slots in its first group | decoded vtable |
 | Base classes | `icu::Replaceable` (public) | typeinfo |
@@ -34,78 +38,78 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1001341c0` | `icu::UnicodeString::getStaticClassID()` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x1001341cc` | `icu::UnicodeString::getDynamicClassID() const` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x1001342dc` | `icu::UnicodeString::length() const` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100134334` | `icu::UnicodeString::UnicodeString(int, int, int)` | constructor | none | `a1`, `a2`, `a3` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100134380` | `icu::UnicodeString::append(icu::UnicodeString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x1001343dc` | `icu::UnicodeString::UnicodeString(icu::UnicodeString const&)` | constructor | none | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100134418` | `icu::UnicodeString::~UnicodeString()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10013444c` | `icu::UnicodeString::addRef()` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x1001344a8` | `icu::UnicodeString::removeRef()` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100134504` | `icu::UnicodeString::refCount() const` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100134558` | `icu::UnicodeString::releaseArray()` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100134864` | `icu::UnicodeString::allocate(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100134978` | `icu::UnicodeString::getArrayStart()` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x1001349c0` | `icu::UnicodeString::setLength(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100134a1c` | `icu::UnicodeString::UnicodeString(int)` | constructor | none | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100134b78` | `icu::UnicodeString::setShortLength(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100134be0` | `icu::UnicodeString::UnicodeString(char16_t const*)` | constructor | none | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100134c6c` | `icu::UnicodeString::doAppend(char16_t const*, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100134f84` | `icu::UnicodeString::UnicodeString(char16_t const*, int)` | constructor | none | `a1`, `a2` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10013507c` | `icu::UnicodeString::setToEmpty()` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100135098` | `icu::UnicodeString::setToBogus()` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x1001350dc` | `icu::UnicodeString::cloneArrayIfNeeded(int, int, signed char, int**, signed char)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x1001353e4` | `icu::UnicodeString::UnicodeString(char const*)` | constructor | none | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10013548c` | `icu::UnicodeString::setToUTF8(icu::StringPiece)` | method | `unknown_return_t` **slot** | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100135658` | `icu::UnicodeString::copyFrom(icu::UnicodeString const&, signed char)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x1001358b0` | `icu::UnicodeString::UnicodeString(icu::UnicodeString&&)` | constructor | none | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10013591c` | `icu::UnicodeString::copyFieldsFrom(icu::UnicodeString&, signed char)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100135a84` | `icu::UnicodeString::clone() const` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100135bc4` | `icu::UnicodeString::getBuffer(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100135c60` | `icu::UnicodeString::getCapacity() const` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100135ca4` | `icu::UnicodeString::releaseBuffer(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100135de8` | `icu::UnicodeString::operator=(icu::UnicodeString const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100135e1c` | `icu::UnicodeString::isBogus() const` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100135e40` | `icu::UnicodeString::isEmpty() const` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100135e70` | `icu::UnicodeString::getShortLength() const` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100135e8c` | `icu::UnicodeString::hasShortLength() const` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100135eb8` | `icu::UnicodeString::getArrayStart() const` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100135f00` | `icu::UnicodeString::operator=(icu::UnicodeString&&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100135f50` | `icu::UnicodeString::getBuffer() const` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100135fb4` | `icu::UnicodeString::append(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x1001360d4` | `icu::UnicodeString::doEquals(icu::UnicodeString const&, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100136154` | `icu::UnicodeString::pinIndices(int&, int&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10013621c` | `icu::UnicodeString::getLength() const` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100136240` | `icu::UnicodeString::getCharAt(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100136270` | `icu::UnicodeString::charAt(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x1001362a0` | `icu::UnicodeString::getChar32At(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x1001362cc` | `icu::UnicodeString::char32At(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10013641c` | `icu::UnicodeString::doExtract(int, int, char16_t*, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10013657c` | `icu::UnicodeString::extractBetween(int, int, icu::UnicodeString&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x1001365ec` | `icu::UnicodeString::pinIndex(int&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100136664` | `icu::UnicodeString::doExtract(int, int, icu::UnicodeString&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x1001366d0` | `icu::UnicodeString::indexOf(char16_t const*, int, int, int, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x1001367e4` | `icu::UnicodeString::doIndexOf(int, int, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10013687c` | `icu::UnicodeString::replace(int, int, icu::UnicodeString const&, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x1001368c8` | `icu::UnicodeString::unBogus()` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100136900` | `icu::UnicodeString::getTerminatedBuffer()` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100136a60` | `icu::UnicodeString::isWritable() const` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100136ac8` | `icu::UnicodeString::doReplace(int, int, char16_t const*, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100136f98` | `icu::UnicodeString::doReplace(int, int, icu::UnicodeString const&, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100137020` | `icu::UnicodeString::isBufferWritable() const` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100137100` | `icu::UnicodeString::doAppend(icu::UnicodeString const&, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100137180` | `icu::UnicodeString::handleReplaceBetween(int, int, icu::UnicodeString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x1001371bc` | `icu::UnicodeString::replaceBetween(int, int, icu::UnicodeString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100137240` | `icu::UnicodeString::copy(int, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x1001372fc` | `icu::UnicodeString::extractBetween(int, int, char16_t*, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100137374` | `icu::UnicodeString::insert(int, char16_t const*, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x1001373d8` | `icu::UnicodeString::hasMetaData() const` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x1001373f0` | `icu::UnicodeString::setZeroLength()` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100137410` | `icu::UnicodeString::operator==(icu::UnicodeString const&) const` | operator | `unknown_return_t` **slot** | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x1001377e4` | `icu::UnicodeString::doCharAt(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1001341c0` | `icu::UnicodeString::getStaticClassID()` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x1001341cc` | `icu::UnicodeString::getDynamicClassID() const` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x1001342dc` | `icu::UnicodeString::length() const` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x100134334` | `icu::UnicodeString::UnicodeString(int, int, int)` | constructor | none | `a1`, `a2`, `a3` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x100134380` | `icu::UnicodeString::append(icu::UnicodeString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x1001343dc` | `icu::UnicodeString::UnicodeString(icu::UnicodeString const&)` | constructor | none | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x100134418` | `icu::UnicodeString::~UnicodeString()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x10013444c` | `icu::UnicodeString::addRef()` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x1001344a8` | `icu::UnicodeString::removeRef()` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x100134504` | `icu::UnicodeString::refCount() const` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x100134558` | `icu::UnicodeString::releaseArray()` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x100134864` | `icu::UnicodeString::allocate(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x100134978` | `icu::UnicodeString::getArrayStart()` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x1001349c0` | `icu::UnicodeString::setLength(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x100134a1c` | `icu::UnicodeString::UnicodeString(int)` | constructor | none | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x100134b78` | `icu::UnicodeString::setShortLength(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x100134be0` | `icu::UnicodeString::UnicodeString(char16_t const*)` | constructor | none | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x100134c6c` | `icu::UnicodeString::doAppend(char16_t const*, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x100134f84` | `icu::UnicodeString::UnicodeString(char16_t const*, int)` | constructor | none | `a1`, `a2` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x10013507c` | `icu::UnicodeString::setToEmpty()` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x100135098` | `icu::UnicodeString::setToBogus()` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x1001350dc` | `icu::UnicodeString::cloneArrayIfNeeded(int, int, signed char, int**, signed char)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x1001353e4` | `icu::UnicodeString::UnicodeString(char const*)` | constructor | none | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x10013548c` | `icu::UnicodeString::setToUTF8(icu::StringPiece)` | method | `unknown_return_t` **slot** | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x100135658` | `icu::UnicodeString::copyFrom(icu::UnicodeString const&, signed char)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x1001358b0` | `icu::UnicodeString::UnicodeString(icu::UnicodeString&&)` | constructor | none | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x10013591c` | `icu::UnicodeString::copyFieldsFrom(icu::UnicodeString&, signed char)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x100135a84` | `icu::UnicodeString::clone() const` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x100135bc4` | `icu::UnicodeString::getBuffer(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x100135c60` | `icu::UnicodeString::getCapacity() const` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x100135ca4` | `icu::UnicodeString::releaseBuffer(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x100135de8` | `icu::UnicodeString::operator=(icu::UnicodeString const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x100135e1c` | `icu::UnicodeString::isBogus() const` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x100135e40` | `icu::UnicodeString::isEmpty() const` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x100135e70` | `icu::UnicodeString::getShortLength() const` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x100135e8c` | `icu::UnicodeString::hasShortLength() const` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x100135eb8` | `icu::UnicodeString::getArrayStart() const` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x100135f00` | `icu::UnicodeString::operator=(icu::UnicodeString&&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x100135f50` | `icu::UnicodeString::getBuffer() const` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x100135fb4` | `icu::UnicodeString::append(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x1001360d4` | `icu::UnicodeString::doEquals(icu::UnicodeString const&, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x100136154` | `icu::UnicodeString::pinIndices(int&, int&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x10013621c` | `icu::UnicodeString::getLength() const` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x100136240` | `icu::UnicodeString::getCharAt(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x100136270` | `icu::UnicodeString::charAt(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x1001362a0` | `icu::UnicodeString::getChar32At(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x1001362cc` | `icu::UnicodeString::char32At(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x10013641c` | `icu::UnicodeString::doExtract(int, int, char16_t*, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x10013657c` | `icu::UnicodeString::extractBetween(int, int, icu::UnicodeString&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x1001365ec` | `icu::UnicodeString::pinIndex(int&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x100136664` | `icu::UnicodeString::doExtract(int, int, icu::UnicodeString&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x1001366d0` | `icu::UnicodeString::indexOf(char16_t const*, int, int, int, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x1001367e4` | `icu::UnicodeString::doIndexOf(int, int, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x10013687c` | `icu::UnicodeString::replace(int, int, icu::UnicodeString const&, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x1001368c8` | `icu::UnicodeString::unBogus()` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x100136900` | `icu::UnicodeString::getTerminatedBuffer()` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x100136a60` | `icu::UnicodeString::isWritable() const` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x100136ac8` | `icu::UnicodeString::doReplace(int, int, char16_t const*, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x100136f98` | `icu::UnicodeString::doReplace(int, int, icu::UnicodeString const&, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x100137020` | `icu::UnicodeString::isBufferWritable() const` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x100137100` | `icu::UnicodeString::doAppend(icu::UnicodeString const&, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x100137180` | `icu::UnicodeString::handleReplaceBetween(int, int, icu::UnicodeString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x1001371bc` | `icu::UnicodeString::replaceBetween(int, int, icu::UnicodeString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x100137240` | `icu::UnicodeString::copy(int, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x1001372fc` | `icu::UnicodeString::extractBetween(int, int, char16_t*, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x100137374` | `icu::UnicodeString::insert(int, char16_t const*, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x1001373d8` | `icu::UnicodeString::hasMetaData() const` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x1001373f0` | `icu::UnicodeString::setZeroLength()` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x100137410` | `icu::UnicodeString::operator==(icu::UnicodeString const&) const` | operator | `unknown_return_t` **slot** | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x1001377e4` | `icu::UnicodeString::doCharAt(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
 
 <a id="header"></a>
 

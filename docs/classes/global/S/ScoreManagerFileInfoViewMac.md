@@ -1,10 +1,14 @@
 # `ScoreManagerFileInfoViewMac`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | destructor 3, method 3 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028fdb20`, 5 slots in its first group | decoded vtable |
 | Base classes | `ScoreManagerFileInfoView` (public) | typeinfo |
@@ -28,12 +32,12 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1007663f8` | `ScoreManagerFileInfoViewMac::~ScoreManagerFileInfoViewMac()` | destructor | none | none | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
-| `0x100766448` | `ScoreManagerFileInfoViewMac::SetFileInfoStrings(FileInfoStrings const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
-| `0x10076676c` | `ScoreManagerFileInfoViewMac::GetFileInfoStrings(FileInfoStrings&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
-| `0x10076697c` | `ScoreManagerFileInfoViewMac::UpdateControlsForPlayState()` | method | `unknown_return_t` **slot** | none | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1007663f8` | `ScoreManagerFileInfoViewMac::~ScoreManagerFileInfoViewMac()` | destructor | none | none | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
+| `0x100766448` | `ScoreManagerFileInfoViewMac::SetFileInfoStrings(FileInfoStrings const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
+| `0x10076676c` | `ScoreManagerFileInfoViewMac::GetFileInfoStrings(FileInfoStrings&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
+| `0x10076697c` | `ScoreManagerFileInfoViewMac::UpdateControlsForPlayState()` | method | `unknown_return_t` **slot** | none | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
 
 <a id="header"></a>
 

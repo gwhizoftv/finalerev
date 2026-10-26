@@ -1,10 +1,14 @@
 # `fcdlg::PDFPromptPropertyPageLayout`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 4, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028c1c88`, 84 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::MusicSharingPropertyPageLayout` (public) | typeinfo |
@@ -107,13 +111,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1000073f8` | `fcdlg::PDFPromptPropertyPageLayout::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x1000074c4` | `fcdlg::PDFPromptPropertyPageLayout::OnNextClicked()` | method | `unknown_return_t` **slot** | none | [2](../../source-files/002-findata.cpp.md) |
-| `0x100007748` | `fcdlg::PDFPromptPropertyPageLayout::OnTermsClicked()` | method | `unknown_return_t` **slot** | none | [2](../../source-files/002-findata.cpp.md) |
-| `0x1000077d8` | `fcdlg::PDFPromptPropertyPageLayout::OnSetActive()` | method | `unknown_return_t` **slot** | none | [2](../../source-files/002-findata.cpp.md) |
-| `0x100007860` | `fcdlg::PDFPromptPropertyPageLayout::~PDFPromptPropertyPageLayout()` | destructor | none | none | [2](../../source-files/002-findata.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1000073f8` | `fcdlg::PDFPromptPropertyPageLayout::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x1000074c4` | `fcdlg::PDFPromptPropertyPageLayout::OnNextClicked()` | method | `unknown_return_t` **slot** | none | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100007748` | `fcdlg::PDFPromptPropertyPageLayout::OnTermsClicked()` | method | `unknown_return_t` **slot** | none | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x1000077d8` | `fcdlg::PDFPromptPropertyPageLayout::OnSetActive()` | method | `unknown_return_t` **slot** | none | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100007860` | `fcdlg::PDFPromptPropertyPageLayout::~PDFPromptPropertyPageLayout()` | destructor | none | none | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
 
 <a id="header"></a>
 

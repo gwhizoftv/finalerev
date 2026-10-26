@@ -1,10 +1,14 @@
 # `egraf::FinaleMACHPENRealizationScalingTest`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | destructor 2, method 1, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028cd330`, 3 slots in its first group | decoded vtable |
 | Base classes | `Test` (public) | typeinfo |
@@ -26,11 +30,11 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1000143f8` | `egraf::FinaleMACHPENRealizationScalingTest::~FinaleMACHPENRealizationScalingTest()` | destructor | none | none | [5](../../source-files/005-HPEN.CPP.md) |
-| `0x100014428` | `egraf::FinaleMACHPENRealizationScalingTest::run(TestResult&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [5](../../source-files/005-HPEN.CPP.md) |
-| `0x100014df8` | `egraf::FinaleMACHPENRealizationScalingTest::FinaleMACHPENRealizationScalingTest()` | constructor | none | none | [5](../../source-files/005-HPEN.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1000143f8` | `egraf::FinaleMACHPENRealizationScalingTest::~FinaleMACHPENRealizationScalingTest()` | destructor | none | none | [5](../../source-files/005-HPEN.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:5` |
+| `0x100014428` | `egraf::FinaleMACHPENRealizationScalingTest::run(TestResult&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [5](../../source-files/005-HPEN.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:5` |
+| `0x100014df8` | `egraf::FinaleMACHPENRealizationScalingTest::FinaleMACHPENRealizationScalingTest()` | constructor | none | none | [5](../../source-files/005-HPEN.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:5` |
 
 <a id="header"></a>
 

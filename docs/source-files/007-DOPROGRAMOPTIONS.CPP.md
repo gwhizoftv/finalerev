@@ -1,5 +1,7 @@
 # DOPROGRAMOPTIONS.CPP
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 7 of 635 · previous: [MCMWindowController.mm](006-MCMWindowController.mm.md) · next: [AudioSetupMacDlg.cpp](008-AudioSetupMacDlg.cpp.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 6 (6 names) |
 | Static initializer | `__GLOBAL__sub_I_DOPROGRAMOPTIONS.CPP` at `0x100019b98`, 616 bytes |
 | Types | static initializer 1, namespace function 4, C++ function 1 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 6 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 4, file-local 2 |
 | Main owners | `edlg` 4, (unqualified) 2 |
 | Cold parts at the end of the code | 0 (0 bytes) |
@@ -22,14 +26,14 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x10001960c` | 172 | C++ function | hidden | `DoProgramOptions()` | — | none |
-| `0x1000196b8` | 620 | namespace function | hidden | `edlg::SetEDLGItemFolder(EDLG, short, EFOLDER)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `EFOLDER` |
-| `0x100019924` | 64 | namespace function | hidden | `edlg::SetEDLGItemFullPath(EDLG, short, FSRef const&)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `FSRef const&` |
-| `0x100019964` | 60 | namespace function | hidden | `edlg::SetEDLGItemFullPath(EDLG, short, FSRef const&, HFSUniStr255 const&)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `FSRef const&`<br>4. `HFSUniStr255 const&` (layout: [HFSUniStr255](record-layouts.md#layout-HFSUniStr255)) |
-| `0x1000199a0` | 504 | namespace function | file-local | `edlg::SetEDLGItemFullPath(EDLG, short, FSRef const*, HFSUniStr255 const*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `FSRef const*`<br>4. `HFSUniStr255 const*` (layout: [HFSUniStr255](record-layouts.md#layout-HFSUniStr255)) |
-| `0x100019b98` | 616 | static initializer | file-local | `__GLOBAL__sub_I_DOPROGRAMOPTIONS.CPP` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10001960c` | 172 | C++ function | hidden | `DoProgramOptions()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:7` |
+| `0x1000196b8` | 620 | namespace function | hidden | `edlg::SetEDLGItemFolder(EDLG, short, EFOLDER)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `EFOLDER` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:7` |
+| `0x100019924` | 64 | namespace function | hidden | `edlg::SetEDLGItemFullPath(EDLG, short, FSRef const&)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `FSRef const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:7` |
+| `0x100019964` | 60 | namespace function | hidden | `edlg::SetEDLGItemFullPath(EDLG, short, FSRef const&, HFSUniStr255 const&)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `FSRef const&`<br>4. `HFSUniStr255 const&` (layout: [HFSUniStr255](record-layouts.md#layout-HFSUniStr255)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:7` |
+| `0x1000199a0` | 504 | namespace function | file-local | `edlg::SetEDLGItemFullPath(EDLG, short, FSRef const*, HFSUniStr255 const*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `FSRef const*`<br>4. `HFSUniStr255 const*` (layout: [HFSUniStr255](record-layouts.md#layout-HFSUniStr255)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:7` |
+| `0x100019b98` | 616 | static initializer | file-local | `__GLOBAL__sub_I_DOPROGRAMOPTIONS.CPP` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:7` |
 
 ## Data in binary order
 

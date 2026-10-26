@@ -1,10 +1,14 @@
 # `fcdlg::FCFretStyleDlg`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 32, destructor 3, constructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 813 bytes | |
 | Polymorphic | yes: vtable `0x102903e68`, 75 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinaleDialog` (public) | typeinfo |
@@ -148,42 +152,42 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1003ffd0c` | `fcdlg::FCFretStyleDlg::~FCFretStyleDlg()` | destructor | none | none | [228](../../source-files/228-CHDEFDLG.CPP.md) |
-| `0x10086eab0` | `fcdlg::FCFretStyleDlg::FCFretStyleDlg(EWND)` | constructor | none | `a1` **slots** | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) |
-| `0x10086ebc0` | `fcdlg::FCFretStyleDlg::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) |
-| `0x10086ed60` | `fcdlg::FCFretStyleDlg::OnDelete()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) |
-| `0x10086ef4c` | `fcdlg::FCFretStyleDlg::OnDuplicate()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) |
-| `0x10086f0b8` | `fcdlg::FCFretStyleDlg::OnNew()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) |
-| `0x10086f1cc` | `fcdlg::FCFretStyleDlg::OnSetAsDefault()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) |
-| `0x10086f360` | `fcdlg::FCFretStyleDlg::OnFretItems()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) |
-| `0x10086f428` | `fcdlg::FCFretStyleDlg::OnShowLast()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) |
-| `0x10086f480` | `fcdlg::FCFretStyleDlg::OnChangeNumFrets()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) |
-| `0x10086f4e4` | `fcdlg::FCFretStyleDlg::OnChangeStrGap()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) |
-| `0x10086f544` | `fcdlg::FCFretStyleDlg::OnChangeStrWidth()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) |
-| `0x10086f5a8` | `fcdlg::FCFretStyleDlg::OnChangeFretGap()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) |
-| `0x10086f608` | `fcdlg::FCFretStyleDlg::OnChangeFretWidth()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) |
-| `0x10086f66c` | `fcdlg::FCFretStyleDlg::OnChangeNutWidth()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) |
-| `0x10086f6d0` | `fcdlg::FCFretStyleDlg::OnChangeWhiteout()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) |
-| `0x10086f734` | `fcdlg::FCFretStyleDlg::OnChangeFingNumHorzOff()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) |
-| `0x10086f798` | `fcdlg::FCFretStyleDlg::OnChangeFingNumVertOff()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) |
-| `0x10086f7fc` | `fcdlg::FCFretStyleDlg::OnChangeNumText()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) |
-| `0x10086f890` | `fcdlg::FCFretStyleDlg::OnChangeNumVertOff()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) |
-| `0x10086f8f4` | `fcdlg::FCFretStyleDlg::OnChangeNumHorzOff()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) |
-| `0x10086f958` | `fcdlg::FCFretStyleDlg::OnChangeHandleHorz()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) |
-| `0x10086fa04` | `fcdlg::FCFretStyleDlg::OnChangeHandleVert()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) |
-| `0x10086fab0` | `fcdlg::FCFretStyleDlg::OnEditchangeName()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) |
-| `0x10086fb50` | `fcdlg::FCFretStyleDlg::OnSelchangeName()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) |
-| `0x10086fbe4` | `fcdlg::FCFretStyleDlg::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) |
-| `0x10086fe4c` | `fcdlg::FCFretStyleDlg::BuildNamePopup()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) |
-| `0x1008700e0` | `fcdlg::FCFretStyleDlg::LoadStyle()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) |
-| `0x1008701fc` | `fcdlg::FCFretStyleDlg::ResetOrigin()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) |
-| `0x100870374` | `fcdlg::FCFretStyleDlg::SetGlobalOffsets()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) |
-| `0x100870438` | `fcdlg::FCFretStyleDlg::OnOK()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) |
-| `0x1008705ac` | `fcdlg::FCFretStyleDlg::OnCancel()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) |
-| `0x1008706e0` | `fcdlg::FCFretStyleDlg::LoadMeasurementControls()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) |
-| `0x1008708b4` | `fcdlg::FCFretStyleDlg::PaintFretStyleSampleWnd()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1003ffd0c` | `fcdlg::FCFretStyleDlg::~FCFretStyleDlg()` | destructor | none | none | [228](../../source-files/228-CHDEFDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:228` |
+| `0x10086eab0` | `fcdlg::FCFretStyleDlg::FCFretStyleDlg(EWND)` | constructor | none | `a1` **slots** | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:516` |
+| `0x10086ebc0` | `fcdlg::FCFretStyleDlg::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:516` |
+| `0x10086ed60` | `fcdlg::FCFretStyleDlg::OnDelete()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:516` |
+| `0x10086ef4c` | `fcdlg::FCFretStyleDlg::OnDuplicate()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:516` |
+| `0x10086f0b8` | `fcdlg::FCFretStyleDlg::OnNew()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:516` |
+| `0x10086f1cc` | `fcdlg::FCFretStyleDlg::OnSetAsDefault()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:516` |
+| `0x10086f360` | `fcdlg::FCFretStyleDlg::OnFretItems()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:516` |
+| `0x10086f428` | `fcdlg::FCFretStyleDlg::OnShowLast()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:516` |
+| `0x10086f480` | `fcdlg::FCFretStyleDlg::OnChangeNumFrets()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:516` |
+| `0x10086f4e4` | `fcdlg::FCFretStyleDlg::OnChangeStrGap()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:516` |
+| `0x10086f544` | `fcdlg::FCFretStyleDlg::OnChangeStrWidth()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:516` |
+| `0x10086f5a8` | `fcdlg::FCFretStyleDlg::OnChangeFretGap()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:516` |
+| `0x10086f608` | `fcdlg::FCFretStyleDlg::OnChangeFretWidth()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:516` |
+| `0x10086f66c` | `fcdlg::FCFretStyleDlg::OnChangeNutWidth()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:516` |
+| `0x10086f6d0` | `fcdlg::FCFretStyleDlg::OnChangeWhiteout()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:516` |
+| `0x10086f734` | `fcdlg::FCFretStyleDlg::OnChangeFingNumHorzOff()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:516` |
+| `0x10086f798` | `fcdlg::FCFretStyleDlg::OnChangeFingNumVertOff()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:516` |
+| `0x10086f7fc` | `fcdlg::FCFretStyleDlg::OnChangeNumText()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:516` |
+| `0x10086f890` | `fcdlg::FCFretStyleDlg::OnChangeNumVertOff()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:516` |
+| `0x10086f8f4` | `fcdlg::FCFretStyleDlg::OnChangeNumHorzOff()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:516` |
+| `0x10086f958` | `fcdlg::FCFretStyleDlg::OnChangeHandleHorz()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:516` |
+| `0x10086fa04` | `fcdlg::FCFretStyleDlg::OnChangeHandleVert()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:516` |
+| `0x10086fab0` | `fcdlg::FCFretStyleDlg::OnEditchangeName()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:516` |
+| `0x10086fb50` | `fcdlg::FCFretStyleDlg::OnSelchangeName()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:516` |
+| `0x10086fbe4` | `fcdlg::FCFretStyleDlg::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:516` |
+| `0x10086fe4c` | `fcdlg::FCFretStyleDlg::BuildNamePopup()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:516` |
+| `0x1008700e0` | `fcdlg::FCFretStyleDlg::LoadStyle()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:516` |
+| `0x1008701fc` | `fcdlg::FCFretStyleDlg::ResetOrigin()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:516` |
+| `0x100870374` | `fcdlg::FCFretStyleDlg::SetGlobalOffsets()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:516` |
+| `0x100870438` | `fcdlg::FCFretStyleDlg::OnOK()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:516` |
+| `0x1008705ac` | `fcdlg::FCFretStyleDlg::OnCancel()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:516` |
+| `0x1008706e0` | `fcdlg::FCFretStyleDlg::LoadMeasurementControls()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:516` |
+| `0x1008708b4` | `fcdlg::FCFretStyleDlg::PaintFretStyleSampleWnd()` | method | `unknown_return_t` **slot** | none | [516](../../source-files/516-PlogueVirtualInstrumentHost.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:516` |
 
 <a id="header"></a>
 

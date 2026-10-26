@@ -1,10 +1,14 @@
 # `FileURLBookmarkTags`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | constructor 1, method 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 48 bytes (allocation) | `operator new(48)` before its constructor |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -25,10 +29,10 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100427b34` | `FileURLBookmarkTags::FileURLBookmarkTags()` | constructor | none | none | [239](../../../source-files/239-FileURLBookmark.cpp.md) |
-| `0x100427c28` | `FileURLBookmarkTags::GetInstance()` | method | `unknown_return_t` **slot** | none | [239](../../../source-files/239-FileURLBookmark.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100427b34` | `FileURLBookmarkTags::FileURLBookmarkTags()` | constructor | none | none | [239](../../../source-files/239-FileURLBookmark.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:239` |
+| `0x100427c28` | `FileURLBookmarkTags::GetInstance()` | method | `unknown_return_t` **slot** | none | [239](../../../source-files/239-FileURLBookmark.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:239` |
 
 ## Static members
 

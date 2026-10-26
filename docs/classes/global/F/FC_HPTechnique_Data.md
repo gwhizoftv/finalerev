@@ -1,10 +1,14 @@
 # `FC_HPTechnique_Data`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 23, constructor 2, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 114 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -38,34 +42,34 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10024d578` | `FC_HPTechnique_Data::FC_HPTechnique_Data()` | constructor | none | none | [130](../../../source-files/130-Technique.cpp.md) |
-| `0x10024d584` | `FC_HPTechnique_Data::FC_HPTechnique_Data(char const*)` | constructor | none | `a1` **slots** | [130](../../../source-files/130-Technique.cpp.md) |
-| `0x10024d5a0` | `FC_HPTechnique_Data::Load(unsigned short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [130](../../../source-files/130-Technique.cpp.md) |
-| `0x10024d5cc` | `FC_HPTechnique_Data::operator=(FC_HPTechnique_Data const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [130](../../../source-files/130-Technique.cpp.md) |
-| `0x10024d5e8` | `FC_HPTechnique_Data::Save(unsigned short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [130](../../../source-files/130-Technique.cpp.md) |
-| `0x10024d5fc` | `FC_HPTechnique_Data::SaveTechniqueData(humanplayback::TechniqueDefinition const&, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [130](../../../source-files/130-Technique.cpp.md) |
-| `0x10024d658` | `FC_HPTechnique_Data::ClearTechniqueData(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [130](../../../source-files/130-Technique.cpp.md) |
-| `0x10024d6c4` | `FC_HPTechnique_Data::GetEnabled() const` | method | `unknown_return_t` **slot** | none | [130](../../../source-files/130-Technique.cpp.md) |
-| `0x10024d6d0` | `FC_HPTechnique_Data::SetEnabled(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [130](../../../source-files/130-Technique.cpp.md) |
-| `0x10084ae08` | `FC_HPTechnique_Data::GetHPTechniqueSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [506](../../../source-files/506-HPTechniqueMarkup.cpp.md) |
-| `0x10084ae4c` | `FC_HPTechnique_Data::SetInstrumentType(FC_HPTechnique_Data&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [506](../../../source-files/506-HPTechniqueMarkup.cpp.md) |
-| `0x10084aec0` | `FC_HPTechnique_Data::SetAction1(FC_HPTechnique_Data&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [506](../../../source-files/506-HPTechniqueMarkup.cpp.md) |
-| `0x10084af34` | `FC_HPTechnique_Data::SetParam1a(FC_HPTechnique_Data&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [506](../../../source-files/506-HPTechniqueMarkup.cpp.md) |
-| `0x10084af60` | `FC_HPTechnique_Data::SetParam1b(FC_HPTechnique_Data&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [506](../../../source-files/506-HPTechniqueMarkup.cpp.md) |
-| `0x10084af8c` | `FC_HPTechnique_Data::SetAction2(FC_HPTechnique_Data&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [506](../../../source-files/506-HPTechniqueMarkup.cpp.md) |
-| `0x10084b000` | `FC_HPTechnique_Data::SetParam2a(FC_HPTechnique_Data&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [506](../../../source-files/506-HPTechniqueMarkup.cpp.md) |
-| `0x10084b02c` | `FC_HPTechnique_Data::SetParam2b(FC_HPTechnique_Data&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [506](../../../source-files/506-HPTechniqueMarkup.cpp.md) |
-| `0x10084b058` | `FC_HPTechnique_Data::SetAction3(FC_HPTechnique_Data&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [506](../../../source-files/506-HPTechniqueMarkup.cpp.md) |
-| `0x10084b0cc` | `FC_HPTechnique_Data::SetParam3a(FC_HPTechnique_Data&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [506](../../../source-files/506-HPTechniqueMarkup.cpp.md) |
-| `0x10084b0f8` | `FC_HPTechnique_Data::SetExtraFilterKind(FC_HPTechnique_Data&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [506](../../../source-files/506-HPTechniqueMarkup.cpp.md) |
-| `0x10084b16c` | `FC_HPTechnique_Data::SetEnabled(FC_HPTechnique_Data&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [506](../../../source-files/506-HPTechniqueMarkup.cpp.md) |
-| `0x10084b174` | `FC_HPTechnique_Data::SetUniversalTechniqueID(FC_HPTechnique_Data&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [506](../../../source-files/506-HPTechniqueMarkup.cpp.md) |
-| `0x10084b1e4` | `FC_HPTechnique_Data::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [506](../../../source-files/506-HPTechniqueMarkup.cpp.md) |
-| `0x10084b668` | `FC_HPTechnique_Data::CreateHPTechnique(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [506](../../../source-files/506-HPTechniqueMarkup.cpp.md) |
-| `0x10084b770` | `FC_HPTechnique_Data::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [506](../../../source-files/506-HPTechniqueMarkup.cpp.md) |
-| `0x10084b7c8` | `FC_HPTechnique_Data::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [506](../../../source-files/506-HPTechniqueMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10024d578` | `FC_HPTechnique_Data::FC_HPTechnique_Data()` | constructor | none | none | [130](../../../source-files/130-Technique.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:130` |
+| `0x10024d584` | `FC_HPTechnique_Data::FC_HPTechnique_Data(char const*)` | constructor | none | `a1` **slots** | [130](../../../source-files/130-Technique.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:130` |
+| `0x10024d5a0` | `FC_HPTechnique_Data::Load(unsigned short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [130](../../../source-files/130-Technique.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:130` |
+| `0x10024d5cc` | `FC_HPTechnique_Data::operator=(FC_HPTechnique_Data const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [130](../../../source-files/130-Technique.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:130` |
+| `0x10024d5e8` | `FC_HPTechnique_Data::Save(unsigned short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [130](../../../source-files/130-Technique.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:130` |
+| `0x10024d5fc` | `FC_HPTechnique_Data::SaveTechniqueData(humanplayback::TechniqueDefinition const&, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [130](../../../source-files/130-Technique.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:130` |
+| `0x10024d658` | `FC_HPTechnique_Data::ClearTechniqueData(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [130](../../../source-files/130-Technique.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:130` |
+| `0x10024d6c4` | `FC_HPTechnique_Data::GetEnabled() const` | method | `unknown_return_t` **slot** | none | [130](../../../source-files/130-Technique.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:130` |
+| `0x10024d6d0` | `FC_HPTechnique_Data::SetEnabled(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [130](../../../source-files/130-Technique.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:130` |
+| `0x10084ae08` | `FC_HPTechnique_Data::GetHPTechniqueSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [506](../../../source-files/506-HPTechniqueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:506` |
+| `0x10084ae4c` | `FC_HPTechnique_Data::SetInstrumentType(FC_HPTechnique_Data&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [506](../../../source-files/506-HPTechniqueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:506` |
+| `0x10084aec0` | `FC_HPTechnique_Data::SetAction1(FC_HPTechnique_Data&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [506](../../../source-files/506-HPTechniqueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:506` |
+| `0x10084af34` | `FC_HPTechnique_Data::SetParam1a(FC_HPTechnique_Data&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [506](../../../source-files/506-HPTechniqueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:506` |
+| `0x10084af60` | `FC_HPTechnique_Data::SetParam1b(FC_HPTechnique_Data&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [506](../../../source-files/506-HPTechniqueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:506` |
+| `0x10084af8c` | `FC_HPTechnique_Data::SetAction2(FC_HPTechnique_Data&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [506](../../../source-files/506-HPTechniqueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:506` |
+| `0x10084b000` | `FC_HPTechnique_Data::SetParam2a(FC_HPTechnique_Data&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [506](../../../source-files/506-HPTechniqueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:506` |
+| `0x10084b02c` | `FC_HPTechnique_Data::SetParam2b(FC_HPTechnique_Data&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [506](../../../source-files/506-HPTechniqueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:506` |
+| `0x10084b058` | `FC_HPTechnique_Data::SetAction3(FC_HPTechnique_Data&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [506](../../../source-files/506-HPTechniqueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:506` |
+| `0x10084b0cc` | `FC_HPTechnique_Data::SetParam3a(FC_HPTechnique_Data&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [506](../../../source-files/506-HPTechniqueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:506` |
+| `0x10084b0f8` | `FC_HPTechnique_Data::SetExtraFilterKind(FC_HPTechnique_Data&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [506](../../../source-files/506-HPTechniqueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:506` |
+| `0x10084b16c` | `FC_HPTechnique_Data::SetEnabled(FC_HPTechnique_Data&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [506](../../../source-files/506-HPTechniqueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:506` |
+| `0x10084b174` | `FC_HPTechnique_Data::SetUniversalTechniqueID(FC_HPTechnique_Data&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [506](../../../source-files/506-HPTechniqueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:506` |
+| `0x10084b1e4` | `FC_HPTechnique_Data::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [506](../../../source-files/506-HPTechniqueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:506` |
+| `0x10084b668` | `FC_HPTechnique_Data::CreateHPTechnique(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [506](../../../source-files/506-HPTechniqueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:506` |
+| `0x10084b770` | `FC_HPTechnique_Data::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [506](../../../source-files/506-HPTechniqueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:506` |
+| `0x10084b7c8` | `FC_HPTechnique_Data::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [506](../../../source-files/506-HPTechniqueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:506` |
 
 ## Static members
 

@@ -1,10 +1,14 @@
 # `MacFontMenu`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 27, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 120 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -29,36 +33,36 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1000ed9f4` | `MacFontMenu::~MacFontMenu()` | destructor | none | none | [57](../../../source-files/057-MacFontMenu.cpp.md) |
-| `0x1000eda10` | `MacFontMenu::Init(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [57](../../../source-files/057-MacFontMenu.cpp.md) |
-| `0x1000ee184` | `MacFontMenu::Dispose()` | method | `unknown_return_t` **slot** | none | [57](../../../source-files/057-MacFontMenu.cpp.md) |
-| `0x1000ee274` | `MacFontMenu::Build()` | method | `unknown_return_t` **slot** | none | [57](../../../source-files/057-MacFontMenu.cpp.md) |
-| `0x1000ee2f0` | `MacFontMenu::AddAllDocFonts()` | method | `unknown_return_t` **slot** | none | [57](../../../source-files/057-MacFontMenu.cpp.md) |
-| `0x1000ee3bc` | `MacFontMenu::AddDocFontWithID(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [57](../../../source-files/057-MacFontMenu.cpp.md) |
-| `0x1000ee6cc` | `MacFontMenu::UpdateZeroFont()` | method | `unknown_return_t` **slot** | none | [57](../../../source-files/057-MacFontMenu.cpp.md) |
-| `0x1000ee910` | `MacFontMenu::AddFontAlphabetically(MacFontInfo const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [57](../../../source-files/057-MacFontMenu.cpp.md) |
-| `0x1000ee9f4` | `MacFontMenu::BuildNSMenuFromFontInfoList()` | method | `unknown_return_t` **slot** | none | [57](../../../source-files/057-MacFontMenu.cpp.md) |
-| `0x1000eef48` | `MacFontMenu::BuildFontInfoListFromSystemFonts()` | method | `unknown_return_t` **slot** | none | [57](../../../source-files/057-MacFontMenu.cpp.md) |
-| `0x1000ef1d0` | `MacFontMenu::ResolveEngraverFontNamesWithSpaces()` | method | `unknown_return_t` **slot** | none | [57](../../../source-files/057-MacFontMenu.cpp.md) |
-| `0x1000ef354` | `MacFontMenu::RemoveDocAssociationsFromFontList()` | method | `unknown_return_t` **slot** | none | [57](../../../source-files/057-MacFontMenu.cpp.md) |
-| `0x1000efaa4` | `MacFontMenu::AddDefaultMusicFontToFontMenu()` | method | `unknown_return_t` **slot** | none | [57](../../../source-files/057-MacFontMenu.cpp.md) |
-| `0x1000efbc0` | `MacFontMenu::GetDefaultMusicFont(MacFontInfo&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [57](../../../source-files/057-MacFontMenu.cpp.md) |
-| `0x1000efc2c` | `MacFontMenu::SetDefaultMusicFont(MacFontInfo&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [57](../../../source-files/057-MacFontMenu.cpp.md) |
-| `0x1000efca4` | `MacFontMenu::RemoveDefaultMusicFontFromFontList()` | method | `unknown_return_t` **slot** | none | [57](../../../source-files/057-MacFontMenu.cpp.md) |
-| `0x1000efd00` | `MacFontMenu::FindFontInfoByFullFontName(FinUString const&, MacFontInfo&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [57](../../../source-files/057-MacFontMenu.cpp.md) |
-| `0x1000efef8` | `MacFontMenu::OnFontMenuItemSelected(NSMenuItem*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [57](../../../source-files/057-MacFontMenu.cpp.md) |
-| `0x1000eff50` | `MacFontMenu::SetMenuItemToProcess(NSMenuItem*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [57](../../../source-files/057-MacFontMenu.cpp.md) |
-| `0x1000eff94` | `MacFontMenu::DoesInstalledEngraverFontHaveSpaces(FinUString const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [57](../../../source-files/057-MacFontMenu.cpp.md) |
-| `0x1000effc4` | `MacFontMenu::RemoveDocFont(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [57](../../../source-files/057-MacFontMenu.cpp.md) |
-| `0x1000f0200` | `MacFontMenu::UpdateFontsForCurrentDoc()` | method | `unknown_return_t` **slot** | none | [57](../../../source-files/057-MacFontMenu.cpp.md) |
-| `0x1000f0204` | `MacFontMenu::FindFontInfoFromEFONTID(short, MacFontInfo&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [57](../../../source-files/057-MacFontMenu.cpp.md) |
-| `0x1000f02e8` | `MacFontMenu::CheckFontItem(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [57](../../../source-files/057-MacFontMenu.cpp.md) |
-| `0x1000f04dc` | `MacFontMenu::AddFontToDoc(MacFontInfo&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [57](../../../source-files/057-MacFontMenu.cpp.md) |
-| `0x1000f058c` | `MacFontMenu::AdjustMenus()` | method | `unknown_return_t` **slot** | none | [57](../../../source-files/057-MacFontMenu.cpp.md) |
-| `0x1000f0590` | `MacFontMenu::GetMenuItemWithFontListID(long) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [57](../../../source-files/057-MacFontMenu.cpp.md) |
-| `0x1000f0678` | `MacFontMenu::FindFontInfoFromNSMenuItem(NSMenuItem const*, MacFontInfo*) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [57](../../../source-files/057-MacFontMenu.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1000ed9f4` | `MacFontMenu::~MacFontMenu()` | destructor | none | none | [57](../../../source-files/057-MacFontMenu.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:57` |
+| `0x1000eda10` | `MacFontMenu::Init(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [57](../../../source-files/057-MacFontMenu.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:57` |
+| `0x1000ee184` | `MacFontMenu::Dispose()` | method | `unknown_return_t` **slot** | none | [57](../../../source-files/057-MacFontMenu.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:57` |
+| `0x1000ee274` | `MacFontMenu::Build()` | method | `unknown_return_t` **slot** | none | [57](../../../source-files/057-MacFontMenu.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:57` |
+| `0x1000ee2f0` | `MacFontMenu::AddAllDocFonts()` | method | `unknown_return_t` **slot** | none | [57](../../../source-files/057-MacFontMenu.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:57` |
+| `0x1000ee3bc` | `MacFontMenu::AddDocFontWithID(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [57](../../../source-files/057-MacFontMenu.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:57` |
+| `0x1000ee6cc` | `MacFontMenu::UpdateZeroFont()` | method | `unknown_return_t` **slot** | none | [57](../../../source-files/057-MacFontMenu.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:57` |
+| `0x1000ee910` | `MacFontMenu::AddFontAlphabetically(MacFontInfo const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [57](../../../source-files/057-MacFontMenu.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:57` |
+| `0x1000ee9f4` | `MacFontMenu::BuildNSMenuFromFontInfoList()` | method | `unknown_return_t` **slot** | none | [57](../../../source-files/057-MacFontMenu.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:57` |
+| `0x1000eef48` | `MacFontMenu::BuildFontInfoListFromSystemFonts()` | method | `unknown_return_t` **slot** | none | [57](../../../source-files/057-MacFontMenu.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:57` |
+| `0x1000ef1d0` | `MacFontMenu::ResolveEngraverFontNamesWithSpaces()` | method | `unknown_return_t` **slot** | none | [57](../../../source-files/057-MacFontMenu.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:57` |
+| `0x1000ef354` | `MacFontMenu::RemoveDocAssociationsFromFontList()` | method | `unknown_return_t` **slot** | none | [57](../../../source-files/057-MacFontMenu.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:57` |
+| `0x1000efaa4` | `MacFontMenu::AddDefaultMusicFontToFontMenu()` | method | `unknown_return_t` **slot** | none | [57](../../../source-files/057-MacFontMenu.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:57` |
+| `0x1000efbc0` | `MacFontMenu::GetDefaultMusicFont(MacFontInfo&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [57](../../../source-files/057-MacFontMenu.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:57` |
+| `0x1000efc2c` | `MacFontMenu::SetDefaultMusicFont(MacFontInfo&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [57](../../../source-files/057-MacFontMenu.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:57` |
+| `0x1000efca4` | `MacFontMenu::RemoveDefaultMusicFontFromFontList()` | method | `unknown_return_t` **slot** | none | [57](../../../source-files/057-MacFontMenu.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:57` |
+| `0x1000efd00` | `MacFontMenu::FindFontInfoByFullFontName(FinUString const&, MacFontInfo&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [57](../../../source-files/057-MacFontMenu.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:57` |
+| `0x1000efef8` | `MacFontMenu::OnFontMenuItemSelected(NSMenuItem*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [57](../../../source-files/057-MacFontMenu.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:57` |
+| `0x1000eff50` | `MacFontMenu::SetMenuItemToProcess(NSMenuItem*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [57](../../../source-files/057-MacFontMenu.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:57` |
+| `0x1000eff94` | `MacFontMenu::DoesInstalledEngraverFontHaveSpaces(FinUString const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [57](../../../source-files/057-MacFontMenu.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:57` |
+| `0x1000effc4` | `MacFontMenu::RemoveDocFont(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [57](../../../source-files/057-MacFontMenu.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:57` |
+| `0x1000f0200` | `MacFontMenu::UpdateFontsForCurrentDoc()` | method | `unknown_return_t` **slot** | none | [57](../../../source-files/057-MacFontMenu.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:57` |
+| `0x1000f0204` | `MacFontMenu::FindFontInfoFromEFONTID(short, MacFontInfo&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [57](../../../source-files/057-MacFontMenu.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:57` |
+| `0x1000f02e8` | `MacFontMenu::CheckFontItem(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [57](../../../source-files/057-MacFontMenu.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:57` |
+| `0x1000f04dc` | `MacFontMenu::AddFontToDoc(MacFontInfo&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [57](../../../source-files/057-MacFontMenu.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:57` |
+| `0x1000f058c` | `MacFontMenu::AdjustMenus()` | method | `unknown_return_t` **slot** | none | [57](../../../source-files/057-MacFontMenu.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:57` |
+| `0x1000f0590` | `MacFontMenu::GetMenuItemWithFontListID(long) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [57](../../../source-files/057-MacFontMenu.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:57` |
+| `0x1000f0678` | `MacFontMenu::FindFontInfoFromNSMenuItem(NSMenuItem const*, MacFontInfo*) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [57](../../../source-files/057-MacFontMenu.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:57` |
 
 ## Static members
 

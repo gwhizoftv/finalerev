@@ -1,10 +1,14 @@
 # `humanplayback::DataFetcher`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 20, destructor 2, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028fc2c8`, 2 slots in its first group | decoded vtable |
 | Base classes | `humanplayback::ProgressListenerUser` (public, offset 8) | typeinfo |
@@ -25,30 +29,30 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10072a354` | `humanplayback::DataFetcher::loadInstrumentDictionary()` | method | `unknown_return_t` **slot** | none | [430](../../source-files/430-HP_DataFetcher_Core.cpp.md) |
-| `0x10072a474` | `humanplayback::DataFetcher::DataFetcher(humanplayback::ScoreCanvas*)` | constructor | none | `a1` **slots** | [430](../../source-files/430-HP_DataFetcher_Core.cpp.md) |
-| `0x10072a4d0` | `humanplayback::DataFetcher::~DataFetcher()` | destructor | none | none | [430](../../source-files/430-HP_DataFetcher_Core.cpp.md) |
-| `0x10072a5ec` | `humanplayback::DataFetcher::FetchAll(FINREGION const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [430](../../source-files/430-HP_DataFetcher_Core.cpp.md) |
-| `0x10072a678` | `humanplayback::DataFetcher::Initialize(FINREGION const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [430](../../source-files/430-HP_DataFetcher_Core.cpp.md) |
-| `0x10072a8e8` | `humanplayback::DataFetcher::FetchNotes()` | method | `unknown_return_t` **slot** | none | [430](../../source-files/430-HP_DataFetcher_Core.cpp.md) |
-| `0x10072b3dc` | `humanplayback::DataFetcher::FetchUserTempos()` | method | `unknown_return_t` **slot** | none | [430](../../source-files/430-HP_DataFetcher_Core.cpp.md) |
-| `0x10072b55c` | `humanplayback::DataFetcher::FetchUserContinuousData()` | method | `unknown_return_t` **slot** | none | [430](../../source-files/430-HP_DataFetcher_Core.cpp.md) |
-| `0x10072b808` | `humanplayback::DataFetcher::EraseUserMIDIData()` | method | `unknown_return_t` **slot** | none | [430](../../source-files/430-HP_DataFetcher_Core.cpp.md) |
-| `0x10072b87c` | `humanplayback::DataFetcher::DoBaseVolumeAndSoloAdjustment()` | method | `unknown_return_t` **slot** | none | [430](../../source-files/430-HP_DataFetcher_Core.cpp.md) |
-| `0x10072bad8` | `humanplayback::DataFetcher::FetchSmartShapesAndExpressions()` | method | `unknown_return_t` **slot** | none | [430](../../source-files/430-HP_DataFetcher_Core.cpp.md) |
-| `0x10072db3c` | `humanplayback::DataFetcher::ClearMIDIData(HP_OPTIONS const&, FINREGION const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [430](../../source-files/430-HP_DataFetcher_Core.cpp.md) |
-| `0x10072dc94` | `humanplayback::DataFetcher::AdjustOptionsAndPreferences()` | method | `unknown_return_t` **slot** | none | [430](../../source-files/430-HP_DataFetcher_Core.cpp.md) |
-| `0x10072deb0` | `humanplayback::DataFetcher::FetchInstrumentProperties()` | method | `unknown_return_t` **slot** | none | [430](../../source-files/430-HP_DataFetcher_Core.cpp.md) |
-| `0x10072e198` | `humanplayback::DataFetcher::SetGraceNoteParameters()` | method | `unknown_return_t` **slot** | none | [430](../../source-files/430-HP_DataFetcher_Core.cpp.md) |
-| `0x10072e268` | `humanplayback::DataFetcher::FetchTimeSignature(humanplayback::MeasureSlotStructure&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [430](../../source-files/430-HP_DataFetcher_Core.cpp.md) |
-| `0x10072e87c` | `humanplayback::DataFetcher::FetchUserNotePerformanceData(humanplayback::InfoNote&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [430](../../source-files/430-HP_DataFetcher_Core.cpp.md) |
-| `0x10072e994` | `humanplayback::DataFetcher::MatchExpression(FinUString&, char const*, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [430](../../source-files/430-HP_DataFetcher_Core.cpp.md) |
-| `0x10072f404` | `humanplayback::DataFetcher::GetFinaleTempo(humanplayback::InfoMIDIData&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [430](../../source-files/430-HP_DataFetcher_Core.cpp.md) |
-| `0x10072f4d4` | `humanplayback::DataFetcher::FetchSmartShape(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [430](../../source-files/430-HP_DataFetcher_Core.cpp.md) |
-| `0x10073069c` | `humanplayback::DataFetcher::MatchCustomLine(unsigned short, char const*, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [430](../../source-files/430-HP_DataFetcher_Core.cpp.md) |
-| `0x1007309bc` | `humanplayback::DataFetcher::Get8thTempoFromRecord(TempoDef&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [430](../../source-files/430-HP_DataFetcher_Core.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10072a354` | `humanplayback::DataFetcher::loadInstrumentDictionary()` | method | `unknown_return_t` **slot** | none | [430](../../source-files/430-HP_DataFetcher_Core.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:430` |
+| `0x10072a474` | `humanplayback::DataFetcher::DataFetcher(humanplayback::ScoreCanvas*)` | constructor | none | `a1` **slots** | [430](../../source-files/430-HP_DataFetcher_Core.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:430` |
+| `0x10072a4d0` | `humanplayback::DataFetcher::~DataFetcher()` | destructor | none | none | [430](../../source-files/430-HP_DataFetcher_Core.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:430` |
+| `0x10072a5ec` | `humanplayback::DataFetcher::FetchAll(FINREGION const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [430](../../source-files/430-HP_DataFetcher_Core.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:430` |
+| `0x10072a678` | `humanplayback::DataFetcher::Initialize(FINREGION const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [430](../../source-files/430-HP_DataFetcher_Core.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:430` |
+| `0x10072a8e8` | `humanplayback::DataFetcher::FetchNotes()` | method | `unknown_return_t` **slot** | none | [430](../../source-files/430-HP_DataFetcher_Core.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:430` |
+| `0x10072b3dc` | `humanplayback::DataFetcher::FetchUserTempos()` | method | `unknown_return_t` **slot** | none | [430](../../source-files/430-HP_DataFetcher_Core.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:430` |
+| `0x10072b55c` | `humanplayback::DataFetcher::FetchUserContinuousData()` | method | `unknown_return_t` **slot** | none | [430](../../source-files/430-HP_DataFetcher_Core.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:430` |
+| `0x10072b808` | `humanplayback::DataFetcher::EraseUserMIDIData()` | method | `unknown_return_t` **slot** | none | [430](../../source-files/430-HP_DataFetcher_Core.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:430` |
+| `0x10072b87c` | `humanplayback::DataFetcher::DoBaseVolumeAndSoloAdjustment()` | method | `unknown_return_t` **slot** | none | [430](../../source-files/430-HP_DataFetcher_Core.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:430` |
+| `0x10072bad8` | `humanplayback::DataFetcher::FetchSmartShapesAndExpressions()` | method | `unknown_return_t` **slot** | none | [430](../../source-files/430-HP_DataFetcher_Core.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:430` |
+| `0x10072db3c` | `humanplayback::DataFetcher::ClearMIDIData(HP_OPTIONS const&, FINREGION const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [430](../../source-files/430-HP_DataFetcher_Core.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:430` |
+| `0x10072dc94` | `humanplayback::DataFetcher::AdjustOptionsAndPreferences()` | method | `unknown_return_t` **slot** | none | [430](../../source-files/430-HP_DataFetcher_Core.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:430` |
+| `0x10072deb0` | `humanplayback::DataFetcher::FetchInstrumentProperties()` | method | `unknown_return_t` **slot** | none | [430](../../source-files/430-HP_DataFetcher_Core.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:430` |
+| `0x10072e198` | `humanplayback::DataFetcher::SetGraceNoteParameters()` | method | `unknown_return_t` **slot** | none | [430](../../source-files/430-HP_DataFetcher_Core.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:430` |
+| `0x10072e268` | `humanplayback::DataFetcher::FetchTimeSignature(humanplayback::MeasureSlotStructure&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [430](../../source-files/430-HP_DataFetcher_Core.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:430` |
+| `0x10072e87c` | `humanplayback::DataFetcher::FetchUserNotePerformanceData(humanplayback::InfoNote&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [430](../../source-files/430-HP_DataFetcher_Core.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:430` |
+| `0x10072e994` | `humanplayback::DataFetcher::MatchExpression(FinUString&, char const*, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [430](../../source-files/430-HP_DataFetcher_Core.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:430` |
+| `0x10072f404` | `humanplayback::DataFetcher::GetFinaleTempo(humanplayback::InfoMIDIData&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [430](../../source-files/430-HP_DataFetcher_Core.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:430` |
+| `0x10072f4d4` | `humanplayback::DataFetcher::FetchSmartShape(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [430](../../source-files/430-HP_DataFetcher_Core.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:430` |
+| `0x10073069c` | `humanplayback::DataFetcher::MatchCustomLine(unsigned short, char const*, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [430](../../source-files/430-HP_DataFetcher_Core.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:430` |
+| `0x1007309bc` | `humanplayback::DataFetcher::Get8thTempoFromRecord(TempoDef&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [430](../../source-files/430-HP_DataFetcher_Core.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:430` |
 
 <a id="header"></a>
 

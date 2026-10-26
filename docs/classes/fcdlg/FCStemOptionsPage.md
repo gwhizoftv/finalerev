@@ -1,10 +1,14 @@
 # `fcdlg::FCStemOptionsPage`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 9, destructor 3, constructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 104 bytes | |
 | Polymorphic | yes: vtable `0x102903050`, 86 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinOptionPropertyPage` (public) | typeinfo |
@@ -115,19 +119,19 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10083d864` | `fcdlg::FCStemOptionsPage::FCStemOptionsPage()` | constructor | none | none | [500](../../source-files/500-KeySymListMarkup.cpp.md) |
-| `0x10083d8d8` | `fcdlg::FCStemOptionsPage::LoadStemSettings()` | method | `unknown_return_t` **slot** | none | [500](../../source-files/500-KeySymListMarkup.cpp.md) |
-| `0x10083d9e0` | `fcdlg::FCStemOptionsPage::~FCStemOptionsPage()` | destructor | none | none | [500](../../source-files/500-KeySymListMarkup.cpp.md) |
-| `0x10083da30` | `fcdlg::FCStemOptionsPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [500](../../source-files/500-KeySymListMarkup.cpp.md) |
-| `0x10083da34` | `fcdlg::FCStemOptionsPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [500](../../source-files/500-KeySymListMarkup.cpp.md) |
-| `0x10083daa8` | `fcdlg::FCStemOptionsPage::OnStemConnectionsClicked()` | method | `unknown_return_t` **slot** | none | [500](../../source-files/500-KeySymListMarkup.cpp.md) |
-| `0x10083db40` | `fcdlg::FCStemOptionsPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [500](../../source-files/500-KeySymListMarkup.cpp.md) |
-| `0x10083dc54` | `fcdlg::FCStemOptionsPage::OnOK()` | method | `unknown_return_t` **slot** | none | [500](../../source-files/500-KeySymListMarkup.cpp.md) |
-| `0x10083dda0` | `fcdlg::FCStemOptionsPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [500](../../source-files/500-KeySymListMarkup.cpp.md) |
-| `0x10083dec0` | `fcdlg::FCStemOptionsPage::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [500](../../source-files/500-KeySymListMarkup.cpp.md) |
-| `0x10083dec8` | `fcdlg::FCStemOptionsPage::LoadSettings()` | method | `unknown_return_t` **slot** | none | [500](../../source-files/500-KeySymListMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10083d864` | `fcdlg::FCStemOptionsPage::FCStemOptionsPage()` | constructor | none | none | [500](../../source-files/500-KeySymListMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:500` |
+| `0x10083d8d8` | `fcdlg::FCStemOptionsPage::LoadStemSettings()` | method | `unknown_return_t` **slot** | none | [500](../../source-files/500-KeySymListMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:500` |
+| `0x10083d9e0` | `fcdlg::FCStemOptionsPage::~FCStemOptionsPage()` | destructor | none | none | [500](../../source-files/500-KeySymListMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:500` |
+| `0x10083da30` | `fcdlg::FCStemOptionsPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [500](../../source-files/500-KeySymListMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:500` |
+| `0x10083da34` | `fcdlg::FCStemOptionsPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [500](../../source-files/500-KeySymListMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:500` |
+| `0x10083daa8` | `fcdlg::FCStemOptionsPage::OnStemConnectionsClicked()` | method | `unknown_return_t` **slot** | none | [500](../../source-files/500-KeySymListMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:500` |
+| `0x10083db40` | `fcdlg::FCStemOptionsPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [500](../../source-files/500-KeySymListMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:500` |
+| `0x10083dc54` | `fcdlg::FCStemOptionsPage::OnOK()` | method | `unknown_return_t` **slot** | none | [500](../../source-files/500-KeySymListMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:500` |
+| `0x10083dda0` | `fcdlg::FCStemOptionsPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [500](../../source-files/500-KeySymListMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:500` |
+| `0x10083dec0` | `fcdlg::FCStemOptionsPage::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [500](../../source-files/500-KeySymListMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:500` |
+| `0x10083dec8` | `fcdlg::FCStemOptionsPage::LoadSettings()` | method | `unknown_return_t` **slot** | none | [500](../../source-files/500-KeySymListMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:500` |
 
 <a id="header"></a>
 

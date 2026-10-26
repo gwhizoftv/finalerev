@@ -1,10 +1,14 @@
 # `eplay`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | namespace | namespace function 67 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Functions | 67 in 11 file ranges | [154](../../source-files/154-PLAYBACK.CPP.md) (29), [460](../../source-files/460-PLROTS.CPP.md) (11), [125](../../source-files/125-PINTPROC.CPP.md) (9), [327](../../source-files/327-EdbPlay.CPP.md) (4), [494](../../source-files/494-PBCNTLS.CPP.md) (4), [539](../../source-files/539-NEXTPLME.CPP.md) (4), [128](../../source-files/128-OPNPLAMB.CPP.md) (2), [51](../../source-files/051-ABORT.CPP.md) (1), … |
 | Declared in the header | 65 functions; 2 commented out with a reason | |
 | Static members | 38 | data placement |
@@ -14,75 +18,75 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1000dcd98` | `eplay::stopPLAY(eplay::PLAYMODE, bool)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [51](../../source-files/051-ABORT.CPP.md) |
-| `0x1002259b8` | `eplay::cvRTtoETdouble(double, double)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [125](../../source-files/125-PINTPROC.CPP.md) |
-| `0x1002259cc` | `eplay::XmitPlayPacket(bool, int, int, eplay::PLAYPACKET const&, eplay::PlaybackState&, bool)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [125](../../source-files/125-PINTPROC.CPP.md) |
-| `0x100226fe0` | `eplay::cvETtoRT(int)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [125](../../source-files/125-PINTPROC.CPP.md) |
-| `0x100227020` | `eplay::cvETtoRT(int, int)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [125](../../source-files/125-PINTPROC.CPP.md) |
-| `0x100227054` | `eplay::cvETtoRTdouble(double, int)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [125](../../source-files/125-PINTPROC.CPP.md) |
-| `0x100227358` | `eplay::CalcEDUtoRTU(int)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [125](../../source-files/125-PINTPROC.CPP.md) |
-| `0x100227398` | `eplay::CalcRTUtoEDU(short, int, double*)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [125](../../source-files/125-PINTPROC.CPP.md) |
-| `0x1002273d8` | `eplay::PlayXmit(emidi::MIDIPACKET&, short, FinVector<OUTPUTROUTESTATE>&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [125](../../source-files/125-PINTPROC.CPP.md) |
-| `0x10022753c` | `eplay::PlayXmitFinPatch(emidi::MIDIPACKET const&, short, FIN_PATCH const&, FinVector<OUTPUTROUTESTATE>&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [125](../../source-files/125-PINTPROC.CPP.md) |
-| `0x100232370` | `eplay::AllocPlaybackState(eplay::PLAYMODE, bool)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [128](../../source-files/128-OPNPLAMB.CPP.md) |
-| `0x1002323f0` | `eplay::FreePlaybackState(eplay::PLAYMODE, bool, eplay::PLAYFILE*)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [128](../../source-files/128-OPNPLAMB.CPP.md) |
-| `0x1002cf6d4` | `eplay::GetPlaybackON()` | namespace function | `unknown_return_t` **slot** | none | [154](../../source-files/154-PLAYBACK.CPP.md) |
-| `0x1002d07e4` | `eplay::AdjustForPickup(MeasPoint&, int)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [154](../../source-files/154-PLAYBACK.CPP.md) |
-| `0x1002d0aac` | `eplay::ChaseRTU(MeasPoint const&, int, int&, bool, bool)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [154](../../source-files/154-PLAYBACK.CPP.md) |
-| `0x1002d0d90` | `eplay::ChaseEDU(int, MeasPoint&, short&, bool)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [154](../../source-files/154-PLAYBACK.CPP.md) |
-| `0x1002d10dc` | `eplay::AllocPlaybackMidiQueues()` | namespace function | `unknown_return_t` **slot** | none | [154](../../source-files/154-PLAYBACK.CPP.md) |
-| `0x1002d13c4` | `eplay::FreePlaybackMidiQueues()` | namespace function | `unknown_return_t` **slot** | none | [154](../../source-files/154-PLAYBACK.CPP.md) |
-| `0x1002d13e8` | `eplay::Playback_PlayBeatCallBack(int, int, short)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [154](../../source-files/154-PLAYBACK.CPP.md) |
-| `0x1002d1604` | `eplay::TimeChanged(bool, bool)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [154](../../source-files/154-PLAYBACK.CPP.md) |
-| `0x1002d3020` | `eplay::PercMapChangeCmpProc(eplay::PercMapChange const*, eplay::PercMapChange const*)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [154](../../source-files/154-PLAYBACK.CPP.md) |
-| `0x1002d5450` | `eplay::OutputRouteMeasStateCmpProc(eplay::OUTPUTROUTE_MEAS_STATE const*, eplay::OUTPUTROUTE_MEAS_STATE const*)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [154](../../source-files/154-PLAYBACK.CPP.md) |
-| `0x1002d6380` | `eplay::AppendToTempoMap(MeasPoint const&, int, int, int, eplay::TempoMapItemType)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [154](../../source-files/154-PLAYBACK.CPP.md) |
-| `0x1002d63a4` | `eplay::GetMusicViewNeedsUpdateForTimeChanged()` | namespace function | `unknown_return_t` **slot** | none | [154](../../source-files/154-PLAYBACK.CPP.md) |
-| `0x1002d63b0` | `eplay::PlaybackTimeChanged()` | namespace function | `unknown_return_t` **slot** | none | [154](../../source-files/154-PLAYBACK.CPP.md) |
-| `0x1002d63bc` | `eplay::UpdateForTimeChange(bool)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [154](../../source-files/154-PLAYBACK.CPP.md) |
-| `0x1002d641c` | `eplay::FindInChaseRTUCache(MeasPoint const&, int, int&, eplay::CHASE_RTU_CACHE_TYPE)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [154](../../source-files/154-PLAYBACK.CPP.md) |
-| `0x1002d6898` | `eplay::AddToChaseRTUCache(MeasPoint const&, int, int, eplay::CHASE_RTU_CACHE_TYPE)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [154](../../source-files/154-PLAYBACK.CPP.md) |
-| `0x1002d69ac` | `eplay::AddToChaseRTUCache(MeasPoint const&, int, int)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [154](../../source-files/154-PLAYBACK.CPP.md) |
-| `0x1002d6a48` | `eplay::ElapsedTime(short, short, int&, int&, bool)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [154](../../source-files/154-PLAYBACK.CPP.md) |
-| `0x1002d6a98` | `eplay::ScoreDuration()` | namespace function | `unknown_return_t` **slot** | none | [154](../../source-files/154-PLAYBACK.CPP.md) |
-| `0x1002d6b00` | `eplay::GetCurrentRewireMidiPacketQueue()` | namespace function | `unknown_return_t` **slot** | none | [154](../../source-files/154-PLAYBACK.CPP.md) |
-| `0x1002d6b0c` | `eplay::GenerateRewireMidiPackets(std::__1::queue<emidi::MIDIPACKET, std::__1::deque<emidi::MIDIPACKET, std::__1::allocator<emidi::MIDIPACKET>>>&)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [154](../../source-files/154-PLAYBACK.CPP.md) |
-| `0x1002d71e0` | `eplay::ChaseEDU_PlayCallBack()` | namespace function | `unknown_return_t` **slot** | none | [154](../../source-files/154-PLAYBACK.CPP.md) |
-| `0x1002d7228` | `eplay::InitTimingData(eplay::PLAYMODE, bool, bool, int, int)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [154](../../source-files/154-PLAYBACK.CPP.md) |
-| `0x1002d7380` | `eplay::GetCurrentProcessMeasure()` | namespace function | `unknown_return_t` **slot** | none | [154](../../source-files/154-PLAYBACK.CPP.md) |
-| `0x1002d738c` | `eplay::IsProcessingPlayback()` | namespace function | `unknown_return_t` **slot** | none | [154](../../source-files/154-PLAYBACK.CPP.md) |
-| `0x1002d7398` | `eplay::GetCountoffTimeEDU()` | namespace function | `unknown_return_t` **slot** | none | [154](../../source-files/154-PLAYBACK.CPP.md) |
-| `0x1002d73a4` | `eplay::GetCountoffTimeRTU()` | namespace function | `unknown_return_t` **slot** | none | [154](../../source-files/154-PLAYBACK.CPP.md) |
-| `0x1002d73b0` | `eplay::AdjustForPickup(MeasPoint&)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [154](../../source-files/154-PLAYBACK.CPP.md) |
-| `0x1002d8248` | `eplay::GetBeatType(int, short&, short&, TIMESIG const&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [154](../../source-files/154-PLAYBACK.CPP.md) |
-| `0x1004649c4` | `eplay::strip_sample(short, short*, short)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [262](../../source-files/262-STRPSMPL.CPP.md) |
-| `0x1005ba370` | `eplay::InitPlayList()` | namespace function | `unknown_return_t` **slot** | none | [327](../../source-files/327-EdbPlay.CPP.md) |
-| `0x1005ba3b0` | `eplay::ClosePlayList()` | namespace function | `unknown_return_t` **slot** | none | [327](../../source-files/327-EdbPlay.CPP.md) |
-| `0x1005ba3f0` | `eplay::LogPacketToPlayList(eplay::PLAYPACKET const&, bool)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [327](../../source-files/327-EdbPlay.CPP.md) |
-| `0x1005ba5b0` | `eplay::DeletePacketFromPlayList(eplay::PLAYPACKET const&)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [327](../../source-files/327-EdbPlay.CPP.md) |
-| `0x1005e07e8` | `eplay::GetCurrentPlaybackTimeWithLatency(short&)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [337](../../source-files/337-PLAYDISK.CPP.md) |
-| `0x1007a239c` | `eplay::EnablePlayCursor()` | namespace function | `unknown_return_t` **slot** | none | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x1007a23ac` | `eplay::DisablePlayCursor()` | namespace function | `unknown_return_t` **slot** | none | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x1007a23b8` | `eplay::GetPlayCursorState()` | namespace function | `unknown_return_t` **slot** | none | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x1007a2408` | `eplay::TurnOffPlayCursor()` | namespace function | `unknown_return_t` **slot** | none | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x1007a3078` | `eplay::GetVirtualChannel(short, short, short)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x1007a3158` | `eplay::GetOutputPercMapRefID(short, short, short, unsigned short&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x1007a3280` | `eplay::PLAY_cursor(EHPOINT const&)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x1007a3608` | `eplay::PLAY_now(PlaybackPoint const&, bool)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x1007a3664` | `eplay::PLAY_now(short, short, short, unsigned short, bool)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x1007a36b8` | `eplay::PLAY_now(short, MeasPointAndPass const&, MeasPointAndPass const&, unsigned short, bool)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x1007a3a68` | `eplay::GetVirtualChannel(short, short, eplay::SPECIAL_LAYER)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x10081f7e0` | `eplay::DoubleToSwing(double)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [494](../../source-files/494-PBCNTLS.CPP.md) |
-| `0x10081f870` | `eplay::SwingToDouble(short)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [494](../../source-files/494-PBCNTLS.CPP.md) |
-| `0x1008270fc` | `eplay::PumpPlaybackFromEventLoopTimer()` | namespace function | `unknown_return_t` **slot** | none | [494](../../source-files/494-PBCNTLS.CPP.md) |
-| `0x100827e5c` | `eplay::PopupIndexToSwing(short)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [494](../../source-files/494-PBCNTLS.CPP.md) |
-| `0x1008d1c2c` | `eplay::TestPlaybackRoute()` | namespace function | `unknown_return_t` **slot** | none | [539](../../source-files/539-NEXTPLME.CPP.md) |
-| `0x1008d2138` | `eplay::InvalidateCalcRepeatPassesCache()` | namespace function | `unknown_return_t` **slot** | none | [539](../../source-files/539-NEXTPLME.CPP.md) |
-| `0x1008d2144` | `eplay::CalcRepeatPassesForMeasPoint(MeasPoint const&)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [539](../../source-files/539-NEXTPLME.CPP.md) |
-| `0x1008d22c0` | `eplay::IncrementMeasurePassInRepeatPassesCache(short, short&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [539](../../source-files/539-NEXTPLME.CPP.md) |
-| `0x100a53ff8` | `eplay::LoadPlaybackRoutes(VirtualChannel*, int)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [605](../../source-files/605-CLRMIDIM.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1000dcd98` | `eplay::stopPLAY(eplay::PLAYMODE, bool)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [51](../../source-files/051-ABORT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:51` |
+| `0x1002259b8` | `eplay::cvRTtoETdouble(double, double)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [125](../../source-files/125-PINTPROC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:125` |
+| `0x1002259cc` | `eplay::XmitPlayPacket(bool, int, int, eplay::PLAYPACKET const&, eplay::PlaybackState&, bool)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [125](../../source-files/125-PINTPROC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:125` |
+| `0x100226fe0` | `eplay::cvETtoRT(int)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [125](../../source-files/125-PINTPROC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:125` |
+| `0x100227020` | `eplay::cvETtoRT(int, int)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [125](../../source-files/125-PINTPROC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:125` |
+| `0x100227054` | `eplay::cvETtoRTdouble(double, int)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [125](../../source-files/125-PINTPROC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:125` |
+| `0x100227358` | `eplay::CalcEDUtoRTU(int)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [125](../../source-files/125-PINTPROC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:125` |
+| `0x100227398` | `eplay::CalcRTUtoEDU(short, int, double*)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [125](../../source-files/125-PINTPROC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:125` |
+| `0x1002273d8` | `eplay::PlayXmit(emidi::MIDIPACKET&, short, FinVector<OUTPUTROUTESTATE>&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [125](../../source-files/125-PINTPROC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:125` |
+| `0x10022753c` | `eplay::PlayXmitFinPatch(emidi::MIDIPACKET const&, short, FIN_PATCH const&, FinVector<OUTPUTROUTESTATE>&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [125](../../source-files/125-PINTPROC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:125` |
+| `0x100232370` | `eplay::AllocPlaybackState(eplay::PLAYMODE, bool)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [128](../../source-files/128-OPNPLAMB.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:128` |
+| `0x1002323f0` | `eplay::FreePlaybackState(eplay::PLAYMODE, bool, eplay::PLAYFILE*)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [128](../../source-files/128-OPNPLAMB.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:128` |
+| `0x1002cf6d4` | `eplay::GetPlaybackON()` | namespace function | `unknown_return_t` **slot** | none | [154](../../source-files/154-PLAYBACK.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:154` |
+| `0x1002d07e4` | `eplay::AdjustForPickup(MeasPoint&, int)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [154](../../source-files/154-PLAYBACK.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:154` |
+| `0x1002d0aac` | `eplay::ChaseRTU(MeasPoint const&, int, int&, bool, bool)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [154](../../source-files/154-PLAYBACK.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:154` |
+| `0x1002d0d90` | `eplay::ChaseEDU(int, MeasPoint&, short&, bool)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [154](../../source-files/154-PLAYBACK.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:154` |
+| `0x1002d10dc` | `eplay::AllocPlaybackMidiQueues()` | namespace function | `unknown_return_t` **slot** | none | [154](../../source-files/154-PLAYBACK.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:154` |
+| `0x1002d13c4` | `eplay::FreePlaybackMidiQueues()` | namespace function | `unknown_return_t` **slot** | none | [154](../../source-files/154-PLAYBACK.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:154` |
+| `0x1002d13e8` | `eplay::Playback_PlayBeatCallBack(int, int, short)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [154](../../source-files/154-PLAYBACK.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:154` |
+| `0x1002d1604` | `eplay::TimeChanged(bool, bool)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [154](../../source-files/154-PLAYBACK.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:154` |
+| `0x1002d3020` | `eplay::PercMapChangeCmpProc(eplay::PercMapChange const*, eplay::PercMapChange const*)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [154](../../source-files/154-PLAYBACK.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:154` |
+| `0x1002d5450` | `eplay::OutputRouteMeasStateCmpProc(eplay::OUTPUTROUTE_MEAS_STATE const*, eplay::OUTPUTROUTE_MEAS_STATE const*)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [154](../../source-files/154-PLAYBACK.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:154` |
+| `0x1002d6380` | `eplay::AppendToTempoMap(MeasPoint const&, int, int, int, eplay::TempoMapItemType)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [154](../../source-files/154-PLAYBACK.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:154` |
+| `0x1002d63a4` | `eplay::GetMusicViewNeedsUpdateForTimeChanged()` | namespace function | `unknown_return_t` **slot** | none | [154](../../source-files/154-PLAYBACK.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:154` |
+| `0x1002d63b0` | `eplay::PlaybackTimeChanged()` | namespace function | `unknown_return_t` **slot** | none | [154](../../source-files/154-PLAYBACK.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:154` |
+| `0x1002d63bc` | `eplay::UpdateForTimeChange(bool)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [154](../../source-files/154-PLAYBACK.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:154` |
+| `0x1002d641c` | `eplay::FindInChaseRTUCache(MeasPoint const&, int, int&, eplay::CHASE_RTU_CACHE_TYPE)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [154](../../source-files/154-PLAYBACK.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:154` |
+| `0x1002d6898` | `eplay::AddToChaseRTUCache(MeasPoint const&, int, int, eplay::CHASE_RTU_CACHE_TYPE)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [154](../../source-files/154-PLAYBACK.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:154` |
+| `0x1002d69ac` | `eplay::AddToChaseRTUCache(MeasPoint const&, int, int)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [154](../../source-files/154-PLAYBACK.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:154` |
+| `0x1002d6a48` | `eplay::ElapsedTime(short, short, int&, int&, bool)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [154](../../source-files/154-PLAYBACK.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:154` |
+| `0x1002d6a98` | `eplay::ScoreDuration()` | namespace function | `unknown_return_t` **slot** | none | [154](../../source-files/154-PLAYBACK.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:154` |
+| `0x1002d6b00` | `eplay::GetCurrentRewireMidiPacketQueue()` | namespace function | `unknown_return_t` **slot** | none | [154](../../source-files/154-PLAYBACK.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:154` |
+| `0x1002d6b0c` | `eplay::GenerateRewireMidiPackets(std::__1::queue<emidi::MIDIPACKET, std::__1::deque<emidi::MIDIPACKET, std::__1::allocator<emidi::MIDIPACKET>>>&)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [154](../../source-files/154-PLAYBACK.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:154` |
+| `0x1002d71e0` | `eplay::ChaseEDU_PlayCallBack()` | namespace function | `unknown_return_t` **slot** | none | [154](../../source-files/154-PLAYBACK.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:154` |
+| `0x1002d7228` | `eplay::InitTimingData(eplay::PLAYMODE, bool, bool, int, int)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [154](../../source-files/154-PLAYBACK.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:154` |
+| `0x1002d7380` | `eplay::GetCurrentProcessMeasure()` | namespace function | `unknown_return_t` **slot** | none | [154](../../source-files/154-PLAYBACK.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:154` |
+| `0x1002d738c` | `eplay::IsProcessingPlayback()` | namespace function | `unknown_return_t` **slot** | none | [154](../../source-files/154-PLAYBACK.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:154` |
+| `0x1002d7398` | `eplay::GetCountoffTimeEDU()` | namespace function | `unknown_return_t` **slot** | none | [154](../../source-files/154-PLAYBACK.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:154` |
+| `0x1002d73a4` | `eplay::GetCountoffTimeRTU()` | namespace function | `unknown_return_t` **slot** | none | [154](../../source-files/154-PLAYBACK.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:154` |
+| `0x1002d73b0` | `eplay::AdjustForPickup(MeasPoint&)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [154](../../source-files/154-PLAYBACK.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:154` |
+| `0x1002d8248` | `eplay::GetBeatType(int, short&, short&, TIMESIG const&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [154](../../source-files/154-PLAYBACK.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:154` |
+| `0x1004649c4` | `eplay::strip_sample(short, short*, short)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [262](../../source-files/262-STRPSMPL.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:262` |
+| `0x1005ba370` | `eplay::InitPlayList()` | namespace function | `unknown_return_t` **slot** | none | [327](../../source-files/327-EdbPlay.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:327` |
+| `0x1005ba3b0` | `eplay::ClosePlayList()` | namespace function | `unknown_return_t` **slot** | none | [327](../../source-files/327-EdbPlay.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:327` |
+| `0x1005ba3f0` | `eplay::LogPacketToPlayList(eplay::PLAYPACKET const&, bool)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [327](../../source-files/327-EdbPlay.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:327` |
+| `0x1005ba5b0` | `eplay::DeletePacketFromPlayList(eplay::PLAYPACKET const&)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [327](../../source-files/327-EdbPlay.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:327` |
+| `0x1005e07e8` | `eplay::GetCurrentPlaybackTimeWithLatency(short&)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [337](../../source-files/337-PLAYDISK.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:337` |
+| `0x1007a239c` | `eplay::EnablePlayCursor()` | namespace function | `unknown_return_t` **slot** | none | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x1007a23ac` | `eplay::DisablePlayCursor()` | namespace function | `unknown_return_t` **slot** | none | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x1007a23b8` | `eplay::GetPlayCursorState()` | namespace function | `unknown_return_t` **slot** | none | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x1007a2408` | `eplay::TurnOffPlayCursor()` | namespace function | `unknown_return_t` **slot** | none | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x1007a3078` | `eplay::GetVirtualChannel(short, short, short)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x1007a3158` | `eplay::GetOutputPercMapRefID(short, short, short, unsigned short&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x1007a3280` | `eplay::PLAY_cursor(EHPOINT const&)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x1007a3608` | `eplay::PLAY_now(PlaybackPoint const&, bool)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x1007a3664` | `eplay::PLAY_now(short, short, short, unsigned short, bool)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x1007a36b8` | `eplay::PLAY_now(short, MeasPointAndPass const&, MeasPointAndPass const&, unsigned short, bool)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x1007a3a68` | `eplay::GetVirtualChannel(short, short, eplay::SPECIAL_LAYER)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x10081f7e0` | `eplay::DoubleToSwing(double)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [494](../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x10081f870` | `eplay::SwingToDouble(short)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [494](../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x1008270fc` | `eplay::PumpPlaybackFromEventLoopTimer()` | namespace function | `unknown_return_t` **slot** | none | [494](../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x100827e5c` | `eplay::PopupIndexToSwing(short)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [494](../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x1008d1c2c` | `eplay::TestPlaybackRoute()` | namespace function | `unknown_return_t` **slot** | none | [539](../../source-files/539-NEXTPLME.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:539` |
+| `0x1008d2138` | `eplay::InvalidateCalcRepeatPassesCache()` | namespace function | `unknown_return_t` **slot** | none | [539](../../source-files/539-NEXTPLME.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:539` |
+| `0x1008d2144` | `eplay::CalcRepeatPassesForMeasPoint(MeasPoint const&)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [539](../../source-files/539-NEXTPLME.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:539` |
+| `0x1008d22c0` | `eplay::IncrementMeasurePassInRepeatPassesCache(short, short&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [539](../../source-files/539-NEXTPLME.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:539` |
+| `0x100a53ff8` | `eplay::LoadPlaybackRoutes(VirtualChannel*, int)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [605](../../source-files/605-CLRMIDIM.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:605` |
 
 ## Static members
 

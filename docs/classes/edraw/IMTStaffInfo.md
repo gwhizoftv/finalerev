@@ -1,10 +1,14 @@
 # `edraw::IMTStaffInfo`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | constructor 3, method 1, destructor 1, operator 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 232 bytes (exact) | `std::vector<edraw::IMTStaffInfo>` holds `SIZE_MAX / 232` |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -44,13 +48,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10036bba4` | `edraw::IMTStaffInfo::IMTStaffInfo()` | constructor | none | none | [204](../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x10036bba8` | `edraw::IMTStaffInfo::InitIMTStaffInfo(short, short, INSTUSED const&, StaffSpec const&, StaffSystemSpec const&, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [204](../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x10036bd34` | `edraw::IMTStaffInfo::~IMTStaffInfo()` | destructor | none | none | [204](../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x10036bdb4` | `edraw::IMTStaffInfo::operator=(edraw::IMTStaffInfo const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [204](../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x10036c2c8` | `edraw::IMTStaffInfo::IMTStaffInfo(edraw::IMTStaffInfo const&)` | constructor | none | `a1` **slots** | [204](../../source-files/204-ARBMUSIC.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10036bba4` | `edraw::IMTStaffInfo::IMTStaffInfo()` | constructor | none | none | [204](../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036bba8` | `edraw::IMTStaffInfo::InitIMTStaffInfo(short, short, INSTUSED const&, StaffSpec const&, StaffSystemSpec const&, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [204](../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036bd34` | `edraw::IMTStaffInfo::~IMTStaffInfo()` | destructor | none | none | [204](../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036bdb4` | `edraw::IMTStaffInfo::operator=(edraw::IMTStaffInfo const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [204](../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036c2c8` | `edraw::IMTStaffInfo::IMTStaffInfo(edraw::IMTStaffInfo const&)` | constructor | none | `a1` **slots** | [204](../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:204` |
 
 <a id="header"></a>
 

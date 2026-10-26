@@ -1,10 +1,14 @@
 # `fcdlg::AllotmentData`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class or namespace | qualified function 6 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 10 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -28,14 +32,14 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1001e7598` | `fcdlg::AllotmentData::SortAllotments()` | qualified function | `unknown_return_t` **slot** | none | [110](../../source-files/110-EXDLG.CPP.md) |
-| `0x1001e7868` | `fcdlg::AllotmentData::Delete()` | qualified function | `unknown_return_t` **slot** | none | [110](../../source-files/110-EXDLG.CPP.md) |
-| `0x1001e7920` | `fcdlg::AllotmentData::Insert(short)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [110](../../source-files/110-EXDLG.CPP.md) |
-| `0x1001e7a48` | `fcdlg::AllotmentData::AllotCmp(void const*, void const*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [110](../../source-files/110-EXDLG.CPP.md) |
-| `0x1001e7a98` | `fcdlg::AllotmentData::LoadAllotments()` | qualified function | `unknown_return_t` **slot** | none | [110](../../source-files/110-EXDLG.CPP.md) |
-| `0x1001e7b98` | `fcdlg::AllotmentData::SaveAllotments()` | qualified function | `unknown_return_t` **slot** | none | [110](../../source-files/110-EXDLG.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1001e7598` | `fcdlg::AllotmentData::SortAllotments()` | qualified function | `unknown_return_t` **slot** | none | [110](../../source-files/110-EXDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:110` |
+| `0x1001e7868` | `fcdlg::AllotmentData::Delete()` | qualified function | `unknown_return_t` **slot** | none | [110](../../source-files/110-EXDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:110` |
+| `0x1001e7920` | `fcdlg::AllotmentData::Insert(short)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [110](../../source-files/110-EXDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:110` |
+| `0x1001e7a48` | `fcdlg::AllotmentData::AllotCmp(void const*, void const*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [110](../../source-files/110-EXDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:110` |
+| `0x1001e7a98` | `fcdlg::AllotmentData::LoadAllotments()` | qualified function | `unknown_return_t` **slot** | none | [110](../../source-files/110-EXDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:110` |
+| `0x1001e7b98` | `fcdlg::AllotmentData::SaveAllotments()` | qualified function | `unknown_return_t` **slot** | none | [110](../../source-files/110-EXDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:110` |
 
 <a id="header"></a>
 

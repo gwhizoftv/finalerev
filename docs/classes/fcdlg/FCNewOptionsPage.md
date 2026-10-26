@@ -1,10 +1,14 @@
 # `fcdlg::FCNewOptionsPage`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 11, destructor 3, constructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 176 bytes | |
 | Polymorphic | yes: vtable `0x1028ee820`, 86 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinOptionPropertyPage` (public) | typeinfo |
@@ -120,21 +124,21 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1004fcd48` | `fcdlg::FCNewOptionsPage::FCNewOptionsPage()` | constructor | none | none | [296](../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004fcdf4` | `fcdlg::FCNewOptionsPage::LoadNewOptionsSettings()` | method | `unknown_return_t` **slot** | none | [296](../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004fceb8` | `fcdlg::FCNewOptionsPage::~FCNewOptionsPage()` | destructor | none | none | [296](../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004fcf28` | `fcdlg::FCNewOptionsPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [296](../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004fcf2c` | `fcdlg::FCNewOptionsPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [296](../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004fcf94` | `fcdlg::FCNewOptionsPage::OnRadioClicked(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [296](../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004fd024` | `fcdlg::FCNewOptionsPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [296](../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004fd220` | `fcdlg::FCNewOptionsPage::GetPageViewSubstyleFromIndex(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [296](../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004fd250` | `fcdlg::FCNewOptionsPage::OnOK()` | method | `unknown_return_t` **slot** | none | [296](../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004fd318` | `fcdlg::FCNewOptionsPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [296](../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004fd5e4` | `fcdlg::FCNewOptionsPage::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [296](../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004fd5ec` | `fcdlg::FCNewOptionsPage::LoadSettings()` | method | `unknown_return_t` **slot** | none | [296](../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004fd5f0` | `fcdlg::FCNewOptionsPage::OnValueModified()` | method | `unknown_return_t` **slot** | none | [296](../../source-files/296-DRAWPAGE.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1004fcd48` | `fcdlg::FCNewOptionsPage::FCNewOptionsPage()` | constructor | none | none | [296](../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fcdf4` | `fcdlg::FCNewOptionsPage::LoadNewOptionsSettings()` | method | `unknown_return_t` **slot** | none | [296](../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fceb8` | `fcdlg::FCNewOptionsPage::~FCNewOptionsPage()` | destructor | none | none | [296](../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fcf28` | `fcdlg::FCNewOptionsPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [296](../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fcf2c` | `fcdlg::FCNewOptionsPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [296](../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fcf94` | `fcdlg::FCNewOptionsPage::OnRadioClicked(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [296](../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fd024` | `fcdlg::FCNewOptionsPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [296](../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fd220` | `fcdlg::FCNewOptionsPage::GetPageViewSubstyleFromIndex(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [296](../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fd250` | `fcdlg::FCNewOptionsPage::OnOK()` | method | `unknown_return_t` **slot** | none | [296](../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fd318` | `fcdlg::FCNewOptionsPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [296](../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fd5e4` | `fcdlg::FCNewOptionsPage::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [296](../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fd5ec` | `fcdlg::FCNewOptionsPage::LoadSettings()` | method | `unknown_return_t` **slot** | none | [296](../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fd5f0` | `fcdlg::FCNewOptionsPage::OnValueModified()` | method | `unknown_return_t` **slot** | none | [296](../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:296` |
 
 <a id="header"></a>
 

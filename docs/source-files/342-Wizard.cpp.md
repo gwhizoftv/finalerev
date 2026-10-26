@@ -1,5 +1,7 @@
 # Wizard.cpp
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 342 of 635 · previous: [TimeSignatureOptions.cpp](341-TimeSignatureOptions.cpp.md) · next: [EnigmaFontInfoMarkup.cpp](343-EnigmaFontInfoMarkup.cpp.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 17 (17 names) |
 | Static initializer | `__GLOBAL__sub_I_Wizard.cpp` at `0x1005f9830`, 596 bytes |
 | Types | static initializer 1, constructor 1, C++ function 10, C function 4, library 1 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 23 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 10, file-local 7 |
 | Main owners | (unqualified) 15, `std::__1::vector<FinUString, std::__1::allocator<FinUString>>` 1, `PAGEFORMAT` 1 |
 | Cold parts at the end of the code | 6 (216 bytes) |
@@ -22,38 +26,38 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x1005f808c` | 976 | C++ function | hidden | `GetPagePopupEVPUs(FinINIFile const&, int, bool, int&, int&, int&, int&, int&, int&, int&)` | — | 1. `FinINIFile const&`<br>2. `int`<br>3. `bool`<br>4. `int&`<br>5. `int&`<br>6. `int&`<br>7. `int&`<br>8. `int&`<br>9. `int&`<br>10. `int&` |
-| `0x1005f845c` | 800 | C++ function | hidden | `GetPagePopupEVPUs(std::__1::pair<FinUString, FinUString> const&, bool, int&, int&, int&, int&, int&, int&, int&)` | — | 1. `std::__1::pair<FinUString, FinUString> const&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>2. `bool`<br>3. `int&`<br>4. `int&`<br>5. `int&`<br>6. `int&`<br>7. `int&`<br>8. `int&`<br>9. `int&` |
-| `0x1005f877c` | 828 | C++ function | hidden | `LoadPageSizePopup(FinINIFile const&, UPopupMenu&)` | — | 1. `FinINIFile const&`<br>2. `UPopupMenu&` |
-| `0x1005f8ab8` | 1,624 | C++ function | hidden | `SetupPageLayoutScore(EPOINT const&, ERECT const&, int, bool, bool, bool, bool)` | — | 1. `EPOINT const&`<br>2. `ERECT const&`<br>3. `int`<br>4. `bool`<br>5. `bool`<br>6. `bool`<br>7. `bool` |
-| `0x1005f9110` | 480 | C++ function | hidden | `SetupPageLayoutPart(EPOINT const&, ERECT const&, int, bool, bool)` | — | 1. `EPOINT const&`<br>2. `ERECT const&`<br>3. `int`<br>4. `bool`<br>5. `bool` |
-| `0x1005f92f0` | 260 | C++ function | hidden | `IntervalToStaffTrans(tInterval const&, bool)` | — | 1. `tInterval const&`<br>2. `bool` |
-| `0x1005f93f4` | 100 | C++ function | hidden | `ChromToAbsTCD(int)` | — | 1. `int` |
-| `0x1005f9458` | 240 | C++ function | hidden | `InitSetupWizDocStyleList(DirectoryContentsList&)` | — | 1. `DirectoryContentsList&` |
-| `0x1005f9548` | 164 | C++ function | file-local | `IsAllowedAsDocStyle(FinString const&)` | — | 1. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString)) |
-| `0x1005f95ec` | 220 | C++ function | hidden | `ParseString(FinUString const&, std::__1::vector<FinUString, std::__1::allocator<FinUString>>&)` | — | 1. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>2. `std::__1::vector<FinUString, std::__1::allocator<FinUString>>&` (layout: [FinUString](record-layouts.md#layout-FinUString)) |
-| `0x1005f96c8` | 252 | library | file-local | `std::__1::vector<FinUString, std::__1::allocator<FinUString>>::push_back(FinUString const&)` | — | 1. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString)) |
-| `0x1005f97c4` | 60 | constructor | hidden | `PAGEFORMAT::PAGEFORMAT(PAGEFORMAT const&)` | none (constructor) | 1. `PAGEFORMAT const&` (layout: [PAGEFORMAT](record-layouts.md#layout-PAGEFORMAT)) |
-| `0x1005f9800` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
-| `0x1005f9810` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
-| `0x1005f9820` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
-| `0x1005f9828` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
-| `0x1005f9830` | 596 | static initializer | file-local | `__GLOBAL__sub_I_Wizard.cpp` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1005f808c` | 976 | C++ function | hidden | `GetPagePopupEVPUs(FinINIFile const&, int, bool, int&, int&, int&, int&, int&, int&, int&)` | — | 1. `FinINIFile const&`<br>2. `int`<br>3. `bool`<br>4. `int&`<br>5. `int&`<br>6. `int&`<br>7. `int&`<br>8. `int&`<br>9. `int&`<br>10. `int&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:342` |
+| `0x1005f845c` | 800 | C++ function | hidden | `GetPagePopupEVPUs(std::__1::pair<FinUString, FinUString> const&, bool, int&, int&, int&, int&, int&, int&, int&)` | — | 1. `std::__1::pair<FinUString, FinUString> const&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>2. `bool`<br>3. `int&`<br>4. `int&`<br>5. `int&`<br>6. `int&`<br>7. `int&`<br>8. `int&`<br>9. `int&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:342` |
+| `0x1005f877c` | 828 | C++ function | hidden | `LoadPageSizePopup(FinINIFile const&, UPopupMenu&)` | — | 1. `FinINIFile const&`<br>2. `UPopupMenu&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:342` |
+| `0x1005f8ab8` | 1,624 | C++ function | hidden | `SetupPageLayoutScore(EPOINT const&, ERECT const&, int, bool, bool, bool, bool)` | — | 1. `EPOINT const&`<br>2. `ERECT const&`<br>3. `int`<br>4. `bool`<br>5. `bool`<br>6. `bool`<br>7. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:342` |
+| `0x1005f9110` | 480 | C++ function | hidden | `SetupPageLayoutPart(EPOINT const&, ERECT const&, int, bool, bool)` | — | 1. `EPOINT const&`<br>2. `ERECT const&`<br>3. `int`<br>4. `bool`<br>5. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:342` |
+| `0x1005f92f0` | 260 | C++ function | hidden | `IntervalToStaffTrans(tInterval const&, bool)` | — | 1. `tInterval const&`<br>2. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:342` |
+| `0x1005f93f4` | 100 | C++ function | hidden | `ChromToAbsTCD(int)` | — | 1. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:342` |
+| `0x1005f9458` | 240 | C++ function | hidden | `InitSetupWizDocStyleList(DirectoryContentsList&)` | — | 1. `DirectoryContentsList&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:342` |
+| `0x1005f9548` | 164 | C++ function | file-local | `IsAllowedAsDocStyle(FinString const&)` | — | 1. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:342` |
+| `0x1005f95ec` | 220 | C++ function | hidden | `ParseString(FinUString const&, std::__1::vector<FinUString, std::__1::allocator<FinUString>>&)` | — | 1. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>2. `std::__1::vector<FinUString, std::__1::allocator<FinUString>>&` (layout: [FinUString](record-layouts.md#layout-FinUString)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:342` |
+| `0x1005f96c8` | 252 | library | file-local | `std::__1::vector<FinUString, std::__1::allocator<FinUString>>::push_back(FinUString const&)` | — | 1. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString)) | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1005f97c4` | 60 | constructor | hidden | `PAGEFORMAT::PAGEFORMAT(PAGEFORMAT const&)` | none (constructor) | 1. `PAGEFORMAT const&` (layout: [PAGEFORMAT](record-layouts.md#layout-PAGEFORMAT)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:342` |
+| `0x1005f9800` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:342` |
+| `0x1005f9810` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:342` |
+| `0x1005f9820` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:342` |
+| `0x1005f9828` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:342` |
+| `0x1005f9830` | 596 | static initializer | file-local | `__GLOBAL__sub_I_Wizard.cpp` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:342` |
 
 ## Cold parts at the end of the code
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol and parent function |
-| --- | ---: | --- | --- | --- |
-| `0x100b14b68` | 36 | cold clone | file-local | `SetupPageLayoutScore(EPOINT const&, ERECT const&, int, bool, bool, bool, bool) (.cold.1)`<br>part of `0x1005f8ab8` |
-| `0x100b14b8c` | 36 | cold clone | file-local | `SetupPageLayoutScore(EPOINT const&, ERECT const&, int, bool, bool, bool, bool) (.cold.2)`<br>part of `0x1005f8ab8` |
-| `0x100b14bb0` | 36 | cold clone | file-local | `SetupPageLayoutScore(EPOINT const&, ERECT const&, int, bool, bool, bool, bool) (.cold.3)`<br>part of `0x1005f8ab8` |
-| `0x100b14bd4` | 36 | cold clone | file-local | `SetupPageLayoutScore(EPOINT const&, ERECT const&, int, bool, bool, bool, bool) (.cold.4)`<br>part of `0x1005f8ab8` |
-| `0x100b14bf8` | 36 | cold clone | file-local | `SetupPageLayoutPart(EPOINT const&, ERECT const&, int, bool, bool) (.cold.1)`<br>part of `0x1005f9110` |
-| `0x100b14c1c` | 36 | cold clone | file-local | `SetupPageLayoutPart(EPOINT const&, ERECT const&, int, bool, bool) (.cold.2)`<br>part of `0x1005f9110` |
+| Address | Size | Type | Linkage | Symbol and parent function | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100b14b68` | 36 | cold clone | file-local | `SetupPageLayoutScore(EPOINT const&, ERECT const&, int, bool, bool, bool, bool) (.cold.1)`<br>part of `0x1005f8ab8` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1005f8ab8; range-inference:342` |
+| `0x100b14b8c` | 36 | cold clone | file-local | `SetupPageLayoutScore(EPOINT const&, ERECT const&, int, bool, bool, bool, bool) (.cold.2)`<br>part of `0x1005f8ab8` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1005f8ab8; range-inference:342` |
+| `0x100b14bb0` | 36 | cold clone | file-local | `SetupPageLayoutScore(EPOINT const&, ERECT const&, int, bool, bool, bool, bool) (.cold.3)`<br>part of `0x1005f8ab8` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1005f8ab8; range-inference:342` |
+| `0x100b14bd4` | 36 | cold clone | file-local | `SetupPageLayoutScore(EPOINT const&, ERECT const&, int, bool, bool, bool, bool) (.cold.4)`<br>part of `0x1005f8ab8` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1005f8ab8; range-inference:342` |
+| `0x100b14bf8` | 36 | cold clone | file-local | `SetupPageLayoutPart(EPOINT const&, ERECT const&, int, bool, bool) (.cold.1)`<br>part of `0x1005f9110` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1005f9110; range-inference:342` |
+| `0x100b14c1c` | 36 | cold clone | file-local | `SetupPageLayoutPart(EPOINT const&, ERECT const&, int, bool, bool) (.cold.2)`<br>part of `0x1005f9110` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1005f9110; range-inference:342` |
 
 ## Data in binary order
 

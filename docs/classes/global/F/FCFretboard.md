@@ -1,10 +1,14 @@
 # `FCFretboard`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 49, constructor 3, destructor 1, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 114 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -40,61 +44,61 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1003e8824` | `FCFretboard::~FCFretboard()` | destructor | none | none | [224](../../../source-files/224-CCPIROTS.CPP.md) |
-| `0x1008aa2a4` | `FCFretboard::FCFretboard(bool)` | constructor | none | `a1` **slots** | [532](../../../source-files/532-ExtractParts.cpp.md) |
-| `0x1008aa360` | `FCFretboard::Init()` | method | `unknown_return_t` **slot** | none | [532](../../../source-files/532-ExtractParts.cpp.md) |
-| `0x1008aa470` | `FCFretboard::FCFretboard(FCFretboard const&)` | constructor | none | `a1` **slots** | [532](../../../source-files/532-ExtractParts.cpp.md) |
-| `0x1008aa50c` | `FCFretboard::operator=(FCFretboard const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [532](../../../source-files/532-ExtractParts.cpp.md) |
-| `0x1008aa674` | `FCFretboard::LoadFretboard(short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [532](../../../source-files/532-ExtractParts.cpp.md) |
-| `0x1008aa93c` | `FCFretboard::SaveFretboard(short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [532](../../../source-files/532-ExtractParts.cpp.md) |
-| `0x1008aa948` | `FCFretboard::SaveFretboard() const` | method | `unknown_return_t` **slot** | none | [532](../../../source-files/532-ExtractParts.cpp.md) |
-| `0x1008aab68` | `FCFretboard::Exist(short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [532](../../../source-files/532-ExtractParts.cpp.md) |
-| `0x1008aab7c` | `FCFretboard::GetCellOffset(short, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [532](../../../source-files/532-ExtractParts.cpp.md) |
-| `0x1008aad10` | `FCFretboard::RemoveEmptyCells()` | method | `unknown_return_t` **slot** | none | [532](../../../source-files/532-ExtractParts.cpp.md) |
-| `0x1008aad94` | `FCFretboard::SetLock(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [532](../../../source-files/532-ExtractParts.cpp.md) |
-| `0x1008aada8` | `FCFretboard::Draw(Efix32POINT const&, FCFretStyle const&, FCFretInst const&, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [532](../../../source-files/532-ExtractParts.cpp.md) |
-| `0x1008ac380` | `FCFretboard::DrawSample(Efix32POINT const&, FCFretStyle const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [532](../../../source-files/532-ExtractParts.cpp.md) |
-| `0x1008ac5cc` | `FCFretboard::AddFretBarre(unsigned short, unsigned short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [532](../../../source-files/532-ExtractParts.cpp.md) |
-| `0x1008ac728` | `FCFretboard::DefaultTextInRect(EHRECT const&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [532](../../../source-files/532-ExtractParts.cpp.md) |
-| `0x1008acb88` | `FCFretboard::DrawToFit(EHRECT const&, FCFretStyle const&, FCFretInst const&, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [532](../../../source-files/532-ExtractParts.cpp.md) |
-| `0x1008ad1cc` | `FCFretboard::GetFretOffsets(FinVector<short>&, short, short*, short*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [532](../../../source-files/532-ExtractParts.cpp.md) |
-| `0x1008ad428` | `FCFretboard::GetMIDINotes(short*, short, FCFretInst&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [532](../../../source-files/532-ExtractParts.cpp.md) |
-| `0x1008ad5f0` | `FCFretboard::EraseBarre(EHPOINT const&, FCFretStyle const&, FCFretInst const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [532](../../../source-files/532-ExtractParts.cpp.md) |
-| `0x1008ad728` | `FCFretboard::DetermineFretCellClick(short*, short*, EHPOINT const&, FCFretStyle const&, FCFretInst const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [532](../../../source-files/532-ExtractParts.cpp.md) |
-| `0x1008ad95c` | `FCFretboard::HandleMouseClick(EHPOINT const&, FRET_TOOL_MODE, FCFretStyle const&, FCFretInst const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [532](../../../source-files/532-ExtractParts.cpp.md) |
-| `0x1008add74` | `FCFretboard::ClearString(int, CLEAR_STRING_MODE)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [532](../../../source-files/532-ExtractParts.cpp.md) |
-| `0x1008ade14` | `FCFretboard::RemoveOutOfRangeItems(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [532](../../../source-files/532-ExtractParts.cpp.md) |
-| `0x1008adf78` | `FCFretboard::SetShowFretNum(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [532](../../../source-files/532-ExtractParts.cpp.md) |
-| `0x1008adf98` | `FCFretboard::SetIsSample(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [532](../../../source-files/532-ExtractParts.cpp.md) |
-| `0x1008adfb8` | `FCFretboard::AddBarre(EHPOINT const&, EHPOINT const&, FCFretStyle const&, FCFretInst const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [532](../../../source-files/532-ExtractParts.cpp.md) |
-| `0x1008b0350` | `FCFretboard::ShiftBoard(short, FCFretInst const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [532](../../../source-files/532-ExtractParts.cpp.md) |
-| `0x100a6b340` | `FCFretboard::GetFretBoardSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [607](../../../source-files/607-FretBoardMarkup.cpp.md) |
-| `0x100a6b384` | `FCFretboard::GetFretboardCellSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [607](../../../source-files/607-FretBoardMarkup.cpp.md) |
-| `0x100a6b3c8` | `FCFretboard::GetFretboardBarreSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [607](../../../source-files/607-FretBoardMarkup.cpp.md) |
-| `0x100a6b40c` | `FCFretboard::SetNumFrets(FCFretboard&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [607](../../../source-files/607-FretBoardMarkup.cpp.md) |
-| `0x100a6b444` | `FCFretboard::SetFretNum(FCFretboard&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [607](../../../source-files/607-FretBoardMarkup.cpp.md) |
-| `0x100a6b470` | `FCFretboard::SetLock(FCFretboard&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [607](../../../source-files/607-FretBoardMarkup.cpp.md) |
-| `0x100a6b478` | `FCFretboard::SetShowNum(FCFretboard&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [607](../../../source-files/607-FretBoardMarkup.cpp.md) |
-| `0x100a6b480` | `FCFretboard::SetSample(FCFretboard&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [607](../../../source-files/607-FretBoardMarkup.cpp.md) |
-| `0x100a6b488` | `FCFretboard::SetNumFretCells(FCFretboard&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [607](../../../source-files/607-FretBoardMarkup.cpp.md) |
-| `0x100a6b4b4` | `FCFretboard::SetNumFretBarres(FCFretboard&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [607](../../../source-files/607-FretBoardMarkup.cpp.md) |
-| `0x100a6b4e0` | `FCFretboard::SetCellFret(FCFretCell&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [607](../../../source-files/607-FretBoardMarkup.cpp.md) |
-| `0x100a6b514` | `FCFretboard::SetCellString(FCFretCell&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [607](../../../source-files/607-FretBoardMarkup.cpp.md) |
-| `0x100a6b548` | `FCFretboard::SetCellFingerNum(FCFretCell&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [607](../../../source-files/607-FretBoardMarkup.cpp.md) |
-| `0x100a6b57c` | `FCFretboard::SetCellFingerShape(FCFretCell&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [607](../../../source-files/607-FretBoardMarkup.cpp.md) |
-| `0x100a6b5f8` | `FCFretboard::CreateCellMarkupMap()` | method | `unknown_return_t` **slot** | none | [607](../../../source-files/607-FretBoardMarkup.cpp.md) |
-| `0x100a6b7dc` | `FCFretboard::SetCell(FCFretboard&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [607](../../../source-files/607-FretBoardMarkup.cpp.md) |
-| `0x100a6b8d0` | `FCFretboard::SetBarreFret(FCFretBarre&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [607](../../../source-files/607-FretBoardMarkup.cpp.md) |
-| `0x100a6b8fc` | `FCFretboard::SetBarreStartString(FCFretBarre&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [607](../../../source-files/607-FretBoardMarkup.cpp.md) |
-| `0x100a6b928` | `FCFretboard::SetBarreEndString(FCFretBarre&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [607](../../../source-files/607-FretBoardMarkup.cpp.md) |
-| `0x100a6b954` | `FCFretboard::CreateBarreMarkupMap()` | method | `unknown_return_t` **slot** | none | [607](../../../source-files/607-FretBoardMarkup.cpp.md) |
-| `0x100a6bae4` | `FCFretboard::SetBarre(FCFretboard&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [607](../../../source-files/607-FretBoardMarkup.cpp.md) |
-| `0x100a6bc5c` | `FCFretboard::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [607](../../../source-files/607-FretBoardMarkup.cpp.md) |
-| `0x100a6bfe4` | `FCFretboard::CreateFretboard(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [607](../../../source-files/607-FretBoardMarkup.cpp.md) |
-| `0x100a6c130` | `FCFretboard::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [607](../../../source-files/607-FretBoardMarkup.cpp.md) |
-| `0x100a6c1a4` | `FCFretboard::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [607](../../../source-files/607-FretBoardMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1003e8824` | `FCFretboard::~FCFretboard()` | destructor | none | none | [224](../../../source-files/224-CCPIROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:224` |
+| `0x1008aa2a4` | `FCFretboard::FCFretboard(bool)` | constructor | none | `a1` **slots** | [532](../../../source-files/532-ExtractParts.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:532` |
+| `0x1008aa360` | `FCFretboard::Init()` | method | `unknown_return_t` **slot** | none | [532](../../../source-files/532-ExtractParts.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:532` |
+| `0x1008aa470` | `FCFretboard::FCFretboard(FCFretboard const&)` | constructor | none | `a1` **slots** | [532](../../../source-files/532-ExtractParts.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:532` |
+| `0x1008aa50c` | `FCFretboard::operator=(FCFretboard const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [532](../../../source-files/532-ExtractParts.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:532` |
+| `0x1008aa674` | `FCFretboard::LoadFretboard(short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [532](../../../source-files/532-ExtractParts.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:532` |
+| `0x1008aa93c` | `FCFretboard::SaveFretboard(short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [532](../../../source-files/532-ExtractParts.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:532` |
+| `0x1008aa948` | `FCFretboard::SaveFretboard() const` | method | `unknown_return_t` **slot** | none | [532](../../../source-files/532-ExtractParts.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:532` |
+| `0x1008aab68` | `FCFretboard::Exist(short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [532](../../../source-files/532-ExtractParts.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:532` |
+| `0x1008aab7c` | `FCFretboard::GetCellOffset(short, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [532](../../../source-files/532-ExtractParts.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:532` |
+| `0x1008aad10` | `FCFretboard::RemoveEmptyCells()` | method | `unknown_return_t` **slot** | none | [532](../../../source-files/532-ExtractParts.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:532` |
+| `0x1008aad94` | `FCFretboard::SetLock(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [532](../../../source-files/532-ExtractParts.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:532` |
+| `0x1008aada8` | `FCFretboard::Draw(Efix32POINT const&, FCFretStyle const&, FCFretInst const&, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [532](../../../source-files/532-ExtractParts.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:532` |
+| `0x1008ac380` | `FCFretboard::DrawSample(Efix32POINT const&, FCFretStyle const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [532](../../../source-files/532-ExtractParts.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:532` |
+| `0x1008ac5cc` | `FCFretboard::AddFretBarre(unsigned short, unsigned short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [532](../../../source-files/532-ExtractParts.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:532` |
+| `0x1008ac728` | `FCFretboard::DefaultTextInRect(EHRECT const&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [532](../../../source-files/532-ExtractParts.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:532` |
+| `0x1008acb88` | `FCFretboard::DrawToFit(EHRECT const&, FCFretStyle const&, FCFretInst const&, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [532](../../../source-files/532-ExtractParts.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:532` |
+| `0x1008ad1cc` | `FCFretboard::GetFretOffsets(FinVector<short>&, short, short*, short*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [532](../../../source-files/532-ExtractParts.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:532` |
+| `0x1008ad428` | `FCFretboard::GetMIDINotes(short*, short, FCFretInst&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [532](../../../source-files/532-ExtractParts.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:532` |
+| `0x1008ad5f0` | `FCFretboard::EraseBarre(EHPOINT const&, FCFretStyle const&, FCFretInst const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [532](../../../source-files/532-ExtractParts.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:532` |
+| `0x1008ad728` | `FCFretboard::DetermineFretCellClick(short*, short*, EHPOINT const&, FCFretStyle const&, FCFretInst const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [532](../../../source-files/532-ExtractParts.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:532` |
+| `0x1008ad95c` | `FCFretboard::HandleMouseClick(EHPOINT const&, FRET_TOOL_MODE, FCFretStyle const&, FCFretInst const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [532](../../../source-files/532-ExtractParts.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:532` |
+| `0x1008add74` | `FCFretboard::ClearString(int, CLEAR_STRING_MODE)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [532](../../../source-files/532-ExtractParts.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:532` |
+| `0x1008ade14` | `FCFretboard::RemoveOutOfRangeItems(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [532](../../../source-files/532-ExtractParts.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:532` |
+| `0x1008adf78` | `FCFretboard::SetShowFretNum(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [532](../../../source-files/532-ExtractParts.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:532` |
+| `0x1008adf98` | `FCFretboard::SetIsSample(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [532](../../../source-files/532-ExtractParts.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:532` |
+| `0x1008adfb8` | `FCFretboard::AddBarre(EHPOINT const&, EHPOINT const&, FCFretStyle const&, FCFretInst const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [532](../../../source-files/532-ExtractParts.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:532` |
+| `0x1008b0350` | `FCFretboard::ShiftBoard(short, FCFretInst const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [532](../../../source-files/532-ExtractParts.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:532` |
+| `0x100a6b340` | `FCFretboard::GetFretBoardSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [607](../../../source-files/607-FretBoardMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:607` |
+| `0x100a6b384` | `FCFretboard::GetFretboardCellSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [607](../../../source-files/607-FretBoardMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:607` |
+| `0x100a6b3c8` | `FCFretboard::GetFretboardBarreSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [607](../../../source-files/607-FretBoardMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:607` |
+| `0x100a6b40c` | `FCFretboard::SetNumFrets(FCFretboard&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [607](../../../source-files/607-FretBoardMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:607` |
+| `0x100a6b444` | `FCFretboard::SetFretNum(FCFretboard&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [607](../../../source-files/607-FretBoardMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:607` |
+| `0x100a6b470` | `FCFretboard::SetLock(FCFretboard&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [607](../../../source-files/607-FretBoardMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:607` |
+| `0x100a6b478` | `FCFretboard::SetShowNum(FCFretboard&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [607](../../../source-files/607-FretBoardMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:607` |
+| `0x100a6b480` | `FCFretboard::SetSample(FCFretboard&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [607](../../../source-files/607-FretBoardMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:607` |
+| `0x100a6b488` | `FCFretboard::SetNumFretCells(FCFretboard&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [607](../../../source-files/607-FretBoardMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:607` |
+| `0x100a6b4b4` | `FCFretboard::SetNumFretBarres(FCFretboard&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [607](../../../source-files/607-FretBoardMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:607` |
+| `0x100a6b4e0` | `FCFretboard::SetCellFret(FCFretCell&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [607](../../../source-files/607-FretBoardMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:607` |
+| `0x100a6b514` | `FCFretboard::SetCellString(FCFretCell&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [607](../../../source-files/607-FretBoardMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:607` |
+| `0x100a6b548` | `FCFretboard::SetCellFingerNum(FCFretCell&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [607](../../../source-files/607-FretBoardMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:607` |
+| `0x100a6b57c` | `FCFretboard::SetCellFingerShape(FCFretCell&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [607](../../../source-files/607-FretBoardMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:607` |
+| `0x100a6b5f8` | `FCFretboard::CreateCellMarkupMap()` | method | `unknown_return_t` **slot** | none | [607](../../../source-files/607-FretBoardMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:607` |
+| `0x100a6b7dc` | `FCFretboard::SetCell(FCFretboard&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [607](../../../source-files/607-FretBoardMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:607` |
+| `0x100a6b8d0` | `FCFretboard::SetBarreFret(FCFretBarre&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [607](../../../source-files/607-FretBoardMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:607` |
+| `0x100a6b8fc` | `FCFretboard::SetBarreStartString(FCFretBarre&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [607](../../../source-files/607-FretBoardMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:607` |
+| `0x100a6b928` | `FCFretboard::SetBarreEndString(FCFretBarre&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [607](../../../source-files/607-FretBoardMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:607` |
+| `0x100a6b954` | `FCFretboard::CreateBarreMarkupMap()` | method | `unknown_return_t` **slot** | none | [607](../../../source-files/607-FretBoardMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:607` |
+| `0x100a6bae4` | `FCFretboard::SetBarre(FCFretboard&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [607](../../../source-files/607-FretBoardMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:607` |
+| `0x100a6bc5c` | `FCFretboard::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [607](../../../source-files/607-FretBoardMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:607` |
+| `0x100a6bfe4` | `FCFretboard::CreateFretboard(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [607](../../../source-files/607-FretBoardMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:607` |
+| `0x100a6c130` | `FCFretboard::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [607](../../../source-files/607-FretBoardMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:607` |
+| `0x100a6c1a4` | `FCFretboard::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [607](../../../source-files/607-FretBoardMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:607` |
 
 ## Static members
 

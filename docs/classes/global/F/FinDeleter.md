@@ -1,10 +1,14 @@
 # `FinDeleter`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | constructor 5, method 2, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1029004a0`, 2 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -25,14 +29,14 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1007bf218` | `FinDeleter::FinDeleter()` | constructor | none | none | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) |
-| `0x1007bf2b0` | `FinDeleter::InitDeleter(FinVector<EOBJID> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) |
-| `0x1007bf35c` | `FinDeleter::FinDeleter(EOBJID)` | constructor | none | `a1` **slots** | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) |
-| `0x1007bf3f8` | `FinDeleter::FinDeleter(FinVector<EOBJID> const&)` | constructor | none | `a1` **slots** | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) |
-| `0x1007bf428` | `FinDeleter::~FinDeleter()` | destructor | none | none | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) |
-| `0x1007bf430` | `FinDeleter::DeleteObjects()` | method | `unknown_return_t` **slot** | none | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1007bf218` | `FinDeleter::FinDeleter()` | constructor | none | none | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:468` |
+| `0x1007bf2b0` | `FinDeleter::InitDeleter(FinVector<EOBJID> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:468` |
+| `0x1007bf35c` | `FinDeleter::FinDeleter(EOBJID)` | constructor | none | `a1` **slots** | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:468` |
+| `0x1007bf3f8` | `FinDeleter::FinDeleter(FinVector<EOBJID> const&)` | constructor | none | `a1` **slots** | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:468` |
+| `0x1007bf428` | `FinDeleter::~FinDeleter()` | destructor | none | none | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:468` |
+| `0x1007bf430` | `FinDeleter::DeleteObjects()` | method | `unknown_return_t` **slot** | none | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:468` |
 
 <a id="header"></a>
 

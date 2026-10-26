@@ -1,10 +1,14 @@
 # `ReduceEnlargeDialogController`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 3, destructor 3, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x102913d88`, 0 slots in its first group | decoded vtable |
 | Base classes | `DialogControllerWithDocumentBase` (public) | typeinfo |
@@ -18,13 +22,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100ac4d3c` | `ReduceEnlargeDialogController::initialize()` | method | `unknown_return_t` **slot** | none | [628](../../../source-files/628-KEDIALOG.CPP.md) |
-| `0x100ac6320` | `ReduceEnlargeDialogController::ReduceEnlargeDialogController(ReduceEnlargeDialogControllerParameters const&)` | constructor | none | `a1` **slots** | [628](../../../source-files/628-KEDIALOG.CPP.md) |
-| `0x100ac6880` | `ReduceEnlargeDialogController::~ReduceEnlargeDialogController()` | destructor | none | none | [628](../../../source-files/628-KEDIALOG.CPP.md) |
-| `0x100ac68a8` | `ReduceEnlargeDialogController::beginEdit()` | method | `unknown_return_t` **slot** | none | [628](../../../source-files/628-KEDIALOG.CPP.md) |
-| `0x100ac68d8` | `ReduceEnlargeDialogController::endEdit()` | method | `unknown_return_t` **slot** | none | [628](../../../source-files/628-KEDIALOG.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100ac4d3c` | `ReduceEnlargeDialogController::initialize()` | method | `unknown_return_t` **slot** | none | [628](../../../source-files/628-KEDIALOG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:628` |
+| `0x100ac6320` | `ReduceEnlargeDialogController::ReduceEnlargeDialogController(ReduceEnlargeDialogControllerParameters const&)` | constructor | none | `a1` **slots** | [628](../../../source-files/628-KEDIALOG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:628` |
+| `0x100ac6880` | `ReduceEnlargeDialogController::~ReduceEnlargeDialogController()` | destructor | none | none | [628](../../../source-files/628-KEDIALOG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:628` |
+| `0x100ac68a8` | `ReduceEnlargeDialogController::beginEdit()` | method | `unknown_return_t` **slot** | none | [628](../../../source-files/628-KEDIALOG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:628` |
+| `0x100ac68d8` | `ReduceEnlargeDialogController::endEdit()` | method | `unknown_return_t` **slot** | none | [628](../../../source-files/628-KEDIALOG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:628` |
 
 <a id="header"></a>
 

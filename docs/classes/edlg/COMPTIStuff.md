@@ -1,10 +1,14 @@
 # `edlg::COMPTIStuff`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 6 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 294 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -30,14 +34,14 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100588cb0` | `edlg::COMPTIStuff::BufferToTextUpper(EDLG, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [316](../../source-files/316-othertag.cpp.md) |
-| `0x100588f08` | `edlg::COMPTIStuff::BufferToTextLower(EDLG, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [316](../../source-files/316-othertag.cpp.md) |
-| `0x1005890f8` | `edlg::COMPTIStuff::ParseTheTextUpper(EDLG, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [316](../../source-files/316-othertag.cpp.md) |
-| `0x1005894f4` | `edlg::COMPTIStuff::ParseTheTextLower(EDLG, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [316](../../source-files/316-othertag.cpp.md) |
-| `0x100589750` | `edlg::COMPTIStuff::SaveTimeUpper()` | method | `unknown_return_t` **slot** | none | [316](../../source-files/316-othertag.cpp.md) |
-| `0x10058984c` | `edlg::COMPTIStuff::SaveTimeLower()` | method | `unknown_return_t` **slot** | none | [316](../../source-files/316-othertag.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100588cb0` | `edlg::COMPTIStuff::BufferToTextUpper(EDLG, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [316](../../source-files/316-othertag.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x100588f08` | `edlg::COMPTIStuff::BufferToTextLower(EDLG, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [316](../../source-files/316-othertag.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x1005890f8` | `edlg::COMPTIStuff::ParseTheTextUpper(EDLG, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [316](../../source-files/316-othertag.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x1005894f4` | `edlg::COMPTIStuff::ParseTheTextLower(EDLG, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [316](../../source-files/316-othertag.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x100589750` | `edlg::COMPTIStuff::SaveTimeUpper()` | method | `unknown_return_t` **slot** | none | [316](../../source-files/316-othertag.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x10058984c` | `edlg::COMPTIStuff::SaveTimeLower()` | method | `unknown_return_t` **slot** | none | [316](../../source-files/316-othertag.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:316` |
 
 <a id="header"></a>
 

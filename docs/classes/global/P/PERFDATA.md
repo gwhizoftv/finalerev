@@ -1,10 +1,14 @@
 # `PERFDATA`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 27, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 134 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -29,36 +33,36 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10047bf44` | `PERFDATA::GetPerfDataSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [264](../../../source-files/264-PerfDataMarkup.cpp.md) |
-| `0x10047bf88` | `PERFDATA::SetNoteID(PERFDATA&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [264](../../../source-files/264-PerfDataMarkup.cpp.md) |
-| `0x10047bfb4` | `PERFDATA::SetStartAdd(PERFDATA&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [264](../../../source-files/264-PerfDataMarkup.cpp.md) |
-| `0x10047bfe0` | `PERFDATA::SetEndAdd(PERFDATA&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [264](../../../source-files/264-PerfDataMarkup.cpp.md) |
-| `0x10047c00c` | `PERFDATA::SetKeyAdd(PERFDATA&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [264](../../../source-files/264-PerfDataMarkup.cpp.md) |
-| `0x10047c038` | `PERFDATA::SetVelocity(PERFDATA&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [264](../../../source-files/264-PerfDataMarkup.cpp.md) |
-| `0x10047c064` | `PERFDATA::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [264](../../../source-files/264-PerfDataMarkup.cpp.md) |
-| `0x10047c29c` | `PERFDATA::CreatePerfData(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [264](../../../source-files/264-PerfDataMarkup.cpp.md) |
-| `0x10047c394` | `PERFDATA::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [264](../../../source-files/264-PerfDataMarkup.cpp.md) |
-| `0x10047c428` | `PERFDATA::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, int, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [264](../../../source-files/264-PerfDataMarkup.cpp.md) |
-| `0x10071b24c` | `PERFDATA::LoadPerfData(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [426](../../../source-files/426-GRAFPROC.CPP.md) |
-| `0x10071b25c` | `PERFDATA::PERFDATA(int, short)` | constructor | none | `a1`, `a2` **slots** | [426](../../../source-files/426-GRAFPROC.CPP.md) |
-| `0x10071b294` | `PERFDATA::LoadPerfDataIncident(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [426](../../../source-files/426-GRAFPROC.CPP.md) |
-| `0x10071b2a4` | `PERFDATA::SavePerfData(int, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [426](../../../source-files/426-GRAFPROC.CPP.md) |
-| `0x10071b2e0` | `PERFDATA::DeletePerfData(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [426](../../../source-files/426-GRAFPROC.CPP.md) |
-| `0x10071b2f4` | `PERFDATA::DeletePerfData(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [426](../../../source-files/426-GRAFPROC.CPP.md) |
-| `0x10071b304` | `PERFDATA::ExistPerfData(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [426](../../../source-files/426-GRAFPROC.CPP.md) |
-| `0x10071b314` | `PERFDATA::ExistPerfDataIncident(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [426](../../../source-files/426-GRAFPROC.CPP.md) |
-| `0x10071b324` | `PERFDATA::Sweep(int, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [426](../../../source-files/426-GRAFPROC.CPP.md) |
-| `0x10071b374` | `PERFDATA::SweepAll(int&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [426](../../../source-files/426-GRAFPROC.CPP.md) |
-| `0x100895134` | `PERFDATA::FX_LoadEData(EDataID const&, EDTPerformanceData*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x1008997bc` | `PERFDATA::FX_SaveEData(EDataID const&, EDTPerformanceData const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x10089c1a4` | `PERFDATA::FX_CreateEData(EDataID&, EDTPerformanceData const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x10089ef48` | `PERFDATA::FX_PreviousEData(EDataID&, EDTPerformanceData*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x1008a0c50` | `PERFDATA::FX_NextEData(EDataID&, EDTPerformanceData*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x1009c278c` | `PERFDATA::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) |
-| `0x1009c28d8` | `PERFDATA::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) |
-| `0x1009c2a0c` | `PERFDATA::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [584](../../../source-files/584-LibPacket.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10047bf44` | `PERFDATA::GetPerfDataSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [264](../../../source-files/264-PerfDataMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:264` |
+| `0x10047bf88` | `PERFDATA::SetNoteID(PERFDATA&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [264](../../../source-files/264-PerfDataMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:264` |
+| `0x10047bfb4` | `PERFDATA::SetStartAdd(PERFDATA&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [264](../../../source-files/264-PerfDataMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:264` |
+| `0x10047bfe0` | `PERFDATA::SetEndAdd(PERFDATA&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [264](../../../source-files/264-PerfDataMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:264` |
+| `0x10047c00c` | `PERFDATA::SetKeyAdd(PERFDATA&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [264](../../../source-files/264-PerfDataMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:264` |
+| `0x10047c038` | `PERFDATA::SetVelocity(PERFDATA&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [264](../../../source-files/264-PerfDataMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:264` |
+| `0x10047c064` | `PERFDATA::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [264](../../../source-files/264-PerfDataMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:264` |
+| `0x10047c29c` | `PERFDATA::CreatePerfData(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [264](../../../source-files/264-PerfDataMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:264` |
+| `0x10047c394` | `PERFDATA::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [264](../../../source-files/264-PerfDataMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:264` |
+| `0x10047c428` | `PERFDATA::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, int, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [264](../../../source-files/264-PerfDataMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:264` |
+| `0x10071b24c` | `PERFDATA::LoadPerfData(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [426](../../../source-files/426-GRAFPROC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:426` |
+| `0x10071b25c` | `PERFDATA::PERFDATA(int, short)` | constructor | none | `a1`, `a2` **slots** | [426](../../../source-files/426-GRAFPROC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:426` |
+| `0x10071b294` | `PERFDATA::LoadPerfDataIncident(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [426](../../../source-files/426-GRAFPROC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:426` |
+| `0x10071b2a4` | `PERFDATA::SavePerfData(int, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [426](../../../source-files/426-GRAFPROC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:426` |
+| `0x10071b2e0` | `PERFDATA::DeletePerfData(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [426](../../../source-files/426-GRAFPROC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:426` |
+| `0x10071b2f4` | `PERFDATA::DeletePerfData(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [426](../../../source-files/426-GRAFPROC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:426` |
+| `0x10071b304` | `PERFDATA::ExistPerfData(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [426](../../../source-files/426-GRAFPROC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:426` |
+| `0x10071b314` | `PERFDATA::ExistPerfDataIncident(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [426](../../../source-files/426-GRAFPROC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:426` |
+| `0x10071b324` | `PERFDATA::Sweep(int, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [426](../../../source-files/426-GRAFPROC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:426` |
+| `0x10071b374` | `PERFDATA::SweepAll(int&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [426](../../../source-files/426-GRAFPROC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:426` |
+| `0x100895134` | `PERFDATA::FX_LoadEData(EDataID const&, EDTPerformanceData*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x1008997bc` | `PERFDATA::FX_SaveEData(EDataID const&, EDTPerformanceData const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x10089c1a4` | `PERFDATA::FX_CreateEData(EDataID&, EDTPerformanceData const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x10089ef48` | `PERFDATA::FX_PreviousEData(EDataID&, EDTPerformanceData*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x1008a0c50` | `PERFDATA::FX_NextEData(EDataID&, EDTPerformanceData*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x1009c278c` | `PERFDATA::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:584` |
+| `0x1009c28d8` | `PERFDATA::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:584` |
+| `0x1009c2a0c` | `PERFDATA::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [584](../../../source-files/584-LibPacket.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:584` |
 
 ## Static members
 

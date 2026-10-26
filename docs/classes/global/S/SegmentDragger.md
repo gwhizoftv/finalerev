@@ -1,10 +1,14 @@
 # `SegmentDragger`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 3, destructor 2, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 440 bytes | |
 | Polymorphic | yes: vtable `0x1028dade0`, 13 slots in its first group | decoded vtable |
 | Base classes | `FinObjectDragger` (public) | typeinfo |
@@ -48,13 +52,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100234dfc` | `SegmentDragger::UpdateStartDrag()` | method | `unknown_return_t` **slot** | none | [129](../../../source-files/129-SMRTROTS.CPP.md) |
-| `0x100234ed0` | `SegmentDragger::UpdateTrackMouseCallback()` | method | `unknown_return_t` **slot** | none | [129](../../../source-files/129-SMRTROTS.CPP.md) |
-| `0x100234f30` | `SegmentDragger::UpdateEndDrag()` | method | `unknown_return_t` **slot** | none | [129](../../../source-files/129-SMRTROTS.CPP.md) |
-| `0x100245238` | `SegmentDragger::~SegmentDragger()` | destructor | none | none | [129](../../../source-files/129-SMRTROTS.CPP.md) |
-| `0x100249f6c` | `SegmentDragger::SegmentDragger(SMART_TOOL_VARS&)` | constructor | none | `a1` **slots** | [129](../../../source-files/129-SMRTROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100234dfc` | `SegmentDragger::UpdateStartDrag()` | method | `unknown_return_t` **slot** | none | [129](../../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x100234ed0` | `SegmentDragger::UpdateTrackMouseCallback()` | method | `unknown_return_t` **slot** | none | [129](../../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x100234f30` | `SegmentDragger::UpdateEndDrag()` | method | `unknown_return_t` **slot** | none | [129](../../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x100245238` | `SegmentDragger::~SegmentDragger()` | destructor | none | none | [129](../../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x100249f6c` | `SegmentDragger::SegmentDragger(SMART_TOOL_VARS&)` | constructor | none | `a1` **slots** | [129](../../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:129` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `ILIST`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 8 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 12 bytes (exact) | `std::vector<ILIST>` holds `SIZE_MAX / 12` |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -24,16 +28,16 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1005625fc` | `ILIST::GetMarkupTagName(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [310](../../../source-files/310-IListMarkup.cpp.md) |
-| `0x1005626dc` | `ILIST::GetIListSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [310](../../../source-files/310-IListMarkup.cpp.md) |
-| `0x100562720` | `ILIST::SetInst(FinVector<short>&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [310](../../../source-files/310-IListMarkup.cpp.md) |
-| `0x10056276c` | `ILIST::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [310](../../../source-files/310-IListMarkup.cpp.md) |
-| `0x100562848` | `ILIST::CreateMarkupTagMap()` | method | `unknown_return_t` **slot** | none | [310](../../../source-files/310-IListMarkup.cpp.md) |
-| `0x100562c9c` | `ILIST::CreateIList(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [310](../../../source-files/310-IListMarkup.cpp.md) |
-| `0x100562f78` | `ILIST::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [310](../../../source-files/310-IListMarkup.cpp.md) |
-| `0x100563018` | `ILIST::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, short, FinVector<ILIST> const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [310](../../../source-files/310-IListMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1005625fc` | `ILIST::GetMarkupTagName(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [310](../../../source-files/310-IListMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:310` |
+| `0x1005626dc` | `ILIST::GetIListSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [310](../../../source-files/310-IListMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:310` |
+| `0x100562720` | `ILIST::SetInst(FinVector<short>&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [310](../../../source-files/310-IListMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:310` |
+| `0x10056276c` | `ILIST::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [310](../../../source-files/310-IListMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:310` |
+| `0x100562848` | `ILIST::CreateMarkupTagMap()` | method | `unknown_return_t` **slot** | none | [310](../../../source-files/310-IListMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:310` |
+| `0x100562c9c` | `ILIST::CreateIList(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [310](../../../source-files/310-IListMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:310` |
+| `0x100562f78` | `ILIST::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [310](../../../source-files/310-IListMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:310` |
+| `0x100563018` | `ILIST::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, short, FinVector<ILIST> const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [310](../../../source-files/310-IListMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:310` |
 
 ## Static members
 

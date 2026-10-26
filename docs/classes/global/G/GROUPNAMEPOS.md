@@ -1,10 +1,14 @@
 # `GROUPNAMEPOS`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | constructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 13 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -27,9 +31,9 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1007cee10` | `GROUPNAMEPOS::GROUPNAMEPOS(StaffGroup const&, int, int, int, bool)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1007cee10` | `GROUPNAMEPOS::GROUPNAMEPOS(StaffGroup const&, int, int, int, bool)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
 
 <a id="header"></a>
 

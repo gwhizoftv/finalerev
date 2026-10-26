@@ -1,10 +1,14 @@
 # `ClickGenerator`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 8, destructor 3, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 385 bytes | |
 | Polymorphic | yes: vtable `0x1028e9e30`, 2 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -42,18 +46,18 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1004478ec` | `ClickGenerator::ClickGenerator()` | constructor | none | none | [252](../../../source-files/252-ClickGenerator.cpp.md) |
-| `0x1004479a0` | `ClickGenerator::GetInstance()` | method | `unknown_return_t` **slot** | none | [252](../../../source-files/252-ClickGenerator.cpp.md) |
-| `0x100447a30` | `ClickGenerator::~ClickGenerator()` | destructor | none | none | [252](../../../source-files/252-ClickGenerator.cpp.md) |
-| `0x100447ad4` | `ClickGenerator::prepareToPlay(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [252](../../../source-files/252-ClickGenerator.cpp.md) |
-| `0x100447b4c` | `ClickGenerator::createClickFromAiffFile(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [252](../../../source-files/252-ClickGenerator.cpp.md) |
-| `0x100447da4` | `ClickGenerator::createClickFromInternalClickSamples(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [252](../../../source-files/252-ClickGenerator.cpp.md) |
-| `0x100447e2c` | `ClickGenerator::recalcMajorMinorClicks()` | method | `unknown_return_t` **slot** | none | [252](../../../source-files/252-ClickGenerator.cpp.md) |
-| `0x100448074` | `ClickGenerator::calcMajorClick()` | method | `unknown_return_t` **slot** | none | [252](../../../source-files/252-ClickGenerator.cpp.md) |
-| `0x1004480ec` | `ClickGenerator::calcMinorClick()` | method | `unknown_return_t` **slot** | none | [252](../../../source-files/252-ClickGenerator.cpp.md) |
-| `0x10044815c` | `ClickGenerator::processBlock(juce::AudioBuffer<float>&, juce::MidiBuffer&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [252](../../../source-files/252-ClickGenerator.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1004478ec` | `ClickGenerator::ClickGenerator()` | constructor | none | none | [252](../../../source-files/252-ClickGenerator.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:252` |
+| `0x1004479a0` | `ClickGenerator::GetInstance()` | method | `unknown_return_t` **slot** | none | [252](../../../source-files/252-ClickGenerator.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:252` |
+| `0x100447a30` | `ClickGenerator::~ClickGenerator()` | destructor | none | none | [252](../../../source-files/252-ClickGenerator.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:252` |
+| `0x100447ad4` | `ClickGenerator::prepareToPlay(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [252](../../../source-files/252-ClickGenerator.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:252` |
+| `0x100447b4c` | `ClickGenerator::createClickFromAiffFile(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [252](../../../source-files/252-ClickGenerator.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:252` |
+| `0x100447da4` | `ClickGenerator::createClickFromInternalClickSamples(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [252](../../../source-files/252-ClickGenerator.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:252` |
+| `0x100447e2c` | `ClickGenerator::recalcMajorMinorClicks()` | method | `unknown_return_t` **slot** | none | [252](../../../source-files/252-ClickGenerator.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:252` |
+| `0x100448074` | `ClickGenerator::calcMajorClick()` | method | `unknown_return_t` **slot** | none | [252](../../../source-files/252-ClickGenerator.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:252` |
+| `0x1004480ec` | `ClickGenerator::calcMinorClick()` | method | `unknown_return_t` **slot** | none | [252](../../../source-files/252-ClickGenerator.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:252` |
+| `0x10044815c` | `ClickGenerator::processBlock(juce::AudioBuffer<float>&, juce::MidiBuffer&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [252](../../../source-files/252-ClickGenerator.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:252` |
 
 <a id="header"></a>
 

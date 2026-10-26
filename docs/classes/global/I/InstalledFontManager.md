@@ -1,10 +1,14 @@
 # `InstalledFontManager`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 6, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x10290ec90`, 8 slots in its first group | decoded vtable |
 | Base classes | `IInstalledFontManager` (public, offset 0); `std::__1::enable_shared_from_this<InstalledFontManager>` (public, offset 8) | typeinfo |
@@ -31,15 +35,15 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10045e4a4` | `InstalledFontManager::isFontAMacSymbolFont() const` | method | `unknown_return_t` **slot** | none | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x10045e4c0` | `InstalledFontManager::getActiveFont() const` | method | `unknown_return_t` **slot** | none | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x10045e4fc` | `InstalledFontManager::setActiveFont(ENIGMAFONT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x1009ebe64` | `InstalledFontManager::getInstalledFont(std::__1::basic_string<char16_t, std::__1::char_traits<char16_t>, std::__1::allocator<char16_t>>, ENIGMAFONT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [590](../../../source-files/590-EXUTILS.CPP.md) |
-| `0x1009ebf38` | `InstalledFontManager::codePointHasGlyphMapping(unsigned int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [590](../../../source-files/590-EXUTILS.CPP.md) |
-| `0x1009ebf58` | `InstalledFontManager::getFontCodePage() const` | method | `unknown_return_t` **slot** | none | [590](../../../source-files/590-EXUTILS.CPP.md) |
-| `0x1009ebf60` | `InstalledFontManager::~InstalledFontManager()` | destructor | none | none | [590](../../../source-files/590-EXUTILS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10045e4a4` | `InstalledFontManager::isFontAMacSymbolFont() const` | method | `unknown_return_t` **slot** | none | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x10045e4c0` | `InstalledFontManager::getActiveFont() const` | method | `unknown_return_t` **slot** | none | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x10045e4fc` | `InstalledFontManager::setActiveFont(ENIGMAFONT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x1009ebe64` | `InstalledFontManager::getInstalledFont(std::__1::basic_string<char16_t, std::__1::char_traits<char16_t>, std::__1::allocator<char16_t>>, ENIGMAFONT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [590](../../../source-files/590-EXUTILS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:590` |
+| `0x1009ebf38` | `InstalledFontManager::codePointHasGlyphMapping(unsigned int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [590](../../../source-files/590-EXUTILS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:590` |
+| `0x1009ebf58` | `InstalledFontManager::getFontCodePage() const` | method | `unknown_return_t` **slot** | none | [590](../../../source-files/590-EXUTILS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:590` |
+| `0x1009ebf60` | `InstalledFontManager::~InstalledFontManager()` | destructor | none | none | [590](../../../source-files/590-EXUTILS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:590` |
 
 <a id="header"></a>
 

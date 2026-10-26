@@ -1,5 +1,7 @@
 # DCDCARAT.CPP
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 158 of 635 · previous: [EnclosureSpecMarkup.cpp](157-EnclosureSpecMarkup.cpp.md) · next: [CHRDPROC.CPP](159-CHRDPROC.CPP.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 7 (7 names) |
 | Static initializer | `__GLOBAL__sub_I_DCDCARAT.CPP` at `0x1002e56a0`, 536 bytes |
 | Types | static initializer 1, constructor 1, method 1, C++ function 4 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 7 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 6, file-local 1 |
 | Main owners | (unqualified) 5, `FinaleDecodeCaretTest` 2 |
 | Cold parts at the end of the code | 0 (0 bytes) |
@@ -22,15 +26,15 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x1002e3d64` | 4 | C++ function | hidden | `DecodeCaret(char const*)` | — | 1. `char const*` |
-| `0x1002e3d68` | 1,024 | C++ function | hidden | `short DecodeCaret<unsigned char>(unsigned char const*)` | — | 1. `unsigned char const*` |
-| `0x1002e4168` | 4 | C++ function | hidden | `DecodeCaret(unsigned short const*)` | — | 1. `unsigned short const*` |
-| `0x1002e416c` | 1,024 | C++ function | hidden | `short DecodeCaret<unsigned short>(unsigned short const*)` | — | 1. `unsigned short const*` |
-| `0x1002e456c` | 4,296 | method | hidden | `FinaleDecodeCaretTest::run(TestResult&)` | — | 1. `TestResult&` |
-| `0x1002e5634` | 108 | constructor | hidden | `FinaleDecodeCaretTest::FinaleDecodeCaretTest()` | none (constructor) | none |
-| `0x1002e56a0` | 536 | static initializer | file-local | `__GLOBAL__sub_I_DCDCARAT.CPP` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1002e3d64` | 4 | C++ function | hidden | `DecodeCaret(char const*)` | — | 1. `char const*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:158` |
+| `0x1002e3d68` | 1,024 | C++ function | hidden | `short DecodeCaret<unsigned char>(unsigned char const*)` | — | 1. `unsigned char const*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:158` |
+| `0x1002e4168` | 4 | C++ function | hidden | `DecodeCaret(unsigned short const*)` | — | 1. `unsigned short const*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:158` |
+| `0x1002e416c` | 1,024 | C++ function | hidden | `short DecodeCaret<unsigned short>(unsigned short const*)` | — | 1. `unsigned short const*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:158` |
+| `0x1002e456c` | 4,296 | method | hidden | `FinaleDecodeCaretTest::run(TestResult&)` | — | 1. `TestResult&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:158` |
+| `0x1002e5634` | 108 | constructor | hidden | `FinaleDecodeCaretTest::FinaleDecodeCaretTest()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:158` |
+| `0x1002e56a0` | 536 | static initializer | file-local | `__GLOBAL__sub_I_DCDCARAT.CPP` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:158` |
 
 ## Data in binary order
 

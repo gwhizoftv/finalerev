@@ -1,5 +1,7 @@
 # MRESTDLG.CPP
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 93 of 635 · previous: [TieOptions.cpp](092-TieOptions.cpp.md) · next: [ClefEnumMarkup.cpp](094-ClefEnumMarkup.cpp.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 2 (2 names) |
 | Static initializer | `__GLOBAL__sub_I_MRESTDLG.CPP` at `0x1001b7e44`, 548 bytes |
 | Types | static initializer 1, namespace function 1 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 2 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 1, file-local 1 |
 | Main owners | `edlg` 1, (unqualified) 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
@@ -22,10 +26,10 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x1001b7d74` | 208 | namespace function | hidden | `edlg::MeasureRestDialog(EWND, MULTIMEASREST&)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `MULTIMEASREST&` (layout: [MULTIMEASREST](record-layouts.md#layout-MULTIMEASREST)) |
-| `0x1001b7e44` | 548 | static initializer | file-local | `__GLOBAL__sub_I_MRESTDLG.CPP` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1001b7d74` | 208 | namespace function | hidden | `edlg::MeasureRestDialog(EWND, MULTIMEASREST&)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `MULTIMEASREST&` (layout: [MULTIMEASREST](record-layouts.md#layout-MULTIMEASREST)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:93` |
+| `0x1001b7e44` | 548 | static initializer | file-local | `__GLOBAL__sub_I_MRESTDLG.CPP` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:93` |
 
 ## Data in binary order
 

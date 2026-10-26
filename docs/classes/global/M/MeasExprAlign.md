@@ -1,10 +1,14 @@
 # `MeasExprAlign`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 4 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 16 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -26,12 +30,12 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1002cb860` | `MeasExprAlign::CalcExpressionXPos(edraw::IMTRACKER const&, FinVector<edraw::ENTREPORT> const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [153](../../../source-files/153-DRAWDYNA.CPP.md) |
-| `0x1002cb8d0` | `MeasExprAlign::CalcExpressionXPos(int, int, double, int, short, int, FinVector<edraw::ENTREPORT> const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [153](../../../source-files/153-DRAWDYNA.CPP.md) |
-| `0x1002ccf00` | `MeasExprAlign::CalcExpressionYPos(short, short, int, int, FinVector<edraw::ENTREPORT> const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [153](../../../source-files/153-DRAWDYNA.CPP.md) |
-| `0x1002cd728` | `MeasExprAlign::IsEDUBased() const` | method | `unknown_return_t` **slot** | none | [153](../../../source-files/153-DRAWDYNA.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1002cb860` | `MeasExprAlign::CalcExpressionXPos(edraw::IMTRACKER const&, FinVector<edraw::ENTREPORT> const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [153](../../../source-files/153-DRAWDYNA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:153` |
+| `0x1002cb8d0` | `MeasExprAlign::CalcExpressionXPos(int, int, double, int, short, int, FinVector<edraw::ENTREPORT> const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [153](../../../source-files/153-DRAWDYNA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:153` |
+| `0x1002ccf00` | `MeasExprAlign::CalcExpressionYPos(short, short, int, int, FinVector<edraw::ENTREPORT> const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [153](../../../source-files/153-DRAWDYNA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:153` |
+| `0x1002cd728` | `MeasExprAlign::IsEDUBased() const` | method | `unknown_return_t` **slot** | none | [153](../../../source-files/153-DRAWDYNA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:153` |
 
 <a id="header"></a>
 

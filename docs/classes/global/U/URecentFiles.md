@@ -1,10 +1,14 @@
 # `URecentFiles`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 3, destructor 2, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 8 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -24,13 +28,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1000b9138` | `URecentFiles::URecentFiles()` | constructor | none | none | [40](../../../source-files/040-MACFILE.CPP.md) |
-| `0x1000b9140` | `URecentFiles::~URecentFiles()` | destructor | none | none | [40](../../../source-files/040-MACFILE.CPP.md) |
-| `0x1000b9178` | `URecentFiles::LoadRecentFiles()` | method | `unknown_return_t` **slot** | none | [40](../../../source-files/040-MACFILE.CPP.md) |
-| `0x1000b91e0` | `URecentFiles::DoOpenRecentFile(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [40](../../../source-files/040-MACFILE.CPP.md) |
-| `0x1000b944c` | `URecentFiles::FillRecentFilesPopup(UPopupMenu&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [40](../../../source-files/040-MACFILE.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1000b9138` | `URecentFiles::URecentFiles()` | constructor | none | none | [40](../../../source-files/040-MACFILE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:40` |
+| `0x1000b9140` | `URecentFiles::~URecentFiles()` | destructor | none | none | [40](../../../source-files/040-MACFILE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:40` |
+| `0x1000b9178` | `URecentFiles::LoadRecentFiles()` | method | `unknown_return_t` **slot** | none | [40](../../../source-files/040-MACFILE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:40` |
+| `0x1000b91e0` | `URecentFiles::DoOpenRecentFile(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [40](../../../source-files/040-MACFILE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:40` |
+| `0x1000b944c` | `URecentFiles::FillRecentFilesPopup(UPopupMenu&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [40](../../../source-files/040-MACFILE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:40` |
 
 <a id="header"></a>
 

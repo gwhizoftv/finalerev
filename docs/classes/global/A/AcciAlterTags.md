@@ -1,10 +1,14 @@
 # `AcciAlterTags`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | constructor 1, method 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 264 bytes (allocation) | `operator new(264)` before its constructor |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -28,10 +32,10 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10017b528` | `AcciAlterTags::AcciAlterTags()` | constructor | none | none | [85](../../../source-files/085-AcciAlterMarkup.cpp.md) |
-| `0x10017b7b4` | `AcciAlterTags::GetInstance()` | method | `unknown_return_t` **slot** | none | [85](../../../source-files/085-AcciAlterMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10017b528` | `AcciAlterTags::AcciAlterTags()` | constructor | none | none | [85](../../../source-files/085-AcciAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:85` |
+| `0x10017b7b4` | `AcciAlterTags::GetInstance()` | method | `unknown_return_t` **slot** | none | [85](../../../source-files/085-AcciAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:85` |
 
 ## Static members
 

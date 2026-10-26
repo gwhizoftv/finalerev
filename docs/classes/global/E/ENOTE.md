@@ -1,10 +1,14 @@
 # `ENOTE`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 38 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 6 bytes (exact) | `std::vector<ENOTE>` holds `SIZE_MAX / 6` |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -25,46 +29,46 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1001c5df8` | `ENOTE::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [100](../../../source-files/100-FETCHTCD.CPP.md) |
-| `0x1001c5e1c` | `ENOTE::fetch_tcd(FETCH_TCD_PARAMS const&, short*) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [100](../../../source-files/100-FETCHTCD.CPP.md) |
-| `0x1001c5f44` | `ENOTE::fetch_tcd(int, short*) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [100](../../../source-files/100-FETCHTCD.CPP.md) |
-| `0x1001c5ff0` | `ENOTE::fetch_tcd(bool, bool, int, EKeySig const&, short*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [100](../../../source-files/100-FETCHTCD.CPP.md) |
-| `0x1001c6108` | `ENOTE::AssembleTCD(short, short, bool, unsigned short*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [100](../../../source-files/100-FETCHTCD.CPP.md) |
-| `0x1001c62cc` | `ENOTE::AssembleTCD(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [100](../../../source-files/100-FETCHTCD.CPP.md) |
-| `0x1001c630c` | `ENOTE::GetRawTCD(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [100](../../../source-files/100-FETCHTCD.CPP.md) |
-| `0x1001c6314` | `ENOTE::GetTCD(FETCH_TCD_PARAMS const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [100](../../../source-files/100-FETCHTCD.CPP.md) |
-| `0x1003f47dc` | `ENOTE::DoSimpleEntryAccidentalTask(unsigned int, EKeySig const&, FETCH_TCD_PARAMS const&, TENTRY*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [226](../../../source-files/226-SEDOER.CPP.md) |
-| `0x100646450` | `ENOTE::ToggleShowAcci()` | method | `unknown_return_t` **slot** | none | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) |
-| `0x100810f1c` | `ENOTE::ConvertTCDToHarmonicLevel(EKeySig const&, FETCH_TCD_PARAMS const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [489](../../../source-files/489-MASSEDIT.CPP.md) |
-| `0x100810f90` | `ENOTE::ConvertHarmonicLevelToTCD(EKeySig const&, FETCH_TCD_PARAMS const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [489](../../../source-files/489-MASSEDIT.CPP.md) |
-| `0x100847b9c` | `ENOTE::GetNoteSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [505](../../../source-files/505-NoteMarkup.cpp.md) |
-| `0x100847be0` | `ENOTE::SetHarmLev(ENOTE&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [505](../../../source-files/505-NoteMarkup.cpp.md) |
-| `0x100847c10` | `ENOTE::SetHarmAlt(ENOTE&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [505](../../../source-files/505-NoteMarkup.cpp.md) |
-| `0x100847c40` | `ENOTE::SetIsValid(ENOTE&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [505](../../../source-files/505-NoteMarkup.cpp.md) |
-| `0x100847c50` | `ENOTE::SetTieStart(ENOTE&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [505](../../../source-files/505-NoteMarkup.cpp.md) |
-| `0x100847c60` | `ENOTE::SetTieEnd(ENOTE&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [505](../../../source-files/505-NoteMarkup.cpp.md) |
-| `0x100847c70` | `ENOTE::SetCrossStaff(ENOTE&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [505](../../../source-files/505-NoteMarkup.cpp.md) |
-| `0x100847c80` | `ENOTE::SetUpStemSecond(ENOTE&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [505](../../../source-files/505-NoteMarkup.cpp.md) |
-| `0x100847c90` | `ENOTE::SetDownStemSecond(ENOTE&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [505](../../../source-files/505-NoteMarkup.cpp.md) |
-| `0x100847ca0` | `ENOTE::SetUpSplitStem(ENOTE&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [505](../../../source-files/505-NoteMarkup.cpp.md) |
-| `0x100847cb0` | `ENOTE::SetShowAcci(ENOTE&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [505](../../../source-files/505-NoteMarkup.cpp.md) |
-| `0x100847cc0` | `ENOTE::SetParenAcci(ENOTE&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [505](../../../source-files/505-NoteMarkup.cpp.md) |
-| `0x100847cd0` | `ENOTE::SetNoPlayback(ENOTE&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [505](../../../source-files/505-NoteMarkup.cpp.md) |
-| `0x100847ce0` | `ENOTE::SetNoSpacing(ENOTE&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [505](../../../source-files/505-NoteMarkup.cpp.md) |
-| `0x100847cf0` | `ENOTE::SetFreezeAcci(ENOTE&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [505](../../../source-files/505-NoteMarkup.cpp.md) |
-| `0x100847d00` | `ENOTE::SetHidden(ENOTE&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [505](../../../source-files/505-NoteMarkup.cpp.md) |
-| `0x100847d10` | `ENOTE::SetPlayDisabledByHP(ENOTE&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [505](../../../source-files/505-NoteMarkup.cpp.md) |
-| `0x100847d20` | `ENOTE::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [505](../../../source-files/505-NoteMarkup.cpp.md) |
-| `0x1008482f4` | `ENOTE::CreateFromMarkup(MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [505](../../../source-files/505-NoteMarkup.cpp.md) |
-| `0x1008483b4` | `ENOTE::CreateMarkupElement() const` | method | `unknown_return_t` **slot** | none | [505](../../../source-files/505-NoteMarkup.cpp.md) |
-| `0x1009a931c` | `ENOTE::enharmonic(EKeySig const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [581](../../../source-files/581-ChordSuffixPlayMarkup.cpp.md) |
-| `0x100acd890` | `ENOTE::TransposeDiatonic(short, FETCH_TCD_PARAMS const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [630](../../../source-files/630-TRANMASK.CPP.md) |
-| `0x100acdcd4` | `ENOTE::TransposeChromatic(short, short, EKeySig const&, FETCH_TCD_PARAMS const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [630](../../../source-files/630-TRANMASK.CPP.md) |
-| `0x100ace15c` | `ENOTE::TransposePercussion(int, PercussionTransposeInfo const&, PercussionTransposeResults&, EKeySig const&, FETCH_TCD_PARAMS const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [630](../../../source-files/630-TRANMASK.CPP.md) |
-| `0x100acec34` | `ENOTE::NoteGHRtoTHR(EKeySig const&, FETCH_TCD_PARAMS const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [630](../../../source-files/630-TRANMASK.CPP.md) |
-| `0x100acecc8` | `ENOTE::ConvertToTNOTE(EKeySig const&, FETCH_TCD_PARAMS const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [630](../../../source-files/630-TRANMASK.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1001c5df8` | `ENOTE::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [100](../../../source-files/100-FETCHTCD.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:100` |
+| `0x1001c5e1c` | `ENOTE::fetch_tcd(FETCH_TCD_PARAMS const&, short*) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [100](../../../source-files/100-FETCHTCD.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:100` |
+| `0x1001c5f44` | `ENOTE::fetch_tcd(int, short*) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [100](../../../source-files/100-FETCHTCD.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:100` |
+| `0x1001c5ff0` | `ENOTE::fetch_tcd(bool, bool, int, EKeySig const&, short*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [100](../../../source-files/100-FETCHTCD.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:100` |
+| `0x1001c6108` | `ENOTE::AssembleTCD(short, short, bool, unsigned short*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [100](../../../source-files/100-FETCHTCD.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:100` |
+| `0x1001c62cc` | `ENOTE::AssembleTCD(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [100](../../../source-files/100-FETCHTCD.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:100` |
+| `0x1001c630c` | `ENOTE::GetRawTCD(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [100](../../../source-files/100-FETCHTCD.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:100` |
+| `0x1001c6314` | `ENOTE::GetTCD(FETCH_TCD_PARAMS const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [100](../../../source-files/100-FETCHTCD.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:100` |
+| `0x1003f47dc` | `ENOTE::DoSimpleEntryAccidentalTask(unsigned int, EKeySig const&, FETCH_TCD_PARAMS const&, TENTRY*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [226](../../../source-files/226-SEDOER.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:226` |
+| `0x100646450` | `ENOTE::ToggleShowAcci()` | method | `unknown_return_t` **slot** | none | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:367` |
+| `0x100810f1c` | `ENOTE::ConvertTCDToHarmonicLevel(EKeySig const&, FETCH_TCD_PARAMS const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [489](../../../source-files/489-MASSEDIT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:489` |
+| `0x100810f90` | `ENOTE::ConvertHarmonicLevelToTCD(EKeySig const&, FETCH_TCD_PARAMS const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [489](../../../source-files/489-MASSEDIT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:489` |
+| `0x100847b9c` | `ENOTE::GetNoteSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [505](../../../source-files/505-NoteMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:505` |
+| `0x100847be0` | `ENOTE::SetHarmLev(ENOTE&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [505](../../../source-files/505-NoteMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:505` |
+| `0x100847c10` | `ENOTE::SetHarmAlt(ENOTE&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [505](../../../source-files/505-NoteMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:505` |
+| `0x100847c40` | `ENOTE::SetIsValid(ENOTE&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [505](../../../source-files/505-NoteMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:505` |
+| `0x100847c50` | `ENOTE::SetTieStart(ENOTE&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [505](../../../source-files/505-NoteMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:505` |
+| `0x100847c60` | `ENOTE::SetTieEnd(ENOTE&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [505](../../../source-files/505-NoteMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:505` |
+| `0x100847c70` | `ENOTE::SetCrossStaff(ENOTE&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [505](../../../source-files/505-NoteMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:505` |
+| `0x100847c80` | `ENOTE::SetUpStemSecond(ENOTE&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [505](../../../source-files/505-NoteMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:505` |
+| `0x100847c90` | `ENOTE::SetDownStemSecond(ENOTE&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [505](../../../source-files/505-NoteMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:505` |
+| `0x100847ca0` | `ENOTE::SetUpSplitStem(ENOTE&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [505](../../../source-files/505-NoteMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:505` |
+| `0x100847cb0` | `ENOTE::SetShowAcci(ENOTE&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [505](../../../source-files/505-NoteMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:505` |
+| `0x100847cc0` | `ENOTE::SetParenAcci(ENOTE&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [505](../../../source-files/505-NoteMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:505` |
+| `0x100847cd0` | `ENOTE::SetNoPlayback(ENOTE&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [505](../../../source-files/505-NoteMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:505` |
+| `0x100847ce0` | `ENOTE::SetNoSpacing(ENOTE&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [505](../../../source-files/505-NoteMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:505` |
+| `0x100847cf0` | `ENOTE::SetFreezeAcci(ENOTE&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [505](../../../source-files/505-NoteMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:505` |
+| `0x100847d00` | `ENOTE::SetHidden(ENOTE&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [505](../../../source-files/505-NoteMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:505` |
+| `0x100847d10` | `ENOTE::SetPlayDisabledByHP(ENOTE&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [505](../../../source-files/505-NoteMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:505` |
+| `0x100847d20` | `ENOTE::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [505](../../../source-files/505-NoteMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:505` |
+| `0x1008482f4` | `ENOTE::CreateFromMarkup(MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [505](../../../source-files/505-NoteMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:505` |
+| `0x1008483b4` | `ENOTE::CreateMarkupElement() const` | method | `unknown_return_t` **slot** | none | [505](../../../source-files/505-NoteMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:505` |
+| `0x1009a931c` | `ENOTE::enharmonic(EKeySig const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [581](../../../source-files/581-ChordSuffixPlayMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:581` |
+| `0x100acd890` | `ENOTE::TransposeDiatonic(short, FETCH_TCD_PARAMS const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [630](../../../source-files/630-TRANMASK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:630` |
+| `0x100acdcd4` | `ENOTE::TransposeChromatic(short, short, EKeySig const&, FETCH_TCD_PARAMS const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [630](../../../source-files/630-TRANMASK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:630` |
+| `0x100ace15c` | `ENOTE::TransposePercussion(int, PercussionTransposeInfo const&, PercussionTransposeResults&, EKeySig const&, FETCH_TCD_PARAMS const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [630](../../../source-files/630-TRANMASK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:630` |
+| `0x100acec34` | `ENOTE::NoteGHRtoTHR(EKeySig const&, FETCH_TCD_PARAMS const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [630](../../../source-files/630-TRANMASK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:630` |
+| `0x100acecc8` | `ENOTE::ConvertToTNOTE(EKeySig const&, FETCH_TCD_PARAMS const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [630](../../../source-files/630-TRANMASK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:630` |
 
 ## Static members
 

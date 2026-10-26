@@ -1,5 +1,7 @@
 # MarkupReaderForEnum.cpp
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 197 of 635 · previous: [SSOPTDLG.CPP](196-SSOPTDLG.CPP.md) · next: [StaffStyleAssignMarkup.cpp](198-StaffStyleAssignMarkup.cpp.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 4 (4 names) |
 | Static initializer | `__GLOBAL__sub_I_MarkupReaderForEnum.cpp` at `0x100361808`, 632 bytes |
 | Types | static initializer 1, constructor 1, method 2 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 4 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 3, file-local 1 |
 | Main owners | `MarkupReaderForEnum` 3, (unqualified) 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
@@ -22,12 +26,12 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x10036125c` | 36 | constructor | hidden | `MarkupReaderForEnum::MarkupReaderForEnum(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | none (constructor) | 1. `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&` |
-| `0x100361280` | 168 | method | hidden | `MarkupReaderForEnum::PopulateEnumMap()` | — | none |
-| `0x100361328` | 1,248 | method | hidden | `MarkupReaderForEnum::PopulateMapsForAllEnumerations()` | — | none |
-| `0x100361808` | 632 | static initializer | file-local | `__GLOBAL__sub_I_MarkupReaderForEnum.cpp` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10036125c` | 36 | constructor | hidden | `MarkupReaderForEnum::MarkupReaderForEnum(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | none (constructor) | 1. `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:197` |
+| `0x100361280` | 168 | method | hidden | `MarkupReaderForEnum::PopulateEnumMap()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:197` |
+| `0x100361328` | 1,248 | method | hidden | `MarkupReaderForEnum::PopulateMapsForAllEnumerations()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:197` |
+| `0x100361808` | 632 | static initializer | file-local | `__GLOBAL__sub_I_MarkupReaderForEnum.cpp` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:197` |
 
 ## Data in binary order
 

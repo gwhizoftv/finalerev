@@ -1,10 +1,14 @@
 # `SimpleString`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | constructor 5, method 3, operator 1, destructor 1 |
+| Origin | [CppUnitLite framework](../../../THIRD-PARTY.md#cppunitlite) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 8 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -24,16 +28,16 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100179ce4` | `SimpleString::SimpleString()` | constructor | none | none | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x100179d14` | `SimpleString::SimpleString(char const*)` | constructor | none | `a1` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x100179d58` | `SimpleString::SimpleString(SimpleString const&)` | constructor | none | `a1` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x100179d9c` | `SimpleString::size() const` | method | `unknown_return_t` **slot** | none | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x100179db8` | `SimpleString::operator=(SimpleString const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x100179e08` | `SimpleString::asCharString() const` | method | `unknown_return_t` **slot** | none | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x100179e10` | `SimpleString::FileNameFromFullPath() const` | method | `unknown_return_t` **slot** | none | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x100179e64` | `SimpleString::~SimpleString()` | destructor | none | none | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100179ce4` | `SimpleString::SimpleString()` | constructor | none | none | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) | [CppUnitLite framework](../../../THIRD-PARTY.md#cppunitlite) | `cppunitlite-corroborated-definition` |
+| `0x100179d14` | `SimpleString::SimpleString(char const*)` | constructor | none | `a1` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) | [CppUnitLite framework](../../../THIRD-PARTY.md#cppunitlite) | `cppunitlite-corroborated-definition` |
+| `0x100179d58` | `SimpleString::SimpleString(SimpleString const&)` | constructor | none | `a1` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) | [CppUnitLite framework](../../../THIRD-PARTY.md#cppunitlite) | `cppunitlite-corroborated-definition` |
+| `0x100179d9c` | `SimpleString::size() const` | method | `unknown_return_t` **slot** | none | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) | [CppUnitLite framework](../../../THIRD-PARTY.md#cppunitlite) | `cppunitlite-corroborated-definition` |
+| `0x100179db8` | `SimpleString::operator=(SimpleString const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) | [CppUnitLite framework](../../../THIRD-PARTY.md#cppunitlite) | `cppunitlite-corroborated-definition` |
+| `0x100179e08` | `SimpleString::asCharString() const` | method | `unknown_return_t` **slot** | none | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) | [CppUnitLite framework](../../../THIRD-PARTY.md#cppunitlite) | `cppunitlite-corroborated-definition` |
+| `0x100179e10` | `SimpleString::FileNameFromFullPath() const` | method | `unknown_return_t` **slot** | none | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) | [CppUnitLite framework](../../../THIRD-PARTY.md#cppunitlite) | `cppunitlite-corroborated-definition` |
+| `0x100179e64` | `SimpleString::~SimpleString()` | destructor | none | none | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) | [CppUnitLite framework](../../../THIRD-PARTY.md#cppunitlite) | `cppunitlite-corroborated-definition` |
 
 <a id="header"></a>
 

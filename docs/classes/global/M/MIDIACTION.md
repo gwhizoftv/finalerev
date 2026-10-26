@@ -1,10 +1,14 @@
 # `MIDIACTION`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 10, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 72 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -27,19 +31,19 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1004e2de0` | `MIDIACTION::MIDIACTION()` | constructor | none | none | [289](../../../source-files/289-MIDROTS.CPP.md) |
-| `0x1004e2df4` | `MIDIACTION::AllowEdit(short, IU_TRACK_TYPE) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [289](../../../source-files/289-MIDROTS.CPP.md) |
-| `0x100885468` | `MIDIACTION::MIDISetToDialog(EWND, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [524](../../../source-files/524-MIDIDLGS.CPP.md) |
-| `0x1008859fc` | `MIDIACTION::telerikLogTempoUse(int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [524](../../../source-files/524-MIDIDLGS.CPP.md) |
-| `0x100885c00` | `MIDIACTION::MIDIScaleDialog(EWND, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [524](../../../source-files/524-MIDIDLGS.CPP.md) |
-| `0x1008865a8` | `MIDIACTION::MIDIPercentDialog(EWND, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [524](../../../source-files/524-MIDIDLGS.CPP.md) |
-| `0x10088691c` | `MIDIACTION::MIDIFitToTimeDialog(EWND, FINREGION const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [524](../../../source-files/524-MIDIDLGS.CPP.md) |
-| `0x100887084` | `MIDIACTION::MIDIAddDialog(EWND, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [524](../../../source-files/524-MIDIDLGS.CPP.md) |
-| `0x1008874b4` | `MIDIACTION::MIDILimitDialog(EWND, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [524](../../../source-files/524-MIDIDLGS.CPP.md) |
-| `0x1008879a0` | `MIDIACTION::MIDIAlterDialog(EWND, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [524](../../../source-files/524-MIDIDLGS.CPP.md) |
-| `0x100887d10` | `MIDIACTION::MIDIRandomDialog(EWND, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [524](../../../source-files/524-MIDIDLGS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1004e2de0` | `MIDIACTION::MIDIACTION()` | constructor | none | none | [289](../../../source-files/289-MIDROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:289` |
+| `0x1004e2df4` | `MIDIACTION::AllowEdit(short, IU_TRACK_TYPE) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [289](../../../source-files/289-MIDROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:289` |
+| `0x100885468` | `MIDIACTION::MIDISetToDialog(EWND, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [524](../../../source-files/524-MIDIDLGS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:524` |
+| `0x1008859fc` | `MIDIACTION::telerikLogTempoUse(int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [524](../../../source-files/524-MIDIDLGS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:524` |
+| `0x100885c00` | `MIDIACTION::MIDIScaleDialog(EWND, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [524](../../../source-files/524-MIDIDLGS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:524` |
+| `0x1008865a8` | `MIDIACTION::MIDIPercentDialog(EWND, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [524](../../../source-files/524-MIDIDLGS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:524` |
+| `0x10088691c` | `MIDIACTION::MIDIFitToTimeDialog(EWND, FINREGION const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [524](../../../source-files/524-MIDIDLGS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:524` |
+| `0x100887084` | `MIDIACTION::MIDIAddDialog(EWND, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [524](../../../source-files/524-MIDIDLGS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:524` |
+| `0x1008874b4` | `MIDIACTION::MIDILimitDialog(EWND, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [524](../../../source-files/524-MIDIDLGS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:524` |
+| `0x1008879a0` | `MIDIACTION::MIDIAlterDialog(EWND, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [524](../../../source-files/524-MIDIDLGS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:524` |
+| `0x100887d10` | `MIDIACTION::MIDIRandomDialog(EWND, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [524](../../../source-files/524-MIDIDLGS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:524` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `FC_ChannelPlaySpec`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 12, constructor 4, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 32 bytes (exact) | `std::vector<FC_ChannelPlaySpec>` holds `SIZE_MAX / 32` |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -35,24 +39,24 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100009ebc` | `FC_ChannelPlaySpec::FC_ChannelPlaySpec(FC_ChannelPlaySpec const&)` | constructor | none | `a1` **slots** | [2](../../../source-files/002-findata.cpp.md) |
-| `0x1007e1bfc` | `FC_ChannelPlaySpec::FC_ChannelPlaySpec(short)` | constructor | none | `a1` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) |
-| `0x1007e1c34` | `FC_ChannelPlaySpec::LoadChannelPlaySpec(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) |
-| `0x1007e1ce4` | `FC_ChannelPlaySpec::operator=(FC_ChannelPlaySpec const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) |
-| `0x1007e1d10` | `FC_ChannelPlaySpec::SendInitialPackets()` | method | `unknown_return_t` **slot** | none | [478](../../../source-files/478-PlaySpec.cpp.md) |
-| `0x1007e1e44` | `FC_ChannelPlaySpec::CompileMasterMIDIPackets(FinVector<emidi::MIDIPACKET>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) |
-| `0x1007e2090` | `FC_ChannelPlaySpec::SendInitialMasterPackets()` | method | `unknown_return_t` **slot** | none | [478](../../../source-files/478-PlaySpec.cpp.md) |
-| `0x1007e2190` | `FC_ChannelPlaySpec::UpdateChangeMaster(unsigned char)` | method | `unknown_return_t` **slot** | `a1` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) |
-| `0x1007e2268` | `FC_ChannelPlaySpec::UpdateAndSendPacketsForMasterChange(unsigned char)` | method | `unknown_return_t` **slot** | `a1` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) |
-| `0x1007e2328` | `FC_ChannelPlaySpec::UpdateAndSendPackets(unsigned char, short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) |
-| `0x1007e2480` | `FC_ChannelPlaySpec::ProcessMIDICntrlMessage(emidi::MIDIPACKET&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) |
-| `0x1007e254c` | `FC_ChannelPlaySpec::SaveChannelPlaySpec() const` | method | `unknown_return_t` **slot** | none | [478](../../../source-files/478-PlaySpec.cpp.md) |
-| `0x1007e2554` | `FC_ChannelPlaySpec::SaveChannelPlaySpec(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) |
-| `0x100896240` | `FC_ChannelPlaySpec::FX_LoadEData(EDataID const&, FC_ChannelPlayData*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x10089a7e0` | `FC_ChannelPlaySpec::FX_SaveEData(EDataID const&, FC_ChannelPlayData const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x1008a8488` | `FC_ChannelPlaySpec::FC_ChannelPlaySpec()` | constructor | none | none | [530](../../../source-files/530-EXDATA.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100009ebc` | `FC_ChannelPlaySpec::FC_ChannelPlaySpec(FC_ChannelPlaySpec const&)` | constructor | none | `a1` **slots** | [2](../../../source-files/002-findata.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x1007e1bfc` | `FC_ChannelPlaySpec::FC_ChannelPlaySpec(short)` | constructor | none | `a1` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:478` |
+| `0x1007e1c34` | `FC_ChannelPlaySpec::LoadChannelPlaySpec(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:478` |
+| `0x1007e1ce4` | `FC_ChannelPlaySpec::operator=(FC_ChannelPlaySpec const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:478` |
+| `0x1007e1d10` | `FC_ChannelPlaySpec::SendInitialPackets()` | method | `unknown_return_t` **slot** | none | [478](../../../source-files/478-PlaySpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:478` |
+| `0x1007e1e44` | `FC_ChannelPlaySpec::CompileMasterMIDIPackets(FinVector<emidi::MIDIPACKET>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:478` |
+| `0x1007e2090` | `FC_ChannelPlaySpec::SendInitialMasterPackets()` | method | `unknown_return_t` **slot** | none | [478](../../../source-files/478-PlaySpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:478` |
+| `0x1007e2190` | `FC_ChannelPlaySpec::UpdateChangeMaster(unsigned char)` | method | `unknown_return_t` **slot** | `a1` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:478` |
+| `0x1007e2268` | `FC_ChannelPlaySpec::UpdateAndSendPacketsForMasterChange(unsigned char)` | method | `unknown_return_t` **slot** | `a1` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:478` |
+| `0x1007e2328` | `FC_ChannelPlaySpec::UpdateAndSendPackets(unsigned char, short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:478` |
+| `0x1007e2480` | `FC_ChannelPlaySpec::ProcessMIDICntrlMessage(emidi::MIDIPACKET&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:478` |
+| `0x1007e254c` | `FC_ChannelPlaySpec::SaveChannelPlaySpec() const` | method | `unknown_return_t` **slot** | none | [478](../../../source-files/478-PlaySpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:478` |
+| `0x1007e2554` | `FC_ChannelPlaySpec::SaveChannelPlaySpec(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:478` |
+| `0x100896240` | `FC_ChannelPlaySpec::FX_LoadEData(EDataID const&, FC_ChannelPlayData*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x10089a7e0` | `FC_ChannelPlaySpec::FX_SaveEData(EDataID const&, FC_ChannelPlayData const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x1008a8488` | `FC_ChannelPlaySpec::FC_ChannelPlaySpec()` | constructor | none | none | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
 
 <a id="header"></a>
 

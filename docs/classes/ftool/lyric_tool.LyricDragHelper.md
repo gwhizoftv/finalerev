@@ -1,10 +1,14 @@
 # `ftool::lyric_tool::LyricDragHelper`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 5, destructor 3 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 120 bytes | |
 | Polymorphic | yes: vtable `0x1028f15a0`, 4 slots in its first group | decoded vtable |
 | Base classes | `FinDragHelper` (public) | typeinfo |
@@ -33,14 +37,14 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10056d51c` | `ftool::lyric_tool::LyricDragHelper::UpdateTrackMouseCallback(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [313](../../source-files/313-LyricMouse.cpp.md) |
-| `0x10056d5c8` | `ftool::lyric_tool::LyricDragHelper::MoveSelectedLyricHandles(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [313](../../source-files/313-LyricMouse.cpp.md) |
-| `0x1005708b4` | `ftool::lyric_tool::LyricDragHelper::UpdateStartDrag()` | method | `unknown_return_t` **slot** | none | [313](../../source-files/313-LyricMouse.cpp.md) |
-| `0x100570948` | `ftool::lyric_tool::LyricDragHelper::UpdateEndDrag()` | method | `unknown_return_t` **slot** | none | [313](../../source-files/313-LyricMouse.cpp.md) |
-| `0x1005709d8` | `ftool::lyric_tool::LyricDragHelper::ApplySelectedLyricOffsets()` | method | `unknown_return_t` **slot** | none | [313](../../source-files/313-LyricMouse.cpp.md) |
-| `0x100570bf8` | `ftool::lyric_tool::LyricDragHelper::~LyricDragHelper()` | destructor | none | none | [313](../../source-files/313-LyricMouse.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10056d51c` | `ftool::lyric_tool::LyricDragHelper::UpdateTrackMouseCallback(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [313](../../source-files/313-LyricMouse.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:313` |
+| `0x10056d5c8` | `ftool::lyric_tool::LyricDragHelper::MoveSelectedLyricHandles(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [313](../../source-files/313-LyricMouse.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:313` |
+| `0x1005708b4` | `ftool::lyric_tool::LyricDragHelper::UpdateStartDrag()` | method | `unknown_return_t` **slot** | none | [313](../../source-files/313-LyricMouse.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:313` |
+| `0x100570948` | `ftool::lyric_tool::LyricDragHelper::UpdateEndDrag()` | method | `unknown_return_t` **slot** | none | [313](../../source-files/313-LyricMouse.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:313` |
+| `0x1005709d8` | `ftool::lyric_tool::LyricDragHelper::ApplySelectedLyricOffsets()` | method | `unknown_return_t` **slot** | none | [313](../../source-files/313-LyricMouse.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:313` |
+| `0x100570bf8` | `ftool::lyric_tool::LyricDragHelper::~LyricDragHelper()` | destructor | none | none | [313](../../source-files/313-LyricMouse.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:313` |
 
 <a id="header"></a>
 

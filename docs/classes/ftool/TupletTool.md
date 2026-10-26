@@ -1,10 +1,14 @@
 # `ftool::TupletTool`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 21, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x102906410`, 73 slots in its first group | decoded vtable |
 | Base classes | `ftool::FinaleTool` (public) | typeinfo |
@@ -96,30 +100,30 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10013ab50` | `ftool::TupletTool::~TupletTool()` | destructor | none | none | [72](../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x1008c00d8` | `ftool::TupletTool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [536](../../source-files/536-TPROTS.CPP.md) |
-| `0x1008c0138` | `ftool::TupletTool::DoToolExitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [536](../../source-files/536-TPROTS.CPP.md) |
-| `0x1008c0190` | `ftool::TupletTool::DoPaletteDoubleClickHandler(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [536](../../source-files/536-TPROTS.CPP.md) |
-| `0x1008c01f4` | `ftool::TupletTool::DoKeyDownHandler(TM_KEYDOWN_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [536](../../source-files/536-TPROTS.CPP.md) |
-| `0x1008c0648` | `ftool::TupletTool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [536](../../source-files/536-TPROTS.CPP.md) |
-| `0x1008c0af4` | `ftool::TupletTool::DoRightMouseUpHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [536](../../source-files/536-TPROTS.CPP.md) |
-| `0x1008c0bc8` | `ftool::TupletTool::DoUpdateDoneHandler()` | method | `unknown_return_t` **slot** | none | [536](../../source-files/536-TPROTS.CPP.md) |
-| `0x1008c0c38` | `ftool::TupletTool::DoLayerChangeDoneHandler(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [536](../../source-files/536-TPROTS.CPP.md) |
-| `0x1008c0c64` | `ftool::TupletTool::DoScrollHandler(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [536](../../source-files/536-TPROTS.CPP.md) |
-| `0x1008c0c90` | `ftool::TupletTool::DoSetCursorHandler(EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [536](../../source-files/536-TPROTS.CPP.md) |
-| `0x1008c0cc4` | `ftool::TupletTool::DoSelectItemHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [536](../../source-files/536-TPROTS.CPP.md) |
-| `0x1008c0ecc` | `ftool::TupletTool::DoDragItemPrepareHandler(TM_ITEM_DRAG_BEGIN_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [536](../../source-files/536-TPROTS.CPP.md) |
-| `0x1008c1000` | `ftool::TupletTool::DoDragItemHandler(TM_ITEM_DRAG_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [536](../../source-files/536-TPROTS.CPP.md) |
-| `0x1008c1104` | `ftool::TupletTool::DoDragItemDoneHandler(TM_ITEM_DRAG_END_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [536](../../source-files/536-TPROTS.CPP.md) |
-| `0x1008c1164` | `ftool::TupletTool::DoNudgeItemHandler(TM_ITEM_NUDGE_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [536](../../source-files/536-TPROTS.CPP.md) |
-| `0x1008c1230` | `ftool::TupletTool::DoItemContextMenuDisplayHandler(TM_ITEM_CONTEXTMENU_DISPLAY_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [536](../../source-files/536-TPROTS.CPP.md) |
-| `0x1008c1624` | `ftool::TupletTool::DoItemContextMenuCommandHandler(TM_ITEM_CONTEXTMENU_COMMAND_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [536](../../source-files/536-TPROTS.CPP.md) |
-| `0x1008c18f4` | `ftool::TupletTool::DoDeleteHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [536](../../source-files/536-TPROTS.CPP.md) |
-| `0x1008c1c1c` | `ftool::TupletTool::DoClearHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [536](../../source-files/536-TPROTS.CPP.md) |
-| `0x1008c1e80` | `ftool::TupletTool::DoViewPercChangeDoneHandler(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [536](../../source-files/536-TPROTS.CPP.md) |
-| `0x1008c1f2c` | `ftool::TupletTool::DoMenuHandler(TM_MENU_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [536](../../source-files/536-TPROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10013ab50` | `ftool::TupletTool::~TupletTool()` | destructor | none | none | [72](../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../THIRD-PARTY.md#finale), [JUCE](../../THIRD-PARTY.md#juce), [TinyXML](../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x1008c00d8` | `ftool::TupletTool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [536](../../source-files/536-TPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:536` |
+| `0x1008c0138` | `ftool::TupletTool::DoToolExitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [536](../../source-files/536-TPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:536` |
+| `0x1008c0190` | `ftool::TupletTool::DoPaletteDoubleClickHandler(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [536](../../source-files/536-TPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:536` |
+| `0x1008c01f4` | `ftool::TupletTool::DoKeyDownHandler(TM_KEYDOWN_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [536](../../source-files/536-TPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:536` |
+| `0x1008c0648` | `ftool::TupletTool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [536](../../source-files/536-TPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:536` |
+| `0x1008c0af4` | `ftool::TupletTool::DoRightMouseUpHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [536](../../source-files/536-TPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:536` |
+| `0x1008c0bc8` | `ftool::TupletTool::DoUpdateDoneHandler()` | method | `unknown_return_t` **slot** | none | [536](../../source-files/536-TPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:536` |
+| `0x1008c0c38` | `ftool::TupletTool::DoLayerChangeDoneHandler(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [536](../../source-files/536-TPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:536` |
+| `0x1008c0c64` | `ftool::TupletTool::DoScrollHandler(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [536](../../source-files/536-TPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:536` |
+| `0x1008c0c90` | `ftool::TupletTool::DoSetCursorHandler(EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [536](../../source-files/536-TPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:536` |
+| `0x1008c0cc4` | `ftool::TupletTool::DoSelectItemHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [536](../../source-files/536-TPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:536` |
+| `0x1008c0ecc` | `ftool::TupletTool::DoDragItemPrepareHandler(TM_ITEM_DRAG_BEGIN_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [536](../../source-files/536-TPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:536` |
+| `0x1008c1000` | `ftool::TupletTool::DoDragItemHandler(TM_ITEM_DRAG_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [536](../../source-files/536-TPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:536` |
+| `0x1008c1104` | `ftool::TupletTool::DoDragItemDoneHandler(TM_ITEM_DRAG_END_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [536](../../source-files/536-TPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:536` |
+| `0x1008c1164` | `ftool::TupletTool::DoNudgeItemHandler(TM_ITEM_NUDGE_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [536](../../source-files/536-TPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:536` |
+| `0x1008c1230` | `ftool::TupletTool::DoItemContextMenuDisplayHandler(TM_ITEM_CONTEXTMENU_DISPLAY_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [536](../../source-files/536-TPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:536` |
+| `0x1008c1624` | `ftool::TupletTool::DoItemContextMenuCommandHandler(TM_ITEM_CONTEXTMENU_COMMAND_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [536](../../source-files/536-TPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:536` |
+| `0x1008c18f4` | `ftool::TupletTool::DoDeleteHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [536](../../source-files/536-TPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:536` |
+| `0x1008c1c1c` | `ftool::TupletTool::DoClearHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [536](../../source-files/536-TPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:536` |
+| `0x1008c1e80` | `ftool::TupletTool::DoViewPercChangeDoneHandler(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [536](../../source-files/536-TPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:536` |
+| `0x1008c1f2c` | `ftool::TupletTool::DoMenuHandler(TM_MENU_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [536](../../source-files/536-TPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:536` |
 
 <a id="header"></a>
 

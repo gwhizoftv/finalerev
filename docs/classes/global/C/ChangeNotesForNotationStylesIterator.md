@@ -1,10 +1,14 @@
 # `ChangeNotesForNotationStylesIterator`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 4, destructor 2, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 388 bytes | |
 | Polymorphic | yes: vtable `0x1028fa3a8`, 6 slots in its first group | decoded vtable |
 | Base classes | `IterateEntries` (public) | typeinfo |
@@ -41,14 +45,14 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1006ce048` | `ChangeNotesForNotationStylesIterator::ForEachInstMeas()` | method | `unknown_return_t` **slot** | none | [403](../../../source-files/403-MMBOXES.CPP.md) |
-| `0x1006ce0e8` | `ChangeNotesForNotationStylesIterator::EndForEachInstMeas()` | method | `unknown_return_t` **slot** | none | [403](../../../source-files/403-MMBOXES.CPP.md) |
-| `0x1006ce0f0` | `ChangeNotesForNotationStylesIterator::EndForEachLayer()` | method | `unknown_return_t` **slot** | none | [403](../../../source-files/403-MMBOXES.CPP.md) |
-| `0x1006ce1b0` | `ChangeNotesForNotationStylesIterator::ForEachEntry()` | method | `unknown_return_t` **slot** | none | [403](../../../source-files/403-MMBOXES.CPP.md) |
-| `0x1006ce868` | `ChangeNotesForNotationStylesIterator::~ChangeNotesForNotationStylesIterator()` | destructor | none | none | [403](../../../source-files/403-MMBOXES.CPP.md) |
-| `0x1006d26bc` | `ChangeNotesForNotationStylesIterator::ChangeNotesForNotationStylesIterator(FINREGION const&, PROGRESSDATA*, PERC_COPY_MODE, PERC_COPY_MODE)` | constructor | none | `a1`, `a2`, `a3`, `a4` **slots** | [403](../../../source-files/403-MMBOXES.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1006ce048` | `ChangeNotesForNotationStylesIterator::ForEachInstMeas()` | method | `unknown_return_t` **slot** | none | [403](../../../source-files/403-MMBOXES.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:403` |
+| `0x1006ce0e8` | `ChangeNotesForNotationStylesIterator::EndForEachInstMeas()` | method | `unknown_return_t` **slot** | none | [403](../../../source-files/403-MMBOXES.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:403` |
+| `0x1006ce0f0` | `ChangeNotesForNotationStylesIterator::EndForEachLayer()` | method | `unknown_return_t` **slot** | none | [403](../../../source-files/403-MMBOXES.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:403` |
+| `0x1006ce1b0` | `ChangeNotesForNotationStylesIterator::ForEachEntry()` | method | `unknown_return_t` **slot** | none | [403](../../../source-files/403-MMBOXES.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:403` |
+| `0x1006ce868` | `ChangeNotesForNotationStylesIterator::~ChangeNotesForNotationStylesIterator()` | destructor | none | none | [403](../../../source-files/403-MMBOXES.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:403` |
+| `0x1006d26bc` | `ChangeNotesForNotationStylesIterator::ChangeNotesForNotationStylesIterator(FINREGION const&, PROGRESSDATA*, PERC_COPY_MODE, PERC_COPY_MODE)` | constructor | none | `a1`, `a2`, `a3`, `a4` **slots** | [403](../../../source-files/403-MMBOXES.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:403` |
 
 <a id="header"></a>
 

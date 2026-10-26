@@ -1,10 +1,14 @@
 # `fcdlg::FCMacPropertySheet`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 27, destructor 3 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 121 bytes | |
 | Polymorphic | yes: vtable `0x1028e3760`, 45 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCMacDialog` (public) | typeinfo |
@@ -81,37 +85,37 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10013ab50` | `fcdlg::FCMacPropertySheet::UpdateDialogTitle()` | destructor | none | none | [72](../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x1003416e0` | `fcdlg::FCMacPropertySheet::SetListMode()` | method | `unknown_return_t` **slot** | none | [188](../../source-files/188-ExprAssignMarkup.cpp.md) |
-| `0x100341818` | `fcdlg::FCMacPropertySheet::AddPage(fcdlg::FCFinPropertyPage*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [188](../../source-files/188-ExprAssignMarkup.cpp.md) |
-| `0x1003418d0` | `fcdlg::FCMacPropertySheet::GetPage(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [188](../../source-files/188-ExprAssignMarkup.cpp.md) |
-| `0x100341918` | `fcdlg::FCMacPropertySheet::SetActivePage(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [188](../../source-files/188-ExprAssignMarkup.cpp.md) |
-| `0x100342984` | `fcdlg::FCMacPropertySheet::~FCMacPropertySheet()` | destructor | none | none | [188](../../source-files/188-ExprAssignMarkup.cpp.md) |
-| `0x100342a1c` | `fcdlg::FCMacPropertySheet::DoModal()` | method | `unknown_return_t` **slot** | none | [188](../../source-files/188-ExprAssignMarkup.cpp.md) |
-| `0x100342cac` | `fcdlg::FCMacPropertySheet::DoModeless(EWND)` | method | `unknown_return_t` **slot** | `a1` **slots** | [188](../../source-files/188-ExprAssignMarkup.cpp.md) |
-| `0x100342cf4` | `fcdlg::FCMacPropertySheet::EndModeless()` | method | `unknown_return_t` **slot** | none | [188](../../source-files/188-ExprAssignMarkup.cpp.md) |
-| `0x100342d54` | `fcdlg::FCMacPropertySheet::EnableApplyButton()` | method | `unknown_return_t` **slot** | none | [188](../../source-files/188-ExprAssignMarkup.cpp.md) |
-| `0x100342d64` | `fcdlg::FCMacPropertySheet::OnOK()` | method | `unknown_return_t` **slot** | none | [188](../../source-files/188-ExprAssignMarkup.cpp.md) |
-| `0x100342e90` | `fcdlg::FCMacPropertySheet::OnApply()` | method | `unknown_return_t` **slot** | none | [188](../../source-files/188-ExprAssignMarkup.cpp.md) |
-| `0x100342f28` | `fcdlg::FCMacPropertySheet::GetActivePage()` | method | `unknown_return_t` **slot** | none | [188](../../source-files/188-ExprAssignMarkup.cpp.md) |
-| `0x100342f70` | `fcdlg::FCMacPropertySheet::GetPage(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [188](../../source-files/188-ExprAssignMarkup.cpp.md) |
-| `0x100342fb8` | `fcdlg::FCMacPropertySheet::FindPageOffset(fcdlg::FCFinPropertyPage*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [188](../../source-files/188-ExprAssignMarkup.cpp.md) |
-| `0x100343008` | `fcdlg::FCMacPropertySheet::SetupPage()` | method | `unknown_return_t` **slot** | none | [188](../../source-files/188-ExprAssignMarkup.cpp.md) |
-| `0x1003431d4` | `fcdlg::FCMacPropertySheet::SetupSheet()` | method | `unknown_return_t` **slot** | none | [188](../../source-files/188-ExprAssignMarkup.cpp.md) |
-| `0x10034363c` | `fcdlg::FCMacPropertySheet::SetActivePage(fcdlg::FCFinPropertyPage*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [188](../../source-files/188-ExprAssignMarkup.cpp.md) |
-| `0x100343680` | `fcdlg::FCMacPropertySheet::SetWizardMode()` | method | `unknown_return_t` **slot** | none | [188](../../source-files/188-ExprAssignMarkup.cpp.md) |
-| `0x1003436b4` | `fcdlg::FCMacPropertySheet::SetWizardButtons(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [188](../../source-files/188-ExprAssignMarkup.cpp.md) |
-| `0x100343844` | `fcdlg::FCMacPropertySheet::EndDialog(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [188](../../source-files/188-ExprAssignMarkup.cpp.md) |
-| `0x100343880` | `fcdlg::FCMacPropertySheet::RemovePage(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [188](../../source-files/188-ExprAssignMarkup.cpp.md) |
-| `0x10034391c` | `fcdlg::FCMacPropertySheet::OnHelpButton()` | method | `unknown_return_t` **slot** | none | [188](../../source-files/188-ExprAssignMarkup.cpp.md) |
-| `0x1006a72f0` | `fcdlg::FCMacPropertySheet::HideFCDlgControl(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [389](../../source-files/389-FDEBUG.CPP.md) |
-| `0x1006a732c` | `fcdlg::FCMacPropertySheet::ShowFCDLGControl(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [389](../../source-files/389-FDEBUG.CPP.md) |
-| `0x1006a7368` | `fcdlg::FCMacPropertySheet::DisableFCDlgControl(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [389](../../source-files/389-FDEBUG.CPP.md) |
-| `0x1006a73a4` | `fcdlg::FCMacPropertySheet::EnableFCDlgControl(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [389](../../source-files/389-FDEBUG.CPP.md) |
-| `0x1006a73e0` | `fcdlg::FCMacPropertySheet::SetFCDlgFocus(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [389](../../source-files/389-FDEBUG.CPP.md) |
-| `0x1006a7420` | `fcdlg::FCMacPropertySheet::IsFCDlgItemEnabled(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [389](../../source-files/389-FDEBUG.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10013ab50` | `fcdlg::FCMacPropertySheet::UpdateDialogTitle()` | destructor | none | none | [72](../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../THIRD-PARTY.md#finale), [JUCE](../../THIRD-PARTY.md#juce), [TinyXML](../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x1003416e0` | `fcdlg::FCMacPropertySheet::SetListMode()` | method | `unknown_return_t` **slot** | none | [188](../../source-files/188-ExprAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:188` |
+| `0x100341818` | `fcdlg::FCMacPropertySheet::AddPage(fcdlg::FCFinPropertyPage*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [188](../../source-files/188-ExprAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:188` |
+| `0x1003418d0` | `fcdlg::FCMacPropertySheet::GetPage(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [188](../../source-files/188-ExprAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:188` |
+| `0x100341918` | `fcdlg::FCMacPropertySheet::SetActivePage(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [188](../../source-files/188-ExprAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:188` |
+| `0x100342984` | `fcdlg::FCMacPropertySheet::~FCMacPropertySheet()` | destructor | none | none | [188](../../source-files/188-ExprAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:188` |
+| `0x100342a1c` | `fcdlg::FCMacPropertySheet::DoModal()` | method | `unknown_return_t` **slot** | none | [188](../../source-files/188-ExprAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:188` |
+| `0x100342cac` | `fcdlg::FCMacPropertySheet::DoModeless(EWND)` | method | `unknown_return_t` **slot** | `a1` **slots** | [188](../../source-files/188-ExprAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:188` |
+| `0x100342cf4` | `fcdlg::FCMacPropertySheet::EndModeless()` | method | `unknown_return_t` **slot** | none | [188](../../source-files/188-ExprAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:188` |
+| `0x100342d54` | `fcdlg::FCMacPropertySheet::EnableApplyButton()` | method | `unknown_return_t` **slot** | none | [188](../../source-files/188-ExprAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:188` |
+| `0x100342d64` | `fcdlg::FCMacPropertySheet::OnOK()` | method | `unknown_return_t` **slot** | none | [188](../../source-files/188-ExprAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:188` |
+| `0x100342e90` | `fcdlg::FCMacPropertySheet::OnApply()` | method | `unknown_return_t` **slot** | none | [188](../../source-files/188-ExprAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:188` |
+| `0x100342f28` | `fcdlg::FCMacPropertySheet::GetActivePage()` | method | `unknown_return_t` **slot** | none | [188](../../source-files/188-ExprAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:188` |
+| `0x100342f70` | `fcdlg::FCMacPropertySheet::GetPage(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [188](../../source-files/188-ExprAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:188` |
+| `0x100342fb8` | `fcdlg::FCMacPropertySheet::FindPageOffset(fcdlg::FCFinPropertyPage*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [188](../../source-files/188-ExprAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:188` |
+| `0x100343008` | `fcdlg::FCMacPropertySheet::SetupPage()` | method | `unknown_return_t` **slot** | none | [188](../../source-files/188-ExprAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:188` |
+| `0x1003431d4` | `fcdlg::FCMacPropertySheet::SetupSheet()` | method | `unknown_return_t` **slot** | none | [188](../../source-files/188-ExprAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:188` |
+| `0x10034363c` | `fcdlg::FCMacPropertySheet::SetActivePage(fcdlg::FCFinPropertyPage*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [188](../../source-files/188-ExprAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:188` |
+| `0x100343680` | `fcdlg::FCMacPropertySheet::SetWizardMode()` | method | `unknown_return_t` **slot** | none | [188](../../source-files/188-ExprAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:188` |
+| `0x1003436b4` | `fcdlg::FCMacPropertySheet::SetWizardButtons(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [188](../../source-files/188-ExprAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:188` |
+| `0x100343844` | `fcdlg::FCMacPropertySheet::EndDialog(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [188](../../source-files/188-ExprAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:188` |
+| `0x100343880` | `fcdlg::FCMacPropertySheet::RemovePage(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [188](../../source-files/188-ExprAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:188` |
+| `0x10034391c` | `fcdlg::FCMacPropertySheet::OnHelpButton()` | method | `unknown_return_t` **slot** | none | [188](../../source-files/188-ExprAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:188` |
+| `0x1006a72f0` | `fcdlg::FCMacPropertySheet::HideFCDlgControl(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [389](../../source-files/389-FDEBUG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:389` |
+| `0x1006a732c` | `fcdlg::FCMacPropertySheet::ShowFCDLGControl(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [389](../../source-files/389-FDEBUG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:389` |
+| `0x1006a7368` | `fcdlg::FCMacPropertySheet::DisableFCDlgControl(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [389](../../source-files/389-FDEBUG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:389` |
+| `0x1006a73a4` | `fcdlg::FCMacPropertySheet::EnableFCDlgControl(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [389](../../source-files/389-FDEBUG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:389` |
+| `0x1006a73e0` | `fcdlg::FCMacPropertySheet::SetFCDlgFocus(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [389](../../source-files/389-FDEBUG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:389` |
+| `0x1006a7420` | `fcdlg::FCMacPropertySheet::IsFCDlgItemEnabled(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [389](../../source-files/389-FDEBUG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:389` |
 
 <a id="header"></a>
 

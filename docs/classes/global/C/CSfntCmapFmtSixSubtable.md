@@ -1,10 +1,14 @@
 # `CSfntCmapFmtSixSubtable`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 6, destructor 3, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 48 bytes (allocation) | `operator new(48)` before its constructor |
 | Polymorphic | yes: vtable `0x1028f7cb8`, 8 slots in its first group | decoded vtable |
 | Base classes | `CSfntCmapSubtable` (public) | typeinfo |
@@ -41,16 +45,16 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10066d284` | `CSfntCmapFmtSixSubtable::CSfntCmapFmtSixSubtable(unsigned short, unsigned short)` | constructor | none | `a1`, `a2` **slots** | [378](../../../source-files/378-MasterVolumeController.cpp.md) |
-| `0x10066d2d0` | `CSfntCmapFmtSixSubtable::~CSfntCmapFmtSixSubtable()` | destructor | none | none | [378](../../../source-files/378-MasterVolumeController.cpp.md) |
-| `0x10066d324` | `CSfntCmapFmtSixSubtable::FindMappedGlyphIndex(unsigned short, unsigned short, unsigned short, unsigned short&, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [378](../../../source-files/378-MasterVolumeController.cpp.md) |
-| `0x10066d390` | `CSfntCmapFmtSixSubtable::ReadFromStream(CStream*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [378](../../../source-files/378-MasterVolumeController.cpp.md) |
-| `0x10066d538` | `CSfntCmapFmtSixSubtable::MapCharsToGlyphs(std::__1::vector<unsigned char, std::__1::allocator<unsigned char>> const&, std::__1::vector<unsigned short, std::__1::allocator<unsigned short>>&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [378](../../../source-files/378-MasterVolumeController.cpp.md) |
-| `0x10066d5ec` | `CSfntCmapFmtSixSubtable::MapCharsToGlyphs(std::__1::vector<unsigned short, std::__1::allocator<unsigned short>> const&, std::__1::vector<unsigned short, std::__1::allocator<unsigned short>>&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [378](../../../source-files/378-MasterVolumeController.cpp.md) |
-| `0x10066d69c` | `CSfntCmapFmtSixSubtable::MapCharsToGlyphs(std::__1::set<unsigned short, std::__1::less<unsigned short>, std::__1::allocator<unsigned short>> const&, std::__1::set<unsigned short, std::__1::less<unsigned short>, std::__1::allocator<unsigned short>>&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [378](../../../source-files/378-MasterVolumeController.cpp.md) |
-| `0x10066d7e4` | `CSfntCmapFmtSixSubtable::DumpTable()` | method | `unknown_return_t` **slot** | none | [378](../../../source-files/378-MasterVolumeController.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10066d284` | `CSfntCmapFmtSixSubtable::CSfntCmapFmtSixSubtable(unsigned short, unsigned short)` | constructor | none | `a1`, `a2` **slots** | [378](../../../source-files/378-MasterVolumeController.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:378` |
+| `0x10066d2d0` | `CSfntCmapFmtSixSubtable::~CSfntCmapFmtSixSubtable()` | destructor | none | none | [378](../../../source-files/378-MasterVolumeController.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:378` |
+| `0x10066d324` | `CSfntCmapFmtSixSubtable::FindMappedGlyphIndex(unsigned short, unsigned short, unsigned short, unsigned short&, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [378](../../../source-files/378-MasterVolumeController.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:378` |
+| `0x10066d390` | `CSfntCmapFmtSixSubtable::ReadFromStream(CStream*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [378](../../../source-files/378-MasterVolumeController.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:378` |
+| `0x10066d538` | `CSfntCmapFmtSixSubtable::MapCharsToGlyphs(std::__1::vector<unsigned char, std::__1::allocator<unsigned char>> const&, std::__1::vector<unsigned short, std::__1::allocator<unsigned short>>&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [378](../../../source-files/378-MasterVolumeController.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:378` |
+| `0x10066d5ec` | `CSfntCmapFmtSixSubtable::MapCharsToGlyphs(std::__1::vector<unsigned short, std::__1::allocator<unsigned short>> const&, std::__1::vector<unsigned short, std::__1::allocator<unsigned short>>&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [378](../../../source-files/378-MasterVolumeController.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:378` |
+| `0x10066d69c` | `CSfntCmapFmtSixSubtable::MapCharsToGlyphs(std::__1::set<unsigned short, std::__1::less<unsigned short>, std::__1::allocator<unsigned short>> const&, std::__1::set<unsigned short, std::__1::less<unsigned short>, std::__1::allocator<unsigned short>>&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [378](../../../source-files/378-MasterVolumeController.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:378` |
+| `0x10066d7e4` | `CSfntCmapFmtSixSubtable::DumpTable()` | method | `unknown_return_t` **slot** | none | [378](../../../source-files/378-MasterVolumeController.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:378` |
 
 <a id="header"></a>
 

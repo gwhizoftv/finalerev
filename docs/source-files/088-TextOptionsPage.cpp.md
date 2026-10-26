@@ -1,5 +1,7 @@
 # TextOptionsPage.cpp
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 88 of 635 · previous: [FRETITEMSDIALOG.CPP](087-FRETITEMSDIALOG.CPP.md) · next: [ArticulationChar.cpp](089-ArticulationChar.cpp.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 26 (26 names) |
 | Static initializer | `__GLOBAL__sub_I_TextOptionsPage.cpp` at `0x10017fb08`, 596 bytes |
 | Types | static initializer 1, constructor 2, destructor 3, method 15, operator 1, C function 4 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 29 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 21, file-local 5 |
 | Main owners | `fcdlg::FCTextOptionsPage` 20, (unqualified) 5, `InsertSymbolInfo` 1 |
 | Cold parts at the end of the code | 3 (108 bytes) |
@@ -22,44 +26,44 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x10017ed34` | 124 | constructor | hidden | `fcdlg::FCTextOptionsPage::FCTextOptionsPage()` | none (constructor) | none |
-| `0x10017edb0` | 268 | method | hidden | `fcdlg::FCTextOptionsPage::LoadTextSettings()` | — | none |
-| `0x10017eebc` | 4 | constructor | hidden | `fcdlg::FCTextOptionsPage::FCTextOptionsPage()` | none (constructor) | none |
-| `0x10017eec0` | 56 | destructor | hidden | `fcdlg::FCTextOptionsPage::~FCTextOptionsPage()` | none (destructor) | none |
-| `0x10017eef8` | 4 | destructor | hidden | `fcdlg::FCTextOptionsPage::~FCTextOptionsPage()` | none (destructor) | none |
-| `0x10017eefc` | 20 | destructor | hidden | `fcdlg::FCTextOptionsPage::~FCTextOptionsPage()` | none (destructor) | none |
-| `0x10017ef10` | 4 | method | hidden | `fcdlg::FCTextOptionsPage::DoDataExchange(void*)` | — | 1. `void*` |
-| `0x10017ef14` | 200 | method | hidden | `fcdlg::FCTextOptionsPage::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
-| `0x10017efdc` | 192 | method | hidden | `fcdlg::FCTextOptionsPage::OnChangeDate()` | — | none |
-| `0x10017f09c` | 224 | method | hidden | `fcdlg::FCTextOptionsPage::OnSelectClicked()` | — | none |
-| `0x10017f17c` | 396 | method | hidden | `fcdlg::FCTextOptionsPage::OnSetFontClicked()` | — | none |
-| `0x10017f308` | 120 | method | hidden | `fcdlg::FCTextOptionsPage::OnApplySettingsClicked()` | — | none |
-| `0x10017f380` | 212 | method | hidden | `fcdlg::FCTextOptionsPage::OnResetClicked()` | — | none |
-| `0x10017f454` | 164 | method | hidden | `fcdlg::FCTextOptionsPage::OnKillActive()` | — | none |
-| `0x10017f4f8` | 184 | method | hidden | `fcdlg::FCTextOptionsPage::ExtractSymbolSettings()` | — | none |
-| `0x10017f5b0` | 352 | method | hidden | `fcdlg::FCTextOptionsPage::OnOK()` | — | none |
-| `0x10017f710` | 456 | method | hidden | `fcdlg::FCTextOptionsPage::OnSetActive()` | — | none |
-| `0x10017f8d8` | 320 | method | hidden | `fcdlg::FCTextOptionsPage::UpdateSymbolData()` | — | none |
-| `0x10017fa18` | 8 | method | hidden | `fcdlg::FCTextOptionsPage::OnInitDialog()` | — | none |
-| `0x10017fa20` | 4 | method | hidden | `fcdlg::FCTextOptionsPage::LoadSettings()` | — | none |
-| `0x10017fa24` | 180 | operator | hidden | `InsertSymbolInfo::operator!=(InsertSymbolInfo const&) const` | — | 1. `InsertSymbolInfo const&`<br>qualifier `const` |
-| `0x10017fad8` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
-| `0x10017fae8` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
-| `0x10017faf8` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
-| `0x10017fb00` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
-| `0x10017fb08` | 596 | static initializer | file-local | `__GLOBAL__sub_I_TextOptionsPage.cpp` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10017ed34` | 124 | constructor | hidden | `fcdlg::FCTextOptionsPage::FCTextOptionsPage()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:88` |
+| `0x10017edb0` | 268 | method | hidden | `fcdlg::FCTextOptionsPage::LoadTextSettings()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:88` |
+| `0x10017eebc` | 4 | constructor | hidden | `fcdlg::FCTextOptionsPage::FCTextOptionsPage()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:88` |
+| `0x10017eec0` | 56 | destructor | hidden | `fcdlg::FCTextOptionsPage::~FCTextOptionsPage()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:88` |
+| `0x10017eef8` | 4 | destructor | hidden | `fcdlg::FCTextOptionsPage::~FCTextOptionsPage()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:88` |
+| `0x10017eefc` | 20 | destructor | hidden | `fcdlg::FCTextOptionsPage::~FCTextOptionsPage()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:88` |
+| `0x10017ef10` | 4 | method | hidden | `fcdlg::FCTextOptionsPage::DoDataExchange(void*)` | — | 1. `void*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:88` |
+| `0x10017ef14` | 200 | method | hidden | `fcdlg::FCTextOptionsPage::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:88` |
+| `0x10017efdc` | 192 | method | hidden | `fcdlg::FCTextOptionsPage::OnChangeDate()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:88` |
+| `0x10017f09c` | 224 | method | hidden | `fcdlg::FCTextOptionsPage::OnSelectClicked()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:88` |
+| `0x10017f17c` | 396 | method | hidden | `fcdlg::FCTextOptionsPage::OnSetFontClicked()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:88` |
+| `0x10017f308` | 120 | method | hidden | `fcdlg::FCTextOptionsPage::OnApplySettingsClicked()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:88` |
+| `0x10017f380` | 212 | method | hidden | `fcdlg::FCTextOptionsPage::OnResetClicked()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:88` |
+| `0x10017f454` | 164 | method | hidden | `fcdlg::FCTextOptionsPage::OnKillActive()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:88` |
+| `0x10017f4f8` | 184 | method | hidden | `fcdlg::FCTextOptionsPage::ExtractSymbolSettings()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:88` |
+| `0x10017f5b0` | 352 | method | hidden | `fcdlg::FCTextOptionsPage::OnOK()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:88` |
+| `0x10017f710` | 456 | method | hidden | `fcdlg::FCTextOptionsPage::OnSetActive()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:88` |
+| `0x10017f8d8` | 320 | method | hidden | `fcdlg::FCTextOptionsPage::UpdateSymbolData()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:88` |
+| `0x10017fa18` | 8 | method | hidden | `fcdlg::FCTextOptionsPage::OnInitDialog()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:88` |
+| `0x10017fa20` | 4 | method | hidden | `fcdlg::FCTextOptionsPage::LoadSettings()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:88` |
+| `0x10017fa24` | 180 | operator | hidden | `InsertSymbolInfo::operator!=(InsertSymbolInfo const&) const` | — | 1. `InsertSymbolInfo const&`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:88` |
+| `0x10017fad8` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:88` |
+| `0x10017fae8` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:88` |
+| `0x10017faf8` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:88` |
+| `0x10017fb00` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:88` |
+| `0x10017fb08` | 596 | static initializer | file-local | `__GLOBAL__sub_I_TextOptionsPage.cpp` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:88` |
 
 ## Cold parts at the end of the code
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol and parent function |
-| --- | ---: | --- | --- | --- |
-| `0x100b09858` | 36 | cold clone | file-local | `fcdlg::FCTextOptionsPage::LoadTextSettings() (.cold.1)`<br>part of `0x10017edb0` |
-| `0x100b0987c` | 36 | cold clone | file-local | `fcdlg::FCTextOptionsPage::OnOK() (.cold.1)`<br>part of `0x10017f5b0` |
-| `0x100b098a0` | 36 | cold clone | file-local | `fcdlg::FCTextOptionsPage::OnOK() (.cold.2)`<br>part of `0x10017f5b0` |
+| Address | Size | Type | Linkage | Symbol and parent function | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100b09858` | 36 | cold clone | file-local | `fcdlg::FCTextOptionsPage::LoadTextSettings() (.cold.1)`<br>part of `0x10017edb0` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10017edb0; range-inference:88` |
+| `0x100b0987c` | 36 | cold clone | file-local | `fcdlg::FCTextOptionsPage::OnOK() (.cold.1)`<br>part of `0x10017f5b0` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10017f5b0; range-inference:88` |
+| `0x100b098a0` | 36 | cold clone | file-local | `fcdlg::FCTextOptionsPage::OnOK() (.cold.2)`<br>part of `0x10017f5b0` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10017f5b0; range-inference:88` |
 
 ## Data in binary order
 

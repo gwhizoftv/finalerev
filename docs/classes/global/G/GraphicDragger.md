@@ -1,10 +1,14 @@
 # `GraphicDragger`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 3, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 336 bytes | |
 | Polymorphic | yes: vtable `0x10290c270`, 13 slots in its first group | decoded vtable |
 | Base classes | `FinObjectDragger` (public) | typeinfo |
@@ -44,12 +48,12 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100979c30` | `GraphicDragger::~GraphicDragger()` | destructor | none | none | [566](../../../source-files/566-XSELGRP.CPP.md) |
-| `0x10097bbec` | `GraphicDragger::UpdateStartDrag()` | method | `unknown_return_t` **slot** | none | [566](../../../source-files/566-XSELGRP.CPP.md) |
-| `0x10097bc68` | `GraphicDragger::UpdateTrackMouseCallback()` | method | `unknown_return_t` **slot** | none | [566](../../../source-files/566-XSELGRP.CPP.md) |
-| `0x10097bcf8` | `GraphicDragger::UpdateEndDrag()` | method | `unknown_return_t` **slot** | none | [566](../../../source-files/566-XSELGRP.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100979c30` | `GraphicDragger::~GraphicDragger()` | destructor | none | none | [566](../../../source-files/566-XSELGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:566` |
+| `0x10097bbec` | `GraphicDragger::UpdateStartDrag()` | method | `unknown_return_t` **slot** | none | [566](../../../source-files/566-XSELGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:566` |
+| `0x10097bc68` | `GraphicDragger::UpdateTrackMouseCallback()` | method | `unknown_return_t` **slot** | none | [566](../../../source-files/566-XSELGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:566` |
+| `0x10097bcf8` | `GraphicDragger::UpdateEndDrag()` | method | `unknown_return_t` **slot** | none | [566](../../../source-files/566-XSELGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:566` |
 
 <a id="header"></a>
 

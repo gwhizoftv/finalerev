@@ -1,10 +1,14 @@
 # `ActiveLyric`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 12, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 114 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -29,21 +33,21 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1004e8a44` | `ActiveLyric::GetActiveLyricSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [290](../../../source-files/290-LyricsMarkup.cpp.md) |
-| `0x1004e8a88` | `ActiveLyric::SetAssignmentTag(ActiveLyric&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [290](../../../source-files/290-LyricsMarkup.cpp.md) |
-| `0x1004e8b04` | `ActiveLyric::SetLyricNumber(ActiveLyric&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [290](../../../source-files/290-LyricsMarkup.cpp.md) |
-| `0x1004e8b3c` | `ActiveLyric::SetSyll(ActiveLyric&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [290](../../../source-files/290-LyricsMarkup.cpp.md) |
-| `0x1004e8b74` | `ActiveLyric::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [290](../../../source-files/290-LyricsMarkup.cpp.md) |
-| `0x1004e8d04` | `ActiveLyric::CreateActiveLyric(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [290](../../../source-files/290-LyricsMarkup.cpp.md) |
-| `0x1004e8e78` | `ActiveLyric::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [290](../../../source-files/290-LyricsMarkup.cpp.md) |
-| `0x1004e8ebc` | `ActiveLyric::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [290](../../../source-files/290-LyricsMarkup.cpp.md) |
-| `0x100a7ba7c` | `ActiveLyric::GetAssignmentTag()` | method | `unknown_return_t` **slot** | none | [613](../../../source-files/613-LYRICS.CPP.md) |
-| `0x100a7ba84` | `ActiveLyric::GetLyricNumber()` | method | `unknown_return_t` **slot** | none | [613](../../../source-files/613-LYRICS.CPP.md) |
-| `0x100a7ba8c` | `ActiveLyric::ActiveLyric(char const*)` | constructor | none | `a1` **slots** | [613](../../../source-files/613-LYRICS.CPP.md) |
-| `0x100a7ba98` | `ActiveLyric::LoadActiveLyric()` | method | `unknown_return_t` **slot** | none | [613](../../../source-files/613-LYRICS.CPP.md) |
-| `0x100a7bb2c` | `ActiveLyric::SaveActiveLyric()` | method | `unknown_return_t` **slot** | none | [613](../../../source-files/613-LYRICS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1004e8a44` | `ActiveLyric::GetActiveLyricSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [290](../../../source-files/290-LyricsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:290` |
+| `0x1004e8a88` | `ActiveLyric::SetAssignmentTag(ActiveLyric&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [290](../../../source-files/290-LyricsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:290` |
+| `0x1004e8b04` | `ActiveLyric::SetLyricNumber(ActiveLyric&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [290](../../../source-files/290-LyricsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:290` |
+| `0x1004e8b3c` | `ActiveLyric::SetSyll(ActiveLyric&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [290](../../../source-files/290-LyricsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:290` |
+| `0x1004e8b74` | `ActiveLyric::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [290](../../../source-files/290-LyricsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:290` |
+| `0x1004e8d04` | `ActiveLyric::CreateActiveLyric(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [290](../../../source-files/290-LyricsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:290` |
+| `0x1004e8e78` | `ActiveLyric::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [290](../../../source-files/290-LyricsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:290` |
+| `0x1004e8ebc` | `ActiveLyric::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [290](../../../source-files/290-LyricsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:290` |
+| `0x100a7ba7c` | `ActiveLyric::GetAssignmentTag()` | method | `unknown_return_t` **slot** | none | [613](../../../source-files/613-LYRICS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:613` |
+| `0x100a7ba84` | `ActiveLyric::GetLyricNumber()` | method | `unknown_return_t` **slot** | none | [613](../../../source-files/613-LYRICS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:613` |
+| `0x100a7ba8c` | `ActiveLyric::ActiveLyric(char const*)` | constructor | none | `a1` **slots** | [613](../../../source-files/613-LYRICS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:613` |
+| `0x100a7ba98` | `ActiveLyric::LoadActiveLyric()` | method | `unknown_return_t` **slot** | none | [613](../../../source-files/613-LYRICS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:613` |
+| `0x100a7bb2c` | `ActiveLyric::SaveActiveLyric()` | method | `unknown_return_t` **slot** | none | [613](../../../source-files/613-LYRICS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:613` |
 
 ## Static members
 

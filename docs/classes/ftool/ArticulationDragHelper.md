@@ -1,10 +1,14 @@
 # `ftool::ArticulationDragHelper`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 4, destructor 3 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 113 bytes | |
 | Polymorphic | yes: vtable `0x1028d53c8`, 4 slots in its first group | decoded vtable |
 | Base classes | `FinDragHelper` (public) | typeinfo |
@@ -33,13 +37,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10015e744` | `ftool::ArticulationDragHelper::UpdateTrackMouseCallback(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [78](../../source-files/078-IMRKROTS.CPP.md) |
-| `0x100161b38` | `ftool::ArticulationDragHelper::UpdateStartDrag()` | method | `unknown_return_t` **slot** | none | [78](../../source-files/078-IMRKROTS.CPP.md) |
-| `0x100161c48` | `ftool::ArticulationDragHelper::ShowEntry()` | method | `unknown_return_t` **slot** | none | [78](../../source-files/078-IMRKROTS.CPP.md) |
-| `0x100162568` | `ftool::ArticulationDragHelper::UpdateEndDrag()` | method | `unknown_return_t` **slot** | none | [78](../../source-files/078-IMRKROTS.CPP.md) |
-| `0x1001665f8` | `ftool::ArticulationDragHelper::~ArticulationDragHelper()` | destructor | none | none | [78](../../source-files/078-IMRKROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10015e744` | `ftool::ArticulationDragHelper::UpdateTrackMouseCallback(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [78](../../source-files/078-IMRKROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:78` |
+| `0x100161b38` | `ftool::ArticulationDragHelper::UpdateStartDrag()` | method | `unknown_return_t` **slot** | none | [78](../../source-files/078-IMRKROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:78` |
+| `0x100161c48` | `ftool::ArticulationDragHelper::ShowEntry()` | method | `unknown_return_t` **slot** | none | [78](../../source-files/078-IMRKROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:78` |
+| `0x100162568` | `ftool::ArticulationDragHelper::UpdateEndDrag()` | method | `unknown_return_t` **slot** | none | [78](../../source-files/078-IMRKROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:78` |
+| `0x1001665f8` | `ftool::ArticulationDragHelper::~ArticulationDragHelper()` | destructor | none | none | [78](../../source-files/078-IMRKROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:78` |
 
 <a id="header"></a>
 

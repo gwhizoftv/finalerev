@@ -1,10 +1,14 @@
 # `humanplayback::HP_DataFetcher_Entries`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class or namespace | qualified function 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 32 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -26,10 +30,10 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1009a4bac` | `humanplayback::HP_DataFetcher_Entries::ClearHPEntryData(short, short, short, bool, bool, bool)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [580](../../source-files/580-MTEXT.CPP.md) |
-| `0x1009a4ddc` | `humanplayback::HP_DataFetcher_Entries::ResetEntryDisabledByHP(TENTRY*)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [580](../../source-files/580-MTEXT.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1009a4bac` | `humanplayback::HP_DataFetcher_Entries::ClearHPEntryData(short, short, short, bool, bool, bool)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [580](../../source-files/580-MTEXT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:580` |
+| `0x1009a4ddc` | `humanplayback::HP_DataFetcher_Entries::ResetEntryDisabledByHP(TENTRY*)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [580](../../source-files/580-MTEXT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:580` |
 
 <a id="header"></a>
 

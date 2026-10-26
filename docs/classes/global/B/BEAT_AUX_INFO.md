@@ -1,10 +1,14 @@
 # `BEAT_AUX_INFO`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | destructor 2, method 2, operator 2, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 136 bytes (allocation) | `operator new(136)` before its constructor |
 | Polymorphic | yes: vtable `0x1028fb8c0`, 5 slots in its first group | decoded vtable |
 | Base classes | `SelectionHandleAuxData` (public) | typeinfo |
@@ -28,14 +32,14 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10070c71c` | `BEAT_AUX_INFO::~BEAT_AUX_INFO()` | destructor | none | none | [421](../../../source-files/421-DYNROTS.CPP.md) |
-| `0x10070c784` | `BEAT_AUX_INFO::Clone() const` | method | `unknown_return_t` **slot** | none | [421](../../../source-files/421-DYNROTS.CPP.md) |
-| `0x10070c7cc` | `BEAT_AUX_INFO::operator=(SelectionHandleAuxData const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [421](../../../source-files/421-DYNROTS.CPP.md) |
-| `0x10070c890` | `BEAT_AUX_INFO::operator=(BEAT_AUX_INFO const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [421](../../../source-files/421-DYNROTS.CPP.md) |
-| `0x10070c928` | `BEAT_AUX_INFO::BEAT_AUX_INFO(BEAT_AUX_INFO const&)` | constructor | none | `a1` **slots** | [421](../../../source-files/421-DYNROTS.CPP.md) |
-| `0x100773170` | `BEAT_AUX_INFO::GetAttachPoints(unsigned short, short, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [446](../../../source-files/446-DYNAMICS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10070c71c` | `BEAT_AUX_INFO::~BEAT_AUX_INFO()` | destructor | none | none | [421](../../../source-files/421-DYNROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:421` |
+| `0x10070c784` | `BEAT_AUX_INFO::Clone() const` | method | `unknown_return_t` **slot** | none | [421](../../../source-files/421-DYNROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:421` |
+| `0x10070c7cc` | `BEAT_AUX_INFO::operator=(SelectionHandleAuxData const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [421](../../../source-files/421-DYNROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:421` |
+| `0x10070c890` | `BEAT_AUX_INFO::operator=(BEAT_AUX_INFO const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [421](../../../source-files/421-DYNROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:421` |
+| `0x10070c928` | `BEAT_AUX_INFO::BEAT_AUX_INFO(BEAT_AUX_INFO const&)` | constructor | none | `a1` **slots** | [421](../../../source-files/421-DYNROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:421` |
+| `0x100773170` | `BEAT_AUX_INFO::GetAttachPoints(unsigned short, short, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [446](../../../source-files/446-DYNAMICS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:446` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `BEATCHART`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 18 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 12 bytes (exact) | `std::vector<BEATCHART>` holds `SIZE_MAX / 12` |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -30,26 +34,26 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10087a300` | `BEATCHART::SetupBeatChartMarkupElement(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [520](../../../source-files/520-BeatChartMarkup.cpp.md) |
-| `0x10087a3b4` | `BEATCHART::GetBeatChartSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [520](../../../source-files/520-BeatChartMarkup.cpp.md) |
-| `0x10087a3f8` | `BEATCHART::SetDur(BEATCHART&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [520](../../../source-files/520-BeatChartMarkup.cpp.md) |
-| `0x10087a424` | `BEATCHART::SetPos(BEATCHART&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [520](../../../source-files/520-BeatChartMarkup.cpp.md) |
-| `0x10087a450` | `BEATCHART::SetEndPos(BEATCHART&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [520](../../../source-files/520-BeatChartMarkup.cpp.md) |
-| `0x10087a47c` | `BEATCHART::SetMinPos(BEATCHART&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [520](../../../source-files/520-BeatChartMarkup.cpp.md) |
-| `0x10087a4a8` | `BEATCHART::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [520](../../../source-files/520-BeatChartMarkup.cpp.md) |
-| `0x10087a68c` | `BEATCHART::CreateBeatChart(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [520](../../../source-files/520-BeatChartMarkup.cpp.md) |
-| `0x10087a7d8` | `BEATCHART::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [520](../../../source-files/520-BeatChartMarkup.cpp.md) |
-| `0x10087a8c0` | `BEATCHART::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [520](../../../source-files/520-BeatChartMarkup.cpp.md) |
-| `0x100a7a4b0` | `BEATCHART::LoadBeatChart(short, short, short*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [612](../../../source-files/612-BEATCHRT.CPP.md) |
-| `0x100a7a504` | `BEATCHART::SaveBeatChart(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [612](../../../source-files/612-BEATCHRT.CPP.md) |
-| `0x100a7a8a0` | `BEATCHART::DeleteAll(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [612](../../../source-files/612-BEATCHRT.CPP.md) |
-| `0x100a7a8b4` | `BEATCHART::Exist(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [612](../../../source-files/612-BEATCHRT.CPP.md) |
-| `0x100a7aa60` | `BEATCHART::LoadBeatChart(short, short, short, short*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [612](../../../source-files/612-BEATCHRT.CPP.md) |
-| `0x100a7aaa4` | `BEATCHART::SaveBeatChart(short, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [612](../../../source-files/612-BEATCHRT.CPP.md) |
-| `0x100a7aab4` | `BEATCHART::Exist(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [612](../../../source-files/612-BEATCHRT.CPP.md) |
-| `0x100a7aac4` | `BEATCHART::ExistPart(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [612](../../../source-files/612-BEATCHRT.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10087a300` | `BEATCHART::SetupBeatChartMarkupElement(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [520](../../../source-files/520-BeatChartMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:520` |
+| `0x10087a3b4` | `BEATCHART::GetBeatChartSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [520](../../../source-files/520-BeatChartMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:520` |
+| `0x10087a3f8` | `BEATCHART::SetDur(BEATCHART&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [520](../../../source-files/520-BeatChartMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:520` |
+| `0x10087a424` | `BEATCHART::SetPos(BEATCHART&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [520](../../../source-files/520-BeatChartMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:520` |
+| `0x10087a450` | `BEATCHART::SetEndPos(BEATCHART&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [520](../../../source-files/520-BeatChartMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:520` |
+| `0x10087a47c` | `BEATCHART::SetMinPos(BEATCHART&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [520](../../../source-files/520-BeatChartMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:520` |
+| `0x10087a4a8` | `BEATCHART::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [520](../../../source-files/520-BeatChartMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:520` |
+| `0x10087a68c` | `BEATCHART::CreateBeatChart(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [520](../../../source-files/520-BeatChartMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:520` |
+| `0x10087a7d8` | `BEATCHART::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [520](../../../source-files/520-BeatChartMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:520` |
+| `0x10087a8c0` | `BEATCHART::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [520](../../../source-files/520-BeatChartMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:520` |
+| `0x100a7a4b0` | `BEATCHART::LoadBeatChart(short, short, short*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [612](../../../source-files/612-BEATCHRT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:612` |
+| `0x100a7a504` | `BEATCHART::SaveBeatChart(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [612](../../../source-files/612-BEATCHRT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:612` |
+| `0x100a7a8a0` | `BEATCHART::DeleteAll(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [612](../../../source-files/612-BEATCHRT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:612` |
+| `0x100a7a8b4` | `BEATCHART::Exist(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [612](../../../source-files/612-BEATCHRT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:612` |
+| `0x100a7aa60` | `BEATCHART::LoadBeatChart(short, short, short, short*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [612](../../../source-files/612-BEATCHRT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:612` |
+| `0x100a7aaa4` | `BEATCHART::SaveBeatChart(short, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [612](../../../source-files/612-BEATCHRT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:612` |
+| `0x100a7aab4` | `BEATCHART::Exist(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [612](../../../source-files/612-BEATCHRT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:612` |
+| `0x100a7aac4` | `BEATCHART::ExistPart(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [612](../../../source-files/612-BEATCHRT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:612` |
 
 ## Static members
 

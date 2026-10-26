@@ -1,10 +1,14 @@
 # `freg::DemographicData`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 8, destructor 2, constructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 97 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -24,18 +28,18 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100008ff0` | `freg::DemographicData::~DemographicData()` | destructor | none | none | [2](../../source-files/002-findata.cpp.md) |
-| `0x10022fdc0` | `freg::DemographicData::SaveDataToFile()` | method | `unknown_return_t` **slot** | none | [128](../../source-files/128-OPNPLAMB.CPP.md) |
-| `0x100230110` | `freg::DemographicData::DemographicData()` | constructor | none | none | [128](../../source-files/128-OPNPLAMB.CPP.md) |
-| `0x10023019c` | `freg::DemographicData::LoadDataFromFile()` | method | `unknown_return_t` **slot** | none | [128](../../source-files/128-OPNPLAMB.CPP.md) |
-| `0x1002309bc` | `freg::DemographicData::GetSerialNumberTypeAsString(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [128](../../source-files/128-OPNPLAMB.CPP.md) |
-| `0x100230aa4` | `freg::DemographicData::FormatSerialNum()` | method | `unknown_return_t` **slot** | none | [128](../../source-files/128-OPNPLAMB.CPP.md) |
-| `0x100230b2c` | `freg::DemographicData::EnsureSerialNumHasDash()` | method | `unknown_return_t` **slot** | none | [128](../../source-files/128-OPNPLAMB.CPP.md) |
-| `0x100230c80` | `freg::DemographicData::ValidateData() const` | method | `unknown_return_t` **slot** | none | [128](../../source-files/128-OPNPLAMB.CPP.md) |
-| `0x100230da0` | `freg::DemographicData::ValidateEmailAmpersandAndDotLocations() const` | method | `unknown_return_t` **slot** | none | [128](../../source-files/128-OPNPLAMB.CPP.md) |
-| `0x100230eb0` | `freg::DemographicData::ValidateEmailCharacters() const` | method | `unknown_return_t` **slot** | none | [128](../../source-files/128-OPNPLAMB.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100008ff0` | `freg::DemographicData::~DemographicData()` | destructor | none | none | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x10022fdc0` | `freg::DemographicData::SaveDataToFile()` | method | `unknown_return_t` **slot** | none | [128](../../source-files/128-OPNPLAMB.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:128` |
+| `0x100230110` | `freg::DemographicData::DemographicData()` | constructor | none | none | [128](../../source-files/128-OPNPLAMB.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:128` |
+| `0x10023019c` | `freg::DemographicData::LoadDataFromFile()` | method | `unknown_return_t` **slot** | none | [128](../../source-files/128-OPNPLAMB.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:128` |
+| `0x1002309bc` | `freg::DemographicData::GetSerialNumberTypeAsString(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [128](../../source-files/128-OPNPLAMB.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:128` |
+| `0x100230aa4` | `freg::DemographicData::FormatSerialNum()` | method | `unknown_return_t` **slot** | none | [128](../../source-files/128-OPNPLAMB.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:128` |
+| `0x100230b2c` | `freg::DemographicData::EnsureSerialNumHasDash()` | method | `unknown_return_t` **slot** | none | [128](../../source-files/128-OPNPLAMB.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:128` |
+| `0x100230c80` | `freg::DemographicData::ValidateData() const` | method | `unknown_return_t` **slot** | none | [128](../../source-files/128-OPNPLAMB.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:128` |
+| `0x100230da0` | `freg::DemographicData::ValidateEmailAmpersandAndDotLocations() const` | method | `unknown_return_t` **slot** | none | [128](../../source-files/128-OPNPLAMB.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:128` |
+| `0x100230eb0` | `freg::DemographicData::ValidateEmailCharacters() const` | method | `unknown_return_t` **slot** | none | [128](../../source-files/128-OPNPLAMB.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:128` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `TPrintSettings::PrintJobPages`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 20, constructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 24 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -26,29 +30,29 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1006b820c` | `TPrintSettings::PrintJobPages::paperCount() const` | method | `unknown_return_t` **slot** | none | [398](../../../source-files/398-TPrintSettings.cpp.md) |
-| `0x1006b8254` | `TPrintSettings::PrintJobPages::PrintJobPages(TPrintSettings const*, short, PrinterPaperDims const&)` | constructor | none | `a1`, `a2`, `a3` **slots** | [398](../../../source-files/398-TPrintSettings.cpp.md) |
-| `0x1006b8308` | `TPrintSettings::PrintJobPages::determinePagesToPrint(TPrintSettings const*, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [398](../../../source-files/398-TPrintSettings.cpp.md) |
-| `0x1006b8424` | `TPrintSettings::PrintJobPages::assignPagesToPaper(TPrintSettings const*, PrinterPaperDims const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [398](../../../source-files/398-TPrintSettings.cpp.md) |
-| `0x1006b854c` | `TPrintSettings::PrintJobPages::parseUserPageList(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>)` | method | `unknown_return_t` **slot** | `a1` **slots** | [398](../../../source-files/398-TPrintSettings.cpp.md) |
-| `0x1006b8680` | `TPrintSettings::PrintJobPages::addPageRange(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [398](../../../source-files/398-TPrintSettings.cpp.md) |
-| `0x1006b8894` | `TPrintSettings::PrintJobPages::removeOddPages()` | method | `unknown_return_t` **slot** | none | [398](../../../source-files/398-TPrintSettings.cpp.md) |
-| `0x1006b8928` | `TPrintSettings::PrintJobPages::removeEvenPages()` | method | `unknown_return_t` **slot** | none | [398](../../../source-files/398-TPrintSettings.cpp.md) |
-| `0x1006b8990` | `TPrintSettings::PrintJobPages::removeOutOfRangePages(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [398](../../../source-files/398-TPrintSettings.cpp.md) |
-| `0x1006b89f8` | `TPrintSettings::PrintJobPages::getValidatedString(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [398](../../../source-files/398-TPrintSettings.cpp.md) |
-| `0x1006b8c1c` | `TPrintSettings::PrintJobPages::removeNextToken(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [398](../../../source-files/398-TPrintSettings.cpp.md) |
-| `0x1006b8d74` | `TPrintSettings::PrintJobPages::parseUserPageListToken(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>)` | method | `unknown_return_t` **slot** | `a1` **slots** | [398](../../../source-files/398-TPrintSettings.cpp.md) |
-| `0x1006b8f48` | `TPrintSettings::PrintJobPages::stringContainsInvalidChars(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [398](../../../source-files/398-TPrintSettings.cpp.md) |
-| `0x1006b9028` | `TPrintSettings::PrintJobPages::stringContainsNonDelimitedNumbers(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [398](../../../source-files/398-TPrintSettings.cpp.md) |
-| `0x1006b9230` | `TPrintSettings::PrintJobPages::removeWhiteSpace(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [398](../../../source-files/398-TPrintSettings.cpp.md) |
-| `0x1006b9378` | `TPrintSettings::PrintJobPages::addNUpAssignments(unsigned char)` | method | `unknown_return_t` **slot** | `a1` **slots** | [398](../../../source-files/398-TPrintSettings.cpp.md) |
-| `0x1006b9418` | `TPrintSettings::PrintJobPages::addTiledAssignments(double, PrinterPaperDims const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [398](../../../source-files/398-TPrintSettings.cpp.md) |
-| `0x1006b9564` | `TPrintSettings::PrintJobPages::reversePrintOrder()` | method | `unknown_return_t` **slot** | none | [398](../../../source-files/398-TPrintSettings.cpp.md) |
-| `0x1006b95b8` | `TPrintSettings::PrintJobPages::getTileDimsForPage(short, double, PrinterPaperDims const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [398](../../../source-files/398-TPrintSettings.cpp.md) |
-| `0x1006b98a4` | `TPrintSettings::PrintJobPages::reverseNUpPrintOrder()` | method | `unknown_return_t` **slot** | none | [398](../../../source-files/398-TPrintSettings.cpp.md) |
-| `0x1006b9a38` | `TPrintSettings::PrintJobPages::reverseTiledPrintOrder()` | method | `unknown_return_t` **slot** | none | [398](../../../source-files/398-TPrintSettings.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1006b820c` | `TPrintSettings::PrintJobPages::paperCount() const` | method | `unknown_return_t` **slot** | none | [398](../../../source-files/398-TPrintSettings.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:398` |
+| `0x1006b8254` | `TPrintSettings::PrintJobPages::PrintJobPages(TPrintSettings const*, short, PrinterPaperDims const&)` | constructor | none | `a1`, `a2`, `a3` **slots** | [398](../../../source-files/398-TPrintSettings.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:398` |
+| `0x1006b8308` | `TPrintSettings::PrintJobPages::determinePagesToPrint(TPrintSettings const*, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [398](../../../source-files/398-TPrintSettings.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:398` |
+| `0x1006b8424` | `TPrintSettings::PrintJobPages::assignPagesToPaper(TPrintSettings const*, PrinterPaperDims const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [398](../../../source-files/398-TPrintSettings.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:398` |
+| `0x1006b854c` | `TPrintSettings::PrintJobPages::parseUserPageList(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>)` | method | `unknown_return_t` **slot** | `a1` **slots** | [398](../../../source-files/398-TPrintSettings.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:398` |
+| `0x1006b8680` | `TPrintSettings::PrintJobPages::addPageRange(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [398](../../../source-files/398-TPrintSettings.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:398` |
+| `0x1006b8894` | `TPrintSettings::PrintJobPages::removeOddPages()` | method | `unknown_return_t` **slot** | none | [398](../../../source-files/398-TPrintSettings.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:398` |
+| `0x1006b8928` | `TPrintSettings::PrintJobPages::removeEvenPages()` | method | `unknown_return_t` **slot** | none | [398](../../../source-files/398-TPrintSettings.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:398` |
+| `0x1006b8990` | `TPrintSettings::PrintJobPages::removeOutOfRangePages(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [398](../../../source-files/398-TPrintSettings.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:398` |
+| `0x1006b89f8` | `TPrintSettings::PrintJobPages::getValidatedString(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [398](../../../source-files/398-TPrintSettings.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:398` |
+| `0x1006b8c1c` | `TPrintSettings::PrintJobPages::removeNextToken(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [398](../../../source-files/398-TPrintSettings.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:398` |
+| `0x1006b8d74` | `TPrintSettings::PrintJobPages::parseUserPageListToken(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>)` | method | `unknown_return_t` **slot** | `a1` **slots** | [398](../../../source-files/398-TPrintSettings.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:398` |
+| `0x1006b8f48` | `TPrintSettings::PrintJobPages::stringContainsInvalidChars(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [398](../../../source-files/398-TPrintSettings.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:398` |
+| `0x1006b9028` | `TPrintSettings::PrintJobPages::stringContainsNonDelimitedNumbers(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [398](../../../source-files/398-TPrintSettings.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:398` |
+| `0x1006b9230` | `TPrintSettings::PrintJobPages::removeWhiteSpace(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [398](../../../source-files/398-TPrintSettings.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:398` |
+| `0x1006b9378` | `TPrintSettings::PrintJobPages::addNUpAssignments(unsigned char)` | method | `unknown_return_t` **slot** | `a1` **slots** | [398](../../../source-files/398-TPrintSettings.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:398` |
+| `0x1006b9418` | `TPrintSettings::PrintJobPages::addTiledAssignments(double, PrinterPaperDims const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [398](../../../source-files/398-TPrintSettings.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:398` |
+| `0x1006b9564` | `TPrintSettings::PrintJobPages::reversePrintOrder()` | method | `unknown_return_t` **slot** | none | [398](../../../source-files/398-TPrintSettings.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:398` |
+| `0x1006b95b8` | `TPrintSettings::PrintJobPages::getTileDimsForPage(short, double, PrinterPaperDims const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [398](../../../source-files/398-TPrintSettings.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:398` |
+| `0x1006b98a4` | `TPrintSettings::PrintJobPages::reverseNUpPrintOrder()` | method | `unknown_return_t` **slot** | none | [398](../../../source-files/398-TPrintSettings.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:398` |
+| `0x1006b9a38` | `TPrintSettings::PrintJobPages::reverseTiledPrintOrder()` | method | `unknown_return_t` **slot** | none | [398](../../../source-files/398-TPrintSettings.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:398` |
 
 <a id="header"></a>
 

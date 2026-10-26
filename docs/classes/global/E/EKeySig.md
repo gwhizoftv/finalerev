@@ -1,10 +1,14 @@
 # `EKeySig`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 24, constructor 9, destructor 2, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 56 bytes (allocation) | `operator new(56)` before its constructor |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -37,40 +41,40 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1001d1890` | `EKeySig::SetupKeySig(KeySignature const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [105](../../../source-files/105-MKCHSTUP.CPP.md) |
-| `0x1001d1ef4` | `EKeySig::EKeySig()` | constructor | none | none | [105](../../../source-files/105-MKCHSTUP.CPP.md) |
-| `0x1001d1f50` | `EKeySig::EKeySig(short)` | constructor | none | `a1` **slots** | [105](../../../source-files/105-MKCHSTUP.CPP.md) |
-| `0x1001d1fac` | `EKeySig::EKeySig(KeySignature const&)` | constructor | none | `a1` **slots** | [105](../../../source-files/105-MKCHSTUP.CPP.md) |
-| `0x1001d2018` | `EKeySig::EKeySig(short, short)` | constructor | none | `a1`, `a2` **slots** | [105](../../../source-files/105-MKCHSTUP.CPP.md) |
-| `0x1001d20a4` | `EKeySig::SetKeySig(short, short, bool, short*, MSPEC const*, StaffSpec const*, bool*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [105](../../../source-files/105-MKCHSTUP.CPP.md) |
-| `0x1001d210c` | `EKeySig::EKeySig(short, short, StaffSpec const&)` | constructor | none | `a1`, `a2`, `a3` **slots** | [105](../../../source-files/105-MKCHSTUP.CPP.md) |
-| `0x1001d219c` | `EKeySig::EKeySig(EKeySig const&)` | constructor | none | `a1` **slots** | [105](../../../source-files/105-MKCHSTUP.CPP.md) |
-| `0x1001d2364` | `EKeySig::~EKeySig()` | destructor | none | none | [105](../../../source-files/105-MKCHSTUP.CPP.md) |
-| `0x1001d23ac` | `EKeySig::operator=(EKeySig const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [105](../../../source-files/105-MKCHSTUP.CPP.md) |
-| `0x1001d25ac` | `EKeySig::ConvertNoteToMIDIKeyNumber(ENOTE const&, FETCH_TCD_PARAMS const&, int, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [105](../../../source-files/105-MKCHSTUP.CPP.md) |
-| `0x1001d2680` | `EKeySig::ConvertTcdAmtToMIDIKeyNumber(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [105](../../../source-files/105-MKCHSTUP.CPP.md) |
-| `0x1001d26cc` | `EKeySig::ConvertHarmonicValueToMIDIKeyNumber(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [105](../../../source-files/105-MKCHSTUP.CPP.md) |
-| `0x1001d274c` | `EKeySig::ConvertNotesToMIDIKeyNumbers(ENOTE const*, short, FETCH_TCD_PARAMS const&, short*, int, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [105](../../../source-files/105-MKCHSTUP.CPP.md) |
-| `0x1001d27e0` | `EKeySig::ConvertMIDIKeyNumberToNoteTCD(short, short*) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [105](../../../source-files/105-MKCHSTUP.CPP.md) |
-| `0x1001d30dc` | `EKeySig::GetKeyName(FinUString&, EKeySig::KEY_NAME_FORMAT) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [105](../../../source-files/105-MKCHSTUP.CPP.md) |
-| `0x1001d31e0` | `EKeySig::GetAlteration(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [105](../../../source-files/105-MKCHSTUP.CPP.md) |
-| `0x1001d3250` | `EKeySig::SpellToneCenter(short, short, FinUString&, EKeySig::KEY_NAME_FORMAT) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [105](../../../source-files/105-MKCHSTUP.CPP.md) |
-| `0x1001d34a0` | `EKeySig::GetScaleToneIndex(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [105](../../../source-files/105-MKCHSTUP.CPP.md) |
-| `0x1001d352c` | `EKeySig::GetAccidentalCount(ENOTE const&, FETCH_TCD_PARAMS const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [105](../../../source-files/105-MKCHSTUP.CPP.md) |
-| `0x1001d35a8` | `EKeySig::GetMaxScaleTones()` | method | `unknown_return_t` **slot** | none | [105](../../../source-files/105-MKCHSTUP.CPP.md) |
-| `0x1001d38ec` | `EKeySig::GetNewLinearKey()` | method | `unknown_return_t` **slot** | none | [105](../../../source-files/105-MKCHSTUP.CPP.md) |
-| `0x1001d3924` | `EKeySig::GetNewNonLinearKey()` | method | `unknown_return_t` **slot** | none | [105](../../../source-files/105-MKCHSTUP.CPP.md) |
-| `0x1001d3958` | `EKeySig::SweepLinearKeySigs(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [105](../../../source-files/105-MKCHSTUP.CPP.md) |
-| `0x1001d39c8` | `EKeySig::SweepNonLinearKeySigs(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [105](../../../source-files/105-MKCHSTUP.CPP.md) |
-| `0x10078ce04` | `EKeySig::ShouldCancelOldKey(KeySignature const&, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) |
-| `0x10078d08c` | `EKeySig::ShouldCancelLinearKey(EKeySig const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) |
-| `0x10078d1a4` | `EKeySig::ShouldCancelNonLinearKey(EKeySig const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) |
-| `0x10078d324` | `EKeySig::ShouldDrawAccidentals() const` | method | `unknown_return_t` **slot** | none | [457](../../../source-files/457-DRAWKEY.CPP.md) |
-| `0x10078e450` | `EKeySig::DrawKeySignature(short, KeySignature const&, short, short, bool, int, int, bool, bool, short, bool*, int, int, Efix32BoundRect*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9`, `a10`, `a11`, `a12`, `a13`, `a14` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) |
-| `0x100acf1d0` | `EKeySig::ConvertMIDIKeyNumberToNote(short, ENOTE&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [630](../../../source-files/630-TRANMASK.CPP.md) |
-| `0x100acf3a0` | `EKeySig::GetTransposition(short, short, STAFF_TRANSPOSITION const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [630](../../../source-files/630-TRANMASK.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1001d1890` | `EKeySig::SetupKeySig(KeySignature const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [105](../../../source-files/105-MKCHSTUP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:105` |
+| `0x1001d1ef4` | `EKeySig::EKeySig()` | constructor | none | none | [105](../../../source-files/105-MKCHSTUP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:105` |
+| `0x1001d1f50` | `EKeySig::EKeySig(short)` | constructor | none | `a1` **slots** | [105](../../../source-files/105-MKCHSTUP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:105` |
+| `0x1001d1fac` | `EKeySig::EKeySig(KeySignature const&)` | constructor | none | `a1` **slots** | [105](../../../source-files/105-MKCHSTUP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:105` |
+| `0x1001d2018` | `EKeySig::EKeySig(short, short)` | constructor | none | `a1`, `a2` **slots** | [105](../../../source-files/105-MKCHSTUP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:105` |
+| `0x1001d20a4` | `EKeySig::SetKeySig(short, short, bool, short*, MSPEC const*, StaffSpec const*, bool*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [105](../../../source-files/105-MKCHSTUP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:105` |
+| `0x1001d210c` | `EKeySig::EKeySig(short, short, StaffSpec const&)` | constructor | none | `a1`, `a2`, `a3` **slots** | [105](../../../source-files/105-MKCHSTUP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:105` |
+| `0x1001d219c` | `EKeySig::EKeySig(EKeySig const&)` | constructor | none | `a1` **slots** | [105](../../../source-files/105-MKCHSTUP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:105` |
+| `0x1001d2364` | `EKeySig::~EKeySig()` | destructor | none | none | [105](../../../source-files/105-MKCHSTUP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:105` |
+| `0x1001d23ac` | `EKeySig::operator=(EKeySig const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [105](../../../source-files/105-MKCHSTUP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:105` |
+| `0x1001d25ac` | `EKeySig::ConvertNoteToMIDIKeyNumber(ENOTE const&, FETCH_TCD_PARAMS const&, int, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [105](../../../source-files/105-MKCHSTUP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:105` |
+| `0x1001d2680` | `EKeySig::ConvertTcdAmtToMIDIKeyNumber(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [105](../../../source-files/105-MKCHSTUP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:105` |
+| `0x1001d26cc` | `EKeySig::ConvertHarmonicValueToMIDIKeyNumber(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [105](../../../source-files/105-MKCHSTUP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:105` |
+| `0x1001d274c` | `EKeySig::ConvertNotesToMIDIKeyNumbers(ENOTE const*, short, FETCH_TCD_PARAMS const&, short*, int, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [105](../../../source-files/105-MKCHSTUP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:105` |
+| `0x1001d27e0` | `EKeySig::ConvertMIDIKeyNumberToNoteTCD(short, short*) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [105](../../../source-files/105-MKCHSTUP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:105` |
+| `0x1001d30dc` | `EKeySig::GetKeyName(FinUString&, EKeySig::KEY_NAME_FORMAT) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [105](../../../source-files/105-MKCHSTUP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:105` |
+| `0x1001d31e0` | `EKeySig::GetAlteration(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [105](../../../source-files/105-MKCHSTUP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:105` |
+| `0x1001d3250` | `EKeySig::SpellToneCenter(short, short, FinUString&, EKeySig::KEY_NAME_FORMAT) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [105](../../../source-files/105-MKCHSTUP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:105` |
+| `0x1001d34a0` | `EKeySig::GetScaleToneIndex(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [105](../../../source-files/105-MKCHSTUP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:105` |
+| `0x1001d352c` | `EKeySig::GetAccidentalCount(ENOTE const&, FETCH_TCD_PARAMS const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [105](../../../source-files/105-MKCHSTUP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:105` |
+| `0x1001d35a8` | `EKeySig::GetMaxScaleTones()` | method | `unknown_return_t` **slot** | none | [105](../../../source-files/105-MKCHSTUP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:105` |
+| `0x1001d38ec` | `EKeySig::GetNewLinearKey()` | method | `unknown_return_t` **slot** | none | [105](../../../source-files/105-MKCHSTUP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:105` |
+| `0x1001d3924` | `EKeySig::GetNewNonLinearKey()` | method | `unknown_return_t` **slot** | none | [105](../../../source-files/105-MKCHSTUP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:105` |
+| `0x1001d3958` | `EKeySig::SweepLinearKeySigs(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [105](../../../source-files/105-MKCHSTUP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:105` |
+| `0x1001d39c8` | `EKeySig::SweepNonLinearKeySigs(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [105](../../../source-files/105-MKCHSTUP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:105` |
+| `0x10078ce04` | `EKeySig::ShouldCancelOldKey(KeySignature const&, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
+| `0x10078d08c` | `EKeySig::ShouldCancelLinearKey(EKeySig const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
+| `0x10078d1a4` | `EKeySig::ShouldCancelNonLinearKey(EKeySig const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
+| `0x10078d324` | `EKeySig::ShouldDrawAccidentals() const` | method | `unknown_return_t` **slot** | none | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
+| `0x10078e450` | `EKeySig::DrawKeySignature(short, KeySignature const&, short, short, bool, int, int, bool, bool, short, bool*, int, int, Efix32BoundRect*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9`, `a10`, `a11`, `a12`, `a13`, `a14` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
+| `0x100acf1d0` | `EKeySig::ConvertMIDIKeyNumberToNote(short, ENOTE&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [630](../../../source-files/630-TRANMASK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:630` |
+| `0x100acf3a0` | `EKeySig::GetTransposition(short, short, STAFF_TRANSPOSITION const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [630](../../../source-files/630-TRANMASK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:630` |
 
 <a id="header"></a>
 

@@ -1,5 +1,7 @@
 # DisplayColorsOptionsPage.cpp
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 400 of 635 · previous: [KILLPLAY.CPP](399-KILLPLAY.CPP.md) · next: [ClefOptions.cpp](401-ClefOptions.cpp.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 16 (16 names) |
 | Static initializer | `__GLOBAL__sub_I_DisplayColorsOptionsPage.cpp` at `0x1006be974`, 536 bytes |
 | Types | static initializer 1, constructor 3, destructor 3, method 9 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 16 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 15, file-local 1 |
 | Main owners | `fcdlg::FCDisplayColorsOptionsPage` 13, `fcdlg::FinaleColorButtonControlItemTableSizeTest` 2, (unqualified) 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
@@ -22,24 +26,24 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x1006be1dc` | 4 | method | hidden | `fcdlg::FinaleColorButtonControlItemTableSizeTest::run(TestResult&)` | — | 1. `TestResult&` |
-| `0x1006be1e0` | 220 | constructor | hidden | `fcdlg::FCDisplayColorsOptionsPage::FCDisplayColorsOptionsPage()` | none (constructor) | none |
-| `0x1006be2bc` | 4 | constructor | hidden | `fcdlg::FCDisplayColorsOptionsPage::FCDisplayColorsOptionsPage()` | none (constructor) | none |
-| `0x1006be2c0` | 88 | destructor | hidden | `fcdlg::FCDisplayColorsOptionsPage::~FCDisplayColorsOptionsPage()` | none (destructor) | none |
-| `0x1006be318` | 4 | destructor | hidden | `fcdlg::FCDisplayColorsOptionsPage::~FCDisplayColorsOptionsPage()` | none (destructor) | none |
-| `0x1006be31c` | 20 | destructor | hidden | `fcdlg::FCDisplayColorsOptionsPage::~FCDisplayColorsOptionsPage()` | none (destructor) | none |
-| `0x1006be330` | 4 | method | hidden | `fcdlg::FCDisplayColorsOptionsPage::DoDataExchange(void*)` | — | 1. `void*` |
-| `0x1006be334` | 256 | method | hidden | `fcdlg::FCDisplayColorsOptionsPage::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
-| `0x1006be434` | 176 | method | hidden | `fcdlg::FCDisplayColorsOptionsPage::OnUseScoreColorsClicked()` | — | none |
-| `0x1006be4e4` | 308 | method | hidden | `fcdlg::FCDisplayColorsOptionsPage::OnColorChanged(unsigned int)` | — | 1. `unsigned int` |
-| `0x1006be618` | 172 | method | hidden | `fcdlg::FCDisplayColorsOptionsPage::OnKillActive()` | — | none |
-| `0x1006be6c4` | 84 | method | hidden | `fcdlg::FCDisplayColorsOptionsPage::OnOK()` | — | none |
-| `0x1006be718` | 488 | method | hidden | `fcdlg::FCDisplayColorsOptionsPage::OnSetActive()` | — | none |
-| `0x1006be900` | 8 | method | hidden | `fcdlg::FCDisplayColorsOptionsPage::OnInitDialog()` | — | none |
-| `0x1006be908` | 108 | constructor | hidden | `fcdlg::FinaleColorButtonControlItemTableSizeTest::FinaleColorButtonControlItemTableSizeTest()` | none (constructor) | none |
-| `0x1006be974` | 536 | static initializer | file-local | `__GLOBAL__sub_I_DisplayColorsOptionsPage.cpp` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1006be1dc` | 4 | method | hidden | `fcdlg::FinaleColorButtonControlItemTableSizeTest::run(TestResult&)` | — | 1. `TestResult&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:400` |
+| `0x1006be1e0` | 220 | constructor | hidden | `fcdlg::FCDisplayColorsOptionsPage::FCDisplayColorsOptionsPage()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:400` |
+| `0x1006be2bc` | 4 | constructor | hidden | `fcdlg::FCDisplayColorsOptionsPage::FCDisplayColorsOptionsPage()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:400` |
+| `0x1006be2c0` | 88 | destructor | hidden | `fcdlg::FCDisplayColorsOptionsPage::~FCDisplayColorsOptionsPage()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:400` |
+| `0x1006be318` | 4 | destructor | hidden | `fcdlg::FCDisplayColorsOptionsPage::~FCDisplayColorsOptionsPage()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:400` |
+| `0x1006be31c` | 20 | destructor | hidden | `fcdlg::FCDisplayColorsOptionsPage::~FCDisplayColorsOptionsPage()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:400` |
+| `0x1006be330` | 4 | method | hidden | `fcdlg::FCDisplayColorsOptionsPage::DoDataExchange(void*)` | — | 1. `void*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:400` |
+| `0x1006be334` | 256 | method | hidden | `fcdlg::FCDisplayColorsOptionsPage::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:400` |
+| `0x1006be434` | 176 | method | hidden | `fcdlg::FCDisplayColorsOptionsPage::OnUseScoreColorsClicked()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:400` |
+| `0x1006be4e4` | 308 | method | hidden | `fcdlg::FCDisplayColorsOptionsPage::OnColorChanged(unsigned int)` | — | 1. `unsigned int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:400` |
+| `0x1006be618` | 172 | method | hidden | `fcdlg::FCDisplayColorsOptionsPage::OnKillActive()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:400` |
+| `0x1006be6c4` | 84 | method | hidden | `fcdlg::FCDisplayColorsOptionsPage::OnOK()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:400` |
+| `0x1006be718` | 488 | method | hidden | `fcdlg::FCDisplayColorsOptionsPage::OnSetActive()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:400` |
+| `0x1006be900` | 8 | method | hidden | `fcdlg::FCDisplayColorsOptionsPage::OnInitDialog()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:400` |
+| `0x1006be908` | 108 | constructor | hidden | `fcdlg::FinaleColorButtonControlItemTableSizeTest::FinaleColorButtonControlItemTableSizeTest()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:400` |
+| `0x1006be974` | 536 | static initializer | file-local | `__GLOBAL__sub_I_DisplayColorsOptionsPage.cpp` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:400` |
 
 ## Data in binary order
 

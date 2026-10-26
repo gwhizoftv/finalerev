@@ -1,10 +1,14 @@
 # `egraf::StSaveRestoreGStateForText`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | constructor 1, destructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 8 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -24,10 +28,10 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10011b4c8` | `egraf::StSaveRestoreGStateForText::StSaveRestoreGStateForText(CGContext*, CGPoint const&, EROTATION const&)` | constructor | none | `a1`, `a2`, `a3` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) |
-| `0x10011b58c` | `egraf::StSaveRestoreGStateForText::~StSaveRestoreGStateForText()` | destructor | none | none | [66](../../source-files/066-HardwareRoutines.mm.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10011b4c8` | `egraf::StSaveRestoreGStateForText::StSaveRestoreGStateForText(CGContext*, CGPoint const&, EROTATION const&)` | constructor | none | `a1`, `a2`, `a3` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:66` |
+| `0x10011b58c` | `egraf::StSaveRestoreGStateForText::~StSaveRestoreGStateForText()` | destructor | none | none | [66](../../source-files/066-HardwareRoutines.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:66` |
 
 <a id="header"></a>
 

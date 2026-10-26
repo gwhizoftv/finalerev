@@ -1,5 +1,7 @@
 # ExpPlaybackPage.cpp
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 142 of 635 · previous: [ENDRPTS.CPP](141-ENDRPTS.CPP.md) · next: [KeyFormatMarkup.cpp](143-KeyFormatMarkup.cpp.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 29 (29 names) |
 | Static initializer | `__GLOBAL__sub_I_ExpPlaybackPage.cpp` at `0x10026c6a8`, 592 bytes |
 | Types | static initializer 1, constructor 2, destructor 3, method 23 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 29 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 28, file-local 1 |
 | Main owners | `fcdlg::FCExpressionPlaybackPage` 28, (unqualified) 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
@@ -22,37 +26,37 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x10026b06c` | 284 | constructor | hidden | `fcdlg::FCExpressionPlaybackPage::FCExpressionPlaybackPage()` | none (constructor) | none |
-| `0x10026b188` | 4 | constructor | hidden | `fcdlg::FCExpressionPlaybackPage::FCExpressionPlaybackPage()` | none (constructor) | none |
-| `0x10026b18c` | 116 | destructor | hidden | `fcdlg::FCExpressionPlaybackPage::~FCExpressionPlaybackPage()` | none (destructor) | none |
-| `0x10026b200` | 4 | destructor | hidden | `fcdlg::FCExpressionPlaybackPage::~FCExpressionPlaybackPage()` | none (destructor) | none |
-| `0x10026b204` | 20 | destructor | hidden | `fcdlg::FCExpressionPlaybackPage::~FCExpressionPlaybackPage()` | none (destructor) | none |
-| `0x10026b218` | 16 | method | hidden | `fcdlg::FCExpressionPlaybackPage::InitPage(TextExpression&, ShapeExpression&, bool&, short)` | — | 1. `TextExpression&`<br>2. `ShapeExpression&`<br>3. `bool&`<br>4. `short` |
-| `0x10026b228` | 4 | method | hidden | `fcdlg::FCExpressionPlaybackPage::DoDataExchange(void*)` | — | 1. `void*` |
-| `0x10026b22c` | 192 | method | hidden | `fcdlg::FCExpressionPlaybackPage::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
-| `0x10026b2ec` | 84 | method | hidden | `fcdlg::FCExpressionPlaybackPage::OnPlaybackTypeSelchange()` | — | none |
-| `0x10026b340` | 60 | method | hidden | `fcdlg::FCExpressionPlaybackPage::OnButtonPress()` | — | none |
-| `0x10026b37c` | 64 | method | hidden | `fcdlg::FCExpressionPlaybackPage::OnCtlSelchange()` | — | none |
-| `0x10026b3bc` | 188 | method | hidden | `fcdlg::FCExpressionPlaybackPage::DoExecShapeSelect()` | — | none |
-| `0x10026b478` | 152 | method | hidden | `fcdlg::FCExpressionPlaybackPage::OnSwingSelchange()` | — | none |
-| `0x10026b510` | 64 | method | hidden | `fcdlg::FCExpressionPlaybackPage::OnCtlEditChange()` | — | none |
-| `0x10026b550` | 772 | method | hidden | `fcdlg::FCExpressionPlaybackPage::CheckDependencies()` | — | none |
-| `0x10026b854` | 256 | method | hidden | `fcdlg::FCExpressionPlaybackPage::DoDumpItem()` | — | none |
-| `0x10026b954` | 20 | method | hidden | `fcdlg::FCExpressionPlaybackPage::OnOK()` | — | none |
-| `0x10026b968` | 24 | method | hidden | `fcdlg::FCExpressionPlaybackPage::OnKillActive()` | — | none |
-| `0x10026b980` | 900 | method | hidden | `fcdlg::FCExpressionPlaybackPage::ExtractSettings()` | — | none |
-| `0x10026bd04` | 64 | method | hidden | `fcdlg::FCExpressionPlaybackPage::OnSetActive()` | — | none |
-| `0x10026bd44` | 200 | method | hidden | `fcdlg::FCExpressionPlaybackPage::InstallSettings()` | — | none |
-| `0x10026be0c` | 336 | method | hidden | `fcdlg::FCExpressionPlaybackPage::OnMatchTempoCB()` | — | none |
-| `0x10026bf5c` | 388 | method | hidden | `fcdlg::FCExpressionPlaybackPage::InstallExprPlaySettings(ExprPlay const&)` | — | 1. `ExprPlay const&` |
-| `0x10026c0e0` | 520 | method | hidden | `fcdlg::FCExpressionPlaybackPage::OnInitDialog()` | — | none |
-| `0x10026c2e8` | 480 | method | hidden | `fcdlg::FCExpressionPlaybackPage::InitPlaybackControls(ExprPlay const&)` | — | 1. `ExprPlay const&` |
-| `0x10026c4c8` | 240 | method | hidden | `fcdlg::FCExpressionPlaybackPage::InitTempoControls(short, ExprPlay const&)` | — | 1. `short`<br>2. `ExprPlay const&` |
-| `0x10026c5b8` | 136 | method | hidden | `fcdlg::FCExpressionPlaybackPage::InitPatchControls(short, ExprPlay const&)` | — | 1. `short`<br>2. `ExprPlay const&` |
-| `0x10026c640` | 104 | method | hidden | `fcdlg::FCExpressionPlaybackPage::InitPercMIDIMapControls(short, ExprPlay const&)` | — | 1. `short`<br>2. `ExprPlay const&` |
-| `0x10026c6a8` | 592 | static initializer | file-local | `__GLOBAL__sub_I_ExpPlaybackPage.cpp` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10026b06c` | 284 | constructor | hidden | `fcdlg::FCExpressionPlaybackPage::FCExpressionPlaybackPage()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:142` |
+| `0x10026b188` | 4 | constructor | hidden | `fcdlg::FCExpressionPlaybackPage::FCExpressionPlaybackPage()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:142` |
+| `0x10026b18c` | 116 | destructor | hidden | `fcdlg::FCExpressionPlaybackPage::~FCExpressionPlaybackPage()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:142` |
+| `0x10026b200` | 4 | destructor | hidden | `fcdlg::FCExpressionPlaybackPage::~FCExpressionPlaybackPage()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:142` |
+| `0x10026b204` | 20 | destructor | hidden | `fcdlg::FCExpressionPlaybackPage::~FCExpressionPlaybackPage()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:142` |
+| `0x10026b218` | 16 | method | hidden | `fcdlg::FCExpressionPlaybackPage::InitPage(TextExpression&, ShapeExpression&, bool&, short)` | — | 1. `TextExpression&`<br>2. `ShapeExpression&`<br>3. `bool&`<br>4. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:142` |
+| `0x10026b228` | 4 | method | hidden | `fcdlg::FCExpressionPlaybackPage::DoDataExchange(void*)` | — | 1. `void*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:142` |
+| `0x10026b22c` | 192 | method | hidden | `fcdlg::FCExpressionPlaybackPage::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:142` |
+| `0x10026b2ec` | 84 | method | hidden | `fcdlg::FCExpressionPlaybackPage::OnPlaybackTypeSelchange()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:142` |
+| `0x10026b340` | 60 | method | hidden | `fcdlg::FCExpressionPlaybackPage::OnButtonPress()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:142` |
+| `0x10026b37c` | 64 | method | hidden | `fcdlg::FCExpressionPlaybackPage::OnCtlSelchange()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:142` |
+| `0x10026b3bc` | 188 | method | hidden | `fcdlg::FCExpressionPlaybackPage::DoExecShapeSelect()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:142` |
+| `0x10026b478` | 152 | method | hidden | `fcdlg::FCExpressionPlaybackPage::OnSwingSelchange()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:142` |
+| `0x10026b510` | 64 | method | hidden | `fcdlg::FCExpressionPlaybackPage::OnCtlEditChange()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:142` |
+| `0x10026b550` | 772 | method | hidden | `fcdlg::FCExpressionPlaybackPage::CheckDependencies()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:142` |
+| `0x10026b854` | 256 | method | hidden | `fcdlg::FCExpressionPlaybackPage::DoDumpItem()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:142` |
+| `0x10026b954` | 20 | method | hidden | `fcdlg::FCExpressionPlaybackPage::OnOK()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:142` |
+| `0x10026b968` | 24 | method | hidden | `fcdlg::FCExpressionPlaybackPage::OnKillActive()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:142` |
+| `0x10026b980` | 900 | method | hidden | `fcdlg::FCExpressionPlaybackPage::ExtractSettings()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:142` |
+| `0x10026bd04` | 64 | method | hidden | `fcdlg::FCExpressionPlaybackPage::OnSetActive()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:142` |
+| `0x10026bd44` | 200 | method | hidden | `fcdlg::FCExpressionPlaybackPage::InstallSettings()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:142` |
+| `0x10026be0c` | 336 | method | hidden | `fcdlg::FCExpressionPlaybackPage::OnMatchTempoCB()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:142` |
+| `0x10026bf5c` | 388 | method | hidden | `fcdlg::FCExpressionPlaybackPage::InstallExprPlaySettings(ExprPlay const&)` | — | 1. `ExprPlay const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:142` |
+| `0x10026c0e0` | 520 | method | hidden | `fcdlg::FCExpressionPlaybackPage::OnInitDialog()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:142` |
+| `0x10026c2e8` | 480 | method | hidden | `fcdlg::FCExpressionPlaybackPage::InitPlaybackControls(ExprPlay const&)` | — | 1. `ExprPlay const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:142` |
+| `0x10026c4c8` | 240 | method | hidden | `fcdlg::FCExpressionPlaybackPage::InitTempoControls(short, ExprPlay const&)` | — | 1. `short`<br>2. `ExprPlay const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:142` |
+| `0x10026c5b8` | 136 | method | hidden | `fcdlg::FCExpressionPlaybackPage::InitPatchControls(short, ExprPlay const&)` | — | 1. `short`<br>2. `ExprPlay const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:142` |
+| `0x10026c640` | 104 | method | hidden | `fcdlg::FCExpressionPlaybackPage::InitPercMIDIMapControls(short, ExprPlay const&)` | — | 1. `short`<br>2. `ExprPlay const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:142` |
+| `0x10026c6a8` | 592 | static initializer | file-local | `__GLOBAL__sub_I_ExpPlaybackPage.cpp` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:142` |
 
 ## Data in binary order
 

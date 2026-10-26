@@ -1,10 +1,14 @@
 # `FCCommandTable`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 17, constructor 3, destructor 2, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 312 bytes (exact) | `std::vector<FCCommandTable>` holds `SIZE_MAX / 312` |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -38,29 +42,29 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10030b94c` | `FCCommandTable::FCCommandTable()` | constructor | none | none | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) |
-| `0x10030b984` | `FCCommandTable::FCCommandTable(FCCommandTable const&)` | constructor | none | `a1` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) |
-| `0x10030baa0` | `FCCommandTable::operator=(FCCommandTable const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) |
-| `0x10030bb14` | `FCCommandTable::~FCCommandTable()` | destructor | none | none | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) |
-| `0x10030bba0` | `FCCommandTable::SetName(unsigned short const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) |
-| `0x10030bc08` | `FCCommandTable::GetName(unsigned short*, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) |
-| `0x10030bc74` | `FCCommandTable::CheckForConflicts(FCCommandShortcut const&, FCMD_MODE, bool&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) |
-| `0x10030bfb8` | `FCCommandTable::AddShortcut(FCCommandShortcut const&, FCMD_MODE)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) |
-| `0x10030c198` | `FCCommandTable::DeleteShortcut(FCCommandShortcut const&, FCMD_MODE)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) |
-| `0x10030c390` | `FCCommandTable::SearchTableByKey(FCCommandShortcut&, FCMD_MODE) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) |
-| `0x10030c534` | `FCCommandTable::SearchTableByCommand(FCCommandShortcut&, FCMD_MODE) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) |
-| `0x10030c734` | `FCCommandTable::Clear()` | method | `unknown_return_t` **slot** | none | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) |
-| `0x10030c78c` | `FCCommandTable::Load(int, bool, bool*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) |
-| `0x10030cc54` | `FCCommandTable::LoadDefaults()` | method | `unknown_return_t` **slot** | none | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) |
-| `0x10030cd08` | `FCCommandTable::Save(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) |
-| `0x10030d02c` | `FCCommandTable::GetShortcutByIndex(FCCommandShortcut&, int, FCMD_MODE) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) |
-| `0x10030d194` | `FCCommandTable::DeleteShortcutByIndex(int, FCMD_MODE)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) |
-| `0x10030d260` | `FCCommandTable::CountShortcuts() const` | method | `unknown_return_t` **slot** | none | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) |
-| `0x10030d2ac` | `FCCommandTable::ClearIniFileSettings()` | method | `unknown_return_t` **slot** | none | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) |
-| `0x10030dabc` | `FCCommandTable::UpdateMenuItemsText(EMENU, FCMD_MODE, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) |
-| `0x10030dc1c` | `FCCommandTable::UpdateOneMenuItemText(int, EMENU, EMENU, unsigned int, FCMD_MODE, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10030b94c` | `FCCommandTable::FCCommandTable()` | constructor | none | none | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:172` |
+| `0x10030b984` | `FCCommandTable::FCCommandTable(FCCommandTable const&)` | constructor | none | `a1` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:172` |
+| `0x10030baa0` | `FCCommandTable::operator=(FCCommandTable const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:172` |
+| `0x10030bb14` | `FCCommandTable::~FCCommandTable()` | destructor | none | none | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:172` |
+| `0x10030bba0` | `FCCommandTable::SetName(unsigned short const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:172` |
+| `0x10030bc08` | `FCCommandTable::GetName(unsigned short*, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:172` |
+| `0x10030bc74` | `FCCommandTable::CheckForConflicts(FCCommandShortcut const&, FCMD_MODE, bool&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:172` |
+| `0x10030bfb8` | `FCCommandTable::AddShortcut(FCCommandShortcut const&, FCMD_MODE)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:172` |
+| `0x10030c198` | `FCCommandTable::DeleteShortcut(FCCommandShortcut const&, FCMD_MODE)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:172` |
+| `0x10030c390` | `FCCommandTable::SearchTableByKey(FCCommandShortcut&, FCMD_MODE) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:172` |
+| `0x10030c534` | `FCCommandTable::SearchTableByCommand(FCCommandShortcut&, FCMD_MODE) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:172` |
+| `0x10030c734` | `FCCommandTable::Clear()` | method | `unknown_return_t` **slot** | none | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:172` |
+| `0x10030c78c` | `FCCommandTable::Load(int, bool, bool*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:172` |
+| `0x10030cc54` | `FCCommandTable::LoadDefaults()` | method | `unknown_return_t` **slot** | none | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:172` |
+| `0x10030cd08` | `FCCommandTable::Save(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:172` |
+| `0x10030d02c` | `FCCommandTable::GetShortcutByIndex(FCCommandShortcut&, int, FCMD_MODE) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:172` |
+| `0x10030d194` | `FCCommandTable::DeleteShortcutByIndex(int, FCMD_MODE)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:172` |
+| `0x10030d260` | `FCCommandTable::CountShortcuts() const` | method | `unknown_return_t` **slot** | none | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:172` |
+| `0x10030d2ac` | `FCCommandTable::ClearIniFileSettings()` | method | `unknown_return_t` **slot** | none | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:172` |
+| `0x10030dabc` | `FCCommandTable::UpdateMenuItemsText(EMENU, FCMD_MODE, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:172` |
+| `0x10030dc1c` | `FCCommandTable::UpdateOneMenuItemText(int, EMENU, EMENU, unsigned int, FCMD_MODE, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:172` |
 
 ## Static members
 

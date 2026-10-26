@@ -1,10 +1,14 @@
 # `Attacher`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 13, destructor 4 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 26 bytes | |
 | Polymorphic | yes: vtable `0x1028f8720`, 8 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -39,24 +43,24 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10013ab50` | `Attacher::Align(short, short, ERECT&) const` | destructor | none | `a1`, `a2`, `a3` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10013ab50` | `Attacher::UnAlign(short, short, ERECT&) const` | destructor | none | `a1`, `a2`, `a3` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10013ab50` | `Attacher::~Attacher()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x1001758f0` | `Attacher::IsRightPage(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [82](../../../source-files/082-PartFormatting.cpp.md) |
-| `0x10017a180` | `Attacher::OnPage(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x1006884d8` | `Attacher::GetPercent_Double(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [388](../../../source-files/388-edbDocList.cpp.md) |
-| `0x1006884f0` | `Attacher::SetupPercent_Double(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [388](../../../source-files/388-edbDocList.cpp.md) |
-| `0x1006885d0` | `Attacher::RestorePercent() const` | method | `unknown_return_t` **slot** | none | [388](../../../source-files/388-edbDocList.cpp.md) |
-| `0x100688674` | `Attacher::Hunit32toEvpu32Dist(short, short, int, int, int&, int&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [388](../../../source-files/388-edbDocList.cpp.md) |
-| `0x10068880c` | `Attacher::Evpu32toHunit32Dist(short, short, int, int, int&, int&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [388](../../../source-files/388-edbDocList.cpp.md) |
-| `0x1006889a8` | `Attacher::MakeOffset(short, short, int, int, int, int, int&, int&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8` **slots** | [388](../../../source-files/388-edbDocList.cpp.md) |
-| `0x100688b90` | `Attacher::RectToEMURect(short, short, ERECT const&, ERECT&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [388](../../../source-files/388-edbDocList.cpp.md) |
-| `0x100688cd8` | `Attacher::ERECTtoEHRECT(short, short, ERECT const&, EHRECT&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [388](../../../source-files/388-edbDocList.cpp.md) |
-| `0x100688dd4` | `Attacher::EHRECTtoERECT(short, short, EHRECT const&, ERECT&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [388](../../../source-files/388-edbDocList.cpp.md) |
-| `0x100688ec0` | `Attacher::SetIsHidden(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [388](../../../source-files/388-edbDocList.cpp.md) |
-| `0x10068958c` | `Attacher::GetDeviceRef(short, short, int&, int&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [388](../../../source-files/388-edbDocList.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10013ab50` | `Attacher::Align(short, short, ERECT&) const` | destructor | none | `a1`, `a2`, `a3` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce), [TinyXML](../../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x10013ab50` | `Attacher::UnAlign(short, short, ERECT&) const` | destructor | none | `a1`, `a2`, `a3` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce), [TinyXML](../../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x10013ab50` | `Attacher::~Attacher()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce), [TinyXML](../../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x1001758f0` | `Attacher::IsRightPage(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [82](../../../source-files/082-PartFormatting.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce) | `juce-corroborated-definition; range-inference:82; folded/shared-origins` |
+| `0x10017a180` | `Attacher::OnPage(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce) | `juce-corroborated-definition; range-inference:84; folded/shared-origins` |
+| `0x1006884d8` | `Attacher::GetPercent_Double(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [388](../../../source-files/388-edbDocList.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:388` |
+| `0x1006884f0` | `Attacher::SetupPercent_Double(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [388](../../../source-files/388-edbDocList.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:388` |
+| `0x1006885d0` | `Attacher::RestorePercent() const` | method | `unknown_return_t` **slot** | none | [388](../../../source-files/388-edbDocList.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:388` |
+| `0x100688674` | `Attacher::Hunit32toEvpu32Dist(short, short, int, int, int&, int&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [388](../../../source-files/388-edbDocList.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:388` |
+| `0x10068880c` | `Attacher::Evpu32toHunit32Dist(short, short, int, int, int&, int&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [388](../../../source-files/388-edbDocList.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:388` |
+| `0x1006889a8` | `Attacher::MakeOffset(short, short, int, int, int, int, int&, int&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8` **slots** | [388](../../../source-files/388-edbDocList.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:388` |
+| `0x100688b90` | `Attacher::RectToEMURect(short, short, ERECT const&, ERECT&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [388](../../../source-files/388-edbDocList.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:388` |
+| `0x100688cd8` | `Attacher::ERECTtoEHRECT(short, short, ERECT const&, EHRECT&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [388](../../../source-files/388-edbDocList.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:388` |
+| `0x100688dd4` | `Attacher::EHRECTtoERECT(short, short, EHRECT const&, ERECT&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [388](../../../source-files/388-edbDocList.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:388` |
+| `0x100688ec0` | `Attacher::SetIsHidden(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [388](../../../source-files/388-edbDocList.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:388` |
+| `0x10068958c` | `Attacher::GetDeviceRef(short, short, int&, int&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [388](../../../source-files/388-edbDocList.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:388` |
 
 <a id="header"></a>
 

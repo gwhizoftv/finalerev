@@ -1,10 +1,14 @@
 # `MIDI_PREF`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 9, destructor 3, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028ce0d8`, 10 slots in its first group | decoded vtable |
 | Base classes | `FinVector<MIDI_PREF_DEV_INFO>` (public) | typeinfo |
@@ -33,19 +37,19 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100036b14` | `MIDI_PREF::MIDI_PREF()` | constructor | none | none | [14](../../../source-files/014-GeneralMessageBoxImpl.cpp.md) |
-| `0x100036b2c` | `MIDI_PREF::~MIDI_PREF()` | destructor | none | none | [14](../../../source-files/014-GeneralMessageBoxImpl.cpp.md) |
-| `0x100036e9c` | `MIDI_PREF::SetDefaultPref()` | method | `unknown_return_t` **slot** | none | [14](../../../source-files/014-GeneralMessageBoxImpl.cpp.md) |
-| `0x100036ed8` | `MIDI_PREF::UsePrefResource(MIDI_PREF_RES**)` | method | `unknown_return_t` **slot** | `a1` **slots** | [14](../../../source-files/014-GeneralMessageBoxImpl.cpp.md) |
-| `0x1000370fc` | `MIDI_PREF::GetDevicePref(short, int, MIDI_PREF_DEV_INFO*, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [14](../../../source-files/014-GeneralMessageBoxImpl.cpp.md) |
-| `0x1000372dc` | `MIDI_PREF::SortDevicePrefs()` | method | `unknown_return_t` **slot** | none | [14](../../../source-files/014-GeneralMessageBoxImpl.cpp.md) |
-| `0x10003736c` | `MIDI_PREF::CopyPrefs(MIDI_PREF const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [14](../../../source-files/014-GeneralMessageBoxImpl.cpp.md) |
-| `0x1000373b8` | `MIDI_PREF::MergeAvailableDevices()` | method | `unknown_return_t` **slot** | none | [14](../../../source-files/014-GeneralMessageBoxImpl.cpp.md) |
-| `0x10003741c` | `MIDI_PREF::StripUnmappedDevices()` | method | `unknown_return_t` **slot** | none | [14](../../../source-files/014-GeneralMessageBoxImpl.cpp.md) |
-| `0x10003759c` | `MIDI_PREF::GetMIDISystemID() const` | method | `unknown_return_t` **slot** | none | [14](../../../source-files/014-GeneralMessageBoxImpl.cpp.md) |
-| `0x1000375a4` | `MIDI_PREF::CanStripDevice(MIDI_PREF_DEV_INFO*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [14](../../../source-files/014-GeneralMessageBoxImpl.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100036b14` | `MIDI_PREF::MIDI_PREF()` | constructor | none | none | [14](../../../source-files/014-GeneralMessageBoxImpl.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:14` |
+| `0x100036b2c` | `MIDI_PREF::~MIDI_PREF()` | destructor | none | none | [14](../../../source-files/014-GeneralMessageBoxImpl.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:14` |
+| `0x100036e9c` | `MIDI_PREF::SetDefaultPref()` | method | `unknown_return_t` **slot** | none | [14](../../../source-files/014-GeneralMessageBoxImpl.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:14` |
+| `0x100036ed8` | `MIDI_PREF::UsePrefResource(MIDI_PREF_RES**)` | method | `unknown_return_t` **slot** | `a1` **slots** | [14](../../../source-files/014-GeneralMessageBoxImpl.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:14` |
+| `0x1000370fc` | `MIDI_PREF::GetDevicePref(short, int, MIDI_PREF_DEV_INFO*, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [14](../../../source-files/014-GeneralMessageBoxImpl.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:14` |
+| `0x1000372dc` | `MIDI_PREF::SortDevicePrefs()` | method | `unknown_return_t` **slot** | none | [14](../../../source-files/014-GeneralMessageBoxImpl.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:14` |
+| `0x10003736c` | `MIDI_PREF::CopyPrefs(MIDI_PREF const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [14](../../../source-files/014-GeneralMessageBoxImpl.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:14` |
+| `0x1000373b8` | `MIDI_PREF::MergeAvailableDevices()` | method | `unknown_return_t` **slot** | none | [14](../../../source-files/014-GeneralMessageBoxImpl.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:14` |
+| `0x10003741c` | `MIDI_PREF::StripUnmappedDevices()` | method | `unknown_return_t` **slot** | none | [14](../../../source-files/014-GeneralMessageBoxImpl.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:14` |
+| `0x10003759c` | `MIDI_PREF::GetMIDISystemID() const` | method | `unknown_return_t` **slot** | none | [14](../../../source-files/014-GeneralMessageBoxImpl.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:14` |
+| `0x1000375a4` | `MIDI_PREF::CanStripDevice(MIDI_PREF_DEV_INFO*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [14](../../../source-files/014-GeneralMessageBoxImpl.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:14` |
 
 <a id="header"></a>
 

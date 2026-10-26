@@ -1,10 +1,14 @@
 # `MiscOptions`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 25, constructor 2, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 32 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -30,35 +34,35 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10060a03c` | `MiscOptions::MiscOptions(MiscOptions const&)` | constructor | none | `a1` **slots** | [348](../../../source-files/348-MiscOptions.cpp.md) |
-| `0x10060a0a4` | `MiscOptions::operator=(MiscOptions const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [348](../../../source-files/348-MiscOptions.cpp.md) |
-| `0x10060a0fc` | `MiscOptions::Load()` | method | `unknown_return_t` **slot** | none | [348](../../../source-files/348-MiscOptions.cpp.md) |
-| `0x10060a144` | `MiscOptions::Reset()` | method | `unknown_return_t` **slot** | none | [348](../../../source-files/348-MiscOptions.cpp.md) |
-| `0x10060a1c8` | `MiscOptions::Save() const` | method | `unknown_return_t` **slot** | none | [348](../../../source-files/348-MiscOptions.cpp.md) |
-| `0x10060a218` | `MiscOptions::GetMiscOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [348](../../../source-files/348-MiscOptions.cpp.md) |
-| `0x10060a25c` | `MiscOptions::SetShowRepeatsForParts(MiscOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [348](../../../source-files/348-MiscOptions.cpp.md) |
-| `0x10060a268` | `MiscOptions::SetPickupValue(MiscOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [348](../../../source-files/348-MiscOptions.cpp.md) |
-| `0x10060a2a4` | `MiscOptions::SetRetainOctaveTransInConcertPitch(MiscOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [348](../../../source-files/348-MiscOptions.cpp.md) |
-| `0x10060a2b0` | `MiscOptions::SetShowCurrentLayerOnly(MiscOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [348](../../../source-files/348-MiscOptions.cpp.md) |
-| `0x10060a2bc` | `MiscOptions::SetCombineRestsAcrossLayers(MiscOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [348](../../../source-files/348-MiscOptions.cpp.md) |
-| `0x10060a2c8` | `MiscOptions::SetSdDashOn(MiscOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [348](../../../source-files/348-MiscOptions.cpp.md) |
-| `0x10060a2f4` | `MiscOptions::SetSdDashOff(MiscOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [348](../../../source-files/348-MiscOptions.cpp.md) |
-| `0x10060a320` | `MiscOptions::SetRestWidthAdjust(MiscOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [348](../../../source-files/348-MiscOptions.cpp.md) |
-| `0x10060a34c` | `MiscOptions::SetDblWholeVertAdjust(MiscOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [348](../../../source-files/348-MiscOptions.cpp.md) |
-| `0x10060a378` | `MiscOptions::SetDrawMeasureNumbersOverBarlines(MiscOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [348](../../../source-files/348-MiscOptions.cpp.md) |
-| `0x10060a384` | `MiscOptions::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [348](../../../source-files/348-MiscOptions.cpp.md) |
-| `0x10060a760` | `MiscOptions::CreateMiscOptions(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [348](../../../source-files/348-MiscOptions.cpp.md) |
-| `0x10060a95c` | `MiscOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [348](../../../source-files/348-MiscOptions.cpp.md) |
-| `0x10060aa2c` | `MiscOptions::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [348](../../../source-files/348-MiscOptions.cpp.md) |
-| `0x10060ad18` | `MiscOptions::InitializeLibIOLists() const` | method | `unknown_return_t` **slot** | none | [348](../../../source-files/348-MiscOptions.cpp.md) |
-| `0x10060b04c` | `MiscOptions::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [348](../../../source-files/348-MiscOptions.cpp.md) |
-| `0x10060b1e0` | `MiscOptions::GetLibIOList(FinVersion) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [348](../../../source-files/348-MiscOptions.cpp.md) |
-| `0x10060b290` | `MiscOptions::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [348](../../../source-files/348-MiscOptions.cpp.md) |
-| `0x10060b320` | `MiscOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [348](../../../source-files/348-MiscOptions.cpp.md) |
-| `0x10060b420` | `MiscOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [348](../../../source-files/348-MiscOptions.cpp.md) |
-| `0x10060b564` | `MiscOptions::ToggleRetainOctaveTransInConcertPitch()` | method | `unknown_return_t` **slot** | none | [348](../../../source-files/348-MiscOptions.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10060a03c` | `MiscOptions::MiscOptions(MiscOptions const&)` | constructor | none | `a1` **slots** | [348](../../../source-files/348-MiscOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:348` |
+| `0x10060a0a4` | `MiscOptions::operator=(MiscOptions const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [348](../../../source-files/348-MiscOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:348` |
+| `0x10060a0fc` | `MiscOptions::Load()` | method | `unknown_return_t` **slot** | none | [348](../../../source-files/348-MiscOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:348` |
+| `0x10060a144` | `MiscOptions::Reset()` | method | `unknown_return_t` **slot** | none | [348](../../../source-files/348-MiscOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:348` |
+| `0x10060a1c8` | `MiscOptions::Save() const` | method | `unknown_return_t` **slot** | none | [348](../../../source-files/348-MiscOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:348` |
+| `0x10060a218` | `MiscOptions::GetMiscOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [348](../../../source-files/348-MiscOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:348` |
+| `0x10060a25c` | `MiscOptions::SetShowRepeatsForParts(MiscOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [348](../../../source-files/348-MiscOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:348` |
+| `0x10060a268` | `MiscOptions::SetPickupValue(MiscOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [348](../../../source-files/348-MiscOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:348` |
+| `0x10060a2a4` | `MiscOptions::SetRetainOctaveTransInConcertPitch(MiscOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [348](../../../source-files/348-MiscOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:348` |
+| `0x10060a2b0` | `MiscOptions::SetShowCurrentLayerOnly(MiscOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [348](../../../source-files/348-MiscOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:348` |
+| `0x10060a2bc` | `MiscOptions::SetCombineRestsAcrossLayers(MiscOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [348](../../../source-files/348-MiscOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:348` |
+| `0x10060a2c8` | `MiscOptions::SetSdDashOn(MiscOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [348](../../../source-files/348-MiscOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:348` |
+| `0x10060a2f4` | `MiscOptions::SetSdDashOff(MiscOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [348](../../../source-files/348-MiscOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:348` |
+| `0x10060a320` | `MiscOptions::SetRestWidthAdjust(MiscOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [348](../../../source-files/348-MiscOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:348` |
+| `0x10060a34c` | `MiscOptions::SetDblWholeVertAdjust(MiscOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [348](../../../source-files/348-MiscOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:348` |
+| `0x10060a378` | `MiscOptions::SetDrawMeasureNumbersOverBarlines(MiscOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [348](../../../source-files/348-MiscOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:348` |
+| `0x10060a384` | `MiscOptions::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [348](../../../source-files/348-MiscOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:348` |
+| `0x10060a760` | `MiscOptions::CreateMiscOptions(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [348](../../../source-files/348-MiscOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:348` |
+| `0x10060a95c` | `MiscOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [348](../../../source-files/348-MiscOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:348` |
+| `0x10060aa2c` | `MiscOptions::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [348](../../../source-files/348-MiscOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:348` |
+| `0x10060ad18` | `MiscOptions::InitializeLibIOLists() const` | method | `unknown_return_t` **slot** | none | [348](../../../source-files/348-MiscOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:348` |
+| `0x10060b04c` | `MiscOptions::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [348](../../../source-files/348-MiscOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:348` |
+| `0x10060b1e0` | `MiscOptions::GetLibIOList(FinVersion) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [348](../../../source-files/348-MiscOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:348` |
+| `0x10060b290` | `MiscOptions::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [348](../../../source-files/348-MiscOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:348` |
+| `0x10060b320` | `MiscOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [348](../../../source-files/348-MiscOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:348` |
+| `0x10060b420` | `MiscOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [348](../../../source-files/348-MiscOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:348` |
+| `0x10060b564` | `MiscOptions::ToggleRetainOctaveTransInConcertPitch()` | method | `unknown_return_t` **slot** | none | [348](../../../source-files/348-MiscOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:348` |
 
 ## Static members
 

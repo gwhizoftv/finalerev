@@ -1,10 +1,14 @@
 # `PAGEFORMAT`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | constructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 54 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -48,10 +52,10 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100111230` | `PAGEFORMAT::PAGEFORMAT()` | constructor | none | none | [64](../../../source-files/064-CAMusicViewLayer.mm.md) |
-| `0x1005f97c4` | `PAGEFORMAT::PAGEFORMAT(PAGEFORMAT const&)` | constructor | none | `a1` **slots** | [342](../../../source-files/342-Wizard.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100111230` | `PAGEFORMAT::PAGEFORMAT()` | constructor | none | none | [64](../../../source-files/064-CAMusicViewLayer.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:64` |
+| `0x1005f97c4` | `PAGEFORMAT::PAGEFORMAT(PAGEFORMAT const&)` | constructor | none | `a1` **slots** | [342](../../../source-files/342-Wizard.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:342` |
 
 <a id="header"></a>
 

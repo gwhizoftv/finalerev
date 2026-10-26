@@ -1,10 +1,14 @@
 # `ExportEPUB`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 14, destructor 3, constructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028e16f8`, 12 slots in its first group | decoded vtable |
 | Base classes | `ExportGraphic` (public, offset 0); `LineWriterWithIndention` (public, offset 242) | typeinfo |
@@ -35,24 +39,24 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1003133c8` | `ExportEPUB::ExportEPUB(ERECT*, ERECT*, ExportGraphicSettings const&)` | constructor | none | `a1`, `a2`, `a3` **slots** | [174](../../../source-files/174-EXPGRAF.CPP.md) |
-| `0x1003134a4` | `ExportEPUB::IsError(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [174](../../../source-files/174-EXPGRAF.CPP.md) |
-| `0x1003134ac` | `ExportEPUB::CreateEpubTempFolder(ENIGMAFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [174](../../../source-files/174-EXPGRAF.CPP.md) |
-| `0x10031357c` | `ExportEPUB::CreateMetaInfFolder(ENIGMAFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [174](../../../source-files/174-EXPGRAF.CPP.md) |
-| `0x100313660` | `ExportEPUB::CreateOebpsFolder(ENIGMAFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [174](../../../source-files/174-EXPGRAF.CPP.md) |
-| `0x100313744` | `ExportEPUB::OpenFile(EWND)` | method | `unknown_return_t` **slot** | `a1` **slots** | [174](../../../source-files/174-EXPGRAF.CPP.md) |
-| `0x100313944` | `ExportEPUB::CreateMimeTypeFile()` | method | `unknown_return_t` **slot** | none | [174](../../../source-files/174-EXPGRAF.CPP.md) |
-| `0x100313a58` | `ExportEPUB::CreateContainerFile()` | method | `unknown_return_t` **slot** | none | [174](../../../source-files/174-EXPGRAF.CPP.md) |
-| `0x100313bbc` | `ExportEPUB::CreateContentFile()` | method | `unknown_return_t` **slot** | none | [174](../../../source-files/174-EXPGRAF.CPP.md) |
-| `0x100314850` | `ExportEPUB::CreateTOCFile()` | method | `unknown_return_t` **slot** | none | [174](../../../source-files/174-EXPGRAF.CPP.md) |
-| `0x100314e64` | `ExportEPUB::CreateAndOpenAFile(ENIGMAFILE const&, FinUString const&, ENIGMAFILE&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [174](../../../source-files/174-EXPGRAF.CPP.md) |
-| `0x100315430` | `ExportEPUB::CloseFile()` | method | `unknown_return_t` **slot** | none | [174](../../../source-files/174-EXPGRAF.CPP.md) |
-| `0x100315cd8` | `ExportEPUB::StartPage()` | method | `unknown_return_t` **slot** | none | [174](../../../source-files/174-EXPGRAF.CPP.md) |
-| `0x100315ce0` | `ExportEPUB::DrawCurrentPage()` | method | `unknown_return_t` **slot** | none | [174](../../../source-files/174-EXPGRAF.CPP.md) |
-| `0x100315f2c` | `ExportEPUB::EndPage()` | method | `unknown_return_t` **slot** | none | [174](../../../source-files/174-EXPGRAF.CPP.md) |
-| `0x1003161dc` | `ExportEPUB::~ExportEPUB()` | destructor | none | none | [174](../../../source-files/174-EXPGRAF.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1003133c8` | `ExportEPUB::ExportEPUB(ERECT*, ERECT*, ExportGraphicSettings const&)` | constructor | none | `a1`, `a2`, `a3` **slots** | [174](../../../source-files/174-EXPGRAF.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:174` |
+| `0x1003134a4` | `ExportEPUB::IsError(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [174](../../../source-files/174-EXPGRAF.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:174` |
+| `0x1003134ac` | `ExportEPUB::CreateEpubTempFolder(ENIGMAFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [174](../../../source-files/174-EXPGRAF.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:174` |
+| `0x10031357c` | `ExportEPUB::CreateMetaInfFolder(ENIGMAFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [174](../../../source-files/174-EXPGRAF.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:174` |
+| `0x100313660` | `ExportEPUB::CreateOebpsFolder(ENIGMAFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [174](../../../source-files/174-EXPGRAF.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:174` |
+| `0x100313744` | `ExportEPUB::OpenFile(EWND)` | method | `unknown_return_t` **slot** | `a1` **slots** | [174](../../../source-files/174-EXPGRAF.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:174` |
+| `0x100313944` | `ExportEPUB::CreateMimeTypeFile()` | method | `unknown_return_t` **slot** | none | [174](../../../source-files/174-EXPGRAF.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:174` |
+| `0x100313a58` | `ExportEPUB::CreateContainerFile()` | method | `unknown_return_t` **slot** | none | [174](../../../source-files/174-EXPGRAF.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:174` |
+| `0x100313bbc` | `ExportEPUB::CreateContentFile()` | method | `unknown_return_t` **slot** | none | [174](../../../source-files/174-EXPGRAF.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:174` |
+| `0x100314850` | `ExportEPUB::CreateTOCFile()` | method | `unknown_return_t` **slot** | none | [174](../../../source-files/174-EXPGRAF.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:174` |
+| `0x100314e64` | `ExportEPUB::CreateAndOpenAFile(ENIGMAFILE const&, FinUString const&, ENIGMAFILE&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [174](../../../source-files/174-EXPGRAF.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:174` |
+| `0x100315430` | `ExportEPUB::CloseFile()` | method | `unknown_return_t` **slot** | none | [174](../../../source-files/174-EXPGRAF.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:174` |
+| `0x100315cd8` | `ExportEPUB::StartPage()` | method | `unknown_return_t` **slot** | none | [174](../../../source-files/174-EXPGRAF.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:174` |
+| `0x100315ce0` | `ExportEPUB::DrawCurrentPage()` | method | `unknown_return_t` **slot** | none | [174](../../../source-files/174-EXPGRAF.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:174` |
+| `0x100315f2c` | `ExportEPUB::EndPage()` | method | `unknown_return_t` **slot** | none | [174](../../../source-files/174-EXPGRAF.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:174` |
+| `0x1003161dc` | `ExportEPUB::~ExportEPUB()` | destructor | none | none | [174](../../../source-files/174-EXPGRAF.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:174` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `ahLibFConv::ahAudioFileFormat_AIFF`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 9, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 4,444 bytes | |
 | Polymorphic | yes: vtable `0x1028fe378`, 23 slots in its first group | decoded vtable |
 | Base classes | `ahLibFConv::ahAudioFileFormat` (public) | typeinfo |
@@ -55,18 +59,18 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1004bc2d4` | `ahLibFConv::ahAudioFileFormat_AIFF::GetFormatType() const` | method | `unknown_return_t` **slot** | none | [277](../../../source-files/277-MIDIEDIT.CPP.md) |
-| `0x10078a7d0` | `ahLibFConv::ahAudioFileFormat_AIFF::FormatIsSupported(ahLibFConv::ahFile&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) |
-| `0x10078ab00` | `ahLibFConv::ahAudioFileFormat_AIFF::tenbytefloat2int(unsigned char*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) |
-| `0x10078ab7c` | `ahLibFConv::ahAudioFileFormat_AIFF::ReadHeader()` | method | `unknown_return_t` **slot** | none | [457](../../../source-files/457-DRAWKEY.CPP.md) |
-| `0x10078acac` | `ahLibFConv::ahAudioFileFormat_AIFF::WriteHeader()` | method | `unknown_return_t` **slot** | none | [457](../../../source-files/457-DRAWKEY.CPP.md) |
-| `0x10078adac` | `ahLibFConv::ahAudioFileFormat_AIFF::int2tenbytefloat(int, unsigned char*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) |
-| `0x10078ae54` | `ahLibFConv::ahAudioFileFormat_AIFF::Create(ahLibFConv::ahFile&, int, float, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) |
-| `0x10078b024` | `ahLibFConv::ahAudioFileFormat_AIFF::Open(ahLibFConv::ahFile&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) |
-| `0x10078b1f0` | `ahLibFConv::ahAudioFileFormat_AIFF::Close()` | method | `unknown_return_t` **slot** | none | [457](../../../source-files/457-DRAWKEY.CPP.md) |
-| `0x10078cd8c` | `ahLibFConv::ahAudioFileFormat_AIFF::~ahAudioFileFormat_AIFF()` | destructor | none | none | [457](../../../source-files/457-DRAWKEY.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1004bc2d4` | `ahLibFConv::ahAudioFileFormat_AIFF::GetFormatType() const` | method | `unknown_return_t` **slot** | none | [277](../../../source-files/277-MIDIEDIT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:277` |
+| `0x10078a7d0` | `ahLibFConv::ahAudioFileFormat_AIFF::FormatIsSupported(ahLibFConv::ahFile&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
+| `0x10078ab00` | `ahLibFConv::ahAudioFileFormat_AIFF::tenbytefloat2int(unsigned char*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
+| `0x10078ab7c` | `ahLibFConv::ahAudioFileFormat_AIFF::ReadHeader()` | method | `unknown_return_t` **slot** | none | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
+| `0x10078acac` | `ahLibFConv::ahAudioFileFormat_AIFF::WriteHeader()` | method | `unknown_return_t` **slot** | none | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
+| `0x10078adac` | `ahLibFConv::ahAudioFileFormat_AIFF::int2tenbytefloat(int, unsigned char*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
+| `0x10078ae54` | `ahLibFConv::ahAudioFileFormat_AIFF::Create(ahLibFConv::ahFile&, int, float, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
+| `0x10078b024` | `ahLibFConv::ahAudioFileFormat_AIFF::Open(ahLibFConv::ahFile&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
+| `0x10078b1f0` | `ahLibFConv::ahAudioFileFormat_AIFF::Close()` | method | `unknown_return_t` **slot** | none | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
+| `0x10078cd8c` | `ahLibFConv::ahAudioFileFormat_AIFF::~ahAudioFileFormat_AIFF()` | destructor | none | none | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
 
 <a id="header"></a>
 

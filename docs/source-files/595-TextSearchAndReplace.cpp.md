@@ -1,5 +1,7 @@
 # TextSearchAndReplace.cpp
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 595 of 635 · previous: [NonstandardKeySigDlg.cpp](594-NonstandardKeySigDlg.cpp.md) · next: [NumericGlobalHandler.cpp](596-NumericGlobalHandler.cpp.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 20 (20 names) |
 | Static initializer | `__GLOBAL__sub_I_TextSearchAndReplace.cpp` at `0x100a05438`, 112 bytes |
 | Types | static initializer 1, constructor 2, destructor 2, method 11, library 4 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 20 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 17, file-local 3 |
 | Main owners | `textsearchandreplace::TextSearchAndReplace` 15, `std::__1::__shared_ptr_emplace<StringStyle, std::__1::allocator<StringStyle>>` 2, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1, `std::__1` 1, (unqualified) 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
@@ -22,28 +26,28 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x100a03630` | 88 | constructor | hidden | `textsearchandreplace::TextSearchAndReplace::TextSearchAndReplace(textsearchandreplace::TextSearchAndReplaceWrapper&)` | none (constructor) | 1. `textsearchandreplace::TextSearchAndReplaceWrapper&` |
-| `0x100a03688` | 4 | constructor | hidden | `textsearchandreplace::TextSearchAndReplace::TextSearchAndReplace(textsearchandreplace::TextSearchAndReplaceWrapper&)` | none (constructor) | 1. `textsearchandreplace::TextSearchAndReplaceWrapper&` |
-| `0x100a0368c` | 64 | destructor | hidden | `textsearchandreplace::TextSearchAndReplace::~TextSearchAndReplace()` | none (destructor) | none |
-| `0x100a036cc` | 64 | destructor | hidden | `textsearchandreplace::TextSearchAndReplace::~TextSearchAndReplace()` | none (destructor) | none |
-| `0x100a0370c` | 8 | method | hidden | `textsearchandreplace::TextSearchAndReplace::SetSearchString(UniversalString const&)` | — | 1. `UniversalString const&` |
-| `0x100a03714` | 8 | method | hidden | `textsearchandreplace::TextSearchAndReplace::SetReplaceString(UniversalString const&)` | — | 1. `UniversalString const&` |
-| `0x100a0371c` | 12 | method | hidden | `textsearchandreplace::TextSearchAndReplace::GetSearchString() const` | — | none<br>qualifier `const` |
-| `0x100a03728` | 12 | method | hidden | `textsearchandreplace::TextSearchAndReplace::GetReplaceString() const` | — | none<br>qualifier `const` |
-| `0x100a03734` | 8 | method | hidden | `textsearchandreplace::TextSearchAndReplace::GetSearchStyle()` | — | none |
-| `0x100a0373c` | 8 | method | hidden | `textsearchandreplace::TextSearchAndReplace::GetReplaceStyle()` | — | none |
-| `0x100a03744` | 308 | method | hidden | `textsearchandreplace::TextSearchAndReplace::CheckFontZero(UniversalString&) const` | — | 1. `UniversalString&`<br>qualifier `const` |
-| `0x100a03878` | 216 | method | hidden | `textsearchandreplace::TextSearchAndReplace::ReplaceWordInEnigmaText(UniversalString&) const` | — | 1. `UniversalString&`<br>qualifier `const` |
-| `0x100a03950` | 344 | method | hidden | `textsearchandreplace::TextSearchAndReplace::ReplaceInRawText(short, unsigned int) const` | — | 1. `short`<br>2. `unsigned int`<br>qualifier `const` |
-| `0x100a03aa8` | 308 | method | hidden | `textsearchandreplace::TextSearchAndReplace::Process(short)` | — | 1. `short` |
-| `0x100a03bdc` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` |
-| `0x100a03c78` | 5,932 | method | hidden | `textsearchandreplace::TextSearchAndReplace::SearchAndReplace()` | — | none |
-| `0x100a053a4` | 92 | library | file-local | `std::__1::shared_ptr<StringStyle> std::__1::make_shared<StringStyle, void>()` | `std::__1::shared_ptr<StringStyle>` | none |
-| `0x100a05400` | 20 | library | hidden | `std::__1::__shared_ptr_emplace<StringStyle, std::__1::allocator<StringStyle>>::~__shared_ptr_emplace()` | — | none |
-| `0x100a05414` | 36 | library | hidden | `std::__1::__shared_ptr_emplace<StringStyle, std::__1::allocator<StringStyle>>::~__shared_ptr_emplace()` | — | none |
-| `0x100a05438` | 112 | static initializer | file-local | `__GLOBAL__sub_I_TextSearchAndReplace.cpp` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x100a03630` | 88 | constructor | hidden | `textsearchandreplace::TextSearchAndReplace::TextSearchAndReplace(textsearchandreplace::TextSearchAndReplaceWrapper&)` | none (constructor) | 1. `textsearchandreplace::TextSearchAndReplaceWrapper&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:595` |
+| `0x100a03688` | 4 | constructor | hidden | `textsearchandreplace::TextSearchAndReplace::TextSearchAndReplace(textsearchandreplace::TextSearchAndReplaceWrapper&)` | none (constructor) | 1. `textsearchandreplace::TextSearchAndReplaceWrapper&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:595` |
+| `0x100a0368c` | 64 | destructor | hidden | `textsearchandreplace::TextSearchAndReplace::~TextSearchAndReplace()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:595` |
+| `0x100a036cc` | 64 | destructor | hidden | `textsearchandreplace::TextSearchAndReplace::~TextSearchAndReplace()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:595` |
+| `0x100a0370c` | 8 | method | hidden | `textsearchandreplace::TextSearchAndReplace::SetSearchString(UniversalString const&)` | — | 1. `UniversalString const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:595` |
+| `0x100a03714` | 8 | method | hidden | `textsearchandreplace::TextSearchAndReplace::SetReplaceString(UniversalString const&)` | — | 1. `UniversalString const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:595` |
+| `0x100a0371c` | 12 | method | hidden | `textsearchandreplace::TextSearchAndReplace::GetSearchString() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:595` |
+| `0x100a03728` | 12 | method | hidden | `textsearchandreplace::TextSearchAndReplace::GetReplaceString() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:595` |
+| `0x100a03734` | 8 | method | hidden | `textsearchandreplace::TextSearchAndReplace::GetSearchStyle()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:595` |
+| `0x100a0373c` | 8 | method | hidden | `textsearchandreplace::TextSearchAndReplace::GetReplaceStyle()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:595` |
+| `0x100a03744` | 308 | method | hidden | `textsearchandreplace::TextSearchAndReplace::CheckFontZero(UniversalString&) const` | — | 1. `UniversalString&`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:595` |
+| `0x100a03878` | 216 | method | hidden | `textsearchandreplace::TextSearchAndReplace::ReplaceWordInEnigmaText(UniversalString&) const` | — | 1. `UniversalString&`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:595` |
+| `0x100a03950` | 344 | method | hidden | `textsearchandreplace::TextSearchAndReplace::ReplaceInRawText(short, unsigned int) const` | — | 1. `short`<br>2. `unsigned int`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:595` |
+| `0x100a03aa8` | 308 | method | hidden | `textsearchandreplace::TextSearchAndReplace::Process(short)` | — | 1. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:595` |
+| `0x100a03bdc` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100a03c78` | 5,932 | method | hidden | `textsearchandreplace::TextSearchAndReplace::SearchAndReplace()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:595` |
+| `0x100a053a4` | 92 | library | file-local | `std::__1::shared_ptr<StringStyle> std::__1::make_shared<StringStyle, void>()` | `std::__1::shared_ptr<StringStyle>` | none | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100a05400` | 20 | library | hidden | `std::__1::__shared_ptr_emplace<StringStyle, std::__1::allocator<StringStyle>>::~__shared_ptr_emplace()` | — | none | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100a05414` | 36 | library | hidden | `std::__1::__shared_ptr_emplace<StringStyle, std::__1::allocator<StringStyle>>::~__shared_ptr_emplace()` | — | none | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100a05438` | 112 | static initializer | file-local | `__GLOBAL__sub_I_TextSearchAndReplace.cpp` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:595` |
 
 ## Data in binary order
 

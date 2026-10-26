@@ -1,10 +1,14 @@
 # `MOVE_NOTE_DETAILS_TABLE`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 6, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -18,15 +22,15 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10046932c` | `MOVE_NOTE_DETAILS_TABLE::MoveNoteSmartShapes(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) |
-| `0x100ace29c` | `MOVE_NOTE_DETAILS_TABLE::MOVE_NOTE_DETAILS_TABLE()` | constructor | none | none | [630](../../../source-files/630-TRANMASK.CPP.md) |
-| `0x100ace2ac` | `MOVE_NOTE_DETAILS_TABLE::Set(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [630](../../../source-files/630-TRANMASK.CPP.md) |
-| `0x100ace2c8` | `MOVE_NOTE_DETAILS_TABLE::GetNewNoteID(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [630](../../../source-files/630-TRANMASK.CPP.md) |
-| `0x100ace300` | `MOVE_NOTE_DETAILS_TABLE::MoveNoteDetails(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [630](../../../source-files/630-TRANMASK.CPP.md) |
-| `0x100ace480` | `MOVE_NOTE_DETAILS_TABLE::MoveNoteDetails(short, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [630](../../../source-files/630-TRANMASK.CPP.md) |
-| `0x100ace984` | `MOVE_NOTE_DETAILS_TABLE::MoveTieSpecs(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [630](../../../source-files/630-TRANMASK.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10046932c` | `MOVE_NOTE_DETAILS_TABLE::MoveNoteSmartShapes(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:263` |
+| `0x100ace29c` | `MOVE_NOTE_DETAILS_TABLE::MOVE_NOTE_DETAILS_TABLE()` | constructor | none | none | [630](../../../source-files/630-TRANMASK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:630` |
+| `0x100ace2ac` | `MOVE_NOTE_DETAILS_TABLE::Set(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [630](../../../source-files/630-TRANMASK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:630` |
+| `0x100ace2c8` | `MOVE_NOTE_DETAILS_TABLE::GetNewNoteID(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [630](../../../source-files/630-TRANMASK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:630` |
+| `0x100ace300` | `MOVE_NOTE_DETAILS_TABLE::MoveNoteDetails(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [630](../../../source-files/630-TRANMASK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:630` |
+| `0x100ace480` | `MOVE_NOTE_DETAILS_TABLE::MoveNoteDetails(short, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [630](../../../source-files/630-TRANMASK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:630` |
+| `0x100ace984` | `MOVE_NOTE_DETAILS_TABLE::MoveTieSpecs(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [630](../../../source-files/630-TRANMASK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:630` |
 
 <a id="header"></a>
 

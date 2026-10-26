@@ -1,10 +1,14 @@
 # `XmlAttribute`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | constructor 7, method 3, destructor 3 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 56 bytes (exact) | `std::vector<XmlAttribute>` holds `SIZE_MAX / 56` |
 | Polymorphic | yes: vtable `0x102908558`, 2 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -35,16 +39,16 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10087419c` | `XmlAttribute::XmlAttribute(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | constructor | none | `a1`, `a2` **slots** | [518](../../../source-files/518-MarkupElement.cpp.md) |
-| `0x100874214` | `XmlAttribute::XmlAttribute(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, char const*)` | constructor | none | `a1`, `a2` **slots** | [518](../../../source-files/518-MarkupElement.cpp.md) |
-| `0x10087428c` | `XmlAttribute::XmlAttribute(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, int)` | constructor | none | `a1`, `a2` **slots** | [518](../../../source-files/518-MarkupElement.cpp.md) |
-| `0x100874360` | `XmlAttribute::XmlAttribute(char const*, char const*)` | constructor | none | `a1`, `a2` **slots** | [518](../../../source-files/518-MarkupElement.cpp.md) |
-| `0x1008743d8` | `XmlAttribute::AppendAttributeString(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [518](../../../source-files/518-MarkupElement.cpp.md) |
-| `0x1008744b8` | `XmlAttribute::GetIntValue() const` | method | `unknown_return_t` **slot** | none | [518](../../../source-files/518-MarkupElement.cpp.md) |
-| `0x1008745bc` | `XmlAttribute::ParseVersionAttribute(unsigned short&, unsigned short&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [518](../../../source-files/518-MarkupElement.cpp.md) |
-| `0x100918ac0` | `XmlAttribute::~XmlAttribute()` | destructor | none | none | [553](../../../source-files/553-MarkupFileRead.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10087419c` | `XmlAttribute::XmlAttribute(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | constructor | none | `a1`, `a2` **slots** | [518](../../../source-files/518-MarkupElement.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:518` |
+| `0x100874214` | `XmlAttribute::XmlAttribute(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, char const*)` | constructor | none | `a1`, `a2` **slots** | [518](../../../source-files/518-MarkupElement.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:518` |
+| `0x10087428c` | `XmlAttribute::XmlAttribute(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, int)` | constructor | none | `a1`, `a2` **slots** | [518](../../../source-files/518-MarkupElement.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:518` |
+| `0x100874360` | `XmlAttribute::XmlAttribute(char const*, char const*)` | constructor | none | `a1`, `a2` **slots** | [518](../../../source-files/518-MarkupElement.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:518` |
+| `0x1008743d8` | `XmlAttribute::AppendAttributeString(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [518](../../../source-files/518-MarkupElement.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:518` |
+| `0x1008744b8` | `XmlAttribute::GetIntValue() const` | method | `unknown_return_t` **slot** | none | [518](../../../source-files/518-MarkupElement.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:518` |
+| `0x1008745bc` | `XmlAttribute::ParseVersionAttribute(unsigned short&, unsigned short&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [518](../../../source-files/518-MarkupElement.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:518` |
+| `0x100918ac0` | `XmlAttribute::~XmlAttribute()` | destructor | none | none | [553](../../../source-files/553-MarkupFileRead.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:553` |
 
 ## Static members
 

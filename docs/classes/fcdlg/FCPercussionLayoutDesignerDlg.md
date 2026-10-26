@@ -1,10 +1,14 @@
 # `fcdlg::FCPercussionLayoutDesignerDlg`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 9, destructor 2, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 417 bytes | |
 | Polymorphic | yes: vtable `0x1028ea8e8`, 75 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinaleDialog` (public) | typeinfo |
@@ -109,19 +113,19 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10045e73c` | `fcdlg::FCPercussionLayoutDesignerDlg::FCPercussionLayoutDesignerDlg(EWND)` | constructor | none | `a1` **slots** | [260](../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x10045e79c` | `fcdlg::FCPercussionLayoutDesignerDlg::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [260](../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x10045e7a0` | `fcdlg::FCPercussionLayoutDesignerDlg::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [260](../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x10045e930` | `fcdlg::FCPercussionLayoutDesignerDlg::OnViewNoteTypesClicked()` | method | `unknown_return_t` **slot** | none | [260](../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x10045e9ac` | `fcdlg::FCPercussionLayoutDesignerDlg::OnNewPercMidiMap()` | method | `unknown_return_t` **slot** | none | [260](../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x10045eb68` | `fcdlg::FCPercussionLayoutDesignerDlg::OnMSG(unsigned int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [260](../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x10045ec24` | `fcdlg::FCPercussionLayoutDesignerDlg::OnDrawItem(int, DRAWITEMSTRUCT const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [260](../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x10045f590` | `fcdlg::FCPercussionLayoutDesignerDlg::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [260](../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x10045f738` | `fcdlg::FCPercussionLayoutDesignerDlg::OnOK()` | method | `unknown_return_t` **slot** | none | [260](../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x10045f8e0` | `fcdlg::FCPercussionLayoutDesignerDlg::OnCancel()` | method | `unknown_return_t` **slot** | none | [260](../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x1004605b8` | `fcdlg::FCPercussionLayoutDesignerDlg::~FCPercussionLayoutDesignerDlg()` | destructor | none | none | [260](../../source-files/260-PercLayoutDesigner.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10045e73c` | `fcdlg::FCPercussionLayoutDesignerDlg::FCPercussionLayoutDesignerDlg(EWND)` | constructor | none | `a1` **slots** | [260](../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x10045e79c` | `fcdlg::FCPercussionLayoutDesignerDlg::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [260](../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x10045e7a0` | `fcdlg::FCPercussionLayoutDesignerDlg::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [260](../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x10045e930` | `fcdlg::FCPercussionLayoutDesignerDlg::OnViewNoteTypesClicked()` | method | `unknown_return_t` **slot** | none | [260](../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x10045e9ac` | `fcdlg::FCPercussionLayoutDesignerDlg::OnNewPercMidiMap()` | method | `unknown_return_t` **slot** | none | [260](../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x10045eb68` | `fcdlg::FCPercussionLayoutDesignerDlg::OnMSG(unsigned int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [260](../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x10045ec24` | `fcdlg::FCPercussionLayoutDesignerDlg::OnDrawItem(int, DRAWITEMSTRUCT const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [260](../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x10045f590` | `fcdlg::FCPercussionLayoutDesignerDlg::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [260](../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x10045f738` | `fcdlg::FCPercussionLayoutDesignerDlg::OnOK()` | method | `unknown_return_t` **slot** | none | [260](../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x10045f8e0` | `fcdlg::FCPercussionLayoutDesignerDlg::OnCancel()` | method | `unknown_return_t` **slot** | none | [260](../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x1004605b8` | `fcdlg::FCPercussionLayoutDesignerDlg::~FCPercussionLayoutDesignerDlg()` | destructor | none | none | [260](../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:260` |
 
 <a id="header"></a>
 

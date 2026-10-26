@@ -1,10 +1,14 @@
 # `Namedostringstream`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | destructor 3, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1029113f8`, 0 slots in its first group | decoded vtable |
 | Base classes | `std::__1::basic_stringstream<char, std::__1::char_traits<char>, std::__1::allocator<char>>` (public) | typeinfo |
@@ -18,10 +22,10 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100a8e9a8` | `Namedostringstream::Namedostringstream(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | constructor | none | `a1` **slots** | [618](../../../source-files/618-RPROTS.CPP.md) |
-| `0x100a8f024` | `Namedostringstream::~Namedostringstream()` | destructor | none | none | [618](../../../source-files/618-RPROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100a8e9a8` | `Namedostringstream::Namedostringstream(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | constructor | none | `a1` **slots** | [618](../../../source-files/618-RPROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:618` |
+| `0x100a8f024` | `Namedostringstream::~Namedostringstream()` | destructor | none | none | [618](../../../source-files/618-RPROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:618` |
 
 <a id="header"></a>
 

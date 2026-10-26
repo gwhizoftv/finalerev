@@ -1,10 +1,14 @@
 # `ahLibFConv::MMFile`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 8, constructor 1, destructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 32 bytes (allocation) | `operator new(32)` before its constructor |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -28,18 +32,18 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100725690` | `ahLibFConv::MMFile::MMFile(ahLibFConv::ahFile&)` | constructor | none | `a1` **slots** | [428](../../../source-files/428-dtailtag.cpp.md) |
-| `0x1007256c8` | `ahLibFConv::MMFile::~MMFile()` | destructor | none | none | [428](../../../source-files/428-dtailtag.cpp.md) |
-| `0x1007256f8` | `ahLibFConv::MMFile::CreateChunk(ahLibFConv::MMFILEHDR*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [428](../../../source-files/428-dtailtag.cpp.md) |
-| `0x1007257f0` | `ahLibFConv::MMFile::GetPos()` | method | `unknown_return_t` **slot** | none | [428](../../../source-files/428-dtailtag.cpp.md) |
-| `0x100725828` | `ahLibFConv::MMFile::Ascend(ahLibFConv::MMFILEHDR*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [428](../../../source-files/428-dtailtag.cpp.md) |
-| `0x100725944` | `ahLibFConv::MMFile::BufferRead(ahLibFConv::MMFILEHDR*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [428](../../../source-files/428-dtailtag.cpp.md) |
-| `0x1007259bc` | `ahLibFConv::MMFile::SetPos(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [428](../../../source-files/428-dtailtag.cpp.md) |
-| `0x100725a38` | `ahLibFConv::MMFile::Descend(ahLibFConv::MMFILEHDR*, ahLibFConv::MMFILEHDR*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [428](../../../source-files/428-dtailtag.cpp.md) |
-| `0x100725c88` | `ahLibFConv::MMFile::Read(void*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [428](../../../source-files/428-dtailtag.cpp.md) |
-| `0x100725d10` | `ahLibFConv::MMFile::Write(void const*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [428](../../../source-files/428-dtailtag.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100725690` | `ahLibFConv::MMFile::MMFile(ahLibFConv::ahFile&)` | constructor | none | `a1` **slots** | [428](../../../source-files/428-dtailtag.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:428` |
+| `0x1007256c8` | `ahLibFConv::MMFile::~MMFile()` | destructor | none | none | [428](../../../source-files/428-dtailtag.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:428` |
+| `0x1007256f8` | `ahLibFConv::MMFile::CreateChunk(ahLibFConv::MMFILEHDR*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [428](../../../source-files/428-dtailtag.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:428` |
+| `0x1007257f0` | `ahLibFConv::MMFile::GetPos()` | method | `unknown_return_t` **slot** | none | [428](../../../source-files/428-dtailtag.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:428` |
+| `0x100725828` | `ahLibFConv::MMFile::Ascend(ahLibFConv::MMFILEHDR*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [428](../../../source-files/428-dtailtag.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:428` |
+| `0x100725944` | `ahLibFConv::MMFile::BufferRead(ahLibFConv::MMFILEHDR*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [428](../../../source-files/428-dtailtag.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:428` |
+| `0x1007259bc` | `ahLibFConv::MMFile::SetPos(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [428](../../../source-files/428-dtailtag.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:428` |
+| `0x100725a38` | `ahLibFConv::MMFile::Descend(ahLibFConv::MMFILEHDR*, ahLibFConv::MMFILEHDR*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [428](../../../source-files/428-dtailtag.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:428` |
+| `0x100725c88` | `ahLibFConv::MMFile::Read(void*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [428](../../../source-files/428-dtailtag.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:428` |
+| `0x100725d10` | `ahLibFConv::MMFile::Write(void const*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [428](../../../source-files/428-dtailtag.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:428` |
 
 <a id="header"></a>
 

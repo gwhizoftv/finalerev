@@ -1,10 +1,14 @@
 # `ClefSelectionControl`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 8, constructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 27 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -28,18 +32,18 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1008440e0` | `ClefSelectionControl::ClefSelectionControl(short, bool)` | constructor | none | `a1`, `a2` **slots** | [503](../../../source-files/503-emath.cpp.md) |
-| `0x10084421c` | `ClefSelectionControl::ClefSelectionControl()` | constructor | none | none | [503](../../../source-files/503-emath.cpp.md) |
-| `0x100844238` | `ClefSelectionControl::InitClefSelFrames(EDLG, std::initializer_list<std::__1::tuple<short, short>>, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [503](../../../source-files/503-emath.cpp.md) |
-| `0x1008444e8` | `ClefSelectionControl::SetCurrentClefButton(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [503](../../../source-files/503-emath.cpp.md) |
-| `0x100844568` | `ClefSelectionControl::InitClefSelFramesForClefDesignerOnMac()` | method | `unknown_return_t` **slot** | none | [503](../../../source-files/503-emath.cpp.md) |
-| `0x1008447ac` | `ClefSelectionControl::ResetCurrentClefButton(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [503](../../../source-files/503-emath.cpp.md) |
-| `0x1008448ac` | `ClefSelectionControl::GetClefIDFromFrameID(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [503](../../../source-files/503-emath.cpp.md) |
-| `0x10084493c` | `ClefSelectionControl::SelectClef(EDLG, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [503](../../../source-files/503-emath.cpp.md) |
-| `0x1008449c0` | `ClefSelectionControl::SelectClefFromClefID(EDLG, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [503](../../../source-files/503-emath.cpp.md) |
-| `0x100844a30` | `ClefSelectionControl::EnableClefButtons(EDLG, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [503](../../../source-files/503-emath.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1008440e0` | `ClefSelectionControl::ClefSelectionControl(short, bool)` | constructor | none | `a1`, `a2` **slots** | [503](../../../source-files/503-emath.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:503` |
+| `0x10084421c` | `ClefSelectionControl::ClefSelectionControl()` | constructor | none | none | [503](../../../source-files/503-emath.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:503` |
+| `0x100844238` | `ClefSelectionControl::InitClefSelFrames(EDLG, std::initializer_list<std::__1::tuple<short, short>>, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [503](../../../source-files/503-emath.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:503` |
+| `0x1008444e8` | `ClefSelectionControl::SetCurrentClefButton(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [503](../../../source-files/503-emath.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:503` |
+| `0x100844568` | `ClefSelectionControl::InitClefSelFramesForClefDesignerOnMac()` | method | `unknown_return_t` **slot** | none | [503](../../../source-files/503-emath.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:503` |
+| `0x1008447ac` | `ClefSelectionControl::ResetCurrentClefButton(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [503](../../../source-files/503-emath.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:503` |
+| `0x1008448ac` | `ClefSelectionControl::GetClefIDFromFrameID(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [503](../../../source-files/503-emath.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:503` |
+| `0x10084493c` | `ClefSelectionControl::SelectClef(EDLG, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [503](../../../source-files/503-emath.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:503` |
+| `0x1008449c0` | `ClefSelectionControl::SelectClefFromClefID(EDLG, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [503](../../../source-files/503-emath.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:503` |
+| `0x100844a30` | `ClefSelectionControl::EnableClefButtons(EDLG, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [503](../../../source-files/503-emath.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:503` |
 
 <a id="header"></a>
 

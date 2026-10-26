@@ -1,10 +1,14 @@
 # `TMutableString`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | constructor 8, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028cd8f8`, 6 slots in its first group | decoded vtable |
 | Base classes | `TString` (public) | typeinfo |
@@ -29,13 +33,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1000248cc` | `TMutableString::TMutableString(long)` | constructor | none | `a1` **slots** | [13](../../../source-files/013-MusicWindowController.mm.md) |
-| `0x10002493c` | `TMutableString::TMutableString(char const*, long, unsigned int)` | constructor | none | `a1`, `a2`, `a3` **slots** | [13](../../../source-files/013-MusicWindowController.mm.md) |
-| `0x1000249cc` | `TMutableString::TMutableString(unsigned short const*, long, long)` | constructor | none | `a1`, `a2`, `a3` **slots** | [13](../../../source-files/013-MusicWindowController.mm.md) |
-| `0x100024a5c` | `TMutableString::TMutableString(__CFString const*, long, CFOwnership)` | constructor | none | `a1`, `a2`, `a3` **slots** | [13](../../../source-files/013-MusicWindowController.mm.md) |
-| `0x100024afc` | `TMutableString::~TMutableString()` | destructor | none | none | [13](../../../source-files/013-MusicWindowController.mm.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1000248cc` | `TMutableString::TMutableString(long)` | constructor | none | `a1` **slots** | [13](../../../source-files/013-MusicWindowController.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:13` |
+| `0x10002493c` | `TMutableString::TMutableString(char const*, long, unsigned int)` | constructor | none | `a1`, `a2`, `a3` **slots** | [13](../../../source-files/013-MusicWindowController.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:13` |
+| `0x1000249cc` | `TMutableString::TMutableString(unsigned short const*, long, long)` | constructor | none | `a1`, `a2`, `a3` **slots** | [13](../../../source-files/013-MusicWindowController.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:13` |
+| `0x100024a5c` | `TMutableString::TMutableString(__CFString const*, long, CFOwnership)` | constructor | none | `a1`, `a2`, `a3` **slots** | [13](../../../source-files/013-MusicWindowController.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:13` |
+| `0x100024afc` | `TMutableString::~TMutableString()` | destructor | none | none | [13](../../../source-files/013-MusicWindowController.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:13` |
 
 <a id="header"></a>
 

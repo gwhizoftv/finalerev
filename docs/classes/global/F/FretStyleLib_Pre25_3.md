@@ -1,10 +1,14 @@
 # `FretStyleLib_Pre25_3`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | destructor 3, method 3, constructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 40 bytes (allocation) | `operator new(40)` before its constructor |
 | Polymorphic | yes: vtable `0x1028e67a8`, 6 slots in its first group | decoded vtable |
 | Base classes | `LIBPACKET` (public) | typeinfo |
@@ -29,15 +33,15 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10013ab50` | `FretStyleLib_Pre25_3::ReverseBytes()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x1003b1d74` | `FretStyleLib_Pre25_3::FretStyleLib_Pre25_3()` | constructor | none | none | [217](../../../source-files/217-LIBROTS.CPP.md) |
-| `0x1003b1da0` | `FretStyleLib_Pre25_3::FretStyleLib_Pre25_3(FretStyleLib_Pre25_3 const&)` | constructor | none | `a1` **slots** | [217](../../../source-files/217-LIBROTS.CPP.md) |
-| `0x1003b1ddc` | `FretStyleLib_Pre25_3::~FretStyleLib_Pre25_3()` | destructor | none | none | [217](../../../source-files/217-LIBROTS.CPP.md) |
-| `0x1003b1de4` | `FretStyleLib_Pre25_3::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [217](../../../source-files/217-LIBROTS.CPP.md) |
-| `0x1003b1eb0` | `FretStyleLib_Pre25_3::ReadLibDependencies(LIBFILE&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [217](../../../source-files/217-LIBROTS.CPP.md) |
-| `0x1003b26dc` | `FretStyleLib_Pre25_3::CloneLibPacket() const` | method | `unknown_return_t` **slot** | none | [217](../../../source-files/217-LIBROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10013ab50` | `FretStyleLib_Pre25_3::ReverseBytes()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce), [TinyXML](../../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x1003b1d74` | `FretStyleLib_Pre25_3::FretStyleLib_Pre25_3()` | constructor | none | none | [217](../../../source-files/217-LIBROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:217` |
+| `0x1003b1da0` | `FretStyleLib_Pre25_3::FretStyleLib_Pre25_3(FretStyleLib_Pre25_3 const&)` | constructor | none | `a1` **slots** | [217](../../../source-files/217-LIBROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:217` |
+| `0x1003b1ddc` | `FretStyleLib_Pre25_3::~FretStyleLib_Pre25_3()` | destructor | none | none | [217](../../../source-files/217-LIBROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:217` |
+| `0x1003b1de4` | `FretStyleLib_Pre25_3::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [217](../../../source-files/217-LIBROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:217` |
+| `0x1003b1eb0` | `FretStyleLib_Pre25_3::ReadLibDependencies(LIBFILE&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [217](../../../source-files/217-LIBROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:217` |
+| `0x1003b26dc` | `FretStyleLib_Pre25_3::CloneLibPacket() const` | method | `unknown_return_t` **slot** | none | [217](../../../source-files/217-LIBROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:217` |
 
 ## Static members
 

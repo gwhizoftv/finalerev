@@ -1,10 +1,14 @@
 # `fcdlg::FCDisplayColorsOptionsPage`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 8, destructor 3, constructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 104 bytes | |
 | Polymorphic | yes: vtable `0x1028f9fd0`, 86 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinOptionPropertyPage` (public) | typeinfo |
@@ -117,18 +121,18 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1006be1e0` | `fcdlg::FCDisplayColorsOptionsPage::FCDisplayColorsOptionsPage()` | constructor | none | none | [400](../../source-files/400-DisplayColorsOptionsPage.cpp.md) |
-| `0x1006be2c0` | `fcdlg::FCDisplayColorsOptionsPage::~FCDisplayColorsOptionsPage()` | destructor | none | none | [400](../../source-files/400-DisplayColorsOptionsPage.cpp.md) |
-| `0x1006be330` | `fcdlg::FCDisplayColorsOptionsPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [400](../../source-files/400-DisplayColorsOptionsPage.cpp.md) |
-| `0x1006be334` | `fcdlg::FCDisplayColorsOptionsPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [400](../../source-files/400-DisplayColorsOptionsPage.cpp.md) |
-| `0x1006be434` | `fcdlg::FCDisplayColorsOptionsPage::OnUseScoreColorsClicked()` | method | `unknown_return_t` **slot** | none | [400](../../source-files/400-DisplayColorsOptionsPage.cpp.md) |
-| `0x1006be4e4` | `fcdlg::FCDisplayColorsOptionsPage::OnColorChanged(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [400](../../source-files/400-DisplayColorsOptionsPage.cpp.md) |
-| `0x1006be618` | `fcdlg::FCDisplayColorsOptionsPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [400](../../source-files/400-DisplayColorsOptionsPage.cpp.md) |
-| `0x1006be6c4` | `fcdlg::FCDisplayColorsOptionsPage::OnOK()` | method | `unknown_return_t` **slot** | none | [400](../../source-files/400-DisplayColorsOptionsPage.cpp.md) |
-| `0x1006be718` | `fcdlg::FCDisplayColorsOptionsPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [400](../../source-files/400-DisplayColorsOptionsPage.cpp.md) |
-| `0x1006be900` | `fcdlg::FCDisplayColorsOptionsPage::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [400](../../source-files/400-DisplayColorsOptionsPage.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1006be1e0` | `fcdlg::FCDisplayColorsOptionsPage::FCDisplayColorsOptionsPage()` | constructor | none | none | [400](../../source-files/400-DisplayColorsOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:400` |
+| `0x1006be2c0` | `fcdlg::FCDisplayColorsOptionsPage::~FCDisplayColorsOptionsPage()` | destructor | none | none | [400](../../source-files/400-DisplayColorsOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:400` |
+| `0x1006be330` | `fcdlg::FCDisplayColorsOptionsPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [400](../../source-files/400-DisplayColorsOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:400` |
+| `0x1006be334` | `fcdlg::FCDisplayColorsOptionsPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [400](../../source-files/400-DisplayColorsOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:400` |
+| `0x1006be434` | `fcdlg::FCDisplayColorsOptionsPage::OnUseScoreColorsClicked()` | method | `unknown_return_t` **slot** | none | [400](../../source-files/400-DisplayColorsOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:400` |
+| `0x1006be4e4` | `fcdlg::FCDisplayColorsOptionsPage::OnColorChanged(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [400](../../source-files/400-DisplayColorsOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:400` |
+| `0x1006be618` | `fcdlg::FCDisplayColorsOptionsPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [400](../../source-files/400-DisplayColorsOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:400` |
+| `0x1006be6c4` | `fcdlg::FCDisplayColorsOptionsPage::OnOK()` | method | `unknown_return_t` **slot** | none | [400](../../source-files/400-DisplayColorsOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:400` |
+| `0x1006be718` | `fcdlg::FCDisplayColorsOptionsPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [400](../../source-files/400-DisplayColorsOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:400` |
+| `0x1006be900` | `fcdlg::FCDisplayColorsOptionsPage::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [400](../../source-files/400-DisplayColorsOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:400` |
 
 <a id="header"></a>
 

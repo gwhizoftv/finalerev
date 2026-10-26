@@ -1,10 +1,14 @@
 # `FCNoteColors`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 15, constructor 2, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 74 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -28,26 +32,26 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100925e30` | `FCNoteColors::InitNoteColors()` | method | `unknown_return_t` **slot** | none | [558](../../../source-files/558-ChordKeydown.cpp.md) |
-| `0x100925e84` | `FCNoteColors::FCNoteColors()` | constructor | none | none | [558](../../../source-files/558-ChordKeydown.cpp.md) |
-| `0x100925ea8` | `FCNoteColors::SetNoteColor(int, ECOLOR const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [558](../../../source-files/558-ChordKeydown.cpp.md) |
-| `0x100925ed0` | `FCNoteColors::GetNoteColor(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [558](../../../source-files/558-ChordKeydown.cpp.md) |
-| `0x100925f24` | `FCNoteColors::FCNoteColors(char const*)` | constructor | none | `a1` **slots** | [558](../../../source-files/558-ChordKeydown.cpp.md) |
-| `0x100925f38` | `FCNoteColors::operator=(FCNoteColors const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [558](../../../source-files/558-ChordKeydown.cpp.md) |
-| `0x100925f80` | `FCNoteColors::GetRawRed(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [558](../../../source-files/558-ChordKeydown.cpp.md) |
-| `0x100925f9c` | `FCNoteColors::GetRawGreen(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [558](../../../source-files/558-ChordKeydown.cpp.md) |
-| `0x100925fb8` | `FCNoteColors::GetRawBlue(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [558](../../../source-files/558-ChordKeydown.cpp.md) |
-| `0x100925fd4` | `FCNoteColors::GetMIDIKeyNumberColor(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [558](../../../source-files/558-ChordKeydown.cpp.md) |
-| `0x10092604c` | `FCNoteColors::GetDefaultColors(ECOLOR*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [558](../../../source-files/558-ChordKeydown.cpp.md) |
-| `0x10092612c` | `FCNoteColors::GetPassPercent(int, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [558](../../../source-files/558-ChordKeydown.cpp.md) |
-| `0x100926174` | `FCNoteColors::GetNumberDrawPasses(bool, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [558](../../../source-files/558-ChordKeydown.cpp.md) |
-| `0x10098e66c` | `FCNoteColors::GetNoteColorSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [573](../../../source-files/573-NoteRestOptions.cpp.md) |
-| `0x10098e6b0` | `FCNoteColors::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [573](../../../source-files/573-NoteRestOptions.cpp.md) |
-| `0x10098e818` | `FCNoteColors::SetRawRed(FCNoteColors&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [573](../../../source-files/573-NoteRestOptions.cpp.md) |
-| `0x10098e850` | `FCNoteColors::SetRawBlue(FCNoteColors&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [573](../../../source-files/573-NoteRestOptions.cpp.md) |
-| `0x10098e888` | `FCNoteColors::SetRawGreen(FCNoteColors&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [573](../../../source-files/573-NoteRestOptions.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100925e30` | `FCNoteColors::InitNoteColors()` | method | `unknown_return_t` **slot** | none | [558](../../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:558` |
+| `0x100925e84` | `FCNoteColors::FCNoteColors()` | constructor | none | none | [558](../../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:558` |
+| `0x100925ea8` | `FCNoteColors::SetNoteColor(int, ECOLOR const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [558](../../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:558` |
+| `0x100925ed0` | `FCNoteColors::GetNoteColor(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [558](../../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:558` |
+| `0x100925f24` | `FCNoteColors::FCNoteColors(char const*)` | constructor | none | `a1` **slots** | [558](../../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:558` |
+| `0x100925f38` | `FCNoteColors::operator=(FCNoteColors const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [558](../../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:558` |
+| `0x100925f80` | `FCNoteColors::GetRawRed(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [558](../../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:558` |
+| `0x100925f9c` | `FCNoteColors::GetRawGreen(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [558](../../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:558` |
+| `0x100925fb8` | `FCNoteColors::GetRawBlue(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [558](../../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:558` |
+| `0x100925fd4` | `FCNoteColors::GetMIDIKeyNumberColor(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [558](../../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:558` |
+| `0x10092604c` | `FCNoteColors::GetDefaultColors(ECOLOR*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [558](../../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:558` |
+| `0x10092612c` | `FCNoteColors::GetPassPercent(int, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [558](../../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:558` |
+| `0x100926174` | `FCNoteColors::GetNumberDrawPasses(bool, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [558](../../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:558` |
+| `0x10098e66c` | `FCNoteColors::GetNoteColorSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [573](../../../source-files/573-NoteRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:573` |
+| `0x10098e6b0` | `FCNoteColors::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [573](../../../source-files/573-NoteRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:573` |
+| `0x10098e818` | `FCNoteColors::SetRawRed(FCNoteColors&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [573](../../../source-files/573-NoteRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:573` |
+| `0x10098e850` | `FCNoteColors::SetRawBlue(FCNoteColors&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [573](../../../source-files/573-NoteRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:573` |
+| `0x10098e888` | `FCNoteColors::SetRawGreen(FCNoteColors&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [573](../../../source-files/573-NoteRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:573` |
 
 ## Static members
 

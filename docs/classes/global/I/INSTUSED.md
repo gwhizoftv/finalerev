@@ -1,10 +1,14 @@
 # `INSTUSED`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 35, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 24 bytes (exact) | `std::vector<INSTUSED>` holds `SIZE_MAX / 24` |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -32,44 +36,44 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1005db628` | `INSTUSED::GetInstUsedSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [335](../../../source-files/335-InstUsedMarkup.cpp.md) |
-| `0x1005db66c` | `INSTUSED::SetInst(INSTUSED&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [335](../../../source-files/335-InstUsedMarkup.cpp.md) |
-| `0x1005db6a4` | `INSTUSED::SetTrackType(INSTUSED&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [335](../../../source-files/335-InstUsedMarkup.cpp.md) |
-| `0x1005db728` | `INSTUSED::SetDistFromTop(INSTUSED&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [335](../../../source-files/335-InstUsedMarkup.cpp.md) |
-| `0x1005db760` | `INSTUSED::SetRange(INSTUSED&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [335](../../../source-files/335-InstUsedMarkup.cpp.md) |
-| `0x1005db8b4` | `INSTUSED::SetStartMeas(INSTUSED&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [335](../../../source-files/335-InstUsedMarkup.cpp.md) |
-| `0x1005db8ec` | `INSTUSED::SetStartEdu(INSTUSED&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [335](../../../source-files/335-InstUsedMarkup.cpp.md) |
-| `0x1005db924` | `INSTUSED::SetEndMeas(INSTUSED&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [335](../../../source-files/335-InstUsedMarkup.cpp.md) |
-| `0x1005db95c` | `INSTUSED::SetEndEdu(INSTUSED&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [335](../../../source-files/335-InstUsedMarkup.cpp.md) |
-| `0x1005db994` | `INSTUSED::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [335](../../../source-files/335-InstUsedMarkup.cpp.md) |
-| `0x1005dbcc8` | `INSTUSED::CreateInstUsed(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [335](../../../source-files/335-InstUsedMarkup.cpp.md) |
-| `0x1005dbe98` | `INSTUSED::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [335](../../../source-files/335-InstUsedMarkup.cpp.md) |
-| `0x1005dbf44` | `INSTUSED::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [335](../../../source-files/335-InstUsedMarkup.cpp.md) |
-| `0x100646a68` | `INSTUSED::LoadInstUsed(unsigned short, short, short*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) |
-| `0x100646a80` | `INSTUSED::INSTUSED(unsigned short, short)` | constructor | none | `a1`, `a2` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) |
-| `0x100646ac0` | `INSTUSED::LoadInstUsed(unsigned short, short, short, short*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) |
-| `0x100646b68` | `INSTUSED::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) |
-| `0x100646bac` | `INSTUSED::SaveInstUsed(unsigned short, short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) |
-| `0x100646bc8` | `INSTUSED::SaveInstUsed(unsigned short, short, short, bool, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) |
-| `0x100646ea0` | `INSTUSED::IsStudioViewStyleIUCmper(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) |
-| `0x100646eb4` | `INSTUSED::Exist(unsigned short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) |
-| `0x100646ed4` | `INSTUSED::SetIUTrackType(IU_TRACK_TYPE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) |
-| `0x100646ee8` | `INSTUSED::GetIUTrackType() const` | method | `unknown_return_t` **slot** | none | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) |
-| `0x100646ef8` | `INSTUSED::ExistPart(unsigned short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) |
-| `0x100646f1c` | `INSTUSED::Delete(unsigned short, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) |
-| `0x100647094` | `INSTUSED::Delete(unsigned short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) |
-| `0x1006470f8` | `INSTUSED::DeleteRange(unsigned short, unsigned short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) |
-| `0x100647198` | `INSTUSED::IsScrollViewStyleIUCmper(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) |
-| `0x1006471b8` | `INSTUSED::GetMatchingStudioViewStyleIUCmper(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) |
-| `0x100647230` | `INSTUSED::GetMatchingScrollViewStyleIUCmper(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) |
-| `0x1006472a0` | `INSTUSED::DuplicateIULISTForStudio(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) |
-| `0x100647394` | `INSTUSED::RespaceStudioIUList(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) |
-| `0x1008957a4` | `INSTUSED::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x100899c44` | `INSTUSED::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x10089f13c` | `INSTUSED::FX_PreviousEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x1008a0e44` | `INSTUSED::FX_NextEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1005db628` | `INSTUSED::GetInstUsedSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [335](../../../source-files/335-InstUsedMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:335` |
+| `0x1005db66c` | `INSTUSED::SetInst(INSTUSED&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [335](../../../source-files/335-InstUsedMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:335` |
+| `0x1005db6a4` | `INSTUSED::SetTrackType(INSTUSED&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [335](../../../source-files/335-InstUsedMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:335` |
+| `0x1005db728` | `INSTUSED::SetDistFromTop(INSTUSED&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [335](../../../source-files/335-InstUsedMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:335` |
+| `0x1005db760` | `INSTUSED::SetRange(INSTUSED&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [335](../../../source-files/335-InstUsedMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:335` |
+| `0x1005db8b4` | `INSTUSED::SetStartMeas(INSTUSED&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [335](../../../source-files/335-InstUsedMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:335` |
+| `0x1005db8ec` | `INSTUSED::SetStartEdu(INSTUSED&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [335](../../../source-files/335-InstUsedMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:335` |
+| `0x1005db924` | `INSTUSED::SetEndMeas(INSTUSED&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [335](../../../source-files/335-InstUsedMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:335` |
+| `0x1005db95c` | `INSTUSED::SetEndEdu(INSTUSED&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [335](../../../source-files/335-InstUsedMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:335` |
+| `0x1005db994` | `INSTUSED::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [335](../../../source-files/335-InstUsedMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:335` |
+| `0x1005dbcc8` | `INSTUSED::CreateInstUsed(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [335](../../../source-files/335-InstUsedMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:335` |
+| `0x1005dbe98` | `INSTUSED::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [335](../../../source-files/335-InstUsedMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:335` |
+| `0x1005dbf44` | `INSTUSED::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [335](../../../source-files/335-InstUsedMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:335` |
+| `0x100646a68` | `INSTUSED::LoadInstUsed(unsigned short, short, short*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:367` |
+| `0x100646a80` | `INSTUSED::INSTUSED(unsigned short, short)` | constructor | none | `a1`, `a2` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:367` |
+| `0x100646ac0` | `INSTUSED::LoadInstUsed(unsigned short, short, short, short*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:367` |
+| `0x100646b68` | `INSTUSED::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:367` |
+| `0x100646bac` | `INSTUSED::SaveInstUsed(unsigned short, short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:367` |
+| `0x100646bc8` | `INSTUSED::SaveInstUsed(unsigned short, short, short, bool, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:367` |
+| `0x100646ea0` | `INSTUSED::IsStudioViewStyleIUCmper(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:367` |
+| `0x100646eb4` | `INSTUSED::Exist(unsigned short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:367` |
+| `0x100646ed4` | `INSTUSED::SetIUTrackType(IU_TRACK_TYPE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:367` |
+| `0x100646ee8` | `INSTUSED::GetIUTrackType() const` | method | `unknown_return_t` **slot** | none | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:367` |
+| `0x100646ef8` | `INSTUSED::ExistPart(unsigned short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:367` |
+| `0x100646f1c` | `INSTUSED::Delete(unsigned short, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:367` |
+| `0x100647094` | `INSTUSED::Delete(unsigned short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:367` |
+| `0x1006470f8` | `INSTUSED::DeleteRange(unsigned short, unsigned short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:367` |
+| `0x100647198` | `INSTUSED::IsScrollViewStyleIUCmper(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:367` |
+| `0x1006471b8` | `INSTUSED::GetMatchingStudioViewStyleIUCmper(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:367` |
+| `0x100647230` | `INSTUSED::GetMatchingScrollViewStyleIUCmper(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:367` |
+| `0x1006472a0` | `INSTUSED::DuplicateIULISTForStudio(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:367` |
+| `0x100647394` | `INSTUSED::RespaceStudioIUList(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:367` |
+| `0x1008957a4` | `INSTUSED::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x100899c44` | `INSTUSED::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x10089f13c` | `INSTUSED::FX_PreviousEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x1008a0e44` | `INSTUSED::FX_NextEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
 
 ## Static members
 

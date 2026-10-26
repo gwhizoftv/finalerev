@@ -1,10 +1,14 @@
 # `edb::PresetList`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 15, constructor 2, destructor 2, operator 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 32 bytes | |
 | Polymorphic | yes: vtable `0x1028f8ae8`, 2 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -33,26 +37,26 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10015b8dc` | `edb::PresetList::LoadPreset(unsigned short, edb::PresetRecord&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [77](../../source-files/077-HP_Options_MIDI.cpp.md) |
-| `0x10015b944` | `edb::PresetList::CreatePreset(unsigned short, edb::PresetRecord const&, edb::UndoTransactionList&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [77](../../source-files/077-HP_Options_MIDI.cpp.md) |
-| `0x10015ba04` | `edb::PresetList::CreatePreset(edb::PresetRecord const&, edb::UndoTransactionList&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [77](../../source-files/077-HP_Options_MIDI.cpp.md) |
-| `0x10015ba80` | `edb::PresetList::SavePreset(unsigned short, edb::PresetRecord const&, edb::UndoTransactionList&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [77](../../source-files/077-HP_Options_MIDI.cpp.md) |
-| `0x10015bb58` | `edb::PresetList::SavePreset(unsigned short, edb::PresetRecord const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [77](../../source-files/077-HP_Options_MIDI.cpp.md) |
-| `0x10015bc08` | `edb::PresetList::DeletePreset(unsigned short, edb::UndoTransactionList&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [77](../../source-files/077-HP_Options_MIDI.cpp.md) |
-| `0x10015bcdc` | `edb::PresetList::DeletePreset(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [77](../../source-files/077-HP_Options_MIDI.cpp.md) |
-| `0x10015bd40` | `edb::PresetList::GetRecordCount() const` | method | `unknown_return_t` **slot** | none | [77](../../source-files/077-HP_Options_MIDI.cpp.md) |
-| `0x10015bd48` | `edb::PresetList::NextPreset(ENIGMAFILE&, unsigned short&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [77](../../source-files/077-HP_Options_MIDI.cpp.md) |
-| `0x10015be10` | `edb::PresetList::MarkAllPresetsAsShallowCopy()` | method | `unknown_return_t` **slot** | none | [77](../../source-files/077-HP_Options_MIDI.cpp.md) |
-| `0x10015be80` | `edb::PresetList::PresetList(edb::PresetList const&)` | constructor | none | `a1` **slots** | [77](../../source-files/077-HP_Options_MIDI.cpp.md) |
-| `0x10015bf64` | `edb::PresetList::operator=(edb::PresetList const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [77](../../source-files/077-HP_Options_MIDI.cpp.md) |
-| `0x10015bfa0` | `edb::PresetList::DeleteAllPresetRecords()` | method | `unknown_return_t` **slot** | none | [77](../../source-files/077-HP_Options_MIDI.cpp.md) |
-| `0x10015c04c` | `edb::PresetList::GetNextPresetCmper(unsigned short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [77](../../source-files/077-HP_Options_MIDI.cpp.md) |
-| `0x10015c10c` | `edb::PresetList::GetObjectSize() const` | method | `unknown_return_t` **slot** | none | [77](../../source-files/077-HP_Options_MIDI.cpp.md) |
-| `0x10015c120` | `edb::PresetList::GetObjectCount() const` | method | `unknown_return_t` **slot** | none | [77](../../source-files/077-HP_Options_MIDI.cpp.md) |
-| `0x10015c12c` | `edb::PresetList::GetObjectSlack() const` | method | `unknown_return_t` **slot** | none | [77](../../source-files/077-HP_Options_MIDI.cpp.md) |
-| `0x10068c988` | `edb::PresetList::~PresetList()` | destructor | none | none | [388](../../source-files/388-edbDocList.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10015b8dc` | `edb::PresetList::LoadPreset(unsigned short, edb::PresetRecord&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [77](../../source-files/077-HP_Options_MIDI.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:77` |
+| `0x10015b944` | `edb::PresetList::CreatePreset(unsigned short, edb::PresetRecord const&, edb::UndoTransactionList&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [77](../../source-files/077-HP_Options_MIDI.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:77` |
+| `0x10015ba04` | `edb::PresetList::CreatePreset(edb::PresetRecord const&, edb::UndoTransactionList&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [77](../../source-files/077-HP_Options_MIDI.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:77` |
+| `0x10015ba80` | `edb::PresetList::SavePreset(unsigned short, edb::PresetRecord const&, edb::UndoTransactionList&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [77](../../source-files/077-HP_Options_MIDI.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:77` |
+| `0x10015bb58` | `edb::PresetList::SavePreset(unsigned short, edb::PresetRecord const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [77](../../source-files/077-HP_Options_MIDI.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:77` |
+| `0x10015bc08` | `edb::PresetList::DeletePreset(unsigned short, edb::UndoTransactionList&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [77](../../source-files/077-HP_Options_MIDI.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:77` |
+| `0x10015bcdc` | `edb::PresetList::DeletePreset(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [77](../../source-files/077-HP_Options_MIDI.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:77` |
+| `0x10015bd40` | `edb::PresetList::GetRecordCount() const` | method | `unknown_return_t` **slot** | none | [77](../../source-files/077-HP_Options_MIDI.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:77` |
+| `0x10015bd48` | `edb::PresetList::NextPreset(ENIGMAFILE&, unsigned short&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [77](../../source-files/077-HP_Options_MIDI.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:77` |
+| `0x10015be10` | `edb::PresetList::MarkAllPresetsAsShallowCopy()` | method | `unknown_return_t` **slot** | none | [77](../../source-files/077-HP_Options_MIDI.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:77` |
+| `0x10015be80` | `edb::PresetList::PresetList(edb::PresetList const&)` | constructor | none | `a1` **slots** | [77](../../source-files/077-HP_Options_MIDI.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:77` |
+| `0x10015bf64` | `edb::PresetList::operator=(edb::PresetList const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [77](../../source-files/077-HP_Options_MIDI.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:77` |
+| `0x10015bfa0` | `edb::PresetList::DeleteAllPresetRecords()` | method | `unknown_return_t` **slot** | none | [77](../../source-files/077-HP_Options_MIDI.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:77` |
+| `0x10015c04c` | `edb::PresetList::GetNextPresetCmper(unsigned short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [77](../../source-files/077-HP_Options_MIDI.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:77` |
+| `0x10015c10c` | `edb::PresetList::GetObjectSize() const` | method | `unknown_return_t` **slot** | none | [77](../../source-files/077-HP_Options_MIDI.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:77` |
+| `0x10015c120` | `edb::PresetList::GetObjectCount() const` | method | `unknown_return_t` **slot** | none | [77](../../source-files/077-HP_Options_MIDI.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:77` |
+| `0x10015c12c` | `edb::PresetList::GetObjectSlack() const` | method | `unknown_return_t` **slot** | none | [77](../../source-files/077-HP_Options_MIDI.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:77` |
+| `0x10068c988` | `edb::PresetList::~PresetList()` | destructor | none | none | [388](../../source-files/388-edbDocList.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:388` |
 
 <a id="header"></a>
 

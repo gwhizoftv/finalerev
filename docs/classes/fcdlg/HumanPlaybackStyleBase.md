@@ -1,10 +1,14 @@
 # `fcdlg::HumanPlaybackStyleBase`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 8, destructor 3, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028d84d0`, 77 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinaleDialog` (public) | typeinfo |
@@ -100,18 +104,18 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1001bf844` | `fcdlg::HumanPlaybackStyleBase::HumanPlaybackStyleBase(unsigned int, EWND)` | constructor | none | `a1`, `a2` **slots** | [97](../../source-files/097-HumanPlaybackStyleBase.cpp.md) |
-| `0x1001bf8a4` | `fcdlg::HumanPlaybackStyleBase::~HumanPlaybackStyleBase()` | destructor | none | none | [97](../../source-files/097-HumanPlaybackStyleBase.cpp.md) |
-| `0x1001bf938` | `fcdlg::HumanPlaybackStyleBase::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [97](../../source-files/097-HumanPlaybackStyleBase.cpp.md) |
-| `0x1001bf9d0` | `fcdlg::HumanPlaybackStyleBase::SetupLongShortRadios()` | method | `unknown_return_t` **slot** | none | [97](../../source-files/097-HumanPlaybackStyleBase.cpp.md) |
-| `0x1001bfa7c` | `fcdlg::HumanPlaybackStyleBase::UpdateSliderValues(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [97](../../source-files/097-HumanPlaybackStyleBase.cpp.md) |
-| `0x1001bfaec` | `fcdlg::HumanPlaybackStyleBase::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [97](../../source-files/097-HumanPlaybackStyleBase.cpp.md) |
-| `0x1001bfaf4` | `fcdlg::HumanPlaybackStyleBase::OnOK()` | method | `unknown_return_t` **slot** | none | [97](../../source-files/097-HumanPlaybackStyleBase.cpp.md) |
-| `0x1001bfb58` | `fcdlg::HumanPlaybackStyleBase::OnCancel()` | method | `unknown_return_t` **slot** | none | [97](../../source-files/097-HumanPlaybackStyleBase.cpp.md) |
-| `0x1001bfbbc` | `fcdlg::HumanPlaybackStyleBase::SetupDialog()` | method | `unknown_return_t` **slot** | none | [97](../../source-files/097-HumanPlaybackStyleBase.cpp.md) |
-| `0x1001c00fc` | `fcdlg::HumanPlaybackStyleBase::UpdateCustomHP()` | method | `unknown_return_t` **slot** | none | [97](../../source-files/097-HumanPlaybackStyleBase.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1001bf844` | `fcdlg::HumanPlaybackStyleBase::HumanPlaybackStyleBase(unsigned int, EWND)` | constructor | none | `a1`, `a2` **slots** | [97](../../source-files/097-HumanPlaybackStyleBase.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:97` |
+| `0x1001bf8a4` | `fcdlg::HumanPlaybackStyleBase::~HumanPlaybackStyleBase()` | destructor | none | none | [97](../../source-files/097-HumanPlaybackStyleBase.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:97` |
+| `0x1001bf938` | `fcdlg::HumanPlaybackStyleBase::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [97](../../source-files/097-HumanPlaybackStyleBase.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:97` |
+| `0x1001bf9d0` | `fcdlg::HumanPlaybackStyleBase::SetupLongShortRadios()` | method | `unknown_return_t` **slot** | none | [97](../../source-files/097-HumanPlaybackStyleBase.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:97` |
+| `0x1001bfa7c` | `fcdlg::HumanPlaybackStyleBase::UpdateSliderValues(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [97](../../source-files/097-HumanPlaybackStyleBase.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:97` |
+| `0x1001bfaec` | `fcdlg::HumanPlaybackStyleBase::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [97](../../source-files/097-HumanPlaybackStyleBase.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:97` |
+| `0x1001bfaf4` | `fcdlg::HumanPlaybackStyleBase::OnOK()` | method | `unknown_return_t` **slot** | none | [97](../../source-files/097-HumanPlaybackStyleBase.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:97` |
+| `0x1001bfb58` | `fcdlg::HumanPlaybackStyleBase::OnCancel()` | method | `unknown_return_t` **slot** | none | [97](../../source-files/097-HumanPlaybackStyleBase.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:97` |
+| `0x1001bfbbc` | `fcdlg::HumanPlaybackStyleBase::SetupDialog()` | method | `unknown_return_t` **slot** | none | [97](../../source-files/097-HumanPlaybackStyleBase.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:97` |
+| `0x1001c00fc` | `fcdlg::HumanPlaybackStyleBase::UpdateCustomHP()` | method | `unknown_return_t` **slot** | none | [97](../../source-files/097-HumanPlaybackStyleBase.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:97` |
 
 <a id="header"></a>
 

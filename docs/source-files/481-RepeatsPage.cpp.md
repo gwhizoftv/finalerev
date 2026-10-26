@@ -1,5 +1,7 @@
 # RepeatsPage.cpp
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 481 of 635 · previous: [SHDESBOX.CPP](480-SHDESBOX.CPP.md) · next: [EPageMgr.cpp](482-EPageMgr.cpp.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 29 (29 names) |
 | Static initializer | `__GLOBAL__sub_I_RepeatsPage.cpp` at `0x1007ee5cc`, 592 bytes |
 | Types | static initializer 1, constructor 2, destructor 3, method 19, C function 4 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 35 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 24, file-local 5 |
 | Main owners | `fcdlg::FCRepeatsPage` 24, (unqualified) 5 |
 | Cold parts at the end of the code | 6 (216 bytes) |
@@ -22,50 +26,50 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x1007ed328` | 172 | constructor | hidden | `fcdlg::FCRepeatsPage::FCRepeatsPage()` | none (constructor) | none |
-| `0x1007ed3d4` | 568 | method | hidden | `fcdlg::FCRepeatsPage::LoadRepeatSettings()` | — | none |
-| `0x1007ed60c` | 4 | constructor | hidden | `fcdlg::FCRepeatsPage::FCRepeatsPage()` | none (constructor) | none |
-| `0x1007ed610` | 92 | destructor | hidden | `fcdlg::FCRepeatsPage::~FCRepeatsPage()` | none (destructor) | none |
-| `0x1007ed66c` | 4 | destructor | hidden | `fcdlg::FCRepeatsPage::~FCRepeatsPage()` | none (destructor) | none |
-| `0x1007ed670` | 20 | destructor | hidden | `fcdlg::FCRepeatsPage::~FCRepeatsPage()` | none (destructor) | none |
-| `0x1007ed684` | 4 | method | hidden | `fcdlg::FCRepeatsPage::DoDataExchange(void*)` | — | 1. `void*` |
-| `0x1007ed688` | 204 | method | hidden | `fcdlg::FCRepeatsPage::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
-| `0x1007ed754` | 192 | method | hidden | `fcdlg::FCRepeatsPage::OnCharSelect()` | — | none |
-| `0x1007ed814` | 72 | method | hidden | `fcdlg::FCRepeatsPage::OnRepeatEndings()` | — | none |
-| `0x1007ed85c` | 116 | method | hidden | `fcdlg::FCRepeatsPage::wingStyleButtonsHandler(short)` | — | 1. `short` |
-| `0x1007ed8d0` | 116 | method | hidden | `fcdlg::FCRepeatsPage::backToBackStyleButtonsHandler(short)` | — | 1. `short` |
-| `0x1007ed944` | 124 | method | hidden | `fcdlg::FCRepeatsPage::OnDoptShowonChanged()` | — | none |
-| `0x1007ed9c0` | 156 | method | hidden | `fcdlg::FCRepeatsPage::OnDoptShowonEdit()` | — | none |
-| `0x1007eda5c` | 164 | method | hidden | `fcdlg::FCRepeatsPage::OnDoptShowonPopup()` | — | none |
-| `0x1007edb00` | 4 | method | hidden | `fcdlg::FCRepeatsPage::OnOK()` | — | none |
-| `0x1007edb04` | 848 | method | hidden | `fcdlg::FCRepeatsPage::SaveSettings()` | — | none |
-| `0x1007ede54` | 36 | method | hidden | `fcdlg::FCRepeatsPage::OnSetActive()` | — | none |
-| `0x1007ede78` | 944 | method | hidden | `fcdlg::FCRepeatsPage::InstallSettings()` | — | none |
-| `0x1007ee228` | 24 | method | hidden | `fcdlg::FCRepeatsPage::OnKillActive()` | — | none |
-| `0x1007ee240` | 512 | method | hidden | `fcdlg::FCRepeatsPage::ExtractSettings()` | — | none |
-| `0x1007ee440` | 52 | method | hidden | `fcdlg::FCRepeatsPage::OnReset()` | — | none |
-| `0x1007ee474` | 292 | method | hidden | `fcdlg::FCRepeatsPage::ResetSettings()` | — | none |
-| `0x1007ee598` | 4 | method | hidden | `fcdlg::FCRepeatsPage::LoadSettings()` | — | none |
-| `0x1007ee59c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
-| `0x1007ee5ac` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
-| `0x1007ee5bc` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
-| `0x1007ee5c4` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
-| `0x1007ee5cc` | 592 | static initializer | file-local | `__GLOBAL__sub_I_RepeatsPage.cpp` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1007ed328` | 172 | constructor | hidden | `fcdlg::FCRepeatsPage::FCRepeatsPage()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:481` |
+| `0x1007ed3d4` | 568 | method | hidden | `fcdlg::FCRepeatsPage::LoadRepeatSettings()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:481` |
+| `0x1007ed60c` | 4 | constructor | hidden | `fcdlg::FCRepeatsPage::FCRepeatsPage()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:481` |
+| `0x1007ed610` | 92 | destructor | hidden | `fcdlg::FCRepeatsPage::~FCRepeatsPage()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:481` |
+| `0x1007ed66c` | 4 | destructor | hidden | `fcdlg::FCRepeatsPage::~FCRepeatsPage()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:481` |
+| `0x1007ed670` | 20 | destructor | hidden | `fcdlg::FCRepeatsPage::~FCRepeatsPage()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:481` |
+| `0x1007ed684` | 4 | method | hidden | `fcdlg::FCRepeatsPage::DoDataExchange(void*)` | — | 1. `void*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:481` |
+| `0x1007ed688` | 204 | method | hidden | `fcdlg::FCRepeatsPage::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:481` |
+| `0x1007ed754` | 192 | method | hidden | `fcdlg::FCRepeatsPage::OnCharSelect()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:481` |
+| `0x1007ed814` | 72 | method | hidden | `fcdlg::FCRepeatsPage::OnRepeatEndings()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:481` |
+| `0x1007ed85c` | 116 | method | hidden | `fcdlg::FCRepeatsPage::wingStyleButtonsHandler(short)` | — | 1. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:481` |
+| `0x1007ed8d0` | 116 | method | hidden | `fcdlg::FCRepeatsPage::backToBackStyleButtonsHandler(short)` | — | 1. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:481` |
+| `0x1007ed944` | 124 | method | hidden | `fcdlg::FCRepeatsPage::OnDoptShowonChanged()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:481` |
+| `0x1007ed9c0` | 156 | method | hidden | `fcdlg::FCRepeatsPage::OnDoptShowonEdit()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:481` |
+| `0x1007eda5c` | 164 | method | hidden | `fcdlg::FCRepeatsPage::OnDoptShowonPopup()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:481` |
+| `0x1007edb00` | 4 | method | hidden | `fcdlg::FCRepeatsPage::OnOK()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:481` |
+| `0x1007edb04` | 848 | method | hidden | `fcdlg::FCRepeatsPage::SaveSettings()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:481` |
+| `0x1007ede54` | 36 | method | hidden | `fcdlg::FCRepeatsPage::OnSetActive()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:481` |
+| `0x1007ede78` | 944 | method | hidden | `fcdlg::FCRepeatsPage::InstallSettings()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:481` |
+| `0x1007ee228` | 24 | method | hidden | `fcdlg::FCRepeatsPage::OnKillActive()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:481` |
+| `0x1007ee240` | 512 | method | hidden | `fcdlg::FCRepeatsPage::ExtractSettings()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:481` |
+| `0x1007ee440` | 52 | method | hidden | `fcdlg::FCRepeatsPage::OnReset()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:481` |
+| `0x1007ee474` | 292 | method | hidden | `fcdlg::FCRepeatsPage::ResetSettings()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:481` |
+| `0x1007ee598` | 4 | method | hidden | `fcdlg::FCRepeatsPage::LoadSettings()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:481` |
+| `0x1007ee59c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:481` |
+| `0x1007ee5ac` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:481` |
+| `0x1007ee5bc` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:481` |
+| `0x1007ee5c4` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:481` |
+| `0x1007ee5cc` | 592 | static initializer | file-local | `__GLOBAL__sub_I_RepeatsPage.cpp` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:481` |
 
 ## Cold parts at the end of the code
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol and parent function |
-| --- | ---: | --- | --- | --- |
-| `0x100b19718` | 36 | cold clone | file-local | `fcdlg::FCRepeatsPage::LoadRepeatSettings() (.cold.1)`<br>part of `0x1007ed3d4` |
-| `0x100b1973c` | 36 | cold clone | file-local | `fcdlg::FCRepeatsPage::LoadRepeatSettings() (.cold.2)`<br>part of `0x1007ed3d4` |
-| `0x100b19760` | 36 | cold clone | file-local | `fcdlg::FCRepeatsPage::SaveSettings() (.cold.1)`<br>part of `0x1007edb04` |
-| `0x100b19784` | 36 | cold clone | file-local | `fcdlg::FCRepeatsPage::SaveSettings() (.cold.2)`<br>part of `0x1007edb04` |
-| `0x100b197a8` | 36 | cold clone | file-local | `fcdlg::FCRepeatsPage::SaveSettings() (.cold.3)`<br>part of `0x1007edb04` |
-| `0x100b197cc` | 36 | cold clone | file-local | `fcdlg::FCRepeatsPage::SaveSettings() (.cold.4)`<br>part of `0x1007edb04` |
+| Address | Size | Type | Linkage | Symbol and parent function | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100b19718` | 36 | cold clone | file-local | `fcdlg::FCRepeatsPage::LoadRepeatSettings() (.cold.1)`<br>part of `0x1007ed3d4` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1007ed3d4; range-inference:481` |
+| `0x100b1973c` | 36 | cold clone | file-local | `fcdlg::FCRepeatsPage::LoadRepeatSettings() (.cold.2)`<br>part of `0x1007ed3d4` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1007ed3d4; range-inference:481` |
+| `0x100b19760` | 36 | cold clone | file-local | `fcdlg::FCRepeatsPage::SaveSettings() (.cold.1)`<br>part of `0x1007edb04` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1007edb04; range-inference:481` |
+| `0x100b19784` | 36 | cold clone | file-local | `fcdlg::FCRepeatsPage::SaveSettings() (.cold.2)`<br>part of `0x1007edb04` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1007edb04; range-inference:481` |
+| `0x100b197a8` | 36 | cold clone | file-local | `fcdlg::FCRepeatsPage::SaveSettings() (.cold.3)`<br>part of `0x1007edb04` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1007edb04; range-inference:481` |
+| `0x100b197cc` | 36 | cold clone | file-local | `fcdlg::FCRepeatsPage::SaveSettings() (.cold.4)`<br>part of `0x1007edb04` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1007edb04; range-inference:481` |
 
 ## Data in binary order
 

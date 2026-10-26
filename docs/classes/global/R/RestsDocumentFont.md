@@ -1,10 +1,14 @@
 # `RestsDocumentFont`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 5, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x102900878`, 8 slots in its first group | decoded vtable |
 | Base classes | `RealizedDocumentFont` (public) | typeinfo |
@@ -31,14 +35,14 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1007c6d64` | `RestsDocumentFont::createRestsDocumentFont(EFontIndex, std::__1::weak_ptr<DocumentFontContext> const&, std::__1::shared_ptr<RealizedInstalledFontManager> const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [470](../../../source-files/470-PercussionConversion.CPP.md) |
-| `0x1007c6e60` | `RestsDocumentFont::init()` | method | `unknown_return_t` **slot** | none | [470](../../../source-files/470-PercussionConversion.CPP.md) |
-| `0x1007c6e64` | `RestsDocumentFont::realizeInstalledFont()` | method | `unknown_return_t` **slot** | none | [470](../../../source-files/470-PercussionConversion.CPP.md) |
-| `0x1007c7064` | `RestsDocumentFont::getCodePointForSymbolID(SymbolID) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [470](../../../source-files/470-PercussionConversion.CPP.md) |
-| `0x1007c71ec` | `RestsDocumentFont::createNewCharGlyphInfo(SymbolID) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [470](../../../source-files/470-PercussionConversion.CPP.md) |
-| `0x1007c7890` | `RestsDocumentFont::~RestsDocumentFont()` | destructor | none | none | [470](../../../source-files/470-PercussionConversion.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1007c6d64` | `RestsDocumentFont::createRestsDocumentFont(EFontIndex, std::__1::weak_ptr<DocumentFontContext> const&, std::__1::shared_ptr<RealizedInstalledFontManager> const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [470](../../../source-files/470-PercussionConversion.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:470` |
+| `0x1007c6e60` | `RestsDocumentFont::init()` | method | `unknown_return_t` **slot** | none | [470](../../../source-files/470-PercussionConversion.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:470` |
+| `0x1007c6e64` | `RestsDocumentFont::realizeInstalledFont()` | method | `unknown_return_t` **slot** | none | [470](../../../source-files/470-PercussionConversion.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:470` |
+| `0x1007c7064` | `RestsDocumentFont::getCodePointForSymbolID(SymbolID) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [470](../../../source-files/470-PercussionConversion.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:470` |
+| `0x1007c71ec` | `RestsDocumentFont::createNewCharGlyphInfo(SymbolID) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [470](../../../source-files/470-PercussionConversion.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:470` |
+| `0x1007c7890` | `RestsDocumentFont::~RestsDocumentFont()` | destructor | none | none | [470](../../../source-files/470-PercussionConversion.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:470` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `DetailsMarkupWriter`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | destructor 2, constructor 2, method 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 32 bytes | |
 | Polymorphic | yes: vtable `0x1028e0a68`, 2 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -33,12 +37,12 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1002f1b24` | `DetailsMarkupWriter::~DetailsMarkupWriter()` | destructor | none | none | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1009d5b14` | `DetailsMarkupWriter::DetailsMarkupWriter()` | constructor | none | none | [586](../../../source-files/586-DetailsMarkup.cpp.md) |
-| `0x1009d69fc` | `DetailsMarkupWriter::WriteDetails(std::__1::basic_ofstream<char, std::__1::char_traits<char>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [586](../../../source-files/586-DetailsMarkup.cpp.md) |
-| `0x1009d6ab4` | `DetailsMarkupWriter::StreamTag(short, std::__1::basic_ofstream<char, std::__1::char_traits<char>>&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [586](../../../source-files/586-DetailsMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1002f1b24` | `DetailsMarkupWriter::~DetailsMarkupWriter()` | destructor | none | none | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1009d5b14` | `DetailsMarkupWriter::DetailsMarkupWriter()` | constructor | none | none | [586](../../../source-files/586-DetailsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:586` |
+| `0x1009d69fc` | `DetailsMarkupWriter::WriteDetails(std::__1::basic_ofstream<char, std::__1::char_traits<char>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [586](../../../source-files/586-DetailsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:586` |
+| `0x1009d6ab4` | `DetailsMarkupWriter::StreamTag(short, std::__1::basic_ofstream<char, std::__1::char_traits<char>>&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [586](../../../source-files/586-DetailsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:586` |
 
 <a id="header"></a>
 

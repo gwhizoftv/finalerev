@@ -1,10 +1,14 @@
 # `ahLibFConv::ahFileImpl_stdDisk`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 29, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1029011b0`, 39 slots in its first group | decoded vtable |
 | Base classes | `ahLibFConv::ahFileImpl_Disk` (public) | typeinfo |
@@ -62,38 +66,38 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1007e3228` | `ahLibFConv::ahFileImpl_stdDisk::FileExists(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) |
-| `0x1007e3274` | `ahLibFConv::ahFileImpl_stdDisk::DirExists(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) |
-| `0x1007e32c0` | `ahLibFConv::ahFileImpl_stdDisk::IsDirectory() const` | method | `unknown_return_t` **slot** | none | [479](../../../source-files/479-BeamOptions.cpp.md) |
-| `0x1007e32fc` | `ahLibFConv::ahFileImpl_stdDisk::IsHidden() const` | method | `unknown_return_t` **slot** | none | [479](../../../source-files/479-BeamOptions.cpp.md) |
-| `0x1007e344c` | `ahLibFConv::ahFileImpl_stdDisk::IsReadOnly() const` | method | `unknown_return_t` **slot** | none | [479](../../../source-files/479-BeamOptions.cpp.md) |
-| `0x1007e3510` | `ahLibFConv::ahFileImpl_stdDisk::OpenForRead(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) |
-| `0x1007e3598` | `ahLibFConv::ahFileImpl_stdDisk::OpenForAppend(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) |
-| `0x1007e3670` | `ahLibFConv::ahFileImpl_stdDisk::Close()` | method | `unknown_return_t` **slot** | none | [479](../../../source-files/479-BeamOptions.cpp.md) |
-| `0x1007e36b4` | `ahLibFConv::ahFileImpl_stdDisk::Create(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) |
-| `0x1007e373c` | `ahLibFConv::ahFileImpl_stdDisk::CreateDir()` | method | `unknown_return_t` **slot** | none | [479](../../../source-files/479-BeamOptions.cpp.md) |
-| `0x1007e3764` | `ahLibFConv::ahFileImpl_stdDisk::Delete()` | method | `unknown_return_t` **slot** | none | [479](../../../source-files/479-BeamOptions.cpp.md) |
-| `0x1007e37cc` | `ahLibFConv::ahFileImpl_stdDisk::Rename(ahLibFConv::CharString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) |
-| `0x1007e391c` | `ahLibFConv::ahFileImpl_stdDisk::Move(ahLibFConv::ahFileImpl&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) |
-| `0x1007e39d8` | `ahLibFConv::ahFileImpl_stdDisk::Hide(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) |
-| `0x1007e3a84` | `ahLibFConv::ahFileImpl_stdDisk::ReadOnly(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) |
-| `0x1007e3b90` | `ahLibFConv::ahFileImpl_stdDisk::MakeWriteAll()` | method | `unknown_return_t` **slot** | none | [479](../../../source-files/479-BeamOptions.cpp.md) |
-| `0x1007e3bb8` | `ahLibFConv::ahFileImpl_stdDisk::Flush()` | method | `unknown_return_t` **slot** | none | [479](../../../source-files/479-BeamOptions.cpp.md) |
-| `0x1007e3bf4` | `ahLibFConv::ahFileImpl_stdDisk::GetPos()` | method | `unknown_return_t` **slot** | none | [479](../../../source-files/479-BeamOptions.cpp.md) |
-| `0x1007e3c28` | `ahLibFConv::ahFileImpl_stdDisk::MovePos(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) |
-| `0x1007e3c90` | `ahLibFConv::ahFileImpl_stdDisk::SetPos(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) |
-| `0x1007e3cd8` | `ahLibFConv::ahFileImpl_stdDisk::GoToEndPos()` | method | `unknown_return_t` **slot** | none | [479](../../../source-files/479-BeamOptions.cpp.md) |
-| `0x1007e3d1c` | `ahLibFConv::ahFileImpl_stdDisk::IsEOF()` | method | `unknown_return_t` **slot** | none | [479](../../../source-files/479-BeamOptions.cpp.md) |
-| `0x1007e3d60` | `ahLibFConv::ahFileImpl_stdDisk::GetEndOfFile()` | method | `unknown_return_t` **slot** | none | [479](../../../source-files/479-BeamOptions.cpp.md) |
-| `0x1007e3de4` | `ahLibFConv::ahFileImpl_stdDisk::SetEndOfFile(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) |
-| `0x1007e3e48` | `ahLibFConv::ahFileImpl_stdDisk::Read(unsigned char*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) |
-| `0x1007e3e98` | `ahLibFConv::ahFileImpl_stdDisk::Write(unsigned char const*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) |
-| `0x1007e3ee8` | `ahLibFConv::ahFileImpl_stdDisk::Search(ahLibFConv::ahList<ahLibFConv::ahFile*, 16>&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) |
-| `0x1007e4e54` | `ahLibFConv::ahFileImpl_stdDisk::~ahFileImpl_stdDisk()` | destructor | none | none | [479](../../../source-files/479-BeamOptions.cpp.md) |
-| `0x1007e72d4` | `ahLibFConv::ahFileImpl_stdDisk::Clone()` | method | `unknown_return_t` **slot** | none | [479](../../../source-files/479-BeamOptions.cpp.md) |
-| `0x1007e7354` | `ahLibFConv::ahFileImpl_stdDisk::IsOpen() const` | method | `unknown_return_t` **slot** | none | [479](../../../source-files/479-BeamOptions.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1007e3228` | `ahLibFConv::ahFileImpl_stdDisk::FileExists(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:479` |
+| `0x1007e3274` | `ahLibFConv::ahFileImpl_stdDisk::DirExists(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:479` |
+| `0x1007e32c0` | `ahLibFConv::ahFileImpl_stdDisk::IsDirectory() const` | method | `unknown_return_t` **slot** | none | [479](../../../source-files/479-BeamOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:479` |
+| `0x1007e32fc` | `ahLibFConv::ahFileImpl_stdDisk::IsHidden() const` | method | `unknown_return_t` **slot** | none | [479](../../../source-files/479-BeamOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:479` |
+| `0x1007e344c` | `ahLibFConv::ahFileImpl_stdDisk::IsReadOnly() const` | method | `unknown_return_t` **slot** | none | [479](../../../source-files/479-BeamOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:479` |
+| `0x1007e3510` | `ahLibFConv::ahFileImpl_stdDisk::OpenForRead(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:479` |
+| `0x1007e3598` | `ahLibFConv::ahFileImpl_stdDisk::OpenForAppend(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:479` |
+| `0x1007e3670` | `ahLibFConv::ahFileImpl_stdDisk::Close()` | method | `unknown_return_t` **slot** | none | [479](../../../source-files/479-BeamOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:479` |
+| `0x1007e36b4` | `ahLibFConv::ahFileImpl_stdDisk::Create(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:479` |
+| `0x1007e373c` | `ahLibFConv::ahFileImpl_stdDisk::CreateDir()` | method | `unknown_return_t` **slot** | none | [479](../../../source-files/479-BeamOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:479` |
+| `0x1007e3764` | `ahLibFConv::ahFileImpl_stdDisk::Delete()` | method | `unknown_return_t` **slot** | none | [479](../../../source-files/479-BeamOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:479` |
+| `0x1007e37cc` | `ahLibFConv::ahFileImpl_stdDisk::Rename(ahLibFConv::CharString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:479` |
+| `0x1007e391c` | `ahLibFConv::ahFileImpl_stdDisk::Move(ahLibFConv::ahFileImpl&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:479` |
+| `0x1007e39d8` | `ahLibFConv::ahFileImpl_stdDisk::Hide(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:479` |
+| `0x1007e3a84` | `ahLibFConv::ahFileImpl_stdDisk::ReadOnly(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:479` |
+| `0x1007e3b90` | `ahLibFConv::ahFileImpl_stdDisk::MakeWriteAll()` | method | `unknown_return_t` **slot** | none | [479](../../../source-files/479-BeamOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:479` |
+| `0x1007e3bb8` | `ahLibFConv::ahFileImpl_stdDisk::Flush()` | method | `unknown_return_t` **slot** | none | [479](../../../source-files/479-BeamOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:479` |
+| `0x1007e3bf4` | `ahLibFConv::ahFileImpl_stdDisk::GetPos()` | method | `unknown_return_t` **slot** | none | [479](../../../source-files/479-BeamOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:479` |
+| `0x1007e3c28` | `ahLibFConv::ahFileImpl_stdDisk::MovePos(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:479` |
+| `0x1007e3c90` | `ahLibFConv::ahFileImpl_stdDisk::SetPos(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:479` |
+| `0x1007e3cd8` | `ahLibFConv::ahFileImpl_stdDisk::GoToEndPos()` | method | `unknown_return_t` **slot** | none | [479](../../../source-files/479-BeamOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:479` |
+| `0x1007e3d1c` | `ahLibFConv::ahFileImpl_stdDisk::IsEOF()` | method | `unknown_return_t` **slot** | none | [479](../../../source-files/479-BeamOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:479` |
+| `0x1007e3d60` | `ahLibFConv::ahFileImpl_stdDisk::GetEndOfFile()` | method | `unknown_return_t` **slot** | none | [479](../../../source-files/479-BeamOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:479` |
+| `0x1007e3de4` | `ahLibFConv::ahFileImpl_stdDisk::SetEndOfFile(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:479` |
+| `0x1007e3e48` | `ahLibFConv::ahFileImpl_stdDisk::Read(unsigned char*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:479` |
+| `0x1007e3e98` | `ahLibFConv::ahFileImpl_stdDisk::Write(unsigned char const*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:479` |
+| `0x1007e3ee8` | `ahLibFConv::ahFileImpl_stdDisk::Search(ahLibFConv::ahList<ahLibFConv::ahFile*, 16>&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [479](../../../source-files/479-BeamOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:479` |
+| `0x1007e4e54` | `ahLibFConv::ahFileImpl_stdDisk::~ahFileImpl_stdDisk()` | destructor | none | none | [479](../../../source-files/479-BeamOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:479` |
+| `0x1007e72d4` | `ahLibFConv::ahFileImpl_stdDisk::Clone()` | method | `unknown_return_t` **slot** | none | [479](../../../source-files/479-BeamOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:479` |
+| `0x1007e7354` | `ahLibFConv::ahFileImpl_stdDisk::IsOpen() const` | method | `unknown_return_t` **slot** | none | [479](../../../source-files/479-BeamOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:479` |
 
 <a id="header"></a>
 

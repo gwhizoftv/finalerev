@@ -1,10 +1,14 @@
 # `fcdlg::PartsCheckPropertyPageLayout`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 7, destructor 2, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 348 bytes | |
 | Polymorphic | yes: vtable `0x1028f31f0`, 84 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::MusicSharingPropertyPageLayout` (public) | typeinfo |
@@ -115,17 +119,17 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100567734` | `fcdlg::PartsCheckPropertyPageLayout::PartsCheckPropertyPageLayout()` | constructor | none | none | [312](../../source-files/312-MusicSharingDlg.cpp.md) |
-| `0x1005daaec` | `fcdlg::PartsCheckPropertyPageLayout::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [335](../../source-files/335-InstUsedMarkup.cpp.md) |
-| `0x1005dab98` | `fcdlg::PartsCheckPropertyPageLayout::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [335](../../source-files/335-InstUsedMarkup.cpp.md) |
-| `0x1005dab9c` | `fcdlg::PartsCheckPropertyPageLayout::OnSetActive()` | method | `unknown_return_t` **slot** | none | [335](../../source-files/335-InstUsedMarkup.cpp.md) |
-| `0x1005dac04` | `fcdlg::PartsCheckPropertyPageLayout::OnShareClicked()` | method | `unknown_return_t` **slot** | none | [335](../../source-files/335-InstUsedMarkup.cpp.md) |
-| `0x1005dae54` | `fcdlg::PartsCheckPropertyPageLayout::OnSelchangeSMInstPopup()` | method | `unknown_return_t` **slot** | none | [335](../../source-files/335-InstUsedMarkup.cpp.md) |
-| `0x1005daf04` | `fcdlg::PartsCheckPropertyPageLayout::OnClickInstrumentsList()` | method | `unknown_return_t` **slot** | none | [335](../../source-files/335-InstUsedMarkup.cpp.md) |
-| `0x1005dafb4` | `fcdlg::PartsCheckPropertyPageLayout::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [335](../../source-files/335-InstUsedMarkup.cpp.md) |
-| `0x1005db010` | `fcdlg::PartsCheckPropertyPageLayout::~PartsCheckPropertyPageLayout()` | destructor | none | none | [335](../../source-files/335-InstUsedMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100567734` | `fcdlg::PartsCheckPropertyPageLayout::PartsCheckPropertyPageLayout()` | constructor | none | none | [312](../../source-files/312-MusicSharingDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:312` |
+| `0x1005daaec` | `fcdlg::PartsCheckPropertyPageLayout::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [335](../../source-files/335-InstUsedMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:335` |
+| `0x1005dab98` | `fcdlg::PartsCheckPropertyPageLayout::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [335](../../source-files/335-InstUsedMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:335` |
+| `0x1005dab9c` | `fcdlg::PartsCheckPropertyPageLayout::OnSetActive()` | method | `unknown_return_t` **slot** | none | [335](../../source-files/335-InstUsedMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:335` |
+| `0x1005dac04` | `fcdlg::PartsCheckPropertyPageLayout::OnShareClicked()` | method | `unknown_return_t` **slot** | none | [335](../../source-files/335-InstUsedMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:335` |
+| `0x1005dae54` | `fcdlg::PartsCheckPropertyPageLayout::OnSelchangeSMInstPopup()` | method | `unknown_return_t` **slot** | none | [335](../../source-files/335-InstUsedMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:335` |
+| `0x1005daf04` | `fcdlg::PartsCheckPropertyPageLayout::OnClickInstrumentsList()` | method | `unknown_return_t` **slot** | none | [335](../../source-files/335-InstUsedMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:335` |
+| `0x1005dafb4` | `fcdlg::PartsCheckPropertyPageLayout::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [335](../../source-files/335-InstUsedMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:335` |
+| `0x1005db010` | `fcdlg::PartsCheckPropertyPageLayout::~PartsCheckPropertyPageLayout()` | destructor | none | none | [335](../../source-files/335-InstUsedMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:335` |
 
 <a id="header"></a>
 

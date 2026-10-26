@@ -1,10 +1,14 @@
 # `TEXTSEGMENT`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 3, constructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 36 bytes (exact) | `std::vector<TEXTSEGMENT>` holds `SIZE_MAX / 36` |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -31,13 +35,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1009763c8` | `TEXTSEGMENT::TEXTSEGMENT()` | constructor | none | none | [565](../../../source-files/565-HPPrefNameMarkup.cpp.md) |
-| `0x1009763e8` | `TEXTSEGMENT::TEXTSEGMENT(int, int, int, int, int, int)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [565](../../../source-files/565-HPPrefNameMarkup.cpp.md) |
-| `0x100976438` | `TEXTSEGMENT::ITEXTSEGMENT(int, Efix32BoundRect const&, int, int, short, short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [565](../../../source-files/565-HPPrefNameMarkup.cpp.md) |
-| `0x10097645c` | `TEXTSEGMENT::AdjustTextIndex(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [565](../../../source-files/565-HPPrefNameMarkup.cpp.md) |
-| `0x100976474` | `TEXTSEGMENT::SegmentWithinRect(ERECT const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [565](../../../source-files/565-HPPrefNameMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1009763c8` | `TEXTSEGMENT::TEXTSEGMENT()` | constructor | none | none | [565](../../../source-files/565-HPPrefNameMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:565` |
+| `0x1009763e8` | `TEXTSEGMENT::TEXTSEGMENT(int, int, int, int, int, int)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [565](../../../source-files/565-HPPrefNameMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:565` |
+| `0x100976438` | `TEXTSEGMENT::ITEXTSEGMENT(int, Efix32BoundRect const&, int, int, short, short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [565](../../../source-files/565-HPPrefNameMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:565` |
+| `0x10097645c` | `TEXTSEGMENT::AdjustTextIndex(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [565](../../../source-files/565-HPPrefNameMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:565` |
+| `0x100976474` | `TEXTSEGMENT::SegmentWithinRect(ERECT const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [565](../../../source-files/565-HPPrefNameMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:565` |
 
 <a id="header"></a>
 

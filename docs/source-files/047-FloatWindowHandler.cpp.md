@@ -1,5 +1,7 @@
 # FloatWindowHandler.cpp
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 47 of 635 · previous: [ENIGMAMIDI.CPP](046-ENIGMAMIDI.CPP.md) · next: [FinaleAppDelegate.mm](048-FinaleAppDelegate.mm.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 4 (4 names) |
 | Static initializer | `__GLOBAL__sub_I_FloatWindowHandler.cpp` at `0x1000d3ad8`, 592 bytes |
 | Types | static initializer 1, method 1, C++ function 2 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 4 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 3, file-local 1 |
 | Main owners | (unqualified) 3, `ETFFILE` 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
@@ -22,12 +26,12 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x1000d38f8` | 188 | method | hidden | `ETFFILE::WriteETFString(char const*, int, bool)` | — | 1. `char const*`<br>2. `int`<br>3. `bool` |
-| `0x1000d39b4` | 184 | C++ function | hidden | `IsFloatingWindow(EWND)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
-| `0x1000d3a6c` | 108 | C++ function | hidden | `GetFloatWindowVisState(short)` | — | 1. `short` |
-| `0x1000d3ad8` | 592 | static initializer | file-local | `__GLOBAL__sub_I_FloatWindowHandler.cpp` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1000d38f8` | 188 | method | hidden | `ETFFILE::WriteETFString(char const*, int, bool)` | — | 1. `char const*`<br>2. `int`<br>3. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:47` |
+| `0x1000d39b4` | 184 | C++ function | hidden | `IsFloatingWindow(EWND)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:47` |
+| `0x1000d3a6c` | 108 | C++ function | hidden | `GetFloatWindowVisState(short)` | — | 1. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:47` |
+| `0x1000d3ad8` | 592 | static initializer | file-local | `__GLOBAL__sub_I_FloatWindowHandler.cpp` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:47` |
 
 ## Data in binary order
 

@@ -1,10 +1,14 @@
 # `TextsMarkupReader`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class or namespace | qualified function 20 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 24 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -26,28 +30,28 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10051d180` | `TextsMarkupReader::ConvertSpecialCharacters(FinString const&)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [305](../../../source-files/305-TextsMarkup.cpp.md) |
-| `0x10051d324` | `TextsMarkupReader::ConvertFromMarkupText(FinString const&)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [305](../../../source-files/305-TextsMarkup.cpp.md) |
-| `0x10051d378` | `TextsMarkupReader::GetFileInfoTextID(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [305](../../../source-files/305-TextsMarkup.cpp.md) |
-| `0x10051d7fc` | `TextsMarkupReader::CreateText(short, MarkupElement const&)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [305](../../../source-files/305-TextsMarkup.cpp.md) |
-| `0x10051d930` | `TextsMarkupReader::CreateVerseText(MarkupElement const&, void*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [305](../../../source-files/305-TextsMarkup.cpp.md) |
-| `0x10051d93c` | `TextsMarkupReader::CreateChorusText(MarkupElement const&, void*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [305](../../../source-files/305-TextsMarkup.cpp.md) |
-| `0x10051d948` | `TextsMarkupReader::CreateSectionText(MarkupElement const&, void*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [305](../../../source-files/305-TextsMarkup.cpp.md) |
-| `0x10051d954` | `TextsMarkupReader::CreateBlockText(MarkupElement const&, void*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [305](../../../source-files/305-TextsMarkup.cpp.md) |
-| `0x10051d994` | `TextsMarkupReader::CreateSmartShapeText(MarkupElement const&, void*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [305](../../../source-files/305-TextsMarkup.cpp.md) |
-| `0x10051d9a0` | `TextsMarkupReader::CreateExpressionText(MarkupElement const&, void*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [305](../../../source-files/305-TextsMarkup.cpp.md) |
-| `0x10051d9ac` | `TextsMarkupReader::CreateFileInfoText(MarkupElement const&, void*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [305](../../../source-files/305-TextsMarkup.cpp.md) |
-| `0x10051da6c` | `TextsMarkupReader::CreateBookmarkText(MarkupElement const&, void*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [305](../../../source-files/305-TextsMarkup.cpp.md) |
-| `0x10051da78` | `TextsMarkupReader::GetVerseTagName()` | qualified function | `unknown_return_t` **slot** | none | [305](../../../source-files/305-TextsMarkup.cpp.md) |
-| `0x10051da88` | `TextsMarkupReader::GetChorusTagName()` | qualified function | `unknown_return_t` **slot** | none | [305](../../../source-files/305-TextsMarkup.cpp.md) |
-| `0x10051da98` | `TextsMarkupReader::GetSectionTagName()` | qualified function | `unknown_return_t` **slot** | none | [305](../../../source-files/305-TextsMarkup.cpp.md) |
-| `0x10051daa8` | `TextsMarkupReader::GetBlockTagName()` | qualified function | `unknown_return_t` **slot** | none | [305](../../../source-files/305-TextsMarkup.cpp.md) |
-| `0x10051dab8` | `TextsMarkupReader::GetSmartShapeTagName()` | qualified function | `unknown_return_t` **slot** | none | [305](../../../source-files/305-TextsMarkup.cpp.md) |
-| `0x10051dac8` | `TextsMarkupReader::GetExpressionTagName()` | qualified function | `unknown_return_t` **slot** | none | [305](../../../source-files/305-TextsMarkup.cpp.md) |
-| `0x10051dad8` | `TextsMarkupReader::GetFileInfoTagName()` | qualified function | `unknown_return_t` **slot** | none | [305](../../../source-files/305-TextsMarkup.cpp.md) |
-| `0x10051dae8` | `TextsMarkupReader::GetBookmarkTagName()` | qualified function | `unknown_return_t` **slot** | none | [305](../../../source-files/305-TextsMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10051d180` | `TextsMarkupReader::ConvertSpecialCharacters(FinString const&)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [305](../../../source-files/305-TextsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:305` |
+| `0x10051d324` | `TextsMarkupReader::ConvertFromMarkupText(FinString const&)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [305](../../../source-files/305-TextsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:305` |
+| `0x10051d378` | `TextsMarkupReader::GetFileInfoTextID(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [305](../../../source-files/305-TextsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:305` |
+| `0x10051d7fc` | `TextsMarkupReader::CreateText(short, MarkupElement const&)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [305](../../../source-files/305-TextsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:305` |
+| `0x10051d930` | `TextsMarkupReader::CreateVerseText(MarkupElement const&, void*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [305](../../../source-files/305-TextsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:305` |
+| `0x10051d93c` | `TextsMarkupReader::CreateChorusText(MarkupElement const&, void*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [305](../../../source-files/305-TextsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:305` |
+| `0x10051d948` | `TextsMarkupReader::CreateSectionText(MarkupElement const&, void*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [305](../../../source-files/305-TextsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:305` |
+| `0x10051d954` | `TextsMarkupReader::CreateBlockText(MarkupElement const&, void*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [305](../../../source-files/305-TextsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:305` |
+| `0x10051d994` | `TextsMarkupReader::CreateSmartShapeText(MarkupElement const&, void*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [305](../../../source-files/305-TextsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:305` |
+| `0x10051d9a0` | `TextsMarkupReader::CreateExpressionText(MarkupElement const&, void*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [305](../../../source-files/305-TextsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:305` |
+| `0x10051d9ac` | `TextsMarkupReader::CreateFileInfoText(MarkupElement const&, void*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [305](../../../source-files/305-TextsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:305` |
+| `0x10051da6c` | `TextsMarkupReader::CreateBookmarkText(MarkupElement const&, void*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [305](../../../source-files/305-TextsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:305` |
+| `0x10051da78` | `TextsMarkupReader::GetVerseTagName()` | qualified function | `unknown_return_t` **slot** | none | [305](../../../source-files/305-TextsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:305` |
+| `0x10051da88` | `TextsMarkupReader::GetChorusTagName()` | qualified function | `unknown_return_t` **slot** | none | [305](../../../source-files/305-TextsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:305` |
+| `0x10051da98` | `TextsMarkupReader::GetSectionTagName()` | qualified function | `unknown_return_t` **slot** | none | [305](../../../source-files/305-TextsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:305` |
+| `0x10051daa8` | `TextsMarkupReader::GetBlockTagName()` | qualified function | `unknown_return_t` **slot** | none | [305](../../../source-files/305-TextsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:305` |
+| `0x10051dab8` | `TextsMarkupReader::GetSmartShapeTagName()` | qualified function | `unknown_return_t` **slot** | none | [305](../../../source-files/305-TextsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:305` |
+| `0x10051dac8` | `TextsMarkupReader::GetExpressionTagName()` | qualified function | `unknown_return_t` **slot** | none | [305](../../../source-files/305-TextsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:305` |
+| `0x10051dad8` | `TextsMarkupReader::GetFileInfoTagName()` | qualified function | `unknown_return_t` **slot** | none | [305](../../../source-files/305-TextsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:305` |
+| `0x10051dae8` | `TextsMarkupReader::GetBookmarkTagName()` | qualified function | `unknown_return_t` **slot** | none | [305](../../../source-files/305-TextsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:305` |
 
 <a id="header"></a>
 

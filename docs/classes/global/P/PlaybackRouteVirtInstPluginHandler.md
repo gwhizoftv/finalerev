@@ -1,10 +1,14 @@
 # `PlaybackRouteVirtInstPluginHandler`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 14, constructor 3, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 288 bytes (allocation) | `operator new(288)` before its constructor |
 | Polymorphic | yes: vtable `0x1028ef4f8`, 24 slots in its first group | decoded vtable |
 | Base classes | `PlaybackRouteHandler` (public) | typeinfo |
@@ -47,25 +51,25 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1001758f0` | `PlaybackRouteVirtInstPluginHandler::IsEnsembleRoute() const` | method | `unknown_return_t` **slot** | none | [82](../../../source-files/082-PartFormatting.cpp.md) |
-| `0x1005175e8` | `PlaybackRouteVirtInstPluginHandler::PlaybackRouteVirtInstPluginHandler(VirtInstPluginFileInfo const&, short, bool)` | constructor | none | `a1`, `a2`, `a3` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x100519db0` | `PlaybackRouteVirtInstPluginHandler::PlaybackRouteVirtInstPluginHandler(ComplexID, short, bool)` | constructor | none | `a1`, `a2`, `a3` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x100519e88` | `PlaybackRouteVirtInstPluginHandler::SetupStaffOrStylePlaybackRoute(short, bool, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x100519ee4` | `PlaybackRouteVirtInstPluginHandler::BuildBankList()` | method | `unknown_return_t` **slot** | none | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x100519fe4` | `PlaybackRouteVirtInstPluginHandler::AddSoftSynthBank(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x10051a0c0` | `PlaybackRouteVirtInstPluginHandler::AddVirtInstBank(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x10051a210` | `PlaybackRouteVirtInstPluginHandler::AddMissingPluginBank(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x10051a318` | `PlaybackRouteVirtInstPluginHandler::IsBankCompatible(BankSetupData const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x10051a384` | `PlaybackRouteVirtInstPluginHandler::ProcessSlotForKontakt(short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x10051a608` | `PlaybackRouteVirtInstPluginHandler::ProcessSlotForAria(short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x10051a8d4` | `PlaybackRouteVirtInstPluginHandler::WarnForMissingPlugin() const` | method | `unknown_return_t` **slot** | none | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x10051a9f0` | `PlaybackRouteVirtInstPluginHandler::LoadVirtInstPlugin(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x10051aaa0` | `PlaybackRouteVirtInstPluginHandler::AddBank(int&, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x10051b438` | `PlaybackRouteVirtInstPluginHandler::GetPluginID() const` | method | `unknown_return_t` **slot** | none | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x10051c02c` | `PlaybackRouteVirtInstPluginHandler::~PlaybackRouteVirtInstPluginHandler()` | destructor | none | none | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x10051c090` | `PlaybackRouteVirtInstPluginHandler::GetRouteName(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1001758f0` | `PlaybackRouteVirtInstPluginHandler::IsEnsembleRoute() const` | method | `unknown_return_t` **slot** | none | [82](../../../source-files/082-PartFormatting.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce) | `juce-corroborated-definition; range-inference:82; folded/shared-origins` |
+| `0x1005175e8` | `PlaybackRouteVirtInstPluginHandler::PlaybackRouteVirtInstPluginHandler(VirtInstPluginFileInfo const&, short, bool)` | constructor | none | `a1`, `a2`, `a3` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x100519db0` | `PlaybackRouteVirtInstPluginHandler::PlaybackRouteVirtInstPluginHandler(ComplexID, short, bool)` | constructor | none | `a1`, `a2`, `a3` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x100519e88` | `PlaybackRouteVirtInstPluginHandler::SetupStaffOrStylePlaybackRoute(short, bool, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x100519ee4` | `PlaybackRouteVirtInstPluginHandler::BuildBankList()` | method | `unknown_return_t` **slot** | none | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x100519fe4` | `PlaybackRouteVirtInstPluginHandler::AddSoftSynthBank(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x10051a0c0` | `PlaybackRouteVirtInstPluginHandler::AddVirtInstBank(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x10051a210` | `PlaybackRouteVirtInstPluginHandler::AddMissingPluginBank(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x10051a318` | `PlaybackRouteVirtInstPluginHandler::IsBankCompatible(BankSetupData const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x10051a384` | `PlaybackRouteVirtInstPluginHandler::ProcessSlotForKontakt(short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x10051a608` | `PlaybackRouteVirtInstPluginHandler::ProcessSlotForAria(short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x10051a8d4` | `PlaybackRouteVirtInstPluginHandler::WarnForMissingPlugin() const` | method | `unknown_return_t` **slot** | none | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x10051a9f0` | `PlaybackRouteVirtInstPluginHandler::LoadVirtInstPlugin(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x10051aaa0` | `PlaybackRouteVirtInstPluginHandler::AddBank(int&, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x10051b438` | `PlaybackRouteVirtInstPluginHandler::GetPluginID() const` | method | `unknown_return_t` **slot** | none | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x10051c02c` | `PlaybackRouteVirtInstPluginHandler::~PlaybackRouteVirtInstPluginHandler()` | destructor | none | none | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x10051c090` | `PlaybackRouteVirtInstPluginHandler::GetRouteName(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
 
 <a id="header"></a>
 

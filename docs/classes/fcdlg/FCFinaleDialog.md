@@ -1,10 +1,14 @@
 # `fcdlg::FCFinaleDialog`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 59, destructor 3, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 112 bytes (allocation) | `operator new(112)` before its constructor |
 | Polymorphic | yes: vtable `0x1028e2cb8`, 75 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCMacDialog` (public) | typeinfo |
@@ -98,69 +102,69 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10008da30` | `fcdlg::FCFinaleDialog::OnCancel()` | method | `unknown_return_t` **slot** | none | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x10008db8c` | `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, char const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x10008dbc8` | `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, char const*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x10008dc04` | `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, FinString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x10008dc40` | `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, FinUString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x10008dc7c` | `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x10008dcb8` | `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, icu::UnicodeString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x10008dcf4` | `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, __CFString const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x10008dd38` | `fcdlg::FCFinaleDialog::GetFCDlgItem(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x10008dd74` | `fcdlg::FCFinaleDialog::GetFCDlgItemText(short, char*, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x10008ddb0` | `fcdlg::FCFinaleDialog::GetFCDlgItemText(short, unsigned short*, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x10008ddec` | `fcdlg::FCFinaleDialog::GetFCDlgItemText(short, FinString&, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x10008de28` | `fcdlg::FCFinaleDialog::GetFCDlgItemText(short, FinUString&, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x10008de64` | `fcdlg::FCFinaleDialog::GetFCDlgItemText(short, icu::UnicodeString&, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x10008dea0` | `fcdlg::FCFinaleDialog::GetFCDlgItemChar(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x10008dedc` | `fcdlg::FCFinaleDialog::GetFCDlgItemCharForFont(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x10008df18` | `fcdlg::FCFinaleDialog::SetFCDlgItemChar(short, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x10008df54` | `fcdlg::FCFinaleDialog::SetFCDlgItemCharForFont(short, unsigned int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x10008dfcc` | `fcdlg::FCFinaleDialog::SetFCDlgItemBlank(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x10008e008` | `fcdlg::FCFinaleDialog::IsFCDlgItemBlank(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x10008e044` | `fcdlg::FCFinaleDialog::WhichRadioIsChecked(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x10008e080` | `fcdlg::FCFinaleDialog::SetFCDlgFocus(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x10008e0c0` | `fcdlg::FCFinaleDialog::ResetFCDlgButton(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x10008e0fc` | `fcdlg::FCFinaleDialog::SetFCDlgButton(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x10008e138` | `fcdlg::FCFinaleDialog::GetFCDlgItemTwobyte(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x10008e174` | `fcdlg::FCFinaleDialog::SetFCDlgItemTwobyte(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x10008e1b0` | `fcdlg::FCFinaleDialog::GetFCDlgItemUtwobyte(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x10008e1ec` | `fcdlg::FCFinaleDialog::SetFCDlgItemUtwobyte(short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x10008e228` | `fcdlg::FCFinaleDialog::GetFCDlgItemFourbyte(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x10008e264` | `fcdlg::FCFinaleDialog::SetFCDlgItemFourbyte(short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x10008e2a0` | `fcdlg::FCFinaleDialog::GetFCDlgItemUfourbyte(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x10008e2dc` | `fcdlg::FCFinaleDialog::SetFCDlgItemUfourbyte(short, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x10008e318` | `fcdlg::FCFinaleDialog::GetFCDlgItemFloat(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x10008e354` | `fcdlg::FCFinaleDialog::SetFCDlgItemFloat(short, float, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x10008e390` | `fcdlg::FCFinaleDialog::GetFCDlgItemDouble(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x10008e3cc` | `fcdlg::FCFinaleDialog::SetFCDlgItemDouble(short, double, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x10008e408` | `fcdlg::FCFinaleDialog::GetFCDlgItemTextLength(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x10008e444` | `fcdlg::FCFinaleDialog::SetFCDlgItemTextLimit(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x10008e480` | `fcdlg::FCFinaleDialog::GetFCDlgItemUser(short, EUNIT) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x10008e4bc` | `fcdlg::FCFinaleDialog::GetFCDlgItemUserEvpu32(short, EUNIT) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x10008e4f8` | `fcdlg::FCFinaleDialog::GetFCDlgItemUserEvpu16(short, EUNIT) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x10008e534` | `fcdlg::FCFinaleDialog::GetFCDlgItemUserEfix32(short, EUNIT) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x10008e570` | `fcdlg::FCFinaleDialog::GetFCDlgItemUserEfix16(short, EUNIT) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x10008e5ac` | `fcdlg::FCFinaleDialog::SetFCDlgItemUser(short, double, EUNIT)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x10008e5e8` | `fcdlg::FCFinaleDialog::SetFCDlgItemUserEvpu32(short, int, EUNIT)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x10008e624` | `fcdlg::FCFinaleDialog::SetFCDlgItemUserEvpu16(short, short, EUNIT)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x10008e660` | `fcdlg::FCFinaleDialog::SetFCDlgItemUserEfix32(short, int, EUNIT)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x10008e69c` | `fcdlg::FCFinaleDialog::SetFCDlgItemUserEfix16(short, short, EUNIT)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x10008e6d8` | `fcdlg::FCFinaleDialog::GetControlRect(short, EHRECT&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x10008e714` | `fcdlg::FCFinaleDialog::IsFCDlgItemEnabled(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x100340b24` | `fcdlg::FCFinaleDialog::FCFinaleDialog(short, EWND)` | constructor | none | `a1`, `a2` **slots** | [188](../../source-files/188-ExprAssignMarkup.cpp.md) |
-| `0x100340b7c` | `fcdlg::FCFinaleDialog::~FCFinaleDialog()` | destructor | none | none | [188](../../source-files/188-ExprAssignMarkup.cpp.md) |
-| `0x100340b88` | `fcdlg::FCFinaleDialog::ShowFCDlgControl(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [188](../../source-files/188-ExprAssignMarkup.cpp.md) |
-| `0x100340bc4` | `fcdlg::FCFinaleDialog::HideFCDlgControl(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [188](../../source-files/188-ExprAssignMarkup.cpp.md) |
-| `0x100340c00` | `fcdlg::FCFinaleDialog::ShowHideFCDlgControl(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [188](../../source-files/188-ExprAssignMarkup.cpp.md) |
-| `0x100340c3c` | `fcdlg::FCFinaleDialog::UpdateFCDlgControl(short, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [188](../../source-files/188-ExprAssignMarkup.cpp.md) |
-| `0x100340c78` | `fcdlg::FCFinaleDialog::DisableFCDlgControl(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [188](../../source-files/188-ExprAssignMarkup.cpp.md) |
-| `0x100340cb4` | `fcdlg::FCFinaleDialog::EnableFCDlgControl(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [188](../../source-files/188-ExprAssignMarkup.cpp.md) |
-| `0x100340cf0` | `fcdlg::FCFinaleDialog::SetFCDlgControlState(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [188](../../source-files/188-ExprAssignMarkup.cpp.md) |
-| `0x100340d08` | `fcdlg::FCFinaleDialog::DestroyFCDlgControl(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [188](../../source-files/188-ExprAssignMarkup.cpp.md) |
-| `0x100342e2c` | `fcdlg::FCFinaleDialog::OnOK()` | method | `unknown_return_t` **slot** | none | [188](../../source-files/188-ExprAssignMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10008da30` | `fcdlg::FCFinaleDialog::OnCancel()` | method | `unknown_return_t` **slot** | none | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x10008db8c` | `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, char const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x10008dbc8` | `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, char const*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x10008dc04` | `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, FinString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x10008dc40` | `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, FinUString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x10008dc7c` | `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x10008dcb8` | `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, icu::UnicodeString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x10008dcf4` | `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, __CFString const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x10008dd38` | `fcdlg::FCFinaleDialog::GetFCDlgItem(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x10008dd74` | `fcdlg::FCFinaleDialog::GetFCDlgItemText(short, char*, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x10008ddb0` | `fcdlg::FCFinaleDialog::GetFCDlgItemText(short, unsigned short*, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x10008ddec` | `fcdlg::FCFinaleDialog::GetFCDlgItemText(short, FinString&, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x10008de28` | `fcdlg::FCFinaleDialog::GetFCDlgItemText(short, FinUString&, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x10008de64` | `fcdlg::FCFinaleDialog::GetFCDlgItemText(short, icu::UnicodeString&, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x10008dea0` | `fcdlg::FCFinaleDialog::GetFCDlgItemChar(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x10008dedc` | `fcdlg::FCFinaleDialog::GetFCDlgItemCharForFont(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x10008df18` | `fcdlg::FCFinaleDialog::SetFCDlgItemChar(short, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x10008df54` | `fcdlg::FCFinaleDialog::SetFCDlgItemCharForFont(short, unsigned int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x10008dfcc` | `fcdlg::FCFinaleDialog::SetFCDlgItemBlank(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x10008e008` | `fcdlg::FCFinaleDialog::IsFCDlgItemBlank(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x10008e044` | `fcdlg::FCFinaleDialog::WhichRadioIsChecked(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x10008e080` | `fcdlg::FCFinaleDialog::SetFCDlgFocus(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x10008e0c0` | `fcdlg::FCFinaleDialog::ResetFCDlgButton(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x10008e0fc` | `fcdlg::FCFinaleDialog::SetFCDlgButton(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x10008e138` | `fcdlg::FCFinaleDialog::GetFCDlgItemTwobyte(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x10008e174` | `fcdlg::FCFinaleDialog::SetFCDlgItemTwobyte(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x10008e1b0` | `fcdlg::FCFinaleDialog::GetFCDlgItemUtwobyte(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x10008e1ec` | `fcdlg::FCFinaleDialog::SetFCDlgItemUtwobyte(short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x10008e228` | `fcdlg::FCFinaleDialog::GetFCDlgItemFourbyte(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x10008e264` | `fcdlg::FCFinaleDialog::SetFCDlgItemFourbyte(short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x10008e2a0` | `fcdlg::FCFinaleDialog::GetFCDlgItemUfourbyte(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x10008e2dc` | `fcdlg::FCFinaleDialog::SetFCDlgItemUfourbyte(short, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x10008e318` | `fcdlg::FCFinaleDialog::GetFCDlgItemFloat(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x10008e354` | `fcdlg::FCFinaleDialog::SetFCDlgItemFloat(short, float, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x10008e390` | `fcdlg::FCFinaleDialog::GetFCDlgItemDouble(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x10008e3cc` | `fcdlg::FCFinaleDialog::SetFCDlgItemDouble(short, double, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x10008e408` | `fcdlg::FCFinaleDialog::GetFCDlgItemTextLength(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x10008e444` | `fcdlg::FCFinaleDialog::SetFCDlgItemTextLimit(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x10008e480` | `fcdlg::FCFinaleDialog::GetFCDlgItemUser(short, EUNIT) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x10008e4bc` | `fcdlg::FCFinaleDialog::GetFCDlgItemUserEvpu32(short, EUNIT) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x10008e4f8` | `fcdlg::FCFinaleDialog::GetFCDlgItemUserEvpu16(short, EUNIT) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x10008e534` | `fcdlg::FCFinaleDialog::GetFCDlgItemUserEfix32(short, EUNIT) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x10008e570` | `fcdlg::FCFinaleDialog::GetFCDlgItemUserEfix16(short, EUNIT) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x10008e5ac` | `fcdlg::FCFinaleDialog::SetFCDlgItemUser(short, double, EUNIT)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x10008e5e8` | `fcdlg::FCFinaleDialog::SetFCDlgItemUserEvpu32(short, int, EUNIT)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x10008e624` | `fcdlg::FCFinaleDialog::SetFCDlgItemUserEvpu16(short, short, EUNIT)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x10008e660` | `fcdlg::FCFinaleDialog::SetFCDlgItemUserEfix32(short, int, EUNIT)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x10008e69c` | `fcdlg::FCFinaleDialog::SetFCDlgItemUserEfix16(short, short, EUNIT)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x10008e6d8` | `fcdlg::FCFinaleDialog::GetControlRect(short, EHRECT&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x10008e714` | `fcdlg::FCFinaleDialog::IsFCDlgItemEnabled(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x100340b24` | `fcdlg::FCFinaleDialog::FCFinaleDialog(short, EWND)` | constructor | none | `a1`, `a2` **slots** | [188](../../source-files/188-ExprAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:188` |
+| `0x100340b7c` | `fcdlg::FCFinaleDialog::~FCFinaleDialog()` | destructor | none | none | [188](../../source-files/188-ExprAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:188` |
+| `0x100340b88` | `fcdlg::FCFinaleDialog::ShowFCDlgControl(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [188](../../source-files/188-ExprAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:188` |
+| `0x100340bc4` | `fcdlg::FCFinaleDialog::HideFCDlgControl(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [188](../../source-files/188-ExprAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:188` |
+| `0x100340c00` | `fcdlg::FCFinaleDialog::ShowHideFCDlgControl(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [188](../../source-files/188-ExprAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:188` |
+| `0x100340c3c` | `fcdlg::FCFinaleDialog::UpdateFCDlgControl(short, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [188](../../source-files/188-ExprAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:188` |
+| `0x100340c78` | `fcdlg::FCFinaleDialog::DisableFCDlgControl(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [188](../../source-files/188-ExprAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:188` |
+| `0x100340cb4` | `fcdlg::FCFinaleDialog::EnableFCDlgControl(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [188](../../source-files/188-ExprAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:188` |
+| `0x100340cf0` | `fcdlg::FCFinaleDialog::SetFCDlgControlState(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [188](../../source-files/188-ExprAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:188` |
+| `0x100340d08` | `fcdlg::FCFinaleDialog::DestroyFCDlgControl(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [188](../../source-files/188-ExprAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:188` |
+| `0x100342e2c` | `fcdlg::FCFinaleDialog::OnOK()` | method | `unknown_return_t` **slot** | none | [188](../../source-files/188-ExprAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:188` |
 
 <a id="header"></a>
 

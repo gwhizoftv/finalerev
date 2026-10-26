@@ -1,10 +1,14 @@
 # `edlg::TBLDStuff`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 3, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 100 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -33,12 +37,12 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100154934` | `edlg::TBLDStuff::PaintTBDESFrame()` | method | `unknown_return_t` **slot** | none | [75](../../source-files/075-TBDESDLG.CPP.md) |
-| `0x100154c88` | `edlg::TBLDStuff::ShowTBDESBoxes()` | method | `unknown_return_t` **slot** | none | [75](../../source-files/075-TBDESDLG.CPP.md) |
-| `0x100154e6c` | `edlg::TBLDStuff::NewViewPercent(EDLG, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [75](../../source-files/075-TBDESDLG.CPP.md) |
-| `0x10015544c` | `edlg::TBLDStuff::TBLDStuff()` | constructor | none | none | [75](../../source-files/075-TBDESDLG.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100154934` | `edlg::TBLDStuff::PaintTBDESFrame()` | method | `unknown_return_t` **slot** | none | [75](../../source-files/075-TBDESDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:75` |
+| `0x100154c88` | `edlg::TBLDStuff::ShowTBDESBoxes()` | method | `unknown_return_t` **slot** | none | [75](../../source-files/075-TBDESDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:75` |
+| `0x100154e6c` | `edlg::TBLDStuff::NewViewPercent(EDLG, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [75](../../source-files/075-TBDESDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:75` |
+| `0x10015544c` | `edlg::TBLDStuff::TBLDStuff()` | constructor | none | none | [75](../../source-files/075-TBDESDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:75` |
 
 <a id="header"></a>
 

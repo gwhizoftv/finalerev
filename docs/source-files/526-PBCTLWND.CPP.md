@@ -1,5 +1,7 @@
 # PBCTLWND.CPP
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 526 of 635 · previous: [PageOssiaAssignMarkup.cpp](525-PageOssiaAssignMarkup.cpp.md) · next: [WizardPickupMeasure.cpp](527-WizardPickupMeasure.cpp.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 22 (22 names) |
 | Static initializer | `__GLOBAL__sub_I_PBCTLWND.CPP` at `0x100889c34`, 596 bytes |
 | Types | static initializer 1, constructor 2, destructor 2, method 17 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 22 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 21, file-local 1 |
 | Main owners | `UPlaybackControlWindow` 21, (unqualified) 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
@@ -22,30 +26,30 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x100889394` | 80 | method | hidden | `UPlaybackControlWindow::SyncWithCurrentDocument()` | — | none |
-| `0x1008893e4` | 56 | method | hidden | `UPlaybackControlWindow::AdjustContent()` | — | none |
-| `0x10088941c` | 116 | method | hidden | `UPlaybackControlWindow::IPlaybackControlWindow()` | — | none |
-| `0x100889490` | 284 | constructor | hidden | `UPlaybackControlWindow::UPlaybackControlWindow()` | none (constructor) | none |
-| `0x1008895ac` | 4 | constructor | hidden | `UPlaybackControlWindow::UPlaybackControlWindow()` | none (constructor) | none |
-| `0x1008895b0` | 64 | destructor | hidden | `UPlaybackControlWindow::~UPlaybackControlWindow()` | none (destructor) | none |
-| `0x1008895f0` | 68 | destructor | hidden | `UPlaybackControlWindow::~UPlaybackControlWindow()` | none (destructor) | none |
-| `0x100889634` | 120 | method | hidden | `UPlaybackControlWindow::DrawContent()` | — | none |
-| `0x1008896ac` | 152 | method | hidden | `UPlaybackControlWindow::MagicStartPlay()` | — | none |
-| `0x100889744` | 8 | method | hidden | `UPlaybackControlWindow::GetPlaybackControls()` | — | none |
-| `0x10088974c` | 176 | method | hidden | `UPlaybackControlWindow::MagicStopPlay(void (*)(), void*)` | — | 1. `void (*)()`<br>2. `void*` |
-| `0x1008897fc` | 168 | method | hidden | `UPlaybackControlWindow::DoKeyDownEvent(OpaqueCocoaEvent*)` | — | 1. `OpaqueCocoaEvent*` |
-| `0x1008898a4` | 40 | method | hidden | `UPlaybackControlWindow::Close()` | — | none |
-| `0x1008898cc` | 264 | method | hidden | `UPlaybackControlWindow::Show(bool)` | — | 1. `bool` |
-| `0x1008899d4` | 352 | method | hidden | `UPlaybackControlWindow::Zoom(short)` | — | 1. `short` |
-| `0x100889b34` | 116 | method | hidden | `UPlaybackControlWindow::GetZoomState()` | — | none |
-| `0x100889ba8` | 76 | method | hidden | `UPlaybackControlWindow::GetPlaybackControls(EWND)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
-| `0x100889bf4` | 28 | method | hidden | `UPlaybackControlWindow::InitPrefConfig(Point*)` | — | 1. `Point*` |
-| `0x100889c10` | 12 | method | hidden | `UPlaybackControlWindow::GetFinaleCallBack()` | — | none |
-| `0x100889c1c` | 12 | method | hidden | `UPlaybackControlWindow::GetPrefConfigInited() const` | — | none<br>qualifier `const` |
-| `0x100889c28` | 12 | method | hidden | `UPlaybackControlWindow::GetPrefConfigTopLeft() const` | — | none<br>qualifier `const` |
-| `0x100889c34` | 596 | static initializer | file-local | `__GLOBAL__sub_I_PBCTLWND.CPP` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x100889394` | 80 | method | hidden | `UPlaybackControlWindow::SyncWithCurrentDocument()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:526` |
+| `0x1008893e4` | 56 | method | hidden | `UPlaybackControlWindow::AdjustContent()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:526` |
+| `0x10088941c` | 116 | method | hidden | `UPlaybackControlWindow::IPlaybackControlWindow()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:526` |
+| `0x100889490` | 284 | constructor | hidden | `UPlaybackControlWindow::UPlaybackControlWindow()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:526` |
+| `0x1008895ac` | 4 | constructor | hidden | `UPlaybackControlWindow::UPlaybackControlWindow()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:526` |
+| `0x1008895b0` | 64 | destructor | hidden | `UPlaybackControlWindow::~UPlaybackControlWindow()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:526` |
+| `0x1008895f0` | 68 | destructor | hidden | `UPlaybackControlWindow::~UPlaybackControlWindow()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:526` |
+| `0x100889634` | 120 | method | hidden | `UPlaybackControlWindow::DrawContent()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:526` |
+| `0x1008896ac` | 152 | method | hidden | `UPlaybackControlWindow::MagicStartPlay()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:526` |
+| `0x100889744` | 8 | method | hidden | `UPlaybackControlWindow::GetPlaybackControls()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:526` |
+| `0x10088974c` | 176 | method | hidden | `UPlaybackControlWindow::MagicStopPlay(void (*)(), void*)` | — | 1. `void (*)()`<br>2. `void*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:526` |
+| `0x1008897fc` | 168 | method | hidden | `UPlaybackControlWindow::DoKeyDownEvent(OpaqueCocoaEvent*)` | — | 1. `OpaqueCocoaEvent*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:526` |
+| `0x1008898a4` | 40 | method | hidden | `UPlaybackControlWindow::Close()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:526` |
+| `0x1008898cc` | 264 | method | hidden | `UPlaybackControlWindow::Show(bool)` | — | 1. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:526` |
+| `0x1008899d4` | 352 | method | hidden | `UPlaybackControlWindow::Zoom(short)` | — | 1. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:526` |
+| `0x100889b34` | 116 | method | hidden | `UPlaybackControlWindow::GetZoomState()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:526` |
+| `0x100889ba8` | 76 | method | hidden | `UPlaybackControlWindow::GetPlaybackControls(EWND)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:526` |
+| `0x100889bf4` | 28 | method | hidden | `UPlaybackControlWindow::InitPrefConfig(Point*)` | — | 1. `Point*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:526` |
+| `0x100889c10` | 12 | method | hidden | `UPlaybackControlWindow::GetFinaleCallBack()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:526` |
+| `0x100889c1c` | 12 | method | hidden | `UPlaybackControlWindow::GetPrefConfigInited() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:526` |
+| `0x100889c28` | 12 | method | hidden | `UPlaybackControlWindow::GetPrefConfigTopLeft() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:526` |
+| `0x100889c34` | 596 | static initializer | file-local | `__GLOBAL__sub_I_PBCTLWND.CPP` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:526` |
 
 ## Data in binary order
 

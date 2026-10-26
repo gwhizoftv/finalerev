@@ -1,10 +1,14 @@
 # `GetPercussionNotesIterator`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 3, destructor 2, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 368 bytes | |
 | Polymorphic | yes: vtable `0x1028fa400`, 6 slots in its first group | decoded vtable |
 | Base classes | `IterateEntries` (public) | typeinfo |
@@ -39,13 +43,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1006ce8b0` | `GetPercussionNotesIterator::ForEachInstMeas()` | method | `unknown_return_t` **slot** | none | [403](../../../source-files/403-MMBOXES.CPP.md) |
-| `0x1006ce940` | `GetPercussionNotesIterator::EndForEachInstMeas()` | method | `unknown_return_t` **slot** | none | [403](../../../source-files/403-MMBOXES.CPP.md) |
-| `0x1006ce948` | `GetPercussionNotesIterator::ForEachEntry()` | method | `unknown_return_t` **slot** | none | [403](../../../source-files/403-MMBOXES.CPP.md) |
-| `0x1006ceb6c` | `GetPercussionNotesIterator::~GetPercussionNotesIterator()` | destructor | none | none | [403](../../../source-files/403-MMBOXES.CPP.md) |
-| `0x1006d2790` | `GetPercussionNotesIterator::GetPercussionNotesIterator(FINREGION const&, PROGRESSDATA*, std::__1::set<PercussionTableEntry, std::__1::less<PercussionTableEntry>, std::__1::allocator<PercussionTableEntry>>&)` | constructor | none | `a1`, `a2`, `a3` **slots** | [403](../../../source-files/403-MMBOXES.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1006ce8b0` | `GetPercussionNotesIterator::ForEachInstMeas()` | method | `unknown_return_t` **slot** | none | [403](../../../source-files/403-MMBOXES.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:403` |
+| `0x1006ce940` | `GetPercussionNotesIterator::EndForEachInstMeas()` | method | `unknown_return_t` **slot** | none | [403](../../../source-files/403-MMBOXES.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:403` |
+| `0x1006ce948` | `GetPercussionNotesIterator::ForEachEntry()` | method | `unknown_return_t` **slot** | none | [403](../../../source-files/403-MMBOXES.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:403` |
+| `0x1006ceb6c` | `GetPercussionNotesIterator::~GetPercussionNotesIterator()` | destructor | none | none | [403](../../../source-files/403-MMBOXES.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:403` |
+| `0x1006d2790` | `GetPercussionNotesIterator::GetPercussionNotesIterator(FINREGION const&, PROGRESSDATA*, std::__1::set<PercussionTableEntry, std::__1::less<PercussionTableEntry>, std::__1::allocator<PercussionTableEntry>>&)` | constructor | none | `a1`, `a2`, `a3` **slots** | [403](../../../source-files/403-MMBOXES.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:403` |
 
 <a id="header"></a>
 

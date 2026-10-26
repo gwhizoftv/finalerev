@@ -1,10 +1,14 @@
 # `edraw::Smartshape_Object`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | destructor 2, constructor 1, operator 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 56 bytes | |
 | Polymorphic | yes: vtable `0x10290bee8`, 2 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -39,11 +43,11 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100477e1c` | `edraw::Smartshape_Object::Smartshape_Object(SmartShapeType const&, unsigned short, unsigned short, short, SMARTDIR, FinVector<EPOINT> const*)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [263](../../source-files/263-MergerReportDialog.cpp.md) |
-| `0x10092ba84` | `edraw::Smartshape_Object::operator=(edraw::Smartshape_Object const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) |
-| `0x100973bb4` | `edraw::Smartshape_Object::~Smartshape_Object()` | destructor | none | none | [563](../../source-files/563-EESEARCH.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100477e1c` | `edraw::Smartshape_Object::Smartshape_Object(SmartShapeType const&, unsigned short, unsigned short, short, SMARTDIR, FinVector<EPOINT> const*)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [263](../../source-files/263-MergerReportDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:263` |
+| `0x10092ba84` | `edraw::Smartshape_Object::operator=(edraw::Smartshape_Object const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
+| `0x100973bb4` | `edraw::Smartshape_Object::~Smartshape_Object()` | destructor | none | none | [563](../../source-files/563-EESEARCH.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:563` |
 
 <a id="header"></a>
 

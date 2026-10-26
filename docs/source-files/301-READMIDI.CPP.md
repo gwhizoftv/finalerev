@@ -1,5 +1,7 @@
 # READMIDI.CPP
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 301 of 635 · previous: [FinaleAppGlobals.cpp](300-FinaleAppGlobals.cpp.md) · next: [DRAWLINS.CPP](302-DRAWLINS.CPP.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 90 (90 names) |
 | Static initializer | `__GLOBAL__sub_I_READMIDI.CPP` at `0x10050da80`, 1,788 bytes |
 | Types | static initializer 1, constructor 5, destructor 10, method 55, operator 1, namespace function 2, C++ function 3, C function 2, template instantiation 2, library 9 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 93 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 80, file-local 10 |
 | Main owners | `MidiFile` 38, `ClipMidiFile` 8, (unqualified) 6, `InstalledFontMac` 5, `escrb::ScrbList` 5 |
 | Cold parts at the end of the code | 3 (168 bytes) |
@@ -22,108 +26,108 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x100506e5c` | 236 | method | hidden | `InstalledFontMac::createInstalledFont(std::__1::basic_string<char16_t, std::__1::char_traits<char16_t>, std::__1::allocator<char16_t>> const&, ENIGMAFONT const&, std::__1::weak_ptr<InstalledFontManager> const&)` | — | 1. `std::__1::basic_string<char16_t, std::__1::char_traits<char16_t>, std::__1::allocator<char16_t>> const&`<br>2. `ENIGMAFONT const&` (layout: [ENIGMAFONT](record-layouts.md#layout-ENIGMAFONT))<br>3. `std::__1::weak_ptr<InstalledFontManager> const&` |
-| `0x100506f48` | 244 | method | hidden | `InstalledFontMac::init()` | — | none |
-| `0x10050703c` | 368 | method | hidden | `InstalledFontMac::getCodePointDetails(unsigned int) const` | — | 1. `unsigned int`<br>qualifier `const` |
-| `0x1005071ac` | 4 | destructor | hidden | `InstalledFontMac::~InstalledFontMac()` | none (destructor) | none |
-| `0x1005071b0` | 20 | destructor | hidden | `InstalledFontMac::~InstalledFontMac()` | none (destructor) | none |
-| `0x1005071c4` | 88 | destructor | hidden | `InstalledFont::~InstalledFont()` | none (destructor) | none |
-| `0x10050721c` | 20 | library | hidden | `std::__1::__shared_ptr_emplace<InstalledFontMac, std::__1::allocator<InstalledFontMac>>::~__shared_ptr_emplace()` | — | none |
-| `0x100507230` | 36 | library | hidden | `std::__1::__shared_ptr_emplace<InstalledFontMac, std::__1::allocator<InstalledFontMac>>::~__shared_ptr_emplace()` | — | none |
-| `0x100507254` | 284 | method | hidden | `escrb::ScrbList::Quantize(short, int, TIMESIG const&)` | — | 1. `short`<br>2. `int`<br>3. `TIMESIG const&` (layout: [TIMESIG](record-layouts.md#layout-TIMESIG)) |
-| `0x100507370` | 80 | method | hidden | `escrb::ScrbList::Justify(int, TIMESIG const&)` | — | 1. `int`<br>2. `TIMESIG const&` (layout: [TIMESIG](record-layouts.md#layout-TIMESIG)) |
-| `0x1005073c0` | 188 | method | hidden | `escrb::ScrbList::RightJustify(int)` | — | 1. `int` |
-| `0x10050747c` | 424 | method | hidden | `escrb::ScrbList::HandleOverlaps(int, TIMESIG const&)` | — | 1. `int`<br>2. `TIMESIG const&` (layout: [TIMESIG](record-layouts.md#layout-TIMESIG)) |
-| `0x100507624` | 260 | method | hidden | `escrb::ScrbList::AdjustLongDurations(TIMESIG const&)` | — | 1. `TIMESIG const&` (layout: [TIMESIG](record-layouts.md#layout-TIMESIG)) |
-| `0x100507728` | 124 | method | hidden | `USavedMidiExpressions::ProcessSavedMidiExprs()` | — | none |
-| `0x1005077a4` | 96 | method | hidden | `USavedMidiExpressions::ProcessFullBankSelectData(FIN_PATCH const&)` | — | 1. `FIN_PATCH const&` (layout: [FIN_PATCH](record-layouts.md#layout-FIN_PATCH)) |
-| `0x100507804` | 108 | method | hidden | `UInitialPatches::ProcessSavedMidiExprs()` | — | none |
-| `0x100507870` | 56 | method | hidden | `UInitialPatches::ProcessFullBankSelectData(FIN_PATCH const&)` | — | 1. `FIN_PATCH const&` (layout: [FIN_PATCH](record-layouts.md#layout-FIN_PATCH)) |
-| `0x1005078a8` | 384 | method | hidden | `MidiTrackSweeper::Sweep(short)` | — | 1. `short` |
-| `0x100507a28` | 32 | method | hidden | `MidiFile::GetFinTrackStart(short) const` | — | 1. `short`<br>qualifier `const` |
-| `0x100507a48` | 168 | method | hidden | `MidiFile::PositionMIDIFile(int, short)` | — | 1. `int`<br>2. `short` |
-| `0x100507af0` | 1,124 | method | hidden | `MidiFile::FetchMIDIFileEvent(int*, unsigned char*, unsigned char*, bool, bool, bool, unsigned char const*, bool*, int)` | — | 1. `int*`<br>2. `unsigned char*`<br>3. `unsigned char*`<br>4. `bool`<br>5. `bool`<br>6. `bool`<br>7. `unsigned char const*`<br>8. `bool*`<br>9. `int` |
-| `0x100507f54` | 248 | method | hidden | `MidiTrackAutoSetupSweeper::ProcessEvent(unsigned char*)` | — | 1. `unsigned char*` |
-| `0x10050804c` | 132 | constructor | hidden | `MidiTrackChannelSweeper::MidiTrackChannelSweeper(MidiFile&)` | none (constructor) | 1. `MidiFile&` |
-| `0x1005080d0` | 80 | method | hidden | `MidiTrackChannelSweeper::ProcessEvent(unsigned char*)` | — | 1. `unsigned char*` |
-| `0x100508120` | 124 | constructor | hidden | `MidiFile::MidiFile()` | none (constructor) | none |
-| `0x10050819c` | 124 | constructor | hidden | `MidiFile::MidiFile(ENIGMAFILE const&)` | none (constructor) | 1. `ENIGMAFILE const&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE)) |
-| `0x100508218` | 4 | constructor | hidden | `MidiFile::MidiFile(ENIGMAFILE const&)` | none (constructor) | 1. `ENIGMAFILE const&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE)) |
-| `0x10050821c` | 72 | destructor | hidden | `MidiFile::~MidiFile()` | none (destructor) | none |
-| `0x100508264` | 4 | destructor | hidden | `MidiFile::~MidiFile()` | none (destructor) | none |
-| `0x100508268` | 20 | destructor | hidden | `MidiFile::~MidiFile()` | none (destructor) | none |
-| `0x10050827c` | 492 | method | hidden | `MidiFile::ReadMidiFile()` | — | none |
-| `0x100508468` | 700 | method | hidden | `MidiFile::FetchMidiFileHeader()` | — | none |
-| `0x100508724` | 1,008 | method | hidden | `MidiFile::AutoSetupTracks(short, bool, AUTO_SETUP_PERCUSSION const&, bool)` | — | 1. `short`<br>2. `bool`<br>3. `AUTO_SETUP_PERCUSSION const&`<br>4. `bool` |
-| `0x100508b14` | 32 | method | hidden | `MidiFile::LockMTrkSlot(short)` | — | 1. `short` |
-| `0x100508b34` | 4,968 | method | hidden | `MidiFile::transcribe_file(EKeySig&, TIMESIG&)` | — | 1. `EKeySig&`<br>2. `TIMESIG&` (layout: [TIMESIG](record-layouts.md#layout-TIMESIG)) |
-| `0x100509e9c` | 508 | method | hidden | `ClipMidiFile::ReadMidiFile()` | — | none |
-| `0x10050a098` | 132 | C++ function | file-local | `mfT_tdial(int, int, short)` | — | 1. `int`<br>2. `int`<br>3. `short` |
-| `0x10050a11c` | 464 | method | hidden | `MidiFile::SweepForTimeSigs(int, TIMESIG&, short&)` | — | 1. `int`<br>2. `TIMESIG&` (layout: [TIMESIG](record-layouts.md#layout-TIMESIG))<br>3. `short&` |
-| `0x10050a2ec` | 972 | method | hidden | `MidiFile::SweepForKeySigs(EDLG, int, short&, bool, short, EKeySig const&)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `int`<br>3. `short&`<br>4. `bool`<br>5. `short`<br>6. `EKeySig const&` |
-| `0x10050a6b8` | 496 | method | hidden | `MidiFile::SweepForBookmarks(int, int, short)` | — | 1. `int`<br>2. `int`<br>3. `short` |
-| `0x10050a8a8` | 492 | method | hidden | `MidiFile::SweepForTempo(int, int, int&, short)` | — | 1. `int`<br>2. `int`<br>3. `int&`<br>4. `short` |
-| `0x10050aa94` | 612 | method | hidden | `MidiFile::SweepForExpressions(int, int, MIDI_TRKSLOT const*, short)` | — | 1. `int`<br>2. `int`<br>3. `MIDI_TRKSLOT const*`<br>4. `short` |
-| `0x10050acf8` | 1,140 | method | hidden | `MidiFile::SweepForLyrics(int, int, MIDI_TRKSLOT const*, FinVector<LYRICINFO>&)` | — | 1. `int`<br>2. `int`<br>3. `MIDI_TRKSLOT const*`<br>4. `FinVector<LYRICINFO>&` |
-| `0x10050b16c` | 2,140 | method | hidden | `MidiFile::SweepForNotes(int, int, int, MIDI_TRKSLOT&, int, FinVector<LYRICINFO> const&)` | — | 1. `int`<br>2. `int`<br>3. `int`<br>4. `MIDI_TRKSLOT&`<br>5. `int`<br>6. `FinVector<LYRICINFO> const&` |
-| `0x10050b9c8` | 428 | method | hidden | `MidiFile::sync_tracks(int)` | — | 1. `int` |
-| `0x10050bb74` | 64 | destructor | hidden | `FinVector<LYRICINFO>::~FinVector()` | none (destructor) | none |
-| `0x10050bbb4` | 72 | method | hidden | `ClipMidiFile::SlotInRange(short) const` | — | 1. `short`<br>qualifier `const` |
-| `0x10050bbfc` | 140 | method | hidden | `MidiFile::SetFileNameInMidiProgressDlg(EDLG)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG)) |
-| `0x10050bc88` | 124 | method | hidden | `ClipMidiFile::SetFileNameInMidiProgressDlg(EDLG)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG)) |
-| `0x10050bd04` | 8 | method | hidden | `MidiFile::GetFinaleStartMeasure() const` | — | none<br>qualifier `const` |
-| `0x10050bd0c` | 8 | method | hidden | `ClipMidiFile::GetFinaleStartMeasure() const` | — | none<br>qualifier `const` |
-| `0x10050bd14` | 2,180 | method | hidden | `MidiFile::MTrkInfo_IU()` | — | none |
-| `0x10050c598` | 612 | method | hidden | `MidiFile::InitialPatchSweep(MIDI_TRKSLOT const&)` | — | 1. `MIDI_TRKSLOT const&` |
-| `0x10050c7fc` | 264 | method | hidden | `ClipMidiFile::MTrkInfo_IU()` | — | none |
-| `0x10050c904` | 128 | method | hidden | `MidiFile::ReadFixedLengthNumber(short)` | — | 1. `short` |
-| `0x10050c984` | 104 | method | hidden | `MidiFile::NewMidiTrackSlot(short)` | — | 1. `short` |
-| `0x10050c9ec` | 156 | method | hidden | `MidiFile::ClearMTrkSlot(short)` | — | 1. `short` |
-| `0x10050ca88` | 60 | method | hidden | `MidiFile::FreeMTrkSlot(short)` | — | 1. `short` |
-| `0x10050cac4` | 32 | method | hidden | `MidiFile::LockMTrkSlot(short) const` | — | 1. `short`<br>qualifier `const` |
-| `0x10050cae4` | 76 | method | hidden | `MidiFile::GetMTrkSlot(short)` | — | 1. `short` |
-| `0x10050cb30` | 208 | method | hidden | `MIDI_TRKSLOT::SetMIDIClef(bool const*, bool)` | — | 1. `bool const*`<br>2. `bool` |
-| `0x10050cc00` | 224 | method | hidden | `MidiFile::AutoSetupPercussion(AUTO_SETUP_PERCUSSION const&)` | — | 1. `AUTO_SETUP_PERCUSSION const&` |
-| `0x10050cce0` | 28 | method | hidden | `MidiFile::SetDist_MTrkInfo()` | — | none |
-| `0x10050ccfc` | 92 | method | hidden | `MidiFile::SetDist_MTrkInfo(short, short)` | — | 1. `short`<br>2. `short` |
-| `0x10050cd58` | 228 | method | hidden | `MidiFile::fetch_mend(int, short, TIMESIG&, short)` | — | 1. `int`<br>2. `short`<br>3. `TIMESIG&` (layout: [TIMESIG](record-layouts.md#layout-TIMESIG))<br>4. `short` |
-| `0x10050ce3c` | 160 | method | hidden | `MidiFile::amass_kstrikes(int, short*)` | — | 1. `int`<br>2. `short*` |
-| `0x10050cedc` | 508 | namespace function | file-local | `edlg::MIDIFileFirstKeySigBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
-| `0x10050d0d8` | 516 | namespace function | file-local | `edlg::MIDIFileNextKeySigChangeBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
-| `0x10050d2dc` | 300 | C++ function | file-local | `insert_pro(escrb::SCRBRECORD const&)` | — | 1. `escrb::SCRBRECORD const&` |
-| `0x10050d408` | 240 | template instantiation | hidden | `FinVector<LYRICINFO>::AddItem(LYRICINFO const&)` | — | 1. `LYRICINFO const&` |
-| `0x10050d4f8` | 4 | destructor | hidden | `ClipMidiFile::~ClipMidiFile()` | none (destructor) | none |
-| `0x10050d4fc` | 20 | destructor | hidden | `ClipMidiFile::~ClipMidiFile()` | none (destructor) | none |
-| `0x10050d510` | 108 | method | hidden | `ClipMidiFile::MeasInRange(short) const` | — | 1. `short`<br>qualifier `const` |
-| `0x10050d57c` | 52 | method | hidden | `MidiFile::MeasInRange(short) const` | — | 1. `short`<br>qualifier `const` |
-| `0x10050d5b0` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` | — | 1. `char const*` |
-| `0x10050d5f8` | 44 | library | file-local | `std::length_error::length_error(char const*)` | — | 1. `char const*` |
-| `0x10050d624` | 244 | operator | hidden | `MIDI_TRKSLOT_DATA::operator=(MIDI_TRKSLOT_DATA const&)` | — | 1. `MIDI_TRKSLOT_DATA const&` |
-| `0x10050d718` | 72 | method | hidden | `MidiTrackKeyStrikesSweeper::ProcessEvent(unsigned char*)` | — | 1. `unsigned char*` |
-| `0x10050d760` | 160 | C++ function | file-local | `has_accidentals(short, short const*)` | — | 1. `short`<br>2. `short const*` |
-| `0x10050d800` | 112 | constructor | hidden | `EKeySigPointer::EKeySigPointer(short)` | none (constructor) | 1. `short` |
-| `0x10050d870` | 20 | library | hidden | `std::__1::__shared_ptr_emplace<EKeySig, std::__1::allocator<EKeySig>>::~__shared_ptr_emplace()` | — | none |
-| `0x10050d884` | 36 | library | hidden | `std::__1::__shared_ptr_emplace<EKeySig, std::__1::allocator<EKeySig>>::~__shared_ptr_emplace()` | — | none |
-| `0x10050d8a8` | 8 | library | hidden | `std::__1::__shared_ptr_emplace<EKeySig, std::__1::allocator<EKeySig>>::__on_zero_shared()` | — | none |
-| `0x10050d8b0` | 64 | destructor | hidden | `FinVector<LYRICINFO>::~FinVector()` | none (destructor) | none |
-| `0x10050d8f0` | 12 | template instantiation | hidden | `FinVector<LYRICINFO>::SetSize(int)` | — | 1. `int` |
-| `0x10050d8fc` | 44 | library | hidden | `std::__1::vector<LYRICINFO, std::__1::allocator<LYRICINFO>>::resize(unsigned long)` | — | 1. `unsigned long` |
-| `0x10050d928` | 272 | library | hidden | `std::__1::vector<LYRICINFO, std::__1::allocator<LYRICINFO>>::__append(unsigned long)` | — | 1. `unsigned long` |
-| `0x10050da38` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
-| `0x10050da48` | 56 | C function | file-local | `___cxx_global_array_dtor` | — | — |
-| `0x10050da80` | 1,788 | static initializer | file-local | `__GLOBAL__sub_I_READMIDI.CPP` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x100506e5c` | 236 | method | hidden | `InstalledFontMac::createInstalledFont(std::__1::basic_string<char16_t, std::__1::char_traits<char16_t>, std::__1::allocator<char16_t>> const&, ENIGMAFONT const&, std::__1::weak_ptr<InstalledFontManager> const&)` | — | 1. `std::__1::basic_string<char16_t, std::__1::char_traits<char16_t>, std::__1::allocator<char16_t>> const&`<br>2. `ENIGMAFONT const&` (layout: [ENIGMAFONT](record-layouts.md#layout-ENIGMAFONT))<br>3. `std::__1::weak_ptr<InstalledFontManager> const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x100506f48` | 244 | method | hidden | `InstalledFontMac::init()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050703c` | 368 | method | hidden | `InstalledFontMac::getCodePointDetails(unsigned int) const` | — | 1. `unsigned int`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x1005071ac` | 4 | destructor | hidden | `InstalledFontMac::~InstalledFontMac()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x1005071b0` | 20 | destructor | hidden | `InstalledFontMac::~InstalledFontMac()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x1005071c4` | 88 | destructor | hidden | `InstalledFont::~InstalledFont()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050721c` | 20 | library | hidden | `std::__1::__shared_ptr_emplace<InstalledFontMac, std::__1::allocator<InstalledFontMac>>::~__shared_ptr_emplace()` | — | none | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100507230` | 36 | library | hidden | `std::__1::__shared_ptr_emplace<InstalledFontMac, std::__1::allocator<InstalledFontMac>>::~__shared_ptr_emplace()` | — | none | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100507254` | 284 | method | hidden | `escrb::ScrbList::Quantize(short, int, TIMESIG const&)` | — | 1. `short`<br>2. `int`<br>3. `TIMESIG const&` (layout: [TIMESIG](record-layouts.md#layout-TIMESIG)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x100507370` | 80 | method | hidden | `escrb::ScrbList::Justify(int, TIMESIG const&)` | — | 1. `int`<br>2. `TIMESIG const&` (layout: [TIMESIG](record-layouts.md#layout-TIMESIG)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x1005073c0` | 188 | method | hidden | `escrb::ScrbList::RightJustify(int)` | — | 1. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050747c` | 424 | method | hidden | `escrb::ScrbList::HandleOverlaps(int, TIMESIG const&)` | — | 1. `int`<br>2. `TIMESIG const&` (layout: [TIMESIG](record-layouts.md#layout-TIMESIG)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x100507624` | 260 | method | hidden | `escrb::ScrbList::AdjustLongDurations(TIMESIG const&)` | — | 1. `TIMESIG const&` (layout: [TIMESIG](record-layouts.md#layout-TIMESIG)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x100507728` | 124 | method | hidden | `USavedMidiExpressions::ProcessSavedMidiExprs()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x1005077a4` | 96 | method | hidden | `USavedMidiExpressions::ProcessFullBankSelectData(FIN_PATCH const&)` | — | 1. `FIN_PATCH const&` (layout: [FIN_PATCH](record-layouts.md#layout-FIN_PATCH)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x100507804` | 108 | method | hidden | `UInitialPatches::ProcessSavedMidiExprs()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x100507870` | 56 | method | hidden | `UInitialPatches::ProcessFullBankSelectData(FIN_PATCH const&)` | — | 1. `FIN_PATCH const&` (layout: [FIN_PATCH](record-layouts.md#layout-FIN_PATCH)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x1005078a8` | 384 | method | hidden | `MidiTrackSweeper::Sweep(short)` | — | 1. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x100507a28` | 32 | method | hidden | `MidiFile::GetFinTrackStart(short) const` | — | 1. `short`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x100507a48` | 168 | method | hidden | `MidiFile::PositionMIDIFile(int, short)` | — | 1. `int`<br>2. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x100507af0` | 1,124 | method | hidden | `MidiFile::FetchMIDIFileEvent(int*, unsigned char*, unsigned char*, bool, bool, bool, unsigned char const*, bool*, int)` | — | 1. `int*`<br>2. `unsigned char*`<br>3. `unsigned char*`<br>4. `bool`<br>5. `bool`<br>6. `bool`<br>7. `unsigned char const*`<br>8. `bool*`<br>9. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x100507f54` | 248 | method | hidden | `MidiTrackAutoSetupSweeper::ProcessEvent(unsigned char*)` | — | 1. `unsigned char*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050804c` | 132 | constructor | hidden | `MidiTrackChannelSweeper::MidiTrackChannelSweeper(MidiFile&)` | none (constructor) | 1. `MidiFile&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x1005080d0` | 80 | method | hidden | `MidiTrackChannelSweeper::ProcessEvent(unsigned char*)` | — | 1. `unsigned char*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x100508120` | 124 | constructor | hidden | `MidiFile::MidiFile()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050819c` | 124 | constructor | hidden | `MidiFile::MidiFile(ENIGMAFILE const&)` | none (constructor) | 1. `ENIGMAFILE const&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x100508218` | 4 | constructor | hidden | `MidiFile::MidiFile(ENIGMAFILE const&)` | none (constructor) | 1. `ENIGMAFILE const&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050821c` | 72 | destructor | hidden | `MidiFile::~MidiFile()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x100508264` | 4 | destructor | hidden | `MidiFile::~MidiFile()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x100508268` | 20 | destructor | hidden | `MidiFile::~MidiFile()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050827c` | 492 | method | hidden | `MidiFile::ReadMidiFile()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x100508468` | 700 | method | hidden | `MidiFile::FetchMidiFileHeader()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x100508724` | 1,008 | method | hidden | `MidiFile::AutoSetupTracks(short, bool, AUTO_SETUP_PERCUSSION const&, bool)` | — | 1. `short`<br>2. `bool`<br>3. `AUTO_SETUP_PERCUSSION const&`<br>4. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x100508b14` | 32 | method | hidden | `MidiFile::LockMTrkSlot(short)` | — | 1. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x100508b34` | 4,968 | method | hidden | `MidiFile::transcribe_file(EKeySig&, TIMESIG&)` | — | 1. `EKeySig&`<br>2. `TIMESIG&` (layout: [TIMESIG](record-layouts.md#layout-TIMESIG)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x100509e9c` | 508 | method | hidden | `ClipMidiFile::ReadMidiFile()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050a098` | 132 | C++ function | file-local | `mfT_tdial(int, int, short)` | — | 1. `int`<br>2. `int`<br>3. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050a11c` | 464 | method | hidden | `MidiFile::SweepForTimeSigs(int, TIMESIG&, short&)` | — | 1. `int`<br>2. `TIMESIG&` (layout: [TIMESIG](record-layouts.md#layout-TIMESIG))<br>3. `short&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050a2ec` | 972 | method | hidden | `MidiFile::SweepForKeySigs(EDLG, int, short&, bool, short, EKeySig const&)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `int`<br>3. `short&`<br>4. `bool`<br>5. `short`<br>6. `EKeySig const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050a6b8` | 496 | method | hidden | `MidiFile::SweepForBookmarks(int, int, short)` | — | 1. `int`<br>2. `int`<br>3. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050a8a8` | 492 | method | hidden | `MidiFile::SweepForTempo(int, int, int&, short)` | — | 1. `int`<br>2. `int`<br>3. `int&`<br>4. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050aa94` | 612 | method | hidden | `MidiFile::SweepForExpressions(int, int, MIDI_TRKSLOT const*, short)` | — | 1. `int`<br>2. `int`<br>3. `MIDI_TRKSLOT const*`<br>4. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050acf8` | 1,140 | method | hidden | `MidiFile::SweepForLyrics(int, int, MIDI_TRKSLOT const*, FinVector<LYRICINFO>&)` | — | 1. `int`<br>2. `int`<br>3. `MIDI_TRKSLOT const*`<br>4. `FinVector<LYRICINFO>&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050b16c` | 2,140 | method | hidden | `MidiFile::SweepForNotes(int, int, int, MIDI_TRKSLOT&, int, FinVector<LYRICINFO> const&)` | — | 1. `int`<br>2. `int`<br>3. `int`<br>4. `MIDI_TRKSLOT&`<br>5. `int`<br>6. `FinVector<LYRICINFO> const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050b9c8` | 428 | method | hidden | `MidiFile::sync_tracks(int)` | — | 1. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050bb74` | 64 | destructor | hidden | `FinVector<LYRICINFO>::~FinVector()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050bbb4` | 72 | method | hidden | `ClipMidiFile::SlotInRange(short) const` | — | 1. `short`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050bbfc` | 140 | method | hidden | `MidiFile::SetFileNameInMidiProgressDlg(EDLG)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050bc88` | 124 | method | hidden | `ClipMidiFile::SetFileNameInMidiProgressDlg(EDLG)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050bd04` | 8 | method | hidden | `MidiFile::GetFinaleStartMeasure() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050bd0c` | 8 | method | hidden | `ClipMidiFile::GetFinaleStartMeasure() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050bd14` | 2,180 | method | hidden | `MidiFile::MTrkInfo_IU()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050c598` | 612 | method | hidden | `MidiFile::InitialPatchSweep(MIDI_TRKSLOT const&)` | — | 1. `MIDI_TRKSLOT const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050c7fc` | 264 | method | hidden | `ClipMidiFile::MTrkInfo_IU()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050c904` | 128 | method | hidden | `MidiFile::ReadFixedLengthNumber(short)` | — | 1. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050c984` | 104 | method | hidden | `MidiFile::NewMidiTrackSlot(short)` | — | 1. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050c9ec` | 156 | method | hidden | `MidiFile::ClearMTrkSlot(short)` | — | 1. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050ca88` | 60 | method | hidden | `MidiFile::FreeMTrkSlot(short)` | — | 1. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050cac4` | 32 | method | hidden | `MidiFile::LockMTrkSlot(short) const` | — | 1. `short`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050cae4` | 76 | method | hidden | `MidiFile::GetMTrkSlot(short)` | — | 1. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050cb30` | 208 | method | hidden | `MIDI_TRKSLOT::SetMIDIClef(bool const*, bool)` | — | 1. `bool const*`<br>2. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050cc00` | 224 | method | hidden | `MidiFile::AutoSetupPercussion(AUTO_SETUP_PERCUSSION const&)` | — | 1. `AUTO_SETUP_PERCUSSION const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050cce0` | 28 | method | hidden | `MidiFile::SetDist_MTrkInfo()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050ccfc` | 92 | method | hidden | `MidiFile::SetDist_MTrkInfo(short, short)` | — | 1. `short`<br>2. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050cd58` | 228 | method | hidden | `MidiFile::fetch_mend(int, short, TIMESIG&, short)` | — | 1. `int`<br>2. `short`<br>3. `TIMESIG&` (layout: [TIMESIG](record-layouts.md#layout-TIMESIG))<br>4. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050ce3c` | 160 | method | hidden | `MidiFile::amass_kstrikes(int, short*)` | — | 1. `int`<br>2. `short*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050cedc` | 508 | namespace function | file-local | `edlg::MIDIFileFirstKeySigBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050d0d8` | 516 | namespace function | file-local | `edlg::MIDIFileNextKeySigChangeBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050d2dc` | 300 | C++ function | file-local | `insert_pro(escrb::SCRBRECORD const&)` | — | 1. `escrb::SCRBRECORD const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050d408` | 240 | template instantiation | hidden | `FinVector<LYRICINFO>::AddItem(LYRICINFO const&)` | — | 1. `LYRICINFO const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050d4f8` | 4 | destructor | hidden | `ClipMidiFile::~ClipMidiFile()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050d4fc` | 20 | destructor | hidden | `ClipMidiFile::~ClipMidiFile()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050d510` | 108 | method | hidden | `ClipMidiFile::MeasInRange(short) const` | — | 1. `short`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050d57c` | 52 | method | hidden | `MidiFile::MeasInRange(short) const` | — | 1. `short`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050d5b0` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` | — | 1. `char const*` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x10050d5f8` | 44 | library | file-local | `std::length_error::length_error(char const*)` | — | 1. `char const*` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x10050d624` | 244 | operator | hidden | `MIDI_TRKSLOT_DATA::operator=(MIDI_TRKSLOT_DATA const&)` | — | 1. `MIDI_TRKSLOT_DATA const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050d718` | 72 | method | hidden | `MidiTrackKeyStrikesSweeper::ProcessEvent(unsigned char*)` | — | 1. `unsigned char*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050d760` | 160 | C++ function | file-local | `has_accidentals(short, short const*)` | — | 1. `short`<br>2. `short const*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050d800` | 112 | constructor | hidden | `EKeySigPointer::EKeySigPointer(short)` | none (constructor) | 1. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050d870` | 20 | library | hidden | `std::__1::__shared_ptr_emplace<EKeySig, std::__1::allocator<EKeySig>>::~__shared_ptr_emplace()` | — | none | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x10050d884` | 36 | library | hidden | `std::__1::__shared_ptr_emplace<EKeySig, std::__1::allocator<EKeySig>>::~__shared_ptr_emplace()` | — | none | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x10050d8a8` | 8 | library | hidden | `std::__1::__shared_ptr_emplace<EKeySig, std::__1::allocator<EKeySig>>::__on_zero_shared()` | — | none | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x10050d8b0` | 64 | destructor | hidden | `FinVector<LYRICINFO>::~FinVector()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050d8f0` | 12 | template instantiation | hidden | `FinVector<LYRICINFO>::SetSize(int)` | — | 1. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050d8fc` | 44 | library | hidden | `std::__1::vector<LYRICINFO, std::__1::allocator<LYRICINFO>>::resize(unsigned long)` | — | 1. `unsigned long` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x10050d928` | 272 | library | hidden | `std::__1::vector<LYRICINFO, std::__1::allocator<LYRICINFO>>::__append(unsigned long)` | — | 1. `unsigned long` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x10050da38` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050da48` | 56 | C function | file-local | `___cxx_global_array_dtor` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050da80` | 1,788 | static initializer | file-local | `__GLOBAL__sub_I_READMIDI.CPP` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:301` |
 
 ## Cold parts at the end of the code
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol and parent function |
-| --- | ---: | --- | --- | --- |
-| `0x100b1299c` | 64 | cold clone | file-local | `InstalledFontMac::createInstalledFont(std::__1::basic_string<char16_t, std::__1::char_traits<char16_t>, std::__1::allocator<char16_t>> const&, ENIGMAFONT const&, std::__1::weak_ptr<InstalledFontManager> const&) (.cold.1)`<br>part of `0x100506e5c` |
-| `0x100b129dc` | 52 | cold clone | file-local | `MidiFile::FetchMIDIFileEvent(int*, unsigned char*, unsigned char*, bool, bool, bool, unsigned char const*, bool*, int) (.cold.1)`<br>part of `0x100507af0` |
-| `0x100b12a10` | 52 | cold clone | file-local | `MidiFile::MTrkInfo_IU() (.cold.1)`<br>part of `0x10050bd14` |
+| Address | Size | Type | Linkage | Symbol and parent function | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100b1299c` | 64 | cold clone | file-local | `InstalledFontMac::createInstalledFont(std::__1::basic_string<char16_t, std::__1::char_traits<char16_t>, std::__1::allocator<char16_t>> const&, ENIGMAFONT const&, std::__1::weak_ptr<InstalledFontManager> const&) (.cold.1)`<br>part of `0x100506e5c` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100506e5c; range-inference:301` |
+| `0x100b129dc` | 52 | cold clone | file-local | `MidiFile::FetchMIDIFileEvent(int*, unsigned char*, unsigned char*, bool, bool, bool, unsigned char const*, bool*, int) (.cold.1)`<br>part of `0x100507af0` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100507af0; range-inference:301` |
+| `0x100b12a10` | 52 | cold clone | file-local | `MidiFile::MTrkInfo_IU() (.cold.1)`<br>part of `0x10050bd14` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10050bd14; range-inference:301` |
 
 ## Data in binary order
 

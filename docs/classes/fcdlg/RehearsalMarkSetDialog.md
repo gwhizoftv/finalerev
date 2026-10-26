@@ -1,10 +1,14 @@
 # `fcdlg::RehearsalMarkSetDialog`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 7, destructor 2, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x102912cb0`, 75 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinaleDialog` (public) | typeinfo |
@@ -98,17 +102,17 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10017eaf8` | `fcdlg::RehearsalMarkSetDialog::~RehearsalMarkSetDialog()` | destructor | none | none | [87](../../source-files/087-FRETITEMSDIALOG.CPP.md) |
-| `0x100ab5754` | `fcdlg::RehearsalMarkSetDialog::RehearsalMarkSetDialog(unsigned short, unsigned short, EWND)` | constructor | none | `a1`, `a2`, `a3` **slots** | [621](../../source-files/621-DYEXPASG.CPP.md) |
-| `0x100ab57ac` | `fcdlg::RehearsalMarkSetDialog::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [621](../../source-files/621-DYEXPASG.CPP.md) |
-| `0x100ab57b0` | `fcdlg::RehearsalMarkSetDialog::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [621](../../source-files/621-DYEXPASG.CPP.md) |
-| `0x100ab57ec` | `fcdlg::RehearsalMarkSetDialog::OnChangeStartMark()` | method | `unknown_return_t` **slot** | none | [621](../../source-files/621-DYEXPASG.CPP.md) |
-| `0x100ab58cc` | `fcdlg::RehearsalMarkSetDialog::OnClickRB()` | method | `unknown_return_t` **slot** | none | [621](../../source-files/621-DYEXPASG.CPP.md) |
-| `0x100ab5938` | `fcdlg::RehearsalMarkSetDialog::OnMSG(unsigned int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [621](../../source-files/621-DYEXPASG.CPP.md) |
-| `0x100ab5a94` | `fcdlg::RehearsalMarkSetDialog::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [621](../../source-files/621-DYEXPASG.CPP.md) |
-| `0x100ab5b4c` | `fcdlg::RehearsalMarkSetDialog::OnOK()` | method | `unknown_return_t` **slot** | none | [621](../../source-files/621-DYEXPASG.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10017eaf8` | `fcdlg::RehearsalMarkSetDialog::~RehearsalMarkSetDialog()` | destructor | none | none | [87](../../source-files/087-FRETITEMSDIALOG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:87` |
+| `0x100ab5754` | `fcdlg::RehearsalMarkSetDialog::RehearsalMarkSetDialog(unsigned short, unsigned short, EWND)` | constructor | none | `a1`, `a2`, `a3` **slots** | [621](../../source-files/621-DYEXPASG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:621` |
+| `0x100ab57ac` | `fcdlg::RehearsalMarkSetDialog::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [621](../../source-files/621-DYEXPASG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:621` |
+| `0x100ab57b0` | `fcdlg::RehearsalMarkSetDialog::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [621](../../source-files/621-DYEXPASG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:621` |
+| `0x100ab57ec` | `fcdlg::RehearsalMarkSetDialog::OnChangeStartMark()` | method | `unknown_return_t` **slot** | none | [621](../../source-files/621-DYEXPASG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:621` |
+| `0x100ab58cc` | `fcdlg::RehearsalMarkSetDialog::OnClickRB()` | method | `unknown_return_t` **slot** | none | [621](../../source-files/621-DYEXPASG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:621` |
+| `0x100ab5938` | `fcdlg::RehearsalMarkSetDialog::OnMSG(unsigned int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [621](../../source-files/621-DYEXPASG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:621` |
+| `0x100ab5a94` | `fcdlg::RehearsalMarkSetDialog::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [621](../../source-files/621-DYEXPASG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:621` |
+| `0x100ab5b4c` | `fcdlg::RehearsalMarkSetDialog::OnOK()` | method | `unknown_return_t` **slot** | none | [621](../../source-files/621-DYEXPASG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:621` |
 
 <a id="header"></a>
 

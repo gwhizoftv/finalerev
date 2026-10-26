@@ -1,10 +1,14 @@
 # `FCTreeControl`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 28, destructor 3 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028eebc0`, 21 slots in its first group | decoded vtable |
 | Base classes | `UDlgTable` (public) | typeinfo |
@@ -44,37 +48,37 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1004fe8c8` | `FCTreeControl::SetInitialOptions()` | method | `unknown_return_t` **slot** | none | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004fe8cc` | `FCTreeControl::InsertItemAtEnd(FCTreeControlItem&, FinUString const&, long, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004fece8` | `FCTreeControl::GetColumn1Data(FCTreeControlItem const&, long*) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004fed60` | `FCTreeControl::SetColumn1Data(FCTreeControlItem&, long&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004fee1c` | `FCTreeControl::IsParentItem(FCTreeControlItem&, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004fee84` | `FCTreeControl::GetNextItem(FCTreeControlItem&, int&, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004feef0` | `FCTreeControl::ExpandGroup(FCTreeControlItem&, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004fef58` | `FCTreeControl::IsGroupExpanded(FCTreeControlItem&, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004fefb4` | `FCTreeControl::SaveExpandedGroupState()` | method | `unknown_return_t` **slot** | none | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004ff1d0` | `FCTreeControl::GetItemData(FCTreeControlItem const&, bool&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004ff210` | `FCTreeControl::RestoreExpandedGroups()` | method | `unknown_return_t` **slot** | none | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004ff3b8` | `FCTreeControl::ExpandAllGroups()` | method | `unknown_return_t` **slot** | none | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004ff4c8` | `FCTreeControl::SelectFirstItem()` | method | `unknown_return_t` **slot** | none | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004ff4fc` | `FCTreeControl::GetSelection(FCTreeControlItem&, UTableCell&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004ff58c` | `FCTreeControl::IsSelectionHighest() const` | method | `unknown_return_t` **slot** | none | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004ff61c` | `FCTreeControl::IsSelectionLowest() const` | method | `unknown_return_t` **slot** | none | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004ff6ac` | `FCTreeControl::MoveSelectedItem(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004ff72c` | `FCTreeControl::MoveDataBrowserItem(FCTreeControlItem const&, UTableCell const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x100500674` | `FCTreeControl::CopyItemAcrossTrees(FCTreeControl*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x100500710` | `FCTreeControl::CopyAndInsertSelectedItem(FCTreeControl*, FCTreeControlItem&, FCTreeControlItem&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1005007bc` | `FCTreeControl::CopyAndInsertItem(FCTreeControl*, FCTreeControlItem&, UTableCell&, FCTreeControlItem&, FCTreeControlItem&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x100500984` | `FCTreeControl::DeleteSelectedItem(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x100500afc` | `FCTreeControl::DeleteItemAndChildren(FCTreeControlItem&, int&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x100500cb4` | `FCTreeControl::FindItem(FCTreeControlItem&, bool (*)(FCTreeControl const&, FCTreeControlItem const&, void*), void*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x100500d20` | `FCTreeControl::MoveItemData(FCTreeControlItem&, FCTreeControlItem&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x100500e58` | `FCTreeControl::SetItemData(FCTreeControlItem&, long&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x100500e5c` | `FCTreeControl::DeleteRow(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x100500eb4` | `FCTreeControl::DeleteAll()` | method | `unknown_return_t` **slot** | none | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x100500ee4` | `FCTreeControl::~FCTreeControl()` | destructor | none | none | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1004fe8c8` | `FCTreeControl::SetInitialOptions()` | method | `unknown_return_t` **slot** | none | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fe8cc` | `FCTreeControl::InsertItemAtEnd(FCTreeControlItem&, FinUString const&, long, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fece8` | `FCTreeControl::GetColumn1Data(FCTreeControlItem const&, long*) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fed60` | `FCTreeControl::SetColumn1Data(FCTreeControlItem&, long&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fee1c` | `FCTreeControl::IsParentItem(FCTreeControlItem&, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fee84` | `FCTreeControl::GetNextItem(FCTreeControlItem&, int&, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004feef0` | `FCTreeControl::ExpandGroup(FCTreeControlItem&, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fef58` | `FCTreeControl::IsGroupExpanded(FCTreeControlItem&, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fefb4` | `FCTreeControl::SaveExpandedGroupState()` | method | `unknown_return_t` **slot** | none | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004ff1d0` | `FCTreeControl::GetItemData(FCTreeControlItem const&, bool&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004ff210` | `FCTreeControl::RestoreExpandedGroups()` | method | `unknown_return_t` **slot** | none | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004ff3b8` | `FCTreeControl::ExpandAllGroups()` | method | `unknown_return_t` **slot** | none | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004ff4c8` | `FCTreeControl::SelectFirstItem()` | method | `unknown_return_t` **slot** | none | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004ff4fc` | `FCTreeControl::GetSelection(FCTreeControlItem&, UTableCell&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004ff58c` | `FCTreeControl::IsSelectionHighest() const` | method | `unknown_return_t` **slot** | none | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004ff61c` | `FCTreeControl::IsSelectionLowest() const` | method | `unknown_return_t` **slot** | none | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004ff6ac` | `FCTreeControl::MoveSelectedItem(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004ff72c` | `FCTreeControl::MoveDataBrowserItem(FCTreeControlItem const&, UTableCell const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x100500674` | `FCTreeControl::CopyItemAcrossTrees(FCTreeControl*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x100500710` | `FCTreeControl::CopyAndInsertSelectedItem(FCTreeControl*, FCTreeControlItem&, FCTreeControlItem&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1005007bc` | `FCTreeControl::CopyAndInsertItem(FCTreeControl*, FCTreeControlItem&, UTableCell&, FCTreeControlItem&, FCTreeControlItem&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x100500984` | `FCTreeControl::DeleteSelectedItem(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x100500afc` | `FCTreeControl::DeleteItemAndChildren(FCTreeControlItem&, int&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x100500cb4` | `FCTreeControl::FindItem(FCTreeControlItem&, bool (*)(FCTreeControl const&, FCTreeControlItem const&, void*), void*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x100500d20` | `FCTreeControl::MoveItemData(FCTreeControlItem&, FCTreeControlItem&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x100500e58` | `FCTreeControl::SetItemData(FCTreeControlItem&, long&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x100500e5c` | `FCTreeControl::DeleteRow(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x100500eb4` | `FCTreeControl::DeleteAll()` | method | `unknown_return_t` **slot** | none | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x100500ee4` | `FCTreeControl::~FCTreeControl()` | destructor | none | none | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
 
 <a id="header"></a>
 

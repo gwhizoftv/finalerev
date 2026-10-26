@@ -1,10 +1,14 @@
 # `TGRAF`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 40, constructor 3, destructor 2, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 112 bytes (allocation) | `operator new(112)` before its constructor |
 | Polymorphic | yes: vtable `0x1028da330`, 2 slots in its first group | decoded vtable |
 | Base classes | `LTGRAF` (public) | typeinfo |
@@ -25,53 +29,53 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10022dd08` | `TGRAF::TGRAF()` | constructor | none | none | [127](../../../source-files/127-TGF.CPP.md) |
-| `0x10022dd28` | `TGRAF::TGRAF(char const*)` | constructor | none | `a1` **slots** | [127](../../../source-files/127-TGF.CPP.md) |
-| `0x10022dd48` | `TGRAF::TGRAF(TGRAF const&)` | constructor | none | `a1` **slots** | [127](../../../source-files/127-TGF.CPP.md) |
-| `0x10022dd68` | `TGRAF::~TGRAF()` | destructor | none | none | [127](../../../source-files/127-TGF.CPP.md) |
-| `0x10022dd80` | `TGRAF::operator=(TGRAF const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [127](../../../source-files/127-TGF.CPP.md) |
-| `0x10022dd9c` | `TGRAF::SetTGFSize(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [127](../../../source-files/127-TGF.CPP.md) |
-| `0x10022de54` | `TGRAF::Clear()` | method | `unknown_return_t` **slot** | none | [127](../../../source-files/127-TGF.CPP.md) |
-| `0x10022de88` | `TGRAF::AddTGFEntry(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [127](../../../source-files/127-TGF.CPP.md) |
-| `0x10022ded0` | `TGRAF::AddTGFEntry(TENTRY const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [127](../../../source-files/127-TGF.CPP.md) |
-| `0x10022dfec` | `TGRAF::InsertTGFEntry(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [127](../../../source-files/127-TGF.CPP.md) |
-| `0x10022e0a0` | `TGRAF::DeleteTGFEntry(short, bool, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [127](../../../source-files/127-TGF.CPP.md) |
-| `0x10022e220` | `TGRAF::DeleteTGFEntries(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [127](../../../source-files/127-TGF.CPP.md) |
-| `0x1003f4ac8` | `TGRAF::SimpleTuplet(short, short, short, bool, TIMESIG const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [226](../../../source-files/226-SEDOER.CPP.md) |
-| `0x1005683f8` | `TGRAF::SaveTGRAF(short, short, short, GFHOLD*, unsigned short, bool, bool, TEMPOTAP_COERCE_TYPE, EntryUnlinkableItems)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9` **slots** | [313](../../../source-files/313-LyricMouse.cpp.md) |
-| `0x100568c4c` | `TGRAF::CoerceTapTempoTGRAF(short, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [313](../../../source-files/313-LyricMouse.cpp.md) |
-| `0x1005d426c` | `TGRAF::CreateDefaultTapTempoStaffNotes(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [333](../../../source-files/333-MMUTIL.CPP.md) |
-| `0x1005d57c8` | `TGRAF::PadTgrafWithRests(int, short, unsigned short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [333](../../../source-files/333-MMUTIL.CPP.md) |
-| `0x1005d581c` | `TGRAF::AddTgrafRests(int, short, unsigned short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [333](../../../source-files/333-MMUTIL.CPP.md) |
-| `0x1005d58dc` | `TGRAF::StripPadRests(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [333](../../../source-files/333-MMUTIL.CPP.md) |
-| `0x1005d59f8` | `TGRAF::CopyEntryDetailsForSplitNotes()` | method | `unknown_return_t` **slot** | none | [333](../../../source-files/333-MMUTIL.CPP.md) |
-| `0x1005e8350` | `TGRAF::ApplyAlternateNotation(TGRAF*, int, int, ALTNOTSTUFF const&, short, short, short, MSPEC const&, StaffSpec const&, EKeySig const&, TIMESIG const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9`, `a10`, `a11` **slots** | [338](../../../source-files/338-HyperContDataDlg.cpp.md) |
-| `0x1005e8d08` | `TGRAF::SetupAlternateNotation(short, short, short, MSPEC const&, EKeySig const&, TIMESIG const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [338](../../../source-files/338-HyperContDataDlg.cpp.md) |
-| `0x1005e907c` | `TGRAF::ApplyRestNotation(int, int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [338](../../../source-files/338-HyperContDataDlg.cpp.md) |
-| `0x100689598` | `TGRAF::LoadFrameToTgraf(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [388](../../../source-files/388-edbDocList.cpp.md) |
-| `0x100689640` | `TGRAF::LoadFrameToTgraf(short, short, short, short, bool, enum_ApplyEnharmonicSpelling, EKeySig const*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [388](../../../source-files/388-edbDocList.cpp.md) |
-| `0x1006897c8` | `TGRAF::LoadFrameToTgrafBasic(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [388](../../../source-files/388-edbDocList.cpp.md) |
-| `0x100689868` | `TGRAF::DoLoadFrameToTgraf(short, short, short, bool, bool, enum_ApplyEnharmonicSpelling, EKeySig const*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [388](../../../source-files/388-edbDocList.cpp.md) |
-| `0x100689b74` | `TGRAF::LoadFrameToTgrafAndRetainGfhold(short, short, short, enum_Mirrors, GFHOLD*, bool, enum_ApplyEnharmonicSpelling, EKeySig const*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8` **slots** | [388](../../../source-files/388-edbDocList.cpp.md) |
-| `0x1007d9a74` | `TGRAF::CopyPartialTGF(TGRAF const&, short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [477](../../../source-files/477-OthersMarkup.cpp.md) |
-| `0x1007d9bac` | `TGRAF::SplitTGF(int, bool, bool, int, bool, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [477](../../../source-files/477-OthersMarkup.cpp.md) |
-| `0x1007d9d20` | `TGRAF::stripControlledEntries(TGRAF&, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [477](../../../source-files/477-OthersMarkup.cpp.md) |
-| `0x1007d9e74` | `TGRAF::subSplitTGF(int, int, bool, bool, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [477](../../../source-files/477-OthersMarkup.cpp.md) |
-| `0x1007da1c0` | `TGRAF::fillTgrafHoles()` | method | `unknown_return_t` **slot** | none | [477](../../../source-files/477-OthersMarkup.cpp.md) |
-| `0x1007da324` | `TGRAF::stripFillRests()` | method | `unknown_return_t` **slot** | none | [477](../../../source-files/477-OthersMarkup.cpp.md) |
-| `0x1007da3dc` | `TGRAF::mergeControlledEntries(TGRAF&, int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [477](../../../source-files/477-OthersMarkup.cpp.md) |
-| `0x1007da9b0` | `TGRAF::insertRest(short, int, int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [477](../../../source-files/477-OthersMarkup.cpp.md) |
-| `0x1007daa1c` | `TGRAF::insertContinuousEntries(short, int, TGRAF&, short, short, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [477](../../../source-files/477-OthersMarkup.cpp.md) |
-| `0x1007dab28` | `TGRAF::fixupSplitTime(TGRAF&, int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [477](../../../source-files/477-OthersMarkup.cpp.md) |
-| `0x1007dad94` | `TGRAF::splitTuplet(short, bool, bool, short, int, int, int&, int&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9` **slots** | [477](../../../source-files/477-OthersMarkup.cpp.md) |
-| `0x1007db5c8` | `TGRAF::splitTupletNote(short, int, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [477](../../../source-files/477-OthersMarkup.cpp.md) |
-| `0x100955da8` | `TGRAF::AdjustDurationForTuplet(short, int, bool, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [561](../../../source-files/561-SEROTS.CPP.md) |
-| `0x100a68af4` | `TGRAF::ReduceEntries(bool, short, TIMESIG const&, bool, bool, bool, EKeySig const*, short, short, int, int, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9`, `a10`, `a11`, `a12`, `a13` **slots** | [607](../../../source-files/607-FretBoardMarkup.cpp.md) |
-| `0x100a68c5c` | `TGRAF::doReduceEntries(bool, short, TIMESIG const&, bool, bool, bool, EKeySig const*, short, short, int, int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9`, `a10`, `a11`, `a12` **slots** | [607](../../../source-files/607-FretBoardMarkup.cpp.md) |
-| `0x100a69fd8` | `TGRAF::reduceRests(bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [607](../../../source-files/607-FretBoardMarkup.cpp.md) |
-| `0x100a6a218` | `TGRAF::reduceTuplet(short, bool, bool, short, short, int&, bool&, bool&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8` **slots** | [607](../../../source-files/607-FretBoardMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10022dd08` | `TGRAF::TGRAF()` | constructor | none | none | [127](../../../source-files/127-TGF.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:127` |
+| `0x10022dd28` | `TGRAF::TGRAF(char const*)` | constructor | none | `a1` **slots** | [127](../../../source-files/127-TGF.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:127` |
+| `0x10022dd48` | `TGRAF::TGRAF(TGRAF const&)` | constructor | none | `a1` **slots** | [127](../../../source-files/127-TGF.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:127` |
+| `0x10022dd68` | `TGRAF::~TGRAF()` | destructor | none | none | [127](../../../source-files/127-TGF.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:127` |
+| `0x10022dd80` | `TGRAF::operator=(TGRAF const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [127](../../../source-files/127-TGF.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:127` |
+| `0x10022dd9c` | `TGRAF::SetTGFSize(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [127](../../../source-files/127-TGF.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:127` |
+| `0x10022de54` | `TGRAF::Clear()` | method | `unknown_return_t` **slot** | none | [127](../../../source-files/127-TGF.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:127` |
+| `0x10022de88` | `TGRAF::AddTGFEntry(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [127](../../../source-files/127-TGF.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:127` |
+| `0x10022ded0` | `TGRAF::AddTGFEntry(TENTRY const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [127](../../../source-files/127-TGF.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:127` |
+| `0x10022dfec` | `TGRAF::InsertTGFEntry(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [127](../../../source-files/127-TGF.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:127` |
+| `0x10022e0a0` | `TGRAF::DeleteTGFEntry(short, bool, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [127](../../../source-files/127-TGF.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:127` |
+| `0x10022e220` | `TGRAF::DeleteTGFEntries(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [127](../../../source-files/127-TGF.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:127` |
+| `0x1003f4ac8` | `TGRAF::SimpleTuplet(short, short, short, bool, TIMESIG const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [226](../../../source-files/226-SEDOER.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:226` |
+| `0x1005683f8` | `TGRAF::SaveTGRAF(short, short, short, GFHOLD*, unsigned short, bool, bool, TEMPOTAP_COERCE_TYPE, EntryUnlinkableItems)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9` **slots** | [313](../../../source-files/313-LyricMouse.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:313` |
+| `0x100568c4c` | `TGRAF::CoerceTapTempoTGRAF(short, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [313](../../../source-files/313-LyricMouse.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:313` |
+| `0x1005d426c` | `TGRAF::CreateDefaultTapTempoStaffNotes(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [333](../../../source-files/333-MMUTIL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:333` |
+| `0x1005d57c8` | `TGRAF::PadTgrafWithRests(int, short, unsigned short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [333](../../../source-files/333-MMUTIL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:333` |
+| `0x1005d581c` | `TGRAF::AddTgrafRests(int, short, unsigned short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [333](../../../source-files/333-MMUTIL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:333` |
+| `0x1005d58dc` | `TGRAF::StripPadRests(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [333](../../../source-files/333-MMUTIL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:333` |
+| `0x1005d59f8` | `TGRAF::CopyEntryDetailsForSplitNotes()` | method | `unknown_return_t` **slot** | none | [333](../../../source-files/333-MMUTIL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:333` |
+| `0x1005e8350` | `TGRAF::ApplyAlternateNotation(TGRAF*, int, int, ALTNOTSTUFF const&, short, short, short, MSPEC const&, StaffSpec const&, EKeySig const&, TIMESIG const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9`, `a10`, `a11` **slots** | [338](../../../source-files/338-HyperContDataDlg.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:338` |
+| `0x1005e8d08` | `TGRAF::SetupAlternateNotation(short, short, short, MSPEC const&, EKeySig const&, TIMESIG const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [338](../../../source-files/338-HyperContDataDlg.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:338` |
+| `0x1005e907c` | `TGRAF::ApplyRestNotation(int, int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [338](../../../source-files/338-HyperContDataDlg.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:338` |
+| `0x100689598` | `TGRAF::LoadFrameToTgraf(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [388](../../../source-files/388-edbDocList.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:388` |
+| `0x100689640` | `TGRAF::LoadFrameToTgraf(short, short, short, short, bool, enum_ApplyEnharmonicSpelling, EKeySig const*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [388](../../../source-files/388-edbDocList.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:388` |
+| `0x1006897c8` | `TGRAF::LoadFrameToTgrafBasic(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [388](../../../source-files/388-edbDocList.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:388` |
+| `0x100689868` | `TGRAF::DoLoadFrameToTgraf(short, short, short, bool, bool, enum_ApplyEnharmonicSpelling, EKeySig const*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [388](../../../source-files/388-edbDocList.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:388` |
+| `0x100689b74` | `TGRAF::LoadFrameToTgrafAndRetainGfhold(short, short, short, enum_Mirrors, GFHOLD*, bool, enum_ApplyEnharmonicSpelling, EKeySig const*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8` **slots** | [388](../../../source-files/388-edbDocList.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:388` |
+| `0x1007d9a74` | `TGRAF::CopyPartialTGF(TGRAF const&, short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [477](../../../source-files/477-OthersMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:477` |
+| `0x1007d9bac` | `TGRAF::SplitTGF(int, bool, bool, int, bool, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [477](../../../source-files/477-OthersMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:477` |
+| `0x1007d9d20` | `TGRAF::stripControlledEntries(TGRAF&, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [477](../../../source-files/477-OthersMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:477` |
+| `0x1007d9e74` | `TGRAF::subSplitTGF(int, int, bool, bool, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [477](../../../source-files/477-OthersMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:477` |
+| `0x1007da1c0` | `TGRAF::fillTgrafHoles()` | method | `unknown_return_t` **slot** | none | [477](../../../source-files/477-OthersMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:477` |
+| `0x1007da324` | `TGRAF::stripFillRests()` | method | `unknown_return_t` **slot** | none | [477](../../../source-files/477-OthersMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:477` |
+| `0x1007da3dc` | `TGRAF::mergeControlledEntries(TGRAF&, int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [477](../../../source-files/477-OthersMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:477` |
+| `0x1007da9b0` | `TGRAF::insertRest(short, int, int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [477](../../../source-files/477-OthersMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:477` |
+| `0x1007daa1c` | `TGRAF::insertContinuousEntries(short, int, TGRAF&, short, short, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [477](../../../source-files/477-OthersMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:477` |
+| `0x1007dab28` | `TGRAF::fixupSplitTime(TGRAF&, int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [477](../../../source-files/477-OthersMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:477` |
+| `0x1007dad94` | `TGRAF::splitTuplet(short, bool, bool, short, int, int, int&, int&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9` **slots** | [477](../../../source-files/477-OthersMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:477` |
+| `0x1007db5c8` | `TGRAF::splitTupletNote(short, int, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [477](../../../source-files/477-OthersMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:477` |
+| `0x100955da8` | `TGRAF::AdjustDurationForTuplet(short, int, bool, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [561](../../../source-files/561-SEROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:561` |
+| `0x100a68af4` | `TGRAF::ReduceEntries(bool, short, TIMESIG const&, bool, bool, bool, EKeySig const*, short, short, int, int, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9`, `a10`, `a11`, `a12`, `a13` **slots** | [607](../../../source-files/607-FretBoardMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:607` |
+| `0x100a68c5c` | `TGRAF::doReduceEntries(bool, short, TIMESIG const&, bool, bool, bool, EKeySig const*, short, short, int, int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9`, `a10`, `a11`, `a12` **slots** | [607](../../../source-files/607-FretBoardMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:607` |
+| `0x100a69fd8` | `TGRAF::reduceRests(bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [607](../../../source-files/607-FretBoardMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:607` |
+| `0x100a6a218` | `TGRAF::reduceTuplet(short, bool, bool, short, short, int&, bool&, bool&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8` **slots** | [607](../../../source-files/607-FretBoardMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:607` |
 
 <a id="header"></a>
 

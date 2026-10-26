@@ -1,10 +1,14 @@
 # `PerformanceLogger`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 9 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -18,17 +22,17 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100451178` | `PerformanceLogger::Log(PerformanceLoggerCategory, int, PerformanceLoggerEventType)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [257](../../../source-files/257-PerformanceLogger.cpp.md) |
-| `0x100451214` | `PerformanceLogger::Initialize(PerformanceLogger::LoggerType, FinUString const&, FinUString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [257](../../../source-files/257-PerformanceLogger.cpp.md) |
-| `0x100451640` | `PerformanceLogger::Deinitialize()` | method | `unknown_return_t` **slot** | none | [257](../../../source-files/257-PerformanceLogger.cpp.md) |
-| `0x100451730` | `PerformanceLogger::Enable(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [257](../../../source-files/257-PerformanceLogger.cpp.md) |
-| `0x10045173c` | `PerformanceLogger::GetCategoryLabel(PerformanceLoggerCategory)` | method | `unknown_return_t` **slot** | `a1` **slots** | [257](../../../source-files/257-PerformanceLogger.cpp.md) |
-| `0x1004517c4` | `PerformanceLogger::GetSubCategoryLabel(PerformanceLoggerCategory, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [257](../../../source-files/257-PerformanceLogger.cpp.md) |
-| `0x100451838` | `PerformanceLogger::RegisterCategoryLabel(PerformanceLoggerCategory, FinUString&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [257](../../../source-files/257-PerformanceLogger.cpp.md) |
-| `0x1004518ac` | `PerformanceLogger::RegisterSubCategoryLabel(PerformanceLoggerCategory, int, FinUString&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [257](../../../source-files/257-PerformanceLogger.cpp.md) |
-| `0x100451930` | `PerformanceLogger::RegisterSubCategoryLabelArray(PerformanceLoggerCategory, PerformanceLogger::SubCategoryLabelItem*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [257](../../../source-files/257-PerformanceLogger.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100451178` | `PerformanceLogger::Log(PerformanceLoggerCategory, int, PerformanceLoggerEventType)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [257](../../../source-files/257-PerformanceLogger.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:257` |
+| `0x100451214` | `PerformanceLogger::Initialize(PerformanceLogger::LoggerType, FinUString const&, FinUString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [257](../../../source-files/257-PerformanceLogger.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:257` |
+| `0x100451640` | `PerformanceLogger::Deinitialize()` | method | `unknown_return_t` **slot** | none | [257](../../../source-files/257-PerformanceLogger.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:257` |
+| `0x100451730` | `PerformanceLogger::Enable(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [257](../../../source-files/257-PerformanceLogger.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:257` |
+| `0x10045173c` | `PerformanceLogger::GetCategoryLabel(PerformanceLoggerCategory)` | method | `unknown_return_t` **slot** | `a1` **slots** | [257](../../../source-files/257-PerformanceLogger.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:257` |
+| `0x1004517c4` | `PerformanceLogger::GetSubCategoryLabel(PerformanceLoggerCategory, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [257](../../../source-files/257-PerformanceLogger.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:257` |
+| `0x100451838` | `PerformanceLogger::RegisterCategoryLabel(PerformanceLoggerCategory, FinUString&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [257](../../../source-files/257-PerformanceLogger.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:257` |
+| `0x1004518ac` | `PerformanceLogger::RegisterSubCategoryLabel(PerformanceLoggerCategory, int, FinUString&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [257](../../../source-files/257-PerformanceLogger.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:257` |
+| `0x100451930` | `PerformanceLogger::RegisterSubCategoryLabelArray(PerformanceLoggerCategory, PerformanceLogger::SubCategoryLabelItem*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [257](../../../source-files/257-PerformanceLogger.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:257` |
 
 ## Static members
 

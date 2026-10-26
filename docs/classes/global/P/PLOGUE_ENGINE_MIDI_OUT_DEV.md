@@ -1,10 +1,14 @@
 # `PLOGUE_ENGINE_MIDI_OUT_DEV`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 5, destructor 2, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 2,088 bytes (allocation) | `operator new(2088)` before its constructor |
 | Polymorphic | yes: vtable `0x1028e2bd0`, 10 slots in its first group | decoded vtable |
 | Base classes | `MIDI_OUT_DEV` (public) | typeinfo |
@@ -33,15 +37,15 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10033e69c` | `PLOGUE_ENGINE_MIDI_OUT_DEV::PLOGUE_ENGINE_MIDI_OUT_DEV()` | constructor | none | none | [186](../../../source-files/186-PlogueEngineMidiOutDevice.cpp.md) |
-| `0x10033e6bc` | `PLOGUE_ENGINE_MIDI_OUT_DEV::~PLOGUE_ENGINE_MIDI_OUT_DEV()` | destructor | none | none | [186](../../../source-files/186-PlogueEngineMidiOutDevice.cpp.md) |
-| `0x10033e6d4` | `PLOGUE_ENGINE_MIDI_OUT_DEV::TransmitPacketToOS(emidi::MIDIPACKET const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [186](../../../source-files/186-PlogueEngineMidiOutDevice.cpp.md) |
-| `0x10033e6f0` | `PLOGUE_ENGINE_MIDI_OUT_DEV::Engage()` | method | `unknown_return_t` **slot** | none | [186](../../../source-files/186-PlogueEngineMidiOutDevice.cpp.md) |
-| `0x10033e6f8` | `PLOGUE_ENGINE_MIDI_OUT_DEV::Disengage()` | method | `unknown_return_t` **slot** | none | [186](../../../source-files/186-PlogueEngineMidiOutDevice.cpp.md) |
-| `0x10033e6fc` | `PLOGUE_ENGINE_MIDI_OUT_DEV::TurnOffAllNotes()` | method | `unknown_return_t` **slot** | none | [186](../../../source-files/186-PlogueEngineMidiOutDevice.cpp.md) |
-| `0x10033e710` | `PLOGUE_ENGINE_MIDI_OUT_DEV::TurnOffLoggedNotes()` | method | `unknown_return_t` **slot** | none | [186](../../../source-files/186-PlogueEngineMidiOutDevice.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10033e69c` | `PLOGUE_ENGINE_MIDI_OUT_DEV::PLOGUE_ENGINE_MIDI_OUT_DEV()` | constructor | none | none | [186](../../../source-files/186-PlogueEngineMidiOutDevice.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:186` |
+| `0x10033e6bc` | `PLOGUE_ENGINE_MIDI_OUT_DEV::~PLOGUE_ENGINE_MIDI_OUT_DEV()` | destructor | none | none | [186](../../../source-files/186-PlogueEngineMidiOutDevice.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:186` |
+| `0x10033e6d4` | `PLOGUE_ENGINE_MIDI_OUT_DEV::TransmitPacketToOS(emidi::MIDIPACKET const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [186](../../../source-files/186-PlogueEngineMidiOutDevice.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:186` |
+| `0x10033e6f0` | `PLOGUE_ENGINE_MIDI_OUT_DEV::Engage()` | method | `unknown_return_t` **slot** | none | [186](../../../source-files/186-PlogueEngineMidiOutDevice.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:186` |
+| `0x10033e6f8` | `PLOGUE_ENGINE_MIDI_OUT_DEV::Disengage()` | method | `unknown_return_t` **slot** | none | [186](../../../source-files/186-PlogueEngineMidiOutDevice.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:186` |
+| `0x10033e6fc` | `PLOGUE_ENGINE_MIDI_OUT_DEV::TurnOffAllNotes()` | method | `unknown_return_t` **slot** | none | [186](../../../source-files/186-PlogueEngineMidiOutDevice.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:186` |
+| `0x10033e710` | `PLOGUE_ENGINE_MIDI_OUT_DEV::TurnOffLoggedNotes()` | method | `unknown_return_t` **slot** | none | [186](../../../source-files/186-PlogueEngineMidiOutDevice.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:186` |
 
 <a id="header"></a>
 

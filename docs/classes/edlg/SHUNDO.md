@@ -1,10 +1,14 @@
 # `edlg::SHUNDO`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class or namespace | qualified function 7 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 34 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -24,15 +28,15 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1001f25f4` | `edlg::SHUNDO::StartEdit(edlg::SHPATHINFO const*)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [114](../../source-files/114-SHDESDLG.CPP.md) |
-| `0x1001f2650` | `edlg::SHUNDO::EndEdit(edlg::SHPATHINFO const*)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [114](../../source-files/114-SHDESDLG.CPP.md) |
-| `0x1001f2d64` | `edlg::SHUNDO::Undo(edlg::SHPATHINFO*)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [114](../../source-files/114-SHDESDLG.CPP.md) |
-| `0x1001f2de8` | `edlg::SHUNDO::UndoIsAvailable()` | qualified function | `unknown_return_t` **slot** | none | [114](../../source-files/114-SHDESDLG.CPP.md) |
-| `0x1001f2df8` | `edlg::SHUNDO::Redo(edlg::SHPATHINFO*)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [114](../../source-files/114-SHDESDLG.CPP.md) |
-| `0x1001f2ea0` | `edlg::SHUNDO::RedoIsAvailable()` | qualified function | `unknown_return_t` **slot** | none | [114](../../source-files/114-SHDESDLG.CPP.md) |
-| `0x1001f2ed8` | `edlg::SHUNDO::Mark(edlg::SHPATHINFO const*)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [114](../../source-files/114-SHDESDLG.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1001f25f4` | `edlg::SHUNDO::StartEdit(edlg::SHPATHINFO const*)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [114](../../source-files/114-SHDESDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:114` |
+| `0x1001f2650` | `edlg::SHUNDO::EndEdit(edlg::SHPATHINFO const*)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [114](../../source-files/114-SHDESDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:114` |
+| `0x1001f2d64` | `edlg::SHUNDO::Undo(edlg::SHPATHINFO*)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [114](../../source-files/114-SHDESDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:114` |
+| `0x1001f2de8` | `edlg::SHUNDO::UndoIsAvailable()` | qualified function | `unknown_return_t` **slot** | none | [114](../../source-files/114-SHDESDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:114` |
+| `0x1001f2df8` | `edlg::SHUNDO::Redo(edlg::SHPATHINFO*)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [114](../../source-files/114-SHDESDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:114` |
+| `0x1001f2ea0` | `edlg::SHUNDO::RedoIsAvailable()` | qualified function | `unknown_return_t` **slot** | none | [114](../../source-files/114-SHDESDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:114` |
+| `0x1001f2ed8` | `edlg::SHUNDO::Mark(edlg::SHPATHINFO const*)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [114](../../source-files/114-SHDESDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:114` |
 
 <a id="header"></a>
 

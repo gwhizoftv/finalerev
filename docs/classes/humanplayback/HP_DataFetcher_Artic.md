@@ -1,10 +1,14 @@
 # `humanplayback::HP_DataFetcher_Artic`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 13, constructor 2, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028fab68`, 3 slots in its first group | decoded vtable |
 | Base classes | `humanplayback::HP_DataFetcher_Artic_Base` (public) | typeinfo |
@@ -26,23 +30,23 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1006ddce4` | `humanplayback::HP_DataFetcher_Artic::HP_DataFetcher_Artic(humanplayback::ScoreCanvas*)` | constructor | none | `a1` **slots** | [408](../../source-files/408-HP_DataFetcher_Artic.cpp.md) |
-| `0x1006ddda8` | `humanplayback::HP_DataFetcher_Artic::FetchArticulation(humanplayback::InfoNote&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [408](../../source-files/408-HP_DataFetcher_Artic.cpp.md) |
-| `0x1006de57c` | `humanplayback::HP_DataFetcher_Artic::ProcessShapeArticulationForTrills(short, HPFontID&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [408](../../source-files/408-HP_DataFetcher_Artic.cpp.md) |
-| `0x1006de624` | `humanplayback::HP_DataFetcher_Artic::ProcessShapeArticulation(double, HPFontID&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [408](../../source-files/408-HP_DataFetcher_Artic.cpp.md) |
-| `0x1006de7d8` | `humanplayback::HP_DataFetcher_Artic::SetupNotePlaybackForArticulation(eedit::ArticDefEdit const&, humanplayback::InfoNote&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [408](../../source-files/408-HP_DataFetcher_Artic.cpp.md) |
-| `0x1006de824` | `humanplayback::HP_DataFetcher_Artic::SetupArticulationForSMuFLFont(humanplayback::InfoNote&, short, unsigned int, short, short, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [408](../../source-files/408-HP_DataFetcher_Artic.cpp.md) |
-| `0x1006decbc` | `humanplayback::HP_DataFetcher_Artic::SetupDynamicForMaestroArticulation(unsigned int, HPFontID&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [408](../../source-files/408-HP_DataFetcher_Artic.cpp.md) |
-| `0x1006ded6c` | `humanplayback::HP_DataFetcher_Artic::SetupArticulationForJazzFont(humanplayback::InfoNote&, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [408](../../source-files/408-HP_DataFetcher_Artic.cpp.md) |
-| `0x1006dee60` | `humanplayback::HP_DataFetcher_Artic::SetupArticulationForNovExtraFont(humanplayback::InfoNote&, short, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [408](../../source-files/408-HP_DataFetcher_Artic.cpp.md) |
-| `0x1006deee0` | `humanplayback::HP_DataFetcher_Artic::SetupArticulationForArticFont(humanplayback::InfoNote&, short, unsigned int, HPFontID&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [408](../../source-files/408-HP_DataFetcher_Artic.cpp.md) |
-| `0x1006defd8` | `humanplayback::HP_DataFetcher_Artic::SetupArticulationForEngraverFontSet(humanplayback::InfoNote&, short, unsigned int, HPFontID&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [408](../../source-files/408-HP_DataFetcher_Artic.cpp.md) |
-| `0x1006df064` | `humanplayback::HP_DataFetcher_Artic::SetupArticulationForEngraverFontExtras(humanplayback::InfoNote&, short, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [408](../../source-files/408-HP_DataFetcher_Artic.cpp.md) |
-| `0x1006df0f0` | `humanplayback::HP_DataFetcher_Artic::SetupArticulationForUnknownFont(humanplayback::InfoNote&, short, unsigned int, short, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [408](../../source-files/408-HP_DataFetcher_Artic.cpp.md) |
-| `0x1006df27c` | `humanplayback::HP_DataFetcher_Artic::ProcessShapeArticulationForTrills(short, HPFontID&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [408](../../source-files/408-HP_DataFetcher_Artic.cpp.md) |
-| `0x1006df5e0` | `humanplayback::HP_DataFetcher_Artic::~HP_DataFetcher_Artic()` | destructor | none | none | [408](../../source-files/408-HP_DataFetcher_Artic.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1006ddce4` | `humanplayback::HP_DataFetcher_Artic::HP_DataFetcher_Artic(humanplayback::ScoreCanvas*)` | constructor | none | `a1` **slots** | [408](../../source-files/408-HP_DataFetcher_Artic.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:408` |
+| `0x1006ddda8` | `humanplayback::HP_DataFetcher_Artic::FetchArticulation(humanplayback::InfoNote&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [408](../../source-files/408-HP_DataFetcher_Artic.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:408` |
+| `0x1006de57c` | `humanplayback::HP_DataFetcher_Artic::ProcessShapeArticulationForTrills(short, HPFontID&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [408](../../source-files/408-HP_DataFetcher_Artic.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:408` |
+| `0x1006de624` | `humanplayback::HP_DataFetcher_Artic::ProcessShapeArticulation(double, HPFontID&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [408](../../source-files/408-HP_DataFetcher_Artic.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:408` |
+| `0x1006de7d8` | `humanplayback::HP_DataFetcher_Artic::SetupNotePlaybackForArticulation(eedit::ArticDefEdit const&, humanplayback::InfoNote&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [408](../../source-files/408-HP_DataFetcher_Artic.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:408` |
+| `0x1006de824` | `humanplayback::HP_DataFetcher_Artic::SetupArticulationForSMuFLFont(humanplayback::InfoNote&, short, unsigned int, short, short, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [408](../../source-files/408-HP_DataFetcher_Artic.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:408` |
+| `0x1006decbc` | `humanplayback::HP_DataFetcher_Artic::SetupDynamicForMaestroArticulation(unsigned int, HPFontID&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [408](../../source-files/408-HP_DataFetcher_Artic.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:408` |
+| `0x1006ded6c` | `humanplayback::HP_DataFetcher_Artic::SetupArticulationForJazzFont(humanplayback::InfoNote&, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [408](../../source-files/408-HP_DataFetcher_Artic.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:408` |
+| `0x1006dee60` | `humanplayback::HP_DataFetcher_Artic::SetupArticulationForNovExtraFont(humanplayback::InfoNote&, short, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [408](../../source-files/408-HP_DataFetcher_Artic.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:408` |
+| `0x1006deee0` | `humanplayback::HP_DataFetcher_Artic::SetupArticulationForArticFont(humanplayback::InfoNote&, short, unsigned int, HPFontID&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [408](../../source-files/408-HP_DataFetcher_Artic.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:408` |
+| `0x1006defd8` | `humanplayback::HP_DataFetcher_Artic::SetupArticulationForEngraverFontSet(humanplayback::InfoNote&, short, unsigned int, HPFontID&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [408](../../source-files/408-HP_DataFetcher_Artic.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:408` |
+| `0x1006df064` | `humanplayback::HP_DataFetcher_Artic::SetupArticulationForEngraverFontExtras(humanplayback::InfoNote&, short, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [408](../../source-files/408-HP_DataFetcher_Artic.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:408` |
+| `0x1006df0f0` | `humanplayback::HP_DataFetcher_Artic::SetupArticulationForUnknownFont(humanplayback::InfoNote&, short, unsigned int, short, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [408](../../source-files/408-HP_DataFetcher_Artic.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:408` |
+| `0x1006df27c` | `humanplayback::HP_DataFetcher_Artic::ProcessShapeArticulationForTrills(short, HPFontID&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [408](../../source-files/408-HP_DataFetcher_Artic.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:408` |
+| `0x1006df5e0` | `humanplayback::HP_DataFetcher_Artic::~HP_DataFetcher_Artic()` | destructor | none | none | [408](../../source-files/408-HP_DataFetcher_Artic.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:408` |
 
 <a id="header"></a>
 

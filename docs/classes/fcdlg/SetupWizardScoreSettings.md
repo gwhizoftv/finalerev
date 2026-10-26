@@ -1,10 +1,14 @@
 # `fcdlg::SetupWizardScoreSettings`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 14, destructor 3, constructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 864 bytes | |
 | Polymorphic | yes: vtable `0x10290e9c8`, 84 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCWizardPage` (public) | typeinfo |
@@ -134,24 +138,24 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1009eafec` | `fcdlg::SetupWizardScoreSettings::SetupWizardScoreSettings()` | constructor | none | none | [589](../../source-files/589-SetupWizardScoreSettings.cpp.md) |
-| `0x1009eb0fc` | `fcdlg::SetupWizardScoreSettings::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [589](../../source-files/589-SetupWizardScoreSettings.cpp.md) |
-| `0x1009eb100` | `fcdlg::SetupWizardScoreSettings::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [589](../../source-files/589-SetupWizardScoreSettings.cpp.md) |
-| `0x1009eb200` | `fcdlg::SetupWizardScoreSettings::OnWM_COMMAND_CATCH_ALL(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [589](../../source-files/589-SetupWizardScoreSettings.cpp.md) |
-| `0x1009eb26c` | `fcdlg::SetupWizardScoreSettings::OnSetupTS(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [589](../../source-files/589-SetupWizardScoreSettings.cpp.md) |
-| `0x1009eb374` | `fcdlg::SetupWizardScoreSettings::OnSelchangeKsMajminPopup()` | method | `unknown_return_t` **slot** | none | [589](../../source-files/589-SetupWizardScoreSettings.cpp.md) |
-| `0x1009eb414` | `fcdlg::SetupWizardScoreSettings::OnSetupTempoBase()` | method | `unknown_return_t` **slot** | none | [589](../../source-files/589-SetupWizardScoreSettings.cpp.md) |
-| `0x1009eb460` | `fcdlg::SetupWizardScoreSettings::OnKillfocusSetupTempoText()` | method | `unknown_return_t` **slot** | none | [589](../../source-files/589-SetupWizardScoreSettings.cpp.md) |
-| `0x1009eb4f4` | `fcdlg::SetupWizardScoreSettings::OnMSG(unsigned int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [589](../../source-files/589-SetupWizardScoreSettings.cpp.md) |
-| `0x1009eb578` | `fcdlg::SetupWizardScoreSettings::UpdatePickupPaletteButtons()` | method | `unknown_return_t` **slot** | none | [589](../../source-files/589-SetupWizardScoreSettings.cpp.md) |
-| `0x1009eb5f8` | `fcdlg::SetupWizardScoreSettings::OnSetActive()` | method | `unknown_return_t` **slot** | none | [589](../../source-files/589-SetupWizardScoreSettings.cpp.md) |
-| `0x1009eb780` | `fcdlg::SetupWizardScoreSettings::InitDurationPalette()` | method | `unknown_return_t` **slot** | none | [589](../../source-files/589-SetupWizardScoreSettings.cpp.md) |
-| `0x1009eb8bc` | `fcdlg::SetupWizardScoreSettings::InitTempoControls()` | method | `unknown_return_t` **slot** | none | [589](../../source-files/589-SetupWizardScoreSettings.cpp.md) |
-| `0x1009eb9d0` | `fcdlg::SetupWizardScoreSettings::OnWizardFinish()` | method | `unknown_return_t` **slot** | none | [589](../../source-files/589-SetupWizardScoreSettings.cpp.md) |
-| `0x1009eb9dc` | `fcdlg::SetupWizardScoreSettings::OnKillActive()` | method | `unknown_return_t` **slot** | none | [589](../../source-files/589-SetupWizardScoreSettings.cpp.md) |
-| `0x1009ebbf8` | `fcdlg::SetupWizardScoreSettings::~SetupWizardScoreSettings()` | destructor | none | none | [589](../../source-files/589-SetupWizardScoreSettings.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1009eafec` | `fcdlg::SetupWizardScoreSettings::SetupWizardScoreSettings()` | constructor | none | none | [589](../../source-files/589-SetupWizardScoreSettings.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:589` |
+| `0x1009eb0fc` | `fcdlg::SetupWizardScoreSettings::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [589](../../source-files/589-SetupWizardScoreSettings.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:589` |
+| `0x1009eb100` | `fcdlg::SetupWizardScoreSettings::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [589](../../source-files/589-SetupWizardScoreSettings.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:589` |
+| `0x1009eb200` | `fcdlg::SetupWizardScoreSettings::OnWM_COMMAND_CATCH_ALL(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [589](../../source-files/589-SetupWizardScoreSettings.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:589` |
+| `0x1009eb26c` | `fcdlg::SetupWizardScoreSettings::OnSetupTS(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [589](../../source-files/589-SetupWizardScoreSettings.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:589` |
+| `0x1009eb374` | `fcdlg::SetupWizardScoreSettings::OnSelchangeKsMajminPopup()` | method | `unknown_return_t` **slot** | none | [589](../../source-files/589-SetupWizardScoreSettings.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:589` |
+| `0x1009eb414` | `fcdlg::SetupWizardScoreSettings::OnSetupTempoBase()` | method | `unknown_return_t` **slot** | none | [589](../../source-files/589-SetupWizardScoreSettings.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:589` |
+| `0x1009eb460` | `fcdlg::SetupWizardScoreSettings::OnKillfocusSetupTempoText()` | method | `unknown_return_t` **slot** | none | [589](../../source-files/589-SetupWizardScoreSettings.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:589` |
+| `0x1009eb4f4` | `fcdlg::SetupWizardScoreSettings::OnMSG(unsigned int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [589](../../source-files/589-SetupWizardScoreSettings.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:589` |
+| `0x1009eb578` | `fcdlg::SetupWizardScoreSettings::UpdatePickupPaletteButtons()` | method | `unknown_return_t` **slot** | none | [589](../../source-files/589-SetupWizardScoreSettings.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:589` |
+| `0x1009eb5f8` | `fcdlg::SetupWizardScoreSettings::OnSetActive()` | method | `unknown_return_t` **slot** | none | [589](../../source-files/589-SetupWizardScoreSettings.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:589` |
+| `0x1009eb780` | `fcdlg::SetupWizardScoreSettings::InitDurationPalette()` | method | `unknown_return_t` **slot** | none | [589](../../source-files/589-SetupWizardScoreSettings.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:589` |
+| `0x1009eb8bc` | `fcdlg::SetupWizardScoreSettings::InitTempoControls()` | method | `unknown_return_t` **slot** | none | [589](../../source-files/589-SetupWizardScoreSettings.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:589` |
+| `0x1009eb9d0` | `fcdlg::SetupWizardScoreSettings::OnWizardFinish()` | method | `unknown_return_t` **slot** | none | [589](../../source-files/589-SetupWizardScoreSettings.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:589` |
+| `0x1009eb9dc` | `fcdlg::SetupWizardScoreSettings::OnKillActive()` | method | `unknown_return_t` **slot** | none | [589](../../source-files/589-SetupWizardScoreSettings.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:589` |
+| `0x1009ebbf8` | `fcdlg::SetupWizardScoreSettings::~SetupWizardScoreSettings()` | destructor | none | none | [589](../../source-files/589-SetupWizardScoreSettings.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:589` |
 
 <a id="header"></a>
 

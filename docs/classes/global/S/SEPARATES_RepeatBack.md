@@ -1,10 +1,14 @@
 # `SEPARATES_RepeatBack`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 28, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 136 bytes | |
 | Polymorphic | yes: vtable `0x102903780`, 10 slots in its first group | decoded vtable |
 | Base classes | `SEPARATES` (public) | typeinfo |
@@ -40,37 +44,37 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10013ab50` | `SEPARATES_RepeatBack::~SEPARATES_RepeatBack()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10043815c` | `SEPARATES_RepeatBack::LoadMask(SEPARATES_RepeatBack&, short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [249](../../../source-files/249-SeparatesMarkup.cpp.md) |
-| `0x1004381e0` | `SEPARATES_RepeatBack::GetSeparatesRepeatBackSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [249](../../../source-files/249-SeparatesMarkup.cpp.md) |
-| `0x10043824c` | `SEPARATES_RepeatBack::SetInstno(SEPARATES_RepeatBack&, SEPARATES_RepeatBack&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [249](../../../source-files/249-SeparatesMarkup.cpp.md) |
-| `0x100438280` | `SEPARATES_RepeatBack::SetHidden(SEPARATES_RepeatBack&, SEPARATES_RepeatBack&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [249](../../../source-files/249-SeparatesMarkup.cpp.md) |
-| `0x1004382ac` | `SEPARATES_RepeatBack::SetX1add(SEPARATES_RepeatBack&, SEPARATES_RepeatBack&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [249](../../../source-files/249-SeparatesMarkup.cpp.md) |
-| `0x1004382e0` | `SEPARATES_RepeatBack::SetY1add(SEPARATES_RepeatBack&, SEPARATES_RepeatBack&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [249](../../../source-files/249-SeparatesMarkup.cpp.md) |
-| `0x100438314` | `SEPARATES_RepeatBack::SetX2add(SEPARATES_RepeatBack&, SEPARATES_RepeatBack&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [249](../../../source-files/249-SeparatesMarkup.cpp.md) |
-| `0x100438348` | `SEPARATES_RepeatBack::SetY2add(SEPARATES_RepeatBack&, SEPARATES_RepeatBack&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [249](../../../source-files/249-SeparatesMarkup.cpp.md) |
-| `0x10043837c` | `SEPARATES_RepeatBack::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [249](../../../source-files/249-SeparatesMarkup.cpp.md) |
-| `0x100438608` | `SEPARATES_RepeatBack::CreateSeparatesRepeatBack(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [249](../../../source-files/249-SeparatesMarkup.cpp.md) |
-| `0x100438818` | `SEPARATES_RepeatBack::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [249](../../../source-files/249-SeparatesMarkup.cpp.md) |
-| `0x1004388c4` | `SEPARATES_RepeatBack::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [249](../../../source-files/249-SeparatesMarkup.cpp.md) |
-| `0x10085657c` | `SEPARATES_RepeatBack::LoadSEPARATES(short, short, short*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [509](../../../source-files/509-ILACCESS.CPP.md) |
-| `0x100856800` | `SEPARATES_RepeatBack::MakeItUnlinked() const` | method | `unknown_return_t` **slot** | none | [509](../../../source-files/509-ILACCESS.CPP.md) |
-| `0x10085680c` | `SEPARATES_RepeatBack::DeleteSEPARATES(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [509](../../../source-files/509-ILACCESS.CPP.md) |
-| `0x100856820` | `SEPARATES_RepeatBack::DeleteSEPARATES(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [509](../../../source-files/509-ILACCESS.CPP.md) |
-| `0x100856830` | `SEPARATES_RepeatBack::CopySEPARATES(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [509](../../../source-files/509-ILACCESS.CPP.md) |
-| `0x100856844` | `SEPARATES_RepeatBack::SetDefaultMaskBits(SET_LINK_STATE, LINK_ITEMS_TYPE)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [509](../../../source-files/509-ILACCESS.CPP.md) |
-| `0x100856898` | `SEPARATES_RepeatBack::SetNoOpMaskBits(LINK_ITEMS_TYPE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [509](../../../source-files/509-ILACCESS.CPP.md) |
-| `0x1008568c4` | `SEPARATES_RepeatBack::SetupMask(SEPARATES const&, SEPARATES const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [509](../../../source-files/509-ILACCESS.CPP.md) |
-| `0x1008569d4` | `SEPARATES_RepeatBack::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [509](../../../source-files/509-ILACCESS.CPP.md) |
-| `0x100856a64` | `SEPARATES_RepeatBack::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [509](../../../source-files/509-ILACCESS.CPP.md) |
-| `0x100856aec` | `SEPARATES_RepeatBack::FX_CreateEData(EDataID&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [509](../../../source-files/509-ILACCESS.CPP.md) |
-| `0x100856b84` | `SEPARATES_RepeatBack::FX_DeleteEData(EDataID const&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [509](../../../source-files/509-ILACCESS.CPP.md) |
-| `0x100856ba4` | `SEPARATES_RepeatBack::FX_PreviousEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [509](../../../source-files/509-ILACCESS.CPP.md) |
-| `0x100856c20` | `SEPARATES_RepeatBack::FX_NextEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [509](../../../source-files/509-ILACCESS.CPP.md) |
-| `0x100857570` | `SEPARATES_RepeatBack::GetTag() const` | method | `unknown_return_t` **slot** | none | [509](../../../source-files/509-ILACCESS.CPP.md) |
-| `0x100857578` | `SEPARATES_RepeatBack::AllocThisType() const` | method | `unknown_return_t` **slot** | none | [509](../../../source-files/509-ILACCESS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10013ab50` | `SEPARATES_RepeatBack::~SEPARATES_RepeatBack()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce), [TinyXML](../../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x10043815c` | `SEPARATES_RepeatBack::LoadMask(SEPARATES_RepeatBack&, short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [249](../../../source-files/249-SeparatesMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:249` |
+| `0x1004381e0` | `SEPARATES_RepeatBack::GetSeparatesRepeatBackSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [249](../../../source-files/249-SeparatesMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:249` |
+| `0x10043824c` | `SEPARATES_RepeatBack::SetInstno(SEPARATES_RepeatBack&, SEPARATES_RepeatBack&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [249](../../../source-files/249-SeparatesMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:249` |
+| `0x100438280` | `SEPARATES_RepeatBack::SetHidden(SEPARATES_RepeatBack&, SEPARATES_RepeatBack&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [249](../../../source-files/249-SeparatesMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:249` |
+| `0x1004382ac` | `SEPARATES_RepeatBack::SetX1add(SEPARATES_RepeatBack&, SEPARATES_RepeatBack&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [249](../../../source-files/249-SeparatesMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:249` |
+| `0x1004382e0` | `SEPARATES_RepeatBack::SetY1add(SEPARATES_RepeatBack&, SEPARATES_RepeatBack&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [249](../../../source-files/249-SeparatesMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:249` |
+| `0x100438314` | `SEPARATES_RepeatBack::SetX2add(SEPARATES_RepeatBack&, SEPARATES_RepeatBack&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [249](../../../source-files/249-SeparatesMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:249` |
+| `0x100438348` | `SEPARATES_RepeatBack::SetY2add(SEPARATES_RepeatBack&, SEPARATES_RepeatBack&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [249](../../../source-files/249-SeparatesMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:249` |
+| `0x10043837c` | `SEPARATES_RepeatBack::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [249](../../../source-files/249-SeparatesMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:249` |
+| `0x100438608` | `SEPARATES_RepeatBack::CreateSeparatesRepeatBack(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [249](../../../source-files/249-SeparatesMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:249` |
+| `0x100438818` | `SEPARATES_RepeatBack::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [249](../../../source-files/249-SeparatesMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:249` |
+| `0x1004388c4` | `SEPARATES_RepeatBack::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [249](../../../source-files/249-SeparatesMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:249` |
+| `0x10085657c` | `SEPARATES_RepeatBack::LoadSEPARATES(short, short, short*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [509](../../../source-files/509-ILACCESS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:509` |
+| `0x100856800` | `SEPARATES_RepeatBack::MakeItUnlinked() const` | method | `unknown_return_t` **slot** | none | [509](../../../source-files/509-ILACCESS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:509` |
+| `0x10085680c` | `SEPARATES_RepeatBack::DeleteSEPARATES(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [509](../../../source-files/509-ILACCESS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:509` |
+| `0x100856820` | `SEPARATES_RepeatBack::DeleteSEPARATES(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [509](../../../source-files/509-ILACCESS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:509` |
+| `0x100856830` | `SEPARATES_RepeatBack::CopySEPARATES(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [509](../../../source-files/509-ILACCESS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:509` |
+| `0x100856844` | `SEPARATES_RepeatBack::SetDefaultMaskBits(SET_LINK_STATE, LINK_ITEMS_TYPE)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [509](../../../source-files/509-ILACCESS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:509` |
+| `0x100856898` | `SEPARATES_RepeatBack::SetNoOpMaskBits(LINK_ITEMS_TYPE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [509](../../../source-files/509-ILACCESS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:509` |
+| `0x1008568c4` | `SEPARATES_RepeatBack::SetupMask(SEPARATES const&, SEPARATES const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [509](../../../source-files/509-ILACCESS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:509` |
+| `0x1008569d4` | `SEPARATES_RepeatBack::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [509](../../../source-files/509-ILACCESS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:509` |
+| `0x100856a64` | `SEPARATES_RepeatBack::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [509](../../../source-files/509-ILACCESS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:509` |
+| `0x100856aec` | `SEPARATES_RepeatBack::FX_CreateEData(EDataID&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [509](../../../source-files/509-ILACCESS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:509` |
+| `0x100856b84` | `SEPARATES_RepeatBack::FX_DeleteEData(EDataID const&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [509](../../../source-files/509-ILACCESS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:509` |
+| `0x100856ba4` | `SEPARATES_RepeatBack::FX_PreviousEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [509](../../../source-files/509-ILACCESS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:509` |
+| `0x100856c20` | `SEPARATES_RepeatBack::FX_NextEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [509](../../../source-files/509-ILACCESS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:509` |
+| `0x100857570` | `SEPARATES_RepeatBack::GetTag() const` | method | `unknown_return_t` **slot** | none | [509](../../../source-files/509-ILACCESS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:509` |
+| `0x100857578` | `SEPARATES_RepeatBack::AllocThisType() const` | method | `unknown_return_t` **slot** | none | [509](../../../source-files/509-ILACCESS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:509` |
 
 ## Static members
 

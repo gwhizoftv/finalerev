@@ -1,10 +1,14 @@
 # `GroupDragger`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 3, destructor 2, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 273 bytes | |
 | Polymorphic | yes: vtable `0x1028e8a80`, 13 slots in its first group | decoded vtable |
 | Base classes | `FinObjectDragger` (public) | typeinfo |
@@ -44,13 +48,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1004160dc` | `GroupDragger::~GroupDragger()` | destructor | none | none | [235](../../../source-files/235-StaffToolUtil.cpp.md) |
-| `0x10041b1dc` | `GroupDragger::UpdateStartDrag()` | method | `unknown_return_t` **slot** | none | [235](../../../source-files/235-StaffToolUtil.cpp.md) |
-| `0x10041b2cc` | `GroupDragger::UpdateTrackMouseCallback()` | method | `unknown_return_t` **slot** | none | [235](../../../source-files/235-StaffToolUtil.cpp.md) |
-| `0x10041ba20` | `GroupDragger::UpdateEndDrag()` | method | `unknown_return_t` **slot** | none | [235](../../../source-files/235-StaffToolUtil.cpp.md) |
-| `0x10042200c` | `GroupDragger::GroupDragger()` | constructor | none | none | [235](../../../source-files/235-StaffToolUtil.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1004160dc` | `GroupDragger::~GroupDragger()` | destructor | none | none | [235](../../../source-files/235-StaffToolUtil.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:235` |
+| `0x10041b1dc` | `GroupDragger::UpdateStartDrag()` | method | `unknown_return_t` **slot** | none | [235](../../../source-files/235-StaffToolUtil.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:235` |
+| `0x10041b2cc` | `GroupDragger::UpdateTrackMouseCallback()` | method | `unknown_return_t` **slot** | none | [235](../../../source-files/235-StaffToolUtil.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:235` |
+| `0x10041ba20` | `GroupDragger::UpdateEndDrag()` | method | `unknown_return_t` **slot** | none | [235](../../../source-files/235-StaffToolUtil.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:235` |
+| `0x10042200c` | `GroupDragger::GroupDragger()` | constructor | none | none | [235](../../../source-files/235-StaffToolUtil.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:235` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `PageSpecTags`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | constructor 1, method 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 216 bytes (allocation) | `operator new(216)` before its constructor |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -25,10 +29,10 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100ad80f4` | `PageSpecTags::PageSpecTags()` | constructor | none | none | [634](../../../source-files/634-PageSpecMarkup.cpp.md) |
-| `0x100ad833c` | `PageSpecTags::GetInstance()` | method | `unknown_return_t` **slot** | none | [634](../../../source-files/634-PageSpecMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100ad80f4` | `PageSpecTags::PageSpecTags()` | constructor | none | none | [634](../../../source-files/634-PageSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:634` |
+| `0x100ad833c` | `PageSpecTags::GetInstance()` | method | `unknown_return_t` **slot** | none | [634](../../../source-files/634-PageSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:634` |
 
 ## Static members
 

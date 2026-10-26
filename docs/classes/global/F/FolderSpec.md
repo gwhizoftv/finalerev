@@ -1,10 +1,14 @@
 # `FolderSpec`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 6, constructor 4, destructor 2, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 9 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -25,19 +29,19 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100029e48` | `FolderSpec::FolderSpec(FSRef&)` | constructor | none | `a1` **slots** | [13](../../../source-files/013-MusicWindowController.mm.md) |
-| `0x100029ea8` | `FolderSpec::SetFromCFURLRef(__CFURL const* const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [13](../../../source-files/013-MusicWindowController.mm.md) |
-| `0x100029ef8` | `FolderSpec::FolderSpec(__CFURL const* const&)` | constructor | none | `a1` **slots** | [13](../../../source-files/013-MusicWindowController.mm.md) |
-| `0x100029f24` | `FolderSpec::~FolderSpec()` | destructor | none | none | [13](../../../source-files/013-MusicWindowController.mm.md) |
-| `0x100029f58` | `FolderSpec::CopyCFURLRef() const` | method | `unknown_return_t` **slot** | none | [13](../../../source-files/013-MusicWindowController.mm.md) |
-| `0x100029fbc` | `FolderSpec::FolderSpec(FolderSpec const&)` | constructor | none | `a1` **slots** | [13](../../../source-files/013-MusicWindowController.mm.md) |
-| `0x100029fec` | `FolderSpec::operator=(FolderSpec const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [13](../../../source-files/013-MusicWindowController.mm.md) |
-| `0x10002a028` | `FolderSpec::GetPath() const` | method | `unknown_return_t` **slot** | none | [13](../../../source-files/013-MusicWindowController.mm.md) |
-| `0x10002a1fc` | `FolderSpec::VerifyDirectory()` | method | `unknown_return_t` **slot** | none | [13](../../../source-files/013-MusicWindowController.mm.md) |
-| `0x10002a294` | `FolderSpec::IsEmpty() const` | method | `unknown_return_t` **slot** | none | [13](../../../source-files/013-MusicWindowController.mm.md) |
-| `0x10002a298` | `FolderSpec::GetFSRef(FSRef&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [13](../../../source-files/013-MusicWindowController.mm.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100029e48` | `FolderSpec::FolderSpec(FSRef&)` | constructor | none | `a1` **slots** | [13](../../../source-files/013-MusicWindowController.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:13` |
+| `0x100029ea8` | `FolderSpec::SetFromCFURLRef(__CFURL const* const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [13](../../../source-files/013-MusicWindowController.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:13` |
+| `0x100029ef8` | `FolderSpec::FolderSpec(__CFURL const* const&)` | constructor | none | `a1` **slots** | [13](../../../source-files/013-MusicWindowController.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:13` |
+| `0x100029f24` | `FolderSpec::~FolderSpec()` | destructor | none | none | [13](../../../source-files/013-MusicWindowController.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:13` |
+| `0x100029f58` | `FolderSpec::CopyCFURLRef() const` | method | `unknown_return_t` **slot** | none | [13](../../../source-files/013-MusicWindowController.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:13` |
+| `0x100029fbc` | `FolderSpec::FolderSpec(FolderSpec const&)` | constructor | none | `a1` **slots** | [13](../../../source-files/013-MusicWindowController.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:13` |
+| `0x100029fec` | `FolderSpec::operator=(FolderSpec const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [13](../../../source-files/013-MusicWindowController.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:13` |
+| `0x10002a028` | `FolderSpec::GetPath() const` | method | `unknown_return_t` **slot** | none | [13](../../../source-files/013-MusicWindowController.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:13` |
+| `0x10002a1fc` | `FolderSpec::VerifyDirectory()` | method | `unknown_return_t` **slot** | none | [13](../../../source-files/013-MusicWindowController.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:13` |
+| `0x10002a294` | `FolderSpec::IsEmpty() const` | method | `unknown_return_t` **slot** | none | [13](../../../source-files/013-MusicWindowController.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:13` |
+| `0x10002a298` | `FolderSpec::GetFSRef(FSRef&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [13](../../../source-files/013-MusicWindowController.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:13` |
 
 <a id="header"></a>
 

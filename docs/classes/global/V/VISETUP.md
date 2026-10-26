@@ -1,10 +1,14 @@
 # `VISETUP`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 7 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 106 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -26,15 +30,15 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100629740` | `VISETUP::GetViSetupSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [359](../../../source-files/359-ViSetupMarkup.cpp.md) |
-| `0x100629784` | `VISETUP::SetUseState(VISETUP&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [359](../../../source-files/359-ViSetupMarkup.cpp.md) |
-| `0x100629790` | `VISETUP::SetReverbState(VISETUP&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [359](../../../source-files/359-ViSetupMarkup.cpp.md) |
-| `0x10062979c` | `VISETUP::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [359](../../../source-files/359-ViSetupMarkup.cpp.md) |
-| `0x1006298d8` | `VISETUP::CreateViSetup(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [359](../../../source-files/359-ViSetupMarkup.cpp.md) |
-| `0x1006299e4` | `VISETUP::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [359](../../../source-files/359-ViSetupMarkup.cpp.md) |
-| `0x100629a3c` | `VISETUP::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [359](../../../source-files/359-ViSetupMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100629740` | `VISETUP::GetViSetupSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [359](../../../source-files/359-ViSetupMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:359` |
+| `0x100629784` | `VISETUP::SetUseState(VISETUP&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [359](../../../source-files/359-ViSetupMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:359` |
+| `0x100629790` | `VISETUP::SetReverbState(VISETUP&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [359](../../../source-files/359-ViSetupMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:359` |
+| `0x10062979c` | `VISETUP::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [359](../../../source-files/359-ViSetupMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:359` |
+| `0x1006298d8` | `VISETUP::CreateViSetup(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [359](../../../source-files/359-ViSetupMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:359` |
+| `0x1006299e4` | `VISETUP::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [359](../../../source-files/359-ViSetupMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:359` |
+| `0x100629a3c` | `VISETUP::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [359](../../../source-files/359-ViSetupMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:359` |
 
 ## Static members
 

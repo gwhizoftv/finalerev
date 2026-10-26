@@ -1,10 +1,14 @@
 # `DocumentOptions`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 80, constructor 2, destructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 544 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -88,91 +92,91 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100943354` | `DocumentOptions::DocumentOptions()` | constructor | none | none | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x100943dec` | `DocumentOptions::DocumentOptions(DocumentOptions const&)` | constructor | none | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x1009449e4` | `DocumentOptions::RefreshCurrentDocOptionsCache()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x100945c60` | `DocumentOptions::RefreshGlobalsTiedToDocOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x100945c74` | `DocumentOptions::Reset()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x100946ef0` | `DocumentOptions::ClearMap()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x100946f64` | `DocumentOptions::CreateAndAddToMap(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x10094739c` | `DocumentOptions::CreateDocumentOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x100947474` | `DocumentOptions::GetDocumentOptions(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x1009476b8` | `DocumentOptions::CreateDocumentOptions(std::__1::shared_ptr<DocumentOptions>)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x100947798` | `DocumentOptions::DeleteAndRemoveFromMap(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x100947a58` | `DocumentOptions::GetDocumentOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x100947ee8` | `DocumentOptions::GetAccidentalOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x100947f08` | `DocumentOptions::GetAlternateNotationOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x100947f28` | `DocumentOptions::GetAugmentationDotOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x100947f48` | `DocumentOptions::GetBarlineOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x100947f68` | `DocumentOptions::GetBeamOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x100947f88` | `DocumentOptions::GetChordOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x100947fa8` | `DocumentOptions::GetClefOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x100947fc8` | `DocumentOptions::GetExtractPartOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x100947fe8` | `DocumentOptions::GetFlagOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x100948008` | `DocumentOptions::GetLineCurveOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x100948028` | `DocumentOptions::GetLyricOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x100948048` | `DocumentOptions::GetFontOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x100948068` | `DocumentOptions::GetCurrentFontForIndex(EFONTIDX)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x100948090` | `DocumentOptions::GetCurrentFontIdForIndex(EFONTIDX)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x1009480a4` | `DocumentOptions::GetCurrentFontPointSizeForIndex(EFONTIDX)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x1009480b8` | `DocumentOptions::GetCurrentFontEffectsForIndex(EFONTIDX)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x1009480cc` | `DocumentOptions::GetGraceNoteOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x1009480ec` | `DocumentOptions::GetKeySignatureOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x10094810c` | `DocumentOptions::GetMiscOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x10094812c` | `DocumentOptions::GetMultimeasureRestOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x10094814c` | `DocumentOptions::GetMusicSpacingOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x10094816c` | `DocumentOptions::GetMusicSymbolOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x10094818c` | `DocumentOptions::GetNoteRestOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x1009481ac` | `DocumentOptions::GetPageFormatOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x1009481cc` | `DocumentOptions::GetPartOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x1009481ec` | `DocumentOptions::GetPianoBraceBracketOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x10094820c` | `DocumentOptions::GetRepeatOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x10094822c` | `DocumentOptions::GetScoreManagerOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x10094824c` | `DocumentOptions::GetSmartShapeOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x10094826c` | `DocumentOptions::GetStaffOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x10094828c` | `DocumentOptions::GetStemOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x1009482ac` | `DocumentOptions::GetTextOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x1009482cc` | `DocumentOptions::GetTieOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x1009482ec` | `DocumentOptions::GetTupletOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x10094830c` | `DocumentOptions::GetTimeSignatureOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x10094832c` | `DocumentOptions::SetAccidentalOptions(AccidentalOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x100948354` | `DocumentOptions::SetAlternateNotationOptions(AlternateNotationOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x10094837c` | `DocumentOptions::SetAugmentationDotOptions(AugmentationDotOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x1009483a4` | `DocumentOptions::SetBarlineOptions(BarlineOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x1009483cc` | `DocumentOptions::SetBeamOptions(BeamOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x1009483f4` | `DocumentOptions::SetChordOptions(ChordOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x10094841c` | `DocumentOptions::SetClefOptions(ClefOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x100948444` | `DocumentOptions::SetExtractPartOptions(ExtractPartOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x10094846c` | `DocumentOptions::SetFlagOptions(FlagOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x100948494` | `DocumentOptions::SetFontOptions(FontOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x1009484bc` | `DocumentOptions::SetCurrentFontForIndex(EFONTIDX, ENIGMAFONT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x1009484e0` | `DocumentOptions::SetGraceNoteOptions(GraceNoteOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x100948508` | `DocumentOptions::SetGridGuideOptions(GridGuideOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x100948530` | `DocumentOptions::SetKeySignatureOptions(KeySignatureOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x100948558` | `DocumentOptions::SetLineCurveOptions(LineCurveOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x100948580` | `DocumentOptions::SetLyricOptions(LyricOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x1009485a8` | `DocumentOptions::SetMetatoolOptions(MetatoolOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x1009485bc` | `DocumentOptions::SetMiscOptions(MiscOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x1009485e4` | `DocumentOptions::SetMultimeasureRestOptions(MultimeasureRestOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x10094860c` | `DocumentOptions::SetMusicSpacingOptions(MusicSpacingOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x100948634` | `DocumentOptions::SetMusicSymbolOptions(MusicSymbolOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x10094865c` | `DocumentOptions::SetNoteRestOptions(NoteRestOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x100948684` | `DocumentOptions::SetPageFormatOptions(PageFormatOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x1009486ac` | `DocumentOptions::SetPartOptions(PartOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x1009486c8` | `DocumentOptions::SetPianoBraceBracketOptions(PianoBraceBracketOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x1009486f0` | `DocumentOptions::SetPlaybackOptions(PlaybackOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x100948724` | `DocumentOptions::SetRepeatOptions(RepeatOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x10094874c` | `DocumentOptions::SetScoreManagerOptions(ScoreManagerOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x100948768` | `DocumentOptions::SetSmartShapeOptions(SmartShapeOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x100948790` | `DocumentOptions::SetStaffOptions(StaffOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x1009487ac` | `DocumentOptions::SetStemOptions(StemOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x1009487d4` | `DocumentOptions::SetTextOptions(TextOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x100948810` | `DocumentOptions::SetTieOptions(TieOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x100948854` | `DocumentOptions::SetTimeSignatureOptions(TimeSignatureOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x100948870` | `DocumentOptions::SetTupletOptions(TupletOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) |
-| `0x100949398` | `DocumentOptions::~DocumentOptions()` | destructor | none | none | [560](../../../source-files/560-DocumentOptions.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100943354` | `DocumentOptions::DocumentOptions()` | constructor | none | none | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x100943dec` | `DocumentOptions::DocumentOptions(DocumentOptions const&)` | constructor | none | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x1009449e4` | `DocumentOptions::RefreshCurrentDocOptionsCache()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x100945c60` | `DocumentOptions::RefreshGlobalsTiedToDocOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x100945c74` | `DocumentOptions::Reset()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x100946ef0` | `DocumentOptions::ClearMap()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x100946f64` | `DocumentOptions::CreateAndAddToMap(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x10094739c` | `DocumentOptions::CreateDocumentOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x100947474` | `DocumentOptions::GetDocumentOptions(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x1009476b8` | `DocumentOptions::CreateDocumentOptions(std::__1::shared_ptr<DocumentOptions>)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x100947798` | `DocumentOptions::DeleteAndRemoveFromMap(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x100947a58` | `DocumentOptions::GetDocumentOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x100947ee8` | `DocumentOptions::GetAccidentalOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x100947f08` | `DocumentOptions::GetAlternateNotationOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x100947f28` | `DocumentOptions::GetAugmentationDotOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x100947f48` | `DocumentOptions::GetBarlineOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x100947f68` | `DocumentOptions::GetBeamOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x100947f88` | `DocumentOptions::GetChordOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x100947fa8` | `DocumentOptions::GetClefOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x100947fc8` | `DocumentOptions::GetExtractPartOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x100947fe8` | `DocumentOptions::GetFlagOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x100948008` | `DocumentOptions::GetLineCurveOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x100948028` | `DocumentOptions::GetLyricOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x100948048` | `DocumentOptions::GetFontOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x100948068` | `DocumentOptions::GetCurrentFontForIndex(EFONTIDX)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x100948090` | `DocumentOptions::GetCurrentFontIdForIndex(EFONTIDX)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x1009480a4` | `DocumentOptions::GetCurrentFontPointSizeForIndex(EFONTIDX)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x1009480b8` | `DocumentOptions::GetCurrentFontEffectsForIndex(EFONTIDX)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x1009480cc` | `DocumentOptions::GetGraceNoteOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x1009480ec` | `DocumentOptions::GetKeySignatureOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x10094810c` | `DocumentOptions::GetMiscOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x10094812c` | `DocumentOptions::GetMultimeasureRestOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x10094814c` | `DocumentOptions::GetMusicSpacingOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x10094816c` | `DocumentOptions::GetMusicSymbolOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x10094818c` | `DocumentOptions::GetNoteRestOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x1009481ac` | `DocumentOptions::GetPageFormatOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x1009481cc` | `DocumentOptions::GetPartOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x1009481ec` | `DocumentOptions::GetPianoBraceBracketOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x10094820c` | `DocumentOptions::GetRepeatOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x10094822c` | `DocumentOptions::GetScoreManagerOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x10094824c` | `DocumentOptions::GetSmartShapeOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x10094826c` | `DocumentOptions::GetStaffOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x10094828c` | `DocumentOptions::GetStemOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x1009482ac` | `DocumentOptions::GetTextOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x1009482cc` | `DocumentOptions::GetTieOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x1009482ec` | `DocumentOptions::GetTupletOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x10094830c` | `DocumentOptions::GetTimeSignatureOptions()` | method | `unknown_return_t` **slot** | none | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x10094832c` | `DocumentOptions::SetAccidentalOptions(AccidentalOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x100948354` | `DocumentOptions::SetAlternateNotationOptions(AlternateNotationOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x10094837c` | `DocumentOptions::SetAugmentationDotOptions(AugmentationDotOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x1009483a4` | `DocumentOptions::SetBarlineOptions(BarlineOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x1009483cc` | `DocumentOptions::SetBeamOptions(BeamOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x1009483f4` | `DocumentOptions::SetChordOptions(ChordOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x10094841c` | `DocumentOptions::SetClefOptions(ClefOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x100948444` | `DocumentOptions::SetExtractPartOptions(ExtractPartOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x10094846c` | `DocumentOptions::SetFlagOptions(FlagOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x100948494` | `DocumentOptions::SetFontOptions(FontOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x1009484bc` | `DocumentOptions::SetCurrentFontForIndex(EFONTIDX, ENIGMAFONT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x1009484e0` | `DocumentOptions::SetGraceNoteOptions(GraceNoteOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x100948508` | `DocumentOptions::SetGridGuideOptions(GridGuideOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x100948530` | `DocumentOptions::SetKeySignatureOptions(KeySignatureOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x100948558` | `DocumentOptions::SetLineCurveOptions(LineCurveOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x100948580` | `DocumentOptions::SetLyricOptions(LyricOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x1009485a8` | `DocumentOptions::SetMetatoolOptions(MetatoolOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x1009485bc` | `DocumentOptions::SetMiscOptions(MiscOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x1009485e4` | `DocumentOptions::SetMultimeasureRestOptions(MultimeasureRestOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x10094860c` | `DocumentOptions::SetMusicSpacingOptions(MusicSpacingOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x100948634` | `DocumentOptions::SetMusicSymbolOptions(MusicSymbolOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x10094865c` | `DocumentOptions::SetNoteRestOptions(NoteRestOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x100948684` | `DocumentOptions::SetPageFormatOptions(PageFormatOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x1009486ac` | `DocumentOptions::SetPartOptions(PartOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x1009486c8` | `DocumentOptions::SetPianoBraceBracketOptions(PianoBraceBracketOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x1009486f0` | `DocumentOptions::SetPlaybackOptions(PlaybackOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x100948724` | `DocumentOptions::SetRepeatOptions(RepeatOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x10094874c` | `DocumentOptions::SetScoreManagerOptions(ScoreManagerOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x100948768` | `DocumentOptions::SetSmartShapeOptions(SmartShapeOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x100948790` | `DocumentOptions::SetStaffOptions(StaffOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x1009487ac` | `DocumentOptions::SetStemOptions(StemOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x1009487d4` | `DocumentOptions::SetTextOptions(TextOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x100948810` | `DocumentOptions::SetTieOptions(TieOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x100948854` | `DocumentOptions::SetTimeSignatureOptions(TimeSignatureOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x100948870` | `DocumentOptions::SetTupletOptions(TupletOptions const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x100949398` | `DocumentOptions::~DocumentOptions()` | destructor | none | none | [560](../../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:560` |
 
 ## Static members
 

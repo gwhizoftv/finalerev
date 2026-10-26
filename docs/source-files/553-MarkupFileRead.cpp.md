@@ -1,5 +1,7 @@
 # MarkupFileRead.cpp
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 553 of 635 · previous: [AcciAmountMarkup.cpp](552-AcciAmountMarkup.cpp.md) · next: [saveasaudio.cpp](554-saveasaudio.cpp.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 47 (47 names) |
 | Static initializer | `__GLOBAL__sub_I_MarkupFileRead.cpp` at `0x100919df0`, 1,512 bytes |
 | Types | static initializer 1, constructor 2, destructor 10, method 31, library 3 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 48 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 44, file-local 3 |
 | Main owners | `MarkupFileReader` 34, `XmlAttribute` 3, `MarkupElement` 2, `MarkupTagMap` 2, `MarkupFileProgressBar` 2 |
 | Cold parts at the end of the code | 1 (20 bytes) |
@@ -22,63 +26,63 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x100917510` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` |
-| `0x1009175ac` | 276 | method | hidden | `MarkupFileReader::ReadCompressedFile(FinUString const&, ENIGMAFILE const&)` | — | 1. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>2. `ENIGMAFILE const&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE)) |
-| `0x1009176c0` | 1,124 | method | hidden | `MarkupFileReader::ReadMarkupFromZipArchive(ENIGMAFILE const&)` | — | 1. `ENIGMAFILE const&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE)) |
-| `0x100917b24` | 168 | method | hidden | `MarkupFileReader::ReadUncompressedFile(FinUString const&, ENIGMAFILE&)` | — | 1. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>2. `ENIGMAFILE&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE)) |
-| `0x100917bcc` | 208 | method | hidden | `MarkupFileReader::StartProgressBar(ENIGMAFILE&, bool)` | — | 1. `ENIGMAFILE&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE))<br>2. `bool` |
-| `0x100917c9c` | 280 | method | hidden | `MarkupFileReader::ReadMarkup(ENIGMAFILE const&)` | — | 1. `ENIGMAFILE const&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE)) |
-| `0x100917db4` | 52 | method | hidden | `MarkupFileReader::DeleteInstance()` | — | none |
-| `0x100917de8` | 48 | method | hidden | `MarkupFileReader::InitializeMarkupImport()` | — | none |
-| `0x100917e18` | 220 | method | hidden | `MarkupFileReader::ProcessNodes()` | — | none |
-| `0x100917ef4` | 528 | method | hidden | `MarkupFileReader::UnzipMarkup(ENIGMAFILE&, ENIGMAFILE&)` | — | 1. `ENIGMAFILE&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE))<br>2. `ENIGMAFILE&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE)) |
-| `0x100918104` | 488 | method | hidden | `MarkupFileReader::DecryptMarkup(ENIGMAFILE&, ENIGMAFILE&)` | — | 1. `ENIGMAFILE&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE))<br>2. `ENIGMAFILE&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE)) |
-| `0x1009182ec` | 292 | method | hidden | `MarkupFileReader::ReadScoreData(ENIGMAFILE&)` | — | 1. `ENIGMAFILE&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE)) |
-| `0x100918410` | 168 | method | hidden | `MarkupFileReader::ReadContainerMarkup(FinString const&)` | — | 1. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString)) |
-| `0x1009184b8` | 888 | method | hidden | `MarkupFileReader::ProcessContainerNodes()` | — | none |
-| `0x100918830` | 656 | method | hidden | `MarkupFileReader::PopulateFileVersionInfo(unsigned char const*)` | — | 1. `unsigned char const*` |
-| `0x100918ac0` | 4 | destructor | hidden | `XmlAttribute::~XmlAttribute()` | none (destructor) | none |
-| `0x100918ac4` | 168 | method | hidden | `MarkupFileReader::SetupMarkupElement(unsigned char const*, MarkupElement&)` | — | 1. `unsigned char const*`<br>2. `MarkupElement&` |
-| `0x100918b6c` | 292 | method | hidden | `MarkupFileReader::ProcessSegmentTagName(unsigned char const*, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, bool)` | — | 1. `unsigned char const*`<br>2. `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&`<br>3. `bool` |
-| `0x100918c90` | 244 | method | hidden | `MarkupFileReader::ProcessSegmentTag(unsigned char const*, bool)` | — | 1. `unsigned char const*`<br>2. `bool` |
-| `0x100918d84` | 288 | method | hidden | `MarkupFileReader::ProcessNode(MarkupElement&, MarkupElement&)` | — | 1. `MarkupElement&`<br>2. `MarkupElement&` |
-| `0x100918ea4` | 88 | method | hidden | `MarkupElement::SetContent(char const*)` | — | 1. `char const*` |
-| `0x100918efc` | 336 | method | hidden | `MarkupFileReader::CreateEnigmaDatabaseItem(MarkupElement&, bool)` | — | 1. `MarkupElement&`<br>2. `bool` |
-| `0x10091904c` | 284 | method | hidden | `MarkupFileReader::ProcessNodesForElement(MarkupElement&, bool)` | — | 1. `MarkupElement&`<br>2. `bool` |
-| `0x100919168` | 236 | method | hidden | `MarkupFileReader::FindScoreFile()` | — | none |
-| `0x100919254` | 72 | method | hidden | `MarkupFileReader::UnwantedFilesPresent()` | — | none |
-| `0x10091929c` | 108 | library | hidden | `std::__1::list<ENIGMAFILE, std::__1::allocator<ENIGMAFILE>>::push_front(ENIGMAFILE const&)` | — | 1. `ENIGMAFILE const&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE)) |
-| `0x100919308` | 92 | method | hidden | `MarkupFileReader::CleanupCreatedTempFiles()` | — | none |
-| `0x100919364` | 84 | method | hidden | `MarkupFileReader::CleanupCreatedTempFolders()` | — | none |
-| `0x1009193b8` | 304 | method | hidden | `MarkupFileReader::AddEmbeddedGraphics(bool)` | — | 1. `bool` |
-| `0x1009194e8` | 400 | method | hidden | `MarkupFileReader::AddPresets(bool)` | — | 1. `bool` |
-| `0x100919678` | 236 | method | hidden | `MarkupFileReader::CreateEmbeddedGraphic(ENIGMAFILE&)` | — | 1. `ENIGMAFILE&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE)) |
-| `0x100919764` | 80 | method | hidden | `MarkupFileReader::GetCurrentFileMajorVersion()` | — | none |
-| `0x1009197b4` | 80 | method | hidden | `MarkupFileReader::IsCurrentFileFromFutureVersion()` | — | none |
-| `0x100919804` | 80 | method | hidden | `MarkupFileReader::GetCurrentFileMinorVersion()` | — | none |
-| `0x100919854` | 576 | constructor | hidden | `MarkupFileReader::MarkupFileReader()` | none (constructor) | none |
-| `0x100919a94` | 68 | destructor | hidden | `MarkupTagMap::~MarkupTagMap()` | none (destructor) | none |
-| `0x100919ad8` | 4 | destructor | hidden | `MarkupFileReader::~MarkupFileReader()` | none (destructor) | none |
-| `0x100919adc` | 20 | destructor | hidden | `MarkupFileReader::~MarkupFileReader()` | none (destructor) | none |
-| `0x100919af0` | 52 | destructor | hidden | `MarkupFileProgressBar::~MarkupFileProgressBar()` | none (destructor) | none |
-| `0x100919b24` | 52 | destructor | hidden | `MarkupFileProgressBar::~MarkupFileProgressBar()` | none (destructor) | none |
-| `0x100919b58` | 68 | destructor | hidden | `MarkupTagMap::~MarkupTagMap()` | none (destructor) | none |
-| `0x100919b9c` | 208 | destructor | hidden | `MarkupFileReader::~MarkupFileReader()` | none (destructor) | none |
-| `0x100919c6c` | 80 | destructor | hidden | `XmlAttribute::~XmlAttribute()` | none (destructor) | none |
-| `0x100919cbc` | 20 | destructor | hidden | `XmlAttribute::~XmlAttribute()` | none (destructor) | none |
-| `0x100919cd0` | 128 | library | file-local | `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::operator()(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` | — | none<br>qualifier `(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` |
-| `0x100919d50` | 160 | constructor | hidden | `MarkupElement::MarkupElement()` | none (constructor) | none |
-| `0x100919df0` | 1,512 | static initializer | file-local | `__GLOBAL__sub_I_MarkupFileRead.cpp` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x100917510` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1009175ac` | 276 | method | hidden | `MarkupFileReader::ReadCompressedFile(FinUString const&, ENIGMAFILE const&)` | — | 1. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>2. `ENIGMAFILE const&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x1009176c0` | 1,124 | method | hidden | `MarkupFileReader::ReadMarkupFromZipArchive(ENIGMAFILE const&)` | — | 1. `ENIGMAFILE const&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x100917b24` | 168 | method | hidden | `MarkupFileReader::ReadUncompressedFile(FinUString const&, ENIGMAFILE&)` | — | 1. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>2. `ENIGMAFILE&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x100917bcc` | 208 | method | hidden | `MarkupFileReader::StartProgressBar(ENIGMAFILE&, bool)` | — | 1. `ENIGMAFILE&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE))<br>2. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x100917c9c` | 280 | method | hidden | `MarkupFileReader::ReadMarkup(ENIGMAFILE const&)` | — | 1. `ENIGMAFILE const&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x100917db4` | 52 | method | hidden | `MarkupFileReader::DeleteInstance()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x100917de8` | 48 | method | hidden | `MarkupFileReader::InitializeMarkupImport()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x100917e18` | 220 | method | hidden | `MarkupFileReader::ProcessNodes()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x100917ef4` | 528 | method | hidden | `MarkupFileReader::UnzipMarkup(ENIGMAFILE&, ENIGMAFILE&)` | — | 1. `ENIGMAFILE&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE))<br>2. `ENIGMAFILE&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x100918104` | 488 | method | hidden | `MarkupFileReader::DecryptMarkup(ENIGMAFILE&, ENIGMAFILE&)` | — | 1. `ENIGMAFILE&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE))<br>2. `ENIGMAFILE&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x1009182ec` | 292 | method | hidden | `MarkupFileReader::ReadScoreData(ENIGMAFILE&)` | — | 1. `ENIGMAFILE&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x100918410` | 168 | method | hidden | `MarkupFileReader::ReadContainerMarkup(FinString const&)` | — | 1. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x1009184b8` | 888 | method | hidden | `MarkupFileReader::ProcessContainerNodes()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x100918830` | 656 | method | hidden | `MarkupFileReader::PopulateFileVersionInfo(unsigned char const*)` | — | 1. `unsigned char const*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x100918ac0` | 4 | destructor | hidden | `XmlAttribute::~XmlAttribute()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x100918ac4` | 168 | method | hidden | `MarkupFileReader::SetupMarkupElement(unsigned char const*, MarkupElement&)` | — | 1. `unsigned char const*`<br>2. `MarkupElement&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x100918b6c` | 292 | method | hidden | `MarkupFileReader::ProcessSegmentTagName(unsigned char const*, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, bool)` | — | 1. `unsigned char const*`<br>2. `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&`<br>3. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x100918c90` | 244 | method | hidden | `MarkupFileReader::ProcessSegmentTag(unsigned char const*, bool)` | — | 1. `unsigned char const*`<br>2. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x100918d84` | 288 | method | hidden | `MarkupFileReader::ProcessNode(MarkupElement&, MarkupElement&)` | — | 1. `MarkupElement&`<br>2. `MarkupElement&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x100918ea4` | 88 | method | hidden | `MarkupElement::SetContent(char const*)` | — | 1. `char const*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x100918efc` | 336 | method | hidden | `MarkupFileReader::CreateEnigmaDatabaseItem(MarkupElement&, bool)` | — | 1. `MarkupElement&`<br>2. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x10091904c` | 284 | method | hidden | `MarkupFileReader::ProcessNodesForElement(MarkupElement&, bool)` | — | 1. `MarkupElement&`<br>2. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x100919168` | 236 | method | hidden | `MarkupFileReader::FindScoreFile()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x100919254` | 72 | method | hidden | `MarkupFileReader::UnwantedFilesPresent()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x10091929c` | 108 | library | hidden | `std::__1::list<ENIGMAFILE, std::__1::allocator<ENIGMAFILE>>::push_front(ENIGMAFILE const&)` | — | 1. `ENIGMAFILE const&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE)) | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100919308` | 92 | method | hidden | `MarkupFileReader::CleanupCreatedTempFiles()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x100919364` | 84 | method | hidden | `MarkupFileReader::CleanupCreatedTempFolders()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x1009193b8` | 304 | method | hidden | `MarkupFileReader::AddEmbeddedGraphics(bool)` | — | 1. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x1009194e8` | 400 | method | hidden | `MarkupFileReader::AddPresets(bool)` | — | 1. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x100919678` | 236 | method | hidden | `MarkupFileReader::CreateEmbeddedGraphic(ENIGMAFILE&)` | — | 1. `ENIGMAFILE&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x100919764` | 80 | method | hidden | `MarkupFileReader::GetCurrentFileMajorVersion()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x1009197b4` | 80 | method | hidden | `MarkupFileReader::IsCurrentFileFromFutureVersion()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x100919804` | 80 | method | hidden | `MarkupFileReader::GetCurrentFileMinorVersion()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x100919854` | 576 | constructor | hidden | `MarkupFileReader::MarkupFileReader()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x100919a94` | 68 | destructor | hidden | `MarkupTagMap::~MarkupTagMap()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x100919ad8` | 4 | destructor | hidden | `MarkupFileReader::~MarkupFileReader()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x100919adc` | 20 | destructor | hidden | `MarkupFileReader::~MarkupFileReader()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x100919af0` | 52 | destructor | hidden | `MarkupFileProgressBar::~MarkupFileProgressBar()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x100919b24` | 52 | destructor | hidden | `MarkupFileProgressBar::~MarkupFileProgressBar()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x100919b58` | 68 | destructor | hidden | `MarkupTagMap::~MarkupTagMap()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x100919b9c` | 208 | destructor | hidden | `MarkupFileReader::~MarkupFileReader()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x100919c6c` | 80 | destructor | hidden | `XmlAttribute::~XmlAttribute()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x100919cbc` | 20 | destructor | hidden | `XmlAttribute::~XmlAttribute()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x100919cd0` | 128 | library | file-local | `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::operator()(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` | — | none<br>qualifier `(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100919d50` | 160 | constructor | hidden | `MarkupElement::MarkupElement()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x100919df0` | 1,512 | static initializer | file-local | `__GLOBAL__sub_I_MarkupFileRead.cpp` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:553` |
 
 ## Cold parts at the end of the code
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol and parent function |
-| --- | ---: | --- | --- | --- |
-| `0x100b1cbb4` | 20 | cold clone | file-local | `MarkupElement::MarkupElement() (.cold.1)`<br>part of `0x100919d50` |
+| Address | Size | Type | Linkage | Symbol and parent function | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100b1cbb4` | 20 | cold clone | file-local | `MarkupElement::MarkupElement() (.cold.1)`<br>part of `0x100919d50` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100919d50; range-inference:553` |
 
 ## Data in binary order
 

@@ -1,10 +1,14 @@
 # `RepeatBack`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 58, constructor 3, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 32 bytes (allocation) | `operator new(32)` before its constructor |
 | Polymorphic | yes: vtable `0x1028d9b10`, 3 slots in its first group | decoded vtable |
 | Base classes | `SEPARATE_USER` (public) | typeinfo |
@@ -26,69 +30,69 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10013ab50` | `RepeatBack::~RepeatBack()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100223258` | `RepeatBack::RepeatBack()` | constructor | none | none | [123](../../../source-files/123-RepeatBack.cpp.md) |
-| `0x10022326c` | `RepeatBack::RepeatBack(short, short)` | constructor | none | `a1`, `a2` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) |
-| `0x1002232e8` | `RepeatBack::LoadRepeatBack(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) |
-| `0x10022333c` | `RepeatBack::LoadRepeatBack(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) |
-| `0x100223398` | `RepeatBack::SaveRepeatBack(short, bool, LINK_ITEMS_TYPE) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) |
-| `0x100223600` | `RepeatBack::Exist(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) |
-| `0x100223610` | `RepeatBack::SetLinkState(SET_LINK_STATE, short, LINK_ITEMS_TYPE) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) |
-| `0x1002237ec` | `RepeatBack::GetHiddenBit() const` | method | `unknown_return_t` **slot** | none | [123](../../../source-files/123-RepeatBack.cpp.md) |
-| `0x1002237f8` | `RepeatBack::SetHiddenBit(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) |
-| `0x100223818` | `RepeatBack::IndividualPositioning() const` | method | `unknown_return_t` **slot** | none | [123](../../../source-files/123-RepeatBack.cpp.md) |
-| `0x100223824` | `RepeatBack::SetIndividualPositioningBit(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) |
-| `0x100223838` | `RepeatBack::SetActuate(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) |
-| `0x100223874` | `RepeatBack::SetTarget(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) |
-| `0x1002238b4` | `RepeatBack::GetRepeatTrigger() const` | method | `unknown_return_t` **slot** | none | [123](../../../source-files/123-RepeatBack.cpp.md) |
-| `0x1002238c0` | `RepeatBack::SetRepeatTrigger(RptTrigger)` | method | `unknown_return_t` **slot** | `a1` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) |
-| `0x10022390c` | `RepeatBack::SetRepeatTriggerBits(RptTrigger)` | method | `unknown_return_t` **slot** | `a1` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) |
-| `0x100223920` | `RepeatBack::GetRepeatAction() const` | method | `unknown_return_t` **slot** | none | [123](../../../source-files/123-RepeatBack.cpp.md) |
-| `0x10022392c` | `RepeatBack::SetRepeatAction(RptAction)` | method | `unknown_return_t` **slot** | `a1` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) |
-| `0x100223978` | `RepeatBack::SetRepeatActionBits(RptAction)` | method | `unknown_return_t` **slot** | `a1` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) |
-| `0x10022398c` | `RepeatBack::GetJumpIfIgnoringRepeats() const` | method | `unknown_return_t` **slot** | none | [123](../../../source-files/123-RepeatBack.cpp.md) |
-| `0x100223998` | `RepeatBack::SetJumpIfIgnoringRepeats(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) |
-| `0x1002239b8` | `RepeatBack::GetResetOnAction() const` | method | `unknown_return_t` **slot** | none | [123](../../../source-files/123-RepeatBack.cpp.md) |
-| `0x1002239c4` | `RepeatBack::SetResetOnAction(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) |
-| `0x100223a1c` | `RepeatBack::IsIndividualPositioningLinked(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) |
-| `0x100223acc` | `RepeatBack::SetIndividualPositioning(bool, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) |
-| `0x100223c18` | `RepeatBack::GetHidden(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) |
-| `0x100223c7c` | `RepeatBack::SetHidden(bool, short, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) |
-| `0x100223d2c` | `RepeatBack::GetTopStaffOnly() const` | method | `unknown_return_t` **slot** | none | [123](../../../source-files/123-RepeatBack.cpp.md) |
-| `0x100223d38` | `RepeatBack::SetTopStaffOnly(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) |
-| `0x100223d58` | `RepeatBack::Delete(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) |
-| `0x100223d9c` | `RepeatBack::Copy(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) |
-| `0x100223de0` | `RepeatBack::Sweep(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) |
-| `0x100223e3c` | `RepeatBack::SweepBack(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) |
-| `0x100223e98` | `RepeatBack::GetLinkState(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) |
-| `0x100563c2c` | `RepeatBack::LoadMask(RepeatBack&, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [311](../../../source-files/311-RepeatBackMarkup.cpp.md) |
-| `0x100563cb0` | `RepeatBack::GetRepeatBackSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [311](../../../source-files/311-RepeatBackMarkup.cpp.md) |
-| `0x100563d1c` | `RepeatBack::SetActuate(RepeatBack&, RepeatBack&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [311](../../../source-files/311-RepeatBackMarkup.cpp.md) |
-| `0x100563d5c` | `RepeatBack::SetTarget(RepeatBack&, RepeatBack&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [311](../../../source-files/311-RepeatBackMarkup.cpp.md) |
-| `0x100563da4` | `RepeatBack::SetPos1(RepeatBack&, RepeatBack&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [311](../../../source-files/311-RepeatBackMarkup.cpp.md) |
-| `0x100563dd8` | `RepeatBack::SetLine1(RepeatBack&, RepeatBack&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [311](../../../source-files/311-RepeatBackMarkup.cpp.md) |
-| `0x100563e0c` | `RepeatBack::SetIndivPlac(RepeatBack&, RepeatBack&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [311](../../../source-files/311-RepeatBackMarkup.cpp.md) |
-| `0x100563e48` | `RepeatBack::SetTopStaffOnly(RepeatBack&, RepeatBack&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [311](../../../source-files/311-RepeatBackMarkup.cpp.md) |
-| `0x100563e84` | `RepeatBack::SetClrOnChange(RepeatBack&, RepeatBack&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [311](../../../source-files/311-RepeatBackMarkup.cpp.md) |
-| `0x100563ec0` | `RepeatBack::SetAction(RepeatBack&, RepeatBack&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [311](../../../source-files/311-RepeatBackMarkup.cpp.md) |
-| `0x100563f30` | `RepeatBack::SetTrigger(RepeatBack&, RepeatBack&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [311](../../../source-files/311-RepeatBackMarkup.cpp.md) |
-| `0x100563fa0` | `RepeatBack::SetHidden(RepeatBack&, RepeatBack&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [311](../../../source-files/311-RepeatBackMarkup.cpp.md) |
-| `0x100563fdc` | `RepeatBack::SetStaffList(RepeatBack&, RepeatBack&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [311](../../../source-files/311-RepeatBackMarkup.cpp.md) |
-| `0x100564010` | `RepeatBack::SetPos2(RepeatBack&, RepeatBack&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [311](../../../source-files/311-RepeatBackMarkup.cpp.md) |
-| `0x100564044` | `RepeatBack::SetLine2(RepeatBack&, RepeatBack&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [311](../../../source-files/311-RepeatBackMarkup.cpp.md) |
-| `0x100564078` | `RepeatBack::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [311](../../../source-files/311-RepeatBackMarkup.cpp.md) |
-| `0x100564550` | `RepeatBack::CreateRepeatBack(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [311](../../../source-files/311-RepeatBackMarkup.cpp.md) |
-| `0x10056473c` | `RepeatBack::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [311](../../../source-files/311-RepeatBackMarkup.cpp.md) |
-| `0x100564788` | `RepeatBack::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [311](../../../source-files/311-RepeatBackMarkup.cpp.md) |
-| `0x100893f50` | `RepeatBack::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x100898904` | `RepeatBack::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x10089ecb8` | `RepeatBack::FX_PreviousEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x1008a0944` | `RepeatBack::FX_NextEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x1009c4b7c` | `RepeatBack::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) |
-| `0x1009c4d0c` | `RepeatBack::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) |
-| `0x1009c4e94` | `RepeatBack::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [584](../../../source-files/584-LibPacket.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10013ab50` | `RepeatBack::~RepeatBack()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce), [TinyXML](../../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x100223258` | `RepeatBack::RepeatBack()` | constructor | none | none | [123](../../../source-files/123-RepeatBack.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:123` |
+| `0x10022326c` | `RepeatBack::RepeatBack(short, short)` | constructor | none | `a1`, `a2` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:123` |
+| `0x1002232e8` | `RepeatBack::LoadRepeatBack(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:123` |
+| `0x10022333c` | `RepeatBack::LoadRepeatBack(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:123` |
+| `0x100223398` | `RepeatBack::SaveRepeatBack(short, bool, LINK_ITEMS_TYPE) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:123` |
+| `0x100223600` | `RepeatBack::Exist(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:123` |
+| `0x100223610` | `RepeatBack::SetLinkState(SET_LINK_STATE, short, LINK_ITEMS_TYPE) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:123` |
+| `0x1002237ec` | `RepeatBack::GetHiddenBit() const` | method | `unknown_return_t` **slot** | none | [123](../../../source-files/123-RepeatBack.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:123` |
+| `0x1002237f8` | `RepeatBack::SetHiddenBit(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:123` |
+| `0x100223818` | `RepeatBack::IndividualPositioning() const` | method | `unknown_return_t` **slot** | none | [123](../../../source-files/123-RepeatBack.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:123` |
+| `0x100223824` | `RepeatBack::SetIndividualPositioningBit(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:123` |
+| `0x100223838` | `RepeatBack::SetActuate(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:123` |
+| `0x100223874` | `RepeatBack::SetTarget(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:123` |
+| `0x1002238b4` | `RepeatBack::GetRepeatTrigger() const` | method | `unknown_return_t` **slot** | none | [123](../../../source-files/123-RepeatBack.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:123` |
+| `0x1002238c0` | `RepeatBack::SetRepeatTrigger(RptTrigger)` | method | `unknown_return_t` **slot** | `a1` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:123` |
+| `0x10022390c` | `RepeatBack::SetRepeatTriggerBits(RptTrigger)` | method | `unknown_return_t` **slot** | `a1` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:123` |
+| `0x100223920` | `RepeatBack::GetRepeatAction() const` | method | `unknown_return_t` **slot** | none | [123](../../../source-files/123-RepeatBack.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:123` |
+| `0x10022392c` | `RepeatBack::SetRepeatAction(RptAction)` | method | `unknown_return_t` **slot** | `a1` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:123` |
+| `0x100223978` | `RepeatBack::SetRepeatActionBits(RptAction)` | method | `unknown_return_t` **slot** | `a1` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:123` |
+| `0x10022398c` | `RepeatBack::GetJumpIfIgnoringRepeats() const` | method | `unknown_return_t` **slot** | none | [123](../../../source-files/123-RepeatBack.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:123` |
+| `0x100223998` | `RepeatBack::SetJumpIfIgnoringRepeats(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:123` |
+| `0x1002239b8` | `RepeatBack::GetResetOnAction() const` | method | `unknown_return_t` **slot** | none | [123](../../../source-files/123-RepeatBack.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:123` |
+| `0x1002239c4` | `RepeatBack::SetResetOnAction(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:123` |
+| `0x100223a1c` | `RepeatBack::IsIndividualPositioningLinked(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:123` |
+| `0x100223acc` | `RepeatBack::SetIndividualPositioning(bool, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:123` |
+| `0x100223c18` | `RepeatBack::GetHidden(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:123` |
+| `0x100223c7c` | `RepeatBack::SetHidden(bool, short, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:123` |
+| `0x100223d2c` | `RepeatBack::GetTopStaffOnly() const` | method | `unknown_return_t` **slot** | none | [123](../../../source-files/123-RepeatBack.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:123` |
+| `0x100223d38` | `RepeatBack::SetTopStaffOnly(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:123` |
+| `0x100223d58` | `RepeatBack::Delete(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:123` |
+| `0x100223d9c` | `RepeatBack::Copy(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:123` |
+| `0x100223de0` | `RepeatBack::Sweep(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:123` |
+| `0x100223e3c` | `RepeatBack::SweepBack(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:123` |
+| `0x100223e98` | `RepeatBack::GetLinkState(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [123](../../../source-files/123-RepeatBack.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:123` |
+| `0x100563c2c` | `RepeatBack::LoadMask(RepeatBack&, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [311](../../../source-files/311-RepeatBackMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:311` |
+| `0x100563cb0` | `RepeatBack::GetRepeatBackSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [311](../../../source-files/311-RepeatBackMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:311` |
+| `0x100563d1c` | `RepeatBack::SetActuate(RepeatBack&, RepeatBack&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [311](../../../source-files/311-RepeatBackMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:311` |
+| `0x100563d5c` | `RepeatBack::SetTarget(RepeatBack&, RepeatBack&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [311](../../../source-files/311-RepeatBackMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:311` |
+| `0x100563da4` | `RepeatBack::SetPos1(RepeatBack&, RepeatBack&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [311](../../../source-files/311-RepeatBackMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:311` |
+| `0x100563dd8` | `RepeatBack::SetLine1(RepeatBack&, RepeatBack&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [311](../../../source-files/311-RepeatBackMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:311` |
+| `0x100563e0c` | `RepeatBack::SetIndivPlac(RepeatBack&, RepeatBack&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [311](../../../source-files/311-RepeatBackMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:311` |
+| `0x100563e48` | `RepeatBack::SetTopStaffOnly(RepeatBack&, RepeatBack&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [311](../../../source-files/311-RepeatBackMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:311` |
+| `0x100563e84` | `RepeatBack::SetClrOnChange(RepeatBack&, RepeatBack&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [311](../../../source-files/311-RepeatBackMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:311` |
+| `0x100563ec0` | `RepeatBack::SetAction(RepeatBack&, RepeatBack&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [311](../../../source-files/311-RepeatBackMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:311` |
+| `0x100563f30` | `RepeatBack::SetTrigger(RepeatBack&, RepeatBack&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [311](../../../source-files/311-RepeatBackMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:311` |
+| `0x100563fa0` | `RepeatBack::SetHidden(RepeatBack&, RepeatBack&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [311](../../../source-files/311-RepeatBackMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:311` |
+| `0x100563fdc` | `RepeatBack::SetStaffList(RepeatBack&, RepeatBack&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [311](../../../source-files/311-RepeatBackMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:311` |
+| `0x100564010` | `RepeatBack::SetPos2(RepeatBack&, RepeatBack&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [311](../../../source-files/311-RepeatBackMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:311` |
+| `0x100564044` | `RepeatBack::SetLine2(RepeatBack&, RepeatBack&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [311](../../../source-files/311-RepeatBackMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:311` |
+| `0x100564078` | `RepeatBack::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [311](../../../source-files/311-RepeatBackMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:311` |
+| `0x100564550` | `RepeatBack::CreateRepeatBack(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [311](../../../source-files/311-RepeatBackMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:311` |
+| `0x10056473c` | `RepeatBack::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [311](../../../source-files/311-RepeatBackMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:311` |
+| `0x100564788` | `RepeatBack::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [311](../../../source-files/311-RepeatBackMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:311` |
+| `0x100893f50` | `RepeatBack::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x100898904` | `RepeatBack::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x10089ecb8` | `RepeatBack::FX_PreviousEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x1008a0944` | `RepeatBack::FX_NextEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x1009c4b7c` | `RepeatBack::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:584` |
+| `0x1009c4d0c` | `RepeatBack::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:584` |
+| `0x1009c4e94` | `RepeatBack::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [584](../../../source-files/584-LibPacket.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:584` |
 
 ## Static members
 

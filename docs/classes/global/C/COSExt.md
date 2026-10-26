@@ -1,10 +1,14 @@
 # `COSExt`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 12, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 16 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -25,21 +29,21 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10011c9dc` | `COSExt::COSExt()` | constructor | none | none | [67](../../../source-files/067-midisetp.cpp.md) |
-| `0x10011c9ec` | `COSExt::GetExtInfo(ENIGMAFILE const&, FXT_PARAMS&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [67](../../../source-files/067-midisetp.cpp.md) |
-| `0x10011cb70` | `COSExt::GetExtMenuItemInfo(ENIGMAFILE const&, short, FXT_MENUSTRING_PACKET_UTF16*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [67](../../../source-files/067-midisetp.cpp.md) |
-| `0x10011cd90` | `COSExt::Unload()` | method | `unknown_return_t` **slot** | none | [67](../../../source-files/067-midisetp.cpp.md) |
-| `0x10011ce0c` | `COSExt::Load(ENIGMAFILE const&, FXPluginFuncs&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [67](../../../source-files/067-midisetp.cpp.md) |
-| `0x10011d478` | `COSExt::GetMainAddr(ENIGMAFILE const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [67](../../../source-files/067-midisetp.cpp.md) |
-| `0x10011d544` | `COSExt::EnterPlugin() const` | method | `unknown_return_t` **slot** | none | [67](../../../source-files/067-midisetp.cpp.md) |
-| `0x10011d54c` | `COSExt::RestoreEnviron(TOSEnviron const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [67](../../../source-files/067-midisetp.cpp.md) |
-| `0x10011d550` | `COSExt::EnterApp()` | method | `unknown_return_t` **slot** | none | [67](../../../source-files/067-midisetp.cpp.md) |
-| `0x10011d558` | `COSExt::InstallMenuItem(unsigned short const*, EMENU, int, unsigned short const*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [67](../../../source-files/067-midisetp.cpp.md) |
-| `0x10011d6ac` | `COSExt::EnableSubdirs(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [67](../../../source-files/067-midisetp.cpp.md) |
-| `0x10011d770` | `COSExt::FindSubDirs(EWND, ENIGMAFILE const&, EMENU, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [67](../../../source-files/067-midisetp.cpp.md) |
-| `0x10011db48` | `COSExt::FindPlugins(EWND, ENIGMAFILE const&, FinPlugInList&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [67](../../../source-files/067-midisetp.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10011c9dc` | `COSExt::COSExt()` | constructor | none | none | [67](../../../source-files/067-midisetp.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:67` |
+| `0x10011c9ec` | `COSExt::GetExtInfo(ENIGMAFILE const&, FXT_PARAMS&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [67](../../../source-files/067-midisetp.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:67` |
+| `0x10011cb70` | `COSExt::GetExtMenuItemInfo(ENIGMAFILE const&, short, FXT_MENUSTRING_PACKET_UTF16*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [67](../../../source-files/067-midisetp.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:67` |
+| `0x10011cd90` | `COSExt::Unload()` | method | `unknown_return_t` **slot** | none | [67](../../../source-files/067-midisetp.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:67` |
+| `0x10011ce0c` | `COSExt::Load(ENIGMAFILE const&, FXPluginFuncs&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [67](../../../source-files/067-midisetp.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:67` |
+| `0x10011d478` | `COSExt::GetMainAddr(ENIGMAFILE const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [67](../../../source-files/067-midisetp.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:67` |
+| `0x10011d544` | `COSExt::EnterPlugin() const` | method | `unknown_return_t` **slot** | none | [67](../../../source-files/067-midisetp.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:67` |
+| `0x10011d54c` | `COSExt::RestoreEnviron(TOSEnviron const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [67](../../../source-files/067-midisetp.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:67` |
+| `0x10011d550` | `COSExt::EnterApp()` | method | `unknown_return_t` **slot** | none | [67](../../../source-files/067-midisetp.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:67` |
+| `0x10011d558` | `COSExt::InstallMenuItem(unsigned short const*, EMENU, int, unsigned short const*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [67](../../../source-files/067-midisetp.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:67` |
+| `0x10011d6ac` | `COSExt::EnableSubdirs(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [67](../../../source-files/067-midisetp.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:67` |
+| `0x10011d770` | `COSExt::FindSubDirs(EWND, ENIGMAFILE const&, EMENU, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [67](../../../source-files/067-midisetp.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:67` |
+| `0x10011db48` | `COSExt::FindPlugins(EWND, ENIGMAFILE const&, FinPlugInList&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [67](../../../source-files/067-midisetp.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:67` |
 
 ## Static members
 

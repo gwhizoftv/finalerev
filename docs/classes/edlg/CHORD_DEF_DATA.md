@@ -1,10 +1,14 @@
 # `edlg::CHORD_DEF_DATA`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 5, constructor 1, destructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 2,313 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -35,15 +39,15 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1003fde5c` | `edlg::CHORD_DEF_DATA::SelectSuffix()` | method | `unknown_return_t` **slot** | none | [228](../../source-files/228-CHDEFDLG.CPP.md) |
-| `0x1003fdfb8` | `edlg::CHORD_DEF_DATA::ValidateChordString()` | method | `unknown_return_t` **slot** | none | [228](../../source-files/228-CHDEFDLG.CPP.md) |
-| `0x1003fe1ac` | `edlg::CHORD_DEF_DATA::UpdateChordString(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [228](../../source-files/228-CHDEFDLG.CPP.md) |
-| `0x1003fe2e0` | `edlg::CHORD_DEF_DATA::UpdateDependencies()` | method | `unknown_return_t` **slot** | none | [228](../../source-files/228-CHDEFDLG.CPP.md) |
-| `0x1003fe9f4` | `edlg::CHORD_DEF_DATA::DoEditLostFocus()` | method | `unknown_return_t` **slot** | none | [228](../../source-files/228-CHDEFDLG.CPP.md) |
-| `0x1003ffa14` | `edlg::CHORD_DEF_DATA::CHORD_DEF_DATA()` | constructor | none | none | [228](../../source-files/228-CHDEFDLG.CPP.md) |
-| `0x1003ffb10` | `edlg::CHORD_DEF_DATA::~CHORD_DEF_DATA()` | destructor | none | none | [228](../../source-files/228-CHDEFDLG.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1003fde5c` | `edlg::CHORD_DEF_DATA::SelectSuffix()` | method | `unknown_return_t` **slot** | none | [228](../../source-files/228-CHDEFDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:228` |
+| `0x1003fdfb8` | `edlg::CHORD_DEF_DATA::ValidateChordString()` | method | `unknown_return_t` **slot** | none | [228](../../source-files/228-CHDEFDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:228` |
+| `0x1003fe1ac` | `edlg::CHORD_DEF_DATA::UpdateChordString(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [228](../../source-files/228-CHDEFDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:228` |
+| `0x1003fe2e0` | `edlg::CHORD_DEF_DATA::UpdateDependencies()` | method | `unknown_return_t` **slot** | none | [228](../../source-files/228-CHDEFDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:228` |
+| `0x1003fe9f4` | `edlg::CHORD_DEF_DATA::DoEditLostFocus()` | method | `unknown_return_t` **slot** | none | [228](../../source-files/228-CHDEFDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:228` |
+| `0x1003ffa14` | `edlg::CHORD_DEF_DATA::CHORD_DEF_DATA()` | constructor | none | none | [228](../../source-files/228-CHDEFDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:228` |
+| `0x1003ffb10` | `edlg::CHORD_DEF_DATA::~CHORD_DEF_DATA()` | destructor | none | none | [228](../../source-files/228-CHDEFDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:228` |
 
 <a id="header"></a>
 

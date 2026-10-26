@@ -1,10 +1,14 @@
 # `SelectionGroup`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 52, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 64 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -34,61 +38,61 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100976ed4` | `SelectionGroup::~SelectionGroup()` | destructor | none | none | [566](../../../source-files/566-XSELGRP.CPP.md) |
-| `0x100976f34` | `SelectionGroup::DeselectAll(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) |
-| `0x100976fe8` | `SelectionGroup::RecalcNumGraphics()` | method | `unknown_return_t` **slot** | none | [566](../../../source-files/566-XSELGRP.CPP.md) |
-| `0x100977060` | `SelectionGroup::ContainsGraphics() const` | method | `unknown_return_t` **slot** | none | [566](../../../source-files/566-XSELGRP.CPP.md) |
-| `0x100977070` | `SelectionGroup::HasOneGraphic() const` | method | `unknown_return_t` **slot** | none | [566](../../../source-files/566-XSELGRP.CPP.md) |
-| `0x1009770b8` | `SelectionGroup::GetFirstSelection() const` | method | `unknown_return_t` **slot** | none | [566](../../../source-files/566-XSELGRP.CPP.md) |
-| `0x100977118` | `SelectionGroup::CountCompanionPageGraphics(XGraphic const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) |
-| `0x1009771a8` | `SelectionGroup::BeginEdit(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) |
-| `0x10097720c` | `SelectionGroup::BuildAndDrawHandlesAndRect(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) |
-| `0x100977464` | `SelectionGroup::EndEdit(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) |
-| `0x1009774e0` | `SelectionGroup::EraseHandles()` | method | `unknown_return_t` **slot** | none | [566](../../../source-files/566-XSELGRP.CPP.md) |
-| `0x10097756c` | `SelectionGroup::Locate(EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) |
-| `0x100977618` | `SelectionGroup::HitTest(ERECT const&, FinVector<edraw::HitList_Item>&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) |
-| `0x100977824` | `SelectionGroup::Locate(GraphicID const&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) |
-| `0x1009778b4` | `SelectionGroup::HandleClick(EHPOINT const&, bool&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) |
-| `0x1009779b4` | `SelectionGroup::SetHardSelRect(EHRECT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) |
-| `0x100977b04` | `SelectionGroup::Create(EWND, EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) |
-| `0x100977e1c` | `SelectionGroup::StartUndo(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) |
-| `0x100977e48` | `SelectionGroup::Select(XGraphic&, bool, bool, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) |
-| `0x100977f08` | `SelectionGroup::SetCursor(EHPOINT const*) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) |
-| `0x100978014` | `SelectionGroup::EndUndo()` | method | `unknown_return_t` **slot** | none | [566](../../../source-files/566-XSELGRP.CPP.md) |
-| `0x100978274` | `SelectionGroup::SelectGraphicsInRect(EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) |
-| `0x100978358` | `SelectionGroup::EraseSelRect()` | method | `unknown_return_t` **slot** | none | [566](../../../source-files/566-XSELGRP.CPP.md) |
-| `0x1009783d4` | `SelectionGroup::GetHardSelRect(EHRECT&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) |
-| `0x100978524` | `SelectionGroup::SelectRect(EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) |
-| `0x10097876c` | `SelectionGroup::Export(ERECT*, ERECT*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) |
-| `0x100978b00` | `SelectionGroup::InitExportGraphic(ERECT*, ERECT*, ExportGraphicSettings&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) |
-| `0x100978c18` | `SelectionGroup::Delete()` | method | `unknown_return_t` **slot** | none | [566](../../../source-files/566-XSELGRP.CPP.md) |
-| `0x100978e10` | `SelectionGroup::GetFirstSelection()` | method | `unknown_return_t` **slot** | none | [566](../../../source-files/566-XSELGRP.CPP.md) |
-| `0x100978e70` | `SelectionGroup::SelectCompanionPageGraphics(XGraphic const&, bool, bool, bool, FinVector<EOBJID>*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) |
-| `0x1009792e8` | `SelectionGroup::DeleteGraphic(XGraphic&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) |
-| `0x100979324` | `SelectionGroup::Deselect(XGraphic&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) |
-| `0x100979394` | `SelectionGroup::DoAttributes()` | method | `unknown_return_t` **slot** | none | [566](../../../source-files/566-XSELGRP.CPP.md) |
-| `0x100979478` | `SelectionGroup::DeselectInvisibleGraphics()` | method | `unknown_return_t` **slot** | none | [566](../../../source-files/566-XSELGRP.CPP.md) |
-| `0x100979500` | `SelectionGroup::Move(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) |
-| `0x100979608` | `SelectionGroup::DrawHandles()` | method | `unknown_return_t` **slot** | none | [566](../../../source-files/566-XSELGRP.CPP.md) |
-| `0x100979694` | `SelectionGroup::DrawHandlesForOverlay(CQuartzContext*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) |
-| `0x100979740` | `SelectionGroup::Drag(int, int, UpdateRectList*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) |
-| `0x1009797fc` | `SelectionGroup::BeginDrag() const` | method | `unknown_return_t` **slot** | none | [566](../../../source-files/566-XSELGRP.CPP.md) |
-| `0x10097986c` | `SelectionGroup::EndDrag(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) |
-| `0x100979940` | `SelectionGroup::Click(EHPOINT const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) |
-| `0x100979c60` | `SelectionGroup::RMouseUpTask(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) |
-| `0x100979cec` | `SelectionGroup::ContextMenu(XGraphic&, EWND, EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) |
-| `0x100979e50` | `SelectionGroup::DoContextMenuCommand(int, XGraphic&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) |
-| `0x100979f9c` | `SelectionGroup::GetGraphicsLinkState()` | method | `unknown_return_t` **slot** | none | [566](../../../source-files/566-XSELGRP.CPP.md) |
-| `0x10097a070` | `SelectionGroup::ShowGraphics(XGraphic const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) |
-| `0x10097a174` | `SelectionGroup::LinkGraphics(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) |
-| `0x10097a268` | `SelectionGroup::MenuCommand(TM_MENU_DATA const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) |
-| `0x10097a9d4` | `SelectionGroup::HandleTM_SCROLL()` | method | `unknown_return_t` **slot** | none | [566](../../../source-files/566-XSELGRP.CPP.md) |
-| `0x10097ab10` | `SelectionGroup::DoubleClick(EHPOINT const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) |
-| `0x10097ac30` | `SelectionGroup::DeselectCompanionPageGraphics(XGraphic const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) |
-| `0x10097acb8` | `SelectionGroup::Undo() const` | method | `unknown_return_t` **slot** | none | [566](../../../source-files/566-XSELGRP.CPP.md) |
-| `0x10097acd4` | `SelectionGroup::AdjustMenus(EMENU) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100976ed4` | `SelectionGroup::~SelectionGroup()` | destructor | none | none | [566](../../../source-files/566-XSELGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:566` |
+| `0x100976f34` | `SelectionGroup::DeselectAll(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:566` |
+| `0x100976fe8` | `SelectionGroup::RecalcNumGraphics()` | method | `unknown_return_t` **slot** | none | [566](../../../source-files/566-XSELGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:566` |
+| `0x100977060` | `SelectionGroup::ContainsGraphics() const` | method | `unknown_return_t` **slot** | none | [566](../../../source-files/566-XSELGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:566` |
+| `0x100977070` | `SelectionGroup::HasOneGraphic() const` | method | `unknown_return_t` **slot** | none | [566](../../../source-files/566-XSELGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:566` |
+| `0x1009770b8` | `SelectionGroup::GetFirstSelection() const` | method | `unknown_return_t` **slot** | none | [566](../../../source-files/566-XSELGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:566` |
+| `0x100977118` | `SelectionGroup::CountCompanionPageGraphics(XGraphic const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:566` |
+| `0x1009771a8` | `SelectionGroup::BeginEdit(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:566` |
+| `0x10097720c` | `SelectionGroup::BuildAndDrawHandlesAndRect(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:566` |
+| `0x100977464` | `SelectionGroup::EndEdit(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:566` |
+| `0x1009774e0` | `SelectionGroup::EraseHandles()` | method | `unknown_return_t` **slot** | none | [566](../../../source-files/566-XSELGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:566` |
+| `0x10097756c` | `SelectionGroup::Locate(EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:566` |
+| `0x100977618` | `SelectionGroup::HitTest(ERECT const&, FinVector<edraw::HitList_Item>&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:566` |
+| `0x100977824` | `SelectionGroup::Locate(GraphicID const&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:566` |
+| `0x1009778b4` | `SelectionGroup::HandleClick(EHPOINT const&, bool&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:566` |
+| `0x1009779b4` | `SelectionGroup::SetHardSelRect(EHRECT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:566` |
+| `0x100977b04` | `SelectionGroup::Create(EWND, EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:566` |
+| `0x100977e1c` | `SelectionGroup::StartUndo(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:566` |
+| `0x100977e48` | `SelectionGroup::Select(XGraphic&, bool, bool, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:566` |
+| `0x100977f08` | `SelectionGroup::SetCursor(EHPOINT const*) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:566` |
+| `0x100978014` | `SelectionGroup::EndUndo()` | method | `unknown_return_t` **slot** | none | [566](../../../source-files/566-XSELGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:566` |
+| `0x100978274` | `SelectionGroup::SelectGraphicsInRect(EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:566` |
+| `0x100978358` | `SelectionGroup::EraseSelRect()` | method | `unknown_return_t` **slot** | none | [566](../../../source-files/566-XSELGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:566` |
+| `0x1009783d4` | `SelectionGroup::GetHardSelRect(EHRECT&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:566` |
+| `0x100978524` | `SelectionGroup::SelectRect(EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:566` |
+| `0x10097876c` | `SelectionGroup::Export(ERECT*, ERECT*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:566` |
+| `0x100978b00` | `SelectionGroup::InitExportGraphic(ERECT*, ERECT*, ExportGraphicSettings&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:566` |
+| `0x100978c18` | `SelectionGroup::Delete()` | method | `unknown_return_t` **slot** | none | [566](../../../source-files/566-XSELGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:566` |
+| `0x100978e10` | `SelectionGroup::GetFirstSelection()` | method | `unknown_return_t` **slot** | none | [566](../../../source-files/566-XSELGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:566` |
+| `0x100978e70` | `SelectionGroup::SelectCompanionPageGraphics(XGraphic const&, bool, bool, bool, FinVector<EOBJID>*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:566` |
+| `0x1009792e8` | `SelectionGroup::DeleteGraphic(XGraphic&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:566` |
+| `0x100979324` | `SelectionGroup::Deselect(XGraphic&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:566` |
+| `0x100979394` | `SelectionGroup::DoAttributes()` | method | `unknown_return_t` **slot** | none | [566](../../../source-files/566-XSELGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:566` |
+| `0x100979478` | `SelectionGroup::DeselectInvisibleGraphics()` | method | `unknown_return_t` **slot** | none | [566](../../../source-files/566-XSELGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:566` |
+| `0x100979500` | `SelectionGroup::Move(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:566` |
+| `0x100979608` | `SelectionGroup::DrawHandles()` | method | `unknown_return_t` **slot** | none | [566](../../../source-files/566-XSELGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:566` |
+| `0x100979694` | `SelectionGroup::DrawHandlesForOverlay(CQuartzContext*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:566` |
+| `0x100979740` | `SelectionGroup::Drag(int, int, UpdateRectList*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:566` |
+| `0x1009797fc` | `SelectionGroup::BeginDrag() const` | method | `unknown_return_t` **slot** | none | [566](../../../source-files/566-XSELGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:566` |
+| `0x10097986c` | `SelectionGroup::EndDrag(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:566` |
+| `0x100979940` | `SelectionGroup::Click(EHPOINT const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:566` |
+| `0x100979c60` | `SelectionGroup::RMouseUpTask(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:566` |
+| `0x100979cec` | `SelectionGroup::ContextMenu(XGraphic&, EWND, EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:566` |
+| `0x100979e50` | `SelectionGroup::DoContextMenuCommand(int, XGraphic&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:566` |
+| `0x100979f9c` | `SelectionGroup::GetGraphicsLinkState()` | method | `unknown_return_t` **slot** | none | [566](../../../source-files/566-XSELGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:566` |
+| `0x10097a070` | `SelectionGroup::ShowGraphics(XGraphic const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:566` |
+| `0x10097a174` | `SelectionGroup::LinkGraphics(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:566` |
+| `0x10097a268` | `SelectionGroup::MenuCommand(TM_MENU_DATA const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:566` |
+| `0x10097a9d4` | `SelectionGroup::HandleTM_SCROLL()` | method | `unknown_return_t` **slot** | none | [566](../../../source-files/566-XSELGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:566` |
+| `0x10097ab10` | `SelectionGroup::DoubleClick(EHPOINT const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:566` |
+| `0x10097ac30` | `SelectionGroup::DeselectCompanionPageGraphics(XGraphic const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:566` |
+| `0x10097acb8` | `SelectionGroup::Undo() const` | method | `unknown_return_t` **slot** | none | [566](../../../source-files/566-XSELGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:566` |
+| `0x10097acd4` | `SelectionGroup::AdjustMenus(EMENU) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [566](../../../source-files/566-XSELGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:566` |
 
 <a id="header"></a>
 

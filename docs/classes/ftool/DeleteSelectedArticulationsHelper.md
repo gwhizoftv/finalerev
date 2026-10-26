@@ -1,10 +1,14 @@
 # `ftool::DeleteSelectedArticulationsHelper`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class or namespace | qualified function 10 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 152 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -32,18 +36,18 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1001628a8` | `ftool::DeleteSelectedArticulationsHelper::DoDelete()` | qualified function | `unknown_return_t` **slot** | none | [78](../../source-files/078-IMRKROTS.CPP.md) |
-| `0x100162980` | `ftool::DeleteSelectedArticulationsHelper::RemoveSelectedArticulations(SelectionContainer<ftool::ArticSelection, true, true>&)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [78](../../source-files/078-IMRKROTS.CPP.md) |
-| `0x100162b5c` | `ftool::DeleteSelectedArticulationsHelper::ReApplyCollisionAvoidance()` | qualified function | `unknown_return_t` **slot** | none | [78](../../source-files/078-IMRKROTS.CPP.md) |
-| `0x100162d4c` | `ftool::DeleteSelectedArticulationsHelper::DeleteSelectedPlaylistObjectsAndUpdate()` | qualified function | `unknown_return_t` **slot** | none | [78](../../source-files/078-IMRKROTS.CPP.md) |
-| `0x100162dfc` | `ftool::DeleteSelectedArticulationsHelper::RebuildSelectionTable()` | qualified function | `unknown_return_t` **slot** | none | [78](../../source-files/078-IMRKROTS.CPP.md) |
-| `0x100162e78` | `ftool::DeleteSelectedArticulationsHelper::DrawGatheredElements()` | qualified function | `unknown_return_t` **slot** | none | [78](../../source-files/078-IMRKROTS.CPP.md) |
-| `0x100162fc0` | `ftool::DeleteSelectedArticulationsHelper::DecrementSelectionTableIncidentNumbersAfter(ftool::ArticSelection const*)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [78](../../source-files/078-IMRKROTS.CPP.md) |
-| `0x1001630b4` | `ftool::DeleteSelectedArticulationsHelper::EntryIsSpannedBySlurThatAvoidsArtics(edraw::ENTREPORT const*)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [78](../../source-files/078-IMRKROTS.CPP.md) |
-| `0x100163118` | `ftool::DeleteSelectedArticulationsHelper::AddArticulationSystemMeasurePair(ftool::ArticSelection const*)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [78](../../source-files/078-IMRKROTS.CPP.md) |
-| `0x1001631ec` | `ftool::DeleteSelectedArticulationsHelper::GatherElementsThatWillNeedUpdating(ftool::ArticSelection const*, bool)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [78](../../source-files/078-IMRKROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1001628a8` | `ftool::DeleteSelectedArticulationsHelper::DoDelete()` | qualified function | `unknown_return_t` **slot** | none | [78](../../source-files/078-IMRKROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:78` |
+| `0x100162980` | `ftool::DeleteSelectedArticulationsHelper::RemoveSelectedArticulations(SelectionContainer<ftool::ArticSelection, true, true>&)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [78](../../source-files/078-IMRKROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:78` |
+| `0x100162b5c` | `ftool::DeleteSelectedArticulationsHelper::ReApplyCollisionAvoidance()` | qualified function | `unknown_return_t` **slot** | none | [78](../../source-files/078-IMRKROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:78` |
+| `0x100162d4c` | `ftool::DeleteSelectedArticulationsHelper::DeleteSelectedPlaylistObjectsAndUpdate()` | qualified function | `unknown_return_t` **slot** | none | [78](../../source-files/078-IMRKROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:78` |
+| `0x100162dfc` | `ftool::DeleteSelectedArticulationsHelper::RebuildSelectionTable()` | qualified function | `unknown_return_t` **slot** | none | [78](../../source-files/078-IMRKROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:78` |
+| `0x100162e78` | `ftool::DeleteSelectedArticulationsHelper::DrawGatheredElements()` | qualified function | `unknown_return_t` **slot** | none | [78](../../source-files/078-IMRKROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:78` |
+| `0x100162fc0` | `ftool::DeleteSelectedArticulationsHelper::DecrementSelectionTableIncidentNumbersAfter(ftool::ArticSelection const*)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [78](../../source-files/078-IMRKROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:78` |
+| `0x1001630b4` | `ftool::DeleteSelectedArticulationsHelper::EntryIsSpannedBySlurThatAvoidsArtics(edraw::ENTREPORT const*)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [78](../../source-files/078-IMRKROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:78` |
+| `0x100163118` | `ftool::DeleteSelectedArticulationsHelper::AddArticulationSystemMeasurePair(ftool::ArticSelection const*)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [78](../../source-files/078-IMRKROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:78` |
+| `0x1001631ec` | `ftool::DeleteSelectedArticulationsHelper::GatherElementsThatWillNeedUpdating(ftool::ArticSelection const*, bool)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [78](../../source-files/078-IMRKROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:78` |
 
 <a id="header"></a>
 

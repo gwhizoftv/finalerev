@@ -1,10 +1,14 @@
 # `AudioFileSchema::AudioFileClip`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 6, destructor 3, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 176 bytes (allocation) | `operator new(176)` before its constructor |
 | Polymorphic | yes: vtable `0x10290e6e8`, 7 slots in its first group | decoded vtable |
 | Base classes | `VolumeBehavior` (public, offset 0); `PanBehavior` (public, offset 32) | typeinfo |
@@ -30,16 +34,16 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1009d74b8` | `AudioFileSchema::AudioFileClip::AudioFileClip()` | constructor | none | none | [587](../../../source-files/587-AudioFileSchema.cpp.md) |
-| `0x1009d7564` | `AudioFileSchema::AudioFileClip::~AudioFileClip()` | destructor | none | none | [587](../../../source-files/587-AudioFileSchema.cpp.md) |
-| `0x1009d7610` | `AudioFileSchema::AudioFileClip::DoFileInitialization(ahLibFConv::ahFile const&, float)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [587](../../../source-files/587-AudioFileSchema.cpp.md) |
-| `0x1009d77c8` | `AudioFileSchema::AudioFileClip::SelfValidateState()` | method | `unknown_return_t` **slot** | none | [587](../../../source-files/587-AudioFileSchema.cpp.md) |
-| `0x1009d7838` | `AudioFileSchema::AudioFileClip::UnguardedPartialReadIntoBuffer(juce::AudioBuffer<float>&, unsigned int, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [587](../../../source-files/587-AudioFileSchema.cpp.md) |
-| `0x1009d7b24` | `AudioFileSchema::AudioFileClip::Prime(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [587](../../../source-files/587-AudioFileSchema.cpp.md) |
-| `0x1009d7bc8` | `AudioFileSchema::AudioFileClip::ReadNextSamples(juce::AudioBuffer<float>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [587](../../../source-files/587-AudioFileSchema.cpp.md) |
-| `0x1009d7ccc` | `AudioFileSchema::AudioFileClip::GetSampleOverview_ClipRelative(std::__1::valarray<float>&, std::__1::valarray<float>&, std::__1::valarray<float>&, int, unsigned int, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [587](../../../source-files/587-AudioFileSchema.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1009d74b8` | `AudioFileSchema::AudioFileClip::AudioFileClip()` | constructor | none | none | [587](../../../source-files/587-AudioFileSchema.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:587` |
+| `0x1009d7564` | `AudioFileSchema::AudioFileClip::~AudioFileClip()` | destructor | none | none | [587](../../../source-files/587-AudioFileSchema.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:587` |
+| `0x1009d7610` | `AudioFileSchema::AudioFileClip::DoFileInitialization(ahLibFConv::ahFile const&, float)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [587](../../../source-files/587-AudioFileSchema.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:587` |
+| `0x1009d77c8` | `AudioFileSchema::AudioFileClip::SelfValidateState()` | method | `unknown_return_t` **slot** | none | [587](../../../source-files/587-AudioFileSchema.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:587` |
+| `0x1009d7838` | `AudioFileSchema::AudioFileClip::UnguardedPartialReadIntoBuffer(juce::AudioBuffer<float>&, unsigned int, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [587](../../../source-files/587-AudioFileSchema.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:587` |
+| `0x1009d7b24` | `AudioFileSchema::AudioFileClip::Prime(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [587](../../../source-files/587-AudioFileSchema.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:587` |
+| `0x1009d7bc8` | `AudioFileSchema::AudioFileClip::ReadNextSamples(juce::AudioBuffer<float>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [587](../../../source-files/587-AudioFileSchema.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:587` |
+| `0x1009d7ccc` | `AudioFileSchema::AudioFileClip::GetSampleOverview_ClipRelative(std::__1::valarray<float>&, std::__1::valarray<float>&, std::__1::valarray<float>&, int, unsigned int, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [587](../../../source-files/587-AudioFileSchema.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:587` |
 
 ## Static members
 

@@ -1,10 +1,14 @@
 # `CUnicode`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | constructor 4, method 3, destructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 19 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -27,16 +31,16 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1000dd328` | `CUnicode::init(unsigned char const*, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [52](../../../source-files/052-INITENIGMA.CPP.md) |
-| `0x1000dd3c8` | `CUnicode::CUnicode(unsigned char const*, unsigned int, bool)` | constructor | none | `a1`, `a2`, `a3` **slots** | [52](../../../source-files/052-INITENIGMA.CPP.md) |
-| `0x1000dd400` | `CUnicode::init(char const*, unsigned long, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [52](../../../source-files/052-INITENIGMA.CPP.md) |
-| `0x1000dd4a4` | `CUnicode::CUnicode(char const*, unsigned int, bool)` | constructor | none | `a1`, `a2`, `a3` **slots** | [52](../../../source-files/052-INITENIGMA.CPP.md) |
-| `0x1000dd500` | `CUnicode::CUnicode(char, unsigned int, bool)` | constructor | none | `a1`, `a2`, `a3` **slots** | [52](../../../source-files/052-INITENIGMA.CPP.md) |
-| `0x1000dd550` | `CUnicode::CUnicode(unsigned short const*, unsigned long, bool)` | constructor | none | `a1`, `a2`, `a3` **slots** | [52](../../../source-files/052-INITENIGMA.CPP.md) |
-| `0x1000dd5c4` | `CUnicode::~CUnicode()` | destructor | none | none | [52](../../../source-files/052-INITENIGMA.CPP.md) |
-| `0x1000dd5fc` | `CUnicode::CreateCFString()` | method | `unknown_return_t` **slot** | none | [52](../../../source-files/052-INITENIGMA.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1000dd328` | `CUnicode::init(unsigned char const*, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [52](../../../source-files/052-INITENIGMA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:52` |
+| `0x1000dd3c8` | `CUnicode::CUnicode(unsigned char const*, unsigned int, bool)` | constructor | none | `a1`, `a2`, `a3` **slots** | [52](../../../source-files/052-INITENIGMA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:52` |
+| `0x1000dd400` | `CUnicode::init(char const*, unsigned long, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [52](../../../source-files/052-INITENIGMA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:52` |
+| `0x1000dd4a4` | `CUnicode::CUnicode(char const*, unsigned int, bool)` | constructor | none | `a1`, `a2`, `a3` **slots** | [52](../../../source-files/052-INITENIGMA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:52` |
+| `0x1000dd500` | `CUnicode::CUnicode(char, unsigned int, bool)` | constructor | none | `a1`, `a2`, `a3` **slots** | [52](../../../source-files/052-INITENIGMA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:52` |
+| `0x1000dd550` | `CUnicode::CUnicode(unsigned short const*, unsigned long, bool)` | constructor | none | `a1`, `a2`, `a3` **slots** | [52](../../../source-files/052-INITENIGMA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:52` |
+| `0x1000dd5c4` | `CUnicode::~CUnicode()` | destructor | none | none | [52](../../../source-files/052-INITENIGMA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:52` |
+| `0x1000dd5fc` | `CUnicode::CreateCFString()` | method | `unknown_return_t` **slot** | none | [52](../../../source-files/052-INITENIGMA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:52` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `RepeatOptions`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 47, constructor 2, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 84 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -49,57 +53,57 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1002abec8` | `RepeatOptions::GetForwardDotHPos() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002abed0` | `RepeatOptions::SetForwardDotHPos(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002abed8` | `RepeatOptions::GetUpperDotVPos() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002abee0` | `RepeatOptions::SetUpperDotVPos(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002abee8` | `RepeatOptions::GetLowerDotVPos() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002abef0` | `RepeatOptions::SetLowerDotVPos(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002abef8` | `RepeatOptions::GetBackwardDotHPos() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002abf00` | `RepeatOptions::SetBackwardDotHPos(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1003c46d4` | `RepeatOptions::RepeatOptions(RepeatOptions const&)` | constructor | none | `a1` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) |
-| `0x1003c4798` | `RepeatOptions::SetMaxPasses(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) |
-| `0x1003c47d8` | `RepeatOptions::operator=(RepeatOptions const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) |
-| `0x1003c488c` | `RepeatOptions::Load()` | method | `unknown_return_t` **slot** | none | [219](../../../source-files/219-RepeatOptions.cpp.md) |
-| `0x1003c48d4` | `RepeatOptions::Reset()` | method | `unknown_return_t` **slot** | none | [219](../../../source-files/219-RepeatOptions.cpp.md) |
-| `0x1003c4978` | `RepeatOptions::Save() const` | method | `unknown_return_t` **slot** | none | [219](../../../source-files/219-RepeatOptions.cpp.md) |
-| `0x1003c49c8` | `RepeatOptions::InitializeLibIOList() const` | method | `unknown_return_t` **slot** | none | [219](../../../source-files/219-RepeatOptions.cpp.md) |
-| `0x1003c4cc8` | `RepeatOptions::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) |
-| `0x1003c4e80` | `RepeatOptions::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) |
-| `0x1003c4f4c` | `RepeatOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) |
-| `0x1003c5098` | `RepeatOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) |
-| `0x1003c5230` | `RepeatOptions::GetRepeatOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) |
-| `0x1003c5274` | `RepeatOptions::SetBracketHeight(RepeatOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) |
-| `0x1003c52a0` | `RepeatOptions::SetMaxPasses(RepeatOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) |
-| `0x1003c52e8` | `RepeatOptions::SetAddPeriod(RepeatOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) |
-| `0x1003c52f4` | `RepeatOptions::SetThickLineWidth(RepeatOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) |
-| `0x1003c5320` | `RepeatOptions::SetThinLineWidth(RepeatOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) |
-| `0x1003c534c` | `RepeatOptions::SetLineSpace(RepeatOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) |
-| `0x1003c5378` | `RepeatOptions::SetBackToBackStyle(RepeatOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) |
-| `0x1003c53e8` | `RepeatOptions::SetForwardDotHPos(RepeatOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) |
-| `0x1003c5414` | `RepeatOptions::SetBackwardDotHPos(RepeatOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) |
-| `0x1003c5440` | `RepeatOptions::SetUpperDotVPos(RepeatOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) |
-| `0x1003c546c` | `RepeatOptions::SetLowerDotVPos(RepeatOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) |
-| `0x1003c5498` | `RepeatOptions::SetWingStyle(RepeatOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) |
-| `0x1003c5508` | `RepeatOptions::SetAfterClefSpace(RepeatOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) |
-| `0x1003c5534` | `RepeatOptions::SetAfterKeySpace(RepeatOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) |
-| `0x1003c5560` | `RepeatOptions::SetAfterTimeSpace(RepeatOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) |
-| `0x1003c558c` | `RepeatOptions::SetBracketHookLen(RepeatOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) |
-| `0x1003c55b8` | `RepeatOptions::SetBracketLineWidth(RepeatOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) |
-| `0x1003c55e4` | `RepeatOptions::SetBracketStartInset(RepeatOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) |
-| `0x1003c5610` | `RepeatOptions::SetBracketEndInset(RepeatOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) |
-| `0x1003c563c` | `RepeatOptions::SetBracketTextHPos(RepeatOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) |
-| `0x1003c5668` | `RepeatOptions::SetBracketTextVPos(RepeatOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) |
-| `0x1003c5694` | `RepeatOptions::SetBracketEndHookLen(RepeatOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) |
-| `0x1003c56c0` | `RepeatOptions::SetBracketEndAnchorThinLine(RepeatOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) |
-| `0x1003c56cc` | `RepeatOptions::SetShowOnTopStaffOnly(RepeatOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) |
-| `0x1003c56d8` | `RepeatOptions::SetShowOnStaffListNumber(RepeatOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) |
-| `0x1003c5704` | `RepeatOptions::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [219](../../../source-files/219-RepeatOptions.cpp.md) |
-| `0x1003c5fcc` | `RepeatOptions::CreateRepeatOptions(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) |
-| `0x1003c61cc` | `RepeatOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) |
-| `0x1003c629c` | `RepeatOptions::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1002abec8` | `RepeatOptions::GetForwardDotHPos() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002abed0` | `RepeatOptions::SetForwardDotHPos(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002abed8` | `RepeatOptions::GetUpperDotVPos() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002abee0` | `RepeatOptions::SetUpperDotVPos(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002abee8` | `RepeatOptions::GetLowerDotVPos() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002abef0` | `RepeatOptions::SetLowerDotVPos(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002abef8` | `RepeatOptions::GetBackwardDotHPos() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002abf00` | `RepeatOptions::SetBackwardDotHPos(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1003c46d4` | `RepeatOptions::RepeatOptions(RepeatOptions const&)` | constructor | none | `a1` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:219` |
+| `0x1003c4798` | `RepeatOptions::SetMaxPasses(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:219` |
+| `0x1003c47d8` | `RepeatOptions::operator=(RepeatOptions const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:219` |
+| `0x1003c488c` | `RepeatOptions::Load()` | method | `unknown_return_t` **slot** | none | [219](../../../source-files/219-RepeatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:219` |
+| `0x1003c48d4` | `RepeatOptions::Reset()` | method | `unknown_return_t` **slot** | none | [219](../../../source-files/219-RepeatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:219` |
+| `0x1003c4978` | `RepeatOptions::Save() const` | method | `unknown_return_t` **slot** | none | [219](../../../source-files/219-RepeatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:219` |
+| `0x1003c49c8` | `RepeatOptions::InitializeLibIOList() const` | method | `unknown_return_t` **slot** | none | [219](../../../source-files/219-RepeatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:219` |
+| `0x1003c4cc8` | `RepeatOptions::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:219` |
+| `0x1003c4e80` | `RepeatOptions::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:219` |
+| `0x1003c4f4c` | `RepeatOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:219` |
+| `0x1003c5098` | `RepeatOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:219` |
+| `0x1003c5230` | `RepeatOptions::GetRepeatOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:219` |
+| `0x1003c5274` | `RepeatOptions::SetBracketHeight(RepeatOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:219` |
+| `0x1003c52a0` | `RepeatOptions::SetMaxPasses(RepeatOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:219` |
+| `0x1003c52e8` | `RepeatOptions::SetAddPeriod(RepeatOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:219` |
+| `0x1003c52f4` | `RepeatOptions::SetThickLineWidth(RepeatOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:219` |
+| `0x1003c5320` | `RepeatOptions::SetThinLineWidth(RepeatOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:219` |
+| `0x1003c534c` | `RepeatOptions::SetLineSpace(RepeatOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:219` |
+| `0x1003c5378` | `RepeatOptions::SetBackToBackStyle(RepeatOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:219` |
+| `0x1003c53e8` | `RepeatOptions::SetForwardDotHPos(RepeatOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:219` |
+| `0x1003c5414` | `RepeatOptions::SetBackwardDotHPos(RepeatOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:219` |
+| `0x1003c5440` | `RepeatOptions::SetUpperDotVPos(RepeatOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:219` |
+| `0x1003c546c` | `RepeatOptions::SetLowerDotVPos(RepeatOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:219` |
+| `0x1003c5498` | `RepeatOptions::SetWingStyle(RepeatOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:219` |
+| `0x1003c5508` | `RepeatOptions::SetAfterClefSpace(RepeatOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:219` |
+| `0x1003c5534` | `RepeatOptions::SetAfterKeySpace(RepeatOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:219` |
+| `0x1003c5560` | `RepeatOptions::SetAfterTimeSpace(RepeatOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:219` |
+| `0x1003c558c` | `RepeatOptions::SetBracketHookLen(RepeatOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:219` |
+| `0x1003c55b8` | `RepeatOptions::SetBracketLineWidth(RepeatOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:219` |
+| `0x1003c55e4` | `RepeatOptions::SetBracketStartInset(RepeatOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:219` |
+| `0x1003c5610` | `RepeatOptions::SetBracketEndInset(RepeatOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:219` |
+| `0x1003c563c` | `RepeatOptions::SetBracketTextHPos(RepeatOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:219` |
+| `0x1003c5668` | `RepeatOptions::SetBracketTextVPos(RepeatOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:219` |
+| `0x1003c5694` | `RepeatOptions::SetBracketEndHookLen(RepeatOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:219` |
+| `0x1003c56c0` | `RepeatOptions::SetBracketEndAnchorThinLine(RepeatOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:219` |
+| `0x1003c56cc` | `RepeatOptions::SetShowOnTopStaffOnly(RepeatOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:219` |
+| `0x1003c56d8` | `RepeatOptions::SetShowOnStaffListNumber(RepeatOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:219` |
+| `0x1003c5704` | `RepeatOptions::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [219](../../../source-files/219-RepeatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:219` |
+| `0x1003c5fcc` | `RepeatOptions::CreateRepeatOptions(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:219` |
+| `0x1003c61cc` | `RepeatOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:219` |
+| `0x1003c629c` | `RepeatOptions::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [219](../../../source-files/219-RepeatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:219` |
 
 ## Static members
 

@@ -1,10 +1,14 @@
 # `edlg::KETONStuff`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 34 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -27,10 +31,10 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1009ffac8` | `edlg::KETONStuff::UpdateUnit(EDLG&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [594](../../source-files/594-NonstandardKeySigDlg.cpp.md) |
-| `0x1009ffc64` | `edlg::KETONStuff::ActivateKETONPrevNext(EDLG) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [594](../../source-files/594-NonstandardKeySigDlg.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1009ffac8` | `edlg::KETONStuff::UpdateUnit(EDLG&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [594](../../source-files/594-NonstandardKeySigDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:594` |
+| `0x1009ffc64` | `edlg::KETONStuff::ActivateKETONPrevNext(EDLG) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [594](../../source-files/594-NonstandardKeySigDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:594` |
 
 <a id="header"></a>
 

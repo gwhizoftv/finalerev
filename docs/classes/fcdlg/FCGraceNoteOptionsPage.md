@@ -1,10 +1,14 @@
 # `fcdlg::FCGraceNoteOptionsPage`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 9, destructor 3, constructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 104 bytes | |
 | Polymorphic | yes: vtable `0x1028ec7e0`, 86 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinOptionPropertyPage` (public) | typeinfo |
@@ -115,19 +119,19 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1004c4300` | `fcdlg::FCGraceNoteOptionsPage::FCGraceNoteOptionsPage()` | constructor | none | none | [281](../../source-files/281-KeySignatureMarkup.cpp.md) |
-| `0x1004c4364` | `fcdlg::FCGraceNoteOptionsPage::LoadGraceNoteSettings()` | method | `unknown_return_t` **slot** | none | [281](../../source-files/281-KeySignatureMarkup.cpp.md) |
-| `0x1004c4454` | `fcdlg::FCGraceNoteOptionsPage::~FCGraceNoteOptionsPage()` | destructor | none | none | [281](../../source-files/281-KeySignatureMarkup.cpp.md) |
-| `0x1004c44a4` | `fcdlg::FCGraceNoteOptionsPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [281](../../source-files/281-KeySignatureMarkup.cpp.md) |
-| `0x1004c44a8` | `fcdlg::FCGraceNoteOptionsPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [281](../../source-files/281-KeySignatureMarkup.cpp.md) |
-| `0x1004c4518` | `fcdlg::FCGraceNoteOptionsPage::OnSetDurationClicked()` | method | `unknown_return_t` **slot** | none | [281](../../source-files/281-KeySignatureMarkup.cpp.md) |
-| `0x1004c4600` | `fcdlg::FCGraceNoteOptionsPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [281](../../source-files/281-KeySignatureMarkup.cpp.md) |
-| `0x1004c46cc` | `fcdlg::FCGraceNoteOptionsPage::OnOK()` | method | `unknown_return_t` **slot** | none | [281](../../source-files/281-KeySignatureMarkup.cpp.md) |
-| `0x1004c487c` | `fcdlg::FCGraceNoteOptionsPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [281](../../source-files/281-KeySignatureMarkup.cpp.md) |
-| `0x1004c4954` | `fcdlg::FCGraceNoteOptionsPage::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [281](../../source-files/281-KeySignatureMarkup.cpp.md) |
-| `0x1004c495c` | `fcdlg::FCGraceNoteOptionsPage::LoadSettings()` | method | `unknown_return_t` **slot** | none | [281](../../source-files/281-KeySignatureMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1004c4300` | `fcdlg::FCGraceNoteOptionsPage::FCGraceNoteOptionsPage()` | constructor | none | none | [281](../../source-files/281-KeySignatureMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:281` |
+| `0x1004c4364` | `fcdlg::FCGraceNoteOptionsPage::LoadGraceNoteSettings()` | method | `unknown_return_t` **slot** | none | [281](../../source-files/281-KeySignatureMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:281` |
+| `0x1004c4454` | `fcdlg::FCGraceNoteOptionsPage::~FCGraceNoteOptionsPage()` | destructor | none | none | [281](../../source-files/281-KeySignatureMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:281` |
+| `0x1004c44a4` | `fcdlg::FCGraceNoteOptionsPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [281](../../source-files/281-KeySignatureMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:281` |
+| `0x1004c44a8` | `fcdlg::FCGraceNoteOptionsPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [281](../../source-files/281-KeySignatureMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:281` |
+| `0x1004c4518` | `fcdlg::FCGraceNoteOptionsPage::OnSetDurationClicked()` | method | `unknown_return_t` **slot** | none | [281](../../source-files/281-KeySignatureMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:281` |
+| `0x1004c4600` | `fcdlg::FCGraceNoteOptionsPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [281](../../source-files/281-KeySignatureMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:281` |
+| `0x1004c46cc` | `fcdlg::FCGraceNoteOptionsPage::OnOK()` | method | `unknown_return_t` **slot** | none | [281](../../source-files/281-KeySignatureMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:281` |
+| `0x1004c487c` | `fcdlg::FCGraceNoteOptionsPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [281](../../source-files/281-KeySignatureMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:281` |
+| `0x1004c4954` | `fcdlg::FCGraceNoteOptionsPage::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [281](../../source-files/281-KeySignatureMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:281` |
+| `0x1004c495c` | `fcdlg::FCGraceNoteOptionsPage::LoadSettings()` | method | `unknown_return_t` **slot** | none | [281](../../source-files/281-KeySignatureMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:281` |
 
 <a id="header"></a>
 

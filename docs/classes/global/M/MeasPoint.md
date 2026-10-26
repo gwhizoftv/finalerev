@@ -1,10 +1,14 @@
 # `MeasPoint`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 8, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 6 bytes (exact) | `std::vector<MeasPoint>` holds `SIZE_MAX / 6` |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -25,17 +29,17 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1004c4b28` | `MeasPoint::MeasPoint(FINMUSICPOINT const&)` | constructor | none | `a1` **slots** | [281](../../../source-files/281-KeySignatureMarkup.cpp.md) |
-| `0x1004c4b3c` | `MeasPoint::Increment()` | method | `unknown_return_t` **slot** | none | [281](../../../source-files/281-KeySignatureMarkup.cpp.md) |
-| `0x1004c4b98` | `MeasPoint::AddDuration(int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [281](../../../source-files/281-KeySignatureMarkup.cpp.md) |
-| `0x1004c4d10` | `MeasPoint::Decrement()` | method | `unknown_return_t` **slot** | none | [281](../../../source-files/281-KeySignatureMarkup.cpp.md) |
-| `0x1004c4d54` | `MeasPoint::DecrementDuration()` | method | `unknown_return_t` **slot** | none | [281](../../../source-files/281-KeySignatureMarkup.cpp.md) |
-| `0x1004c4d60` | `MeasPoint::SubtractDuration(int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [281](../../../source-files/281-KeySignatureMarkup.cpp.md) |
-| `0x1004c4ed0` | `MeasPoint::AddMeasures(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [281](../../../source-files/281-KeySignatureMarkup.cpp.md) |
-| `0x1004c4ee0` | `MeasPoint::SubtractMeasures(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [281](../../../source-files/281-KeySignatureMarkup.cpp.md) |
-| `0x1004c4f10` | `MeasPoint::CompareProc(MeasPoint const*, MeasPoint const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [281](../../../source-files/281-KeySignatureMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1004c4b28` | `MeasPoint::MeasPoint(FINMUSICPOINT const&)` | constructor | none | `a1` **slots** | [281](../../../source-files/281-KeySignatureMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:281` |
+| `0x1004c4b3c` | `MeasPoint::Increment()` | method | `unknown_return_t` **slot** | none | [281](../../../source-files/281-KeySignatureMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:281` |
+| `0x1004c4b98` | `MeasPoint::AddDuration(int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [281](../../../source-files/281-KeySignatureMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:281` |
+| `0x1004c4d10` | `MeasPoint::Decrement()` | method | `unknown_return_t` **slot** | none | [281](../../../source-files/281-KeySignatureMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:281` |
+| `0x1004c4d54` | `MeasPoint::DecrementDuration()` | method | `unknown_return_t` **slot** | none | [281](../../../source-files/281-KeySignatureMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:281` |
+| `0x1004c4d60` | `MeasPoint::SubtractDuration(int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [281](../../../source-files/281-KeySignatureMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:281` |
+| `0x1004c4ed0` | `MeasPoint::AddMeasures(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [281](../../../source-files/281-KeySignatureMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:281` |
+| `0x1004c4ee0` | `MeasPoint::SubtractMeasures(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [281](../../../source-files/281-KeySignatureMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:281` |
+| `0x1004c4f10` | `MeasPoint::CompareProc(MeasPoint const*, MeasPoint const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [281](../../../source-files/281-KeySignatureMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:281` |
 
 <a id="header"></a>
 

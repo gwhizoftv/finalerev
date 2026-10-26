@@ -1,10 +1,14 @@
 # `eedit`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | namespace | namespace function 20 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Functions | 20 in 8 file ranges | [198](../../source-files/198-StaffStyleAssignMarkup.cpp.md) (8), [308](../../source-files/308-DELTGFEN.CPP.md) (5), [581](../../source-files/581-ChordSuffixPlayMarkup.cpp.md) (2), [275](../../source-files/275-MMROTS.CPP.md) (1), [313](../../source-files/313-LyricMouse.cpp.md) (1), [469](../../source-files/469-PercussionMIDIMenus.CPP.md) (1), [477](../../source-files/477-OthersMarkup.cpp.md) (1), [602](../../source-files/602-SsLineStyleMarkup.cpp.md) (1) |
 | Declared in the header | 20 functions; 0 commented out with a reason | |
 | Static members | 0 | data placement |
@@ -14,28 +18,28 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100361da8` | `eedit::emove_layers(FINMUSICPOINT const&, FINMUSICPOINT const&, EntryMoverOperation)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [198](../../source-files/198-StaffStyleAssignMarkup.cpp.md) |
-| `0x100361f5c` | `eedit::emover(FINMUSICPOINT const&, FINMUSICPOINT const&, EntryMoverOperation, bool, short)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [198](../../source-files/198-StaffStyleAssignMarkup.cpp.md) |
-| `0x100363154` | `eedit::prep_FQ(TENTRY*, short, bool, TIMESIG const&, int)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [198](../../source-files/198-StaffStyleAssignMarkup.cpp.md) |
-| `0x100363330` | `eedit::em_krunch(short, short, escrb::ScrbList&, TGRAF&, bool, bool, int, EKeySig const&, TIMESIG const&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9` **slots** | [198](../../source-files/198-StaffStyleAssignMarkup.cpp.md) |
-| `0x100363510` | `eedit::em_tuplize(short, short, short, short)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [198](../../source-files/198-StaffStyleAssignMarkup.cpp.md) |
-| `0x100363648` | `eedit::ncross_layers(FINMUSICPOINT const&, FINMUSICPOINT const&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [198](../../source-files/198-StaffStyleAssignMarkup.cpp.md) |
-| `0x1003637b0` | `eedit::ncrosser(FINMUSICPOINT const&, FINMUSICPOINT const&, short)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [198](../../source-files/198-StaffStyleAssignMarkup.cpp.md) |
-| `0x100363b0c` | `eedit::ret_seltgf(LTGRAF&, short, short&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [198](../../source-files/198-StaffStyleAssignMarkup.cpp.md) |
-| `0x1004a347c` | `eedit::ID_eEnotes(int, ENOTE&, EKeySig const*)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [275](../../source-files/275-MMROTS.CPP.md) |
-| `0x10055c240` | `eedit::DeleteFrameFull(short, short, short)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [308](../../source-files/308-DELTGFEN.CPP.md) |
-| `0x10055c2c4` | `eedit::DeleteFrameEntries(short)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [308](../../source-files/308-DELTGFEN.CPP.md) |
-| `0x10055c3c4` | `eedit::DeleteEntryDetailsAll(int)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [308](../../source-files/308-DELTGFEN.CPP.md) |
-| `0x10055c544` | `eedit::DeleteEntryDetails(int, unsigned int, unsigned short)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [308](../../source-files/308-DELTGFEN.CPP.md) |
-| `0x10055c76c` | `eedit::DeleteNoteDetails(int, short, unsigned int, unsigned short, unsigned int&, unsigned short&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [308](../../source-files/308-DELTGFEN.CPP.md) |
-| `0x10056902c` | `eedit::GetFramesEntryBounds(short, short, short, int*, int*)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [313](../../source-files/313-LyricMouse.cpp.md) |
-| `0x1007c5da8` | `eedit::AddDurationDot(int)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [469](../../source-files/469-PercussionMIDIMenus.CPP.md) |
-| `0x1007db8a0` | `eedit::LoadTupletList(int, short*, int)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [477](../../source-files/477-OthersMarkup.cpp.md) |
-| `0x1009aabd4` | `eedit::ClipEntry(int)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [581](../../source-files/581-ChordSuffixPlayMarkup.cpp.md) |
-| `0x1009aad3c` | `eedit::ClipEntryChain(int, int)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [581](../../source-files/581-ChordSuffixPlayMarkup.cpp.md) |
-| `0x100a41740` | `eedit::SetTieEndBit(TENTRY*, short, short, int, int, short, short, short)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8` **slots** | [602](../../source-files/602-SsLineStyleMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100361da8` | `eedit::emove_layers(FINMUSICPOINT const&, FINMUSICPOINT const&, EntryMoverOperation)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [198](../../source-files/198-StaffStyleAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:198` |
+| `0x100361f5c` | `eedit::emover(FINMUSICPOINT const&, FINMUSICPOINT const&, EntryMoverOperation, bool, short)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [198](../../source-files/198-StaffStyleAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:198` |
+| `0x100363154` | `eedit::prep_FQ(TENTRY*, short, bool, TIMESIG const&, int)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [198](../../source-files/198-StaffStyleAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:198` |
+| `0x100363330` | `eedit::em_krunch(short, short, escrb::ScrbList&, TGRAF&, bool, bool, int, EKeySig const&, TIMESIG const&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9` **slots** | [198](../../source-files/198-StaffStyleAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:198` |
+| `0x100363510` | `eedit::em_tuplize(short, short, short, short)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [198](../../source-files/198-StaffStyleAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:198` |
+| `0x100363648` | `eedit::ncross_layers(FINMUSICPOINT const&, FINMUSICPOINT const&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [198](../../source-files/198-StaffStyleAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:198` |
+| `0x1003637b0` | `eedit::ncrosser(FINMUSICPOINT const&, FINMUSICPOINT const&, short)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [198](../../source-files/198-StaffStyleAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:198` |
+| `0x100363b0c` | `eedit::ret_seltgf(LTGRAF&, short, short&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [198](../../source-files/198-StaffStyleAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:198` |
+| `0x1004a347c` | `eedit::ID_eEnotes(int, ENOTE&, EKeySig const*)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [275](../../source-files/275-MMROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x10055c240` | `eedit::DeleteFrameFull(short, short, short)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [308](../../source-files/308-DELTGFEN.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:308` |
+| `0x10055c2c4` | `eedit::DeleteFrameEntries(short)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [308](../../source-files/308-DELTGFEN.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:308` |
+| `0x10055c3c4` | `eedit::DeleteEntryDetailsAll(int)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [308](../../source-files/308-DELTGFEN.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:308` |
+| `0x10055c544` | `eedit::DeleteEntryDetails(int, unsigned int, unsigned short)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [308](../../source-files/308-DELTGFEN.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:308` |
+| `0x10055c76c` | `eedit::DeleteNoteDetails(int, short, unsigned int, unsigned short, unsigned int&, unsigned short&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [308](../../source-files/308-DELTGFEN.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:308` |
+| `0x10056902c` | `eedit::GetFramesEntryBounds(short, short, short, int*, int*)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [313](../../source-files/313-LyricMouse.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:313` |
+| `0x1007c5da8` | `eedit::AddDurationDot(int)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [469](../../source-files/469-PercussionMIDIMenus.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:469` |
+| `0x1007db8a0` | `eedit::LoadTupletList(int, short*, int)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [477](../../source-files/477-OthersMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:477` |
+| `0x1009aabd4` | `eedit::ClipEntry(int)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [581](../../source-files/581-ChordSuffixPlayMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:581` |
+| `0x1009aad3c` | `eedit::ClipEntryChain(int, int)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [581](../../source-files/581-ChordSuffixPlayMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:581` |
+| `0x100a41740` | `eedit::SetTieEndBit(TENTRY*, short, short, int, int, short, short, short)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8` **slots** | [602](../../source-files/602-SsLineStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:602` |
 
 <a id="header"></a>
 

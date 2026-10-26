@@ -1,10 +1,14 @@
 # `egraf::DLDATA_POLYCURVE`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 4, constructor 2, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 136 bytes (allocation) | `operator new(136)` before its constructor |
 | Polymorphic | yes: vtable `0x1028fecc8`, 6 slots in its first group | decoded vtable |
 | Base classes | `egraf::DLDATA` (public) | typeinfo |
@@ -47,15 +51,15 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10011c548` | `egraf::DLDATA_POLYCURVE::DLDATA_POLYCURVE(ePolyCurve const&, bool, bool, short, EPEN const&)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) |
-| `0x10079bee8` | `egraf::DLDATA_POLYCURVE::DLDATA_POLYCURVE(egraf::DLDATA_POLYCURVE const&)` | constructor | none | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x10079bfd0` | `egraf::DLDATA_POLYCURVE::PlayObject(egraf::EGraphicsContextHard&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x10079c020` | `egraf::DLDATA_POLYCURVE::OffsetObject(double, double)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x10079d2ec` | `egraf::DLDATA_POLYCURVE::LogDispListInfo(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x10079e638` | `egraf::DLDATA_POLYCURVE::~DLDATA_POLYCURVE()` | destructor | none | none | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x10079e6e8` | `egraf::DLDATA_POLYCURVE::Clone() const` | method | `unknown_return_t` **slot** | none | [460](../../source-files/460-PLROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10011c548` | `egraf::DLDATA_POLYCURVE::DLDATA_POLYCURVE(ePolyCurve const&, bool, bool, short, EPEN const&)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:66` |
+| `0x10079bee8` | `egraf::DLDATA_POLYCURVE::DLDATA_POLYCURVE(egraf::DLDATA_POLYCURVE const&)` | constructor | none | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x10079bfd0` | `egraf::DLDATA_POLYCURVE::PlayObject(egraf::EGraphicsContextHard&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x10079c020` | `egraf::DLDATA_POLYCURVE::OffsetObject(double, double)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x10079d2ec` | `egraf::DLDATA_POLYCURVE::LogDispListInfo(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x10079e638` | `egraf::DLDATA_POLYCURVE::~DLDATA_POLYCURVE()` | destructor | none | none | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x10079e6e8` | `egraf::DLDATA_POLYCURVE::Clone() const` | method | `unknown_return_t` **slot** | none | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
 
 <a id="header"></a>
 

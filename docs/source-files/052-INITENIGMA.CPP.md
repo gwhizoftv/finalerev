@@ -1,5 +1,7 @@
 # INITENIGMA.CPP
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 52 of 635 · previous: [ABORT.CPP](051-ABORT.CPP.md) · next: [FCMultiMeasureRestDlgController.mm](053-FCMultiMeasureRestDlgController.mm.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 25 (25 names) |
 | Static initializer | `__GLOBAL__sub_I_INITENIGMA.CPP` at `0x1000ddb20`, 576 bytes |
 | Types | static initializer 1, constructor 5, destructor 3, method 6, C++ function 4, Objective-C method 6 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 25 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 16, file-local 9 |
 | Main owners | `CUnicode` 8, `NSFileManager(FCExtensions)` 5, (unqualified) 5, `FinaleFolderSpecLocationsTest` 4, `AudioSettings` 2 |
 | Cold parts at the end of the code | 0 (0 bytes) |
@@ -23,33 +27,33 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x1000dceb0` | 268 | method | hidden | `AudioSettings::ReadAudioSettingsFromPrefs(AudioSettings&)` | — | 1. `AudioSettings&` |
-| `0x1000dcfbc` | 120 | method | hidden | `AudioSettings::WriteAudioSettingsToPrefs(AudioSettings const&)` | — | 1. `AudioSettings const&` |
-| `0x1000dd034` | 68 | Objective-C method | file-local | `-[NSFileManager(FCExtensions) URLForAudioSupportDirectoryInDomain:create:error:]` | `id` | URLForAudioSupportDirectoryInDomain: `unsigned long long`<br>create: `bool`<br>error: `id *` |
-| `0x1000dd078` | 196 | Objective-C method | file-local | `-[NSFileManager(FCExtensions) setPermissions:ofItemAtURL:]` | `void` | setPermissions: `unsigned long long`<br>ofItemAtURL: `id` |
-| `0x1000dd13c` | 76 | Objective-C method | file-local | `-[NSFileManager(FCExtensions) permissionsOfItemAtURL:]` | `unsigned long long` | permissionsOfItemAtURL: `id` |
-| `0x1000dd188` | 236 | Objective-C method | file-local | `-[NSFileManager(FCExtensions) setCreator:andType:ofItemAtURL:]` | `void` | setCreator: `unsigned int`<br>andType: `unsigned int`<br>ofItemAtURL: `id` |
-| `0x1000dd274` | 136 | Objective-C method | file-local | `-[NSFileManager(FCExtensions) creator:andType:ofItemAtURL:]` | `void` | creator: `unsigned int *`<br>andType: `unsigned int *`<br>ofItemAtURL: `id` |
-| `0x1000dd2fc` | 44 | Objective-C method | file-local | `+[NSGraphicsContext(FCExtensions) currentCGContext]` | `struct CGContext *` | none |
-| `0x1000dd328` | 160 | method | hidden | `CUnicode::init(unsigned char const*, unsigned int)` | — | 1. `unsigned char const*`<br>2. `unsigned int` |
-| `0x1000dd3c8` | 56 | constructor | hidden | `CUnicode::CUnicode(unsigned char const*, unsigned int, bool)` | none (constructor) | 1. `unsigned char const*`<br>2. `unsigned int`<br>3. `bool` |
-| `0x1000dd400` | 164 | method | hidden | `CUnicode::init(char const*, unsigned long, unsigned int)` | — | 1. `char const*`<br>2. `unsigned long`<br>3. `unsigned int` |
-| `0x1000dd4a4` | 92 | constructor | hidden | `CUnicode::CUnicode(char const*, unsigned int, bool)` | none (constructor) | 1. `char const*`<br>2. `unsigned int`<br>3. `bool` |
-| `0x1000dd500` | 80 | constructor | hidden | `CUnicode::CUnicode(char, unsigned int, bool)` | none (constructor) | 1. `char`<br>2. `unsigned int`<br>3. `bool` |
-| `0x1000dd550` | 116 | constructor | hidden | `CUnicode::CUnicode(unsigned short const*, unsigned long, bool)` | none (constructor) | 1. `unsigned short const*`<br>2. `unsigned long`<br>3. `bool` |
-| `0x1000dd5c4` | 56 | destructor | hidden | `CUnicode::~CUnicode()` | none (destructor) | none |
-| `0x1000dd5fc` | 44 | method | hidden | `CUnicode::CreateCFString()` | — | none |
-| `0x1000dd628` | 48 | C++ function | hidden | `InitENIGMA()` | — | none |
-| `0x1000dd658` | 552 | C++ function | hidden | `SetUpEnvironmentGlobals()` | — | none |
-| `0x1000dd880` | 48 | destructor | hidden | `FinaleFolderSpecLocationsTest::~FinaleFolderSpecLocationsTest()` | none (destructor) | none |
-| `0x1000dd8b0` | 52 | method | hidden | `FinaleFolderSpecLocationsTest::run(TestResult&)` | — | 1. `TestResult&` |
-| `0x1000dd8e4` | 228 | C++ function | file-local | `ShowFolderSpec(unsigned int)` | — | 1. `unsigned int` |
-| `0x1000dd9c8` | 188 | C++ function | file-local | `ShowFolderSpec(EFOLDER)` | — | 1. `EFOLDER` |
-| `0x1000dda84` | 48 | destructor | hidden | `FinaleFolderSpecLocationsTest::~FinaleFolderSpecLocationsTest()` | none (destructor) | none |
-| `0x1000ddab4` | 108 | constructor | hidden | `FinaleFolderSpecLocationsTest::FinaleFolderSpecLocationsTest()` | none (constructor) | none |
-| `0x1000ddb20` | 576 | static initializer | file-local | `__GLOBAL__sub_I_INITENIGMA.CPP` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1000dceb0` | 268 | method | hidden | `AudioSettings::ReadAudioSettingsFromPrefs(AudioSettings&)` | — | 1. `AudioSettings&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:52` |
+| `0x1000dcfbc` | 120 | method | hidden | `AudioSettings::WriteAudioSettingsToPrefs(AudioSettings const&)` | — | 1. `AudioSettings const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:52` |
+| `0x1000dd034` | 68 | Objective-C method | file-local | `-[NSFileManager(FCExtensions) URLForAudioSupportDirectoryInDomain:create:error:]` | `id` | URLForAudioSupportDirectoryInDomain: `unsigned long long`<br>create: `bool`<br>error: `id *` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:52` |
+| `0x1000dd078` | 196 | Objective-C method | file-local | `-[NSFileManager(FCExtensions) setPermissions:ofItemAtURL:]` | `void` | setPermissions: `unsigned long long`<br>ofItemAtURL: `id` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:52` |
+| `0x1000dd13c` | 76 | Objective-C method | file-local | `-[NSFileManager(FCExtensions) permissionsOfItemAtURL:]` | `unsigned long long` | permissionsOfItemAtURL: `id` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:52` |
+| `0x1000dd188` | 236 | Objective-C method | file-local | `-[NSFileManager(FCExtensions) setCreator:andType:ofItemAtURL:]` | `void` | setCreator: `unsigned int`<br>andType: `unsigned int`<br>ofItemAtURL: `id` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:52` |
+| `0x1000dd274` | 136 | Objective-C method | file-local | `-[NSFileManager(FCExtensions) creator:andType:ofItemAtURL:]` | `void` | creator: `unsigned int *`<br>andType: `unsigned int *`<br>ofItemAtURL: `id` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:52` |
+| `0x1000dd2fc` | 44 | Objective-C method | file-local | `+[NSGraphicsContext(FCExtensions) currentCGContext]` | `struct CGContext *` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:52` |
+| `0x1000dd328` | 160 | method | hidden | `CUnicode::init(unsigned char const*, unsigned int)` | — | 1. `unsigned char const*`<br>2. `unsigned int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:52` |
+| `0x1000dd3c8` | 56 | constructor | hidden | `CUnicode::CUnicode(unsigned char const*, unsigned int, bool)` | none (constructor) | 1. `unsigned char const*`<br>2. `unsigned int`<br>3. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:52` |
+| `0x1000dd400` | 164 | method | hidden | `CUnicode::init(char const*, unsigned long, unsigned int)` | — | 1. `char const*`<br>2. `unsigned long`<br>3. `unsigned int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:52` |
+| `0x1000dd4a4` | 92 | constructor | hidden | `CUnicode::CUnicode(char const*, unsigned int, bool)` | none (constructor) | 1. `char const*`<br>2. `unsigned int`<br>3. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:52` |
+| `0x1000dd500` | 80 | constructor | hidden | `CUnicode::CUnicode(char, unsigned int, bool)` | none (constructor) | 1. `char`<br>2. `unsigned int`<br>3. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:52` |
+| `0x1000dd550` | 116 | constructor | hidden | `CUnicode::CUnicode(unsigned short const*, unsigned long, bool)` | none (constructor) | 1. `unsigned short const*`<br>2. `unsigned long`<br>3. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:52` |
+| `0x1000dd5c4` | 56 | destructor | hidden | `CUnicode::~CUnicode()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:52` |
+| `0x1000dd5fc` | 44 | method | hidden | `CUnicode::CreateCFString()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:52` |
+| `0x1000dd628` | 48 | C++ function | hidden | `InitENIGMA()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:52` |
+| `0x1000dd658` | 552 | C++ function | hidden | `SetUpEnvironmentGlobals()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:52` |
+| `0x1000dd880` | 48 | destructor | hidden | `FinaleFolderSpecLocationsTest::~FinaleFolderSpecLocationsTest()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:52` |
+| `0x1000dd8b0` | 52 | method | hidden | `FinaleFolderSpecLocationsTest::run(TestResult&)` | — | 1. `TestResult&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:52` |
+| `0x1000dd8e4` | 228 | C++ function | file-local | `ShowFolderSpec(unsigned int)` | — | 1. `unsigned int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:52` |
+| `0x1000dd9c8` | 188 | C++ function | file-local | `ShowFolderSpec(EFOLDER)` | — | 1. `EFOLDER` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:52` |
+| `0x1000dda84` | 48 | destructor | hidden | `FinaleFolderSpecLocationsTest::~FinaleFolderSpecLocationsTest()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:52` |
+| `0x1000ddab4` | 108 | constructor | hidden | `FinaleFolderSpecLocationsTest::FinaleFolderSpecLocationsTest()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:52` |
+| `0x1000ddb20` | 576 | static initializer | file-local | `__GLOBAL__sub_I_INITENIGMA.CPP` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:52` |
 
 ## Data in binary order
 

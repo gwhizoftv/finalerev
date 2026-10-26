@@ -1,5 +1,7 @@
 # FretStyleMarkup.cpp
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 626 of 635 · previous: [ChordDefMarkup.cpp](625-ChordDefMarkup.cpp.md) · next: [MultiMeasureRestsPage.cpp](627-MultiMeasureRestsPage.cpp.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 127 (127 names) |
 | Static initializer | `__GLOBAL__sub_I_FretStyleMarkup.cpp` at `0x100ac3cb0`, 184 bytes |
 | Types | static initializer 1, constructor 5, destructor 4, method 97, namespace function 9, C function 5, library 6 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 144 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 109, file-local 18 |
 | Main owners | `egraf::GScaling` 30, `FCFretStyle` 30, `fcdlg::FCTiesOptionsPage` 24, `edlg::DefineSlursData` 11, `edlg` 9 |
 | Cold parts at the end of the code | 17 (644 bytes) |
@@ -22,159 +26,159 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x100abcfa8` | 108 | method | hidden | `egraf::GScaling::SetHardConversionRatios(double, double)` | — | 1. `double`<br>2. `double` |
-| `0x100abd014` | 40 | method | hidden | `egraf::GScaling::Evpu32toHunit32_X(int) const` | — | 1. `int`<br>qualifier `const` |
-| `0x100abd03c` | 40 | method | hidden | `egraf::GScaling::Efix32toHunit32_X(int) const` | — | 1. `int`<br>qualifier `const` |
-| `0x100abd064` | 12 | method | hidden | `egraf::GScaling::EvpuDoubleToHunitDouble_X(double) const` | — | 1. `double`<br>qualifier `const` |
-| `0x100abd070` | 40 | method | hidden | `egraf::GScaling::Hunit32toEvpu32_X(int) const` | — | 1. `int`<br>qualifier `const` |
-| `0x100abd098` | 40 | method | hidden | `egraf::GScaling::Hunit32toEfix32_X(int) const` | — | 1. `int`<br>qualifier `const` |
-| `0x100abd0c0` | 12 | method | hidden | `egraf::GScaling::HunitDoubleToEvpuDouble_X(double) const` | — | 1. `double`<br>qualifier `const` |
-| `0x100abd0cc` | 40 | method | hidden | `egraf::GScaling::Evpu32toHunit32_Y(int) const` | — | 1. `int`<br>qualifier `const` |
-| `0x100abd0f4` | 40 | method | hidden | `egraf::GScaling::Efix32toHunit32_Y(int) const` | — | 1. `int`<br>qualifier `const` |
-| `0x100abd11c` | 12 | method | hidden | `egraf::GScaling::EvpuDoubleToHunitDouble_Y(double) const` | — | 1. `double`<br>qualifier `const` |
-| `0x100abd128` | 40 | method | hidden | `egraf::GScaling::Hunit32toEvpu32_Y(int) const` | — | 1. `int`<br>qualifier `const` |
-| `0x100abd150` | 40 | method | hidden | `egraf::GScaling::Hunit32toEfix32_Y(int) const` | — | 1. `int`<br>qualifier `const` |
-| `0x100abd178` | 12 | method | hidden | `egraf::GScaling::HunitDoubleToEvpuDouble_Y(double) const` | — | 1. `double`<br>qualifier `const` |
-| `0x100abd184` | 40 | method | hidden | `egraf::GScaling::Efix32toHfix32_X(int) const` | — | 1. `int`<br>qualifier `const` |
-| `0x100abd1ac` | 40 | method | hidden | `egraf::GScaling::Hfix32toEfix32_X(int) const` | — | 1. `int`<br>qualifier `const` |
-| `0x100abd1d4` | 40 | method | hidden | `egraf::GScaling::Efix32toHfix32_Y(int) const` | — | 1. `int`<br>qualifier `const` |
-| `0x100abd1fc` | 40 | method | hidden | `egraf::GScaling::Hfix32toEfix32_Y(int) const` | — | 1. `int`<br>qualifier `const` |
-| `0x100abd224` | 104 | method | hidden | `egraf::GScaling::EHPOINTtoEPOINT(EHPOINT const&, EPOINT&) const` | — | 1. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT))<br>2. `EPOINT&`<br>qualifier `const` |
-| `0x100abd28c` | 104 | method | hidden | `egraf::GScaling::EPOINTtoEHPOINT(EPOINT const&, EHPOINT&) const` | — | 1. `EPOINT const&`<br>2. `EHPOINT&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT))<br>qualifier `const` |
-| `0x100abd2f4` | 176 | method | hidden | `egraf::GScaling::ERECTtoEHRECT(ERECT const&, EHRECT&) const` | — | 1. `ERECT const&`<br>2. `EHRECT&` (layout: [EHRECT](record-layouts.md#layout-EHRECT))<br>qualifier `const` |
-| `0x100abd3a4` | 180 | method | hidden | `egraf::GScaling::EHRECTtoERECT(EHRECT const&, ERECT&) const` | — | 1. `EHRECT const&` (layout: [EHRECT](record-layouts.md#layout-EHRECT))<br>2. `ERECT&`<br>qualifier `const` |
-| `0x100abd458` | 176 | method | hidden | `egraf::GScaling::ERECTtoD32RECT(ERECT const&, D32RECT&) const` | — | 1. `ERECT const&`<br>2. `D32RECT&`<br>qualifier `const` |
-| `0x100abd508` | 180 | method | hidden | `egraf::GScaling::D32RECTtoERECT(D32RECT const&, ERECT&) const` | — | 1. `D32RECT const&`<br>2. `ERECT&`<br>qualifier `const` |
-| `0x100abd5bc` | 60 | method | hidden | `egraf::GScaling::EvpuDoubleToHunitDouble(EDRECT const&) const` | — | 1. `EDRECT const&`<br>qualifier `const` |
-| `0x100abd5f8` | 60 | method | hidden | `egraf::GScaling::HunitDoubleToEvpuDouble(EDRECT const&) const` | — | 1. `EDRECT const&`<br>qualifier `const` |
-| `0x100abd634` | 100 | method | hidden | `egraf::GScaling::DunitDoubleToEvpuDouble(DunitDoubleRECT const&) const` | — | 1. `DunitDoubleRECT const&`<br>qualifier `const` |
-| `0x100abd698` | 124 | method | hidden | `egraf::GScaling::IsInVertClip(int, int) const` | — | 1. `int`<br>2. `int`<br>qualifier `const` |
-| `0x100abd714` | 124 | method | hidden | `egraf::GScaling::IsInVertClipEfix32(int, int) const` | — | 1. `int`<br>2. `int`<br>qualifier `const` |
-| `0x100abd790` | 128 | method | hidden | `egraf::GScaling::IsInHorzClip(int, int) const` | — | 1. `int`<br>2. `int`<br>qualifier `const` |
-| `0x100abd810` | 124 | method | hidden | `egraf::GScaling::IsInHorzClipEfix32(int, int) const` | — | 1. `int`<br>2. `int`<br>qualifier `const` |
-| `0x100abd88c` | 492 | namespace function | hidden | `edlg::DefineSlursDialog(EWND)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
-| `0x100abda78` | 1,472 | namespace function | file-local | `edlg::DefineSlursProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
-| `0x100abe038` | 284 | method | hidden | `edlg::DefineSlursData::RestoreDefaultSlurDefinitions() const` | — | none<br>qualifier `const` |
-| `0x100abe154` | 1,956 | method | hidden | `edlg::DefineSlursData::PaintSlurShowFrame(ECNTL)` | — | 1. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL)) |
-| `0x100abe8f8` | 288 | namespace function | file-local | `edlg::DefineSlursEntryCallBack(int, Efix32BoundRect const&, Efix32BoundRect const&, bool, Efix32BoundRect const*)` | — | 1. `int`<br>2. `Efix32BoundRect const&`<br>3. `Efix32BoundRect const&`<br>4. `bool`<br>5. `Efix32BoundRect const*` |
-| `0x100abea18` | 176 | method | hidden | `edlg::DefineSlursData::PaintSlurEditFrame(ECNTL)` | — | 1. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL)) |
-| `0x100abeac8` | 568 | method | hidden | `edlg::DefineSlursData::PaintSlurEditFrameGuts()` | — | none |
-| `0x100abed00` | 804 | method | hidden | `edlg::DefineSlursData::SetupEditFrame()` | — | none |
-| `0x100abf024` | 436 | method | hidden | `edlg::DefineSlursData::UpdateSlurPath()` | — | none |
-| `0x100abf1d8` | 536 | method | hidden | `edlg::DefineSlursData::PositionSelectionHandles()` | — | none |
-| `0x100abf3f0` | 628 | method | hidden | `edlg::DefineSlursData::CommitEditText(EDLG, short)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short` |
-| `0x100abf664` | 424 | namespace function | file-local | `edlg::ExtractControlStyle(EDLG)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG)) |
-| `0x100abf80c` | 452 | method | hidden | `edlg::DefineSlursData::DragHandle(ECNTL, EHPOINT const&)` | — | 1. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL))<br>2. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT)) |
-| `0x100abf9d0` | 728 | namespace function | file-local | `edlg::SmartSlurCntlDragProc(ECNTL, EHPOINT const&, EHPOINT const&, int, int, int, int, int, int, EHRECT const&, void*, short)` | — | 1. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL))<br>2. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT))<br>3. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT))<br>4. `int`<br>5. `int`<br>6. `int`<br>7. `int`<br>8. `int`<br>9. `int`<br>10. `EHRECT const&` (layout: [EHRECT](record-layouts.md#layout-EHRECT))<br>11. `void*`<br>12. `short` |
-| `0x100abfca8` | 308 | constructor | hidden | `edlg::DefineSlursData::DefineSlursData()` | none (constructor) | none |
-| `0x100abfddc` | 104 | destructor | hidden | `edlg::DefineSlursData::~DefineSlursData()` | none (destructor) | none |
-| `0x100abfe44` | 208 | namespace function | file-local | `edlg::SlurShowFrameProc(ECNTL, unsigned int, long, long, void*)` | — | 1. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
-| `0x100abff14` | 144 | namespace function | file-local | `edlg::SlurEditFrameProc(ECNTL, unsigned int, long, long, void*)` | — | 1. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
-| `0x100abffa4` | 1,092 | namespace function | file-local | `edlg::InstallControlStyle(EDLG)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG)) |
-| `0x100ac03e8` | 300 | namespace function | file-local | `edlg::UpdateSetting(EDLG, short, double)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `double` |
-| `0x100ac0514` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
-| `0x100ac0524` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
-| `0x100ac0534` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
-| `0x100ac053c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
-| `0x100ac0544` | 76 | constructor | hidden | `fcdlg::FCSpacingWidthsDlg::FCSpacingWidthsDlg(fcdlg::MusicSpacingData&, EWND)` | none (constructor) | 1. `fcdlg::MusicSpacingData&`<br>2. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
-| `0x100ac0590` | 4 | method | hidden | `fcdlg::FCSpacingWidthsDlg::DoDataExchange(void*)` | — | 1. `void*` |
-| `0x100ac0594` | 116 | method | hidden | `fcdlg::FCSpacingWidthsDlg::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
-| `0x100ac0608` | 136 | method | hidden | `fcdlg::FCSpacingWidthsDlg::OnDurationBtn()` | — | none |
-| `0x100ac0690` | 140 | method | hidden | `fcdlg::FCSpacingWidthsDlg::OnWidthBtn()` | — | none |
-| `0x100ac071c` | 96 | method | hidden | `fcdlg::FCSpacingWidthsDlg::OnChangeRadio()` | — | none |
-| `0x100ac077c` | 344 | method | hidden | `fcdlg::FCSpacingWidthsDlg::OnInitDialog()` | — | none |
-| `0x100ac08d4` | 272 | method | hidden | `fcdlg::FCSpacingWidthsDlg::enableRadioControlGroup()` | — | none |
-| `0x100ac09e4` | 452 | method | hidden | `fcdlg::FCSpacingWidthsDlg::OnOK()` | — | none |
-| `0x100ac0ba8` | 284 | constructor | hidden | `fcdlg::FCTiesOptionsPage::FCTiesOptionsPage()` | none (constructor) | none |
-| `0x100ac0cc4` | 528 | method | hidden | `fcdlg::FCTiesOptionsPage::LoadTieSettings()` | — | none |
-| `0x100ac0ed4` | 4 | constructor | hidden | `fcdlg::FCTiesOptionsPage::FCTiesOptionsPage()` | none (constructor) | none |
-| `0x100ac0ed8` | 120 | destructor | hidden | `fcdlg::FCTiesOptionsPage::~FCTiesOptionsPage()` | none (destructor) | none |
-| `0x100ac0f50` | 4 | destructor | hidden | `fcdlg::FCTiesOptionsPage::~FCTiesOptionsPage()` | none (destructor) | none |
-| `0x100ac0f54` | 20 | destructor | hidden | `fcdlg::FCTiesOptionsPage::~FCTiesOptionsPage()` | none (destructor) | none |
-| `0x100ac0f68` | 4 | method | hidden | `fcdlg::FCTiesOptionsPage::DoDataExchange(void*)` | — | 1. `void*` |
-| `0x100ac0f6c` | 208 | method | hidden | `fcdlg::FCTiesOptionsPage::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
-| `0x100ac103c` | 244 | method | hidden | `fcdlg::FCTiesOptionsPage::OnTieContourDialog()` | — | none |
-| `0x100ac1130` | 128 | method | hidden | `fcdlg::FCTiesOptionsPage::OnChangeKeyBreak()` | — | none |
-| `0x100ac11b0` | 128 | method | hidden | `fcdlg::FCTiesOptionsPage::OnChangeTimeBreak()` | — | none |
-| `0x100ac1230` | 216 | method | hidden | `fcdlg::FCTiesOptionsPage::OnChangePlacementPopup()` | — | none |
-| `0x100ac1308` | 4 | method | hidden | `fcdlg::FCTiesOptionsPage::OnOK()` | — | none |
-| `0x100ac130c` | 536 | method | hidden | `fcdlg::FCTiesOptionsPage::SaveSettings()` | — | none |
-| `0x100ac1524` | 36 | method | hidden | `fcdlg::FCTiesOptionsPage::OnSetActive()` | — | none |
-| `0x100ac1548` | 844 | method | hidden | `fcdlg::FCTiesOptionsPage::InstallSettings()` | — | none |
-| `0x100ac1894` | 24 | method | hidden | `fcdlg::FCTiesOptionsPage::OnKillActive()` | — | none |
-| `0x100ac18ac` | 468 | method | hidden | `fcdlg::FCTiesOptionsPage::ExtractSettings()` | — | none |
-| `0x100ac1a80` | 180 | method | hidden | `fcdlg::FCTiesOptionsPage::SetPlacementDlgItems()` | — | none |
-| `0x100ac1b34` | 472 | method | hidden | `fcdlg::FCTiesOptionsPage::SetPlacementPictureItem(bool)` | — | 1. `bool` |
-| `0x100ac1d0c` | 184 | method | hidden | `fcdlg::FCTiesOptionsPage::GetPlacementDlgItems()` | — | none |
-| `0x100ac1dc4` | 4 | method | hidden | `fcdlg::FCTiesOptionsPage::LoadSettings()` | — | none |
-| `0x100ac1dc8` | 304 | method | hidden | `fcdlg::FCTiesOptionsPage::ResetSettings()` | — | none |
-| `0x100ac1ef8` | 52 | method | hidden | `fcdlg::FCTiesOptionsPage::OnReset()` | — | none |
-| `0x100ac1f2c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
-| `0x100ac1f3c` | 1,252 | constructor | hidden | `FretStyleTags::FretStyleTags()` | none (constructor) | none |
-| `0x100ac2420` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` |
-| `0x100ac24bc` | 80 | method | hidden | `FretStyleTags::GetInstance()` | — | none |
-| `0x100ac250c` | 68 | method | hidden | `FCFretStyle::GetFretStyleSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | — | 1. `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&` |
-| `0x100ac2550` | 12 | method | hidden | `FCFretStyle::SetShowLastFret(FCFretStyle&, MarkupElement const&)` | — | 1. `FCFretStyle&`<br>2. `MarkupElement const&` |
-| `0x100ac255c` | 12 | method | hidden | `FCFretStyle::SetRotate(FCFretStyle&, MarkupElement const&)` | — | 1. `FCFretStyle&`<br>2. `MarkupElement const&` |
-| `0x100ac2568` | 12 | method | hidden | `FCFretStyle::SetFingNumWhite(FCFretStyle&, MarkupElement const&)` | — | 1. `FCFretStyle&`<br>2. `MarkupElement const&` |
-| `0x100ac2574` | 44 | method | hidden | `FCFretStyle::SetFingStrShapeID(FCFretStyle&, MarkupElement const&)` | — | 1. `FCFretStyle&`<br>2. `MarkupElement const&` |
-| `0x100ac25a0` | 44 | method | hidden | `FCFretStyle::SetOpenStrShapeID(FCFretStyle&, MarkupElement const&)` | — | 1. `FCFretStyle&`<br>2. `MarkupElement const&` |
-| `0x100ac25cc` | 44 | method | hidden | `FCFretStyle::SetMuteStrShapeID(FCFretStyle&, MarkupElement const&)` | — | 1. `FCFretStyle&`<br>2. `MarkupElement const&` |
-| `0x100ac25f8` | 44 | method | hidden | `FCFretStyle::SetBarreShapeID(FCFretStyle&, MarkupElement const&)` | — | 1. `FCFretStyle&`<br>2. `MarkupElement const&` |
-| `0x100ac2624` | 44 | method | hidden | `FCFretStyle::SetCustomShapeID(FCFretStyle&, MarkupElement const&)` | — | 1. `FCFretStyle&`<br>2. `MarkupElement const&` |
-| `0x100ac2650` | 48 | method | hidden | `FCFretStyle::SetDefNumFrets(FCFretStyle&, MarkupElement const&)` | — | 1. `FCFretStyle&`<br>2. `MarkupElement const&` |
-| `0x100ac2680` | 48 | method | hidden | `FCFretStyle::SetStringGap(FCFretStyle&, MarkupElement const&)` | — | 1. `FCFretStyle&`<br>2. `MarkupElement const&` |
-| `0x100ac26b0` | 48 | method | hidden | `FCFretStyle::SetFretGap(FCFretStyle&, MarkupElement const&)` | — | 1. `FCFretStyle&`<br>2. `MarkupElement const&` |
-| `0x100ac26e0` | 48 | method | hidden | `FCFretStyle::SetStringWidth(FCFretStyle&, MarkupElement const&)` | — | 1. `FCFretStyle&`<br>2. `MarkupElement const&` |
-| `0x100ac2710` | 48 | method | hidden | `FCFretStyle::SetFretWidth(FCFretStyle&, MarkupElement const&)` | — | 1. `FCFretStyle&`<br>2. `MarkupElement const&` |
-| `0x100ac2740` | 48 | method | hidden | `FCFretStyle::SetNutWidth(FCFretStyle&, MarkupElement const&)` | — | 1. `FCFretStyle&`<br>2. `MarkupElement const&` |
-| `0x100ac2770` | 48 | method | hidden | `FCFretStyle::SetVertTextOff(FCFretStyle&, MarkupElement const&)` | — | 1. `FCFretStyle&`<br>2. `MarkupElement const&` |
-| `0x100ac27a0` | 48 | method | hidden | `FCFretStyle::SetHorzTextOff(FCFretStyle&, MarkupElement const&)` | — | 1. `FCFretStyle&`<br>2. `MarkupElement const&` |
-| `0x100ac27d0` | 48 | method | hidden | `FCFretStyle::SetHorzHandleOff(FCFretStyle&, MarkupElement const&)` | — | 1. `FCFretStyle&`<br>2. `MarkupElement const&` |
-| `0x100ac2800` | 48 | method | hidden | `FCFretStyle::SetVertHandleOff(FCFretStyle&, MarkupElement const&)` | — | 1. `FCFretStyle&`<br>2. `MarkupElement const&` |
-| `0x100ac2830` | 48 | method | hidden | `FCFretStyle::SetWhiteout(FCFretStyle&, MarkupElement const&)` | — | 1. `FCFretStyle&`<br>2. `MarkupElement const&` |
-| `0x100ac2860` | 76 | method | hidden | `FCFretStyle::SetFretNumFont(FCFretStyle&, MarkupElement const&)` | — | 1. `FCFretStyle&`<br>2. `MarkupElement const&` |
-| `0x100ac28ac` | 76 | method | hidden | `FCFretStyle::SetFingNumFont(FCFretStyle&, MarkupElement const&)` | — | 1. `FCFretStyle&`<br>2. `MarkupElement const&` |
-| `0x100ac28f8` | 48 | method | hidden | `FCFretStyle::SetHorzFingNumOff(FCFretStyle&, MarkupElement const&)` | — | 1. `FCFretStyle&`<br>2. `MarkupElement const&` |
-| `0x100ac2928` | 48 | method | hidden | `FCFretStyle::SetVertFingNumOff(FCFretStyle&, MarkupElement const&)` | — | 1. `FCFretStyle&`<br>2. `MarkupElement const&` |
-| `0x100ac2958` | 100 | method | hidden | `FCFretStyle::SetName(FCFretStyle&, MarkupElement const&)` | — | 1. `FCFretStyle&`<br>2. `MarkupElement const&` |
-| `0x100ac29bc` | 88 | method | hidden | `FCFretStyle::SetFretNumText(FCFretStyle&, MarkupElement const&)` | — | 1. `FCFretStyle&`<br>2. `MarkupElement const&` |
-| `0x100ac2a14` | 2,208 | method | hidden | `FCFretStyle::CreateMarkupMap()` | — | none |
-| `0x100ac32b4` | 40 | library | file-local | `std::__1::map<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(FCFretStyle&, MarkupElement const&), std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, void (*)(FCFretStyle&, MarkupElement const&)>>>::~map()` | — | — |
-| `0x100ac32dc` | 244 | method | hidden | `FCFretStyle::CreateFretStyle(MarkupElement const&, void*)` | — | 1. `MarkupElement const&`<br>2. `void*` |
-| `0x100ac33d0` | 76 | method | hidden | `FCFretStyle::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | — | 1. `std::__1::basic_ostream<char, std::__1::char_traits<char>>&`<br>2. `edb::eOtherKey const&` |
-| `0x100ac341c` | 1,720 | method | hidden | `FCFretStyle::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short) const` | — | 1. `std::__1::basic_ostream<char, std::__1::char_traits<char>>&`<br>2. `unsigned short`<br>qualifier `const` |
-| `0x100ac3ad4` | 164 | library | hidden | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(FCFretStyle&, MarkupElement const&)>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(FCFretStyle&, MarkupElement const&)>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(FCFretStyle&, MarkupElement const&)>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(FCFretStyle&, MarkupElement const&)>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(FCFretStyle&, MarkupElement const&)>>>::__emplace_unique_key_args<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>, std::__1::tuple<>>(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>&&, std::__1::tuple<>&&)` | — | — |
-| `0x100ac3b78` | 108 | library | hidden | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(FCFretStyle&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(FCFretStyle&, MarkupElement const&)>, void*>>>> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(FCFretStyle&, MarkupElement const&)>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(FCFretStyle&, MarkupElement const&)>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(FCFretStyle&, MarkupElement const&)>>>::__construct_node<std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>, std::__1::tuple<>>(std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>&&, std::__1::tuple<>&&)` | — | — |
-| `0x100ac3be4` | 76 | library | file-local | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(FCFretStyle&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(FCFretStyle&, MarkupElement const&)>, void*>>>>::~unique_ptr()` | — | — |
-| `0x100ac3c30` | 128 | library | file-local | `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::operator()(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` | — | none<br>qualifier `(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` |
-| `0x100ac3cb0` | 184 | static initializer | file-local | `__GLOBAL__sub_I_FretStyleMarkup.cpp` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x100abcfa8` | 108 | method | hidden | `egraf::GScaling::SetHardConversionRatios(double, double)` | — | 1. `double`<br>2. `double` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abd014` | 40 | method | hidden | `egraf::GScaling::Evpu32toHunit32_X(int) const` | — | 1. `int`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abd03c` | 40 | method | hidden | `egraf::GScaling::Efix32toHunit32_X(int) const` | — | 1. `int`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abd064` | 12 | method | hidden | `egraf::GScaling::EvpuDoubleToHunitDouble_X(double) const` | — | 1. `double`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abd070` | 40 | method | hidden | `egraf::GScaling::Hunit32toEvpu32_X(int) const` | — | 1. `int`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abd098` | 40 | method | hidden | `egraf::GScaling::Hunit32toEfix32_X(int) const` | — | 1. `int`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abd0c0` | 12 | method | hidden | `egraf::GScaling::HunitDoubleToEvpuDouble_X(double) const` | — | 1. `double`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abd0cc` | 40 | method | hidden | `egraf::GScaling::Evpu32toHunit32_Y(int) const` | — | 1. `int`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abd0f4` | 40 | method | hidden | `egraf::GScaling::Efix32toHunit32_Y(int) const` | — | 1. `int`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abd11c` | 12 | method | hidden | `egraf::GScaling::EvpuDoubleToHunitDouble_Y(double) const` | — | 1. `double`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abd128` | 40 | method | hidden | `egraf::GScaling::Hunit32toEvpu32_Y(int) const` | — | 1. `int`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abd150` | 40 | method | hidden | `egraf::GScaling::Hunit32toEfix32_Y(int) const` | — | 1. `int`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abd178` | 12 | method | hidden | `egraf::GScaling::HunitDoubleToEvpuDouble_Y(double) const` | — | 1. `double`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abd184` | 40 | method | hidden | `egraf::GScaling::Efix32toHfix32_X(int) const` | — | 1. `int`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abd1ac` | 40 | method | hidden | `egraf::GScaling::Hfix32toEfix32_X(int) const` | — | 1. `int`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abd1d4` | 40 | method | hidden | `egraf::GScaling::Efix32toHfix32_Y(int) const` | — | 1. `int`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abd1fc` | 40 | method | hidden | `egraf::GScaling::Hfix32toEfix32_Y(int) const` | — | 1. `int`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abd224` | 104 | method | hidden | `egraf::GScaling::EHPOINTtoEPOINT(EHPOINT const&, EPOINT&) const` | — | 1. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT))<br>2. `EPOINT&`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abd28c` | 104 | method | hidden | `egraf::GScaling::EPOINTtoEHPOINT(EPOINT const&, EHPOINT&) const` | — | 1. `EPOINT const&`<br>2. `EHPOINT&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT))<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abd2f4` | 176 | method | hidden | `egraf::GScaling::ERECTtoEHRECT(ERECT const&, EHRECT&) const` | — | 1. `ERECT const&`<br>2. `EHRECT&` (layout: [EHRECT](record-layouts.md#layout-EHRECT))<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abd3a4` | 180 | method | hidden | `egraf::GScaling::EHRECTtoERECT(EHRECT const&, ERECT&) const` | — | 1. `EHRECT const&` (layout: [EHRECT](record-layouts.md#layout-EHRECT))<br>2. `ERECT&`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abd458` | 176 | method | hidden | `egraf::GScaling::ERECTtoD32RECT(ERECT const&, D32RECT&) const` | — | 1. `ERECT const&`<br>2. `D32RECT&`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abd508` | 180 | method | hidden | `egraf::GScaling::D32RECTtoERECT(D32RECT const&, ERECT&) const` | — | 1. `D32RECT const&`<br>2. `ERECT&`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abd5bc` | 60 | method | hidden | `egraf::GScaling::EvpuDoubleToHunitDouble(EDRECT const&) const` | — | 1. `EDRECT const&`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abd5f8` | 60 | method | hidden | `egraf::GScaling::HunitDoubleToEvpuDouble(EDRECT const&) const` | — | 1. `EDRECT const&`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abd634` | 100 | method | hidden | `egraf::GScaling::DunitDoubleToEvpuDouble(DunitDoubleRECT const&) const` | — | 1. `DunitDoubleRECT const&`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abd698` | 124 | method | hidden | `egraf::GScaling::IsInVertClip(int, int) const` | — | 1. `int`<br>2. `int`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abd714` | 124 | method | hidden | `egraf::GScaling::IsInVertClipEfix32(int, int) const` | — | 1. `int`<br>2. `int`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abd790` | 128 | method | hidden | `egraf::GScaling::IsInHorzClip(int, int) const` | — | 1. `int`<br>2. `int`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abd810` | 124 | method | hidden | `egraf::GScaling::IsInHorzClipEfix32(int, int) const` | — | 1. `int`<br>2. `int`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abd88c` | 492 | namespace function | hidden | `edlg::DefineSlursDialog(EWND)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abda78` | 1,472 | namespace function | file-local | `edlg::DefineSlursProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abe038` | 284 | method | hidden | `edlg::DefineSlursData::RestoreDefaultSlurDefinitions() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abe154` | 1,956 | method | hidden | `edlg::DefineSlursData::PaintSlurShowFrame(ECNTL)` | — | 1. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abe8f8` | 288 | namespace function | file-local | `edlg::DefineSlursEntryCallBack(int, Efix32BoundRect const&, Efix32BoundRect const&, bool, Efix32BoundRect const*)` | — | 1. `int`<br>2. `Efix32BoundRect const&`<br>3. `Efix32BoundRect const&`<br>4. `bool`<br>5. `Efix32BoundRect const*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abea18` | 176 | method | hidden | `edlg::DefineSlursData::PaintSlurEditFrame(ECNTL)` | — | 1. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abeac8` | 568 | method | hidden | `edlg::DefineSlursData::PaintSlurEditFrameGuts()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abed00` | 804 | method | hidden | `edlg::DefineSlursData::SetupEditFrame()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abf024` | 436 | method | hidden | `edlg::DefineSlursData::UpdateSlurPath()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abf1d8` | 536 | method | hidden | `edlg::DefineSlursData::PositionSelectionHandles()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abf3f0` | 628 | method | hidden | `edlg::DefineSlursData::CommitEditText(EDLG, short)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abf664` | 424 | namespace function | file-local | `edlg::ExtractControlStyle(EDLG)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abf80c` | 452 | method | hidden | `edlg::DefineSlursData::DragHandle(ECNTL, EHPOINT const&)` | — | 1. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL))<br>2. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abf9d0` | 728 | namespace function | file-local | `edlg::SmartSlurCntlDragProc(ECNTL, EHPOINT const&, EHPOINT const&, int, int, int, int, int, int, EHRECT const&, void*, short)` | — | 1. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL))<br>2. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT))<br>3. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT))<br>4. `int`<br>5. `int`<br>6. `int`<br>7. `int`<br>8. `int`<br>9. `int`<br>10. `EHRECT const&` (layout: [EHRECT](record-layouts.md#layout-EHRECT))<br>11. `void*`<br>12. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abfca8` | 308 | constructor | hidden | `edlg::DefineSlursData::DefineSlursData()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abfddc` | 104 | destructor | hidden | `edlg::DefineSlursData::~DefineSlursData()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abfe44` | 208 | namespace function | file-local | `edlg::SlurShowFrameProc(ECNTL, unsigned int, long, long, void*)` | — | 1. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abff14` | 144 | namespace function | file-local | `edlg::SlurEditFrameProc(ECNTL, unsigned int, long, long, void*)` | — | 1. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abffa4` | 1,092 | namespace function | file-local | `edlg::InstallControlStyle(EDLG)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac03e8` | 300 | namespace function | file-local | `edlg::UpdateSetting(EDLG, short, double)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `double` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac0514` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac0524` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac0534` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac053c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac0544` | 76 | constructor | hidden | `fcdlg::FCSpacingWidthsDlg::FCSpacingWidthsDlg(fcdlg::MusicSpacingData&, EWND)` | none (constructor) | 1. `fcdlg::MusicSpacingData&`<br>2. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac0590` | 4 | method | hidden | `fcdlg::FCSpacingWidthsDlg::DoDataExchange(void*)` | — | 1. `void*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac0594` | 116 | method | hidden | `fcdlg::FCSpacingWidthsDlg::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac0608` | 136 | method | hidden | `fcdlg::FCSpacingWidthsDlg::OnDurationBtn()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac0690` | 140 | method | hidden | `fcdlg::FCSpacingWidthsDlg::OnWidthBtn()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac071c` | 96 | method | hidden | `fcdlg::FCSpacingWidthsDlg::OnChangeRadio()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac077c` | 344 | method | hidden | `fcdlg::FCSpacingWidthsDlg::OnInitDialog()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac08d4` | 272 | method | hidden | `fcdlg::FCSpacingWidthsDlg::enableRadioControlGroup()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac09e4` | 452 | method | hidden | `fcdlg::FCSpacingWidthsDlg::OnOK()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac0ba8` | 284 | constructor | hidden | `fcdlg::FCTiesOptionsPage::FCTiesOptionsPage()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac0cc4` | 528 | method | hidden | `fcdlg::FCTiesOptionsPage::LoadTieSettings()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac0ed4` | 4 | constructor | hidden | `fcdlg::FCTiesOptionsPage::FCTiesOptionsPage()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac0ed8` | 120 | destructor | hidden | `fcdlg::FCTiesOptionsPage::~FCTiesOptionsPage()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac0f50` | 4 | destructor | hidden | `fcdlg::FCTiesOptionsPage::~FCTiesOptionsPage()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac0f54` | 20 | destructor | hidden | `fcdlg::FCTiesOptionsPage::~FCTiesOptionsPage()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac0f68` | 4 | method | hidden | `fcdlg::FCTiesOptionsPage::DoDataExchange(void*)` | — | 1. `void*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac0f6c` | 208 | method | hidden | `fcdlg::FCTiesOptionsPage::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac103c` | 244 | method | hidden | `fcdlg::FCTiesOptionsPage::OnTieContourDialog()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac1130` | 128 | method | hidden | `fcdlg::FCTiesOptionsPage::OnChangeKeyBreak()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac11b0` | 128 | method | hidden | `fcdlg::FCTiesOptionsPage::OnChangeTimeBreak()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac1230` | 216 | method | hidden | `fcdlg::FCTiesOptionsPage::OnChangePlacementPopup()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac1308` | 4 | method | hidden | `fcdlg::FCTiesOptionsPage::OnOK()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac130c` | 536 | method | hidden | `fcdlg::FCTiesOptionsPage::SaveSettings()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac1524` | 36 | method | hidden | `fcdlg::FCTiesOptionsPage::OnSetActive()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac1548` | 844 | method | hidden | `fcdlg::FCTiesOptionsPage::InstallSettings()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac1894` | 24 | method | hidden | `fcdlg::FCTiesOptionsPage::OnKillActive()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac18ac` | 468 | method | hidden | `fcdlg::FCTiesOptionsPage::ExtractSettings()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac1a80` | 180 | method | hidden | `fcdlg::FCTiesOptionsPage::SetPlacementDlgItems()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac1b34` | 472 | method | hidden | `fcdlg::FCTiesOptionsPage::SetPlacementPictureItem(bool)` | — | 1. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac1d0c` | 184 | method | hidden | `fcdlg::FCTiesOptionsPage::GetPlacementDlgItems()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac1dc4` | 4 | method | hidden | `fcdlg::FCTiesOptionsPage::LoadSettings()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac1dc8` | 304 | method | hidden | `fcdlg::FCTiesOptionsPage::ResetSettings()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac1ef8` | 52 | method | hidden | `fcdlg::FCTiesOptionsPage::OnReset()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac1f2c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac1f3c` | 1,252 | constructor | hidden | `FretStyleTags::FretStyleTags()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac2420` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100ac24bc` | 80 | method | hidden | `FretStyleTags::GetInstance()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac250c` | 68 | method | hidden | `FCFretStyle::GetFretStyleSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | — | 1. `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac2550` | 12 | method | hidden | `FCFretStyle::SetShowLastFret(FCFretStyle&, MarkupElement const&)` | — | 1. `FCFretStyle&`<br>2. `MarkupElement const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac255c` | 12 | method | hidden | `FCFretStyle::SetRotate(FCFretStyle&, MarkupElement const&)` | — | 1. `FCFretStyle&`<br>2. `MarkupElement const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac2568` | 12 | method | hidden | `FCFretStyle::SetFingNumWhite(FCFretStyle&, MarkupElement const&)` | — | 1. `FCFretStyle&`<br>2. `MarkupElement const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac2574` | 44 | method | hidden | `FCFretStyle::SetFingStrShapeID(FCFretStyle&, MarkupElement const&)` | — | 1. `FCFretStyle&`<br>2. `MarkupElement const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac25a0` | 44 | method | hidden | `FCFretStyle::SetOpenStrShapeID(FCFretStyle&, MarkupElement const&)` | — | 1. `FCFretStyle&`<br>2. `MarkupElement const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac25cc` | 44 | method | hidden | `FCFretStyle::SetMuteStrShapeID(FCFretStyle&, MarkupElement const&)` | — | 1. `FCFretStyle&`<br>2. `MarkupElement const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac25f8` | 44 | method | hidden | `FCFretStyle::SetBarreShapeID(FCFretStyle&, MarkupElement const&)` | — | 1. `FCFretStyle&`<br>2. `MarkupElement const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac2624` | 44 | method | hidden | `FCFretStyle::SetCustomShapeID(FCFretStyle&, MarkupElement const&)` | — | 1. `FCFretStyle&`<br>2. `MarkupElement const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac2650` | 48 | method | hidden | `FCFretStyle::SetDefNumFrets(FCFretStyle&, MarkupElement const&)` | — | 1. `FCFretStyle&`<br>2. `MarkupElement const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac2680` | 48 | method | hidden | `FCFretStyle::SetStringGap(FCFretStyle&, MarkupElement const&)` | — | 1. `FCFretStyle&`<br>2. `MarkupElement const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac26b0` | 48 | method | hidden | `FCFretStyle::SetFretGap(FCFretStyle&, MarkupElement const&)` | — | 1. `FCFretStyle&`<br>2. `MarkupElement const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac26e0` | 48 | method | hidden | `FCFretStyle::SetStringWidth(FCFretStyle&, MarkupElement const&)` | — | 1. `FCFretStyle&`<br>2. `MarkupElement const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac2710` | 48 | method | hidden | `FCFretStyle::SetFretWidth(FCFretStyle&, MarkupElement const&)` | — | 1. `FCFretStyle&`<br>2. `MarkupElement const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac2740` | 48 | method | hidden | `FCFretStyle::SetNutWidth(FCFretStyle&, MarkupElement const&)` | — | 1. `FCFretStyle&`<br>2. `MarkupElement const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac2770` | 48 | method | hidden | `FCFretStyle::SetVertTextOff(FCFretStyle&, MarkupElement const&)` | — | 1. `FCFretStyle&`<br>2. `MarkupElement const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac27a0` | 48 | method | hidden | `FCFretStyle::SetHorzTextOff(FCFretStyle&, MarkupElement const&)` | — | 1. `FCFretStyle&`<br>2. `MarkupElement const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac27d0` | 48 | method | hidden | `FCFretStyle::SetHorzHandleOff(FCFretStyle&, MarkupElement const&)` | — | 1. `FCFretStyle&`<br>2. `MarkupElement const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac2800` | 48 | method | hidden | `FCFretStyle::SetVertHandleOff(FCFretStyle&, MarkupElement const&)` | — | 1. `FCFretStyle&`<br>2. `MarkupElement const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac2830` | 48 | method | hidden | `FCFretStyle::SetWhiteout(FCFretStyle&, MarkupElement const&)` | — | 1. `FCFretStyle&`<br>2. `MarkupElement const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac2860` | 76 | method | hidden | `FCFretStyle::SetFretNumFont(FCFretStyle&, MarkupElement const&)` | — | 1. `FCFretStyle&`<br>2. `MarkupElement const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac28ac` | 76 | method | hidden | `FCFretStyle::SetFingNumFont(FCFretStyle&, MarkupElement const&)` | — | 1. `FCFretStyle&`<br>2. `MarkupElement const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac28f8` | 48 | method | hidden | `FCFretStyle::SetHorzFingNumOff(FCFretStyle&, MarkupElement const&)` | — | 1. `FCFretStyle&`<br>2. `MarkupElement const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac2928` | 48 | method | hidden | `FCFretStyle::SetVertFingNumOff(FCFretStyle&, MarkupElement const&)` | — | 1. `FCFretStyle&`<br>2. `MarkupElement const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac2958` | 100 | method | hidden | `FCFretStyle::SetName(FCFretStyle&, MarkupElement const&)` | — | 1. `FCFretStyle&`<br>2. `MarkupElement const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac29bc` | 88 | method | hidden | `FCFretStyle::SetFretNumText(FCFretStyle&, MarkupElement const&)` | — | 1. `FCFretStyle&`<br>2. `MarkupElement const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac2a14` | 2,208 | method | hidden | `FCFretStyle::CreateMarkupMap()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac32b4` | 40 | library | file-local | `std::__1::map<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(FCFretStyle&, MarkupElement const&), std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, void (*)(FCFretStyle&, MarkupElement const&)>>>::~map()` | — | — | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100ac32dc` | 244 | method | hidden | `FCFretStyle::CreateFretStyle(MarkupElement const&, void*)` | — | 1. `MarkupElement const&`<br>2. `void*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac33d0` | 76 | method | hidden | `FCFretStyle::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | — | 1. `std::__1::basic_ostream<char, std::__1::char_traits<char>>&`<br>2. `edb::eOtherKey const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac341c` | 1,720 | method | hidden | `FCFretStyle::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short) const` | — | 1. `std::__1::basic_ostream<char, std::__1::char_traits<char>>&`<br>2. `unsigned short`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac3ad4` | 164 | library | hidden | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(FCFretStyle&, MarkupElement const&)>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(FCFretStyle&, MarkupElement const&)>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(FCFretStyle&, MarkupElement const&)>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(FCFretStyle&, MarkupElement const&)>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(FCFretStyle&, MarkupElement const&)>>>::__emplace_unique_key_args<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>, std::__1::tuple<>>(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>&&, std::__1::tuple<>&&)` | — | — | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100ac3b78` | 108 | library | hidden | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(FCFretStyle&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(FCFretStyle&, MarkupElement const&)>, void*>>>> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(FCFretStyle&, MarkupElement const&)>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(FCFretStyle&, MarkupElement const&)>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(FCFretStyle&, MarkupElement const&)>>>::__construct_node<std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>, std::__1::tuple<>>(std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>&&, std::__1::tuple<>&&)` | — | — | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100ac3be4` | 76 | library | file-local | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(FCFretStyle&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(FCFretStyle&, MarkupElement const&)>, void*>>>>::~unique_ptr()` | — | — | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100ac3c30` | 128 | library | file-local | `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::operator()(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` | — | none<br>qualifier `(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100ac3cb0` | 184 | static initializer | file-local | `__GLOBAL__sub_I_FretStyleMarkup.cpp` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:626` |
 
 ## Cold parts at the end of the code
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol and parent function |
-| --- | ---: | --- | --- | --- |
-| `0x100b250d4` | 36 | cold clone | file-local | `edlg::DefineSlursDialog(EWND) (.cold.1)`<br>part of `0x100abd88c` |
-| `0x100b250f8` | 36 | cold clone | file-local | `edlg::DefineSlursProc(EDLG, unsigned int, long, long, void*) (.cold.1)`<br>part of `0x100abda78` |
-| `0x100b2511c` | 36 | cold clone | file-local | `edlg::DefineSlursProc(EDLG, unsigned int, long, long, void*) (.cold.2)`<br>part of `0x100abda78` |
-| `0x100b25140` | 36 | cold clone | file-local | `edlg::DefineSlursData::RestoreDefaultSlurDefinitions() const (.cold.1)`<br>part of `0x100abe038` |
-| `0x100b25164` | 36 | cold clone | file-local | `edlg::DefineSlursData::PaintSlurShowFrame(ECNTL) (.cold.1)`<br>part of `0x100abe154` |
-| `0x100b25188` | 36 | cold clone | file-local | `edlg::DefineSlursData::SetupEditFrame() (.cold.1)`<br>part of `0x100abed00` |
-| `0x100b251ac` | 36 | cold clone | file-local | `edlg::DefineSlursData::SetupEditFrame() (.cold.2)`<br>part of `0x100abed00` |
-| `0x100b251d0` | 36 | cold clone | file-local | `edlg::DefineSlursData::UpdateSlurPath() (.cold.1)`<br>part of `0x100abf024` |
-| `0x100b251f4` | 36 | cold clone | file-local | `edlg::DefineSlursData::PositionSelectionHandles() (.cold.1)`<br>part of `0x100abf1d8` |
-| `0x100b25218` | 36 | cold clone | file-local | `edlg::DefineSlursData::CommitEditText(EDLG, short) (.cold.1)`<br>part of `0x100abf3f0` |
-| `0x100b2523c` | 36 | cold clone | file-local | `edlg::ExtractControlStyle(EDLG) (.cold.1)`<br>part of `0x100abf664` |
-| `0x100b25260` | 36 | cold clone | file-local | `edlg::SmartSlurCntlDragProc(ECNTL, EHPOINT const&, EHPOINT const&, int, int, int, int, int, int, EHRECT const&, void*, short) (.cold.1)`<br>part of `0x100abf9d0` |
-| `0x100b25284` | 36 | cold clone | file-local | `edlg::InstallControlStyle(EDLG) (.cold.1)`<br>part of `0x100abffa4` |
-| `0x100b252a8` | 36 | cold clone | file-local | `edlg::InstallControlStyle(EDLG) (.cold.2)`<br>part of `0x100abffa4` |
-| `0x100b252cc` | 36 | cold clone | file-local | `edlg::InstallControlStyle(EDLG) (.cold.3)`<br>part of `0x100abffa4` |
-| `0x100b252f0` | 52 | cold clone | file-local | `fcdlg::FCTiesOptionsPage::LoadTieSettings() (.cold.1)`<br>part of `0x100ac0cc4` |
-| `0x100b25324` | 52 | cold clone | file-local | `fcdlg::FCTiesOptionsPage::SaveSettings() (.cold.1)`<br>part of `0x100ac130c` |
+| Address | Size | Type | Linkage | Symbol and parent function | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100b250d4` | 36 | cold clone | file-local | `edlg::DefineSlursDialog(EWND) (.cold.1)`<br>part of `0x100abd88c` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100abd88c; range-inference:626` |
+| `0x100b250f8` | 36 | cold clone | file-local | `edlg::DefineSlursProc(EDLG, unsigned int, long, long, void*) (.cold.1)`<br>part of `0x100abda78` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100abda78; range-inference:626` |
+| `0x100b2511c` | 36 | cold clone | file-local | `edlg::DefineSlursProc(EDLG, unsigned int, long, long, void*) (.cold.2)`<br>part of `0x100abda78` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100abda78; range-inference:626` |
+| `0x100b25140` | 36 | cold clone | file-local | `edlg::DefineSlursData::RestoreDefaultSlurDefinitions() const (.cold.1)`<br>part of `0x100abe038` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100abe038; range-inference:626` |
+| `0x100b25164` | 36 | cold clone | file-local | `edlg::DefineSlursData::PaintSlurShowFrame(ECNTL) (.cold.1)`<br>part of `0x100abe154` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100abe154; range-inference:626` |
+| `0x100b25188` | 36 | cold clone | file-local | `edlg::DefineSlursData::SetupEditFrame() (.cold.1)`<br>part of `0x100abed00` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100abed00; range-inference:626` |
+| `0x100b251ac` | 36 | cold clone | file-local | `edlg::DefineSlursData::SetupEditFrame() (.cold.2)`<br>part of `0x100abed00` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100abed00; range-inference:626` |
+| `0x100b251d0` | 36 | cold clone | file-local | `edlg::DefineSlursData::UpdateSlurPath() (.cold.1)`<br>part of `0x100abf024` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100abf024; range-inference:626` |
+| `0x100b251f4` | 36 | cold clone | file-local | `edlg::DefineSlursData::PositionSelectionHandles() (.cold.1)`<br>part of `0x100abf1d8` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100abf1d8; range-inference:626` |
+| `0x100b25218` | 36 | cold clone | file-local | `edlg::DefineSlursData::CommitEditText(EDLG, short) (.cold.1)`<br>part of `0x100abf3f0` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100abf3f0; range-inference:626` |
+| `0x100b2523c` | 36 | cold clone | file-local | `edlg::ExtractControlStyle(EDLG) (.cold.1)`<br>part of `0x100abf664` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100abf664; range-inference:626` |
+| `0x100b25260` | 36 | cold clone | file-local | `edlg::SmartSlurCntlDragProc(ECNTL, EHPOINT const&, EHPOINT const&, int, int, int, int, int, int, EHRECT const&, void*, short) (.cold.1)`<br>part of `0x100abf9d0` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100abf9d0; range-inference:626` |
+| `0x100b25284` | 36 | cold clone | file-local | `edlg::InstallControlStyle(EDLG) (.cold.1)`<br>part of `0x100abffa4` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100abffa4; range-inference:626` |
+| `0x100b252a8` | 36 | cold clone | file-local | `edlg::InstallControlStyle(EDLG) (.cold.2)`<br>part of `0x100abffa4` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100abffa4; range-inference:626` |
+| `0x100b252cc` | 36 | cold clone | file-local | `edlg::InstallControlStyle(EDLG) (.cold.3)`<br>part of `0x100abffa4` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100abffa4; range-inference:626` |
+| `0x100b252f0` | 52 | cold clone | file-local | `fcdlg::FCTiesOptionsPage::LoadTieSettings() (.cold.1)`<br>part of `0x100ac0cc4` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100ac0cc4; range-inference:626` |
+| `0x100b25324` | 52 | cold clone | file-local | `fcdlg::FCTiesOptionsPage::SaveSettings() (.cold.1)`<br>part of `0x100ac130c` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100ac130c; range-inference:626` |
 
 ## Data in binary order
 

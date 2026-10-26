@@ -1,10 +1,14 @@
 # `ScoreManagerFileInfoController`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 4, destructor 2, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 16 bytes (allocation) | `operator new(16)` before its constructor |
 | Polymorphic | yes: vtable `0x10290ed38`, 2 slots in its first group | decoded vtable |
 | Base classes | `MVCControllerBase<ScoreManagerFileInfoController, ScoreManagerFileInfoView, false>` (public) | typeinfo |
@@ -25,14 +29,14 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1009ebfec` | `ScoreManagerFileInfoController::ScoreManagerFileInfoController()` | constructor | none | none | [590](../../../source-files/590-EXUTILS.CPP.md) |
-| `0x1009ebffc` | `ScoreManagerFileInfoController::~ScoreManagerFileInfoController()` | destructor | none | none | [590](../../../source-files/590-EXUTILS.CPP.md) |
-| `0x1009ec004` | `ScoreManagerFileInfoController::OnViewReady()` | method | `unknown_return_t` **slot** | none | [590](../../../source-files/590-EXUTILS.CPP.md) |
-| `0x1009ec00c` | `ScoreManagerFileInfoController::OnTextChanged()` | method | `unknown_return_t` **slot** | none | [590](../../../source-files/590-EXUTILS.CPP.md) |
-| `0x1009ec010` | `ScoreManagerFileInfoController::SaveFileInfoStrings()` | method | `unknown_return_t` **slot** | none | [590](../../../source-files/590-EXUTILS.CPP.md) |
-| `0x1009ec38c` | `ScoreManagerFileInfoController::SaveFileInfoInsertText(short, FinUString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [590](../../../source-files/590-EXUTILS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1009ebfec` | `ScoreManagerFileInfoController::ScoreManagerFileInfoController()` | constructor | none | none | [590](../../../source-files/590-EXUTILS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:590` |
+| `0x1009ebffc` | `ScoreManagerFileInfoController::~ScoreManagerFileInfoController()` | destructor | none | none | [590](../../../source-files/590-EXUTILS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:590` |
+| `0x1009ec004` | `ScoreManagerFileInfoController::OnViewReady()` | method | `unknown_return_t` **slot** | none | [590](../../../source-files/590-EXUTILS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:590` |
+| `0x1009ec00c` | `ScoreManagerFileInfoController::OnTextChanged()` | method | `unknown_return_t` **slot** | none | [590](../../../source-files/590-EXUTILS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:590` |
+| `0x1009ec010` | `ScoreManagerFileInfoController::SaveFileInfoStrings()` | method | `unknown_return_t` **slot** | none | [590](../../../source-files/590-EXUTILS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:590` |
+| `0x1009ec38c` | `ScoreManagerFileInfoController::SaveFileInfoInsertText(short, FinUString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [590](../../../source-files/590-EXUTILS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:590` |
 
 <a id="header"></a>
 

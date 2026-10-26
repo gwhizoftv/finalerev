@@ -1,10 +1,14 @@
 # `OssiaMusicTags`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | constructor 1, method 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 264 bytes (allocation) | `operator new(264)` before its constructor |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -25,10 +29,10 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10077817c` | `OssiaMusicTags::OssiaMusicTags()` | constructor | none | none | [452](../../../source-files/452-OssiaMusicMarkup.cpp.md) |
-| `0x100778424` | `OssiaMusicTags::GetInstance()` | method | `unknown_return_t` **slot** | none | [452](../../../source-files/452-OssiaMusicMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10077817c` | `OssiaMusicTags::OssiaMusicTags()` | constructor | none | none | [452](../../../source-files/452-OssiaMusicMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:452` |
+| `0x100778424` | `OssiaMusicTags::GetInstance()` | method | `unknown_return_t` **slot** | none | [452](../../../source-files/452-OssiaMusicMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:452` |
 
 ## Static members
 

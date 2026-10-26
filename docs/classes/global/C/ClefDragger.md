@@ -1,10 +1,14 @@
 # `ClefDragger`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 3, destructor 2, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 220 bytes | |
 | Polymorphic | yes: vtable `0x1028e5ce0`, 13 slots in its first group | decoded vtable |
 | Base classes | `FinDragger` (public) | typeinfo |
@@ -42,13 +46,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100161b00` | `ClefDragger::~ClefDragger()` | destructor | none | none | [78](../../../source-files/078-IMRKROTS.CPP.md) |
-| `0x10038cae0` | `ClefDragger::ClefDragger(ECNTL)` | constructor | none | `a1` **slots** | [210](../../../source-files/210-CLEFROTS.CPP.md) |
-| `0x10038cb90` | `ClefDragger::UpdateStartDrag()` | method | `unknown_return_t` **slot** | none | [210](../../../source-files/210-CLEFROTS.CPP.md) |
-| `0x10038cbe0` | `ClefDragger::UpdateEndDrag()` | method | `unknown_return_t` **slot** | none | [210](../../../source-files/210-CLEFROTS.CPP.md) |
-| `0x10038cbec` | `ClefDragger::UpdateTrackMouseCallback()` | method | `unknown_return_t` **slot** | none | [210](../../../source-files/210-CLEFROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100161b00` | `ClefDragger::~ClefDragger()` | destructor | none | none | [78](../../../source-files/078-IMRKROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:78` |
+| `0x10038cae0` | `ClefDragger::ClefDragger(ECNTL)` | constructor | none | `a1` **slots** | [210](../../../source-files/210-CLEFROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:210` |
+| `0x10038cb90` | `ClefDragger::UpdateStartDrag()` | method | `unknown_return_t` **slot** | none | [210](../../../source-files/210-CLEFROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:210` |
+| `0x10038cbe0` | `ClefDragger::UpdateEndDrag()` | method | `unknown_return_t` **slot** | none | [210](../../../source-files/210-CLEFROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:210` |
+| `0x10038cbec` | `ClefDragger::UpdateTrackMouseCallback()` | method | `unknown_return_t` **slot** | none | [210](../../../source-files/210-CLEFROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:210` |
 
 <a id="header"></a>
 

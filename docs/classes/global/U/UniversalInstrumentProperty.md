@@ -1,10 +1,14 @@
 # `UniversalInstrumentProperty`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 40, constructor 6, destructor 3, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 256 bytes (exact) | `std::vector<UniversalInstrumentProperty>` holds `SIZE_MAX / 256` |
 | Polymorphic | yes: vtable `0x1028f27d0`, 2 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -36,53 +40,53 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1005a2770` | `UniversalInstrumentProperty::UniversalInstrumentProperty()` | constructor | none | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) |
-| `0x1005a286c` | `UniversalInstrumentProperty::UniversalInstrumentProperty(unsigned long)` | constructor | none | `a1` **slots** | [322](../../../source-files/322-UniversalInstrument.cpp.md) |
-| `0x1005a2974` | `UniversalInstrumentProperty::UniversalInstrumentProperty(UniversalInstrumentProperty const&)` | constructor | none | `a1` **slots** | [322](../../../source-files/322-UniversalInstrument.cpp.md) |
-| `0x1005a2ab0` | `UniversalInstrumentProperty::~UniversalInstrumentProperty()` | destructor | none | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) |
-| `0x1005a2b28` | `UniversalInstrumentProperty::operator=(UniversalInstrumentProperty const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [322](../../../source-files/322-UniversalInstrument.cpp.md) |
-| `0x1005a2bcc` | `UniversalInstrumentProperty::getUniversalInstrumentID() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) |
-| `0x1005a2bd4` | `UniversalInstrumentProperty::getPropertyBits() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) |
-| `0x1005a2be0` | `UniversalInstrumentProperty::flagContextBits(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [322](../../../source-files/322-UniversalInstrument.cpp.md) |
-| `0x1005a2bf0` | `UniversalInstrumentProperty::setContextBits(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [322](../../../source-files/322-UniversalInstrument.cpp.md) |
-| `0x1005a2bf8` | `UniversalInstrumentProperty::getContextBits() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) |
-| `0x1005a2c00` | `UniversalInstrumentProperty::setProperties(unsigned long)` | method | `unknown_return_t` **slot** | `a1` **slots** | [322](../../../source-files/322-UniversalInstrument.cpp.md) |
-| `0x1005a2c08` | `UniversalInstrumentProperty::setUniversalPropertiesfromNameTag(UNIVERSAL_INSTRUMENT_NAME_TAGS)` | method | `unknown_return_t` **slot** | `a1` **slots** | [322](../../../source-files/322-UniversalInstrument.cpp.md) |
-| `0x1005a31b0` | `UniversalInstrumentProperty::setUniversalId(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [322](../../../source-files/322-UniversalInstrument.cpp.md) |
-| `0x1005a3318` | `UniversalInstrumentProperty::isSustaining() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) |
-| `0x1005a3324` | `UniversalInstrumentProperty::isSustainingOnly() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) |
-| `0x1005a3338` | `UniversalInstrumentProperty::isString() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) |
-| `0x1005a3344` | `UniversalInstrumentProperty::isBrass() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) |
-| `0x1005a3350` | `UniversalInstrumentProperty::isWoodwind() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) |
-| `0x1005a335c` | `UniversalInstrumentProperty::isWind() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) |
-| `0x1005a3368` | `UniversalInstrumentProperty::isWindButCantSayWhatKind() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) |
-| `0x1005a337c` | `UniversalInstrumentProperty::isVoice() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) |
-| `0x1005a3388` | `UniversalInstrumentProperty::isPercussion() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) |
-| `0x1005a33ac` | `UniversalInstrumentProperty::isTimpani() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) |
-| `0x1005a33bc` | `UniversalInstrumentProperty::isUnpitchedPercussion() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) |
-| `0x1005a33c8` | `UniversalInstrumentProperty::isMallet() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) |
-| `0x1005a33d4` | `UniversalInstrumentProperty::isPiano() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) |
-| `0x1005a33f0` | `UniversalInstrumentProperty::isOrgan() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) |
-| `0x1005a3400` | `UniversalInstrumentProperty::isHarpsichord() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) |
-| `0x1005a3410` | `UniversalInstrumentProperty::isHarp() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) |
-| `0x1005a3420` | `UniversalInstrumentProperty::isGuitar() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) |
-| `0x1005a3434` | `UniversalInstrumentProperty::isTrumpet() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) |
-| `0x1005a3444` | `UniversalInstrumentProperty::isTimpaniOrUnpitchedPercussion() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) |
-| `0x1005a3460` | `UniversalInstrumentProperty::isFromSameFamily(UniversalInstrumentProperty const*) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [322](../../../source-files/322-UniversalInstrument.cpp.md) |
-| `0x1005a34cc` | `UniversalInstrumentProperty::isInPianoBraces() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) |
-| `0x1005a34d8` | `UniversalInstrumentProperty::isStartOfPianoBraces() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) |
-| `0x1005a34e4` | `UniversalInstrumentProperty::isEndOfPianoBraces() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) |
-| `0x1005a34f0` | `UniversalInstrumentProperty::isSolo() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) |
-| `0x1005a34fc` | `UniversalInstrumentProperty::isLittleSolo() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) |
-| `0x1005a3508` | `UniversalInstrumentProperty::hasNoVelocityVariation() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) |
-| `0x1005a3514` | `UniversalInstrumentProperty::isDeviceKontakt2() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) |
-| `0x1005a3560` | `UniversalInstrumentProperty::isDeviceKontaktPlayer2() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) |
-| `0x1005a35ac` | `UniversalInstrumentProperty::isDeviceSoftSynth() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) |
-| `0x1005a35bc` | `UniversalInstrumentProperty::isDeviceOrLibraryGarritan(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [322](../../../source-files/322-UniversalInstrument.cpp.md) |
-| `0x1005a3620` | `UniversalInstrumentProperty::isLibraryGarritanSoloStrings() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) |
-| `0x1005a366c` | `UniversalInstrumentProperty::staffChannelIsMute() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1005a2770` | `UniversalInstrumentProperty::UniversalInstrumentProperty()` | constructor | none | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:322` |
+| `0x1005a286c` | `UniversalInstrumentProperty::UniversalInstrumentProperty(unsigned long)` | constructor | none | `a1` **slots** | [322](../../../source-files/322-UniversalInstrument.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:322` |
+| `0x1005a2974` | `UniversalInstrumentProperty::UniversalInstrumentProperty(UniversalInstrumentProperty const&)` | constructor | none | `a1` **slots** | [322](../../../source-files/322-UniversalInstrument.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:322` |
+| `0x1005a2ab0` | `UniversalInstrumentProperty::~UniversalInstrumentProperty()` | destructor | none | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:322` |
+| `0x1005a2b28` | `UniversalInstrumentProperty::operator=(UniversalInstrumentProperty const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [322](../../../source-files/322-UniversalInstrument.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:322` |
+| `0x1005a2bcc` | `UniversalInstrumentProperty::getUniversalInstrumentID() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:322` |
+| `0x1005a2bd4` | `UniversalInstrumentProperty::getPropertyBits() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:322` |
+| `0x1005a2be0` | `UniversalInstrumentProperty::flagContextBits(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [322](../../../source-files/322-UniversalInstrument.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:322` |
+| `0x1005a2bf0` | `UniversalInstrumentProperty::setContextBits(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [322](../../../source-files/322-UniversalInstrument.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:322` |
+| `0x1005a2bf8` | `UniversalInstrumentProperty::getContextBits() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:322` |
+| `0x1005a2c00` | `UniversalInstrumentProperty::setProperties(unsigned long)` | method | `unknown_return_t` **slot** | `a1` **slots** | [322](../../../source-files/322-UniversalInstrument.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:322` |
+| `0x1005a2c08` | `UniversalInstrumentProperty::setUniversalPropertiesfromNameTag(UNIVERSAL_INSTRUMENT_NAME_TAGS)` | method | `unknown_return_t` **slot** | `a1` **slots** | [322](../../../source-files/322-UniversalInstrument.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:322` |
+| `0x1005a31b0` | `UniversalInstrumentProperty::setUniversalId(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [322](../../../source-files/322-UniversalInstrument.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:322` |
+| `0x1005a3318` | `UniversalInstrumentProperty::isSustaining() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:322` |
+| `0x1005a3324` | `UniversalInstrumentProperty::isSustainingOnly() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:322` |
+| `0x1005a3338` | `UniversalInstrumentProperty::isString() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:322` |
+| `0x1005a3344` | `UniversalInstrumentProperty::isBrass() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:322` |
+| `0x1005a3350` | `UniversalInstrumentProperty::isWoodwind() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:322` |
+| `0x1005a335c` | `UniversalInstrumentProperty::isWind() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:322` |
+| `0x1005a3368` | `UniversalInstrumentProperty::isWindButCantSayWhatKind() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:322` |
+| `0x1005a337c` | `UniversalInstrumentProperty::isVoice() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:322` |
+| `0x1005a3388` | `UniversalInstrumentProperty::isPercussion() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:322` |
+| `0x1005a33ac` | `UniversalInstrumentProperty::isTimpani() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:322` |
+| `0x1005a33bc` | `UniversalInstrumentProperty::isUnpitchedPercussion() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:322` |
+| `0x1005a33c8` | `UniversalInstrumentProperty::isMallet() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:322` |
+| `0x1005a33d4` | `UniversalInstrumentProperty::isPiano() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:322` |
+| `0x1005a33f0` | `UniversalInstrumentProperty::isOrgan() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:322` |
+| `0x1005a3400` | `UniversalInstrumentProperty::isHarpsichord() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:322` |
+| `0x1005a3410` | `UniversalInstrumentProperty::isHarp() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:322` |
+| `0x1005a3420` | `UniversalInstrumentProperty::isGuitar() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:322` |
+| `0x1005a3434` | `UniversalInstrumentProperty::isTrumpet() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:322` |
+| `0x1005a3444` | `UniversalInstrumentProperty::isTimpaniOrUnpitchedPercussion() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:322` |
+| `0x1005a3460` | `UniversalInstrumentProperty::isFromSameFamily(UniversalInstrumentProperty const*) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [322](../../../source-files/322-UniversalInstrument.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:322` |
+| `0x1005a34cc` | `UniversalInstrumentProperty::isInPianoBraces() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:322` |
+| `0x1005a34d8` | `UniversalInstrumentProperty::isStartOfPianoBraces() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:322` |
+| `0x1005a34e4` | `UniversalInstrumentProperty::isEndOfPianoBraces() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:322` |
+| `0x1005a34f0` | `UniversalInstrumentProperty::isSolo() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:322` |
+| `0x1005a34fc` | `UniversalInstrumentProperty::isLittleSolo() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:322` |
+| `0x1005a3508` | `UniversalInstrumentProperty::hasNoVelocityVariation() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:322` |
+| `0x1005a3514` | `UniversalInstrumentProperty::isDeviceKontakt2() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:322` |
+| `0x1005a3560` | `UniversalInstrumentProperty::isDeviceKontaktPlayer2() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:322` |
+| `0x1005a35ac` | `UniversalInstrumentProperty::isDeviceSoftSynth() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:322` |
+| `0x1005a35bc` | `UniversalInstrumentProperty::isDeviceOrLibraryGarritan(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [322](../../../source-files/322-UniversalInstrument.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:322` |
+| `0x1005a3620` | `UniversalInstrumentProperty::isLibraryGarritanSoloStrings() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:322` |
+| `0x1005a366c` | `UniversalInstrumentProperty::staffChannelIsMute() const` | method | `unknown_return_t` **slot** | none | [322](../../../source-files/322-UniversalInstrument.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:322` |
 
 <a id="header"></a>
 

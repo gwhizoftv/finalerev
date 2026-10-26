@@ -1,10 +1,14 @@
 # `DocumentFontContext`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 7, destructor 3, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028e9b10`, 7 slots in its first group | decoded vtable |
 | Base classes | `IDocumentFontContext` (public, offset 0); `std::__1::enable_shared_from_this<DocumentFontContext>` (public, offset 8) | typeinfo |
@@ -30,17 +34,17 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100440c54` | `DocumentFontContext::DocumentFontContext(short, std::__1::shared_ptr<RealizedInstalledFontManager>)` | constructor | none | `a1`, `a2` **slots** | [250](../../../source-files/250-DocumentFontContext.cpp.md) |
-| `0x100440cb4` | `DocumentFontContext::getCharGlyphInfo(SymbolID)` | method | `unknown_return_t` **slot** | `a1` **slots** | [250](../../../source-files/250-DocumentFontContext.cpp.md) |
-| `0x100440e0c` | `DocumentFontContext::realizeFont(EFontIndex)` | method | `unknown_return_t` **slot** | `a1` **slots** | [250](../../../source-files/250-DocumentFontContext.cpp.md) |
-| `0x100440f44` | `DocumentFontContext::createRealizedDocumentFont(EFontIndex)` | method | `unknown_return_t` **slot** | `a1` **slots** | [250](../../../source-files/250-DocumentFontContext.cpp.md) |
-| `0x10044118c` | `DocumentFontContext::activateFont(EFontIndex)` | method | `unknown_return_t` **slot** | `a1` **slots** | [250](../../../source-files/250-DocumentFontContext.cpp.md) |
-| `0x1004411a4` | `DocumentFontContext::internalActivateFont(EFontIndex)` | method | `unknown_return_t` **slot** | `a1` **slots** | [250](../../../source-files/250-DocumentFontContext.cpp.md) |
-| `0x1004412ac` | `DocumentFontContext::activateTemporaryFont(EFontIndex)` | method | `unknown_return_t` **slot** | `a1` **slots** | [250](../../../source-files/250-DocumentFontContext.cpp.md) |
-| `0x100441410` | `DocumentFontContext::getActiveFontIndex() const` | method | `unknown_return_t` **slot** | none | [250](../../../source-files/250-DocumentFontContext.cpp.md) |
-| `0x100441820` | `DocumentFontContext::~DocumentFontContext()` | destructor | none | none | [250](../../../source-files/250-DocumentFontContext.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100440c54` | `DocumentFontContext::DocumentFontContext(short, std::__1::shared_ptr<RealizedInstalledFontManager>)` | constructor | none | `a1`, `a2` **slots** | [250](../../../source-files/250-DocumentFontContext.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:250` |
+| `0x100440cb4` | `DocumentFontContext::getCharGlyphInfo(SymbolID)` | method | `unknown_return_t` **slot** | `a1` **slots** | [250](../../../source-files/250-DocumentFontContext.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:250` |
+| `0x100440e0c` | `DocumentFontContext::realizeFont(EFontIndex)` | method | `unknown_return_t` **slot** | `a1` **slots** | [250](../../../source-files/250-DocumentFontContext.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:250` |
+| `0x100440f44` | `DocumentFontContext::createRealizedDocumentFont(EFontIndex)` | method | `unknown_return_t` **slot** | `a1` **slots** | [250](../../../source-files/250-DocumentFontContext.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:250` |
+| `0x10044118c` | `DocumentFontContext::activateFont(EFontIndex)` | method | `unknown_return_t` **slot** | `a1` **slots** | [250](../../../source-files/250-DocumentFontContext.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:250` |
+| `0x1004411a4` | `DocumentFontContext::internalActivateFont(EFontIndex)` | method | `unknown_return_t` **slot** | `a1` **slots** | [250](../../../source-files/250-DocumentFontContext.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:250` |
+| `0x1004412ac` | `DocumentFontContext::activateTemporaryFont(EFontIndex)` | method | `unknown_return_t` **slot** | `a1` **slots** | [250](../../../source-files/250-DocumentFontContext.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:250` |
+| `0x100441410` | `DocumentFontContext::getActiveFontIndex() const` | method | `unknown_return_t` **slot** | none | [250](../../../source-files/250-DocumentFontContext.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:250` |
+| `0x100441820` | `DocumentFontContext::~DocumentFontContext()` | destructor | none | none | [250](../../../source-files/250-DocumentFontContext.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:250` |
 
 ## Static members
 

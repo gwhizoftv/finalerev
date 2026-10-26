@@ -1,10 +1,14 @@
 # `UFinaleContextMenu`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 15, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 60 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -30,24 +34,24 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10002d7e8` | `UFinaleContextMenu::IFinaleContextMenu(EWND, EHPOINT const&, short, FCMenu*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [13](../../../source-files/013-MusicWindowController.mm.md) |
-| `0x10002d828` | `UFinaleContextMenu::DoFinaleContextMenu(int, EDIT_TEXT_BLOCK_SESSION*, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [13](../../../source-files/013-MusicWindowController.mm.md) |
-| `0x10002dba0` | `UFinaleContextMenu::~UFinaleContextMenu()` | destructor | none | none | [13](../../../source-files/013-MusicWindowController.mm.md) |
-| `0x10002dc18` | `UFinaleContextMenu::IFinaleContextMenu(EWND, EHRECT const&, short, FCMenu*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [13](../../../source-files/013-MusicWindowController.mm.md) |
-| `0x10002de88` | `UFinaleContextMenu::GetPopupMenu() const` | method | `unknown_return_t` **slot** | none | [13](../../../source-files/013-MusicWindowController.mm.md) |
-| `0x10002dec4` | `UFinaleContextMenu::GetMenuItemIndex(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [13](../../../source-files/013-MusicWindowController.mm.md) |
-| `0x10002df70` | `UFinaleContextMenu::CheckItem(int, bool, UFinaleContextMenu::CHECKMARK_TYPE) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [13](../../../source-files/013-MusicWindowController.mm.md) |
-| `0x10002e284` | `UFinaleContextMenu::GetItemString(int, FinUString&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [13](../../../source-files/013-MusicWindowController.mm.md) |
-| `0x10002e2ec` | `UFinaleContextMenu::SetItemString(int, FinUString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [13](../../../source-files/013-MusicWindowController.mm.md) |
-| `0x10002e364` | `UFinaleContextMenu::AppendString(int, FinUString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [13](../../../source-files/013-MusicWindowController.mm.md) |
-| `0x10002e484` | `UFinaleContextMenu::SetItemEnabled(int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [13](../../../source-files/013-MusicWindowController.mm.md) |
-| `0x10002e490` | `UFinaleContextMenu::EnableItem(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [13](../../../source-files/013-MusicWindowController.mm.md) |
-| `0x10002e4dc` | `UFinaleContextMenu::DisableItem(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [13](../../../source-files/013-MusicWindowController.mm.md) |
-| `0x10002e528` | `UFinaleContextMenu::DeleteItem(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [13](../../../source-files/013-MusicWindowController.mm.md) |
-| `0x10002e58c` | `UFinaleContextMenu::UpdateLinkItems(GET_LINK_STATE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [13](../../../source-files/013-MusicWindowController.mm.md) |
-| `0x100417b98` | `UFinaleContextMenu::AppendSeparator()` | method | `unknown_return_t` **slot** | none | [235](../../../source-files/235-StaffToolUtil.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10002d7e8` | `UFinaleContextMenu::IFinaleContextMenu(EWND, EHPOINT const&, short, FCMenu*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [13](../../../source-files/013-MusicWindowController.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:13` |
+| `0x10002d828` | `UFinaleContextMenu::DoFinaleContextMenu(int, EDIT_TEXT_BLOCK_SESSION*, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [13](../../../source-files/013-MusicWindowController.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:13` |
+| `0x10002dba0` | `UFinaleContextMenu::~UFinaleContextMenu()` | destructor | none | none | [13](../../../source-files/013-MusicWindowController.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:13` |
+| `0x10002dc18` | `UFinaleContextMenu::IFinaleContextMenu(EWND, EHRECT const&, short, FCMenu*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [13](../../../source-files/013-MusicWindowController.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:13` |
+| `0x10002de88` | `UFinaleContextMenu::GetPopupMenu() const` | method | `unknown_return_t` **slot** | none | [13](../../../source-files/013-MusicWindowController.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:13` |
+| `0x10002dec4` | `UFinaleContextMenu::GetMenuItemIndex(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [13](../../../source-files/013-MusicWindowController.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:13` |
+| `0x10002df70` | `UFinaleContextMenu::CheckItem(int, bool, UFinaleContextMenu::CHECKMARK_TYPE) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [13](../../../source-files/013-MusicWindowController.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:13` |
+| `0x10002e284` | `UFinaleContextMenu::GetItemString(int, FinUString&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [13](../../../source-files/013-MusicWindowController.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:13` |
+| `0x10002e2ec` | `UFinaleContextMenu::SetItemString(int, FinUString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [13](../../../source-files/013-MusicWindowController.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:13` |
+| `0x10002e364` | `UFinaleContextMenu::AppendString(int, FinUString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [13](../../../source-files/013-MusicWindowController.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:13` |
+| `0x10002e484` | `UFinaleContextMenu::SetItemEnabled(int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [13](../../../source-files/013-MusicWindowController.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:13` |
+| `0x10002e490` | `UFinaleContextMenu::EnableItem(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [13](../../../source-files/013-MusicWindowController.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:13` |
+| `0x10002e4dc` | `UFinaleContextMenu::DisableItem(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [13](../../../source-files/013-MusicWindowController.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:13` |
+| `0x10002e528` | `UFinaleContextMenu::DeleteItem(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [13](../../../source-files/013-MusicWindowController.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:13` |
+| `0x10002e58c` | `UFinaleContextMenu::UpdateLinkItems(GET_LINK_STATE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [13](../../../source-files/013-MusicWindowController.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:13` |
+| `0x100417b98` | `UFinaleContextMenu::AppendSeparator()` | method | `unknown_return_t` **slot** | none | [235](../../../source-files/235-StaffToolUtil.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:235` |
 
 ## Static members
 

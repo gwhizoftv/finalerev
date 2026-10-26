@@ -1,10 +1,14 @@
 # `ResizeEntryItemController`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 6, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x102913c48`, 9 slots in its first group | decoded vtable |
 | Base classes | `DialogItemControllerBase` (public) | typeinfo |
@@ -32,15 +36,15 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100ac4af0` | `ResizeEntryItemController::initialize()` | method | `unknown_return_t` **slot** | none | [628](../../../source-files/628-KEDIALOG.CPP.md) |
-| `0x100ac5670` | `ResizeEntryItemController::~ResizeEntryItemController()` | destructor | none | none | [628](../../../source-files/628-KEDIALOG.CPP.md) |
-| `0x100ac588c` | `ResizeEntryItemController::validate(std::__1::any const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [628](../../../source-files/628-KEDIALOG.CPP.md) |
-| `0x100ac58f8` | `ResizeEntryItemController::valuesAreEqual(std::__1::any const&, std::__1::any const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [628](../../../source-files/628-KEDIALOG.CPP.md) |
-| `0x100ac5970` | `ResizeEntryItemController::preValueChange(std::__1::any const&, std::__1::any const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [628](../../../source-files/628-KEDIALOG.CPP.md) |
-| `0x100ac5cb8` | `ResizeEntryItemController::DeleteEntrySizeDetail(HENTRY&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [628](../../../source-files/628-KEDIALOG.CPP.md) |
-| `0x100ac5d38` | `ResizeEntryItemController::UpdateCombinedRestResize(HENTRY&, int, EntrySize&, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [628](../../../source-files/628-KEDIALOG.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100ac4af0` | `ResizeEntryItemController::initialize()` | method | `unknown_return_t` **slot** | none | [628](../../../source-files/628-KEDIALOG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:628` |
+| `0x100ac5670` | `ResizeEntryItemController::~ResizeEntryItemController()` | destructor | none | none | [628](../../../source-files/628-KEDIALOG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:628` |
+| `0x100ac588c` | `ResizeEntryItemController::validate(std::__1::any const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [628](../../../source-files/628-KEDIALOG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:628` |
+| `0x100ac58f8` | `ResizeEntryItemController::valuesAreEqual(std::__1::any const&, std::__1::any const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [628](../../../source-files/628-KEDIALOG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:628` |
+| `0x100ac5970` | `ResizeEntryItemController::preValueChange(std::__1::any const&, std::__1::any const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [628](../../../source-files/628-KEDIALOG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:628` |
+| `0x100ac5cb8` | `ResizeEntryItemController::DeleteEntrySizeDetail(HENTRY&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [628](../../../source-files/628-KEDIALOG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:628` |
+| `0x100ac5d38` | `ResizeEntryItemController::UpdateCombinedRestResize(HENTRY&, int, EntrySize&, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [628](../../../source-files/628-KEDIALOG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:628` |
 
 <a id="header"></a>
 

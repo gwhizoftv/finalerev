@@ -1,10 +1,14 @@
 # `escrb::FloatQuantBeatList`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 4, operator 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 1,537 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -25,13 +29,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10085f858` | `escrb::FloatQuantBeatList::Initialize()` | method | `unknown_return_t` **slot** | none | [514](../../source-files/514-MSATTDLG.CPP.md) |
-| `0x10085f8ac` | `escrb::FloatQuantBeatList::operator[](int)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [514](../../source-files/514-MSATTDLG.CPP.md) |
-| `0x10085f8b8` | `escrb::FloatQuantBeatList::Clear()` | method | `unknown_return_t` **slot** | none | [514](../../source-files/514-MSATTDLG.CPP.md) |
-| `0x10085f8d8` | `escrb::FloatQuantBeatList::IsInitialized() const` | method | `unknown_return_t` **slot** | none | [514](../../source-files/514-MSATTDLG.CPP.md) |
-| `0x10085f8e0` | `escrb::FloatQuantBeatList::find_fqb(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [514](../../source-files/514-MSATTDLG.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10085f858` | `escrb::FloatQuantBeatList::Initialize()` | method | `unknown_return_t` **slot** | none | [514](../../source-files/514-MSATTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:514` |
+| `0x10085f8ac` | `escrb::FloatQuantBeatList::operator[](int)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [514](../../source-files/514-MSATTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:514` |
+| `0x10085f8b8` | `escrb::FloatQuantBeatList::Clear()` | method | `unknown_return_t` **slot** | none | [514](../../source-files/514-MSATTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:514` |
+| `0x10085f8d8` | `escrb::FloatQuantBeatList::IsInitialized() const` | method | `unknown_return_t` **slot** | none | [514](../../source-files/514-MSATTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:514` |
+| `0x10085f8e0` | `escrb::FloatQuantBeatList::find_fqb(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [514](../../source-files/514-MSATTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:514` |
 
 <a id="header"></a>
 

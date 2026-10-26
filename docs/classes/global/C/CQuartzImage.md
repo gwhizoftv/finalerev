@@ -1,10 +1,14 @@
 # `CQuartzImage`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | constructor 4, destructor 2, method 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 8 bytes (allocation) | `operator new(8)` before its constructor |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -24,13 +28,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1000f5ec0` | `CQuartzImage::CQuartzImage(EPSGraphic*, XGraphic const*, XFile*)` | constructor | none | `a1`, `a2`, `a3` **slots** | [60](../../../source-files/060-GlobalDocState.cpp.md) |
-| `0x1000f630c` | `CQuartzImage::CQuartzImage(CQuartzBitmapContext const&)` | constructor | none | `a1` **slots** | [60](../../../source-files/060-GlobalDocState.cpp.md) |
-| `0x1000f6490` | `CQuartzImage::~CQuartzImage()` | destructor | none | none | [60](../../../source-files/060-GlobalDocState.cpp.md) |
-| `0x1000f64c4` | `CQuartzImage::Width() const` | method | `unknown_return_t` **slot** | none | [60](../../../source-files/060-GlobalDocState.cpp.md) |
-| `0x1000f64d4` | `CQuartzImage::Height() const` | method | `unknown_return_t` **slot** | none | [60](../../../source-files/060-GlobalDocState.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1000f5ec0` | `CQuartzImage::CQuartzImage(EPSGraphic*, XGraphic const*, XFile*)` | constructor | none | `a1`, `a2`, `a3` **slots** | [60](../../../source-files/060-GlobalDocState.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:60` |
+| `0x1000f630c` | `CQuartzImage::CQuartzImage(CQuartzBitmapContext const&)` | constructor | none | `a1` **slots** | [60](../../../source-files/060-GlobalDocState.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:60` |
+| `0x1000f6490` | `CQuartzImage::~CQuartzImage()` | destructor | none | none | [60](../../../source-files/060-GlobalDocState.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:60` |
+| `0x1000f64c4` | `CQuartzImage::Width() const` | method | `unknown_return_t` **slot** | none | [60](../../../source-files/060-GlobalDocState.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:60` |
+| `0x1000f64d4` | `CQuartzImage::Height() const` | method | `unknown_return_t` **slot** | none | [60](../../../source-files/060-GlobalDocState.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:60` |
 
 <a id="header"></a>
 

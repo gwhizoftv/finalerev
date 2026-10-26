@@ -1,10 +1,14 @@
 # `FCPercNoteTypeMenu`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 4, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 112 bytes | |
 | Polymorphic | yes: vtable `0x1028e3d08`, 5 slots in its first group | decoded vtable |
 | Base classes | `UFCMenuPopupMenu` (public) | typeinfo |
@@ -35,13 +39,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10034f92c` | `FCPercNoteTypeMenu::Init(EDLG, short, FCMenu&, fcdlg::FCMacDialog*, short, bool, int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8` **slots** | [192](../../../source-files/192-PercNoteTypeMenu.cpp.md) |
-| `0x10034f9c0` | `FCPercNoteTypeMenu::InitSavedCustomNotes(short, bool, FCMenu&, int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [192](../../../source-files/192-PercNoteTypeMenu.cpp.md) |
-| `0x10034fb40` | `FCPercNoteTypeMenu::~FCPercNoteTypeMenu()` | destructor | none | none | [192](../../../source-files/192-PercNoteTypeMenu.cpp.md) |
-| `0x10034fbac` | `FCPercNoteTypeMenu::Set(int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [192](../../../source-files/192-PercNoteTypeMenu.cpp.md) |
-| `0x10034fcb0` | `FCPercNoteTypeMenu::RevertSavedCustomNotes()` | method | `unknown_return_t` **slot** | none | [192](../../../source-files/192-PercNoteTypeMenu.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10034f92c` | `FCPercNoteTypeMenu::Init(EDLG, short, FCMenu&, fcdlg::FCMacDialog*, short, bool, int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8` **slots** | [192](../../../source-files/192-PercNoteTypeMenu.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:192` |
+| `0x10034f9c0` | `FCPercNoteTypeMenu::InitSavedCustomNotes(short, bool, FCMenu&, int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [192](../../../source-files/192-PercNoteTypeMenu.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:192` |
+| `0x10034fb40` | `FCPercNoteTypeMenu::~FCPercNoteTypeMenu()` | destructor | none | none | [192](../../../source-files/192-PercNoteTypeMenu.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:192` |
+| `0x10034fbac` | `FCPercNoteTypeMenu::Set(int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [192](../../../source-files/192-PercNoteTypeMenu.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:192` |
+| `0x10034fcb0` | `FCPercNoteTypeMenu::RevertSavedCustomNotes()` | method | `unknown_return_t` **slot** | none | [192](../../../source-files/192-PercNoteTypeMenu.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:192` |
 
 <a id="header"></a>
 

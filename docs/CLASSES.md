@@ -1,5 +1,7 @@
 # Finale's classes as draft headers
 
+[Component origins](THIRD-PARTY.md)
+
 This is the per-class view of Finale's C++ code, made for
 [issue 31](https://github.com/gwhizoftv/finalerev/issues/31). The
 [source-file reference](SOURCE-FILES.md) shows what each source file

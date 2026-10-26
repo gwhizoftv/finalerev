@@ -1,10 +1,14 @@
 # `DotOffset`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 31, constructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 134 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -30,40 +34,40 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1004e2294` | `DotOffset::LoadMaskByIncident(DotOffset&, int, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [288](../../../source-files/288-DotOffsetMarkup.cpp.md) |
-| `0x1004e2338` | `DotOffset::GetDotOffsetSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [288](../../../source-files/288-DotOffsetMarkup.cpp.md) |
-| `0x1004e23a4` | `DotOffset::SetNoteID(DotOffset&, DotOffset&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [288](../../../source-files/288-DotOffsetMarkup.cpp.md) |
-| `0x1004e23d8` | `DotOffset::SetXadd(DotOffset&, DotOffset&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [288](../../../source-files/288-DotOffsetMarkup.cpp.md) |
-| `0x1004e241c` | `DotOffset::SetYadd(DotOffset&, DotOffset&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [288](../../../source-files/288-DotOffsetMarkup.cpp.md) |
-| `0x1004e2460` | `DotOffset::SetPosIncr(DotOffset&, DotOffset&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [288](../../../source-files/288-DotOffsetMarkup.cpp.md) |
-| `0x1004e24a4` | `DotOffset::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [288](../../../source-files/288-DotOffsetMarkup.cpp.md) |
-| `0x1004e2688` | `DotOffset::CreateDotOffset(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [288](../../../source-files/288-DotOffsetMarkup.cpp.md) |
-| `0x1004e27d4` | `DotOffset::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [288](../../../source-files/288-DotOffsetMarkup.cpp.md) |
-| `0x1004e2884` | `DotOffset::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, int, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [288](../../../source-files/288-DotOffsetMarkup.cpp.md) |
-| `0x10091bafc` | `DotOffset::DotOffset()` | constructor | none | none | [555](../../../source-files/555-DotOffset.cpp.md) |
-| `0x10091bbd0` | `DotOffset::CreateDotOffset(int, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [555](../../../source-files/555-DotOffset.cpp.md) |
-| `0x10091bcec` | `DotOffset::SaveDotOffset(int, short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [555](../../../source-files/555-DotOffset.cpp.md) |
-| `0x10091bd04` | `DotOffset::Exists(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [555](../../../source-files/555-DotOffset.cpp.md) |
-| `0x10091bd14` | `DotOffset::ExistsForNoteID(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [555](../../../source-files/555-DotOffset.cpp.md) |
-| `0x10091bd30` | `DotOffset::ExistsForNoteIDInPart(int, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [555](../../../source-files/555-DotOffset.cpp.md) |
-| `0x10091bd44` | `DotOffset::LoadDotOffset(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [555](../../../source-files/555-DotOffset.cpp.md) |
-| `0x10091bd58` | `DotOffset::LoadDotOffsetPart(int, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [555](../../../source-files/555-DotOffset.cpp.md) |
-| `0x10091bde8` | `DotOffset::SaveDotOffsetPart(int, short, short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [555](../../../source-files/555-DotOffset.cpp.md) |
-| `0x10091bfb8` | `DotOffset::SetLinkState(int, short, short, short, SET_LINK_STATE)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [555](../../../source-files/555-DotOffset.cpp.md) |
-| `0x10091c0bc` | `DotOffset::DeleteAll(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [555](../../../source-files/555-DotOffset.cpp.md) |
-| `0x10091c0d0` | `DotOffset::DeleteIncident(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [555](../../../source-files/555-DotOffset.cpp.md) |
-| `0x10091c0e0` | `DotOffset::Sweep(edb::eDetailKey&, int, DotOffset&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [555](../../../source-files/555-DotOffset.cpp.md) |
-| `0x10091c188` | `DotOffset::SweepAll(int&, short&, short, DotOffset&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [555](../../../source-files/555-DotOffset.cpp.md) |
-| `0x10091c21c` | `DotOffset::GetLinkState(int, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [555](../../../source-files/555-DotOffset.cpp.md) |
-| `0x10091c2b0` | `DotOffset::ResetXaddInPart(int, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [555](../../../source-files/555-DotOffset.cpp.md) |
-| `0x10091c354` | `DotOffset::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [555](../../../source-files/555-DotOffset.cpp.md) |
-| `0x10091c3d4` | `DotOffset::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [555](../../../source-files/555-DotOffset.cpp.md) |
-| `0x10091c448` | `DotOffset::FX_CreateEData(EDataID&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [555](../../../source-files/555-DotOffset.cpp.md) |
-| `0x10091c4b0` | `DotOffset::FX_DeleteEData(EDataID const&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [555](../../../source-files/555-DotOffset.cpp.md) |
-| `0x10091c4d0` | `DotOffset::FX_PreviousEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [555](../../../source-files/555-DotOffset.cpp.md) |
-| `0x10091c570` | `DotOffset::FX_NextEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [555](../../../source-files/555-DotOffset.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1004e2294` | `DotOffset::LoadMaskByIncident(DotOffset&, int, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [288](../../../source-files/288-DotOffsetMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:288` |
+| `0x1004e2338` | `DotOffset::GetDotOffsetSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [288](../../../source-files/288-DotOffsetMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:288` |
+| `0x1004e23a4` | `DotOffset::SetNoteID(DotOffset&, DotOffset&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [288](../../../source-files/288-DotOffsetMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:288` |
+| `0x1004e23d8` | `DotOffset::SetXadd(DotOffset&, DotOffset&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [288](../../../source-files/288-DotOffsetMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:288` |
+| `0x1004e241c` | `DotOffset::SetYadd(DotOffset&, DotOffset&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [288](../../../source-files/288-DotOffsetMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:288` |
+| `0x1004e2460` | `DotOffset::SetPosIncr(DotOffset&, DotOffset&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [288](../../../source-files/288-DotOffsetMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:288` |
+| `0x1004e24a4` | `DotOffset::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [288](../../../source-files/288-DotOffsetMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:288` |
+| `0x1004e2688` | `DotOffset::CreateDotOffset(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [288](../../../source-files/288-DotOffsetMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:288` |
+| `0x1004e27d4` | `DotOffset::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [288](../../../source-files/288-DotOffsetMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:288` |
+| `0x1004e2884` | `DotOffset::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, int, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [288](../../../source-files/288-DotOffsetMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:288` |
+| `0x10091bafc` | `DotOffset::DotOffset()` | constructor | none | none | [555](../../../source-files/555-DotOffset.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:555` |
+| `0x10091bbd0` | `DotOffset::CreateDotOffset(int, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [555](../../../source-files/555-DotOffset.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:555` |
+| `0x10091bcec` | `DotOffset::SaveDotOffset(int, short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [555](../../../source-files/555-DotOffset.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:555` |
+| `0x10091bd04` | `DotOffset::Exists(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [555](../../../source-files/555-DotOffset.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:555` |
+| `0x10091bd14` | `DotOffset::ExistsForNoteID(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [555](../../../source-files/555-DotOffset.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:555` |
+| `0x10091bd30` | `DotOffset::ExistsForNoteIDInPart(int, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [555](../../../source-files/555-DotOffset.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:555` |
+| `0x10091bd44` | `DotOffset::LoadDotOffset(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [555](../../../source-files/555-DotOffset.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:555` |
+| `0x10091bd58` | `DotOffset::LoadDotOffsetPart(int, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [555](../../../source-files/555-DotOffset.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:555` |
+| `0x10091bde8` | `DotOffset::SaveDotOffsetPart(int, short, short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [555](../../../source-files/555-DotOffset.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:555` |
+| `0x10091bfb8` | `DotOffset::SetLinkState(int, short, short, short, SET_LINK_STATE)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [555](../../../source-files/555-DotOffset.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:555` |
+| `0x10091c0bc` | `DotOffset::DeleteAll(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [555](../../../source-files/555-DotOffset.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:555` |
+| `0x10091c0d0` | `DotOffset::DeleteIncident(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [555](../../../source-files/555-DotOffset.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:555` |
+| `0x10091c0e0` | `DotOffset::Sweep(edb::eDetailKey&, int, DotOffset&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [555](../../../source-files/555-DotOffset.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:555` |
+| `0x10091c188` | `DotOffset::SweepAll(int&, short&, short, DotOffset&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [555](../../../source-files/555-DotOffset.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:555` |
+| `0x10091c21c` | `DotOffset::GetLinkState(int, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [555](../../../source-files/555-DotOffset.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:555` |
+| `0x10091c2b0` | `DotOffset::ResetXaddInPart(int, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [555](../../../source-files/555-DotOffset.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:555` |
+| `0x10091c354` | `DotOffset::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [555](../../../source-files/555-DotOffset.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:555` |
+| `0x10091c3d4` | `DotOffset::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [555](../../../source-files/555-DotOffset.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:555` |
+| `0x10091c448` | `DotOffset::FX_CreateEData(EDataID&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [555](../../../source-files/555-DotOffset.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:555` |
+| `0x10091c4b0` | `DotOffset::FX_DeleteEData(EDataID const&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [555](../../../source-files/555-DotOffset.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:555` |
+| `0x10091c4d0` | `DotOffset::FX_PreviousEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [555](../../../source-files/555-DotOffset.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:555` |
+| `0x10091c570` | `DotOffset::FX_NextEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [555](../../../source-files/555-DotOffset.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:555` |
 
 ## Static members
 

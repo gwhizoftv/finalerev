@@ -1,10 +1,14 @@
 # `FANZOOMIN`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | destructor 3, method 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 104 bytes | |
 | Polymorphic | yes: vtable `0x10290f560`, 6 slots in its first group | decoded vtable |
 | Base classes | `FinTrackMouse` (public) | typeinfo |
@@ -35,10 +39,10 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10017a180` | `FANZOOMIN::TrackCallBack()` | method | `unknown_return_t` **slot** | none | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x100a32d28` | `FANZOOMIN::~FANZOOMIN()` | destructor | none | none | [598](../../../source-files/598-FANDLG.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10017a180` | `FANZOOMIN::TrackCallBack()` | method | `unknown_return_t` **slot** | none | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce) | `juce-corroborated-definition; range-inference:84; folded/shared-origins` |
+| `0x100a32d28` | `FANZOOMIN::~FANZOOMIN()` | destructor | none | none | [598](../../../source-files/598-FANDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:598` |
 
 <a id="header"></a>
 

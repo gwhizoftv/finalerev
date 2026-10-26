@@ -1,10 +1,14 @@
 # `ftool::lyric_tool::LyricTool`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 33, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028d9de0`, 73 slots in its first group | decoded vtable |
 | Base classes | `ftool::FinaleTool` (public) | typeinfo |
@@ -96,42 +100,42 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10013ab50` | `ftool::lyric_tool::LyricTool::~LyricTool()` | destructor | none | none | [72](../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100227fc4` | `ftool::lyric_tool::LyricTool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [126](../../source-files/126-LYROTS.CPP.md) |
-| `0x100228220` | `ftool::lyric_tool::LyricTool::DoKeyDownHandler(TM_KEYDOWN_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [126](../../source-files/126-LYROTS.CPP.md) |
-| `0x100228228` | `ftool::lyric_tool::LyricTool::DoKeyUpHandler(TM_KEYDOWN_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [126](../../source-files/126-LYROTS.CPP.md) |
-| `0x100228230` | `ftool::lyric_tool::LyricTool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [126](../../source-files/126-LYROTS.CPP.md) |
-| `0x100228248` | `ftool::lyric_tool::LyricTool::DoToolExitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [126](../../source-files/126-LYROTS.CPP.md) |
-| `0x100228380` | `ftool::lyric_tool::LyricTool::DoTimerEventHandler(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [126](../../source-files/126-LYROTS.CPP.md) |
-| `0x100228398` | `ftool::lyric_tool::LyricTool::DoAdjustMenusHandler(EMENU const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [126](../../source-files/126-LYROTS.CPP.md) |
-| `0x1002283e8` | `ftool::lyric_tool::LyricTool::DoMenuGetStateHandler(TM_MENU_GET_STATE_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [126](../../source-files/126-LYROTS.CPP.md) |
-| `0x1002283f4` | `ftool::lyric_tool::LyricTool::DoRightMouseUpHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [126](../../source-files/126-LYROTS.CPP.md) |
-| `0x100228450` | `ftool::lyric_tool::LyricTool::DoSetCursorHandler(EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [126](../../source-files/126-LYROTS.CPP.md) |
-| `0x10022849c` | `ftool::lyric_tool::LyricTool::DoSelectItemHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [126](../../source-files/126-LYROTS.CPP.md) |
-| `0x100228508` | `ftool::lyric_tool::LyricTool::DoDragItemPrepareHandler(TM_ITEM_DRAG_BEGIN_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [126](../../source-files/126-LYROTS.CPP.md) |
-| `0x100228518` | `ftool::lyric_tool::LyricTool::DoDragItemHandler(TM_ITEM_DRAG_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [126](../../source-files/126-LYROTS.CPP.md) |
-| `0x100228534` | `ftool::lyric_tool::LyricTool::DoDragItemDoneHandler(TM_ITEM_DRAG_END_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [126](../../source-files/126-LYROTS.CPP.md) |
-| `0x100228558` | `ftool::lyric_tool::LyricTool::DoNudgeItemHandler(TM_ITEM_NUDGE_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [126](../../source-files/126-LYROTS.CPP.md) |
-| `0x100228568` | `ftool::lyric_tool::LyricTool::DoItemContextMenuDisplayHandler(TM_ITEM_CONTEXTMENU_DISPLAY_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [126](../../source-files/126-LYROTS.CPP.md) |
-| `0x100228578` | `ftool::lyric_tool::LyricTool::DoItemContextMenuCommandHandler(TM_ITEM_CONTEXTMENU_COMMAND_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [126](../../source-files/126-LYROTS.CPP.md) |
-| `0x100228588` | `ftool::lyric_tool::LyricTool::DoDeleteHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [126](../../source-files/126-LYROTS.CPP.md) |
-| `0x10022859c` | `ftool::lyric_tool::LyricTool::DoClearHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [126](../../source-files/126-LYROTS.CPP.md) |
-| `0x1002285b0` | `ftool::lyric_tool::LyricTool::DoMenuHandler(TM_MENU_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [126](../../source-files/126-LYROTS.CPP.md) |
-| `0x1002285b8` | `ftool::lyric_tool::LyricTool::DoLayerChangePrepareHandler(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [126](../../source-files/126-LYROTS.CPP.md) |
-| `0x1002285e4` | `ftool::lyric_tool::LyricTool::DoScrollHandler(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [126](../../source-files/126-LYROTS.CPP.md) |
-| `0x100228758` | `ftool::lyric_tool::LyricTool::DoPreUpdateHandler(ftool::UPDATE_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [126](../../source-files/126-LYROTS.CPP.md) |
-| `0x100228774` | `ftool::lyric_tool::LyricTool::DoPostUpdateHandler()` | method | `unknown_return_t` **slot** | none | [126](../../source-files/126-LYROTS.CPP.md) |
-| `0x100228790` | `ftool::lyric_tool::LyricTool::DoUndoDoneHandler(edb::DocUndoInfo const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [126](../../source-files/126-LYROTS.CPP.md) |
-| `0x1002287ac` | `ftool::lyric_tool::LyricTool::DoRedoDoneHandler(edb::DocUndoInfo const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [126](../../source-files/126-LYROTS.CPP.md) |
-| `0x1002287c8` | `ftool::lyric_tool::LyricTool::DoMouseExitedWindowHandler()` | method | `unknown_return_t` **slot** | none | [126](../../source-files/126-LYROTS.CPP.md) |
-| `0x1002287e0` | `ftool::lyric_tool::LyricTool::DoViewPercChangeDoneHandler(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [126](../../source-files/126-LYROTS.CPP.md) |
-| `0x100228804` | `ftool::lyric_tool::LyricTool::DoUndoPrepareHandler(edb::DocUndoInfo const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [126](../../source-files/126-LYROTS.CPP.md) |
-| `0x100228850` | `ftool::lyric_tool::LyricTool::DoRedoPrepareHandler(edb::DocUndoInfo const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [126](../../source-files/126-LYROTS.CPP.md) |
-| `0x100785810` | `ftool::lyric_tool::LyricTool::HasOpenEditText() const` | method | `unknown_return_t` **slot** | none | [456](../../source-files/456-LyricOnPageEdit.cpp.md) |
-| `0x10078581c` | `ftool::lyric_tool::LyricTool::InsertText(__CFAttributedString const*, CFRange&, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [456](../../source-files/456-LyricOnPageEdit.cpp.md) |
-| `0x100785880` | `ftool::lyric_tool::LyricTool::InsertText(__CFString const*, CFRange&, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [456](../../source-files/456-LyricOnPageEdit.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10013ab50` | `ftool::lyric_tool::LyricTool::~LyricTool()` | destructor | none | none | [72](../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../THIRD-PARTY.md#finale), [JUCE](../../THIRD-PARTY.md#juce), [TinyXML](../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x100227fc4` | `ftool::lyric_tool::LyricTool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [126](../../source-files/126-LYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:126` |
+| `0x100228220` | `ftool::lyric_tool::LyricTool::DoKeyDownHandler(TM_KEYDOWN_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [126](../../source-files/126-LYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:126` |
+| `0x100228228` | `ftool::lyric_tool::LyricTool::DoKeyUpHandler(TM_KEYDOWN_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [126](../../source-files/126-LYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:126` |
+| `0x100228230` | `ftool::lyric_tool::LyricTool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [126](../../source-files/126-LYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:126` |
+| `0x100228248` | `ftool::lyric_tool::LyricTool::DoToolExitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [126](../../source-files/126-LYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:126` |
+| `0x100228380` | `ftool::lyric_tool::LyricTool::DoTimerEventHandler(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [126](../../source-files/126-LYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:126` |
+| `0x100228398` | `ftool::lyric_tool::LyricTool::DoAdjustMenusHandler(EMENU const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [126](../../source-files/126-LYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:126` |
+| `0x1002283e8` | `ftool::lyric_tool::LyricTool::DoMenuGetStateHandler(TM_MENU_GET_STATE_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [126](../../source-files/126-LYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:126` |
+| `0x1002283f4` | `ftool::lyric_tool::LyricTool::DoRightMouseUpHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [126](../../source-files/126-LYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:126` |
+| `0x100228450` | `ftool::lyric_tool::LyricTool::DoSetCursorHandler(EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [126](../../source-files/126-LYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:126` |
+| `0x10022849c` | `ftool::lyric_tool::LyricTool::DoSelectItemHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [126](../../source-files/126-LYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:126` |
+| `0x100228508` | `ftool::lyric_tool::LyricTool::DoDragItemPrepareHandler(TM_ITEM_DRAG_BEGIN_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [126](../../source-files/126-LYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:126` |
+| `0x100228518` | `ftool::lyric_tool::LyricTool::DoDragItemHandler(TM_ITEM_DRAG_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [126](../../source-files/126-LYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:126` |
+| `0x100228534` | `ftool::lyric_tool::LyricTool::DoDragItemDoneHandler(TM_ITEM_DRAG_END_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [126](../../source-files/126-LYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:126` |
+| `0x100228558` | `ftool::lyric_tool::LyricTool::DoNudgeItemHandler(TM_ITEM_NUDGE_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [126](../../source-files/126-LYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:126` |
+| `0x100228568` | `ftool::lyric_tool::LyricTool::DoItemContextMenuDisplayHandler(TM_ITEM_CONTEXTMENU_DISPLAY_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [126](../../source-files/126-LYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:126` |
+| `0x100228578` | `ftool::lyric_tool::LyricTool::DoItemContextMenuCommandHandler(TM_ITEM_CONTEXTMENU_COMMAND_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [126](../../source-files/126-LYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:126` |
+| `0x100228588` | `ftool::lyric_tool::LyricTool::DoDeleteHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [126](../../source-files/126-LYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:126` |
+| `0x10022859c` | `ftool::lyric_tool::LyricTool::DoClearHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [126](../../source-files/126-LYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:126` |
+| `0x1002285b0` | `ftool::lyric_tool::LyricTool::DoMenuHandler(TM_MENU_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [126](../../source-files/126-LYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:126` |
+| `0x1002285b8` | `ftool::lyric_tool::LyricTool::DoLayerChangePrepareHandler(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [126](../../source-files/126-LYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:126` |
+| `0x1002285e4` | `ftool::lyric_tool::LyricTool::DoScrollHandler(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [126](../../source-files/126-LYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:126` |
+| `0x100228758` | `ftool::lyric_tool::LyricTool::DoPreUpdateHandler(ftool::UPDATE_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [126](../../source-files/126-LYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:126` |
+| `0x100228774` | `ftool::lyric_tool::LyricTool::DoPostUpdateHandler()` | method | `unknown_return_t` **slot** | none | [126](../../source-files/126-LYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:126` |
+| `0x100228790` | `ftool::lyric_tool::LyricTool::DoUndoDoneHandler(edb::DocUndoInfo const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [126](../../source-files/126-LYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:126` |
+| `0x1002287ac` | `ftool::lyric_tool::LyricTool::DoRedoDoneHandler(edb::DocUndoInfo const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [126](../../source-files/126-LYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:126` |
+| `0x1002287c8` | `ftool::lyric_tool::LyricTool::DoMouseExitedWindowHandler()` | method | `unknown_return_t` **slot** | none | [126](../../source-files/126-LYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:126` |
+| `0x1002287e0` | `ftool::lyric_tool::LyricTool::DoViewPercChangeDoneHandler(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [126](../../source-files/126-LYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:126` |
+| `0x100228804` | `ftool::lyric_tool::LyricTool::DoUndoPrepareHandler(edb::DocUndoInfo const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [126](../../source-files/126-LYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:126` |
+| `0x100228850` | `ftool::lyric_tool::LyricTool::DoRedoPrepareHandler(edb::DocUndoInfo const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [126](../../source-files/126-LYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:126` |
+| `0x100785810` | `ftool::lyric_tool::LyricTool::HasOpenEditText() const` | method | `unknown_return_t` **slot** | none | [456](../../source-files/456-LyricOnPageEdit.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:456` |
+| `0x10078581c` | `ftool::lyric_tool::LyricTool::InsertText(__CFAttributedString const*, CFRange&, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [456](../../source-files/456-LyricOnPageEdit.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:456` |
+| `0x100785880` | `ftool::lyric_tool::LyricTool::InsertText(__CFString const*, CFRange&, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [456](../../source-files/456-LyricOnPageEdit.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:456` |
 
 <a id="header"></a>
 

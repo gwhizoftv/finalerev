@@ -1,10 +1,14 @@
 # `scoremerger::MergerLibraryItem`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | constructor 4, method 4, destructor 3, operator 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 80 bytes (exact) | `std::vector<scoremerger::MergerLibraryItem>` holds `SIZE_MAX / 80` |
 | Polymorphic | yes: vtable `0x1028f3fb0`, 2 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -41,16 +45,16 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10060da40` | `scoremerger::MergerLibraryItem::MergerLibraryItem(unsigned int)` | constructor | none | `a1` **slots** | [351](../../source-files/351-MergerLibraryItem.cpp.md) |
-| `0x10060db48` | `scoremerger::MergerLibraryItem::MergerLibraryItem(scoremerger::MergerLibraryItem const&)` | constructor | none | `a1` **slots** | [351](../../source-files/351-MergerLibraryItem.cpp.md) |
-| `0x10060dbc4` | `scoremerger::MergerLibraryItem::~MergerLibraryItem()` | destructor | none | none | [351](../../source-files/351-MergerLibraryItem.cpp.md) |
-| `0x10060dc48` | `scoremerger::MergerLibraryItem::operator=(scoremerger::MergerLibraryItem const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [351](../../source-files/351-MergerLibraryItem.cpp.md) |
-| `0x10060dcc0` | `scoremerger::MergerLibraryItem::getBlockNum() const` | method | `unknown_return_t` **slot** | none | [351](../../source-files/351-MergerLibraryItem.cpp.md) |
-| `0x10060dcc8` | `scoremerger::MergerLibraryItem::reinit(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [351](../../source-files/351-MergerLibraryItem.cpp.md) |
-| `0x10060dd4c` | `scoremerger::MergerLibraryItem::increaseDataBlockNum(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [351](../../source-files/351-MergerLibraryItem.cpp.md) |
-| `0x10060dd6c` | `scoremerger::MergerLibraryItem::computeGlobalCheckSum()` | method | `unknown_return_t` **slot** | none | [351](../../source-files/351-MergerLibraryItem.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10060da40` | `scoremerger::MergerLibraryItem::MergerLibraryItem(unsigned int)` | constructor | none | `a1` **slots** | [351](../../source-files/351-MergerLibraryItem.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:351` |
+| `0x10060db48` | `scoremerger::MergerLibraryItem::MergerLibraryItem(scoremerger::MergerLibraryItem const&)` | constructor | none | `a1` **slots** | [351](../../source-files/351-MergerLibraryItem.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:351` |
+| `0x10060dbc4` | `scoremerger::MergerLibraryItem::~MergerLibraryItem()` | destructor | none | none | [351](../../source-files/351-MergerLibraryItem.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:351` |
+| `0x10060dc48` | `scoremerger::MergerLibraryItem::operator=(scoremerger::MergerLibraryItem const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [351](../../source-files/351-MergerLibraryItem.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:351` |
+| `0x10060dcc0` | `scoremerger::MergerLibraryItem::getBlockNum() const` | method | `unknown_return_t` **slot** | none | [351](../../source-files/351-MergerLibraryItem.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:351` |
+| `0x10060dcc8` | `scoremerger::MergerLibraryItem::reinit(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [351](../../source-files/351-MergerLibraryItem.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:351` |
+| `0x10060dd4c` | `scoremerger::MergerLibraryItem::increaseDataBlockNum(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [351](../../source-files/351-MergerLibraryItem.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:351` |
+| `0x10060dd6c` | `scoremerger::MergerLibraryItem::computeGlobalCheckSum()` | method | `unknown_return_t` **slot** | none | [351](../../source-files/351-MergerLibraryItem.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:351` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `GeneralPrefsData`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 2, destructor 2, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 136 bytes (allocation) | `operator new(136)` before its constructor |
 | Polymorphic | yes: vtable `0x1028f3918`, 15 slots in its first group | decoded vtable |
 | Base classes | `PrefsEData` (public) | typeinfo |
@@ -38,12 +42,12 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1005ebb40` | `GeneralPrefsData::LoadData(EDataSpec const&, EDataBuf&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [339](../../../source-files/339-WizardTempo.cpp.md) |
-| `0x1005ebd34` | `GeneralPrefsData::SaveData(EDataSpec const&, EDataBuf const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [339](../../../source-files/339-WizardTempo.cpp.md) |
-| `0x1005ebfd8` | `GeneralPrefsData::GeneralPrefsData(EDataID const&, FinVersion const&)` | constructor | none | `a1`, `a2` **slots** | [339](../../../source-files/339-WizardTempo.cpp.md) |
-| `0x1005ee490` | `GeneralPrefsData::~GeneralPrefsData()` | destructor | none | none | [339](../../../source-files/339-WizardTempo.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1005ebb40` | `GeneralPrefsData::LoadData(EDataSpec const&, EDataBuf&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [339](../../../source-files/339-WizardTempo.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:339` |
+| `0x1005ebd34` | `GeneralPrefsData::SaveData(EDataSpec const&, EDataBuf const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [339](../../../source-files/339-WizardTempo.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:339` |
+| `0x1005ebfd8` | `GeneralPrefsData::GeneralPrefsData(EDataID const&, FinVersion const&)` | constructor | none | `a1`, `a2` **slots** | [339](../../../source-files/339-WizardTempo.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:339` |
+| `0x1005ee490` | `GeneralPrefsData::~GeneralPrefsData()` | destructor | none | none | [339](../../../source-files/339-WizardTempo.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:339` |
 
 <a id="header"></a>
 

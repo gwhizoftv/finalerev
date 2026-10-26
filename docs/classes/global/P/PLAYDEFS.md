@@ -1,10 +1,14 @@
 # `PLAYDEFS`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 25 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 108 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -28,33 +32,33 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100352450` | `PLAYDEFS::GetPlayDefsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [194](../../../source-files/194-PlayDefsMarkup.cpp.md) |
-| `0x100352494` | `PLAYDEFS::SetExprState(PLAYDEFS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [194](../../../source-files/194-PlayDefsMarkup.cpp.md) |
-| `0x100352504` | `PLAYDEFS::SetPbcTimeFormat(PLAYDEFS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [194](../../../source-files/194-PlayDefsMarkup.cpp.md) |
-| `0x100352588` | `PLAYDEFS::SetPlaySyncMode(PLAYDEFS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [194](../../../source-files/194-PlayDefsMarkup.cpp.md) |
-| `0x100352604` | `PLAYDEFS::SetMovieStartTimeInMovie(PLAYDEFS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [194](../../../source-files/194-PlayDefsMarkup.cpp.md) |
-| `0x100352630` | `PLAYDEFS::SetMovieStartTimeInDoc(PLAYDEFS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [194](../../../source-files/194-PlayDefsMarkup.cpp.md) |
-| `0x10035265c` | `PLAYDEFS::SetSendMidiSyncPatchChanges(PLAYDEFS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [194](../../../source-files/194-PlayDefsMarkup.cpp.md) |
-| `0x10035266c` | `PLAYDEFS::SetSendMidiSyncContinuousData(PLAYDEFS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [194](../../../source-files/194-PlayDefsMarkup.cpp.md) |
-| `0x10035267c` | `PLAYDEFS::SetResetRepeats(PLAYDEFS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [194](../../../source-files/194-PlayDefsMarkup.cpp.md) |
-| `0x10035268c` | `PLAYDEFS::SetScrollingPlayback(PLAYDEFS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [194](../../../source-files/194-PlayDefsMarkup.cpp.md) |
-| `0x10035269c` | `PLAYDEFS::SetMidiExpressions(PLAYDEFS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [194](../../../source-files/194-PlayDefsMarkup.cpp.md) |
-| `0x1003526ac` | `PLAYDEFS::SetTempoChanges(PLAYDEFS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [194](../../../source-files/194-PlayDefsMarkup.cpp.md) |
-| `0x1003526bc` | `PLAYDEFS::SetSendPatchesBeforePlay(PLAYDEFS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [194](../../../source-files/194-PlayDefsMarkup.cpp.md) |
-| `0x1003526cc` | `PLAYDEFS::SetNoteDurations(PLAYDEFS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [194](../../../source-files/194-PlayDefsMarkup.cpp.md) |
-| `0x1003526dc` | `PLAYDEFS::SetKeyVelocities(PLAYDEFS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [194](../../../source-files/194-PlayDefsMarkup.cpp.md) |
-| `0x1003526ec` | `PLAYDEFS::SetSmpteStartTime(PLAYDEFS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [194](../../../source-files/194-PlayDefsMarkup.cpp.md) |
-| `0x1003527f0` | `PLAYDEFS::SetSmpteTimeType(PLAYDEFS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [194](../../../source-files/194-PlayDefsMarkup.cpp.md) |
-| `0x10035293c` | `PLAYDEFS::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [194](../../../source-files/194-PlayDefsMarkup.cpp.md) |
-| `0x100352f10` | `PLAYDEFS::CreatePlayDefs(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [194](../../../source-files/194-PlayDefsMarkup.cpp.md) |
-| `0x100353020` | `PLAYDEFS::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [194](../../../source-files/194-PlayDefsMarkup.cpp.md) |
-| `0x100353068` | `PLAYDEFS::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [194](../../../source-files/194-PlayDefsMarkup.cpp.md) |
-| `0x100a57654` | `PLAYDEFS::LoadPlayDefs()` | method | `unknown_return_t` **slot** | none | [605](../../../source-files/605-CLRMIDIM.CPP.md) |
-| `0x100a57698` | `PLAYDEFS::SavePlayDefs() const` | method | `unknown_return_t` **slot** | none | [605](../../../source-files/605-CLRMIDIM.CPP.md) |
-| `0x100a576ec` | `PLAYDEFS::GetPlaySyncMode() const` | method | `unknown_return_t` **slot** | none | [605](../../../source-files/605-CLRMIDIM.CPP.md) |
-| `0x100a576fc` | `PLAYDEFS::SetPlaySyncMode(PlaySyncModeEnum)` | method | `unknown_return_t` **slot** | `a1` **slots** | [605](../../../source-files/605-CLRMIDIM.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100352450` | `PLAYDEFS::GetPlayDefsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [194](../../../source-files/194-PlayDefsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:194` |
+| `0x100352494` | `PLAYDEFS::SetExprState(PLAYDEFS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [194](../../../source-files/194-PlayDefsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:194` |
+| `0x100352504` | `PLAYDEFS::SetPbcTimeFormat(PLAYDEFS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [194](../../../source-files/194-PlayDefsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:194` |
+| `0x100352588` | `PLAYDEFS::SetPlaySyncMode(PLAYDEFS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [194](../../../source-files/194-PlayDefsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:194` |
+| `0x100352604` | `PLAYDEFS::SetMovieStartTimeInMovie(PLAYDEFS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [194](../../../source-files/194-PlayDefsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:194` |
+| `0x100352630` | `PLAYDEFS::SetMovieStartTimeInDoc(PLAYDEFS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [194](../../../source-files/194-PlayDefsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:194` |
+| `0x10035265c` | `PLAYDEFS::SetSendMidiSyncPatchChanges(PLAYDEFS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [194](../../../source-files/194-PlayDefsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:194` |
+| `0x10035266c` | `PLAYDEFS::SetSendMidiSyncContinuousData(PLAYDEFS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [194](../../../source-files/194-PlayDefsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:194` |
+| `0x10035267c` | `PLAYDEFS::SetResetRepeats(PLAYDEFS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [194](../../../source-files/194-PlayDefsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:194` |
+| `0x10035268c` | `PLAYDEFS::SetScrollingPlayback(PLAYDEFS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [194](../../../source-files/194-PlayDefsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:194` |
+| `0x10035269c` | `PLAYDEFS::SetMidiExpressions(PLAYDEFS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [194](../../../source-files/194-PlayDefsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:194` |
+| `0x1003526ac` | `PLAYDEFS::SetTempoChanges(PLAYDEFS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [194](../../../source-files/194-PlayDefsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:194` |
+| `0x1003526bc` | `PLAYDEFS::SetSendPatchesBeforePlay(PLAYDEFS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [194](../../../source-files/194-PlayDefsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:194` |
+| `0x1003526cc` | `PLAYDEFS::SetNoteDurations(PLAYDEFS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [194](../../../source-files/194-PlayDefsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:194` |
+| `0x1003526dc` | `PLAYDEFS::SetKeyVelocities(PLAYDEFS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [194](../../../source-files/194-PlayDefsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:194` |
+| `0x1003526ec` | `PLAYDEFS::SetSmpteStartTime(PLAYDEFS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [194](../../../source-files/194-PlayDefsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:194` |
+| `0x1003527f0` | `PLAYDEFS::SetSmpteTimeType(PLAYDEFS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [194](../../../source-files/194-PlayDefsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:194` |
+| `0x10035293c` | `PLAYDEFS::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [194](../../../source-files/194-PlayDefsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:194` |
+| `0x100352f10` | `PLAYDEFS::CreatePlayDefs(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [194](../../../source-files/194-PlayDefsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:194` |
+| `0x100353020` | `PLAYDEFS::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [194](../../../source-files/194-PlayDefsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:194` |
+| `0x100353068` | `PLAYDEFS::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [194](../../../source-files/194-PlayDefsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:194` |
+| `0x100a57654` | `PLAYDEFS::LoadPlayDefs()` | method | `unknown_return_t` **slot** | none | [605](../../../source-files/605-CLRMIDIM.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:605` |
+| `0x100a57698` | `PLAYDEFS::SavePlayDefs() const` | method | `unknown_return_t` **slot** | none | [605](../../../source-files/605-CLRMIDIM.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:605` |
+| `0x100a576ec` | `PLAYDEFS::GetPlaySyncMode() const` | method | `unknown_return_t` **slot** | none | [605](../../../source-files/605-CLRMIDIM.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:605` |
+| `0x100a576fc` | `PLAYDEFS::SetPlaySyncMode(PlaySyncModeEnum)` | method | `unknown_return_t` **slot** | `a1` **slots** | [605](../../../source-files/605-CLRMIDIM.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:605` |
 
 ## Static members
 

@@ -1,10 +1,14 @@
 # `fcdlg::FCPianoBracesPage`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 24, destructor 3, constructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 106 bytes | |
 | Polymorphic | yes: vtable `0x1028f55d0`, 86 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinOptionPropertyPage` (public) | typeinfo |
@@ -116,34 +120,34 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100640e68` | `fcdlg::FCPianoBracesPage::FCPianoBracesPage()` | constructor | none | none | [365](../../source-files/365-TimeLowerMarkup.cpp.md) |
-| `0x100640ef4` | `fcdlg::FCPianoBracesPage::LoadPianoBracesSettings()` | method | `unknown_return_t` **slot** | none | [365](../../source-files/365-TimeLowerMarkup.cpp.md) |
-| `0x100641088` | `fcdlg::FCPianoBracesPage::~FCPianoBracesPage()` | destructor | none | none | [365](../../source-files/365-TimeLowerMarkup.cpp.md) |
-| `0x1006410e4` | `fcdlg::FCPianoBracesPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [365](../../source-files/365-TimeLowerMarkup.cpp.md) |
-| `0x1006410e8` | `fcdlg::FCPianoBracesPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [365](../../source-files/365-TimeLowerMarkup.cpp.md) |
-| `0x100641174` | `fcdlg::FCPianoBracesPage::OnPianoReset()` | method | `unknown_return_t` **slot** | none | [365](../../source-files/365-TimeLowerMarkup.cpp.md) |
-| `0x1006411d0` | `fcdlg::FCPianoBracesPage::updateFromField(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [365](../../source-files/365-TimeLowerMarkup.cpp.md) |
-| `0x100641398` | `fcdlg::FCPianoBracesPage::OnMacPreDestroy(long)` | method | `unknown_return_t` **slot** | `a1` **slots** | [365](../../source-files/365-TimeLowerMarkup.cpp.md) |
-| `0x1006413b0` | `fcdlg::FCPianoBracesPage::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [365](../../source-files/365-TimeLowerMarkup.cpp.md) |
-| `0x100641454` | `fcdlg::FCPianoBracesPage::OnOK()` | method | `unknown_return_t` **slot** | none | [365](../../source-files/365-TimeLowerMarkup.cpp.md) |
-| `0x100641458` | `fcdlg::FCPianoBracesPage::SaveSettings()` | method | `unknown_return_t` **slot** | none | [365](../../source-files/365-TimeLowerMarkup.cpp.md) |
-| `0x100641600` | `fcdlg::FCPianoBracesPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [365](../../source-files/365-TimeLowerMarkup.cpp.md) |
-| `0x10064164c` | `fcdlg::FCPianoBracesPage::InstallSettings()` | method | `unknown_return_t` **slot** | none | [365](../../source-files/365-TimeLowerMarkup.cpp.md) |
-| `0x1006417ec` | `fcdlg::FCPianoBracesPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [365](../../source-files/365-TimeLowerMarkup.cpp.md) |
-| `0x100641804` | `fcdlg::FCPianoBracesPage::ExtractSettings()` | method | `unknown_return_t` **slot** | none | [365](../../source-files/365-TimeLowerMarkup.cpp.md) |
-| `0x100641998` | `fcdlg::FCPianoBracesPage::ResetSettings()` | method | `unknown_return_t` **slot** | none | [365](../../source-files/365-TimeLowerMarkup.cpp.md) |
-| `0x100641a18` | `fcdlg::FCPianoBracesPage::LoadSettings()` | method | `unknown_return_t` **slot** | none | [365](../../source-files/365-TimeLowerMarkup.cpp.md) |
-| `0x100641a1c` | `fcdlg::FCPianoBracesPage::SetBraceWidth(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [365](../../source-files/365-TimeLowerMarkup.cpp.md) |
-| `0x100641a58` | `fcdlg::FCPianoBracesPage::SetOuterTipX(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [365](../../source-files/365-TimeLowerMarkup.cpp.md) |
-| `0x100641a94` | `fcdlg::FCPianoBracesPage::SetOuterTipY(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [365](../../source-files/365-TimeLowerMarkup.cpp.md) |
-| `0x100641ad0` | `fcdlg::FCPianoBracesPage::SetOuterBodyX(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [365](../../source-files/365-TimeLowerMarkup.cpp.md) |
-| `0x100641b0c` | `fcdlg::FCPianoBracesPage::SetOuterBodyY(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [365](../../source-files/365-TimeLowerMarkup.cpp.md) |
-| `0x100641b48` | `fcdlg::FCPianoBracesPage::SetInnerTipX(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [365](../../source-files/365-TimeLowerMarkup.cpp.md) |
-| `0x100641b84` | `fcdlg::FCPianoBracesPage::SetInnerTipY(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [365](../../source-files/365-TimeLowerMarkup.cpp.md) |
-| `0x100641bc0` | `fcdlg::FCPianoBracesPage::SetInnerBodyX(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [365](../../source-files/365-TimeLowerMarkup.cpp.md) |
-| `0x100641bfc` | `fcdlg::FCPianoBracesPage::SetInnerBodyY(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [365](../../source-files/365-TimeLowerMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100640e68` | `fcdlg::FCPianoBracesPage::FCPianoBracesPage()` | constructor | none | none | [365](../../source-files/365-TimeLowerMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:365` |
+| `0x100640ef4` | `fcdlg::FCPianoBracesPage::LoadPianoBracesSettings()` | method | `unknown_return_t` **slot** | none | [365](../../source-files/365-TimeLowerMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:365` |
+| `0x100641088` | `fcdlg::FCPianoBracesPage::~FCPianoBracesPage()` | destructor | none | none | [365](../../source-files/365-TimeLowerMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:365` |
+| `0x1006410e4` | `fcdlg::FCPianoBracesPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [365](../../source-files/365-TimeLowerMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:365` |
+| `0x1006410e8` | `fcdlg::FCPianoBracesPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [365](../../source-files/365-TimeLowerMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:365` |
+| `0x100641174` | `fcdlg::FCPianoBracesPage::OnPianoReset()` | method | `unknown_return_t` **slot** | none | [365](../../source-files/365-TimeLowerMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:365` |
+| `0x1006411d0` | `fcdlg::FCPianoBracesPage::updateFromField(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [365](../../source-files/365-TimeLowerMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:365` |
+| `0x100641398` | `fcdlg::FCPianoBracesPage::OnMacPreDestroy(long)` | method | `unknown_return_t` **slot** | `a1` **slots** | [365](../../source-files/365-TimeLowerMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:365` |
+| `0x1006413b0` | `fcdlg::FCPianoBracesPage::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [365](../../source-files/365-TimeLowerMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:365` |
+| `0x100641454` | `fcdlg::FCPianoBracesPage::OnOK()` | method | `unknown_return_t` **slot** | none | [365](../../source-files/365-TimeLowerMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:365` |
+| `0x100641458` | `fcdlg::FCPianoBracesPage::SaveSettings()` | method | `unknown_return_t` **slot** | none | [365](../../source-files/365-TimeLowerMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:365` |
+| `0x100641600` | `fcdlg::FCPianoBracesPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [365](../../source-files/365-TimeLowerMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:365` |
+| `0x10064164c` | `fcdlg::FCPianoBracesPage::InstallSettings()` | method | `unknown_return_t` **slot** | none | [365](../../source-files/365-TimeLowerMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:365` |
+| `0x1006417ec` | `fcdlg::FCPianoBracesPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [365](../../source-files/365-TimeLowerMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:365` |
+| `0x100641804` | `fcdlg::FCPianoBracesPage::ExtractSettings()` | method | `unknown_return_t` **slot** | none | [365](../../source-files/365-TimeLowerMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:365` |
+| `0x100641998` | `fcdlg::FCPianoBracesPage::ResetSettings()` | method | `unknown_return_t` **slot** | none | [365](../../source-files/365-TimeLowerMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:365` |
+| `0x100641a18` | `fcdlg::FCPianoBracesPage::LoadSettings()` | method | `unknown_return_t` **slot** | none | [365](../../source-files/365-TimeLowerMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:365` |
+| `0x100641a1c` | `fcdlg::FCPianoBracesPage::SetBraceWidth(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [365](../../source-files/365-TimeLowerMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:365` |
+| `0x100641a58` | `fcdlg::FCPianoBracesPage::SetOuterTipX(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [365](../../source-files/365-TimeLowerMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:365` |
+| `0x100641a94` | `fcdlg::FCPianoBracesPage::SetOuterTipY(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [365](../../source-files/365-TimeLowerMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:365` |
+| `0x100641ad0` | `fcdlg::FCPianoBracesPage::SetOuterBodyX(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [365](../../source-files/365-TimeLowerMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:365` |
+| `0x100641b0c` | `fcdlg::FCPianoBracesPage::SetOuterBodyY(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [365](../../source-files/365-TimeLowerMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:365` |
+| `0x100641b48` | `fcdlg::FCPianoBracesPage::SetInnerTipX(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [365](../../source-files/365-TimeLowerMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:365` |
+| `0x100641b84` | `fcdlg::FCPianoBracesPage::SetInnerTipY(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [365](../../source-files/365-TimeLowerMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:365` |
+| `0x100641bc0` | `fcdlg::FCPianoBracesPage::SetInnerBodyX(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [365](../../source-files/365-TimeLowerMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:365` |
+| `0x100641bfc` | `fcdlg::FCPianoBracesPage::SetInnerBodyY(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [365](../../source-files/365-TimeLowerMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:365` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `escrb::SCRBRECORD`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 6, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 56 bytes (exact) | `std::vector<escrb::SCRBRECORD>` holds `SIZE_MAX / 56` |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -31,15 +35,15 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1001e7ff0` | `escrb::SCRBRECORD::Clear()` | method | `unknown_return_t` **slot** | none | [110](../../source-files/110-EXDLG.CPP.md) |
-| `0x1001e82e8` | `escrb::SCRBRECORD::SCRBRECORD()` | constructor | none | none | [110](../../source-files/110-EXDLG.CPP.md) |
-| `0x1001e8308` | `escrb::SCRBRECORD::GetNoteID() const` | method | `unknown_return_t` **slot** | none | [110](../../source-files/110-EXDLG.CPP.md) |
-| `0x1001e8310` | `escrb::SCRBRECORD::SetNoteID(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [110](../../source-files/110-EXDLG.CPP.md) |
-| `0x1001e8318` | `escrb::SCRBRECORD::SetLyric(escrb::LYRIC_SCRBRECORD const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [110](../../source-files/110-EXDLG.CPP.md) |
-| `0x1001e8324` | `escrb::SCRBRECORD::GetLyric() const` | method | `unknown_return_t` **slot** | none | [110](../../source-files/110-EXDLG.CPP.md) |
-| `0x1001e832c` | `escrb::SCRBRECORD::MakeBeatPseudoEvent(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [110](../../source-files/110-EXDLG.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1001e7ff0` | `escrb::SCRBRECORD::Clear()` | method | `unknown_return_t` **slot** | none | [110](../../source-files/110-EXDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:110` |
+| `0x1001e82e8` | `escrb::SCRBRECORD::SCRBRECORD()` | constructor | none | none | [110](../../source-files/110-EXDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:110` |
+| `0x1001e8308` | `escrb::SCRBRECORD::GetNoteID() const` | method | `unknown_return_t` **slot** | none | [110](../../source-files/110-EXDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:110` |
+| `0x1001e8310` | `escrb::SCRBRECORD::SetNoteID(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [110](../../source-files/110-EXDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:110` |
+| `0x1001e8318` | `escrb::SCRBRECORD::SetLyric(escrb::LYRIC_SCRBRECORD const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [110](../../source-files/110-EXDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:110` |
+| `0x1001e8324` | `escrb::SCRBRECORD::GetLyric() const` | method | `unknown_return_t` **slot** | none | [110](../../source-files/110-EXDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:110` |
+| `0x1001e832c` | `escrb::SCRBRECORD::MakeBeatPseudoEvent(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [110](../../source-files/110-EXDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:110` |
 
 <a id="header"></a>
 

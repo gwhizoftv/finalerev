@@ -1,10 +1,14 @@
 # `REMOVE_STUFF`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 8 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 52 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -45,16 +49,16 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100982550` | `REMOVE_STUFF::FileMaintenanceStatsDlg(EWND)` | method | `unknown_return_t` **slot** | `a1` **slots** | [569](../../../source-files/569-MIDIPLAYER.CPP.md) |
-| `0x1009825e0` | `REMOVE_STUFF::RemStatsBoxProc(EDLG, unsigned int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [569](../../../source-files/569-MIDIPLAYER.CPP.md) |
-| `0x100982a6c` | `REMOVE_STUFF::DeleteUnusedStaves()` | method | `unknown_return_t` **slot** | none | [569](../../../source-files/569-MIDIPLAYER.CPP.md) |
-| `0x100982bd4` | `REMOVE_STUFF::DeleteUnusedGFHOLD()` | method | `unknown_return_t` **slot** | none | [569](../../../source-files/569-MIDIPLAYER.CPP.md) |
-| `0x100982d20` | `REMOVE_STUFF::DeleteUnusedFrames()` | method | `unknown_return_t` **slot** | none | [569](../../../source-files/569-MIDIPLAYER.CPP.md) |
-| `0x100983250` | `REMOVE_STUFF::DeleteUnusedEntries()` | method | `unknown_return_t` **slot** | none | [569](../../../source-files/569-MIDIPLAYER.CPP.md) |
-| `0x100983454` | `REMOVE_STUFF::DeleteUnusedSmartShapes()` | method | `unknown_return_t` **slot** | none | [569](../../../source-files/569-MIDIPLAYER.CPP.md) |
-| `0x1009834c4` | `REMOVE_STUFF::NoDeletedItems() const` | method | `unknown_return_t` **slot** | none | [569](../../../source-files/569-MIDIPLAYER.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100982550` | `REMOVE_STUFF::FileMaintenanceStatsDlg(EWND)` | method | `unknown_return_t` **slot** | `a1` **slots** | [569](../../../source-files/569-MIDIPLAYER.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:569` |
+| `0x1009825e0` | `REMOVE_STUFF::RemStatsBoxProc(EDLG, unsigned int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [569](../../../source-files/569-MIDIPLAYER.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:569` |
+| `0x100982a6c` | `REMOVE_STUFF::DeleteUnusedStaves()` | method | `unknown_return_t` **slot** | none | [569](../../../source-files/569-MIDIPLAYER.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:569` |
+| `0x100982bd4` | `REMOVE_STUFF::DeleteUnusedGFHOLD()` | method | `unknown_return_t` **slot** | none | [569](../../../source-files/569-MIDIPLAYER.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:569` |
+| `0x100982d20` | `REMOVE_STUFF::DeleteUnusedFrames()` | method | `unknown_return_t` **slot** | none | [569](../../../source-files/569-MIDIPLAYER.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:569` |
+| `0x100983250` | `REMOVE_STUFF::DeleteUnusedEntries()` | method | `unknown_return_t` **slot** | none | [569](../../../source-files/569-MIDIPLAYER.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:569` |
+| `0x100983454` | `REMOVE_STUFF::DeleteUnusedSmartShapes()` | method | `unknown_return_t` **slot** | none | [569](../../../source-files/569-MIDIPLAYER.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:569` |
+| `0x1009834c4` | `REMOVE_STUFF::NoDeletedItems() const` | method | `unknown_return_t` **slot** | none | [569](../../../source-files/569-MIDIPLAYER.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:569` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `ChordSelection`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 12 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 40 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -29,20 +33,20 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10099e36c` | `ChordSelection::DeleteChordAssignRecord()` | method | `unknown_return_t` **slot** | none | [578](../../../source-files/578-CHROTS.CPP.md) |
-| `0x10099e3c8` | `ChordSelection::UpdateIncisForDeletion()` | method | `unknown_return_t` **slot** | none | [578](../../../source-files/578-CHROTS.CPP.md) |
-| `0x10099e434` | `ChordSelection::DeleteChordFretObjectsFromIMT(short&, short&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [578](../../../source-files/578-CHROTS.CPP.md) |
-| `0x10099e558` | `ChordSelection::ChordTool_ShowContextMenu(EWND, EHPOINT const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [578](../../../source-files/578-CHROTS.CPP.md) |
-| `0x10099e724` | `ChordSelection::ChordTool_DoContextMenuCommand(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [578](../../../source-files/578-CHROTS.CPP.md) |
-| `0x10099e908` | `ChordSelection::ShowChord(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [578](../../../source-files/578-CHROTS.CPP.md) |
-| `0x10099eaf4` | `ChordSelection::ShowFretboard()` | method | `unknown_return_t` **slot** | none | [578](../../../source-files/578-CHROTS.CPP.md) |
-| `0x10099ecc8` | `ChordSelection::EditChord(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [578](../../../source-files/578-CHROTS.CPP.md) |
-| `0x10099ed34` | `ChordSelection::EditChord(bool, EKeySig const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [578](../../../source-files/578-CHROTS.CPP.md) |
-| `0x10099f0ac` | `ChordSelection::GetAssociatedChordHandle() const` | method | `unknown_return_t` **slot** | none | [578](../../../source-files/578-CHROTS.CPP.md) |
-| `0x10099f118` | `ChordSelection::GetAssociatedFretboardHandle() const` | method | `unknown_return_t` **slot** | none | [578](../../../source-files/578-CHROTS.CPP.md) |
-| `0x10099f184` | `ChordSelection::MoveChordAndFretSelectionIMT(edraw::IMTRACKER const&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [578](../../../source-files/578-CHROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10099e36c` | `ChordSelection::DeleteChordAssignRecord()` | method | `unknown_return_t` **slot** | none | [578](../../../source-files/578-CHROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:578` |
+| `0x10099e3c8` | `ChordSelection::UpdateIncisForDeletion()` | method | `unknown_return_t` **slot** | none | [578](../../../source-files/578-CHROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:578` |
+| `0x10099e434` | `ChordSelection::DeleteChordFretObjectsFromIMT(short&, short&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [578](../../../source-files/578-CHROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:578` |
+| `0x10099e558` | `ChordSelection::ChordTool_ShowContextMenu(EWND, EHPOINT const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [578](../../../source-files/578-CHROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:578` |
+| `0x10099e724` | `ChordSelection::ChordTool_DoContextMenuCommand(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [578](../../../source-files/578-CHROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:578` |
+| `0x10099e908` | `ChordSelection::ShowChord(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [578](../../../source-files/578-CHROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:578` |
+| `0x10099eaf4` | `ChordSelection::ShowFretboard()` | method | `unknown_return_t` **slot** | none | [578](../../../source-files/578-CHROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:578` |
+| `0x10099ecc8` | `ChordSelection::EditChord(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [578](../../../source-files/578-CHROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:578` |
+| `0x10099ed34` | `ChordSelection::EditChord(bool, EKeySig const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [578](../../../source-files/578-CHROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:578` |
+| `0x10099f0ac` | `ChordSelection::GetAssociatedChordHandle() const` | method | `unknown_return_t` **slot** | none | [578](../../../source-files/578-CHROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:578` |
+| `0x10099f118` | `ChordSelection::GetAssociatedFretboardHandle() const` | method | `unknown_return_t` **slot** | none | [578](../../../source-files/578-CHROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:578` |
+| `0x10099f184` | `ChordSelection::MoveChordAndFretSelectionIMT(edraw::IMTRACKER const&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [578](../../../source-files/578-CHROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:578` |
 
 <a id="header"></a>
 

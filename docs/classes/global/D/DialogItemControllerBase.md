@@ -1,10 +1,14 @@
 # `DialogItemControllerBase`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | destructor 4, method 4 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x102913ce0`, 9 slots in its first group | decoded vtable |
 | Base classes | `IDialogItemController` (public) | typeinfo |
@@ -32,15 +36,15 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10013ab50` | `DialogItemControllerBase::postValueChange(std::__1::any const&, std::__1::any const&)` | destructor | none | `a1`, `a2` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10013ab50` | `DialogItemControllerBase::preValueChange(std::__1::any const&, std::__1::any const&)` | destructor | none | `a1`, `a2` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100ac56f8` | `DialogItemControllerBase::addValueChangeListener(std::__1::function<void (std::__1::any const&, std::__1::any const&)>)` | method | `unknown_return_t` **slot** | `a1` **slots** | [628](../../../source-files/628-KEDIALOG.CPP.md) |
-| `0x100ac573c` | `DialogItemControllerBase::getValue()` | method | `unknown_return_t` **slot** | none | [628](../../../source-files/628-KEDIALOG.CPP.md) |
-| `0x100ac5764` | `DialogItemControllerBase::setValue(std::__1::any const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [628](../../../source-files/628-KEDIALOG.CPP.md) |
-| `0x100ac5c54` | `DialogItemControllerBase::notifyValueChangeListeners(std::__1::any&, std::__1::any&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [628](../../../source-files/628-KEDIALOG.CPP.md) |
-| `0x100b098c4` | `DialogItemControllerBase::~DialogItemControllerBase()` | destructor | none | none | [635](../../../source-files/635-after-last-initializer.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10013ab50` | `DialogItemControllerBase::postValueChange(std::__1::any const&, std::__1::any const&)` | destructor | none | `a1`, `a2` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce), [TinyXML](../../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x10013ab50` | `DialogItemControllerBase::preValueChange(std::__1::any const&, std::__1::any const&)` | destructor | none | `a1`, `a2` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce), [TinyXML](../../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x100ac56f8` | `DialogItemControllerBase::addValueChangeListener(std::__1::function<void (std::__1::any const&, std::__1::any const&)>)` | method | `unknown_return_t` **slot** | `a1` **slots** | [628](../../../source-files/628-KEDIALOG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:628` |
+| `0x100ac573c` | `DialogItemControllerBase::getValue()` | method | `unknown_return_t` **slot** | none | [628](../../../source-files/628-KEDIALOG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:628` |
+| `0x100ac5764` | `DialogItemControllerBase::setValue(std::__1::any const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [628](../../../source-files/628-KEDIALOG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:628` |
+| `0x100ac5c54` | `DialogItemControllerBase::notifyValueChangeListeners(std::__1::any&, std::__1::any&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [628](../../../source-files/628-KEDIALOG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:628` |
+| `0x100b098c4` | `DialogItemControllerBase::~DialogItemControllerBase()` | destructor | none | none | [635](../../../source-files/635-after-last-initializer.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:635` |
 
 <a id="header"></a>
 

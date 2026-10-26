@@ -1,10 +1,14 @@
 # `IInstrumentData`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 14, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1029022b0`, 16 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -39,23 +43,23 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1001758f0` | `IInstrumentData::GetDefaultClef(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [82](../../../source-files/082-PartFormatting.cpp.md) |
-| `0x1001758f0` | `IInstrumentData::GetShowNoteColors() const` | method | `unknown_return_t` **slot** | none | [82](../../../source-files/082-PartFormatting.cpp.md) |
-| `0x1001758f0` | `IInstrumentData::GetSingleLineStaff() const` | method | `unknown_return_t` **slot** | none | [82](../../../source-files/082-PartFormatting.cpp.md) |
-| `0x1001758f0` | `IInstrumentData::GetTransposedClef() const` | method | `unknown_return_t` **slot** | none | [82](../../../source-files/082-PartFormatting.cpp.md) |
-| `0x1001758f0` | `IInstrumentData::GetUseKeySigs() const` | method | `unknown_return_t` **slot** | none | [82](../../../source-files/082-PartFormatting.cpp.md) |
-| `0x1001758f0` | `IInstrumentData::GetUseTabLetters() const` | method | `unknown_return_t` **slot** | none | [82](../../../source-files/082-PartFormatting.cpp.md) |
-| `0x1001758f0` | `IInstrumentData::IsMultiStaff() const` | method | `unknown_return_t` **slot** | none | [82](../../../source-files/082-PartFormatting.cpp.md) |
-| `0x10017a180` | `IInstrumentData::GetNotationStyle() const` | method | `unknown_return_t` **slot** | none | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x100819760` | `IInstrumentData::~IInstrumentData()` | destructor | none | none | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x1008197c8` | `IInstrumentData::GetAbbreviatedName() const` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x1008197c8` | `IInstrumentData::GetFretInstrument() const` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x1008197c8` | `IInstrumentData::GetPercLayout() const` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x1008197c8` | `IInstrumentData::GetPercNote() const` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x1008197c8` | `IInstrumentData::GetStaffOrGroupName() const` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x1008197d0` | `IInstrumentData::GetRawTransposition() const` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1001758f0` | `IInstrumentData::GetDefaultClef(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [82](../../../source-files/082-PartFormatting.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce) | `juce-corroborated-definition; range-inference:82; folded/shared-origins` |
+| `0x1001758f0` | `IInstrumentData::GetShowNoteColors() const` | method | `unknown_return_t` **slot** | none | [82](../../../source-files/082-PartFormatting.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce) | `juce-corroborated-definition; range-inference:82; folded/shared-origins` |
+| `0x1001758f0` | `IInstrumentData::GetSingleLineStaff() const` | method | `unknown_return_t` **slot** | none | [82](../../../source-files/082-PartFormatting.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce) | `juce-corroborated-definition; range-inference:82; folded/shared-origins` |
+| `0x1001758f0` | `IInstrumentData::GetTransposedClef() const` | method | `unknown_return_t` **slot** | none | [82](../../../source-files/082-PartFormatting.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce) | `juce-corroborated-definition; range-inference:82; folded/shared-origins` |
+| `0x1001758f0` | `IInstrumentData::GetUseKeySigs() const` | method | `unknown_return_t` **slot** | none | [82](../../../source-files/082-PartFormatting.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce) | `juce-corroborated-definition; range-inference:82; folded/shared-origins` |
+| `0x1001758f0` | `IInstrumentData::GetUseTabLetters() const` | method | `unknown_return_t` **slot** | none | [82](../../../source-files/082-PartFormatting.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce) | `juce-corroborated-definition; range-inference:82; folded/shared-origins` |
+| `0x1001758f0` | `IInstrumentData::IsMultiStaff() const` | method | `unknown_return_t` **slot** | none | [82](../../../source-files/082-PartFormatting.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce) | `juce-corroborated-definition; range-inference:82; folded/shared-origins` |
+| `0x10017a180` | `IInstrumentData::GetNotationStyle() const` | method | `unknown_return_t` **slot** | none | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce) | `juce-corroborated-definition; range-inference:84; folded/shared-origins` |
+| `0x100819760` | `IInstrumentData::~IInstrumentData()` | destructor | none | none | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x1008197c8` | `IInstrumentData::GetAbbreviatedName() const` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x1008197c8` | `IInstrumentData::GetFretInstrument() const` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x1008197c8` | `IInstrumentData::GetPercLayout() const` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x1008197c8` | `IInstrumentData::GetPercNote() const` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x1008197c8` | `IInstrumentData::GetStaffOrGroupName() const` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x1008197d0` | `IInstrumentData::GetRawTransposition() const` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `MarkupFileReader`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 30, destructor 3, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 1,800 bytes (allocation) | `operator new(1800)` before its constructor |
 | Polymorphic | yes: vtable `0x1029084c8`, 2 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -47,40 +51,40 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1009175ac` | `MarkupFileReader::ReadCompressedFile(FinUString const&, ENIGMAFILE const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [553](../../../source-files/553-MarkupFileRead.cpp.md) |
-| `0x1009176c0` | `MarkupFileReader::ReadMarkupFromZipArchive(ENIGMAFILE const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [553](../../../source-files/553-MarkupFileRead.cpp.md) |
-| `0x100917b24` | `MarkupFileReader::ReadUncompressedFile(FinUString const&, ENIGMAFILE&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [553](../../../source-files/553-MarkupFileRead.cpp.md) |
-| `0x100917bcc` | `MarkupFileReader::StartProgressBar(ENIGMAFILE&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [553](../../../source-files/553-MarkupFileRead.cpp.md) |
-| `0x100917c9c` | `MarkupFileReader::ReadMarkup(ENIGMAFILE const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [553](../../../source-files/553-MarkupFileRead.cpp.md) |
-| `0x100917db4` | `MarkupFileReader::DeleteInstance()` | method | `unknown_return_t` **slot** | none | [553](../../../source-files/553-MarkupFileRead.cpp.md) |
-| `0x100917de8` | `MarkupFileReader::InitializeMarkupImport()` | method | `unknown_return_t` **slot** | none | [553](../../../source-files/553-MarkupFileRead.cpp.md) |
-| `0x100917e18` | `MarkupFileReader::ProcessNodes()` | method | `unknown_return_t` **slot** | none | [553](../../../source-files/553-MarkupFileRead.cpp.md) |
-| `0x100917ef4` | `MarkupFileReader::UnzipMarkup(ENIGMAFILE&, ENIGMAFILE&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [553](../../../source-files/553-MarkupFileRead.cpp.md) |
-| `0x100918104` | `MarkupFileReader::DecryptMarkup(ENIGMAFILE&, ENIGMAFILE&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [553](../../../source-files/553-MarkupFileRead.cpp.md) |
-| `0x1009182ec` | `MarkupFileReader::ReadScoreData(ENIGMAFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [553](../../../source-files/553-MarkupFileRead.cpp.md) |
-| `0x100918410` | `MarkupFileReader::ReadContainerMarkup(FinString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [553](../../../source-files/553-MarkupFileRead.cpp.md) |
-| `0x1009184b8` | `MarkupFileReader::ProcessContainerNodes()` | method | `unknown_return_t` **slot** | none | [553](../../../source-files/553-MarkupFileRead.cpp.md) |
-| `0x100918830` | `MarkupFileReader::PopulateFileVersionInfo(unsigned char const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [553](../../../source-files/553-MarkupFileRead.cpp.md) |
-| `0x100918ac4` | `MarkupFileReader::SetupMarkupElement(unsigned char const*, MarkupElement&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [553](../../../source-files/553-MarkupFileRead.cpp.md) |
-| `0x100918b6c` | `MarkupFileReader::ProcessSegmentTagName(unsigned char const*, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [553](../../../source-files/553-MarkupFileRead.cpp.md) |
-| `0x100918c90` | `MarkupFileReader::ProcessSegmentTag(unsigned char const*, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [553](../../../source-files/553-MarkupFileRead.cpp.md) |
-| `0x100918d84` | `MarkupFileReader::ProcessNode(MarkupElement&, MarkupElement&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [553](../../../source-files/553-MarkupFileRead.cpp.md) |
-| `0x100918efc` | `MarkupFileReader::CreateEnigmaDatabaseItem(MarkupElement&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [553](../../../source-files/553-MarkupFileRead.cpp.md) |
-| `0x10091904c` | `MarkupFileReader::ProcessNodesForElement(MarkupElement&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [553](../../../source-files/553-MarkupFileRead.cpp.md) |
-| `0x100919168` | `MarkupFileReader::FindScoreFile()` | method | `unknown_return_t` **slot** | none | [553](../../../source-files/553-MarkupFileRead.cpp.md) |
-| `0x100919254` | `MarkupFileReader::UnwantedFilesPresent()` | method | `unknown_return_t` **slot** | none | [553](../../../source-files/553-MarkupFileRead.cpp.md) |
-| `0x100919308` | `MarkupFileReader::CleanupCreatedTempFiles()` | method | `unknown_return_t` **slot** | none | [553](../../../source-files/553-MarkupFileRead.cpp.md) |
-| `0x100919364` | `MarkupFileReader::CleanupCreatedTempFolders()` | method | `unknown_return_t` **slot** | none | [553](../../../source-files/553-MarkupFileRead.cpp.md) |
-| `0x1009193b8` | `MarkupFileReader::AddEmbeddedGraphics(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [553](../../../source-files/553-MarkupFileRead.cpp.md) |
-| `0x1009194e8` | `MarkupFileReader::AddPresets(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [553](../../../source-files/553-MarkupFileRead.cpp.md) |
-| `0x100919678` | `MarkupFileReader::CreateEmbeddedGraphic(ENIGMAFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [553](../../../source-files/553-MarkupFileRead.cpp.md) |
-| `0x100919764` | `MarkupFileReader::GetCurrentFileMajorVersion()` | method | `unknown_return_t` **slot** | none | [553](../../../source-files/553-MarkupFileRead.cpp.md) |
-| `0x1009197b4` | `MarkupFileReader::IsCurrentFileFromFutureVersion()` | method | `unknown_return_t` **slot** | none | [553](../../../source-files/553-MarkupFileRead.cpp.md) |
-| `0x100919804` | `MarkupFileReader::GetCurrentFileMinorVersion()` | method | `unknown_return_t` **slot** | none | [553](../../../source-files/553-MarkupFileRead.cpp.md) |
-| `0x100919854` | `MarkupFileReader::MarkupFileReader()` | constructor | none | none | [553](../../../source-files/553-MarkupFileRead.cpp.md) |
-| `0x100919ad8` | `MarkupFileReader::~MarkupFileReader()` | destructor | none | none | [553](../../../source-files/553-MarkupFileRead.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1009175ac` | `MarkupFileReader::ReadCompressedFile(FinUString const&, ENIGMAFILE const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [553](../../../source-files/553-MarkupFileRead.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x1009176c0` | `MarkupFileReader::ReadMarkupFromZipArchive(ENIGMAFILE const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [553](../../../source-files/553-MarkupFileRead.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x100917b24` | `MarkupFileReader::ReadUncompressedFile(FinUString const&, ENIGMAFILE&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [553](../../../source-files/553-MarkupFileRead.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x100917bcc` | `MarkupFileReader::StartProgressBar(ENIGMAFILE&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [553](../../../source-files/553-MarkupFileRead.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x100917c9c` | `MarkupFileReader::ReadMarkup(ENIGMAFILE const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [553](../../../source-files/553-MarkupFileRead.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x100917db4` | `MarkupFileReader::DeleteInstance()` | method | `unknown_return_t` **slot** | none | [553](../../../source-files/553-MarkupFileRead.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x100917de8` | `MarkupFileReader::InitializeMarkupImport()` | method | `unknown_return_t` **slot** | none | [553](../../../source-files/553-MarkupFileRead.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x100917e18` | `MarkupFileReader::ProcessNodes()` | method | `unknown_return_t` **slot** | none | [553](../../../source-files/553-MarkupFileRead.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x100917ef4` | `MarkupFileReader::UnzipMarkup(ENIGMAFILE&, ENIGMAFILE&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [553](../../../source-files/553-MarkupFileRead.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x100918104` | `MarkupFileReader::DecryptMarkup(ENIGMAFILE&, ENIGMAFILE&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [553](../../../source-files/553-MarkupFileRead.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x1009182ec` | `MarkupFileReader::ReadScoreData(ENIGMAFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [553](../../../source-files/553-MarkupFileRead.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x100918410` | `MarkupFileReader::ReadContainerMarkup(FinString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [553](../../../source-files/553-MarkupFileRead.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x1009184b8` | `MarkupFileReader::ProcessContainerNodes()` | method | `unknown_return_t` **slot** | none | [553](../../../source-files/553-MarkupFileRead.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x100918830` | `MarkupFileReader::PopulateFileVersionInfo(unsigned char const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [553](../../../source-files/553-MarkupFileRead.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x100918ac4` | `MarkupFileReader::SetupMarkupElement(unsigned char const*, MarkupElement&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [553](../../../source-files/553-MarkupFileRead.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x100918b6c` | `MarkupFileReader::ProcessSegmentTagName(unsigned char const*, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [553](../../../source-files/553-MarkupFileRead.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x100918c90` | `MarkupFileReader::ProcessSegmentTag(unsigned char const*, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [553](../../../source-files/553-MarkupFileRead.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x100918d84` | `MarkupFileReader::ProcessNode(MarkupElement&, MarkupElement&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [553](../../../source-files/553-MarkupFileRead.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x100918efc` | `MarkupFileReader::CreateEnigmaDatabaseItem(MarkupElement&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [553](../../../source-files/553-MarkupFileRead.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x10091904c` | `MarkupFileReader::ProcessNodesForElement(MarkupElement&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [553](../../../source-files/553-MarkupFileRead.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x100919168` | `MarkupFileReader::FindScoreFile()` | method | `unknown_return_t` **slot** | none | [553](../../../source-files/553-MarkupFileRead.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x100919254` | `MarkupFileReader::UnwantedFilesPresent()` | method | `unknown_return_t` **slot** | none | [553](../../../source-files/553-MarkupFileRead.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x100919308` | `MarkupFileReader::CleanupCreatedTempFiles()` | method | `unknown_return_t` **slot** | none | [553](../../../source-files/553-MarkupFileRead.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x100919364` | `MarkupFileReader::CleanupCreatedTempFolders()` | method | `unknown_return_t` **slot** | none | [553](../../../source-files/553-MarkupFileRead.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x1009193b8` | `MarkupFileReader::AddEmbeddedGraphics(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [553](../../../source-files/553-MarkupFileRead.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x1009194e8` | `MarkupFileReader::AddPresets(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [553](../../../source-files/553-MarkupFileRead.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x100919678` | `MarkupFileReader::CreateEmbeddedGraphic(ENIGMAFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [553](../../../source-files/553-MarkupFileRead.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x100919764` | `MarkupFileReader::GetCurrentFileMajorVersion()` | method | `unknown_return_t` **slot** | none | [553](../../../source-files/553-MarkupFileRead.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x1009197b4` | `MarkupFileReader::IsCurrentFileFromFutureVersion()` | method | `unknown_return_t` **slot** | none | [553](../../../source-files/553-MarkupFileRead.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x100919804` | `MarkupFileReader::GetCurrentFileMinorVersion()` | method | `unknown_return_t` **slot** | none | [553](../../../source-files/553-MarkupFileRead.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x100919854` | `MarkupFileReader::MarkupFileReader()` | constructor | none | none | [553](../../../source-files/553-MarkupFileRead.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:553` |
+| `0x100919ad8` | `MarkupFileReader::~MarkupFileReader()` | destructor | none | none | [553](../../../source-files/553-MarkupFileRead.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:553` |
 
 ## Static members
 

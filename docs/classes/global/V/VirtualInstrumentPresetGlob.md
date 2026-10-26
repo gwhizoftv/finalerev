@@ -1,10 +1,14 @@
 # `VirtualInstrumentPresetGlob`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 2, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028f1390`, 4 slots in its first group | decoded vtable |
 | Base classes | `PresetGlob` (public) | typeinfo |
@@ -27,11 +31,11 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10056d3b4` | `VirtualInstrumentPresetGlob::SetGlob(ComponentInstanceRecord*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [313](../../../source-files/313-LyricMouse.cpp.md) |
-| `0x10056d4a4` | `VirtualInstrumentPresetGlob::~VirtualInstrumentPresetGlob()` | destructor | none | none | [313](../../../source-files/313-LyricMouse.cpp.md) |
-| `0x10056d518` | `VirtualInstrumentPresetGlob::SetGlob(unsigned char const*, unsigned long)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [313](../../../source-files/313-LyricMouse.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10056d3b4` | `VirtualInstrumentPresetGlob::SetGlob(ComponentInstanceRecord*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [313](../../../source-files/313-LyricMouse.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:313` |
+| `0x10056d4a4` | `VirtualInstrumentPresetGlob::~VirtualInstrumentPresetGlob()` | destructor | none | none | [313](../../../source-files/313-LyricMouse.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:313` |
+| `0x10056d518` | `VirtualInstrumentPresetGlob::SetGlob(unsigned char const*, unsigned long)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [313](../../../source-files/313-LyricMouse.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:313` |
 
 <a id="header"></a>
 
