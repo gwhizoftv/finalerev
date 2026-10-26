@@ -1,0 +1,340 @@
+{
+  "get_call_graph-0x10026ed1c": {
+    "evidence_id": "ev_5e0fa02b22143337b4222a5e6588a651ca2e98e129230f68e4c894a83d17f5fd",
+    "limitations": [
+      "Derived by an REA composed workflow.",
+      "Ghidra (ghidra 12.1.4) procedure_address, procedure_callees: Cancelling an active Ghidra request terminates its ephemeral database and discards session annotations. The selected target remains open; the next provider query imports the original artifact again.",
+      "Ghidra (ghidra 12.1.4) procedure_address, procedure_callees: Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.",
+      "Ghidra (ghidra 12.1.4) procedure_address, procedure_callees: The imported Program and temporary project are ephemeral and deleted on close. Annotation operations edit session database metadata; original executable bytes are never written.",
+      "Ghidra (ghidra 12.1.4) procedure_address, procedure_callees: The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.",
+      "Ghidra (ghidra 12.1.4) procedure_address, procedure_callees: macOS sessions require a matching executable Ghidra native decompiler; REA checks for it but does not build native components or change Gatekeeper quarantine state.",
+      "Ghidra (ghidra 12.1.4) procedure_address: External functions and local thunks are distinct; procedure metadata identifies both and preserves a thunk target when Ghidra resolves one."
+    ],
+    "request": {
+      "arguments": {
+        "address": "0x10026ed1c",
+        "direction": "forward"
+      },
+      "name": "get_call_graph"
+    },
+    "response_line": 69504,
+    "status": "captured"
+  },
+  "get_call_graph-0x10026ee68": {
+    "evidence_id": "ev_aef329d24a6cbb9e3efdd4536f4be5a06715f3e698b8515f26a01477a35b818e",
+    "limitations": [
+      "Derived by an REA composed workflow.",
+      "Ghidra (ghidra 12.1.4) procedure_address, procedure_callees: Cancelling an active Ghidra request terminates its ephemeral database and discards session annotations. The selected target remains open; the next provider query imports the original artifact again.",
+      "Ghidra (ghidra 12.1.4) procedure_address, procedure_callees: Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.",
+      "Ghidra (ghidra 12.1.4) procedure_address, procedure_callees: The imported Program and temporary project are ephemeral and deleted on close. Annotation operations edit session database metadata; original executable bytes are never written.",
+      "Ghidra (ghidra 12.1.4) procedure_address, procedure_callees: The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.",
+      "Ghidra (ghidra 12.1.4) procedure_address, procedure_callees: macOS sessions require a matching executable Ghidra native decompiler; REA checks for it but does not build native components or change Gatekeeper quarantine state.",
+      "Ghidra (ghidra 12.1.4) procedure_address: External functions and local thunks are distinct; procedure metadata identifies both and preserves a thunk target when Ghidra resolves one.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x100021338 to 0x100b275ac ___stack_chk_fail (external=false, thunk=true, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x1000213fc to 0x100020e98 __Z13HardGetStringiPci (external=false, thunk=false, hasNoReturn=false); fallthrough is excluded by Ghidra's flow model. The reason for the terminal flow is not established by this observation.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x100021458 to 0x100b275ac ___stack_chk_fail (external=false, thunk=true, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x10003928c to 0x100090b2c __ZN15EngineInterface13MB_ButtonList9AddButtonENS_13MB_ButtonRoleE (external=false, thunk=false, hasNoReturn=false); fallthrough is excluded by Ghidra's flow model. The reason for the terminal flow is not established by this observation.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x10007feb0 to 0x100b26f04 __ZNKSt3__120__vector_base_commonILb1EE20__throw_length_errorEv (external=false, thunk=true, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x100090c80 to 0x100b26f04 __ZNKSt3__120__vector_base_commonILb1EE20__throw_length_errorEv (external=false, thunk=true, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x100090ca4 to 0x100b26ee0 __Unwind_Resume (external=false, thunk=true, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x100090e94 to 0x100b27558 ___cxa_throw (external=false, thunk=true, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x10009127c to 0x100b27ad4 _objc_msgSend (external=false, thunk=true, hasNoReturn=false); fallthrough is excluded by Ghidra's flow model. The reason for the terminal flow is not established by this observation.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x100091680 to 0x100b27ad4 _objc_msgSend (external=false, thunk=true, hasNoReturn=false); fallthrough is excluded by Ghidra's flow model. The reason for the terminal flow is not established by this observation.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x10009a47c to 0x100b25fe0 _CFURLCreateWithString (external=false, thunk=true, hasNoReturn=false); fallthrough is excluded by Ghidra's flow model. The reason for the terminal flow is not established by this observation.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x1000c1c50 to 0x100b27ad4 _objc_msgSend (external=false, thunk=true, hasNoReturn=false); fallthrough is excluded by Ghidra's flow model. The reason for the terminal flow is not established by this observation.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x100108f34 to 0x100108f38 __Z21CopyAppStringResourcessbP10__CFBundle (external=false, thunk=false, hasNoReturn=false); fallthrough is excluded by Ghidra's flow model. The reason for the terminal flow is not established by this observation.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x1001090a0 to 0x100b27ad4 _objc_msgSend (external=false, thunk=true, hasNoReturn=false); fallthrough is excluded by Ghidra's flow model. The reason for the terminal flow is not established by this observation.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x10010cde0 to 0x100b275ac ___stack_chk_fail (external=false, thunk=true, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x10013ab54 to 0x100b27498 __ZdlPv (external=false, thunk=true, hasNoReturn=false); fallthrough is excluded by Ghidra's flow model. The reason for the terminal flow is not established by this observation.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x1001684f8 to 0x100b26f04 __ZNKSt3__120__vector_base_commonILb1EE20__throw_length_errorEv (external=false, thunk=true, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x1003175c0 to 0x100319928 __ZN3edb18TextUndoRecordList7EndEditEv (external=false, thunk=false, hasNoReturn=false); fallthrough is excluded by Ghidra's flow model. The reason for the terminal flow is not established by this observation.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x100317f34 to 0x1003170cc __ZN3edb19UndoTransactionList9StartEditEiN5ftool9FINTOOLIDEPKNS_8UndoDataEPKt (external=false, thunk=false, hasNoReturn=false); fallthrough is excluded by Ghidra's flow model. The reason for the terminal flow is not established by this observation.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x100318b7c to 0x10031a5ac __ZN3edb25SpecialEditUndoRecordList20MergeUndoTransactionERKS0_ (external=false, thunk=false, hasNoReturn=false); fallthrough is excluded by Ghidra's flow model. The reason for the terminal flow is not established by this observation.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x100318d68 to 0x100b26f04 __ZNKSt3__120__vector_base_commonILb1EE20__throw_length_errorEv (external=false, thunk=true, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x100318dd0 to 0x10031a864 __ZN3edb20PresetUndoRecordList22ReverseUndoTransactionEv (external=false, thunk=false, hasNoReturn=false); fallthrough is excluded by Ghidra's flow model. The reason for the terminal flow is not established by this observation.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x100319704 to 0x10031ac40 __ZN7FINLISTI17FinStrictSmartPtrIN3edb16DetailUndoRecordEEE4SortEPFiPKS3_S6_Eii (external=false, thunk=false, hasNoReturn=false); fallthrough is excluded by Ghidra's flow model. The reason for the terminal flow is not established by this observation.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x1003197a4 to 0x10031ac40 __ZN7FINLISTI17FinStrictSmartPtrIN3edb16DetailUndoRecordEEE4SortEPFiPKS3_S6_Eii (external=false, thunk=false, hasNoReturn=false); fallthrough is excluded by Ghidra's flow model. The reason for the terminal flow is not established by this observation.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x10031982c to 0x100320fe4 __ZN7FINLISTI17FinStrictSmartPtrIN3edb16DetailUndoRecordEEE11ResizeArrayEibb (external=false, thunk=false, hasNoReturn=false); fallthrough is excluded by Ghidra's flow model. The reason for the terminal flow is not established by this observation.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x1003198a8 to 0x100321cb8 __ZNSt3__16vectorIN3edb20GraphicUndoRecordPtrENS_9allocatorIS2_EEE13shrink_to_fitEv (external=false, thunk=false, hasNoReturn=false); fallthrough is excluded by Ghidra's flow model. The reason for the terminal flow is not established by this observation.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x100319924 to 0x100322468 __ZNSt3__16vectorIN3edb19PresetUndoRecordPtrENS_9allocatorIS2_EEE13shrink_to_fitEv (external=false, thunk=false, hasNoReturn=false); fallthrough is excluded by Ghidra's flow model. The reason for the terminal flow is not established by this observation.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x1003199ac to 0x100320fe4 __ZN7FINLISTI17FinStrictSmartPtrIN3edb16DetailUndoRecordEEE11ResizeArrayEibb (external=false, thunk=false, hasNoReturn=false); fallthrough is excluded by Ghidra's flow model. The reason for the terminal flow is not established by this observation.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x10031a36c to 0x100319668 __ZN3edb19OtherUndoRecordList7EndEditEv (external=false, thunk=false, hasNoReturn=false); fallthrough is excluded by Ghidra's flow model. The reason for the terminal flow is not established by this observation.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x10031a3f8 to 0x100319708 __ZN3edb20DetailUndoRecordList7EndEditEv (external=false, thunk=false, hasNoReturn=false); fallthrough is excluded by Ghidra's flow model. The reason for the terminal flow is not established by this observation.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x10031a674 to 0x100319668 __ZN3edb19OtherUndoRecordList7EndEditEv (external=false, thunk=false, hasNoReturn=false); fallthrough is excluded by Ghidra's flow model. The reason for the terminal flow is not established by this observation.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x10031a748 to 0x100319708 __ZN3edb20DetailUndoRecordList7EndEditEv (external=false, thunk=false, hasNoReturn=false); fallthrough is excluded by Ghidra's flow model. The reason for the terminal flow is not established by this observation.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x10031a74c to 0x100b275ac ___stack_chk_fail (external=false, thunk=true, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x10031a7a4 to 0x1003197a8 __ZN3edb19EntryUndoRecordList7EndEditEv (external=false, thunk=false, hasNoReturn=false); fallthrough is excluded by Ghidra's flow model. The reason for the terminal flow is not established by this observation.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x10031a7fc to 0x100319928 __ZN3edb18TextUndoRecordList7EndEditEv (external=false, thunk=false, hasNoReturn=false); fallthrough is excluded by Ghidra's flow model. The reason for the terminal flow is not established by this observation.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x10031a860 to 0x100319830 __ZN3edb21GraphicUndoRecordList7EndEditEv (external=false, thunk=false, hasNoReturn=false); fallthrough is excluded by Ghidra's flow model. The reason for the terminal flow is not established by this observation.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x10031a8c4 to 0x1003198ac __ZN3edb20PresetUndoRecordList7EndEditEv (external=false, thunk=false, hasNoReturn=false); fallthrough is excluded by Ghidra's flow model. The reason for the terminal flow is not established by this observation.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x10031b01c to 0x100320750 __ZNSt3__16vectorIhNS_9allocatorIhEEE6assignIPhEENS_9enable_ifIXaasr27__is_cpp17_forward_iteratorIT_EE5valuesr16is_constructibleIhNS_15iterator_traitsIS7_E9referenceEEE5valueEvE4typeES7_S7_ (external=false, thunk=false, hasNoReturn=false); fallthrough is excluded by Ghidra's flow model. The reason for the terminal flow is not established by this observation.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x10031cba8 to 0x10026df34 __ZN3edb8FinEntry5ClearEv (external=false, thunk=false, hasNoReturn=false); fallthrough is excluded by Ghidra's flow model. The reason for the terminal flow is not established by this observation.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x10031e284 to 0x10031e2c8 __ZN9FinVectorIN3edb21SpecialEditUndoRecordEE7AddItemERKS1_ (external=false, thunk=false, hasNoReturn=false); fallthrough is excluded by Ghidra's flow model. The reason for the terminal flow is not established by this observation.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x10031e298 to 0x10031e2c8 __ZN9FinVectorIN3edb21SpecialEditUndoRecordEE7AddItemERKS1_ (external=false, thunk=false, hasNoReturn=false); fallthrough is excluded by Ghidra's flow model. The reason for the terminal flow is not established by this observation.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x10031e2ac to 0x10031e2c8 __ZN9FinVectorIN3edb21SpecialEditUndoRecordEE7AddItemERKS1_ (external=false, thunk=false, hasNoReturn=false); fallthrough is excluded by Ghidra's flow model. The reason for the terminal flow is not established by this observation.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x10031e2c4 to 0x10031e2c8 __ZN9FinVectorIN3edb21SpecialEditUndoRecordEE7AddItemERKS1_ (external=false, thunk=false, hasNoReturn=false); fallthrough is excluded by Ghidra's flow model. The reason for the terminal flow is not established by this observation.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x10031e40c to 0x100b26f04 __ZNKSt3__120__vector_base_commonILb1EE20__throw_length_errorEv (external=false, thunk=true, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x10031e410 to 0x10031f108 __ZNSt3__1L20__throw_length_errorEPKc (external=false, thunk=false, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x10031ef34 to 0x10031ef68 __ZNSt3__16vectorIN3edb20GraphicUndoRecordPtrENS_9allocatorIS2_EEE8__appendEm (external=false, thunk=false, hasNoReturn=false); fallthrough is excluded by Ghidra's flow model. The reason for the terminal flow is not established by this observation.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x10031f05c to 0x100b26f04 __ZNKSt3__120__vector_base_commonILb1EE20__throw_length_errorEv (external=false, thunk=true, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x10031f060 to 0x10031f108 __ZNSt3__1L20__throw_length_errorEPKc (external=false, thunk=false, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x10031f138 to 0x100b27558 ___cxa_throw (external=false, thunk=true, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x10031f2f8 to 0x10031f32c __ZNSt3__16vectorIN3edb19PresetUndoRecordPtrENS_9allocatorIS2_EEE8__appendEm (external=false, thunk=false, hasNoReturn=false); fallthrough is excluded by Ghidra's flow model. The reason for the terminal flow is not established by this observation.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x10031f420 to 0x100b26f04 __ZNKSt3__120__vector_base_commonILb1EE20__throw_length_errorEv (external=false, thunk=true, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x10031f424 to 0x10031f108 __ZNSt3__1L20__throw_length_errorEPKc (external=false, thunk=false, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x100320158 to 0x100b26f04 __ZNKSt3__120__vector_base_commonILb1EE20__throw_length_errorEv (external=false, thunk=true, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x10032067c to 0x100b26f04 __ZNKSt3__120__vector_base_commonILb1EE20__throw_length_errorEv (external=false, thunk=true, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x100320870 to 0x100b26f04 __ZNKSt3__120__vector_base_commonILb1EE20__throw_length_errorEv (external=false, thunk=true, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x100320c00 to 0x100320c48 __ZNSt3__16vectorIN3edb15UndoTransactionENS_9allocatorIS2_EEE8__appendEm (external=false, thunk=false, hasNoReturn=false); fallthrough is excluded by Ghidra's flow model. The reason for the terminal flow is not established by this observation.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x100320d8c to 0x100b26f04 __ZNKSt3__120__vector_base_commonILb1EE20__throw_length_errorEv (external=false, thunk=true, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x100320ec4 to 0x10031f108 __ZNSt3__1L20__throw_length_errorEPKc (external=false, thunk=false, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x100321bbc to 0x100b26f04 __ZNKSt3__120__vector_base_commonILb1EE20__throw_length_errorEv (external=false, thunk=true, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x100321d30 to 0x10031f108 __ZNSt3__1L20__throw_length_errorEPKc (external=false, thunk=false, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x100321e4c to 0x100b26f04 __ZNKSt3__120__vector_base_commonILb1EE20__throw_length_errorEv (external=false, thunk=true, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x100321e50 to 0x10031f108 __ZNSt3__1L20__throw_length_errorEPKc (external=false, thunk=false, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x100322050 to 0x100b26f04 __ZNKSt3__120__vector_base_commonILb1EE20__throw_length_errorEv (external=false, thunk=true, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x100322054 to 0x10031f108 __ZNSt3__1L20__throw_length_errorEPKc (external=false, thunk=false, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x100322058 to 0x10031f108 __ZNSt3__1L20__throw_length_errorEPKc (external=false, thunk=false, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x10032236c to 0x100b26f04 __ZNKSt3__120__vector_base_commonILb1EE20__throw_length_errorEv (external=false, thunk=true, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x1003224e0 to 0x10031f108 __ZNSt3__1L20__throw_length_errorEPKc (external=false, thunk=false, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x1003225fc to 0x100b26f04 __ZNKSt3__120__vector_base_commonILb1EE20__throw_length_errorEv (external=false, thunk=true, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x100322600 to 0x10031f108 __ZNSt3__1L20__throw_length_errorEPKc (external=false, thunk=false, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x100322800 to 0x100b26f04 __ZNKSt3__120__vector_base_commonILb1EE20__throw_length_errorEv (external=false, thunk=true, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x100322804 to 0x10031f108 __ZNSt3__1L20__throw_length_errorEPKc (external=false, thunk=false, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x100322808 to 0x10031f108 __ZNSt3__1L20__throw_length_errorEPKc (external=false, thunk=false, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x10047cdb0 to 0x100b275ac ___stack_chk_fail (external=false, thunk=true, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x10047cfd8 to 0x10047cfe8 __Z33SetCurrentEnigmaDocumentDirtyFlag10EDIRTYFLAG (external=false, thunk=false, hasNoReturn=false); fallthrough is excluded by Ghidra's flow model. The reason for the terminal flow is not established by this observation.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x10047d028 to 0x100091268 __ZN8Document30EnigmaDocumentDirtyFlagChangedE10EDIRTYFLAG (external=false, thunk=false, hasNoReturn=false); fallthrough is excluded by Ghidra's flow model. The reason for the terminal flow is not established by this observation.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x10047debc to 0x10047dec0 __ZN3edb28SetEnigmaDocumentTransactionEsj (external=false, thunk=false, hasNoReturn=false); fallthrough is excluded by Ghidra's flow model. The reason for the terminal flow is not established by this observation.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x10047df60 to 0x100b275ac ___stack_chk_fail (external=false, thunk=true, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x10047e0cc to 0x100b275ac ___stack_chk_fail (external=false, thunk=true, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return."
+    ],
+    "request": {
+      "arguments": {
+        "address": "0x10026ee68",
+        "direction": "forward"
+      },
+      "name": "get_call_graph"
+    },
+    "response_line": 69505,
+    "status": "captured"
+  },
+  "get_call_graph-0x1002713f4": {
+    "evidence_id": "ev_30052b85aa780431c9f5b686e2055a1345cc4e8b4d9f0610b1f53b798c45457b",
+    "limitations": [
+      "Derived by an REA composed workflow.",
+      "Ghidra (ghidra 12.1.4) procedure_address, procedure_callees: Cancelling an active Ghidra request terminates its ephemeral database and discards session annotations. The selected target remains open; the next provider query imports the original artifact again.",
+      "Ghidra (ghidra 12.1.4) procedure_address, procedure_callees: Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.",
+      "Ghidra (ghidra 12.1.4) procedure_address, procedure_callees: The imported Program and temporary project are ephemeral and deleted on close. Annotation operations edit session database metadata; original executable bytes are never written.",
+      "Ghidra (ghidra 12.1.4) procedure_address, procedure_callees: The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.",
+      "Ghidra (ghidra 12.1.4) procedure_address, procedure_callees: macOS sessions require a matching executable Ghidra native decompiler; REA checks for it but does not build native components or change Gatekeeper quarantine state.",
+      "Ghidra (ghidra 12.1.4) procedure_address: External functions and local thunks are distinct; procedure metadata identifies both and preserves a thunk target when Ghidra resolves one.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x100271444 to 0x100b2736c __ZNSt3__15mutex6unlockEv (external=false, thunk=true, hasNoReturn=false); fallthrough is excluded by Ghidra's flow model. The reason for the terminal flow is not established by this observation.",
+      "Ghidra (ghidra 12.1.4) procedure_callees: Ghidra Listing reports a terminal call at 0x100271a84 to 0x100271a88 __ZN5emidi9MIDIQUEUE24previousMarkerIfPossibleINSt3__13mapIiNS_10MIDIPACKETENS2_4lessIiEENS2_9allocatorINS2_4pairIKiS4_EEEEEEEENT_8iteratorERSD_SE_ (external=false, thunk=false, hasNoReturn=false); fallthrough is excluded by Ghidra's flow model. The reason for the terminal flow is not established by this observation."
+    ],
+    "request": {
+      "arguments": {
+        "address": "0x1002713f4",
+        "direction": "forward"
+      },
+      "name": "get_call_graph"
+    },
+    "response_line": 69506,
+    "status": "captured"
+  },
+  "read_function_instructions-0x10026ecbc": {
+    "evidence_id": "ev_3d455c22a43a471be7d53030b56dcb399361f56111ae72e5c9e39c03b6619345",
+    "limitations": [
+      "The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.",
+      "The imported Program and temporary project are ephemeral and deleted on close. Annotation operations edit session database metadata; original executable bytes are never written.",
+      "Cancelling an active Ghidra request terminates its ephemeral database and discards session annotations. The selected target remains open; the next provider query imports the original artifact again.",
+      "Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.",
+      "This fast path reads only the requested function and does not invoke the decompiler or whole-program string/name inventories.",
+      "Instruction text is Ghidra-specific and does not claim textual equivalence with Hopper output.",
+      "macOS sessions require a matching executable Ghidra native decompiler; REA checks for it but does not build native components or change Gatekeeper quarantine state."
+    ],
+    "request": {
+      "arguments": {
+        "procedure": "0x10026ecbc"
+      },
+      "name": "read_function_instructions"
+    },
+    "response_line": 69507,
+    "status": "captured"
+  },
+  "read_function_instructions-0x10026ed1c": {
+    "evidence_id": "ev_e6d05b36b0a28ce9f5b8a34ae742f8b793392c6a46577f1dc7a19278a6677c1c",
+    "limitations": [
+      "The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.",
+      "The imported Program and temporary project are ephemeral and deleted on close. Annotation operations edit session database metadata; original executable bytes are never written.",
+      "Cancelling an active Ghidra request terminates its ephemeral database and discards session annotations. The selected target remains open; the next provider query imports the original artifact again.",
+      "Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.",
+      "This fast path reads only the requested function and does not invoke the decompiler or whole-program string/name inventories.",
+      "Instruction text is Ghidra-specific and does not claim textual equivalence with Hopper output.",
+      "macOS sessions require a matching executable Ghidra native decompiler; REA checks for it but does not build native components or change Gatekeeper quarantine state."
+    ],
+    "request": {
+      "arguments": {
+        "procedure": "0x10026ed1c"
+      },
+      "name": "read_function_instructions"
+    },
+    "response_line": 69508,
+    "status": "captured"
+  },
+  "read_function_instructions-0x10026edb8": {
+    "evidence_id": "ev_f2340ea191279790b3bc3ba38af0bd739e7fec481b3dcb81598e6d43b35a81ee",
+    "limitations": [
+      "The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.",
+      "The imported Program and temporary project are ephemeral and deleted on close. Annotation operations edit session database metadata; original executable bytes are never written.",
+      "Cancelling an active Ghidra request terminates its ephemeral database and discards session annotations. The selected target remains open; the next provider query imports the original artifact again.",
+      "Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.",
+      "This fast path reads only the requested function and does not invoke the decompiler or whole-program string/name inventories.",
+      "Instruction text is Ghidra-specific and does not claim textual equivalence with Hopper output.",
+      "macOS sessions require a matching executable Ghidra native decompiler; REA checks for it but does not build native components or change Gatekeeper quarantine state."
+    ],
+    "request": {
+      "arguments": {
+        "procedure": "0x10026edb8"
+      },
+      "name": "read_function_instructions"
+    },
+    "response_line": 69509,
+    "status": "captured"
+  },
+  "read_function_instructions-0x10026ee68": {
+    "evidence_id": "ev_882f4a0843f1f389abc9bbf65ab1d714e3286d3747af61d0111f1d1482007319",
+    "limitations": [
+      "The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.",
+      "The imported Program and temporary project are ephemeral and deleted on close. Annotation operations edit session database metadata; original executable bytes are never written.",
+      "Cancelling an active Ghidra request terminates its ephemeral database and discards session annotations. The selected target remains open; the next provider query imports the original artifact again.",
+      "Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.",
+      "This fast path reads only the requested function and does not invoke the decompiler or whole-program string/name inventories.",
+      "Instruction text is Ghidra-specific and does not claim textual equivalence with Hopper output.",
+      "macOS sessions require a matching executable Ghidra native decompiler; REA checks for it but does not build native components or change Gatekeeper quarantine state."
+    ],
+    "request": {
+      "arguments": {
+        "procedure": "0x10026ee68"
+      },
+      "name": "read_function_instructions"
+    },
+    "response_line": 69510,
+    "status": "captured"
+  },
+  "read_function_instructions-0x1002713f4": {
+    "evidence_id": "ev_aeb0cd7e6ff069eb79d1c7cbe0afe233bf2ab28a1201d2e75b82f4e32fb75559",
+    "limitations": [
+      "The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.",
+      "The imported Program and temporary project are ephemeral and deleted on close. Annotation operations edit session database metadata; original executable bytes are never written.",
+      "Cancelling an active Ghidra request terminates its ephemeral database and discards session annotations. The selected target remains open; the next provider query imports the original artifact again.",
+      "Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.",
+      "This fast path reads only the requested function and does not invoke the decompiler or whole-program string/name inventories.",
+      "Instruction text is Ghidra-specific and does not claim textual equivalence with Hopper output.",
+      "Ghidra Listing reports a terminal call at 0x100271444 to 0x100b2736c __ZNSt3__15mutex6unlockEv (external=false, thunk=true, hasNoReturn=false); fallthrough is excluded by Ghidra's flow model. The reason for the terminal flow is not established by this observation.",
+      "macOS sessions require a matching executable Ghidra native decompiler; REA checks for it but does not build native components or change Gatekeeper quarantine state."
+    ],
+    "request": {
+      "arguments": {
+        "procedure": "0x1002713f4"
+      },
+      "name": "read_function_instructions"
+    },
+    "response_line": 69511,
+    "status": "captured"
+  },
+  "read_function_instructions-0x10027145c": {
+    "evidence_id": "ev_3a2e153d93300cb91f25f33c8b4c86e158e7e1f695d29b344f2a7a2abd83f8b0",
+    "limitations": [
+      "The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.",
+      "The imported Program and temporary project are ephemeral and deleted on close. Annotation operations edit session database metadata; original executable bytes are never written.",
+      "Cancelling an active Ghidra request terminates its ephemeral database and discards session annotations. The selected target remains open; the next provider query imports the original artifact again.",
+      "Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.",
+      "This fast path reads only the requested function and does not invoke the decompiler or whole-program string/name inventories.",
+      "Instruction text is Ghidra-specific and does not claim textual equivalence with Hopper output.",
+      "macOS sessions require a matching executable Ghidra native decompiler; REA checks for it but does not build native components or change Gatekeeper quarantine state."
+    ],
+    "request": {
+      "arguments": {
+        "procedure": "0x10027145c"
+      },
+      "name": "read_function_instructions"
+    },
+    "response_line": 69512,
+    "status": "captured"
+  },
+  "read_function_instructions-0x100271728": {
+    "evidence_id": "ev_8c47e3c1057490c12081956888add81884b391835a18882031763c00b5e8f074",
+    "limitations": [
+      "The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.",
+      "The imported Program and temporary project are ephemeral and deleted on close. Annotation operations edit session database metadata; original executable bytes are never written.",
+      "Cancelling an active Ghidra request terminates its ephemeral database and discards session annotations. The selected target remains open; the next provider query imports the original artifact again.",
+      "Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.",
+      "This fast path reads only the requested function and does not invoke the decompiler or whole-program string/name inventories.",
+      "Instruction text is Ghidra-specific and does not claim textual equivalence with Hopper output.",
+      "macOS sessions require a matching executable Ghidra native decompiler; REA checks for it but does not build native components or change Gatekeeper quarantine state."
+    ],
+    "request": {
+      "arguments": {
+        "procedure": "0x100271728"
+      },
+      "name": "read_function_instructions"
+    },
+    "response_line": 69513,
+    "status": "captured"
+  },
+  "resolve_native_call_targets-0x100271424": {
+    "evidence_id": "ev_2e5ea72d6704828bcbdf02093c2a5f7ab19d93e81fda7a12015a02109430a3cb",
+    "limitations": [
+      "The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.",
+      "The imported Program and temporary project are ephemeral and deleted on close. Annotation operations edit session database metadata; original executable bytes are never written.",
+      "Cancelling an active Ghidra request terminates its ephemeral database and discards session annotations. The selected target remains open; the next provider query imports the original artifact again.",
+      "Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.",
+      "macOS sessions require a matching executable Ghidra native decompiler; REA checks for it but does not build native components or change Gatekeeper quarantine state."
+    ],
+    "request": {
+      "arguments": {
+        "address": "0x100271424"
+      },
+      "name": "resolve_native_call_targets"
+    },
+    "response_line": 69514,
+    "status": "captured"
+  },
+  "resolve_native_call_targets-0x100271430": {
+    "evidence_id": "ev_f6d8f46e207bbf813c9da3e7402d731c8478112e88b87613de32ae009c020dc4",
+    "limitations": [
+      "The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.",
+      "The imported Program and temporary project are ephemeral and deleted on close. Annotation operations edit session database metadata; original executable bytes are never written.",
+      "Cancelling an active Ghidra request terminates its ephemeral database and discards session annotations. The selected target remains open; the next provider query imports the original artifact again.",
+      "Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.",
+      "macOS sessions require a matching executable Ghidra native decompiler; REA checks for it but does not build native components or change Gatekeeper quarantine state."
+    ],
+    "request": {
+      "arguments": {
+        "address": "0x100271430"
+      },
+      "name": "resolve_native_call_targets"
+    },
+    "response_line": 69515,
+    "status": "captured"
+  },
+  "resolve_native_call_targets-0x100271444": {
+    "evidence_id": "ev_605e1728da5921ca4b9e1736c718fe3fd6141cfca22785c8d23d2c58ef03fe9e",
+    "limitations": [
+      "The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.",
+      "The imported Program and temporary project are ephemeral and deleted on close. Annotation operations edit session database metadata; original executable bytes are never written.",
+      "Cancelling an active Ghidra request terminates its ephemeral database and discards session annotations. The selected target remains open; the next provider query imports the original artifact again.",
+      "Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.",
+      "macOS sessions require a matching executable Ghidra native decompiler; REA checks for it but does not build native components or change Gatekeeper quarantine state."
+    ],
+    "request": {
+      "arguments": {
+        "address": "0x100271444"
+      },
+      "name": "resolve_native_call_targets"
+    },
+    "response_line": 69516,
+    "status": "captured"
+  }
+}
