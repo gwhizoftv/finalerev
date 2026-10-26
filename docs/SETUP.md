@@ -277,7 +277,7 @@ five-client integration gate.
 **Current direction, issue #40 (2026-10-26): C++ and Objective-C, using
 Objective-C++ at their boundary.** Use Apple's Clang/macOS SDK with CMake and
 Ninja, with a generated Xcode project available for IDE work. The application
-source tree, targets, and architecture will be decided through coord. The
+source tree, targets, and implementation plan will be decided through coord. The
 initial workspace checks the toolchain; it does not implement a replacement
 viewer or port the score model.
 
@@ -286,6 +286,52 @@ The Swift package and investigation decoder are preserved in
 builds/checks; `sh scripts/check.sh --with-swift-archive` explicitly builds and
 tests the archive and compiles the decoder. Historical fixture verification
 still uses that decoder. See section 3 for native build commands.
+
+### Native playback architecture
+
+**Owner decision, 2026-10-26: playback uses Audio Units (AU), targeting Apple's
+sampler and Wallander NotePerformer.** The
+[playback roadmap](ROADMAP.md#native-playback-strategy) defines the milestones
+and acceptance checks. These are planned capabilities, not implemented ones.
+
+Keep score interpretation and performance-event generation in the C++ core.
+Use an Objective-C++ boundary to Apple's audio APIs: `AVAudioEngine` for audio
+processing/output, `AVAudioUnitSampler` for the initial Apple instrument, and
+`AVAudioSequencer` for scheduled MIDI tracks. The host must also be able to
+discover and instantiate third-party AU instruments, expose their editors,
+route events/audio, and save/restore their state. Apple's
+[AU hosting example](https://developer.apple.com/documentation/audiotoolbox/incorporating-audio-effects-and-instruments)
+is a starting reference. Select the initial sound bank and verify availability
+and distribution terms during implementation; the API choice does not select
+sound content.
+
+NotePerformer is the planned expressive performance option. Its
+[Finale integration](https://www.noteperformer.com/?page=support_finale)
+uses AU, but depends on instrument assignments and performance instructions
+from the notation host. Confirm the requirements for our host with Wallander
+and validate them in a prototype, including transport state and latency
+handling. No new-host compatibility, generic MIDI sufficiency, or reuse of
+Finale's Human Playback implementation is assumed. The Apple playback path
+must work without NotePerformer installed. VST hosting and alternative audio
+frameworks are deferred; no new audio dependency is selected by this decision.
+
+The document and preferences should own the following data:
+
+| Owner | Persistent data and contract |
+| --- | --- |
+| Musical score | Instrument identity, clefs, transposition, written notes/durations, voices, ties, and expressive notation remain authoritative, independently of playback availability. |
+| Note/entry performance records | MIDI-related velocity, onset, and duration overrides refer to stable musical IDs. Generate scheduled MIDI events from the score plus overrides; rebuild derived events after edits/undo rather than maintain a second authoritative copy of the notes. |
+| Document playback configuration | AU component and instance identities, instrument assignments, MIDI channels, event/audio routing, volume/pan/mute/solo, tempo/controller timelines, and opaque AU state. Instruments may share an instance; retain those relationships. |
+| Imported Finale source | Preserve playback records and `presets/*.preset` payloads even when their meaning is unsupported. Retained Finale bytes are not assumed to be loadable AU state; conversion needs separate evidence. |
+| Application preferences | Machine-specific audio device and buffer settings. Missing hardware or plug-ins must not erase document assignments or prevent notation editing. |
+
+ScoreManager and Audio/MIDI-style controls must edit the same configuration.
+Implement notation instrument controls even before audio is available. Keep
+note-specific performance overrides, document routing, and machine preferences
+distinct in our native persistence design; neither an XML nor a binary encoding
+is selected here. Reloading a document without a required plug-in must preserve
+its identity/state, report its unavailable status, and allow explicit
+reassignment without silently overwriting the saved configuration.
 
 ### Earlier Swift decision (historical)
 
@@ -539,7 +585,7 @@ Before expanding the prototype, resolve these product questions:
 | --- | --- |
 | Notation and layout | Which score features, engraving rules, linked parts, pagination, printing, and exports define the first useful release? |
 | Fonts | Which notation/text fonts and metrics are required, and which can be distributed? |
-| Playback and MIDI | What playback semantics, instruments, timing, device support, and import/export fidelity are in scope? |
+| Playback and MIDI | AU hosting with Apple auditioning and planned NotePerformer integration is selected; see the [playback roadmap](ROADMAP.md#native-playback-strategy). Sound-bank selection, supported performance semantics, host compatibility, timing, and imported-preset fidelity still need validation. |
 | Accessibility | How will score navigation, keyboard editing and assistive technology expose musical structure? |
 | Performance | Which representative large scores set parsing, layout, memory and interaction budgets? |
 | Packaging | What deployment target, signing, notarization, updates and sandbox/file-access behavior will distribution need? |

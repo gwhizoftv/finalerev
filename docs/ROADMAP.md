@@ -1,12 +1,75 @@
-# Roadmap: the `.musx` format, segment by segment
+# Roadmap: native playback and `.musx` coverage
 
-This document maps each part of a Finale `.musx` file to its status in the
-[archived Swift prototype](../archive/swift/README.md), and preserves the
-unfinished implementation steps for reference. Issue #40 moves active
-development toward C++ and Objective-C; coord will decide the new application
-structure and implementation plan.
-[PROCESS.md](PROCESS.md) decides *whether* import, edit and create are
-feasible. The steps below describe the Swift prototype's original roadmap.
+This document records the current native playback strategy and preserves the
+[archived Swift prototype's](../archive/swift/README.md) `.musx` coverage and
+unfinished steps. Issue #40 moves active development toward C++ and
+Objective-C; coord will decide the application structure and implementation
+plan. [PROCESS.md](PROCESS.md) records the Finale import/edit/create
+feasibility process.
+
+## Native playback strategy
+
+**Owner decision, 2026-10-26: use Audio Units (AU) for macOS playback, with
+Apple's instruments for initial auditioning and NotePerformer as a planned
+performance integration.** This is a development direction; neither playback
+path is implemented in the replacement app. VST hosting is outside the initial
+playback scope.
+
+| Target | Role | Integration status |
+| --- | --- | --- |
+| Apple Audio Units | Initial note auditioning and passage playback using `AVAudioUnitSampler`, `AVAudioEngine`, and `AVAudioSequencer`; choose an instrument/sound bank during implementation | Planned; validate on the selected macOS deployment target |
+| Wallander NotePerformer AU | Expressive score performance using an installed NotePerformer instrument | Planned; compatibility with our new host is unverified and requires investigation with Wallander and a host prototype |
+
+Apple documents [AU hosting](https://developer.apple.com/documentation/audiotoolbox/incorporating-audio-effects-and-instruments),
+the [sampler](https://developer.apple.com/documentation/avfaudio/avaudiounitsampler),
+and [MIDI sequencing](https://developer.apple.com/documentation/avfaudio/avaudiosequencer).
+Wallander's [Finale guide](https://www.noteperformer.com/?page=support_finale)
+uses AU on macOS and describes sound maps, MIDI controls, and Human Playback
+integration. Its [listed supported applications](https://www.noteperformer.com/)
+do not include our app. Loading an AU alone does not establish NotePerformer
+compatibility. Investigate that integration early; Apple playback must remain
+usable independently of its outcome.
+
+### Playback milestones
+
+1. **Preserve settings while building import, editing, and saving.** Keep
+   notation instrument identity separate from playback assignments. Retain
+   imported playback records and opaque presets, with unsupported mappings
+   identified. Define persistent note IDs, performance overrides, AU instance
+   state, and routing as described in the
+   [native playback architecture](SETUP.md#native-playback-architecture).
+2. **Apple auditioning and basic transport.** Start with a piano instrument
+   and note auditioning, then selected-passage play/stop and tempo control.
+   Validate sounding pitch/transposition, effective durations, ties, and
+   supported tuplets. The archived raw tuplet projection does not yet provide
+   effective timing. Declare unsupported performance features explicitly.
+3. **ScoreManager and AU settings.** Use a shared settings model for instrument
+   assignments, instance/channel routing, volume, pan, mute/solo, plug-in
+   editors, and saved AU state. Restore document settings after reopening and
+   preserve unavailable instruments without preventing score editing.
+4. **NotePerformer integration.** Establish host requirements with Wallander,
+   then validate instrument selection, dynamics/articulation mappings,
+   transport reporting, read-ahead/latency compensation, and state restoration
+   against specified NotePerformer/macOS versions. Do not claim support until
+   that path is demonstrated. Wallander marks the historical Finale playback
+   cursor and note-entry delay issues as resolved in Finale 26.3.1 and 26,
+   respectively; they motivate host tests, not claims of current Finale bugs.
+
+Later playback work includes broader repeat/ending interpretation, expression
+coverage, and advanced performance controls. AU hosting supplies instruments;
+the app still owns translating its score into correctly timed performance
+events. Keep that translation independent of the selected AU.
+
+Playback acceptance must cover edit/undo regenerating the expected events,
+play/stop without stuck notes, saved routing/state round trips, and missing
+plug-ins. NotePerformer additionally needs audible articulation/dynamic checks
+and playback-cursor synchronization. These are future checks, not executed
+results.
+
+## Archived Swift prototype
+
+The coverage tables and original next steps below describe the archived Swift
+prototype, not the implementation status of the native playback strategy.
 
 The archived slice is read-only.
 
