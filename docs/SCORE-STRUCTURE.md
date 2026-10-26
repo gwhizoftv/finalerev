@@ -19,6 +19,10 @@ come from the existing [roadmap](ROADMAP.md), and the previously corroborated
 load path remains in [PROCESS-RESULTS.md](PROCESS-RESULTS.md#targeted-static-analysis).
 No new Ghidra analysis or runtime score experiment was performed here.
 
+The companion [live score memory graph](SCORE-MEMORY-GRAPH.md) records separate
+runtime captures, instruction correlations and edit/Undo/view experiments,
+with explicit evidence levels and unresolved mappings.
+
 Read the chapters in visual order: page → system/staff → signatures → measure →
 entry/note → editing tool. This is a reading order, not a claim that persistent
 music is owned by a page. The existing model keeps a staff's identity across
