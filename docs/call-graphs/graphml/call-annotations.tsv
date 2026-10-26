@@ -1,0 +1,7 @@
+subject	property	value	evidence
+0x1002713f4	stores its argument	the double argument is stored at this+0xa0; the member name and the latency units are unknown	str d8, [x20, #0xa0] at 0x100271418, where d8 = d0 (0x100271404) and x20 = this (0x100271408)
+0x1002713f4	mutex member	a std::mutex at this+0x48; the member name is unknown	add x19, x0, #0x48 at 0x10027140c is passed to std::mutex::lock at 0x100271414 and to std::mutex::unlock at 0x100271444
+0x100271414	locks	the mutex at this+0x48	mov x0, x19 at 0x100271410, where x19 = this+0x48
+0x100271424	second argument	this+0xa8, a std::map by the parameter type; which of the two folded aliases applies is unknown	add x1, x20, #0xa8 at 0x10027141c
+0x100271430	second argument	this+0x88, a std::map by the parameter type; which of the two folded aliases applies is unknown	add x1, x20, #0x88 at 0x100271428
+0x100271444	unlocks by tail transfer	the mutex at this+0x48	mov x0, x19 at 0x100271434, then b to the std::mutex::unlock import stub

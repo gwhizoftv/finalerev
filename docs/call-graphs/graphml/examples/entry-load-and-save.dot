@@ -1,0 +1,21 @@
+digraph "entry load and save" {
+  rankdir=LR;
+  node [shape=box, fontname="Helvetica", fontsize=10];
+  edge [fontname="Helvetica", fontsize=9];
+  "0x10026de10" [label="edb::FinEntry::operator=(edb::FinEntry const&)\n0x10026de10\nclass edb::FinEntry"];
+  "0x10026e378" [label="edb::eDocList::LoadEntry(int, HENTRY&) const\n0x10026e378\nclass edb::eDocList"];
+  "0x10026ecbc" [label="edb::EntryRecordList::LoadEntry(int, edb::FinEntry&) const\n0x10026ecbc\nclass edb::EntryRecordList", style=filled, fillcolor="#e8f0fe"];
+  "0x10026ed1c" [label="edb::EntryRecordList::LoadEntry(int, HENTRY&) const\n0x10026ed1c\nclass edb::EntryRecordList", style=filled, fillcolor="#e8f0fe"];
+  "0x10026edb8" [label="HENTRY::ConvertFinEntry(int, edb::FinEntry const&)\n0x10026edb8\nclass HENTRY", style=filled, fillcolor="#e8f0fe"];
+  "0x100b26ee0" [label="import __Unwind_Resume\n0x100b26ee0", style=dashed];
+  "0x100b2748c" [label="import __ZdaPv\n0x100b2748c", style=dashed];
+  "0x100b27648" [label="import _bzero\n0x100b27648", style=dashed];
+  "0x10026e378" -> "0x10026ed1c" [label="0x10026e3c4 tail-call", style=dashed];
+  "0x10026ecbc" -> "0x10026de10" [label="0x10026ed0c direct-call"];
+  "0x10026ed1c" -> "0x10026ecbc" [label="0x10026ed50 direct-call"];
+  "0x10026ed1c" -> "0x10026edb8" [label="0x10026ed68 direct-call"];
+  "0x10026ed1c" -> "0x100b2748c" [label="0x10026ed7c direct-call"];
+  "0x10026ed1c" -> "0x100b2748c" [label="0x10026edac direct-call"];
+  "0x10026ed1c" -> "0x100b26ee0" [label="0x10026edb4 direct-call"];
+  "0x10026edb8" -> "0x100b27648" [label="0x10026ee5c direct-call"];
+}
