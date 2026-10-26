@@ -72,6 +72,7 @@ grep -q '](docs/PROCESS.md)' README.md || fail "README.md does not link docs/PRO
 PYTHONDONTWRITEBYTECODE=1 python3 scripts/test_score_structure.py --structure-only || fail "score structure checks"
 
 # Investigation checks use synthetic data and a fake UI; never drive the desktop.
+PYTHONDONTWRITEBYTECODE=1 python3 scripts/finale-memory.py --help >/dev/null || fail "memory capture helper imports/CLI"
 PYTHONDONTWRITEBYTECODE=1 python3 scripts/test_finale_fixtures.py || fail "fixture validator tests"
 node --test scripts/finale-gui.test.mjs || fail "GUI ownership guard tests"
 

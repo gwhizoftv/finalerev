@@ -69,6 +69,13 @@ check jdk "java is $host_arch" has_arch "$JAVA_HOME/bin/java" "$host_arch"
 check ghidra analyzeHeadless test -x "$GHIDRA_INSTALL_DIR/support/analyzeHeadless"
 check ghidra "application.version=$GHIDRA_VERSION" grep -qx "application.version=$GHIDRA_VERSION" "$GHIDRA_INSTALL_DIR/Ghidra/application.properties"
 
+# Read-only capture prerequisites. The live smoke test is explicit, never part
+# of a toolchain check: it requires an observed disposable document in Finale.
+for tool in sample vmmap heap leaks csrutil; do
+  check capture "$tool available" test -x "/usr/bin/$tool"
+done
+check capture "helper imports/CLI" env PYTHONDONTWRITEBYTECODE=1 python3 "$here/finale-memory.py" --help
+
 # The release ships natives only for linux_x86_64/win_x86_64; expect an arm64
 # counterpart of each Linux one. Only the decompiler is required for analysis.
 if [[ "$host_arch" == arm64 ]]; then
