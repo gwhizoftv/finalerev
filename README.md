@@ -15,8 +15,15 @@ setup.
 The development direction is **C++ and Objective-C**, with Objective-C++
 available where the languages meet. **CMake + Ninja** provide command-line
 builds with Apple's Clang/macOS SDK; CMake can also generate an Xcode project.
-The application source tree, targets, and architecture will be decided through
+The application source tree, targets, and implementation plan will be decided through
 coord. There is no replacement application yet.
+
+The [playback strategy](docs/ROADMAP.md#native-playback-strategy) is **Audio
+Units (AU)**: Apple's sampler for initial auditioning and planned
+**NotePerformer** integration for expressive performance. NotePerformer
+compatibility with our new host remains to be established. The
+[architecture notes](docs/SETUP.md#native-playback-architecture) describe
+performance events, instrument routing, and saved plug-in state.
 
 Install the build tools with `brew install cmake ninja`, then run:
 
