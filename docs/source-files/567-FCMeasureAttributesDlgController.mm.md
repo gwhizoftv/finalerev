@@ -13,6 +13,8 @@
 | Linkage | hidden 1, file-local 48 |
 | Main owners | `FCMeasureAttributesDlgController` 40, (unqualified) 7, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1, `LOCKMEAS` 1 |
 | Cold parts at the end of the code | 5 (268 bytes) |
+| Signatures | parameter types for 43, return types for 41; see [record layouts](record-layouts.md) |
+| Objective-C classes | [`FCMeasureAttributesDlgController`](objective-c-classes.md#class-FCMeasureAttributesDlgController) |
 | Data placed here | 21 objects: file-local static 21 |
 | Data bytes | 0 exact, plus at most 344 more |
 | Exception tables | 4 (196 bytes) |
@@ -22,57 +24,57 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x10097c8e0` | 52 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController initWithWindow:]` |
-| `0x10097c914` | 52 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController initWithWindowNibName:]` |
-| `0x10097c948` | 584 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController windowDidLoad]` |
-| `0x10097cb90` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` |
-| `0x10097cc2c` | 376 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController dealloc]` |
-| `0x10097cda4` | 16 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController setMeasureAttributeData:]` |
-| `0x10097cdb4` | 464 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController initMeasureAttributesDialog]` |
-| `0x10097cf84` | 208 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController setupSingleMeasureMode]` |
-| `0x10097d054` | 452 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController installMeasureSettingsWithStartMeasure:endMeasure:multiple:resetAll:forValidation:]` |
-| `0x10097d218` | 1,876 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController extractMeasureSettings]` |
-| `0x10097d96c` | 92 | method | hidden | `LOCKMEAS::Sweep(short&)` |
-| `0x10097d9c8` | 2,192 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController setupOneMSPEC:reset:]` |
-| `0x10097e258` | 492 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController validateMeasureRange:]` |
-| `0x10097e444` | 356 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController onCustomBarSelect:]` |
-| `0x10097e5a8` | 308 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController onBarlineButtonSelect:]` |
-| `0x10097e6dc` | 356 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController onLeftCustomBarSelect:]` |
-| `0x10097e840` | 204 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController onLeftBarlineButtonSelect:]` |
-| `0x10097e90c` | 100 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController onChangeWidthCheck:]` |
-| `0x10097e970` | 100 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController onAddWidthCheck:]` |
-| `0x10097e9d4` | 80 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController onShowFullNamesCheck:]` |
-| `0x10097ea24` | 204 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController onStepperValueChange:]` |
-| `0x10097eaf0` | 16 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController onCancel:]` |
-| `0x10097eb00` | 492 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController onOK:]` |
-| `0x10097ecec` | 12 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController onHelp:]` |
-| `0x10097ecf8` | 1,184 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController controlTextDidChange:]` |
-| `0x10097f198` | 324 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController setNonMeasureNumberControlsEnabled:]` |
-| `0x10097f2dc` | 168 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController controlTextDidEndEditing:]` |
-| `0x10097f384` | 92 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController control:didFailToFormatString:errorDescription:]` |
-| `0x10097f3e0` | 276 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController isValidMeasureNumber:measNumber:]` |
-| `0x10097f4f4` | 92 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController isValidNumber:]` |
-| `0x10097f550` | 100 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController isValidDecimal:]` |
-| `0x10097f5b4` | 364 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController isValidDimension:allowNegative:]` |
-| `0x10097f720` | 16 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController lastValidWidth]` |
-| `0x10097f730` | 12 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController setLastValidWidth:]` |
-| `0x10097f73c` | 16 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController lastValidAddWidth]` |
-| `0x10097f74c` | 12 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController setLastValidAddWidth:]` |
-| `0x10097f758` | 16 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController lastValidChangeMeasure]` |
-| `0x10097f768` | 12 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController setLastValidChangeMeasure:]` |
-| `0x10097f774` | 16 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController lastValidBeginExtraSpace]` |
-| `0x10097f784` | 12 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController setLastValidBeginExtraSpace:]` |
-| `0x10097f790` | 16 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController lastValidEndExtraSpace]` |
-| `0x10097f7a0` | 12 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController setLastValidEndExtraSpace:]` |
-| `0x10097f7ac` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x10097f7bc` | 24 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x10097f7d4` | 16 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x10097f7e4` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
-| `0x10097f7ec` | 12 | C function | file-local | `_OUTLINED_FUNCTION_4` |
-| `0x10097f7f8` | 8 | C function | file-local | `_OUTLINED_FUNCTION_5` |
-| `0x10097f800` | 552 | static initializer | file-local | `__GLOBAL__sub_I_FCMeasureAttributesDlgController.mm` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x10097c8e0` | 52 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController initWithWindow:]` | `id` | initWithWindow: `id` |
+| `0x10097c914` | 52 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController initWithWindowNibName:]` | `id` | initWithWindowNibName: `id` |
+| `0x10097c948` | 584 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController windowDidLoad]` | `void` | none |
+| `0x10097cb90` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` |
+| `0x10097cc2c` | 376 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController dealloc]` | `void` | none |
+| `0x10097cda4` | 16 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController setMeasureAttributeData:]` | `void` | setMeasureAttributeData: `struct MSATT_DATA *` (layout: [MSATT_DATA](record-layouts.md#layout-MSATT_DATA)) |
+| `0x10097cdb4` | 464 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController initMeasureAttributesDialog]` | `void` | none |
+| `0x10097cf84` | 208 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController setupSingleMeasureMode]` | `void` | none |
+| `0x10097d054` | 452 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController installMeasureSettingsWithStartMeasure:endMeasure:multiple:resetAll:forValidation:]` | `void` | installMeasureSettingsWithStartMeasure: `short`<br>endMeasure: `short`<br>multiple: `short`<br>resetAll: `bool`<br>forValidation: `bool` |
+| `0x10097d218` | 1,876 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController extractMeasureSettings]` | `void` | none |
+| `0x10097d96c` | 92 | method | hidden | `LOCKMEAS::Sweep(short&)` | — | 1. `short&` |
+| `0x10097d9c8` | 2,192 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController setupOneMSPEC:reset:]` | `void` | setupOneMSPEC: `const struct MSPEC *` (layout: [MSPEC](record-layouts.md#layout-MSPEC))<br>reset: `bool` |
+| `0x10097e258` | 492 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController validateMeasureRange:]` | `void` | validateMeasureRange: `bool` |
+| `0x10097e444` | 356 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController onCustomBarSelect:]` | `void` | onCustomBarSelect: `id` |
+| `0x10097e5a8` | 308 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController onBarlineButtonSelect:]` | `void` | onBarlineButtonSelect: `id` |
+| `0x10097e6dc` | 356 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController onLeftCustomBarSelect:]` | `void` | onLeftCustomBarSelect: `id` |
+| `0x10097e840` | 204 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController onLeftBarlineButtonSelect:]` | `void` | onLeftBarlineButtonSelect: `id` |
+| `0x10097e90c` | 100 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController onChangeWidthCheck:]` | `void` | onChangeWidthCheck: `id` |
+| `0x10097e970` | 100 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController onAddWidthCheck:]` | `void` | onAddWidthCheck: `id` |
+| `0x10097e9d4` | 80 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController onShowFullNamesCheck:]` | `void` | onShowFullNamesCheck: `id` |
+| `0x10097ea24` | 204 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController onStepperValueChange:]` | `void` | onStepperValueChange: `id` |
+| `0x10097eaf0` | 16 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController onCancel:]` | `void` | onCancel: `id` |
+| `0x10097eb00` | 492 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController onOK:]` | `void` | onOK: `id` |
+| `0x10097ecec` | 12 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController onHelp:]` | `void` | onHelp: `id` |
+| `0x10097ecf8` | 1,184 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController controlTextDidChange:]` | `void` | controlTextDidChange: `id` |
+| `0x10097f198` | 324 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController setNonMeasureNumberControlsEnabled:]` | `void` | setNonMeasureNumberControlsEnabled: `bool` |
+| `0x10097f2dc` | 168 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController controlTextDidEndEditing:]` | `void` | controlTextDidEndEditing: `id` |
+| `0x10097f384` | 92 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController control:didFailToFormatString:errorDescription:]` | `bool` | control: `id`<br>didFailToFormatString: `id`<br>errorDescription: `id` |
+| `0x10097f3e0` | 276 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController isValidMeasureNumber:measNumber:]` | `bool` | isValidMeasureNumber: `id`<br>measNumber: `short *` |
+| `0x10097f4f4` | 92 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController isValidNumber:]` | `bool` | isValidNumber: `id` |
+| `0x10097f550` | 100 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController isValidDecimal:]` | `bool` | isValidDecimal: `id` |
+| `0x10097f5b4` | 364 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController isValidDimension:allowNegative:]` | `bool` | isValidDimension: `id`<br>allowNegative: `bool` |
+| `0x10097f720` | 16 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController lastValidWidth]` | `id` | none |
+| `0x10097f730` | 12 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController setLastValidWidth:]` | `void` | setLastValidWidth: `id` |
+| `0x10097f73c` | 16 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController lastValidAddWidth]` | `id` | none |
+| `0x10097f74c` | 12 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController setLastValidAddWidth:]` | `void` | setLastValidAddWidth: `id` |
+| `0x10097f758` | 16 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController lastValidChangeMeasure]` | `id` | none |
+| `0x10097f768` | 12 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController setLastValidChangeMeasure:]` | `void` | setLastValidChangeMeasure: `id` |
+| `0x10097f774` | 16 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController lastValidBeginExtraSpace]` | `id` | none |
+| `0x10097f784` | 12 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController setLastValidBeginExtraSpace:]` | `void` | setLastValidBeginExtraSpace: `id` |
+| `0x10097f790` | 16 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController lastValidEndExtraSpace]` | `id` | none |
+| `0x10097f7a0` | 12 | Objective-C method | file-local | `-[FCMeasureAttributesDlgController setLastValidEndExtraSpace:]` | `void` | setLastValidEndExtraSpace: `id` |
+| `0x10097f7ac` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x10097f7bc` | 24 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x10097f7d4` | 16 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x10097f7e4` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
+| `0x10097f7ec` | 12 | C function | file-local | `_OUTLINED_FUNCTION_4` | — | — |
+| `0x10097f7f8` | 8 | C function | file-local | `_OUTLINED_FUNCTION_5` | — | — |
+| `0x10097f800` | 552 | static initializer | file-local | `__GLOBAL__sub_I_FCMeasureAttributesDlgController.mm` | `void` | none |
 
 ## Cold parts at the end of the code
 

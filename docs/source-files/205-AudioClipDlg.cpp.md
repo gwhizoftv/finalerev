@@ -13,6 +13,7 @@
 | Linkage | hidden 12, file-local 6 |
 | Main owners | (unqualified) 16, `edlg` 2 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 18, return types for 1; see [record layouts](record-layouts.md) |
 | Data placed here | 30 objects: file-local static 29, qualified variable 1 |
 | Data bytes | 0 exact, plus at most 372 more |
 | Exception tables | 6 (376 bytes) |
@@ -21,26 +22,26 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x100370264` | 20 | C++ function | hidden | `GetAudioPlayThru()` |
-| `0x100370278` | 12 | C++ function | hidden | `SetAudioPlayThru(PLAYTHRU_TYPE)` |
-| `0x100370284` | 12 | C++ function | hidden | `GetAudioRecordingLatency()` |
-| `0x100370290` | 12 | C++ function | hidden | `SetAudioRecordingLatency(int)` |
-| `0x10037029c` | 12 | C++ function | hidden | `GetAudioInputReverbType()` |
-| `0x1003702a8` | 12 | C++ function | hidden | `SetAudioInputReverbType(short)` |
-| `0x1003702b4` | 12 | C++ function | hidden | `GetAudioInputReverbLevel()` |
-| `0x1003702c0` | 12 | C++ function | hidden | `SetAudioInputReverbLevel(short)` |
-| `0x1003702cc` | 164 | C++ function | hidden | `AudioClipAttributes()` |
-| `0x100370370` | 712 | namespace function | hidden | `edlg::AudioClipAttributesDialog(EWND, short, short, short)` |
-| `0x100370638` | 108 | C++ function | hidden | `ReplaceSingleAudioClipWarning(short)` |
-| `0x1003706a4` | 6,220 | namespace function | file-local | `edlg::AudioClipAttributesBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x100371ef0` | 48 | C++ function | hidden | `MillisecondsToSamples(int, float)` |
-| `0x100371f20` | 296 | C++ function | file-local | `GetAudioFileInfo(XFile&, float&, int&, int&, int&, int&)` |
-| `0x100372048` | 284 | C++ function | file-local | `SetDlgItemAudioFileType(EDLG, short, int)` |
-| `0x100372164` | 816 | C++ function | file-local | `SetDlgItemAudioFileFormat(EDLG, short, int, int, float, int)` |
-| `0x100372494` | 172 | C++ function | file-local | `GetDlgItemMeasPoint(EDLG, short, MeasPoint&)` |
-| `0x100372540` | 560 | static initializer | file-local | `__GLOBAL__sub_I_AudioClipDlg.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100370264` | 20 | C++ function | hidden | `GetAudioPlayThru()` | — | none |
+| `0x100370278` | 12 | C++ function | hidden | `SetAudioPlayThru(PLAYTHRU_TYPE)` | — | 1. `PLAYTHRU_TYPE` |
+| `0x100370284` | 12 | C++ function | hidden | `GetAudioRecordingLatency()` | — | none |
+| `0x100370290` | 12 | C++ function | hidden | `SetAudioRecordingLatency(int)` | — | 1. `int` |
+| `0x10037029c` | 12 | C++ function | hidden | `GetAudioInputReverbType()` | — | none |
+| `0x1003702a8` | 12 | C++ function | hidden | `SetAudioInputReverbType(short)` | — | 1. `short` |
+| `0x1003702b4` | 12 | C++ function | hidden | `GetAudioInputReverbLevel()` | — | none |
+| `0x1003702c0` | 12 | C++ function | hidden | `SetAudioInputReverbLevel(short)` | — | 1. `short` |
+| `0x1003702cc` | 164 | C++ function | hidden | `AudioClipAttributes()` | — | none |
+| `0x100370370` | 712 | namespace function | hidden | `edlg::AudioClipAttributesDialog(EWND, short, short, short)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `short`<br>3. `short`<br>4. `short` |
+| `0x100370638` | 108 | C++ function | hidden | `ReplaceSingleAudioClipWarning(short)` | — | 1. `short` |
+| `0x1003706a4` | 6,220 | namespace function | file-local | `edlg::AudioClipAttributesBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x100371ef0` | 48 | C++ function | hidden | `MillisecondsToSamples(int, float)` | — | 1. `int`<br>2. `float` |
+| `0x100371f20` | 296 | C++ function | file-local | `GetAudioFileInfo(XFile&, float&, int&, int&, int&, int&)` | — | 1. `XFile&`<br>2. `float&`<br>3. `int&`<br>4. `int&`<br>5. `int&`<br>6. `int&` |
+| `0x100372048` | 284 | C++ function | file-local | `SetDlgItemAudioFileType(EDLG, short, int)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `int` |
+| `0x100372164` | 816 | C++ function | file-local | `SetDlgItemAudioFileFormat(EDLG, short, int, int, float, int)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `int`<br>4. `int`<br>5. `float`<br>6. `int` |
+| `0x100372494` | 172 | C++ function | file-local | `GetDlgItemMeasPoint(EDLG, short, MeasPoint&)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `MeasPoint&` |
+| `0x100372540` | 560 | static initializer | file-local | `__GLOBAL__sub_I_AudioClipDlg.cpp` | `void` | none |
 
 ## Data in binary order
 

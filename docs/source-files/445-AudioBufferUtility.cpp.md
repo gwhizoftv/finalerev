@@ -13,6 +13,7 @@
 | Linkage | hidden 6, file-local 1 |
 | Main owners | (unqualified) 6, `juce::AudioBuffer<float>` 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 7, return types for 1; see [record layouts](record-layouts.md) |
 | Data placed here | 1 object: qualified variable 1 |
 | Data bytes | 0 exact, plus at most 7 more |
 | Exception tables | 0 (0 bytes) |
@@ -21,15 +22,15 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x10076a568` | 256 | C++ function | hidden | `AdditiveMix(ahLibFConv::ahAudioBuffer&, ahLibFConv::ahAudioBuffer&, int, int, int, bool)` |
-| `0x10076a668` | 112 | C++ function | hidden | `AudioBufferSilence(ahLibFConv::ahAudioBuffer&)` |
-| `0x10076a6d8` | 228 | C++ function | hidden | `AdditiveMix(juce::AudioBuffer<float>&, juce::AudioBuffer<float>&, int, int, int, bool)` |
-| `0x10076a7bc` | 88 | C++ function | hidden | `UnguardedCopyBufferToBuffer(juce::AudioBuffer<float>&, ahLibFConv::ahAudioBuffer&)` |
-| `0x10076a814` | 100 | C++ function | hidden | `AudioBufferSilence(juce::AudioBuffer<float>&)` |
-| `0x10076a878` | 176 | library | hidden | `juce::AudioBuffer<float>::allocateChannels(float* const*, int)` |
-| `0x10076a928` | 12 | static initializer | file-local | `__GLOBAL__sub_I_AudioBufferUtility.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x10076a568` | 256 | C++ function | hidden | `AdditiveMix(ahLibFConv::ahAudioBuffer&, ahLibFConv::ahAudioBuffer&, int, int, int, bool)` | — | 1. `ahLibFConv::ahAudioBuffer&`<br>2. `ahLibFConv::ahAudioBuffer&`<br>3. `int`<br>4. `int`<br>5. `int`<br>6. `bool` |
+| `0x10076a668` | 112 | C++ function | hidden | `AudioBufferSilence(ahLibFConv::ahAudioBuffer&)` | — | 1. `ahLibFConv::ahAudioBuffer&` |
+| `0x10076a6d8` | 228 | C++ function | hidden | `AdditiveMix(juce::AudioBuffer<float>&, juce::AudioBuffer<float>&, int, int, int, bool)` | — | 1. `juce::AudioBuffer<float>&`<br>2. `juce::AudioBuffer<float>&`<br>3. `int`<br>4. `int`<br>5. `int`<br>6. `bool` |
+| `0x10076a7bc` | 88 | C++ function | hidden | `UnguardedCopyBufferToBuffer(juce::AudioBuffer<float>&, ahLibFConv::ahAudioBuffer&)` | — | 1. `juce::AudioBuffer<float>&`<br>2. `ahLibFConv::ahAudioBuffer&` |
+| `0x10076a814` | 100 | C++ function | hidden | `AudioBufferSilence(juce::AudioBuffer<float>&)` | — | 1. `juce::AudioBuffer<float>&` |
+| `0x10076a878` | 176 | library | hidden | `juce::AudioBuffer<float>::allocateChannels(float* const*, int)` | — | 1. `float* const*`<br>2. `int` |
+| `0x10076a928` | 12 | static initializer | file-local | `__GLOBAL__sub_I_AudioBufferUtility.cpp` | `void` | none |
 
 ## Data in binary order
 

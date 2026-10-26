@@ -13,6 +13,7 @@
 | Linkage | hidden 23, file-local 8 |
 | Main owners | `fcdlg::FCTrackChannelMappingToStavesDialog` 14, `edlg` 8, `MIDI_TRKSLOT_DATA` 4, `TrackChannelDlgTable` 2, `MidiFile` 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 31, return types for 8; see [record layouts](record-layouts.md) |
 | Data placed here | 36 objects: file-local static 22, qualified variable 8, typeinfo 2, typeinfo name 2, vtable 2 |
 | Data bytes | 917 exact, plus at most 424 more |
 | Exception tables | 7 (484 bytes) |
@@ -21,39 +22,39 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x100671190` | 2,644 | namespace function | file-local | `edlg::MIDITrackSlotBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x100671be4` | 140 | constructor | hidden | `fcdlg::FCTrackChannelMappingToStavesDialog::FCTrackChannelMappingToStavesDialog(EWND)` |
-| `0x100671c70` | 4 | method | hidden | `fcdlg::FCTrackChannelMappingToStavesDialog::DoDataExchange(void*)` |
-| `0x100671c74` | 184 | method | hidden | `fcdlg::FCTrackChannelMappingToStavesDialog::OnWM_COMMAND(int, int, long, long)` |
-| `0x100671d2c` | 1,420 | method | hidden | `fcdlg::FCTrackChannelMappingToStavesDialog::OnLoad()` |
-| `0x1006722b8` | 576 | method | hidden | `fcdlg::FCTrackChannelMappingToStavesDialog::OnSave()` |
-| `0x1006724f8` | 388 | method | hidden | `fcdlg::FCTrackChannelMappingToStavesDialog::OnSetDist()` |
-| `0x10067267c` | 112 | method | hidden | `fcdlg::FCTrackChannelMappingToStavesDialog::OnAutoTrack()` |
-| `0x1006726ec` | 112 | method | hidden | `fcdlg::FCTrackChannelMappingToStavesDialog::OnAutoChan()` |
-| `0x10067275c` | 132 | method | hidden | `fcdlg::FCTrackChannelMappingToStavesDialog::OnSweep()` |
-| `0x1006727e0` | 348 | method | hidden | `fcdlg::FCTrackChannelMappingToStavesDialog::OnDblclkList()` |
-| `0x10067293c` | 120 | method | hidden | `fcdlg::FCTrackChannelMappingToStavesDialog::OnInitDialog()` |
-| `0x1006729b4` | 1,588 | method | hidden | `fcdlg::FCTrackChannelMappingToStavesDialog::BuildList()` |
-| `0x100672fe8` | 260 | method | hidden | `MidiFile::MIDITrackInfoDialog(EWND, short, AUTO_SETUP_PERCUSSION const&)` |
-| `0x1006730ec` | 68 | destructor | hidden | `fcdlg::FCTrackChannelMappingToStavesDialog::~FCTrackChannelMappingToStavesDialog()` |
-| `0x100673130` | 712 | namespace function | file-local | `edlg::MIDITrackSweepBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x1006733f8` | 192 | namespace function | hidden | `edlg::DPatch2Split(EWND, escrb::SPLIT_TYPE, MIDI_TRKSLOT&)` |
-| `0x1006734b8` | 132 | constructor | hidden | `MIDI_TRKSLOT_DATA::MIDI_TRKSLOT_DATA()` |
-| `0x10067353c` | 144 | method | hidden | `MIDI_TRKSLOT_DATA::ReverseBytes()` |
-| `0x1006735cc` | 856 | method | hidden | `MIDI_TRKSLOT_DATA::EncodeText(TEXT_ENCODING, ENCODETEXT_DATA&)` |
-| `0x100673924` | 892 | method | hidden | `MIDI_TRKSLOT_DATA::Read(ENIGMAFILE&, int&)` |
-| `0x100673ca0` | 48 | constructor | hidden | `MIDI_TRKSLOT::MIDI_TRKSLOT()` |
-| `0x100673cd0` | 72 | destructor | hidden | `fcdlg::FCTrackChannelMappingToStavesDialog::~FCTrackChannelMappingToStavesDialog()` |
-| `0x100673d18` | 136 | namespace function | file-local | `edlg::GetTrack(EDLG, short)` |
-| `0x100673da0` | 24 | destructor | hidden | `TrackChannelDlgTable::~TrackChannelDlgTable()` |
-| `0x100673db8` | 40 | destructor | hidden | `TrackChannelDlgTable::~TrackChannelDlgTable()` |
-| `0x100673de0` | 672 | namespace function | file-local | `edlg::MIDIActiveSplitBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x100674080` | 716 | namespace function | file-local | `edlg::MIDIMultipleSplitBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x10067434c` | 892 | namespace function | file-local | `edlg::MIDIPassiveSplitBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x1006746c8` | 1,220 | namespace function | file-local | `edlg::MIDIFilterChannelsBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x100674b8c` | 616 | static initializer | file-local | `__GLOBAL__sub_I_TMIDIDLG.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100671190` | 2,644 | namespace function | file-local | `edlg::MIDITrackSlotBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x100671be4` | 140 | constructor | hidden | `fcdlg::FCTrackChannelMappingToStavesDialog::FCTrackChannelMappingToStavesDialog(EWND)` | none (constructor) | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
+| `0x100671c70` | 4 | method | hidden | `fcdlg::FCTrackChannelMappingToStavesDialog::DoDataExchange(void*)` | — | 1. `void*` |
+| `0x100671c74` | 184 | method | hidden | `fcdlg::FCTrackChannelMappingToStavesDialog::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
+| `0x100671d2c` | 1,420 | method | hidden | `fcdlg::FCTrackChannelMappingToStavesDialog::OnLoad()` | — | none |
+| `0x1006722b8` | 576 | method | hidden | `fcdlg::FCTrackChannelMappingToStavesDialog::OnSave()` | — | none |
+| `0x1006724f8` | 388 | method | hidden | `fcdlg::FCTrackChannelMappingToStavesDialog::OnSetDist()` | — | none |
+| `0x10067267c` | 112 | method | hidden | `fcdlg::FCTrackChannelMappingToStavesDialog::OnAutoTrack()` | — | none |
+| `0x1006726ec` | 112 | method | hidden | `fcdlg::FCTrackChannelMappingToStavesDialog::OnAutoChan()` | — | none |
+| `0x10067275c` | 132 | method | hidden | `fcdlg::FCTrackChannelMappingToStavesDialog::OnSweep()` | — | none |
+| `0x1006727e0` | 348 | method | hidden | `fcdlg::FCTrackChannelMappingToStavesDialog::OnDblclkList()` | — | none |
+| `0x10067293c` | 120 | method | hidden | `fcdlg::FCTrackChannelMappingToStavesDialog::OnInitDialog()` | — | none |
+| `0x1006729b4` | 1,588 | method | hidden | `fcdlg::FCTrackChannelMappingToStavesDialog::BuildList()` | — | none |
+| `0x100672fe8` | 260 | method | hidden | `MidiFile::MIDITrackInfoDialog(EWND, short, AUTO_SETUP_PERCUSSION const&)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `short`<br>3. `AUTO_SETUP_PERCUSSION const&` |
+| `0x1006730ec` | 68 | destructor | hidden | `fcdlg::FCTrackChannelMappingToStavesDialog::~FCTrackChannelMappingToStavesDialog()` | none (destructor) | none |
+| `0x100673130` | 712 | namespace function | file-local | `edlg::MIDITrackSweepBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x1006733f8` | 192 | namespace function | hidden | `edlg::DPatch2Split(EWND, escrb::SPLIT_TYPE, MIDI_TRKSLOT&)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `escrb::SPLIT_TYPE`<br>3. `MIDI_TRKSLOT&` |
+| `0x1006734b8` | 132 | constructor | hidden | `MIDI_TRKSLOT_DATA::MIDI_TRKSLOT_DATA()` | none (constructor) | none |
+| `0x10067353c` | 144 | method | hidden | `MIDI_TRKSLOT_DATA::ReverseBytes()` | — | none |
+| `0x1006735cc` | 856 | method | hidden | `MIDI_TRKSLOT_DATA::EncodeText(TEXT_ENCODING, ENCODETEXT_DATA&)` | — | 1. `TEXT_ENCODING`<br>2. `ENCODETEXT_DATA&` |
+| `0x100673924` | 892 | method | hidden | `MIDI_TRKSLOT_DATA::Read(ENIGMAFILE&, int&)` | — | 1. `ENIGMAFILE&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE))<br>2. `int&` |
+| `0x100673ca0` | 48 | constructor | hidden | `MIDI_TRKSLOT::MIDI_TRKSLOT()` | none (constructor) | none |
+| `0x100673cd0` | 72 | destructor | hidden | `fcdlg::FCTrackChannelMappingToStavesDialog::~FCTrackChannelMappingToStavesDialog()` | none (destructor) | none |
+| `0x100673d18` | 136 | namespace function | file-local | `edlg::GetTrack(EDLG, short)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short` |
+| `0x100673da0` | 24 | destructor | hidden | `TrackChannelDlgTable::~TrackChannelDlgTable()` | none (destructor) | none |
+| `0x100673db8` | 40 | destructor | hidden | `TrackChannelDlgTable::~TrackChannelDlgTable()` | none (destructor) | none |
+| `0x100673de0` | 672 | namespace function | file-local | `edlg::MIDIActiveSplitBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x100674080` | 716 | namespace function | file-local | `edlg::MIDIMultipleSplitBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x10067434c` | 892 | namespace function | file-local | `edlg::MIDIPassiveSplitBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x1006746c8` | 1,220 | namespace function | file-local | `edlg::MIDIFilterChannelsBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x100674b8c` | 616 | static initializer | file-local | `__GLOBAL__sub_I_TMIDIDLG.CPP` | `void` | none |
 
 ## Data in binary order
 

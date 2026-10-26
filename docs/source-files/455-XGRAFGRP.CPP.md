@@ -13,6 +13,7 @@
 | Linkage | hidden 38, file-local 1 |
 | Main owners | `GraphicGroup` 26, (unqualified) 5, `edraw` 3, `MetafileGraphic` 3, `XGraphic` 2 |
 | Cold parts at the end of the code | 1 (64 bytes) |
+| Signatures | parameter types for 39, return types for 8; see [record layouts](record-layouts.md) |
 | Data placed here | 33 objects: file-local static 21, qualified variable 3, typeinfo 3, typeinfo name 3, vtable 3 |
 | Data bytes | 413 exact, plus at most 360 more |
 | Exception tables | 7 (196 bytes) |
@@ -21,47 +22,47 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x10077cd04` | 4 | namespace function | hidden | `edraw::DrawRepeatPass(short, int, int, bool)` |
-| `0x10077cd08` | 524 | namespace function | hidden | `edraw::DrawMultipleGraphicRepeatPasses(int, int, short, bool, bool)` |
-| `0x10077cf14` | 396 | namespace function | hidden | `edraw::DrawMultipleTextRepeatPasses(int, int, short, bool)` |
-| `0x10077d0a0` | 12 | C++ function | hidden | `GetDoCacheGraphics()` |
-| `0x10077d0ac` | 12 | C++ function | hidden | `SetDoCacheGraphics(bool)` |
-| `0x10077d0b8` | 24 | C++ function | hidden | `CurrentGraphicGroup()` |
-| `0x10077d0d0` | 72 | C++ function | hidden | `DrawMeasureBasedGraphics(short, short)` |
-| `0x10077d118` | 276 | method | hidden | `GraphicGroup::DrawSet(GraphicID const&, short, short)` |
-| `0x10077d22c` | 136 | constructor | hidden | `GraphicGroup::GraphicGroup()` |
-| `0x10077d2b4` | 4 | constructor | hidden | `GraphicGroup::GraphicGroup()` |
-| `0x10077d2b8` | 232 | destructor | hidden | `GraphicGroup::~GraphicGroup()` |
-| `0x10077d3a0` | 4 | destructor | hidden | `GraphicGroup::~GraphicGroup()` |
-| `0x10077d3a4` | 20 | destructor | hidden | `GraphicGroup::~GraphicGroup()` |
-| `0x10077d3b8` | 208 | method | hidden | `GraphicGroup::DeleteGraphic(XGraphic&, bool, bool)` |
-| `0x10077d488` | 332 | method | hidden | `GraphicGroup::SearchCache(GraphicID const&, short)` |
-| `0x10077d5d4` | 228 | method | hidden | `GraphicGroup::DeCache(XGraphic const&)` |
-| `0x10077d6b8` | 244 | method | hidden | `GraphicGroup::StartChange(XGraphic const&, TGRAPHIC const&, GraphicID const*, bool, bool)` |
-| `0x10077d7ac` | 16 | method | hidden | `GraphicGroup::EndChange(XGraphic const&, TGRAPHIC const&, GraphicID const*, bool, bool)` |
-| `0x10077d7bc` | 292 | method | hidden | `GraphicGroup::Cache(XGraphic const&)` |
-| `0x10077d8e0` | 336 | method | hidden | `GraphicGroup::PurgeCache(short const*)` |
-| `0x10077da30` | 48 | method | hidden | `GraphicGroup::NextGraphic(ListItem*, bool)` |
-| `0x10077da60` | 60 | method | hidden | `GraphicGroup::ClearCache() const` |
-| `0x10077da9c` | 28 | method | hidden | `GraphicGroup::ClearObjectIDs()` |
-| `0x10077dab8` | 280 | method | hidden | `GraphicGroup::DeCacheCompanions(XGraphic const&, bool)` |
-| `0x10077dbd0` | 8 | method | hidden | `GraphicGroup::DeCacheUnselectedInvisibleGraphics()` |
-| `0x10077dbd8` | 108 | method | hidden | `GraphicGroup::Draw(GraphicID const&, short, short, int, int, int, int)` |
-| `0x10077dc44` | 136 | method | hidden | `GraphicGroup::LoadGraphic(GraphicID const&, short, short, EHPOINT const&)` |
-| `0x10077dccc` | 168 | method | hidden | `GraphicGroup::LoadExistingGraphic(GraphicID const&, short, short, EHPOINT const&)` |
-| `0x10077dd74` | 176 | method | hidden | `GraphicGroup::MakeGraphic(EWND, GraphicID const&, short, short, EHPOINT const&, XFile*)` |
-| `0x10077de24` | 88 | method | hidden | `GraphicGroup::MakeGraphic(EWND, GraphicID const&, short, short, TGRAPHIC&, EHPOINT const&, XFile*)` |
-| `0x10077de7c` | 164 | method | hidden | `GraphicGroup::MakeNewGraphic(EWND, GraphicID const&, short, short, TGRAPHIC&, XFile*, EHPOINT const&)` |
-| `0x10077df20` | 408 | method | hidden | `GraphicGroup::CreateGraphic(XFile*, TGRAPHIC const&, GraphicID const&, short, short, EHPOINT const&)` |
-| `0x10077e0b8` | 52 | method | hidden | `GraphicGroup::InstallEditObject(SelectionGroup&)` |
-| `0x10077e0ec` | 4 | destructor | hidden | `MetafileGraphic::~MetafileGraphic()`<br>also `NativeGraphic::~NativeGraphic()` |
-| `0x10077e0f0` | 20 | destructor | hidden | `MetafileGraphic::~MetafileGraphic()`<br>also `NativeGraphic::~NativeGraphic()` |
-| `0x10077e104` | 24 | method | hidden | `MetafileGraphic::IsTypeInLineage(ReportObjectType) const` |
-| `0x10077e11c` | 8 | method | hidden | `XGraphic::GetObjectTool() const` |
-| `0x10077e124` | 72 | method | hidden | `XGraphic::Clone() const` |
-| `0x10077e16c` | 512 | static initializer | file-local | `__GLOBAL__sub_I_XGRAFGRP.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x10077cd04` | 4 | namespace function | hidden | `edraw::DrawRepeatPass(short, int, int, bool)` | — | 1. `short`<br>2. `int`<br>3. `int`<br>4. `bool` |
+| `0x10077cd08` | 524 | namespace function | hidden | `edraw::DrawMultipleGraphicRepeatPasses(int, int, short, bool, bool)` | — | 1. `int`<br>2. `int`<br>3. `short`<br>4. `bool`<br>5. `bool` |
+| `0x10077cf14` | 396 | namespace function | hidden | `edraw::DrawMultipleTextRepeatPasses(int, int, short, bool)` | — | 1. `int`<br>2. `int`<br>3. `short`<br>4. `bool` |
+| `0x10077d0a0` | 12 | C++ function | hidden | `GetDoCacheGraphics()` | — | none |
+| `0x10077d0ac` | 12 | C++ function | hidden | `SetDoCacheGraphics(bool)` | — | 1. `bool` |
+| `0x10077d0b8` | 24 | C++ function | hidden | `CurrentGraphicGroup()` | — | none |
+| `0x10077d0d0` | 72 | C++ function | hidden | `DrawMeasureBasedGraphics(short, short)` | — | 1. `short`<br>2. `short` |
+| `0x10077d118` | 276 | method | hidden | `GraphicGroup::DrawSet(GraphicID const&, short, short)` | — | 1. `GraphicID const&`<br>2. `short`<br>3. `short` |
+| `0x10077d22c` | 136 | constructor | hidden | `GraphicGroup::GraphicGroup()` | none (constructor) | none |
+| `0x10077d2b4` | 4 | constructor | hidden | `GraphicGroup::GraphicGroup()` | none (constructor) | none |
+| `0x10077d2b8` | 232 | destructor | hidden | `GraphicGroup::~GraphicGroup()` | none (destructor) | none |
+| `0x10077d3a0` | 4 | destructor | hidden | `GraphicGroup::~GraphicGroup()` | none (destructor) | none |
+| `0x10077d3a4` | 20 | destructor | hidden | `GraphicGroup::~GraphicGroup()` | none (destructor) | none |
+| `0x10077d3b8` | 208 | method | hidden | `GraphicGroup::DeleteGraphic(XGraphic&, bool, bool)` | — | 1. `XGraphic&`<br>2. `bool`<br>3. `bool` |
+| `0x10077d488` | 332 | method | hidden | `GraphicGroup::SearchCache(GraphicID const&, short)` | — | 1. `GraphicID const&`<br>2. `short` |
+| `0x10077d5d4` | 228 | method | hidden | `GraphicGroup::DeCache(XGraphic const&)` | — | 1. `XGraphic const&` |
+| `0x10077d6b8` | 244 | method | hidden | `GraphicGroup::StartChange(XGraphic const&, TGRAPHIC const&, GraphicID const*, bool, bool)` | — | 1. `XGraphic const&`<br>2. `TGRAPHIC const&`<br>3. `GraphicID const*`<br>4. `bool`<br>5. `bool` |
+| `0x10077d7ac` | 16 | method | hidden | `GraphicGroup::EndChange(XGraphic const&, TGRAPHIC const&, GraphicID const*, bool, bool)` | — | 1. `XGraphic const&`<br>2. `TGRAPHIC const&`<br>3. `GraphicID const*`<br>4. `bool`<br>5. `bool` |
+| `0x10077d7bc` | 292 | method | hidden | `GraphicGroup::Cache(XGraphic const&)` | — | 1. `XGraphic const&` |
+| `0x10077d8e0` | 336 | method | hidden | `GraphicGroup::PurgeCache(short const*)` | — | 1. `short const*` |
+| `0x10077da30` | 48 | method | hidden | `GraphicGroup::NextGraphic(ListItem*, bool)` | — | 1. `ListItem*`<br>2. `bool` |
+| `0x10077da60` | 60 | method | hidden | `GraphicGroup::ClearCache() const` | — | none<br>qualifier `const` |
+| `0x10077da9c` | 28 | method | hidden | `GraphicGroup::ClearObjectIDs()` | — | none |
+| `0x10077dab8` | 280 | method | hidden | `GraphicGroup::DeCacheCompanions(XGraphic const&, bool)` | — | 1. `XGraphic const&`<br>2. `bool` |
+| `0x10077dbd0` | 8 | method | hidden | `GraphicGroup::DeCacheUnselectedInvisibleGraphics()` | — | none |
+| `0x10077dbd8` | 108 | method | hidden | `GraphicGroup::Draw(GraphicID const&, short, short, int, int, int, int)` | — | 1. `GraphicID const&`<br>2. `short`<br>3. `short`<br>4. `int`<br>5. `int`<br>6. `int`<br>7. `int` |
+| `0x10077dc44` | 136 | method | hidden | `GraphicGroup::LoadGraphic(GraphicID const&, short, short, EHPOINT const&)` | — | 1. `GraphicID const&`<br>2. `short`<br>3. `short`<br>4. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT)) |
+| `0x10077dccc` | 168 | method | hidden | `GraphicGroup::LoadExistingGraphic(GraphicID const&, short, short, EHPOINT const&)` | — | 1. `GraphicID const&`<br>2. `short`<br>3. `short`<br>4. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT)) |
+| `0x10077dd74` | 176 | method | hidden | `GraphicGroup::MakeGraphic(EWND, GraphicID const&, short, short, EHPOINT const&, XFile*)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `GraphicID const&`<br>3. `short`<br>4. `short`<br>5. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT))<br>6. `XFile*` |
+| `0x10077de24` | 88 | method | hidden | `GraphicGroup::MakeGraphic(EWND, GraphicID const&, short, short, TGRAPHIC&, EHPOINT const&, XFile*)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `GraphicID const&`<br>3. `short`<br>4. `short`<br>5. `TGRAPHIC&`<br>6. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT))<br>7. `XFile*` |
+| `0x10077de7c` | 164 | method | hidden | `GraphicGroup::MakeNewGraphic(EWND, GraphicID const&, short, short, TGRAPHIC&, XFile*, EHPOINT const&)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `GraphicID const&`<br>3. `short`<br>4. `short`<br>5. `TGRAPHIC&`<br>6. `XFile*`<br>7. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT)) |
+| `0x10077df20` | 408 | method | hidden | `GraphicGroup::CreateGraphic(XFile*, TGRAPHIC const&, GraphicID const&, short, short, EHPOINT const&)` | — | 1. `XFile*`<br>2. `TGRAPHIC const&`<br>3. `GraphicID const&`<br>4. `short`<br>5. `short`<br>6. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT)) |
+| `0x10077e0b8` | 52 | method | hidden | `GraphicGroup::InstallEditObject(SelectionGroup&)` | — | 1. `SelectionGroup&` |
+| `0x10077e0ec` | 4 | destructor | hidden | `MetafileGraphic::~MetafileGraphic()`<br>also `NativeGraphic::~NativeGraphic()` | none (destructor) | none |
+| `0x10077e0f0` | 20 | destructor | hidden | `MetafileGraphic::~MetafileGraphic()`<br>also `NativeGraphic::~NativeGraphic()` | none (destructor) | none |
+| `0x10077e104` | 24 | method | hidden | `MetafileGraphic::IsTypeInLineage(ReportObjectType) const` | — | 1. `ReportObjectType`<br>qualifier `const` |
+| `0x10077e11c` | 8 | method | hidden | `XGraphic::GetObjectTool() const` | — | none<br>qualifier `const` |
+| `0x10077e124` | 72 | method | hidden | `XGraphic::Clone() const` | — | none<br>qualifier `const` |
+| `0x10077e16c` | 512 | static initializer | file-local | `__GLOBAL__sub_I_XGRAFGRP.CPP` | `void` | none |
 
 ## Cold parts at the end of the code
 

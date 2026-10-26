@@ -13,6 +13,7 @@
 | Linkage | hidden 16, file-local 15 |
 | Main owners | (unqualified) 16, `ftool::FinaleTool` 5, `std::__1::__shared_ptr_emplace<freg::RegistrationData, std::__1::allocator<freg::RegistrationData>>` 4, `std::__1::shared_ptr<freg::RegistrationData>` 2, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1 |
 | Cold parts at the end of the code | 28 (1,260 bytes) |
+| Signatures | parameter types for 20, return types for 3; see [record layouts](record-layouts.md) |
 | Data placed here | 31 objects: file-local static 26, function-local static 1, guard variable 1, typeinfo 1, typeinfo name 1, vtable 1 |
 | Data bytes | 157 exact, plus at most 1,120 more |
 | Exception tables | 5 (1,100 bytes) |
@@ -21,39 +22,39 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x100050280` | 348 | C++ function | hidden | `DoMacMenuCommand(int)` |
-| `0x1000503dc` | 84 | method | hidden | `ftool::FinaleTool::DoMenu(TM_MENU_DATA const&)` |
-| `0x100050430` | 17,468 | C++ function | file-local | `DoEMENUCmd(int, TM_MENU_DATA const*)` |
-| `0x10005486c` | 84 | method | hidden | `ftool::FinaleTool::DoMenuDone(TM_MENU_DATA const&)` |
-| `0x1000548c0` | 60 | C++ function | hidden | `DoEditPartMenu(short)` |
-| `0x1000548fc` | 76 | method | hidden | `ftool::FinaleTool::DoRegionChangePrepare()` |
-| `0x100054948` | 76 | method | hidden | `ftool::FinaleTool::DoRegionChangeDone()` |
-| `0x100054994` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` |
-| `0x100054a30` | 264 | library | hidden | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> std::__1::operator+<char, std::__1::char_traits<char>, std::__1::allocator<char>>(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` |
-| `0x100054b38` | 176 | C++ function | file-local | `DoStaffSetCmd(short, bool)` |
-| `0x100054be8` | 276 | namespace function | hidden | `freg::GetRegData()` |
-| `0x100054cfc` | 4 | library | hidden | `std::__1::shared_ptr<freg::RegistrationData>::~shared_ptr()` |
-| `0x100054d00` | 76 | method | hidden | `ftool::FinaleTool::DoUnitsChanged()` |
-| `0x100054d4c` | 96 | constructor | hidden | `FC_2012ConversionFileHandler::FC_2012ConversionFileHandler()` |
-| `0x100054dac` | 16 | library | hidden | `std::__1::__shared_ptr_emplace<freg::RegistrationData, std::__1::allocator<freg::RegistrationData>>::~__shared_ptr_emplace()` |
-| `0x100054dbc` | 32 | library | hidden | `std::__1::__shared_ptr_emplace<freg::RegistrationData, std::__1::allocator<freg::RegistrationData>>::~__shared_ptr_emplace()` |
-| `0x100054ddc` | 12 | library | hidden | `std::__1::__shared_ptr_emplace<freg::RegistrationData, std::__1::allocator<freg::RegistrationData>>::__on_zero_shared()` |
-| `0x100054de8` | 4 | library | hidden | `std::__1::__shared_ptr_emplace<freg::RegistrationData, std::__1::allocator<freg::RegistrationData>>::__on_zero_shared_weak()` |
-| `0x100054dec` | 80 | library | hidden | `std::__1::shared_ptr<freg::RegistrationData>::~shared_ptr()` |
-| `0x100054e3c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x100054e4c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x100054e5c` | 24 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x100054e74` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
-| `0x100054e7c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_4` |
-| `0x100054e84` | 12 | C function | file-local | `_OUTLINED_FUNCTION_5` |
-| `0x100054e90` | 8 | C function | file-local | `_OUTLINED_FUNCTION_6` |
-| `0x100054e98` | 8 | C function | file-local | `_OUTLINED_FUNCTION_7` |
-| `0x100054ea0` | 8 | C function | file-local | `_OUTLINED_FUNCTION_8` |
-| `0x100054ea8` | 12 | C function | file-local | `_OUTLINED_FUNCTION_9` |
-| `0x100054eb4` | 56 | C function | file-local | `___cxx_global_array_dtor` |
-| `0x100054eec` | 1,848 | static initializer | file-local | `__GLOBAL__sub_I_DOMENUCOMMAND.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100050280` | 348 | C++ function | hidden | `DoMacMenuCommand(int)` | — | 1. `int` |
+| `0x1000503dc` | 84 | method | hidden | `ftool::FinaleTool::DoMenu(TM_MENU_DATA const&)` | — | 1. `TM_MENU_DATA const&` |
+| `0x100050430` | 17,468 | C++ function | file-local | `DoEMENUCmd(int, TM_MENU_DATA const*)` | — | 1. `int`<br>2. `TM_MENU_DATA const*` |
+| `0x10005486c` | 84 | method | hidden | `ftool::FinaleTool::DoMenuDone(TM_MENU_DATA const&)` | — | 1. `TM_MENU_DATA const&` |
+| `0x1000548c0` | 60 | C++ function | hidden | `DoEditPartMenu(short)` | — | 1. `short` |
+| `0x1000548fc` | 76 | method | hidden | `ftool::FinaleTool::DoRegionChangePrepare()` | — | none |
+| `0x100054948` | 76 | method | hidden | `ftool::FinaleTool::DoRegionChangeDone()` | — | none |
+| `0x100054994` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` |
+| `0x100054a30` | 264 | library | hidden | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> std::__1::operator+<char, std::__1::char_traits<char>, std::__1::allocator<char>>(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` | 1. `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&`<br>2. `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&` |
+| `0x100054b38` | 176 | C++ function | file-local | `DoStaffSetCmd(short, bool)` | — | 1. `short`<br>2. `bool` |
+| `0x100054be8` | 276 | namespace function | hidden | `freg::GetRegData()` | — | none |
+| `0x100054cfc` | 4 | library | hidden | `std::__1::shared_ptr<freg::RegistrationData>::~shared_ptr()` | — | none |
+| `0x100054d00` | 76 | method | hidden | `ftool::FinaleTool::DoUnitsChanged()` | — | none |
+| `0x100054d4c` | 96 | constructor | hidden | `FC_2012ConversionFileHandler::FC_2012ConversionFileHandler()` | none (constructor) | none |
+| `0x100054dac` | 16 | library | hidden | `std::__1::__shared_ptr_emplace<freg::RegistrationData, std::__1::allocator<freg::RegistrationData>>::~__shared_ptr_emplace()` | — | none |
+| `0x100054dbc` | 32 | library | hidden | `std::__1::__shared_ptr_emplace<freg::RegistrationData, std::__1::allocator<freg::RegistrationData>>::~__shared_ptr_emplace()` | — | none |
+| `0x100054ddc` | 12 | library | hidden | `std::__1::__shared_ptr_emplace<freg::RegistrationData, std::__1::allocator<freg::RegistrationData>>::__on_zero_shared()` | — | none |
+| `0x100054de8` | 4 | library | hidden | `std::__1::__shared_ptr_emplace<freg::RegistrationData, std::__1::allocator<freg::RegistrationData>>::__on_zero_shared_weak()` | — | none |
+| `0x100054dec` | 80 | library | hidden | `std::__1::shared_ptr<freg::RegistrationData>::~shared_ptr()` | — | none |
+| `0x100054e3c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x100054e4c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x100054e5c` | 24 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x100054e74` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
+| `0x100054e7c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_4` | — | — |
+| `0x100054e84` | 12 | C function | file-local | `_OUTLINED_FUNCTION_5` | — | — |
+| `0x100054e90` | 8 | C function | file-local | `_OUTLINED_FUNCTION_6` | — | — |
+| `0x100054e98` | 8 | C function | file-local | `_OUTLINED_FUNCTION_7` | — | — |
+| `0x100054ea0` | 8 | C function | file-local | `_OUTLINED_FUNCTION_8` | — | — |
+| `0x100054ea8` | 12 | C function | file-local | `_OUTLINED_FUNCTION_9` | — | — |
+| `0x100054eb4` | 56 | C function | file-local | `___cxx_global_array_dtor` | — | — |
+| `0x100054eec` | 1,848 | static initializer | file-local | `__GLOBAL__sub_I_DOMENUCOMMAND.CPP` | `void` | none |
 
 ## Cold parts at the end of the code
 

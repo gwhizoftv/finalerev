@@ -13,6 +13,7 @@
 | Linkage | hidden 1, file-local 1 |
 | Main owners | `ftool::expr_tool` 1, (unqualified) 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 2, return types for 1; see [record layouts](record-layouts.md) |
 | Data placed here | 22 objects: file-local static 22 |
 | Data bytes | 0 exact, plus at most 360 more |
 | Exception tables | 1 (24 bytes) |
@@ -21,10 +22,10 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x10090e2d0` | 184 | namespace function | hidden | `ftool::expr_tool::ExprDesignDialog(EWND, TextExpression&, ShapeExpression&, bool&, short)` |
-| `0x10090e388` | 592 | static initializer | file-local | `__GLOBAL__sub_I_TXDESDLG.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x10090e2d0` | 184 | namespace function | hidden | `ftool::expr_tool::ExprDesignDialog(EWND, TextExpression&, ShapeExpression&, bool&, short)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `TextExpression&`<br>3. `ShapeExpression&`<br>4. `bool&`<br>5. `short` |
+| `0x10090e388` | 592 | static initializer | file-local | `__GLOBAL__sub_I_TXDESDLG.CPP` | `void` | none |
 
 ## Data in binary order
 

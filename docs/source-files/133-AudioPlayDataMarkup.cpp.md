@@ -13,6 +13,7 @@
 | Linkage | hidden 12, file-local 4 |
 | Main owners | `FC_AudioPlayData` 9, `AudioPlayDataTags` 2, `ScoreManagerFileInfoView` 1, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1, `std::__1` 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 15, return types for 2; see [record layouts](record-layouts.md) |
 | Data placed here | 3 objects: qualified variable 2, static member 1 |
 | Data bytes | 0 exact, plus at most 104 more |
 | Exception tables | 7 (344 bytes) |
@@ -21,24 +22,24 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x100256918` | 876 | method | hidden | `ScoreManagerFileInfoView::RefreshFileInfoStrings()` |
-| `0x100256c84` | 192 | constructor | hidden | `AudioPlayDataTags::AudioPlayDataTags()` |
-| `0x100256d44` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` |
-| `0x100256de0` | 80 | method | hidden | `AudioPlayDataTags::GetInstance()` |
-| `0x100256e30` | 68 | method | hidden | `FC_AudioPlayData::GetAudioPlayDataSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` |
-| `0x100256e74` | 44 | method | hidden | `FC_AudioPlayData::SetOutputLevel(FC_AudioPlayData&, MarkupElement const&)` |
-| `0x100256ea0` | 44 | method | hidden | `FC_AudioPlayData::SetPan(FC_AudioPlayData&, MarkupElement const&)` |
-| `0x100256ecc` | 16 | method | hidden | `FC_AudioPlayData::SetPlay(FC_AudioPlayData&, MarkupElement const&)` |
-| `0x100256edc` | 16 | method | hidden | `FC_AudioPlayData::SetSolo(FC_AudioPlayData&, MarkupElement const&)` |
-| `0x100256eec` | 444 | method | hidden | `FC_AudioPlayData::CreateMarkupMap()` |
-| `0x1002570a8` | 40 | library | file-local | `std::__1::map<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(FC_AudioPlayData&, MarkupElement const&), std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, void (*)(FC_AudioPlayData&, MarkupElement const&)>>>::~map()` |
-| `0x1002570d0` | 268 | method | hidden | `FC_AudioPlayData::CreateAudioPlayData(MarkupElement const&, void*)` |
-| `0x1002571dc` | 88 | method | hidden | `FC_AudioPlayData::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` |
-| `0x100257234` | 424 | method | hidden | `FC_AudioPlayData::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short) const` |
-| `0x1002573dc` | 128 | library | file-local | `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::operator()(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` |
-| `0x10025745c` | 184 | static initializer | file-local | `__GLOBAL__sub_I_AudioPlayDataMarkup.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100256918` | 876 | method | hidden | `ScoreManagerFileInfoView::RefreshFileInfoStrings()` | — | none |
+| `0x100256c84` | 192 | constructor | hidden | `AudioPlayDataTags::AudioPlayDataTags()` | none (constructor) | none |
+| `0x100256d44` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` |
+| `0x100256de0` | 80 | method | hidden | `AudioPlayDataTags::GetInstance()` | — | none |
+| `0x100256e30` | 68 | method | hidden | `FC_AudioPlayData::GetAudioPlayDataSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | — | 1. `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&` |
+| `0x100256e74` | 44 | method | hidden | `FC_AudioPlayData::SetOutputLevel(FC_AudioPlayData&, MarkupElement const&)` | — | 1. `FC_AudioPlayData&`<br>2. `MarkupElement const&` |
+| `0x100256ea0` | 44 | method | hidden | `FC_AudioPlayData::SetPan(FC_AudioPlayData&, MarkupElement const&)` | — | 1. `FC_AudioPlayData&`<br>2. `MarkupElement const&` |
+| `0x100256ecc` | 16 | method | hidden | `FC_AudioPlayData::SetPlay(FC_AudioPlayData&, MarkupElement const&)` | — | 1. `FC_AudioPlayData&`<br>2. `MarkupElement const&` |
+| `0x100256edc` | 16 | method | hidden | `FC_AudioPlayData::SetSolo(FC_AudioPlayData&, MarkupElement const&)` | — | 1. `FC_AudioPlayData&`<br>2. `MarkupElement const&` |
+| `0x100256eec` | 444 | method | hidden | `FC_AudioPlayData::CreateMarkupMap()` | — | none |
+| `0x1002570a8` | 40 | library | file-local | `std::__1::map<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(FC_AudioPlayData&, MarkupElement const&), std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, void (*)(FC_AudioPlayData&, MarkupElement const&)>>>::~map()` | — | — |
+| `0x1002570d0` | 268 | method | hidden | `FC_AudioPlayData::CreateAudioPlayData(MarkupElement const&, void*)` | — | 1. `MarkupElement const&`<br>2. `void*` |
+| `0x1002571dc` | 88 | method | hidden | `FC_AudioPlayData::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | — | 1. `std::__1::basic_ostream<char, std::__1::char_traits<char>>&`<br>2. `edb::eOtherKey const&` |
+| `0x100257234` | 424 | method | hidden | `FC_AudioPlayData::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short) const` | — | 1. `std::__1::basic_ostream<char, std::__1::char_traits<char>>&`<br>2. `short`<br>qualifier `const` |
+| `0x1002573dc` | 128 | library | file-local | `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::operator()(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` | — | none<br>qualifier `(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` |
+| `0x10025745c` | 184 | static initializer | file-local | `__GLOBAL__sub_I_AudioPlayDataMarkup.cpp` | `void` | none |
 
 ## Data in binary order
 

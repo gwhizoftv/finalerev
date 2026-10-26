@@ -13,6 +13,8 @@
 | Linkage | hidden 24, file-local 18 |
 | Main owners | `HP_Garritan_Tab_Controller` 17, `TABALTER` 15, (unqualified) 6, `ahLibFConv` 4 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 42, return types for 18; see [record layouts](record-layouts.md) |
+| Objective-C classes | [`HP_Garritan_Tab_Controller`](objective-c-classes.md#class-HP_Garritan_Tab_Controller) |
 | Data placed here | 24 objects: file-local static 23, function-local static 1 |
 | Data bytes | 0 exact, plus at most 412 more |
 | Exception tables | 2 (140 bytes) |
@@ -22,50 +24,50 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x10065c5d4` | 136 | method | hidden | `TABALTER::LoadTabAlter(int, short)` |
-| `0x10065c65c` | 24 | method | hidden | `TABALTER::LoadTabAlterByIncident(int, short)` |
-| `0x10065c674` | 172 | method | hidden | `TABALTER::SaveTabAlter(int) const` |
-| `0x10065c720` | 12 | method | hidden | `TABALTER::SaveTabAlterByIncident(int, short) const` |
-| `0x10065c72c` | 36 | method | hidden | `TABALTER::SaveTabAlter() const` |
-| `0x10065c750` | 40 | method | hidden | `TABALTER::SweepLoadTabAlter(int, short&)` |
-| `0x10065c778` | 112 | method | hidden | `TABALTER::SweepAll(int&, short&)` |
-| `0x10065c7e8` | 20 | method | hidden | `TABALTER::Delete(int)` |
-| `0x10065c7fc` | 164 | method | hidden | `TABALTER::Delete(int, short)` |
-| `0x10065c8a0` | 100 | method | hidden | `TABALTER::DeleteByIncident(int, short)` |
-| `0x10065c904` | 16 | method | hidden | `TABALTER::Exist(int)` |
-| `0x10065c914` | 176 | method | hidden | `TABALTER::FindLowestNoteID(int)` |
-| `0x10065c9c4` | 180 | method | hidden | `TABALTER::FindHighestNoteID(int)` |
-| `0x10065ca78` | 344 | method | hidden | `TABALTER::FindNextLowerNoteID(int, short)` |
-| `0x10065cbd0` | 340 | method | hidden | `TABALTER::FindNextHigherNoteID(int, short)` |
-| `0x10065cd24` | 12 | C++ function | hidden | `GetUseTabMidiChannels()` |
-| `0x10065cd30` | 12 | C++ function | hidden | `SetUseTabMidiChannels(bool)` |
-| `0x10065cd3c` | 60 | C++ function | hidden | `GetStringNumberFromVirtChannel(short)` |
-| `0x10065cd78` | 20 | C++ function | hidden | `GetVirtChannelFromStringNumber(short)` |
-| `0x10065cd8c` | 20 | C++ function | hidden | `SetVirtChannelFromStringNumber(short, short)` |
-| `0x10065cda0` | 100 | qualified function | hidden | `ahLibFConv::delay(long)` |
-| `0x10065ce04` | 452 | qualified function | hidden | `ahLibFConv::GetOSVersionString()` |
-| `0x10065cfc8` | 468 | qualified function | hidden | `ahLibFConv::GetProcessorString()` |
-| `0x10065d19c` | 116 | qualified function | hidden | `ahLibFConv::GetCPUSpeed()` |
-| `0x10065d210` | 64 | Objective-C method | file-local | `-[HP_Garritan_Tab_Controller init]` |
-| `0x10065d250` | 184 | Objective-C method | file-local | `-[HP_Garritan_Tab_Controller dealloc]` |
-| `0x10065d308` | 284 | Objective-C method | file-local | `-[HP_Garritan_Tab_Controller SetPrefs:]` |
-| `0x10065d424` | 184 | Objective-C method | file-local | `-[HP_Garritan_Tab_Controller LockPref:]` |
-| `0x10065d4dc` | 292 | Objective-C method | file-local | `-[HP_Garritan_Tab_Controller UpdatePref]` |
-| `0x10065d600` | 16 | Objective-C method | file-local | `-[HP_Garritan_Tab_Controller jazzTonguingCheck]` |
-| `0x10065d610` | 12 | Objective-C method | file-local | `-[HP_Garritan_Tab_Controller setJazzTonguingCheck:]` |
-| `0x10065d61c` | 16 | Objective-C method | file-local | `-[HP_Garritan_Tab_Controller rollCheck]` |
-| `0x10065d62c` | 12 | Objective-C method | file-local | `-[HP_Garritan_Tab_Controller setRollCheck:]` |
-| `0x10065d638` | 16 | Objective-C method | file-local | `-[HP_Garritan_Tab_Controller trillCheck]` |
-| `0x10065d648` | 12 | Objective-C method | file-local | `-[HP_Garritan_Tab_Controller setTrillCheck:]` |
-| `0x10065d654` | 16 | Objective-C method | file-local | `-[HP_Garritan_Tab_Controller K2Check]` |
-| `0x10065d664` | 12 | Objective-C method | file-local | `-[HP_Garritan_Tab_Controller setK2Check:]` |
-| `0x10065d670` | 16 | Objective-C method | file-local | `-[HP_Garritan_Tab_Controller optimizeCheck]` |
-| `0x10065d680` | 12 | Objective-C method | file-local | `-[HP_Garritan_Tab_Controller setOptimizeCheck:]` |
-| `0x10065d68c` | 16 | Objective-C method | file-local | `-[HP_Garritan_Tab_Controller vibCheck]` |
-| `0x10065d69c` | 12 | Objective-C method | file-local | `-[HP_Garritan_Tab_Controller setVibCheck:]` |
-| `0x10065d6a8` | 536 | static initializer | file-local | `__GLOBAL__sub_I_HP_Options_Garritan.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x10065c5d4` | 136 | method | hidden | `TABALTER::LoadTabAlter(int, short)` | — | 1. `int`<br>2. `short` |
+| `0x10065c65c` | 24 | method | hidden | `TABALTER::LoadTabAlterByIncident(int, short)` | — | 1. `int`<br>2. `short` |
+| `0x10065c674` | 172 | method | hidden | `TABALTER::SaveTabAlter(int) const` | — | 1. `int`<br>qualifier `const` |
+| `0x10065c720` | 12 | method | hidden | `TABALTER::SaveTabAlterByIncident(int, short) const` | — | 1. `int`<br>2. `short`<br>qualifier `const` |
+| `0x10065c72c` | 36 | method | hidden | `TABALTER::SaveTabAlter() const` | — | none<br>qualifier `const` |
+| `0x10065c750` | 40 | method | hidden | `TABALTER::SweepLoadTabAlter(int, short&)` | — | 1. `int`<br>2. `short&` |
+| `0x10065c778` | 112 | method | hidden | `TABALTER::SweepAll(int&, short&)` | — | 1. `int&`<br>2. `short&` |
+| `0x10065c7e8` | 20 | method | hidden | `TABALTER::Delete(int)` | — | 1. `int` |
+| `0x10065c7fc` | 164 | method | hidden | `TABALTER::Delete(int, short)` | — | 1. `int`<br>2. `short` |
+| `0x10065c8a0` | 100 | method | hidden | `TABALTER::DeleteByIncident(int, short)` | — | 1. `int`<br>2. `short` |
+| `0x10065c904` | 16 | method | hidden | `TABALTER::Exist(int)` | — | 1. `int` |
+| `0x10065c914` | 176 | method | hidden | `TABALTER::FindLowestNoteID(int)` | — | 1. `int` |
+| `0x10065c9c4` | 180 | method | hidden | `TABALTER::FindHighestNoteID(int)` | — | 1. `int` |
+| `0x10065ca78` | 344 | method | hidden | `TABALTER::FindNextLowerNoteID(int, short)` | — | 1. `int`<br>2. `short` |
+| `0x10065cbd0` | 340 | method | hidden | `TABALTER::FindNextHigherNoteID(int, short)` | — | 1. `int`<br>2. `short` |
+| `0x10065cd24` | 12 | C++ function | hidden | `GetUseTabMidiChannels()` | — | none |
+| `0x10065cd30` | 12 | C++ function | hidden | `SetUseTabMidiChannels(bool)` | — | 1. `bool` |
+| `0x10065cd3c` | 60 | C++ function | hidden | `GetStringNumberFromVirtChannel(short)` | — | 1. `short` |
+| `0x10065cd78` | 20 | C++ function | hidden | `GetVirtChannelFromStringNumber(short)` | — | 1. `short` |
+| `0x10065cd8c` | 20 | C++ function | hidden | `SetVirtChannelFromStringNumber(short, short)` | — | 1. `short`<br>2. `short` |
+| `0x10065cda0` | 100 | qualified function | hidden | `ahLibFConv::delay(long)` | — | 1. `long` |
+| `0x10065ce04` | 452 | qualified function | hidden | `ahLibFConv::GetOSVersionString()` | — | none |
+| `0x10065cfc8` | 468 | qualified function | hidden | `ahLibFConv::GetProcessorString()` | — | none |
+| `0x10065d19c` | 116 | qualified function | hidden | `ahLibFConv::GetCPUSpeed()` | — | none |
+| `0x10065d210` | 64 | Objective-C method | file-local | `-[HP_Garritan_Tab_Controller init]` | `id` | none |
+| `0x10065d250` | 184 | Objective-C method | file-local | `-[HP_Garritan_Tab_Controller dealloc]` | `void` | none |
+| `0x10065d308` | 284 | Objective-C method | file-local | `-[HP_Garritan_Tab_Controller SetPrefs:]` | `void` | SetPrefs: `void *` |
+| `0x10065d424` | 184 | Objective-C method | file-local | `-[HP_Garritan_Tab_Controller LockPref:]` | `void` | LockPref: `bool` |
+| `0x10065d4dc` | 292 | Objective-C method | file-local | `-[HP_Garritan_Tab_Controller UpdatePref]` | `void` | none |
+| `0x10065d600` | 16 | Objective-C method | file-local | `-[HP_Garritan_Tab_Controller jazzTonguingCheck]` | `id` | none |
+| `0x10065d610` | 12 | Objective-C method | file-local | `-[HP_Garritan_Tab_Controller setJazzTonguingCheck:]` | `void` | setJazzTonguingCheck: `id` |
+| `0x10065d61c` | 16 | Objective-C method | file-local | `-[HP_Garritan_Tab_Controller rollCheck]` | `id` | none |
+| `0x10065d62c` | 12 | Objective-C method | file-local | `-[HP_Garritan_Tab_Controller setRollCheck:]` | `void` | setRollCheck: `id` |
+| `0x10065d638` | 16 | Objective-C method | file-local | `-[HP_Garritan_Tab_Controller trillCheck]` | `id` | none |
+| `0x10065d648` | 12 | Objective-C method | file-local | `-[HP_Garritan_Tab_Controller setTrillCheck:]` | `void` | setTrillCheck: `id` |
+| `0x10065d654` | 16 | Objective-C method | file-local | `-[HP_Garritan_Tab_Controller K2Check]` | `id` | none |
+| `0x10065d664` | 12 | Objective-C method | file-local | `-[HP_Garritan_Tab_Controller setK2Check:]` | `void` | setK2Check: `id` |
+| `0x10065d670` | 16 | Objective-C method | file-local | `-[HP_Garritan_Tab_Controller optimizeCheck]` | `id` | none |
+| `0x10065d680` | 12 | Objective-C method | file-local | `-[HP_Garritan_Tab_Controller setOptimizeCheck:]` | `void` | setOptimizeCheck: `id` |
+| `0x10065d68c` | 16 | Objective-C method | file-local | `-[HP_Garritan_Tab_Controller vibCheck]` | `id` | none |
+| `0x10065d69c` | 12 | Objective-C method | file-local | `-[HP_Garritan_Tab_Controller setVibCheck:]` | `void` | setVibCheck: `id` |
+| `0x10065d6a8` | 536 | static initializer | file-local | `__GLOBAL__sub_I_HP_Options_Garritan.cpp` | `void` | none |
 
 ## Data in binary order
 

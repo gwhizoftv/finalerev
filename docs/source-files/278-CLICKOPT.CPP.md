@@ -13,6 +13,7 @@
 | Linkage | hidden 9, file-local 4 |
 | Main owners | `edlg` 4, `edlg::MIDIDATA_CLICK_STUFF` 4, `edlg::MIDINOTE_CLICK_STUFF` 4, (unqualified) 1 |
 | Cold parts at the end of the code | 1 (64 bytes) |
+| Signatures | parameter types for 13, return types for 1; see [record layouts](record-layouts.md) |
 | Data placed here | 23 objects: file-local static 22, qualified variable 1 |
 | Data bytes | 0 exact, plus at most 368 more |
 | Exception tables | 3 (152 bytes) |
@@ -21,21 +22,21 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1004c14c8` | 64 | namespace function | hidden | `edlg::ClickCountoffOptionsDialog(EWND)` |
-| `0x1004c1508` | 2,808 | namespace function | file-local | `edlg::ClickCountoffOptionsBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x1004c2000` | 352 | method | hidden | `edlg::MIDIDATA_CLICK_STUFF::SetDlgClickData(EDLG, short, short, short, short, short) const` |
-| `0x1004c2160` | 280 | method | hidden | `edlg::MIDINOTE_CLICK_STUFF::SetDlgClickData(EDLG, short, short, short, short) const` |
-| `0x1004c2278` | 300 | method | hidden | `edlg::MIDINOTE_CLICK_STUFF::GetDlgClickData(EDLG, HYPERCLICK_TYPE)` |
-| `0x1004c23a4` | 360 | method | hidden | `edlg::MIDIDATA_CLICK_STUFF::GetDlgClickData(EDLG, HYPERCLICK_TYPE)` |
-| `0x1004c250c` | 336 | method | hidden | `edlg::MIDINOTE_CLICK_STUFF::GetOptionsClickData(HYPERCLICK_TYPE)` |
-| `0x1004c265c` | 344 | method | hidden | `edlg::MIDIDATA_CLICK_STUFF::GetOptionsClickData(HYPERCLICK_TYPE)` |
-| `0x1004c27b4` | 136 | method | hidden | `edlg::MIDINOTE_CLICK_STUFF::SetOptionsClickData(PlaybackOptions&, HYPERCLICK_TYPE) const` |
-| `0x1004c283c` | 136 | method | hidden | `edlg::MIDIDATA_CLICK_STUFF::SetOptionsClickData(PlaybackOptions&, HYPERCLICK_TYPE) const` |
-| `0x1004c28c4` | 788 | namespace function | file-local | `edlg::CheckDependencies(EDLG)` |
-| `0x1004c2bd8` | 288 | namespace function | file-local | `edlg::SetDlgClickData(EDLG, HYPERCLICK_TYPE, HYPERCLICK_DATA_TYPE)` |
-| `0x1004c2cf8` | 604 | static initializer | file-local | `__GLOBAL__sub_I_CLICKOPT.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1004c14c8` | 64 | namespace function | hidden | `edlg::ClickCountoffOptionsDialog(EWND)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
+| `0x1004c1508` | 2,808 | namespace function | file-local | `edlg::ClickCountoffOptionsBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x1004c2000` | 352 | method | hidden | `edlg::MIDIDATA_CLICK_STUFF::SetDlgClickData(EDLG, short, short, short, short, short) const` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `short`<br>4. `short`<br>5. `short`<br>6. `short`<br>qualifier `const` |
+| `0x1004c2160` | 280 | method | hidden | `edlg::MIDINOTE_CLICK_STUFF::SetDlgClickData(EDLG, short, short, short, short) const` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `short`<br>4. `short`<br>5. `short`<br>qualifier `const` |
+| `0x1004c2278` | 300 | method | hidden | `edlg::MIDINOTE_CLICK_STUFF::GetDlgClickData(EDLG, HYPERCLICK_TYPE)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `HYPERCLICK_TYPE` |
+| `0x1004c23a4` | 360 | method | hidden | `edlg::MIDIDATA_CLICK_STUFF::GetDlgClickData(EDLG, HYPERCLICK_TYPE)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `HYPERCLICK_TYPE` |
+| `0x1004c250c` | 336 | method | hidden | `edlg::MIDINOTE_CLICK_STUFF::GetOptionsClickData(HYPERCLICK_TYPE)` | — | 1. `HYPERCLICK_TYPE` |
+| `0x1004c265c` | 344 | method | hidden | `edlg::MIDIDATA_CLICK_STUFF::GetOptionsClickData(HYPERCLICK_TYPE)` | — | 1. `HYPERCLICK_TYPE` |
+| `0x1004c27b4` | 136 | method | hidden | `edlg::MIDINOTE_CLICK_STUFF::SetOptionsClickData(PlaybackOptions&, HYPERCLICK_TYPE) const` | — | 1. `PlaybackOptions&`<br>2. `HYPERCLICK_TYPE`<br>qualifier `const` |
+| `0x1004c283c` | 136 | method | hidden | `edlg::MIDIDATA_CLICK_STUFF::SetOptionsClickData(PlaybackOptions&, HYPERCLICK_TYPE) const` | — | 1. `PlaybackOptions&`<br>2. `HYPERCLICK_TYPE`<br>qualifier `const` |
+| `0x1004c28c4` | 788 | namespace function | file-local | `edlg::CheckDependencies(EDLG)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG)) |
+| `0x1004c2bd8` | 288 | namespace function | file-local | `edlg::SetDlgClickData(EDLG, HYPERCLICK_TYPE, HYPERCLICK_DATA_TYPE)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `HYPERCLICK_TYPE`<br>3. `HYPERCLICK_DATA_TYPE` |
+| `0x1004c2cf8` | 604 | static initializer | file-local | `__GLOBAL__sub_I_CLICKOPT.CPP` | `void` | none |
 
 ## Cold parts at the end of the code
 

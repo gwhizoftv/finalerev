@@ -13,6 +13,7 @@
 | Linkage | hidden 3, file-local 1 |
 | Main owners | `MarkupReaderForEnum` 3, (unqualified) 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 4, return types for 2; see [record layouts](record-layouts.md) |
 | Data placed here | 23 objects: file-local static 23 |
 | Data bytes | 0 exact, plus at most 392 more |
 | Exception tables | 0 (0 bytes) |
@@ -21,12 +22,12 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x10036125c` | 36 | constructor | hidden | `MarkupReaderForEnum::MarkupReaderForEnum(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` |
-| `0x100361280` | 168 | method | hidden | `MarkupReaderForEnum::PopulateEnumMap()` |
-| `0x100361328` | 1,248 | method | hidden | `MarkupReaderForEnum::PopulateMapsForAllEnumerations()` |
-| `0x100361808` | 632 | static initializer | file-local | `__GLOBAL__sub_I_MarkupReaderForEnum.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x10036125c` | 36 | constructor | hidden | `MarkupReaderForEnum::MarkupReaderForEnum(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | none (constructor) | 1. `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&` |
+| `0x100361280` | 168 | method | hidden | `MarkupReaderForEnum::PopulateEnumMap()` | — | none |
+| `0x100361328` | 1,248 | method | hidden | `MarkupReaderForEnum::PopulateMapsForAllEnumerations()` | — | none |
+| `0x100361808` | 632 | static initializer | file-local | `__GLOBAL__sub_I_MarkupReaderForEnum.cpp` | `void` | none |
 
 ## Data in binary order
 

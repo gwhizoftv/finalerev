@@ -13,6 +13,7 @@
 | Linkage | hidden 20, file-local 6 |
 | Main owners | (unqualified) 25, `STGRAF` 1 |
 | Cold parts at the end of the code | 12 (432 bytes) |
+| Signatures | parameter types for 22, return types for 2; see [record layouts](record-layouts.md) |
 | Data placed here | 32 objects: file-local static 27, function-local static 4, guard variable 1 |
 | Data bytes | 0 exact, plus at most 404 more |
 | Exception tables | 7 (484 bytes) |
@@ -21,34 +22,34 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1004d6f3c` | 12 | C++ function | hidden | `GetFileConversionInProgress()` |
-| `0x1004d6f48` | 12 | C++ function | hidden | `GetFileConversionProgressVersionStart()` |
-| `0x1004d6f54` | 12 | C++ function | hidden | `GetFileConversionProgressVersionEnd()` |
-| `0x1004d6f60` | 12 | C++ function | hidden | `SetFileConversionProgressVersionStart(unsigned int)` |
-| `0x1004d6f6c` | 12 | C++ function | hidden | `SetFileConversionProgressVersionEnd(unsigned int)` |
-| `0x1004d6f78` | 40 | C++ function | hidden | `GetUnicodeConversionVersion(short)` |
-| `0x1004d6fa0` | 848 | C++ function | hidden | `ConvertEnclosureRecord(short, unsigned short, OLDENCLSPEC const&)` |
-| `0x1004d72f0` | 3,536 | C++ function | hidden | `ConvertPre2KLibPacket(FinVersion const&, OLD_LIBPACKET*)` |
-| `0x1004d80c0` | 760 | C++ function | file-local | `ConvertOldLibFontGlobal(OLD_LIBPACKET*)` |
-| `0x1004d83b8` | 1,456 | C++ function | hidden | `ConvertOldLibTree(FinVersion const&, short, unsigned short)` |
-| `0x1004d8968` | 12 | C++ function | hidden | `GetOpenOlderDocAsUntitled()` |
-| `0x1004d8974` | 20 | C++ function | hidden | `SetOpenOlderDocAsUntitled(bool)` |
-| `0x1004d8988` | 4 | C++ function | hidden | `ConvertMessage(int)` |
-| `0x1004d898c` | 12 | C++ function | hidden | `GetF2K1WarningStyle()` |
-| `0x1004d8998` | 12 | C++ function | hidden | `SetF2K1WarningStyle(FileConverter::F2K1_WARNING_STYLE)` |
-| `0x1004d89a4` | 388 | C++ function | hidden | `GetTextEncodingForOldFile(EWND, EnigmaFileHeader const*, bool)` |
-| `0x1004d8b28` | 944 | C++ function | hidden | `CheckFin2012Accidentals()` |
-| `0x1004d8ed8` | 156 | C++ function | hidden | `CheckVoicedLinkedPartsAllStaves_27_3(bool)` |
-| `0x1004d8f74` | 684 | C++ function | hidden | `CheckVoicedLinkedParts_27_3(short, bool)` |
-| `0x1004d9220` | 564 | C++ function | hidden | `CheckForDotOffsets_27_4(bool)` |
-| `0x1004d9454` | 208 | constructor | hidden | `STGRAF::STGRAF(STGRAF const&)` |
-| `0x1004d9524` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x1004d9534` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x1004d9544` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x1004d954c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
-| `0x1004d9554` | 592 | static initializer | file-local | `__GLOBAL__sub_I_CONVERT.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1004d6f3c` | 12 | C++ function | hidden | `GetFileConversionInProgress()` | — | none |
+| `0x1004d6f48` | 12 | C++ function | hidden | `GetFileConversionProgressVersionStart()` | — | none |
+| `0x1004d6f54` | 12 | C++ function | hidden | `GetFileConversionProgressVersionEnd()` | — | none |
+| `0x1004d6f60` | 12 | C++ function | hidden | `SetFileConversionProgressVersionStart(unsigned int)` | — | 1. `unsigned int` |
+| `0x1004d6f6c` | 12 | C++ function | hidden | `SetFileConversionProgressVersionEnd(unsigned int)` | — | 1. `unsigned int` |
+| `0x1004d6f78` | 40 | C++ function | hidden | `GetUnicodeConversionVersion(short)` | — | 1. `short` |
+| `0x1004d6fa0` | 848 | C++ function | hidden | `ConvertEnclosureRecord(short, unsigned short, OLDENCLSPEC const&)` | — | 1. `short`<br>2. `unsigned short`<br>3. `OLDENCLSPEC const&` |
+| `0x1004d72f0` | 3,536 | C++ function | hidden | `ConvertPre2KLibPacket(FinVersion const&, OLD_LIBPACKET*)` | — | 1. `FinVersion const&` (layout: [FinVersion](record-layouts.md#layout-FinVersion))<br>2. `OLD_LIBPACKET*` |
+| `0x1004d80c0` | 760 | C++ function | file-local | `ConvertOldLibFontGlobal(OLD_LIBPACKET*)` | — | 1. `OLD_LIBPACKET*` |
+| `0x1004d83b8` | 1,456 | C++ function | hidden | `ConvertOldLibTree(FinVersion const&, short, unsigned short)` | — | 1. `FinVersion const&` (layout: [FinVersion](record-layouts.md#layout-FinVersion))<br>2. `short`<br>3. `unsigned short` |
+| `0x1004d8968` | 12 | C++ function | hidden | `GetOpenOlderDocAsUntitled()` | — | none |
+| `0x1004d8974` | 20 | C++ function | hidden | `SetOpenOlderDocAsUntitled(bool)` | — | 1. `bool` |
+| `0x1004d8988` | 4 | C++ function | hidden | `ConvertMessage(int)` | — | 1. `int` |
+| `0x1004d898c` | 12 | C++ function | hidden | `GetF2K1WarningStyle()` | — | none |
+| `0x1004d8998` | 12 | C++ function | hidden | `SetF2K1WarningStyle(FileConverter::F2K1_WARNING_STYLE)` | — | 1. `FileConverter::F2K1_WARNING_STYLE` |
+| `0x1004d89a4` | 388 | C++ function | hidden | `GetTextEncodingForOldFile(EWND, EnigmaFileHeader const*, bool)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `EnigmaFileHeader const*`<br>3. `bool` |
+| `0x1004d8b28` | 944 | C++ function | hidden | `CheckFin2012Accidentals()` | — | none |
+| `0x1004d8ed8` | 156 | C++ function | hidden | `CheckVoicedLinkedPartsAllStaves_27_3(bool)` | — | 1. `bool` |
+| `0x1004d8f74` | 684 | C++ function | hidden | `CheckVoicedLinkedParts_27_3(short, bool)` | — | 1. `short`<br>2. `bool` |
+| `0x1004d9220` | 564 | C++ function | hidden | `CheckForDotOffsets_27_4(bool)` | — | 1. `bool` |
+| `0x1004d9454` | 208 | constructor | hidden | `STGRAF::STGRAF(STGRAF const&)` | none (constructor) | 1. `STGRAF const&` |
+| `0x1004d9524` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x1004d9534` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x1004d9544` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x1004d954c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
+| `0x1004d9554` | 592 | static initializer | file-local | `__GLOBAL__sub_I_CONVERT.CPP` | `void` | none |
 
 ## Cold parts at the end of the code
 

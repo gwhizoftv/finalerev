@@ -1,10 +1,11 @@
-# Finale's source files, functions and data
+# Finale's source files, functions, signatures and data
 
 This reference lists the source files that Finale's own binary names, and the
 functions and named data each one holds, in the order they appear in the
 binary. It was made for [issue 25](https://github.com/gwhizoftv/finalerev/issues/25)
-(functions) and [issue 27](https://github.com/gwhizoftv/finalerev/issues/27)
-(data). Each file
+(functions), [issue 27](https://github.com/gwhizoftv/finalerev/issues/27)
+(data) and [issue 29](https://github.com/gwhizoftv/finalerev/issues/29)
+(signatures and record layouts). Each file
 has its own page under [source-files/](source-files/), and the table at the
 end of this page lists them all. [SCORE-STRUCTURE.md](SCORE-STRUCTURE.md)
 groups the same functions by score unit, and the [glossary](GLOSSARY.md)
@@ -26,7 +27,9 @@ tools:
 - for data, `xcrun llvm-objdump` with `--macho --rebase`, `--bind` and
   `--weak-bind` for the pointers stored in data, `--unwind-info` for exception
   tables, and `-d` for the code's references to data, plus the file's own
-  bytes.
+  bytes;
+- `otool -oV` for the Objective-C runtime metadata: each method's type
+  encoding, and each class's instance variables and properties.
 
 These are symbol and layout facts. They do not say what a function does.
 
@@ -110,6 +113,37 @@ the page of the range that holds its parent function, in a separate table.
 - **The method rests on a small check.** Only nine source files are recorded
   in the debug map, all from one event-logging library. They agree with the
   method, but they are not proof for every file.
+
+## Signatures
+
+Each function row has **Returns** and **Parameters** columns, filled only from
+what the binary records. A dash means the binary does not record it.
+
+| Language | Parameter types | Parameter names | Return type |
+| --- | --- | --- | --- |
+| C++ | From the mangled name, with `const` and reference qualifiers | Not recorded; there is no debug information | Only for template instantiations, which carry it in the name; constructors and destructors return none |
+| Objective-C | From the method's type encoding | The selector's labels, such as `reset:` | From the type encoding |
+| C | Not recorded | Not recorded | Not recorded |
+
+Static initializers are compiler-generated and return `void`. The binary does
+not say whether a C++ member function is `static`, so `this` is not listed.
+A parameter or return type that names a decoded record links to its layout.
+
+**Record layouts.** Objective-C type encodings spell out the field types of
+the structs they mention, including Finale records such as `MSPEC`,
+`FINREGION`, `PAGEFORMAT` and `CLEFDEF`. The
+[record layouts](source-files/record-layouts.md) page decodes them, with
+offsets computed two ways, because some of Finale's older records are packed
+to 2 bytes while newer ones use natural alignment. Instance variables record
+their real size, and the page says which layout each record's recorded size
+supports. The [Objective-C classes](source-files/objective-c-classes.md) page
+lists each class's superclass, instance variables (names, types, offsets and
+sizes, all recorded) and properties.
+
+**Languages.** Finale mixes C++, Objective-C and C, often in one source file:
+a `.mm` file is Objective-C++, and can hold Objective-C methods and C++
+functions side by side. So each function's language is given by its **Type**,
+rather than by separate tables.
 
 ## Data method
 
@@ -295,6 +329,16 @@ The debug map records static data (`STSYM`) and globals (`GSYM`) for its units. 
 | `MacXPCEventPublisher.cpp` | exception tables | 12 | 0 | 0 |
 | `EventManager.cpp` | exception tables | 11 | 0 | 0 |
 | `Event.cpp` | exception tables | 4 | 0 | 0 |
+
+## Signatures and layouts
+
+| Property | Value |
+| --- | --- |
+| Functions with parameter types | 46,438 of 50,177 |
+| Functions with a return type | 10,577 |
+| Objective-C methods with decoded types and argument labels | 3,301 |
+| Record layouts decoded | 101 ([record layouts](source-files/record-layouts.md)) |
+| Objective-C classes | 230, with 906 instance variables and 662 properties ([Objective-C classes](source-files/objective-c-classes.md)) |
 
 ## Files in binary order
 

@@ -13,6 +13,8 @@
 | Linkage | hidden 1, file-local 15 |
 | Main owners | `HP_Gliss_Tab_Controller` 13, `escrb` 2, (unqualified) 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 16, return types for 14; see [record layouts](record-layouts.md) |
+| Objective-C classes | [`HP_Gliss_Tab_Controller`](objective-c-classes.md#class-HP_Gliss_Tab_Controller) |
 | Data placed here | 21 objects: file-local static 21 |
 | Data bytes | 0 exact, plus at most 352 more |
 | Exception tables | 0 (0 bytes) |
@@ -22,24 +24,24 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1007750c0` | 2,324 | namespace function | hidden | `escrb::ChopCheck(int, int, int, TIMESIG const&, bool, escrb::TranscribeEventType)` |
-| `0x1007759d4` | 180 | namespace function | file-local | `escrb::isSoftEvenBeat(short, int, int, TIMESIG const&, escrb::TranscribeEventType)` |
-| `0x100775a88` | 64 | Objective-C method | file-local | `-[HP_Gliss_Tab_Controller init]` |
-| `0x100775ac8` | 144 | Objective-C method | file-local | `-[HP_Gliss_Tab_Controller dealloc]` |
-| `0x100775b58` | 220 | Objective-C method | file-local | `-[HP_Gliss_Tab_Controller SetPrefs:]` |
-| `0x100775c34` | 136 | Objective-C method | file-local | `-[HP_Gliss_Tab_Controller LockPref:]` |
-| `0x100775cbc` | 184 | Objective-C method | file-local | `-[HP_Gliss_Tab_Controller UpdatePref]` |
-| `0x100775d74` | 16 | Objective-C method | file-local | `-[HP_Gliss_Tab_Controller glissTypeButton]` |
-| `0x100775d84` | 12 | Objective-C method | file-local | `-[HP_Gliss_Tab_Controller setGlissTypeButton:]` |
-| `0x100775d90` | 16 | Objective-C method | file-local | `-[HP_Gliss_Tab_Controller glissCurveButton]` |
-| `0x100775da0` | 12 | Objective-C method | file-local | `-[HP_Gliss_Tab_Controller setGlissCurveButton:]` |
-| `0x100775dac` | 16 | Objective-C method | file-local | `-[HP_Gliss_Tab_Controller glissMaxButton]` |
-| `0x100775dbc` | 12 | Objective-C method | file-local | `-[HP_Gliss_Tab_Controller setGlissMaxButton:]` |
-| `0x100775dc8` | 16 | Objective-C method | file-local | `-[HP_Gliss_Tab_Controller delayButton]` |
-| `0x100775dd8` | 12 | Objective-C method | file-local | `-[HP_Gliss_Tab_Controller setDelayButton:]` |
-| `0x100775de4` | 536 | static initializer | file-local | `__GLOBAL__sub_I_HP_Options_Gliss.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1007750c0` | 2,324 | namespace function | hidden | `escrb::ChopCheck(int, int, int, TIMESIG const&, bool, escrb::TranscribeEventType)` | — | 1. `int`<br>2. `int`<br>3. `int`<br>4. `TIMESIG const&` (layout: [TIMESIG](record-layouts.md#layout-TIMESIG))<br>5. `bool`<br>6. `escrb::TranscribeEventType` |
+| `0x1007759d4` | 180 | namespace function | file-local | `escrb::isSoftEvenBeat(short, int, int, TIMESIG const&, escrb::TranscribeEventType)` | — | 1. `short`<br>2. `int`<br>3. `int`<br>4. `TIMESIG const&` (layout: [TIMESIG](record-layouts.md#layout-TIMESIG))<br>5. `escrb::TranscribeEventType` |
+| `0x100775a88` | 64 | Objective-C method | file-local | `-[HP_Gliss_Tab_Controller init]` | `id` | none |
+| `0x100775ac8` | 144 | Objective-C method | file-local | `-[HP_Gliss_Tab_Controller dealloc]` | `void` | none |
+| `0x100775b58` | 220 | Objective-C method | file-local | `-[HP_Gliss_Tab_Controller SetPrefs:]` | `void` | SetPrefs: `void *` |
+| `0x100775c34` | 136 | Objective-C method | file-local | `-[HP_Gliss_Tab_Controller LockPref:]` | `void` | LockPref: `bool` |
+| `0x100775cbc` | 184 | Objective-C method | file-local | `-[HP_Gliss_Tab_Controller UpdatePref]` | `void` | none |
+| `0x100775d74` | 16 | Objective-C method | file-local | `-[HP_Gliss_Tab_Controller glissTypeButton]` | `id` | none |
+| `0x100775d84` | 12 | Objective-C method | file-local | `-[HP_Gliss_Tab_Controller setGlissTypeButton:]` | `void` | setGlissTypeButton: `id` |
+| `0x100775d90` | 16 | Objective-C method | file-local | `-[HP_Gliss_Tab_Controller glissCurveButton]` | `id` | none |
+| `0x100775da0` | 12 | Objective-C method | file-local | `-[HP_Gliss_Tab_Controller setGlissCurveButton:]` | `void` | setGlissCurveButton: `id` |
+| `0x100775dac` | 16 | Objective-C method | file-local | `-[HP_Gliss_Tab_Controller glissMaxButton]` | `id` | none |
+| `0x100775dbc` | 12 | Objective-C method | file-local | `-[HP_Gliss_Tab_Controller setGlissMaxButton:]` | `void` | setGlissMaxButton: `id` |
+| `0x100775dc8` | 16 | Objective-C method | file-local | `-[HP_Gliss_Tab_Controller delayButton]` | `id` | none |
+| `0x100775dd8` | 12 | Objective-C method | file-local | `-[HP_Gliss_Tab_Controller setDelayButton:]` | `void` | setDelayButton: `id` |
+| `0x100775de4` | 536 | static initializer | file-local | `__GLOBAL__sub_I_HP_Options_Gliss.cpp` | `void` | none |
 
 ## Data in binary order
 

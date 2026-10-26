@@ -13,6 +13,7 @@
 | Linkage | hidden 20, file-local 1 |
 | Main owners | `UFCMenuPopupMenu` 10, `humanplayback::InfoDynamic` 9, (unqualified) 2 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 21, return types for 8; see [record layouts](record-layouts.md) |
 | Data placed here | 8 objects: file-local static 2, typeinfo 2, typeinfo name 2, vtable 2 |
 | Data bytes | 178 exact, plus at most 44 more |
 | Exception tables | 4 (120 bytes) |
@@ -21,29 +22,29 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1002fe208` | 160 | C++ function | hidden | `GetKeyMapsHFile()` |
-| `0x1002fe2a8` | 88 | constructor | hidden | `UFCMenuPopupMenu::UFCMenuPopupMenu(bool)` |
-| `0x1002fe300` | 104 | destructor | hidden | `UFCMenuPopupMenu::~UFCMenuPopupMenu()` |
-| `0x1002fe368` | 4 | destructor | hidden | `UFCMenuPopupMenu::~UFCMenuPopupMenu()` |
-| `0x1002fe36c` | 20 | destructor | hidden | `UFCMenuPopupMenu::~UFCMenuPopupMenu()` |
-| `0x1002fe380` | 412 | method | hidden | `UFCMenuPopupMenu::Init(EDLG, short, FCMenu&, fcdlg::FCMacDialog*, bool)` |
-| `0x1002fe51c` | 176 | method | hidden | `UFCMenuPopupMenu::RemoveFCMenu()` |
-| `0x1002fe5cc` | 468 | method | hidden | `UFCMenuPopupMenu::Set(int, bool)` |
-| `0x1002fe7a0` | 28 | method | hidden | `UFCMenuPopupMenu::Get()` |
-| `0x1002fe7bc` | 108 | method | hidden | `UFCMenuPopupMenu::ProcessCommand(EHICommand const&)` |
-| `0x1002fe828` | 172 | method | hidden | `UFCMenuPopupMenu::SetItalic(bool)` |
-| `0x1002fe8d4` | 44 | constructor | hidden | `humanplayback::InfoDynamic::InfoDynamic()` |
-| `0x1002fe900` | 16 | destructor | hidden | `humanplayback::InfoDynamic::~InfoDynamic()` |
-| `0x1002fe910` | 4 | destructor | hidden | `humanplayback::InfoDynamic::~InfoDynamic()` |
-| `0x1002fe914` | 56 | method | hidden | `humanplayback::InfoDynamic::startsAfterEndOf(humanplayback::InfoDynamic const&) const` |
-| `0x1002fe94c` | 124 | method | hidden | `humanplayback::InfoDynamic::startsBefore(humanplayback::InfoDynamic const&, bool) const` |
-| `0x1002fe9c8` | 88 | method | hidden | `humanplayback::InfoDynamic::endsBeforeStartOf(humanplayback::InfoDynamic const&) const` |
-| `0x1002fea20` | 96 | method | hidden | `humanplayback::InfoDynamic::endsBeforeEndOf(humanplayback::InfoDynamic const&) const` |
-| `0x1002fea80` | 88 | method | hidden | `humanplayback::InfoDynamic::endsAfter(humanplayback::InfoDynamic const&, bool) const` |
-| `0x1002fead8` | 92 | method | hidden | `humanplayback::InfoDynamic::endsAfterStartAndBeforeEndOf(humanplayback::InfoDynamic const&) const` |
-| `0x1002feb34` | 60 | static initializer | file-local | `__GLOBAL__sub_I_InfoDynamic.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1002fe208` | 160 | C++ function | hidden | `GetKeyMapsHFile()` | — | none |
+| `0x1002fe2a8` | 88 | constructor | hidden | `UFCMenuPopupMenu::UFCMenuPopupMenu(bool)` | none (constructor) | 1. `bool` |
+| `0x1002fe300` | 104 | destructor | hidden | `UFCMenuPopupMenu::~UFCMenuPopupMenu()` | none (destructor) | none |
+| `0x1002fe368` | 4 | destructor | hidden | `UFCMenuPopupMenu::~UFCMenuPopupMenu()` | none (destructor) | none |
+| `0x1002fe36c` | 20 | destructor | hidden | `UFCMenuPopupMenu::~UFCMenuPopupMenu()` | none (destructor) | none |
+| `0x1002fe380` | 412 | method | hidden | `UFCMenuPopupMenu::Init(EDLG, short, FCMenu&, fcdlg::FCMacDialog*, bool)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `FCMenu&`<br>4. `fcdlg::FCMacDialog*`<br>5. `bool` |
+| `0x1002fe51c` | 176 | method | hidden | `UFCMenuPopupMenu::RemoveFCMenu()` | — | none |
+| `0x1002fe5cc` | 468 | method | hidden | `UFCMenuPopupMenu::Set(int, bool)` | — | 1. `int`<br>2. `bool` |
+| `0x1002fe7a0` | 28 | method | hidden | `UFCMenuPopupMenu::Get()` | — | none |
+| `0x1002fe7bc` | 108 | method | hidden | `UFCMenuPopupMenu::ProcessCommand(EHICommand const&)` | — | 1. `EHICommand const&` (layout: [EHICommand](record-layouts.md#layout-EHICommand)) |
+| `0x1002fe828` | 172 | method | hidden | `UFCMenuPopupMenu::SetItalic(bool)` | — | 1. `bool` |
+| `0x1002fe8d4` | 44 | constructor | hidden | `humanplayback::InfoDynamic::InfoDynamic()` | none (constructor) | none |
+| `0x1002fe900` | 16 | destructor | hidden | `humanplayback::InfoDynamic::~InfoDynamic()` | none (destructor) | none |
+| `0x1002fe910` | 4 | destructor | hidden | `humanplayback::InfoDynamic::~InfoDynamic()` | none (destructor) | none |
+| `0x1002fe914` | 56 | method | hidden | `humanplayback::InfoDynamic::startsAfterEndOf(humanplayback::InfoDynamic const&) const` | — | 1. `humanplayback::InfoDynamic const&`<br>qualifier `const` |
+| `0x1002fe94c` | 124 | method | hidden | `humanplayback::InfoDynamic::startsBefore(humanplayback::InfoDynamic const&, bool) const` | — | 1. `humanplayback::InfoDynamic const&`<br>2. `bool`<br>qualifier `const` |
+| `0x1002fe9c8` | 88 | method | hidden | `humanplayback::InfoDynamic::endsBeforeStartOf(humanplayback::InfoDynamic const&) const` | — | 1. `humanplayback::InfoDynamic const&`<br>qualifier `const` |
+| `0x1002fea20` | 96 | method | hidden | `humanplayback::InfoDynamic::endsBeforeEndOf(humanplayback::InfoDynamic const&) const` | — | 1. `humanplayback::InfoDynamic const&`<br>qualifier `const` |
+| `0x1002fea80` | 88 | method | hidden | `humanplayback::InfoDynamic::endsAfter(humanplayback::InfoDynamic const&, bool) const` | — | 1. `humanplayback::InfoDynamic const&`<br>2. `bool`<br>qualifier `const` |
+| `0x1002fead8` | 92 | method | hidden | `humanplayback::InfoDynamic::endsAfterStartAndBeforeEndOf(humanplayback::InfoDynamic const&) const` | — | 1. `humanplayback::InfoDynamic const&`<br>qualifier `const` |
+| `0x1002feb34` | 60 | static initializer | file-local | `__GLOBAL__sub_I_InfoDynamic.cpp` | `void` | none |
 
 ## Data in binary order
 

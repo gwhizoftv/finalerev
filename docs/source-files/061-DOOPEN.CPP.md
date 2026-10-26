@@ -13,6 +13,8 @@
 | Linkage | hidden 1, file-local 5 |
 | Main owners | `FinCocoaPartsCopiesTableCellView` 4, (unqualified) 2 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 6, return types for 5; see [record layouts](record-layouts.md) |
+| Objective-C classes | [`FinCocoaPartsCopiesTableCellView`](objective-c-classes.md#class-FinCocoaPartsCopiesTableCellView) |
 | Data placed here | 21 objects: file-local static 21 |
 | Data bytes | 0 exact, plus at most 344 more |
 | Exception tables | 0 (0 bytes) |
@@ -22,14 +24,14 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1000fc2b4` | 52 | Objective-C method | file-local | `-[FinCocoaPartsCopiesTableCellView drawRect:]` |
-| `0x1000fc2e8` | 52 | Objective-C method | file-local | `-[FinCocoaPartsCopiesTableCellView setObjectValue:]` |
-| `0x1000fc31c` | 52 | Objective-C method | file-local | `-[FinCocoaPartsCopiesTableCellView objectValue]` |
-| `0x1000fc350` | 8 | Objective-C method | file-local | `-[FinCocoaPartsCopiesTableCellView validateProposedFirstResponder:forEvent:]` |
-| `0x1000fc358` | 156 | C++ function | hidden | `DoOpen(unsigned char)` |
-| `0x1000fc3f4` | 552 | static initializer | file-local | `__GLOBAL__sub_I_DOOPEN.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1000fc2b4` | 52 | Objective-C method | file-local | `-[FinCocoaPartsCopiesTableCellView drawRect:]` | `void` | drawRect: `struct CGRect` (layout: [CGRect](record-layouts.md#layout-CGRect)) |
+| `0x1000fc2e8` | 52 | Objective-C method | file-local | `-[FinCocoaPartsCopiesTableCellView setObjectValue:]` | `void` | setObjectValue: `id` |
+| `0x1000fc31c` | 52 | Objective-C method | file-local | `-[FinCocoaPartsCopiesTableCellView objectValue]` | `id` | none |
+| `0x1000fc350` | 8 | Objective-C method | file-local | `-[FinCocoaPartsCopiesTableCellView validateProposedFirstResponder:forEvent:]` | `bool` | validateProposedFirstResponder: `id`<br>forEvent: `id` |
+| `0x1000fc358` | 156 | C++ function | hidden | `DoOpen(unsigned char)` | — | 1. `unsigned char` |
+| `0x1000fc3f4` | 552 | static initializer | file-local | `__GLOBAL__sub_I_DOOPEN.CPP` | `void` | none |
 
 ## Data in binary order
 

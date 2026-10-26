@@ -13,6 +13,7 @@
 | Linkage | hidden 125, file-local 24 |
 | Main owners | (unqualified) 31, `egraf::DISPLIST_MOCK` 13, `edraw::EPageMgr_Mock` 6, `edraw::Entry_Att_Smartshape_Object` 5, `eEntryInfo` 4 |
 | Cold parts at the end of the code | 12 (508 bytes) |
+| Signatures | parameter types for 144, return types for 51; see [record layouts](record-layouts.md) |
 | Data placed here | 107 objects: file-local static 21, function-local static 1, global 22, guard variable 1, qualified variable 1, typeinfo 30, typeinfo name 3, vtable 28 |
 | Data bytes | 1,987 exact, plus at most 1,033 more |
 | Exception tables | 79 (13,380 bytes) |
@@ -21,157 +22,157 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x10095cb7c` | 164 | qualified function | hidden | `eEntryInfo::FindEntryAtMouse(EHPOINT const&, bool, int)` |
-| `0x10095cc20` | 236 | C++ function | file-local | `eEsearch(int, EHPOINT const*, bool, eEntryInfo&, short, short)` |
-| `0x10095cd0c` | 152 | qualified function | hidden | `eEntryInfo::FindSpecificEntry(int, int)` |
-| `0x10095cda4` | 28 | qualified function | hidden | `eEntryInfo::FindSpecificEntry(int, edraw::IMTRACKER const&)` |
-| `0x10095cdc0` | 28 | qualified function | hidden | `eEntryInfo::FindSpecificEntry(int, short, short)` |
-| `0x10095cddc` | 1,072 | C++ function | hidden | `ExecuteSimpleEditTask(SE_TASK_DATA const&, short, short, short, eEntryInfo*, int, EHPOINT const*, bool)` |
-| `0x10095d20c` | 2,040 | C++ function | file-local | `doSubsearch(SE_TASK_DATA const&, short, short, bool, eEntryInfo*, int, EHPOINT const*, bool, SmartShapeList const&, int)` |
-| `0x10095da04` | 524 | C++ function | hidden | `UpdateEnigmaRegion(FINREGION const&)` |
-| `0x10095dc10` | 124 | C++ function | file-local | `CalcPageRectForMeas(short)` |
-| `0x10095dc8c` | 2,120 | C++ function | hidden | `draw_UpdateEnigmaRegion(FINREGION const&)` |
-| `0x10095e4d4` | 156 | C++ function | hidden | `GetDisplayedStaffSystemRange(FINREGION const&, short&, short&)` |
-| `0x10095e570` | 220 | C++ function | file-local | `GetMeasureRangeInFinRegionForDisplayedStaffSystem(FINREGION const&, short, short, short, short&, short&)` |
-| `0x10095e64c` | 24 | C++ function | hidden | `eSTAGE_update_guts(short, short, double, EHRECT&)` |
-| `0x10095e664` | 384 | C++ function | hidden | `eSTAGE_update(short, short)` |
-| `0x10095e7e4` | 1,216 | C++ function | hidden | `draw_eSTAGE_update(short, short, draw_eSTAGE_Type)` |
-| `0x10095eca4` | 176 | method | hidden | `SmartShapeList::CreateSmartShapeList(edraw::IMTRACKER const&, MSPEC const&, short, short, bool)` |
-| `0x10095ed54` | 308 | C++ function | file-local | `do_eSTAGE_update(short, short, bool, SmartShapeList const&, int)` |
-| `0x10095ee88` | 464 | C++ function | hidden | `UpdateMeasureStack(short, bool)` |
-| `0x10095f058` | 2,072 | C++ function | hidden | `draw_UpdateMeasureStack(short)` |
-| `0x10095f870` | 1,836 | C++ function | file-local | `DrawClippedMusic(SE_TASK_DATA const&, ENIGMASTATE const&, short, short, int, int, MSPEC const&, double, bool, bool, int, int, bool, EHPOINT const*, bool, eEntryInfo*, int, int, int, int, SmartShapeList const&, int, int)` |
-| `0x10095ff9c` | 308 | C++ function | file-local | `SmartShapeListFilter(edraw::SSYSDISPINFO const&, SmartShapeList&, short, short, unsigned short, unsigned short, void*)` |
-| `0x1009600d0` | 596 | C++ function | hidden | `SetupForUpdateFunctionsUnitTest(short, short, short, short, bool, int, bool)` |
-| `0x100960324` | 328 | C++ function | hidden | `ConfirmSlurReportAndRetrieveObjectID(unsigned short, short, short, EOBJID&, int)` |
-| `0x10096046c` | 384 | operator | hidden | `FinVector<edraw::Entry_Att_Smartshape_Object>::operator[](int) const` |
-| `0x1009605ec` | 4 | destructor | hidden | `edraw::Entry_Att_Smartshape_Object::~Entry_Att_Smartshape_Object()` |
-| `0x1009605f0` | 200 | C++ function | hidden | `UnitTestCallUpdateEnigmaRegion(short, short)` |
-| `0x1009606b8` | 4,192 | method | hidden | `FinaleTestUpdateFunctionsForOneStaffOneMeasureSlurTest::run(TestResult&)` |
-| `0x100961718` | 5,240 | method | hidden | `FinaleTestUpdateFunctionsForOneStaffTwoMeasureSlurTest::run(TestResult&)` |
-| `0x100962b90` | 5,232 | method | hidden | `FinaleTestUpdateFunctionsForTwoStaffTwoMeasureSlurTest::run(TestResult&)` |
-| `0x100964000` | 5,896 | method | hidden | `FinaleTestUpdateFunctionsForOneStaffThreeMeasureSlurTest::run(TestResult&)` |
-| `0x100965708` | 6,248 | method | hidden | `FinaleTestUpdateFunctionsForTwoSlursInAMeasureTest::run(TestResult&)` |
-| `0x100966f70` | 4,908 | method | hidden | `FinaleTestEntryReportsGetCreatedWithCorrectCachedDataTest::run(TestResult&)` |
-| `0x10096829c` | 1,720 | method | hidden | `FinaleTestUpdateFunctionsFulfillDrawMessagesTest::run(TestResult&)` |
-| `0x100968954` | 4,492 | method | hidden | `FinaleTestUpdateFunctionsOnlyRendersAffectedPageTest::run(TestResult&)` |
-| `0x100969ae0` | 116 | C++ function | file-local | `SetDocViewEPageMgr(edraw::EPageMgr*)` |
-| `0x100969b54` | 116 | method | hidden | `edraw::EPageMgr_Mock::GetPageDrawCount(short) const` |
-| `0x100969bc8` | 116 | method | hidden | `egraf::DISPLIST_MOCK::GetPageDrawCount(short) const` |
-| `0x100969c3c` | 88 | C++ function | file-local | `PageDrawCountsMatch(edraw::EPageMgr_Mock&, int, int)` |
-| `0x100969c94` | 124 | C++ function | file-local | `PageDrawCountsMatch(std::__1::shared_ptr<egraf::DISPLIST_MOCK const>, int, int)` |
-| `0x100969d10` | 60 | destructor | hidden | `edraw::EPageMgr_Mock::~EPageMgr_Mock()` |
-| `0x100969d4c` | 4,908 | method | hidden | `FinaleTestUpdateMusicTrackerTest::run(TestResult&)` |
-| `0x10096b078` | 3,876 | method | hidden | `FinaleTestDisplayListMarkerBoundsPropagationTest::run(TestResult&)` |
-| `0x10096bf9c` | 116 | method | hidden | `egraf::DISPLIST_MOCK::GetStaffSystemDrawCount(short) const` |
-| `0x10096c010` | 116 | method | hidden | `egraf::DISPLIST_MOCK::GetMeasDrawCount(short) const` |
-| `0x10096c084` | 88 | method | hidden | `egraf::DISPLIST_MOCK::GetStaffMeasDrawCount(StaffMeas const&) const` |
-| `0x10096c0dc` | 112 | method | hidden | `egraf::DISPLIST_MOCK::GetPageBounds(short) const` |
-| `0x10096c14c` | 112 | method | hidden | `egraf::DISPLIST_MOCK::GetStaffSystemBounds(short) const` |
-| `0x10096c1bc` | 112 | method | hidden | `egraf::DISPLIST_MOCK::GetMeasBounds(short) const` |
-| `0x10096c22c` | 124 | method | hidden | `egraf::DISPLIST_MOCK::GetStaffMeasBounds(StaffMeas const&) const` |
-| `0x10096c2a8` | 4,200 | method | hidden | `FinaleTestDisplayListStaffSystemBoundsContainsTieBoundsTest::run(TestResult&)` |
-| `0x10096d310` | 1,532 | method | hidden | `FinaleTestDisplayListPageBoundsContainsPageLayoutIconBoundsTest::run(TestResult&)` |
-| `0x10096d90c` | 8,168 | method | hidden | `FinaleTestDisplayListDeleteFromIndexesWorksTest::run(TestResult&)` |
-| `0x10096f8f4` | 148 | library | file-local | `std::__1::shared_ptr<egraf::DISPLIST_MOCK> std::__1::make_shared<egraf::DISPLIST_MOCK, void>()` |
-| `0x10096f988` | 100 | method | hidden | `egraf::DISPLIST_MOCK::AddStaffMeasLayerMarkerIdx(egraf::StaffMeasLayerMarkerIdx const&)` |
-| `0x10096f9ec` | 1,928 | method | hidden | `FinaleTestDuplicateDisplayListItemsAreHandledGracefullyTest::run(TestResult&)` |
-| `0x100970174` | 1,448 | method | hidden | `FinaleTestDisplayListMarkerBoundsFoundCorrectlyTest::run(TestResult&)` |
-| `0x10097071c` | 708 | C++ function | file-local | `AddMarkers(EDRECT const&, EDRECT const&, EDRECT const&, EDRECT const&, EDRECT const&)` |
-| `0x1009709e0` | 2,920 | method | hidden | `FinaleTestDisplayListMarkerBoundsPropagateFromStaffMeasToStaffSystemTest::run(TestResult&)` |
-| `0x100971548` | 2,912 | method | hidden | `FinaleTestDisplayListMarkerBoundsPropagateFromMeasToStaffSystemTest::run(TestResult&)` |
-| `0x1009720a8` | 1,532 | method | hidden | `FinaleTestPageViewDrawsOnlyOnceViaEnigmaWithTiledDrawingTest::run(TestResult&)` |
-| `0x1009726a4` | 204 | C++ function | file-local | `HasValidTileSize()` |
-| `0x100972770` | 1,584 | method | hidden | `FinaleTestScrollViewDrawsOnlyOnceViaEnigmaWithTiledDrawingTest::run(TestResult&)` |
-| `0x100972da0` | 856 | method | hidden | `FinaleTestNumberOfTileDrawsAreExpectedInPageViewTest::run(TestResult&)` |
-| `0x1009730f8` | 148 | C++ function | file-local | `GetExpectedNumberOfTiles(EHRECT, CGSize)` |
-| `0x10097318c` | 988 | method | hidden | `FinaleTestNumberOfTileDrawsAreExpectedInScrollViewTest::run(TestResult&)` |
-| `0x100973568` | 1,100 | method | hidden | `FinaleTestDrawEnigmaInvalidateFollowedByDrawDisplistInvalidateResultsInDrawEnigmaTest::run(TestResult&)` |
-| `0x1009739b4` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` |
-| `0x1009739fc` | 44 | library | file-local | `std::length_error::length_error(char const*)` |
-| `0x100973a28` | 120 | destructor | hidden | `egraf::MEAS_MARKER_ADDER::~MEAS_MARKER_ADDER()` |
-| `0x100973aa0` | 276 | constructor | hidden | `edraw::Entry_Att_Smartshape_Object::Entry_Att_Smartshape_Object(edraw::Entry_Att_Smartshape_Object const&)` |
-| `0x100973bb4` | 80 | destructor | hidden | `edraw::Smartshape_Object::~Smartshape_Object()` |
-| `0x100973c04` | 80 | destructor | hidden | `edraw::Smartshape_Object::~Smartshape_Object()` |
-| `0x100973c54` | 64 | destructor | hidden | `FinVector<EPOINT>::~FinVector()` |
-| `0x100973c94` | 64 | destructor | hidden | `FinVector<EPOINT>::~FinVector()` |
-| `0x100973cd4` | 12 | template instantiation | hidden | `FinVector<EPOINT>::SetSize(int)` |
-| `0x100973ce0` | 132 | library | hidden | `std::__1::vector<EPOINT, std::__1::allocator<EPOINT>>::vector(std::__1::vector<EPOINT, std::__1::allocator<EPOINT>> const&)` |
-| `0x100973d64` | 44 | library | hidden | `std::__1::vector<EPOINT, std::__1::allocator<EPOINT>>::resize(unsigned long)` |
-| `0x100973d90` | 276 | library | hidden | `std::__1::vector<EPOINT, std::__1::allocator<EPOINT>>::__append(unsigned long)` |
-| `0x100973ea4` | 136 | destructor | hidden | `edraw::Entry_Att_Smartshape_Object::~Entry_Att_Smartshape_Object()` |
-| `0x100973f2c` | 108 | constructor | hidden | `FinaleTestUpdateFunctionsForOneStaffOneMeasureSlurTest::FinaleTestUpdateFunctionsForOneStaffOneMeasureSlurTest()` |
-| `0x100973f98` | 92 | operator | hidden | `CppUnitIterateEntryReports::operator()(edraw::ENTREPORT&, edraw::IMTREPORT&, short, short, bool)` |
-| `0x100973ff4` | 92 | operator | hidden | `CppUnitIterateEntryReports::operator()(edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)` |
-| `0x100974050` | 108 | constructor | hidden | `FinaleTestUpdateFunctionsForOneStaffTwoMeasureSlurTest::FinaleTestUpdateFunctionsForOneStaffTwoMeasureSlurTest()` |
-| `0x1009740bc` | 108 | constructor | hidden | `FinaleTestUpdateFunctionsForTwoStaffTwoMeasureSlurTest::FinaleTestUpdateFunctionsForTwoStaffTwoMeasureSlurTest()` |
-| `0x100974128` | 108 | constructor | hidden | `FinaleTestUpdateFunctionsForOneStaffThreeMeasureSlurTest::FinaleTestUpdateFunctionsForOneStaffThreeMeasureSlurTest()` |
-| `0x100974194` | 108 | constructor | hidden | `FinaleTestUpdateFunctionsForTwoSlursInAMeasureTest::FinaleTestUpdateFunctionsForTwoSlursInAMeasureTest()` |
-| `0x100974200` | 108 | constructor | hidden | `FinaleTestEntryReportsGetCreatedWithCorrectCachedDataTest::FinaleTestEntryReportsGetCreatedWithCorrectCachedDataTest()` |
-| `0x10097426c` | 108 | constructor | hidden | `FinaleTestUpdateFunctionsFulfillDrawMessagesTest::FinaleTestUpdateFunctionsFulfillDrawMessagesTest()` |
-| `0x1009742d8` | 108 | constructor | hidden | `FinaleTestUpdateFunctionsOnlyRendersAffectedPageTest::FinaleTestUpdateFunctionsOnlyRendersAffectedPageTest()` |
-| `0x100974344` | 136 | constructor | hidden | `StSaveEPageMgr::StSaveEPageMgr()` |
-| `0x1009743cc` | 292 | constructor | hidden | `edraw::EPageMgr_Mock::EPageMgr_Mock()` |
-| `0x1009744f0` | 64 | destructor | hidden | `edraw::EPageMgr_Mock::~EPageMgr_Mock()` |
-| `0x100974530` | 280 | method | hidden | `edraw::EPageMgr_Mock::DrawPage(short, PartExtractMode, ERECT const*, EHRECT const&, bool, RECALC_MODE, EPAGERANGE const*, bool)` |
-| `0x100974648` | 16 | method | hidden | `edraw::EPageMgr_Mock::DrawScrollViewStyle(short, ERECT const*, bool, unsigned short, short)` |
-| `0x100974658` | 128 | method | hidden | `edraw::EPageMgr::GetMusicView() const` |
-| `0x1009746d8` | 84 | library | hidden | `std::__1::map<short, int, std::__1::less<short>, std::__1::allocator<std::__1::pair<short const, int>>>::at(short const&)`<br>also `std::__1::map<short, int, std::__1::less<short>, std::__1::allocator<std::__1::pair<short const, int>>>::at(short const&) const` |
-| `0x10097472c` | 72 | library | file-local | `std::__1::__throw_out_of_range(char const*)` |
-| `0x100974774` | 44 | library | file-local | `std::out_of_range::out_of_range(char const*)` |
-| `0x1009747a0` | 52 | destructor | hidden | `StSaveEPageMgr::~StSaveEPageMgr()` |
-| `0x1009747d4` | 108 | constructor | hidden | `FinaleTestUpdateMusicTrackerTest::FinaleTestUpdateMusicTrackerTest()` |
-| `0x100974840` | 108 | constructor | hidden | `FinaleTestDisplayListMarkerBoundsPropagationTest::FinaleTestDisplayListMarkerBoundsPropagationTest()` |
-| `0x1009748ac` | 52 | library | hidden | `std::__1::map<StaffMeas, int, std::__1::less<StaffMeas>, std::__1::allocator<std::__1::pair<StaffMeas const, int>>>::at(StaffMeas const&)` |
-| `0x1009748e0` | 104 | library | hidden | `std::__1::__tree_iterator<std::__1::__value_type<StaffMeas, int>, std::__1::__tree_node<std::__1::__value_type<StaffMeas, int>, void*>*, long> std::__1::__tree<std::__1::__value_type<StaffMeas, int>, std::__1::__map_value_compare<StaffMeas, std::__1::__value_type<StaffMeas, int>, std::__1::less<StaffMeas>, true>, std::__1::allocator<std::__1::__value_type<StaffMeas, int>>>::find<StaffMeas>(StaffMeas const&)` |
-| `0x100974948` | 128 | library | hidden | `std::__1::__tree_node_base<void*>*& std::__1::__tree<std::__1::__value_type<StaffMeas, int>, std::__1::__map_value_compare<StaffMeas, std::__1::__value_type<StaffMeas, int>, std::__1::less<StaffMeas>, true>, std::__1::allocator<std::__1::__value_type<StaffMeas, int>>>::__find_equal<StaffMeas>(std::__1::__tree_end_node<std::__1::__tree_node_base<void*>*>*&, StaffMeas const&)` |
-| `0x1009749c8` | 108 | constructor | hidden | `FinaleTestDisplayListStaffSystemBoundsContainsTieBoundsTest::FinaleTestDisplayListStaffSystemBoundsContainsTieBoundsTest()` |
-| `0x100974a34` | 252 | destructor | hidden | `StSaveTieOptionControlPointStyles::~StSaveTieOptionControlPointStyles()` |
-| `0x100974b30` | 108 | constructor | hidden | `FinaleTestDisplayListPageBoundsContainsPageLayoutIconBoundsTest::FinaleTestDisplayListPageBoundsContainsPageLayoutIconBoundsTest()` |
-| `0x100974b9c` | 108 | constructor | hidden | `FinaleTestDisplayListDeleteFromIndexesWorksTest::FinaleTestDisplayListDeleteFromIndexesWorksTest()` |
-| `0x100974c08` | 108 | template instantiation | hidden | `FINLIST<egraf::MeasMarkerIdx>::GTESearch(int (*)(egraf::MeasMarkerIdx const*, egraf::MeasMarkerIdx const*), egraf::MeasMarkerIdx const&, egraf::MeasMarkerIdx*, bool&) const`<br>also `FINLIST<egraf::PageMarkerIdx>::GTESearch(int (*)(egraf::PageMarkerIdx const*, egraf::PageMarkerIdx const*), egraf::PageMarkerIdx const&, egraf::PageMarkerIdx*, bool&) const`<br>also `FINLIST<egraf::StaffMeasMarkerIdx>::GTESearch(int (*)(egraf::StaffMeasMarkerIdx const*, egraf::StaffMeasMarkerIdx const*), egraf::StaffMeasMarkerIdx const&, egraf::StaffMeasMarkerIdx*, bool&) const`<br>also `FINLIST<egraf::StaffSystemMarkerIdx>::GTESearch(int (*)(egraf::StaffSystemMarkerIdx const*, egraf::StaffSystemMarkerIdx const*), egraf::StaffSystemMarkerIdx const&, egraf::StaffSystemMarkerIdx*, bool&) const` |
-| `0x100974c74` | 16 | qualified function | hidden | `egraf::MeasMarkerIdx::MeasMarkerIdxCmpProc(egraf::MeasMarkerIdx const*, egraf::MeasMarkerIdx const*)` |
-| `0x100974c84` | 180 | template instantiation | hidden | `FINLIST<egraf::MeasMarkerIdx>::ListBinaryGTESearch(egraf::MeasMarkerIdx const&, egraf::MeasMarkerIdx const*, int, int (*)(egraf::MeasMarkerIdx const*, egraf::MeasMarkerIdx const*), bool&)`<br>also `FINLIST<egraf::PageMarkerIdx>::ListBinaryGTESearch(egraf::PageMarkerIdx const&, egraf::PageMarkerIdx const*, int, int (*)(egraf::PageMarkerIdx const*, egraf::PageMarkerIdx const*), bool&)`<br>also `FINLIST<egraf::StaffMeasMarkerIdx>::ListBinaryGTESearch(egraf::StaffMeasMarkerIdx const&, egraf::StaffMeasMarkerIdx const*, int, int (*)(egraf::StaffMeasMarkerIdx const*, egraf::StaffMeasMarkerIdx const*), bool&)`<br>also `FINLIST<egraf::StaffSystemMarkerIdx>::ListBinaryGTESearch(egraf::StaffSystemMarkerIdx const&, egraf::StaffSystemMarkerIdx const*, int, int (*)(egraf::StaffSystemMarkerIdx const*, egraf::StaffSystemMarkerIdx const*), bool&)` |
-| `0x100974d38` | 40 | qualified function | hidden | `egraf::StaffMeasMarkerIdx::StaffMeasMarkerIdxCmpProc(egraf::StaffMeasMarkerIdx const*, egraf::StaffMeasMarkerIdx const*)` |
-| `0x100974d60` | 124 | template instantiation | hidden | `FINLIST<egraf::StaffMeasLayerMarkerIdx>::GTESearch(int (*)(egraf::StaffMeasLayerMarkerIdx const*, egraf::StaffMeasLayerMarkerIdx const*), egraf::StaffMeasLayerMarkerIdx const&, egraf::StaffMeasLayerMarkerIdx*, bool&) const` |
-| `0x100974ddc` | 56 | qualified function | hidden | `egraf::StaffMeasLayerMarkerIdx::StaffMeasLayerMarkerIdxCmpProc(egraf::StaffMeasLayerMarkerIdx const*, egraf::StaffMeasLayerMarkerIdx const*)` |
-| `0x100974e14` | 16 | qualified function | hidden | `egraf::StaffSystemMarkerIdx::StaffSystemMarkerIdxCmpProc(egraf::StaffSystemMarkerIdx const*, egraf::StaffSystemMarkerIdx const*)` |
-| `0x100974e24` | 16 | qualified function | hidden | `egraf::PageMarkerIdx::PageMarkerIdxCmpProc(egraf::PageMarkerIdx const*, egraf::PageMarkerIdx const*)` |
-| `0x100974e34` | 108 | constructor | hidden | `FinaleTestDuplicateDisplayListItemsAreHandledGracefullyTest::FinaleTestDuplicateDisplayListItemsAreHandledGracefullyTest()` |
-| `0x100974ea0` | 112 | destructor | hidden | `egraf::INST_MEAS_LAYER_MARKER_ADDER::~INST_MEAS_LAYER_MARKER_ADDER()` |
-| `0x100974f10` | 120 | destructor | hidden | `egraf::INST_MEAS_MARKER_ADDER::~INST_MEAS_MARKER_ADDER()` |
-| `0x100974f88` | 120 | destructor | hidden | `egraf::STAFF_SYSTEM_MARKER_ADDER::~STAFF_SYSTEM_MARKER_ADDER()` |
-| `0x100975000` | 120 | destructor | hidden | `egraf::PAGE_MARKER_ADDER::~PAGE_MARKER_ADDER()` |
-| `0x100975078` | 44 | destructor | hidden | `FinAssertLogSilencer::~FinAssertLogSilencer()` |
-| `0x1009750a4` | 108 | constructor | hidden | `FinaleTestDisplayListMarkerBoundsFoundCorrectlyTest::FinaleTestDisplayListMarkerBoundsFoundCorrectlyTest()` |
-| `0x100975110` | 108 | constructor | hidden | `FinaleTestDisplayListMarkerBoundsPropagateFromStaffMeasToStaffSystemTest::FinaleTestDisplayListMarkerBoundsPropagateFromStaffMeasToStaffSystemTest()` |
-| `0x10097517c` | 108 | constructor | hidden | `FinaleTestDisplayListMarkerBoundsPropagateFromMeasToStaffSystemTest::FinaleTestDisplayListMarkerBoundsPropagateFromMeasToStaffSystemTest()` |
-| `0x1009751e8` | 108 | constructor | hidden | `FinaleTestPageViewDrawsOnlyOnceViaEnigmaWithTiledDrawingTest::FinaleTestPageViewDrawsOnlyOnceViaEnigmaWithTiledDrawingTest()` |
-| `0x100975254` | 108 | constructor | hidden | `FinaleTestScrollViewDrawsOnlyOnceViaEnigmaWithTiledDrawingTest::FinaleTestScrollViewDrawsOnlyOnceViaEnigmaWithTiledDrawingTest()` |
-| `0x1009752c0` | 108 | constructor | hidden | `FinaleTestNumberOfTileDrawsAreExpectedInPageViewTest::FinaleTestNumberOfTileDrawsAreExpectedInPageViewTest()` |
-| `0x10097532c` | 108 | constructor | hidden | `FinaleTestNumberOfTileDrawsAreExpectedInScrollViewTest::FinaleTestNumberOfTileDrawsAreExpectedInScrollViewTest()` |
-| `0x100975398` | 108 | constructor | hidden | `FinaleTestDrawEnigmaInvalidateFollowedByDrawDisplistInvalidateResultsInDrawEnigmaTest::FinaleTestDrawEnigmaInvalidateFollowedByDrawDisplistInvalidateResultsInDrawEnigmaTest()` |
-| `0x100975404` | 84 | operator | hidden | `edraw::Entry_Att_Smartshape_Object::operator=(edraw::Entry_Att_Smartshape_Object const&)` |
-| `0x100975458` | 144 | constructor | hidden | `edraw::Entry_Att_Smartshape_Object::Entry_Att_Smartshape_Object()` |
-| `0x1009754e8` | 304 | library | hidden | `std::__1::enable_if<__is_cpp17_forward_iterator<DPOINT*>::value && is_constructible<DPOINT, std::__1::iterator_traits<DPOINT*>::reference>::value, void>::type std::__1::vector<DPOINT, std::__1::allocator<DPOINT>>::assign<DPOINT*>(DPOINT*, DPOINT*)` |
-| `0x100975618` | 20 | library | hidden | `std::__1::__shared_ptr_emplace<egraf::DISPLIST_MOCK, std::__1::allocator<egraf::DISPLIST_MOCK>>::~__shared_ptr_emplace()` |
-| `0x10097562c` | 36 | library | hidden | `std::__1::__shared_ptr_emplace<egraf::DISPLIST_MOCK, std::__1::allocator<egraf::DISPLIST_MOCK>>::~__shared_ptr_emplace()` |
-| `0x100975650` | 4 | destructor | hidden | `egraf::DISPLIST_MOCK::~DISPLIST_MOCK()` |
-| `0x100975654` | 20 | destructor | hidden | `egraf::DISPLIST_MOCK::~DISPLIST_MOCK()` |
-| `0x100975668` | 76 | method | hidden | `egraf::DISPLIST::onNotifyAddItem(egraf::DLDATA const&)` |
-| `0x1009756b4` | 76 | method | hidden | `egraf::DISPLIST::onNotifyReplaceItem(egraf::DLDATA const&, EOBJID)` |
-| `0x100975700` | 580 | method | hidden | `egraf::DISPLIST_MOCK::ShouldProcessMarker(PlayDisplayListContext const&, egraf::DLDATA const*, egraf::DLDATAPTR const*, int) const` |
-| `0x100975944` | 96 | destructor | hidden | `egraf::DISPLIST_MOCK::~DISPLIST_MOCK()` |
-| `0x1009759a4` | 132 | library | hidden | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<StaffMeas, int>, std::__1::__tree_node<std::__1::__value_type<StaffMeas, int>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<StaffMeas, int>, std::__1::__map_value_compare<StaffMeas, std::__1::__value_type<StaffMeas, int>, std::__1::less<StaffMeas>, true>, std::__1::allocator<std::__1::__value_type<StaffMeas, int>>>::__emplace_unique_key_args<StaffMeas, std::__1::piecewise_construct_t const&, std::__1::tuple<StaffMeas const&>, std::__1::tuple<>>(StaffMeas const&, std::__1::piecewise_construct_t const&, std::__1::tuple<StaffMeas const&>&&, std::__1::tuple<>&&)` |
-| `0x100975a28` | 100 | operator | hidden | `edraw::Tie_Object::operator=(edraw::Tie_Object const&)` |
-| `0x100975a8c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x100975a9c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x100975aac` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x100975ab4` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
-| `0x100975abc` | 16 | C function | file-local | `_OUTLINED_FUNCTION_4` |
-| `0x100975acc` | 1,340 | static initializer | file-local | `__GLOBAL__sub_I_EESEARCH.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x10095cb7c` | 164 | qualified function | hidden | `eEntryInfo::FindEntryAtMouse(EHPOINT const&, bool, int)` | — | 1. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT))<br>2. `bool`<br>3. `int` |
+| `0x10095cc20` | 236 | C++ function | file-local | `eEsearch(int, EHPOINT const*, bool, eEntryInfo&, short, short)` | — | 1. `int`<br>2. `EHPOINT const*` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT))<br>3. `bool`<br>4. `eEntryInfo&`<br>5. `short`<br>6. `short` |
+| `0x10095cd0c` | 152 | qualified function | hidden | `eEntryInfo::FindSpecificEntry(int, int)` | — | 1. `int`<br>2. `int` |
+| `0x10095cda4` | 28 | qualified function | hidden | `eEntryInfo::FindSpecificEntry(int, edraw::IMTRACKER const&)` | — | 1. `int`<br>2. `edraw::IMTRACKER const&` |
+| `0x10095cdc0` | 28 | qualified function | hidden | `eEntryInfo::FindSpecificEntry(int, short, short)` | — | 1. `int`<br>2. `short`<br>3. `short` |
+| `0x10095cddc` | 1,072 | C++ function | hidden | `ExecuteSimpleEditTask(SE_TASK_DATA const&, short, short, short, eEntryInfo*, int, EHPOINT const*, bool)` | — | 1. `SE_TASK_DATA const&`<br>2. `short`<br>3. `short`<br>4. `short`<br>5. `eEntryInfo*`<br>6. `int`<br>7. `EHPOINT const*` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT))<br>8. `bool` |
+| `0x10095d20c` | 2,040 | C++ function | file-local | `doSubsearch(SE_TASK_DATA const&, short, short, bool, eEntryInfo*, int, EHPOINT const*, bool, SmartShapeList const&, int)` | — | 1. `SE_TASK_DATA const&`<br>2. `short`<br>3. `short`<br>4. `bool`<br>5. `eEntryInfo*`<br>6. `int`<br>7. `EHPOINT const*` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT))<br>8. `bool`<br>9. `SmartShapeList const&`<br>10. `int` |
+| `0x10095da04` | 524 | C++ function | hidden | `UpdateEnigmaRegion(FINREGION const&)` | — | 1. `FINREGION const&` (layout: [FINREGION](record-layouts.md#layout-FINREGION)) |
+| `0x10095dc10` | 124 | C++ function | file-local | `CalcPageRectForMeas(short)` | — | 1. `short` |
+| `0x10095dc8c` | 2,120 | C++ function | hidden | `draw_UpdateEnigmaRegion(FINREGION const&)` | — | 1. `FINREGION const&` (layout: [FINREGION](record-layouts.md#layout-FINREGION)) |
+| `0x10095e4d4` | 156 | C++ function | hidden | `GetDisplayedStaffSystemRange(FINREGION const&, short&, short&)` | — | 1. `FINREGION const&` (layout: [FINREGION](record-layouts.md#layout-FINREGION))<br>2. `short&`<br>3. `short&` |
+| `0x10095e570` | 220 | C++ function | file-local | `GetMeasureRangeInFinRegionForDisplayedStaffSystem(FINREGION const&, short, short, short, short&, short&)` | — | 1. `FINREGION const&` (layout: [FINREGION](record-layouts.md#layout-FINREGION))<br>2. `short`<br>3. `short`<br>4. `short`<br>5. `short&`<br>6. `short&` |
+| `0x10095e64c` | 24 | C++ function | hidden | `eSTAGE_update_guts(short, short, double, EHRECT&)` | — | 1. `short`<br>2. `short`<br>3. `double`<br>4. `EHRECT&` (layout: [EHRECT](record-layouts.md#layout-EHRECT)) |
+| `0x10095e664` | 384 | C++ function | hidden | `eSTAGE_update(short, short)` | — | 1. `short`<br>2. `short` |
+| `0x10095e7e4` | 1,216 | C++ function | hidden | `draw_eSTAGE_update(short, short, draw_eSTAGE_Type)` | — | 1. `short`<br>2. `short`<br>3. `draw_eSTAGE_Type` |
+| `0x10095eca4` | 176 | method | hidden | `SmartShapeList::CreateSmartShapeList(edraw::IMTRACKER const&, MSPEC const&, short, short, bool)` | — | 1. `edraw::IMTRACKER const&`<br>2. `MSPEC const&` (layout: [MSPEC](record-layouts.md#layout-MSPEC))<br>3. `short`<br>4. `short`<br>5. `bool` |
+| `0x10095ed54` | 308 | C++ function | file-local | `do_eSTAGE_update(short, short, bool, SmartShapeList const&, int)` | — | 1. `short`<br>2. `short`<br>3. `bool`<br>4. `SmartShapeList const&`<br>5. `int` |
+| `0x10095ee88` | 464 | C++ function | hidden | `UpdateMeasureStack(short, bool)` | — | 1. `short`<br>2. `bool` |
+| `0x10095f058` | 2,072 | C++ function | hidden | `draw_UpdateMeasureStack(short)` | — | 1. `short` |
+| `0x10095f870` | 1,836 | C++ function | file-local | `DrawClippedMusic(SE_TASK_DATA const&, ENIGMASTATE const&, short, short, int, int, MSPEC const&, double, bool, bool, int, int, bool, EHPOINT const*, bool, eEntryInfo*, int, int, int, int, SmartShapeList const&, int, int)` | — | 1. `SE_TASK_DATA const&`<br>2. `ENIGMASTATE const&`<br>3. `short`<br>4. `short`<br>5. `int`<br>6. `int`<br>7. `MSPEC const&` (layout: [MSPEC](record-layouts.md#layout-MSPEC))<br>8. `double`<br>9. `bool`<br>10. `bool`<br>11. `int`<br>12. `int`<br>13. `bool`<br>14. `EHPOINT const*` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT))<br>15. `bool`<br>16. `eEntryInfo*`<br>17. `int`<br>18. `int`<br>19. `int`<br>20. `int`<br>21. `SmartShapeList const&`<br>22. `int`<br>23. `int` |
+| `0x10095ff9c` | 308 | C++ function | file-local | `SmartShapeListFilter(edraw::SSYSDISPINFO const&, SmartShapeList&, short, short, unsigned short, unsigned short, void*)` | — | 1. `edraw::SSYSDISPINFO const&`<br>2. `SmartShapeList&`<br>3. `short`<br>4. `short`<br>5. `unsigned short`<br>6. `unsigned short`<br>7. `void*` |
+| `0x1009600d0` | 596 | C++ function | hidden | `SetupForUpdateFunctionsUnitTest(short, short, short, short, bool, int, bool)` | — | 1. `short`<br>2. `short`<br>3. `short`<br>4. `short`<br>5. `bool`<br>6. `int`<br>7. `bool` |
+| `0x100960324` | 328 | C++ function | hidden | `ConfirmSlurReportAndRetrieveObjectID(unsigned short, short, short, EOBJID&, int)` | — | 1. `unsigned short`<br>2. `short`<br>3. `short`<br>4. `EOBJID&`<br>5. `int` |
+| `0x10096046c` | 384 | operator | hidden | `FinVector<edraw::Entry_Att_Smartshape_Object>::operator[](int) const` | — | 1. `int`<br>qualifier `const` |
+| `0x1009605ec` | 4 | destructor | hidden | `edraw::Entry_Att_Smartshape_Object::~Entry_Att_Smartshape_Object()` | none (destructor) | none |
+| `0x1009605f0` | 200 | C++ function | hidden | `UnitTestCallUpdateEnigmaRegion(short, short)` | — | 1. `short`<br>2. `short` |
+| `0x1009606b8` | 4,192 | method | hidden | `FinaleTestUpdateFunctionsForOneStaffOneMeasureSlurTest::run(TestResult&)` | — | 1. `TestResult&` |
+| `0x100961718` | 5,240 | method | hidden | `FinaleTestUpdateFunctionsForOneStaffTwoMeasureSlurTest::run(TestResult&)` | — | 1. `TestResult&` |
+| `0x100962b90` | 5,232 | method | hidden | `FinaleTestUpdateFunctionsForTwoStaffTwoMeasureSlurTest::run(TestResult&)` | — | 1. `TestResult&` |
+| `0x100964000` | 5,896 | method | hidden | `FinaleTestUpdateFunctionsForOneStaffThreeMeasureSlurTest::run(TestResult&)` | — | 1. `TestResult&` |
+| `0x100965708` | 6,248 | method | hidden | `FinaleTestUpdateFunctionsForTwoSlursInAMeasureTest::run(TestResult&)` | — | 1. `TestResult&` |
+| `0x100966f70` | 4,908 | method | hidden | `FinaleTestEntryReportsGetCreatedWithCorrectCachedDataTest::run(TestResult&)` | — | 1. `TestResult&` |
+| `0x10096829c` | 1,720 | method | hidden | `FinaleTestUpdateFunctionsFulfillDrawMessagesTest::run(TestResult&)` | — | 1. `TestResult&` |
+| `0x100968954` | 4,492 | method | hidden | `FinaleTestUpdateFunctionsOnlyRendersAffectedPageTest::run(TestResult&)` | — | 1. `TestResult&` |
+| `0x100969ae0` | 116 | C++ function | file-local | `SetDocViewEPageMgr(edraw::EPageMgr*)` | — | 1. `edraw::EPageMgr*` |
+| `0x100969b54` | 116 | method | hidden | `edraw::EPageMgr_Mock::GetPageDrawCount(short) const` | — | 1. `short`<br>qualifier `const` |
+| `0x100969bc8` | 116 | method | hidden | `egraf::DISPLIST_MOCK::GetPageDrawCount(short) const` | — | 1. `short`<br>qualifier `const` |
+| `0x100969c3c` | 88 | C++ function | file-local | `PageDrawCountsMatch(edraw::EPageMgr_Mock&, int, int)` | — | 1. `edraw::EPageMgr_Mock&`<br>2. `int`<br>3. `int` |
+| `0x100969c94` | 124 | C++ function | file-local | `PageDrawCountsMatch(std::__1::shared_ptr<egraf::DISPLIST_MOCK const>, int, int)` | — | 1. `std::__1::shared_ptr<egraf::DISPLIST_MOCK const>`<br>2. `int`<br>3. `int` |
+| `0x100969d10` | 60 | destructor | hidden | `edraw::EPageMgr_Mock::~EPageMgr_Mock()` | none (destructor) | none |
+| `0x100969d4c` | 4,908 | method | hidden | `FinaleTestUpdateMusicTrackerTest::run(TestResult&)` | — | 1. `TestResult&` |
+| `0x10096b078` | 3,876 | method | hidden | `FinaleTestDisplayListMarkerBoundsPropagationTest::run(TestResult&)` | — | 1. `TestResult&` |
+| `0x10096bf9c` | 116 | method | hidden | `egraf::DISPLIST_MOCK::GetStaffSystemDrawCount(short) const` | — | 1. `short`<br>qualifier `const` |
+| `0x10096c010` | 116 | method | hidden | `egraf::DISPLIST_MOCK::GetMeasDrawCount(short) const` | — | 1. `short`<br>qualifier `const` |
+| `0x10096c084` | 88 | method | hidden | `egraf::DISPLIST_MOCK::GetStaffMeasDrawCount(StaffMeas const&) const` | — | 1. `StaffMeas const&`<br>qualifier `const` |
+| `0x10096c0dc` | 112 | method | hidden | `egraf::DISPLIST_MOCK::GetPageBounds(short) const` | — | 1. `short`<br>qualifier `const` |
+| `0x10096c14c` | 112 | method | hidden | `egraf::DISPLIST_MOCK::GetStaffSystemBounds(short) const` | — | 1. `short`<br>qualifier `const` |
+| `0x10096c1bc` | 112 | method | hidden | `egraf::DISPLIST_MOCK::GetMeasBounds(short) const` | — | 1. `short`<br>qualifier `const` |
+| `0x10096c22c` | 124 | method | hidden | `egraf::DISPLIST_MOCK::GetStaffMeasBounds(StaffMeas const&) const` | — | 1. `StaffMeas const&`<br>qualifier `const` |
+| `0x10096c2a8` | 4,200 | method | hidden | `FinaleTestDisplayListStaffSystemBoundsContainsTieBoundsTest::run(TestResult&)` | — | 1. `TestResult&` |
+| `0x10096d310` | 1,532 | method | hidden | `FinaleTestDisplayListPageBoundsContainsPageLayoutIconBoundsTest::run(TestResult&)` | — | 1. `TestResult&` |
+| `0x10096d90c` | 8,168 | method | hidden | `FinaleTestDisplayListDeleteFromIndexesWorksTest::run(TestResult&)` | — | 1. `TestResult&` |
+| `0x10096f8f4` | 148 | library | file-local | `std::__1::shared_ptr<egraf::DISPLIST_MOCK> std::__1::make_shared<egraf::DISPLIST_MOCK, void>()` | `std::__1::shared_ptr<egraf::DISPLIST_MOCK>` | none |
+| `0x10096f988` | 100 | method | hidden | `egraf::DISPLIST_MOCK::AddStaffMeasLayerMarkerIdx(egraf::StaffMeasLayerMarkerIdx const&)` | — | 1. `egraf::StaffMeasLayerMarkerIdx const&` |
+| `0x10096f9ec` | 1,928 | method | hidden | `FinaleTestDuplicateDisplayListItemsAreHandledGracefullyTest::run(TestResult&)` | — | 1. `TestResult&` |
+| `0x100970174` | 1,448 | method | hidden | `FinaleTestDisplayListMarkerBoundsFoundCorrectlyTest::run(TestResult&)` | — | 1. `TestResult&` |
+| `0x10097071c` | 708 | C++ function | file-local | `AddMarkers(EDRECT const&, EDRECT const&, EDRECT const&, EDRECT const&, EDRECT const&)` | — | 1. `EDRECT const&`<br>2. `EDRECT const&`<br>3. `EDRECT const&`<br>4. `EDRECT const&`<br>5. `EDRECT const&` |
+| `0x1009709e0` | 2,920 | method | hidden | `FinaleTestDisplayListMarkerBoundsPropagateFromStaffMeasToStaffSystemTest::run(TestResult&)` | — | 1. `TestResult&` |
+| `0x100971548` | 2,912 | method | hidden | `FinaleTestDisplayListMarkerBoundsPropagateFromMeasToStaffSystemTest::run(TestResult&)` | — | 1. `TestResult&` |
+| `0x1009720a8` | 1,532 | method | hidden | `FinaleTestPageViewDrawsOnlyOnceViaEnigmaWithTiledDrawingTest::run(TestResult&)` | — | 1. `TestResult&` |
+| `0x1009726a4` | 204 | C++ function | file-local | `HasValidTileSize()` | — | none |
+| `0x100972770` | 1,584 | method | hidden | `FinaleTestScrollViewDrawsOnlyOnceViaEnigmaWithTiledDrawingTest::run(TestResult&)` | — | 1. `TestResult&` |
+| `0x100972da0` | 856 | method | hidden | `FinaleTestNumberOfTileDrawsAreExpectedInPageViewTest::run(TestResult&)` | — | 1. `TestResult&` |
+| `0x1009730f8` | 148 | C++ function | file-local | `GetExpectedNumberOfTiles(EHRECT, CGSize)` | — | 1. `EHRECT` (layout: [EHRECT](record-layouts.md#layout-EHRECT))<br>2. `CGSize` (layout: [CGSize](record-layouts.md#layout-CGSize)) |
+| `0x10097318c` | 988 | method | hidden | `FinaleTestNumberOfTileDrawsAreExpectedInScrollViewTest::run(TestResult&)` | — | 1. `TestResult&` |
+| `0x100973568` | 1,100 | method | hidden | `FinaleTestDrawEnigmaInvalidateFollowedByDrawDisplistInvalidateResultsInDrawEnigmaTest::run(TestResult&)` | — | 1. `TestResult&` |
+| `0x1009739b4` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` | — | 1. `char const*` |
+| `0x1009739fc` | 44 | library | file-local | `std::length_error::length_error(char const*)` | — | 1. `char const*` |
+| `0x100973a28` | 120 | destructor | hidden | `egraf::MEAS_MARKER_ADDER::~MEAS_MARKER_ADDER()` | none (destructor) | none |
+| `0x100973aa0` | 276 | constructor | hidden | `edraw::Entry_Att_Smartshape_Object::Entry_Att_Smartshape_Object(edraw::Entry_Att_Smartshape_Object const&)` | none (constructor) | 1. `edraw::Entry_Att_Smartshape_Object const&` |
+| `0x100973bb4` | 80 | destructor | hidden | `edraw::Smartshape_Object::~Smartshape_Object()` | none (destructor) | none |
+| `0x100973c04` | 80 | destructor | hidden | `edraw::Smartshape_Object::~Smartshape_Object()` | none (destructor) | none |
+| `0x100973c54` | 64 | destructor | hidden | `FinVector<EPOINT>::~FinVector()` | none (destructor) | none |
+| `0x100973c94` | 64 | destructor | hidden | `FinVector<EPOINT>::~FinVector()` | none (destructor) | none |
+| `0x100973cd4` | 12 | template instantiation | hidden | `FinVector<EPOINT>::SetSize(int)` | — | 1. `int` |
+| `0x100973ce0` | 132 | library | hidden | `std::__1::vector<EPOINT, std::__1::allocator<EPOINT>>::vector(std::__1::vector<EPOINT, std::__1::allocator<EPOINT>> const&)` | — | 1. `std::__1::vector<EPOINT, std::__1::allocator<EPOINT>> const&` |
+| `0x100973d64` | 44 | library | hidden | `std::__1::vector<EPOINT, std::__1::allocator<EPOINT>>::resize(unsigned long)` | — | 1. `unsigned long` |
+| `0x100973d90` | 276 | library | hidden | `std::__1::vector<EPOINT, std::__1::allocator<EPOINT>>::__append(unsigned long)` | — | 1. `unsigned long` |
+| `0x100973ea4` | 136 | destructor | hidden | `edraw::Entry_Att_Smartshape_Object::~Entry_Att_Smartshape_Object()` | none (destructor) | none |
+| `0x100973f2c` | 108 | constructor | hidden | `FinaleTestUpdateFunctionsForOneStaffOneMeasureSlurTest::FinaleTestUpdateFunctionsForOneStaffOneMeasureSlurTest()` | none (constructor) | none |
+| `0x100973f98` | 92 | operator | hidden | `CppUnitIterateEntryReports::operator()(edraw::ENTREPORT&, edraw::IMTREPORT&, short, short, bool)` | — | none<br>qualifier `(edraw::ENTREPORT&, edraw::IMTREPORT&, short, short, bool)` |
+| `0x100973ff4` | 92 | operator | hidden | `CppUnitIterateEntryReports::operator()(edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)` | — | none<br>qualifier `(edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)` |
+| `0x100974050` | 108 | constructor | hidden | `FinaleTestUpdateFunctionsForOneStaffTwoMeasureSlurTest::FinaleTestUpdateFunctionsForOneStaffTwoMeasureSlurTest()` | none (constructor) | none |
+| `0x1009740bc` | 108 | constructor | hidden | `FinaleTestUpdateFunctionsForTwoStaffTwoMeasureSlurTest::FinaleTestUpdateFunctionsForTwoStaffTwoMeasureSlurTest()` | none (constructor) | none |
+| `0x100974128` | 108 | constructor | hidden | `FinaleTestUpdateFunctionsForOneStaffThreeMeasureSlurTest::FinaleTestUpdateFunctionsForOneStaffThreeMeasureSlurTest()` | none (constructor) | none |
+| `0x100974194` | 108 | constructor | hidden | `FinaleTestUpdateFunctionsForTwoSlursInAMeasureTest::FinaleTestUpdateFunctionsForTwoSlursInAMeasureTest()` | none (constructor) | none |
+| `0x100974200` | 108 | constructor | hidden | `FinaleTestEntryReportsGetCreatedWithCorrectCachedDataTest::FinaleTestEntryReportsGetCreatedWithCorrectCachedDataTest()` | none (constructor) | none |
+| `0x10097426c` | 108 | constructor | hidden | `FinaleTestUpdateFunctionsFulfillDrawMessagesTest::FinaleTestUpdateFunctionsFulfillDrawMessagesTest()` | none (constructor) | none |
+| `0x1009742d8` | 108 | constructor | hidden | `FinaleTestUpdateFunctionsOnlyRendersAffectedPageTest::FinaleTestUpdateFunctionsOnlyRendersAffectedPageTest()` | none (constructor) | none |
+| `0x100974344` | 136 | constructor | hidden | `StSaveEPageMgr::StSaveEPageMgr()` | none (constructor) | none |
+| `0x1009743cc` | 292 | constructor | hidden | `edraw::EPageMgr_Mock::EPageMgr_Mock()` | none (constructor) | none |
+| `0x1009744f0` | 64 | destructor | hidden | `edraw::EPageMgr_Mock::~EPageMgr_Mock()` | none (destructor) | none |
+| `0x100974530` | 280 | method | hidden | `edraw::EPageMgr_Mock::DrawPage(short, PartExtractMode, ERECT const*, EHRECT const&, bool, RECALC_MODE, EPAGERANGE const*, bool)` | — | 1. `short`<br>2. `PartExtractMode`<br>3. `ERECT const*`<br>4. `EHRECT const&` (layout: [EHRECT](record-layouts.md#layout-EHRECT))<br>5. `bool`<br>6. `RECALC_MODE`<br>7. `EPAGERANGE const*` (layout: [EPAGERANGE](record-layouts.md#layout-EPAGERANGE))<br>8. `bool` |
+| `0x100974648` | 16 | method | hidden | `edraw::EPageMgr_Mock::DrawScrollViewStyle(short, ERECT const*, bool, unsigned short, short)` | — | 1. `short`<br>2. `ERECT const*`<br>3. `bool`<br>4. `unsigned short`<br>5. `short` |
+| `0x100974658` | 128 | method | hidden | `edraw::EPageMgr::GetMusicView() const` | — | none<br>qualifier `const` |
+| `0x1009746d8` | 84 | library | hidden | `std::__1::map<short, int, std::__1::less<short>, std::__1::allocator<std::__1::pair<short const, int>>>::at(short const&)`<br>also `std::__1::map<short, int, std::__1::less<short>, std::__1::allocator<std::__1::pair<short const, int>>>::at(short const&) const` | — | 1. `short const&` |
+| `0x10097472c` | 72 | library | file-local | `std::__1::__throw_out_of_range(char const*)` | — | 1. `char const*` |
+| `0x100974774` | 44 | library | file-local | `std::out_of_range::out_of_range(char const*)` | — | 1. `char const*` |
+| `0x1009747a0` | 52 | destructor | hidden | `StSaveEPageMgr::~StSaveEPageMgr()` | none (destructor) | none |
+| `0x1009747d4` | 108 | constructor | hidden | `FinaleTestUpdateMusicTrackerTest::FinaleTestUpdateMusicTrackerTest()` | none (constructor) | none |
+| `0x100974840` | 108 | constructor | hidden | `FinaleTestDisplayListMarkerBoundsPropagationTest::FinaleTestDisplayListMarkerBoundsPropagationTest()` | none (constructor) | none |
+| `0x1009748ac` | 52 | library | hidden | `std::__1::map<StaffMeas, int, std::__1::less<StaffMeas>, std::__1::allocator<std::__1::pair<StaffMeas const, int>>>::at(StaffMeas const&)` | — | 1. `StaffMeas const&` |
+| `0x1009748e0` | 104 | library | hidden | `std::__1::__tree_iterator<std::__1::__value_type<StaffMeas, int>, std::__1::__tree_node<std::__1::__value_type<StaffMeas, int>, void*>*, long> std::__1::__tree<std::__1::__value_type<StaffMeas, int>, std::__1::__map_value_compare<StaffMeas, std::__1::__value_type<StaffMeas, int>, std::__1::less<StaffMeas>, true>, std::__1::allocator<std::__1::__value_type<StaffMeas, int>>>::find<StaffMeas>(StaffMeas const&)` | `std::__1::__tree_iterator<std::__1::__value_type<StaffMeas, int>, std::__1::__tree_node<std::__1::__value_type<StaffMeas, int>, void*>*, long>` | 1. `StaffMeas const&` |
+| `0x100974948` | 128 | library | hidden | `std::__1::__tree_node_base<void*>*& std::__1::__tree<std::__1::__value_type<StaffMeas, int>, std::__1::__map_value_compare<StaffMeas, std::__1::__value_type<StaffMeas, int>, std::__1::less<StaffMeas>, true>, std::__1::allocator<std::__1::__value_type<StaffMeas, int>>>::__find_equal<StaffMeas>(std::__1::__tree_end_node<std::__1::__tree_node_base<void*>*>*&, StaffMeas const&)` | `std::__1::__tree_node_base<void*>*&` | 1. `std::__1::__tree_end_node<std::__1::__tree_node_base<void*>*>*&`<br>2. `StaffMeas const&` |
+| `0x1009749c8` | 108 | constructor | hidden | `FinaleTestDisplayListStaffSystemBoundsContainsTieBoundsTest::FinaleTestDisplayListStaffSystemBoundsContainsTieBoundsTest()` | none (constructor) | none |
+| `0x100974a34` | 252 | destructor | hidden | `StSaveTieOptionControlPointStyles::~StSaveTieOptionControlPointStyles()` | none (destructor) | none |
+| `0x100974b30` | 108 | constructor | hidden | `FinaleTestDisplayListPageBoundsContainsPageLayoutIconBoundsTest::FinaleTestDisplayListPageBoundsContainsPageLayoutIconBoundsTest()` | none (constructor) | none |
+| `0x100974b9c` | 108 | constructor | hidden | `FinaleTestDisplayListDeleteFromIndexesWorksTest::FinaleTestDisplayListDeleteFromIndexesWorksTest()` | none (constructor) | none |
+| `0x100974c08` | 108 | template instantiation | hidden | `FINLIST<egraf::MeasMarkerIdx>::GTESearch(int (*)(egraf::MeasMarkerIdx const*, egraf::MeasMarkerIdx const*), egraf::MeasMarkerIdx const&, egraf::MeasMarkerIdx*, bool&) const`<br>also `FINLIST<egraf::PageMarkerIdx>::GTESearch(int (*)(egraf::PageMarkerIdx const*, egraf::PageMarkerIdx const*), egraf::PageMarkerIdx const&, egraf::PageMarkerIdx*, bool&) const`<br>also `FINLIST<egraf::StaffMeasMarkerIdx>::GTESearch(int (*)(egraf::StaffMeasMarkerIdx const*, egraf::StaffMeasMarkerIdx const*), egraf::StaffMeasMarkerIdx const&, egraf::StaffMeasMarkerIdx*, bool&) const`<br>also `FINLIST<egraf::StaffSystemMarkerIdx>::GTESearch(int (*)(egraf::StaffSystemMarkerIdx const*, egraf::StaffSystemMarkerIdx const*), egraf::StaffSystemMarkerIdx const&, egraf::StaffSystemMarkerIdx*, bool&) const` | — | 1. `int (*)(egraf::MeasMarkerIdx const*, egraf::MeasMarkerIdx const*)`<br>2. `egraf::MeasMarkerIdx const&`<br>3. `egraf::MeasMarkerIdx*`<br>4. `bool&`<br>qualifier `const` |
+| `0x100974c74` | 16 | qualified function | hidden | `egraf::MeasMarkerIdx::MeasMarkerIdxCmpProc(egraf::MeasMarkerIdx const*, egraf::MeasMarkerIdx const*)` | — | 1. `egraf::MeasMarkerIdx const*`<br>2. `egraf::MeasMarkerIdx const*` |
+| `0x100974c84` | 180 | template instantiation | hidden | `FINLIST<egraf::MeasMarkerIdx>::ListBinaryGTESearch(egraf::MeasMarkerIdx const&, egraf::MeasMarkerIdx const*, int, int (*)(egraf::MeasMarkerIdx const*, egraf::MeasMarkerIdx const*), bool&)`<br>also `FINLIST<egraf::PageMarkerIdx>::ListBinaryGTESearch(egraf::PageMarkerIdx const&, egraf::PageMarkerIdx const*, int, int (*)(egraf::PageMarkerIdx const*, egraf::PageMarkerIdx const*), bool&)`<br>also `FINLIST<egraf::StaffMeasMarkerIdx>::ListBinaryGTESearch(egraf::StaffMeasMarkerIdx const&, egraf::StaffMeasMarkerIdx const*, int, int (*)(egraf::StaffMeasMarkerIdx const*, egraf::StaffMeasMarkerIdx const*), bool&)`<br>also `FINLIST<egraf::StaffSystemMarkerIdx>::ListBinaryGTESearch(egraf::StaffSystemMarkerIdx const&, egraf::StaffSystemMarkerIdx const*, int, int (*)(egraf::StaffSystemMarkerIdx const*, egraf::StaffSystemMarkerIdx const*), bool&)` | — | 1. `egraf::MeasMarkerIdx const&`<br>2. `egraf::MeasMarkerIdx const*`<br>3. `int`<br>4. `int (*)(egraf::MeasMarkerIdx const*, egraf::MeasMarkerIdx const*)`<br>5. `bool&` |
+| `0x100974d38` | 40 | qualified function | hidden | `egraf::StaffMeasMarkerIdx::StaffMeasMarkerIdxCmpProc(egraf::StaffMeasMarkerIdx const*, egraf::StaffMeasMarkerIdx const*)` | — | 1. `egraf::StaffMeasMarkerIdx const*`<br>2. `egraf::StaffMeasMarkerIdx const*` |
+| `0x100974d60` | 124 | template instantiation | hidden | `FINLIST<egraf::StaffMeasLayerMarkerIdx>::GTESearch(int (*)(egraf::StaffMeasLayerMarkerIdx const*, egraf::StaffMeasLayerMarkerIdx const*), egraf::StaffMeasLayerMarkerIdx const&, egraf::StaffMeasLayerMarkerIdx*, bool&) const` | — | 1. `int (*)(egraf::StaffMeasLayerMarkerIdx const*, egraf::StaffMeasLayerMarkerIdx const*)`<br>2. `egraf::StaffMeasLayerMarkerIdx const&`<br>3. `egraf::StaffMeasLayerMarkerIdx*`<br>4. `bool&`<br>qualifier `const` |
+| `0x100974ddc` | 56 | qualified function | hidden | `egraf::StaffMeasLayerMarkerIdx::StaffMeasLayerMarkerIdxCmpProc(egraf::StaffMeasLayerMarkerIdx const*, egraf::StaffMeasLayerMarkerIdx const*)` | — | 1. `egraf::StaffMeasLayerMarkerIdx const*`<br>2. `egraf::StaffMeasLayerMarkerIdx const*` |
+| `0x100974e14` | 16 | qualified function | hidden | `egraf::StaffSystemMarkerIdx::StaffSystemMarkerIdxCmpProc(egraf::StaffSystemMarkerIdx const*, egraf::StaffSystemMarkerIdx const*)` | — | 1. `egraf::StaffSystemMarkerIdx const*`<br>2. `egraf::StaffSystemMarkerIdx const*` |
+| `0x100974e24` | 16 | qualified function | hidden | `egraf::PageMarkerIdx::PageMarkerIdxCmpProc(egraf::PageMarkerIdx const*, egraf::PageMarkerIdx const*)` | — | 1. `egraf::PageMarkerIdx const*`<br>2. `egraf::PageMarkerIdx const*` |
+| `0x100974e34` | 108 | constructor | hidden | `FinaleTestDuplicateDisplayListItemsAreHandledGracefullyTest::FinaleTestDuplicateDisplayListItemsAreHandledGracefullyTest()` | none (constructor) | none |
+| `0x100974ea0` | 112 | destructor | hidden | `egraf::INST_MEAS_LAYER_MARKER_ADDER::~INST_MEAS_LAYER_MARKER_ADDER()` | none (destructor) | none |
+| `0x100974f10` | 120 | destructor | hidden | `egraf::INST_MEAS_MARKER_ADDER::~INST_MEAS_MARKER_ADDER()` | none (destructor) | none |
+| `0x100974f88` | 120 | destructor | hidden | `egraf::STAFF_SYSTEM_MARKER_ADDER::~STAFF_SYSTEM_MARKER_ADDER()` | none (destructor) | none |
+| `0x100975000` | 120 | destructor | hidden | `egraf::PAGE_MARKER_ADDER::~PAGE_MARKER_ADDER()` | none (destructor) | none |
+| `0x100975078` | 44 | destructor | hidden | `FinAssertLogSilencer::~FinAssertLogSilencer()` | none (destructor) | none |
+| `0x1009750a4` | 108 | constructor | hidden | `FinaleTestDisplayListMarkerBoundsFoundCorrectlyTest::FinaleTestDisplayListMarkerBoundsFoundCorrectlyTest()` | none (constructor) | none |
+| `0x100975110` | 108 | constructor | hidden | `FinaleTestDisplayListMarkerBoundsPropagateFromStaffMeasToStaffSystemTest::FinaleTestDisplayListMarkerBoundsPropagateFromStaffMeasToStaffSystemTest()` | none (constructor) | none |
+| `0x10097517c` | 108 | constructor | hidden | `FinaleTestDisplayListMarkerBoundsPropagateFromMeasToStaffSystemTest::FinaleTestDisplayListMarkerBoundsPropagateFromMeasToStaffSystemTest()` | none (constructor) | none |
+| `0x1009751e8` | 108 | constructor | hidden | `FinaleTestPageViewDrawsOnlyOnceViaEnigmaWithTiledDrawingTest::FinaleTestPageViewDrawsOnlyOnceViaEnigmaWithTiledDrawingTest()` | none (constructor) | none |
+| `0x100975254` | 108 | constructor | hidden | `FinaleTestScrollViewDrawsOnlyOnceViaEnigmaWithTiledDrawingTest::FinaleTestScrollViewDrawsOnlyOnceViaEnigmaWithTiledDrawingTest()` | none (constructor) | none |
+| `0x1009752c0` | 108 | constructor | hidden | `FinaleTestNumberOfTileDrawsAreExpectedInPageViewTest::FinaleTestNumberOfTileDrawsAreExpectedInPageViewTest()` | none (constructor) | none |
+| `0x10097532c` | 108 | constructor | hidden | `FinaleTestNumberOfTileDrawsAreExpectedInScrollViewTest::FinaleTestNumberOfTileDrawsAreExpectedInScrollViewTest()` | none (constructor) | none |
+| `0x100975398` | 108 | constructor | hidden | `FinaleTestDrawEnigmaInvalidateFollowedByDrawDisplistInvalidateResultsInDrawEnigmaTest::FinaleTestDrawEnigmaInvalidateFollowedByDrawDisplistInvalidateResultsInDrawEnigmaTest()` | none (constructor) | none |
+| `0x100975404` | 84 | operator | hidden | `edraw::Entry_Att_Smartshape_Object::operator=(edraw::Entry_Att_Smartshape_Object const&)` | — | 1. `edraw::Entry_Att_Smartshape_Object const&` |
+| `0x100975458` | 144 | constructor | hidden | `edraw::Entry_Att_Smartshape_Object::Entry_Att_Smartshape_Object()` | none (constructor) | none |
+| `0x1009754e8` | 304 | library | hidden | `std::__1::enable_if<__is_cpp17_forward_iterator<DPOINT*>::value && is_constructible<DPOINT, std::__1::iterator_traits<DPOINT*>::reference>::value, void>::type std::__1::vector<DPOINT, std::__1::allocator<DPOINT>>::assign<DPOINT*>(DPOINT*, DPOINT*)` | `std::__1::enable_if<__is_cpp17_forward_iterator<DPOINT*>::value && is_constructible<DPOINT, std::__1::iterator_traits<DPOINT*>::reference>::value, void>::type` | 1. `DPOINT*`<br>2. `DPOINT*` |
+| `0x100975618` | 20 | library | hidden | `std::__1::__shared_ptr_emplace<egraf::DISPLIST_MOCK, std::__1::allocator<egraf::DISPLIST_MOCK>>::~__shared_ptr_emplace()` | — | none |
+| `0x10097562c` | 36 | library | hidden | `std::__1::__shared_ptr_emplace<egraf::DISPLIST_MOCK, std::__1::allocator<egraf::DISPLIST_MOCK>>::~__shared_ptr_emplace()` | — | none |
+| `0x100975650` | 4 | destructor | hidden | `egraf::DISPLIST_MOCK::~DISPLIST_MOCK()` | none (destructor) | none |
+| `0x100975654` | 20 | destructor | hidden | `egraf::DISPLIST_MOCK::~DISPLIST_MOCK()` | none (destructor) | none |
+| `0x100975668` | 76 | method | hidden | `egraf::DISPLIST::onNotifyAddItem(egraf::DLDATA const&)` | — | 1. `egraf::DLDATA const&` |
+| `0x1009756b4` | 76 | method | hidden | `egraf::DISPLIST::onNotifyReplaceItem(egraf::DLDATA const&, EOBJID)` | — | 1. `egraf::DLDATA const&`<br>2. `EOBJID` |
+| `0x100975700` | 580 | method | hidden | `egraf::DISPLIST_MOCK::ShouldProcessMarker(PlayDisplayListContext const&, egraf::DLDATA const*, egraf::DLDATAPTR const*, int) const` | — | 1. `PlayDisplayListContext const&`<br>2. `egraf::DLDATA const*`<br>3. `egraf::DLDATAPTR const*`<br>4. `int`<br>qualifier `const` |
+| `0x100975944` | 96 | destructor | hidden | `egraf::DISPLIST_MOCK::~DISPLIST_MOCK()` | none (destructor) | none |
+| `0x1009759a4` | 132 | library | hidden | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<StaffMeas, int>, std::__1::__tree_node<std::__1::__value_type<StaffMeas, int>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<StaffMeas, int>, std::__1::__map_value_compare<StaffMeas, std::__1::__value_type<StaffMeas, int>, std::__1::less<StaffMeas>, true>, std::__1::allocator<std::__1::__value_type<StaffMeas, int>>>::__emplace_unique_key_args<StaffMeas, std::__1::piecewise_construct_t const&, std::__1::tuple<StaffMeas const&>, std::__1::tuple<>>(StaffMeas const&, std::__1::piecewise_construct_t const&, std::__1::tuple<StaffMeas const&>&&, std::__1::tuple<>&&)` | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<StaffMeas, int>, std::__1::__tree_node<std::__1::__value_type<StaffMeas, int>, void*>*, long>, bool>` | 1. `StaffMeas const&`<br>2. `std::__1::piecewise_construct_t const&`<br>3. `std::__1::tuple<StaffMeas const&>&&`<br>4. `std::__1::tuple<>&&` |
+| `0x100975a28` | 100 | operator | hidden | `edraw::Tie_Object::operator=(edraw::Tie_Object const&)` | — | 1. `edraw::Tie_Object const&` |
+| `0x100975a8c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x100975a9c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x100975aac` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x100975ab4` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
+| `0x100975abc` | 16 | C function | file-local | `_OUTLINED_FUNCTION_4` | — | — |
+| `0x100975acc` | 1,340 | static initializer | file-local | `__GLOBAL__sub_I_EESEARCH.CPP` | `void` | none |
 
 ## Cold parts at the end of the code
 

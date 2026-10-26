@@ -13,6 +13,7 @@
 | Linkage | hidden 3, file-local 6 |
 | Main owners | (unqualified) 9 |
 | Cold parts at the end of the code | 27 (972 bytes) |
+| Signatures | parameter types for 4, return types for 1; see [record layouts](record-layouts.md) |
 | Data placed here | 23 objects: file-local static 23 |
 | Data bytes | 0 exact, plus at most 1,048 more |
 | Exception tables | 3 (932 bytes) |
@@ -21,17 +22,17 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1009851dc` | 1,532 | C++ function | hidden | `MenuGetStateForApp(int, MenuState&)` |
-| `0x1009857d8` | 10,664 | C++ function | hidden | `MenuGetState(int, MenuState&)` |
-| `0x100988180` | 304 | C++ function | hidden | `DoMenuCommand(int)` |
-| `0x1009882b0` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x1009882c0` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x1009882d0` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x1009882d8` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
-| `0x1009882e0` | 56 | C function | file-local | `___cxx_global_array_dtor` |
-| `0x100988318` | 1,792 | static initializer | file-local | `__GLOBAL__sub_I_EMenuCommands.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1009851dc` | 1,532 | C++ function | hidden | `MenuGetStateForApp(int, MenuState&)` | — | 1. `int`<br>2. `MenuState&` |
+| `0x1009857d8` | 10,664 | C++ function | hidden | `MenuGetState(int, MenuState&)` | — | 1. `int`<br>2. `MenuState&` |
+| `0x100988180` | 304 | C++ function | hidden | `DoMenuCommand(int)` | — | 1. `int` |
+| `0x1009882b0` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x1009882c0` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x1009882d0` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x1009882d8` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
+| `0x1009882e0` | 56 | C function | file-local | `___cxx_global_array_dtor` | — | — |
+| `0x100988318` | 1,792 | static initializer | file-local | `__GLOBAL__sub_I_EMenuCommands.cpp` | `void` | none |
 
 ## Cold parts at the end of the code
 

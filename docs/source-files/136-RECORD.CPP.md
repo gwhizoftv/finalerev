@@ -13,6 +13,7 @@
 | Linkage | hidden 1, file-local 1 |
 | Main owners | `escrb::ScrbList` 1, (unqualified) 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 2, return types for 1; see [record layouts](record-layouts.md) |
 | Data placed here | 22 objects: file-local static 22 |
 | Data bytes | 0 exact, plus at most 360 more |
 | Exception tables | 1 (76 bytes) |
@@ -21,10 +22,10 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x10025e3c8` | 2,548 | method | hidden | `escrb::ScrbList::Record(TGRAF&, short, short, short, short, int, int, int) const` |
-| `0x10025edbc` | 596 | static initializer | file-local | `__GLOBAL__sub_I_RECORD.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x10025e3c8` | 2,548 | method | hidden | `escrb::ScrbList::Record(TGRAF&, short, short, short, short, int, int, int) const` | — | 1. `TGRAF&`<br>2. `short`<br>3. `short`<br>4. `short`<br>5. `short`<br>6. `int`<br>7. `int`<br>8. `int`<br>qualifier `const` |
+| `0x10025edbc` | 596 | static initializer | file-local | `__GLOBAL__sub_I_RECORD.CPP` | `void` | none |
 
 ## Data in binary order
 

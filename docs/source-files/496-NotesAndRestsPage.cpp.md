@@ -13,6 +13,7 @@
 | Linkage | hidden 58, file-local 9 |
 | Main owners | `fcdlg::FCNotesAndRestsPage` 33, `ahLibFConv::INIFile` 10, `ahLibFConv::ahList<ahLibFConv::INISection*, 16>` 6, (unqualified) 5, `ahLibFConv::TKeyValuePair` 4 |
 | Cold parts at the end of the code | 6 (216 bytes) |
+| Signatures | parameter types for 63, return types for 17; see [record layouts](record-layouts.md) |
 | Data placed here | 36 objects: file-local static 24, qualified variable 3, static member 3, typeinfo 2, typeinfo name 2, vtable 2 |
 | Data bytes | 852 exact, plus at most 473 more |
 | Exception tables | 17 (748 bytes) |
@@ -21,75 +22,75 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x10082922c` | 316 | constructor | hidden | `ahLibFConv::TKeyValuePair::TKeyValuePair(ahLibFConv::CharString const&)` |
-| `0x100829368` | 456 | method | hidden | `ahLibFConv::INIFile::ParseINIFile()` |
-| `0x100829530` | 4 | destructor | hidden | `ahLibFConv::ahList<ahLibFConv::INISection*, 16>::~ahList()` |
-| `0x100829534` | 116 | constructor | hidden | `ahLibFConv::INIFile::INIFile(ahLibFConv::ahFile const&)` |
-| `0x1008295a8` | 4 | constructor | hidden | `ahLibFConv::INIFile::INIFile(ahLibFConv::ahFile const&)` |
-| `0x1008295ac` | 76 | destructor | hidden | `ahLibFConv::INIFile::~INIFile()` |
-| `0x1008295f8` | 488 | method | hidden | `ahLibFConv::INIFile::Flush(ahLibFConv::EOL_TYPE)` |
-| `0x1008297e0` | 4 | destructor | hidden | `ahLibFConv::INIFile::~INIFile()` |
-| `0x1008297e4` | 100 | method | hidden | `ahLibFConv::TKeyValuePair::TextStr()` |
-| `0x100829848` | 140 | method | hidden | `ahLibFConv::INIFile::DeleteSection(ahLibFConv::CharString const&)` |
-| `0x1008298d4` | 156 | template instantiation | hidden | `ahLibFConv::ahList<ahLibFConv::INISection*, 16>::DeleteAt(int)` |
-| `0x100829970` | 248 | method | hidden | `ahLibFConv::INIFile::ReadSection(ahLibFConv::CharString const&, ahLibFConv::ahList<ahLibFConv::TKeyValuePair*, 16>&) const` |
-| `0x100829a68` | 152 | method | hidden | `ahLibFConv::INIFile::ReadSections(ahLibFConv::ahList<ahLibFConv::CharString*, 16>&) const` |
-| `0x100829b00` | 156 | template instantiation | hidden | `ahLibFConv::ahList<ahLibFConv::TKeyValuePair*, 16>::DeleteAt(int)` |
-| `0x100829b9c` | 528 | method | hidden | `ahLibFConv::INIFile::WriteString(ahLibFConv::CharString const&, ahLibFConv::CharString const&, ahLibFConv::CharString const&)` |
-| `0x100829dac` | 72 | constructor | hidden | `ahLibFConv::TKeyValuePair::TKeyValuePair(ahLibFConv::TKeyValuePair const&)` |
-| `0x100829df4` | 116 | constructor | hidden | `ahLibFConv::TKeyValuePair::TKeyValuePair(ahLibFConv::CharString const&, ahLibFConv::CharString const&)` |
-| `0x100829e68` | 20 | destructor | hidden | `ahLibFConv::ahList<ahLibFConv::INISection*, 16>::~ahList()` |
-| `0x100829e7c` | 144 | destructor | hidden | `ahLibFConv::ahList<ahLibFConv::INISection*, 16>::~ahList()` |
-| `0x100829f0c` | 144 | template instantiation | hidden | `ahLibFConv::ahList<ahLibFConv::INISection*, 16>::InsertAt(int, ahLibFConv::INISection*)` |
-| `0x100829f9c` | 212 | template instantiation | hidden | `ahLibFConv::ahList<ahLibFConv::INISection*, 16>::SetAllocationSize(int)` |
-| `0x10082a070` | 144 | template instantiation | hidden | `ahLibFConv::ahList<ahLibFConv::TKeyValuePair*, 16>::InsertAt(int, ahLibFConv::TKeyValuePair*)` |
-| `0x10082a100` | 212 | template instantiation | hidden | `ahLibFConv::ahList<ahLibFConv::TKeyValuePair*, 16>::SetAllocationSize(int)` |
-| `0x10082a1d4` | 40 | library | file-local | `std::__1::map<int, NoteheadType, std::__1::less<int>, std::__1::allocator<std::__1::pair<int const, NoteheadType>>>::~map()` |
-| `0x10082a1fc` | 40 | library | file-local | `std::__1::map<int, RestType, std::__1::less<int>, std::__1::allocator<std::__1::pair<int const, RestType>>>::~map()` |
-| `0x10082a224` | 148 | constructor | hidden | `fcdlg::FCNotesAndRestsPage::FCNotesAndRestsPage()` |
-| `0x10082a2b8` | 1,668 | method | hidden | `fcdlg::FCNotesAndRestsPage::LoadNotesRestsSettings()` |
-| `0x10082a93c` | 4 | constructor | hidden | `fcdlg::FCNotesAndRestsPage::FCNotesAndRestsPage()` |
-| `0x10082a940` | 148 | destructor | hidden | `fcdlg::FCNotesAndRestsPage::~FCNotesAndRestsPage()` |
-| `0x10082a9d4` | 4 | destructor | hidden | `fcdlg::FCNotesAndRestsPage::~FCNotesAndRestsPage()` |
-| `0x10082a9d8` | 20 | destructor | hidden | `fcdlg::FCNotesAndRestsPage::~FCNotesAndRestsPage()` |
-| `0x10082a9ec` | 40 | method | hidden | `fcdlg::FCNotesAndRestsPage::OnInitDialog()` |
-| `0x10082aa14` | 4 | method | hidden | `fcdlg::FCNotesAndRestsPage::DoDataExchange(void*)` |
-| `0x10082aa18` | 500 | method | hidden | `fcdlg::FCNotesAndRestsPage::OnWM_COMMAND(int, int, long, long)` |
-| `0x10082ac0c` | 252 | method | hidden | `fcdlg::FCNotesAndRestsPage::OnNotesCharactersBtn()` |
-| `0x10082ad08` | 252 | method | hidden | `fcdlg::FCNotesAndRestsPage::OnRestCharactersBtn()` |
-| `0x10082ae04` | 196 | method | hidden | `fcdlg::FCNotesAndRestsPage::OnSymbolSelect()` |
-| `0x10082aec8` | 332 | method | hidden | `fcdlg::FCNotesAndRestsPage::OnUseNoteShapes()` |
-| `0x10082b014` | 80 | method | hidden | `fcdlg::FCNotesAndRestsPage::OnResetNoteColors()` |
-| `0x10082b064` | 192 | method | hidden | `fcdlg::FCNotesAndRestsPage::OnChangeReplaceCombo()` |
-| `0x10082b124` | 268 | method | hidden | `fcdlg::FCNotesAndRestsPage::OnChangeScaleDegree()` |
-| `0x10082b230` | 228 | method | hidden | `fcdlg::FCNotesAndRestsPage::OnNoteColorChanged(unsigned int)` |
-| `0x10082b314` | 48 | method | hidden | `fcdlg::FCNotesAndRestsPage::OnMSG(unsigned int, long, long)` |
-| `0x10082b344` | 160 | method | hidden | `fcdlg::FCNotesAndRestsPage::DoSpin(bool)` |
-| `0x10082b3e4` | 4 | method | hidden | `fcdlg::FCNotesAndRestsPage::OnOK()` |
-| `0x10082b3e8` | 1,724 | method | hidden | `fcdlg::FCNotesAndRestsPage::SaveSettings()` |
-| `0x10082baa4` | 36 | method | hidden | `fcdlg::FCNotesAndRestsPage::OnSetActive()` |
-| `0x10082bac8` | 952 | method | hidden | `fcdlg::FCNotesAndRestsPage::InstallSettings()` |
-| `0x10082be80` | 24 | method | hidden | `fcdlg::FCNotesAndRestsPage::OnKillActive()` |
-| `0x10082be98` | 408 | method | hidden | `fcdlg::FCNotesAndRestsPage::ExtractSettings()` |
-| `0x10082c030` | 152 | method | hidden | `fcdlg::FCNotesAndRestsPage::doCharSelectionDlg(unsigned int, EFONTIDX)` |
-| `0x10082c0c8` | 84 | library | hidden | `std::__1::map<int, NoteheadType, std::__1::less<int>, std::__1::allocator<std::__1::pair<int const, NoteheadType>>>::at(int const&) const`<br>also `std::__1::map<int, RestType, std::__1::less<int>, std::__1::allocator<std::__1::pair<int const, RestType>>>::at(int const&) const` |
-| `0x10082c11c` | 136 | method | hidden | `fcdlg::FCNotesAndRestsPage::UpdateNoteShapeRBs()` |
-| `0x10082c1a4` | 112 | method | hidden | `fcdlg::FCNotesAndRestsPage::SetPitchPopupIndexFromScaleDegree()` |
-| `0x10082c214` | 428 | method | hidden | `fcdlg::FCNotesAndRestsPage::InstallSymbol(fcdlg::NoteHeadPopupIdx, short)` |
-| `0x10082c3c0` | 196 | method | hidden | `fcdlg::FCNotesAndRestsPage::InstallNoteColors()` |
-| `0x10082c484` | 200 | method | hidden | `fcdlg::FCNotesAndRestsPage::ExtractSymbol()` |
-| `0x10082c54c` | 4 | method | hidden | `fcdlg::FCNotesAndRestsPage::LoadSettings()` |
-| `0x10082c550` | 116 | method | hidden | `fcdlg::FCNotesAndRestsPage::GetScaleDegreeFromPitchPopup()` |
-| `0x10082c5c4` | 128 | constructor | hidden | `fcdlg::NotesAndRestsData::NotesAndRestsData()` |
-| `0x10082c644` | 72 | library | file-local | `std::__1::__throw_out_of_range(char const*)` |
-| `0x10082c68c` | 44 | library | file-local | `std::out_of_range::out_of_range(char const*)` |
-| `0x10082c6b8` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x10082c6c8` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x10082c6d8` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x10082c6e0` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
-| `0x10082c6e8` | 932 | static initializer | file-local | `__GLOBAL__sub_I_NotesAndRestsPage.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x10082922c` | 316 | constructor | hidden | `ahLibFConv::TKeyValuePair::TKeyValuePair(ahLibFConv::CharString const&)` | none (constructor) | 1. `ahLibFConv::CharString const&` |
+| `0x100829368` | 456 | method | hidden | `ahLibFConv::INIFile::ParseINIFile()` | — | none |
+| `0x100829530` | 4 | destructor | hidden | `ahLibFConv::ahList<ahLibFConv::INISection*, 16>::~ahList()` | none (destructor) | none |
+| `0x100829534` | 116 | constructor | hidden | `ahLibFConv::INIFile::INIFile(ahLibFConv::ahFile const&)` | none (constructor) | 1. `ahLibFConv::ahFile const&` |
+| `0x1008295a8` | 4 | constructor | hidden | `ahLibFConv::INIFile::INIFile(ahLibFConv::ahFile const&)` | none (constructor) | 1. `ahLibFConv::ahFile const&` |
+| `0x1008295ac` | 76 | destructor | hidden | `ahLibFConv::INIFile::~INIFile()` | none (destructor) | none |
+| `0x1008295f8` | 488 | method | hidden | `ahLibFConv::INIFile::Flush(ahLibFConv::EOL_TYPE)` | — | 1. `ahLibFConv::EOL_TYPE` |
+| `0x1008297e0` | 4 | destructor | hidden | `ahLibFConv::INIFile::~INIFile()` | none (destructor) | none |
+| `0x1008297e4` | 100 | method | hidden | `ahLibFConv::TKeyValuePair::TextStr()` | — | none |
+| `0x100829848` | 140 | method | hidden | `ahLibFConv::INIFile::DeleteSection(ahLibFConv::CharString const&)` | — | 1. `ahLibFConv::CharString const&` |
+| `0x1008298d4` | 156 | template instantiation | hidden | `ahLibFConv::ahList<ahLibFConv::INISection*, 16>::DeleteAt(int)` | — | 1. `int` |
+| `0x100829970` | 248 | method | hidden | `ahLibFConv::INIFile::ReadSection(ahLibFConv::CharString const&, ahLibFConv::ahList<ahLibFConv::TKeyValuePair*, 16>&) const` | — | 1. `ahLibFConv::CharString const&`<br>2. `ahLibFConv::ahList<ahLibFConv::TKeyValuePair*, 16>&`<br>qualifier `const` |
+| `0x100829a68` | 152 | method | hidden | `ahLibFConv::INIFile::ReadSections(ahLibFConv::ahList<ahLibFConv::CharString*, 16>&) const` | — | 1. `ahLibFConv::ahList<ahLibFConv::CharString*, 16>&`<br>qualifier `const` |
+| `0x100829b00` | 156 | template instantiation | hidden | `ahLibFConv::ahList<ahLibFConv::TKeyValuePair*, 16>::DeleteAt(int)` | — | 1. `int` |
+| `0x100829b9c` | 528 | method | hidden | `ahLibFConv::INIFile::WriteString(ahLibFConv::CharString const&, ahLibFConv::CharString const&, ahLibFConv::CharString const&)` | — | 1. `ahLibFConv::CharString const&`<br>2. `ahLibFConv::CharString const&`<br>3. `ahLibFConv::CharString const&` |
+| `0x100829dac` | 72 | constructor | hidden | `ahLibFConv::TKeyValuePair::TKeyValuePair(ahLibFConv::TKeyValuePair const&)` | none (constructor) | 1. `ahLibFConv::TKeyValuePair const&` |
+| `0x100829df4` | 116 | constructor | hidden | `ahLibFConv::TKeyValuePair::TKeyValuePair(ahLibFConv::CharString const&, ahLibFConv::CharString const&)` | none (constructor) | 1. `ahLibFConv::CharString const&`<br>2. `ahLibFConv::CharString const&` |
+| `0x100829e68` | 20 | destructor | hidden | `ahLibFConv::ahList<ahLibFConv::INISection*, 16>::~ahList()` | none (destructor) | none |
+| `0x100829e7c` | 144 | destructor | hidden | `ahLibFConv::ahList<ahLibFConv::INISection*, 16>::~ahList()` | none (destructor) | none |
+| `0x100829f0c` | 144 | template instantiation | hidden | `ahLibFConv::ahList<ahLibFConv::INISection*, 16>::InsertAt(int, ahLibFConv::INISection*)` | — | 1. `int`<br>2. `ahLibFConv::INISection*` |
+| `0x100829f9c` | 212 | template instantiation | hidden | `ahLibFConv::ahList<ahLibFConv::INISection*, 16>::SetAllocationSize(int)` | — | 1. `int` |
+| `0x10082a070` | 144 | template instantiation | hidden | `ahLibFConv::ahList<ahLibFConv::TKeyValuePair*, 16>::InsertAt(int, ahLibFConv::TKeyValuePair*)` | — | 1. `int`<br>2. `ahLibFConv::TKeyValuePair*` |
+| `0x10082a100` | 212 | template instantiation | hidden | `ahLibFConv::ahList<ahLibFConv::TKeyValuePair*, 16>::SetAllocationSize(int)` | — | 1. `int` |
+| `0x10082a1d4` | 40 | library | file-local | `std::__1::map<int, NoteheadType, std::__1::less<int>, std::__1::allocator<std::__1::pair<int const, NoteheadType>>>::~map()` | — | none |
+| `0x10082a1fc` | 40 | library | file-local | `std::__1::map<int, RestType, std::__1::less<int>, std::__1::allocator<std::__1::pair<int const, RestType>>>::~map()` | — | none |
+| `0x10082a224` | 148 | constructor | hidden | `fcdlg::FCNotesAndRestsPage::FCNotesAndRestsPage()` | none (constructor) | none |
+| `0x10082a2b8` | 1,668 | method | hidden | `fcdlg::FCNotesAndRestsPage::LoadNotesRestsSettings()` | — | none |
+| `0x10082a93c` | 4 | constructor | hidden | `fcdlg::FCNotesAndRestsPage::FCNotesAndRestsPage()` | none (constructor) | none |
+| `0x10082a940` | 148 | destructor | hidden | `fcdlg::FCNotesAndRestsPage::~FCNotesAndRestsPage()` | none (destructor) | none |
+| `0x10082a9d4` | 4 | destructor | hidden | `fcdlg::FCNotesAndRestsPage::~FCNotesAndRestsPage()` | none (destructor) | none |
+| `0x10082a9d8` | 20 | destructor | hidden | `fcdlg::FCNotesAndRestsPage::~FCNotesAndRestsPage()` | none (destructor) | none |
+| `0x10082a9ec` | 40 | method | hidden | `fcdlg::FCNotesAndRestsPage::OnInitDialog()` | — | none |
+| `0x10082aa14` | 4 | method | hidden | `fcdlg::FCNotesAndRestsPage::DoDataExchange(void*)` | — | 1. `void*` |
+| `0x10082aa18` | 500 | method | hidden | `fcdlg::FCNotesAndRestsPage::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
+| `0x10082ac0c` | 252 | method | hidden | `fcdlg::FCNotesAndRestsPage::OnNotesCharactersBtn()` | — | none |
+| `0x10082ad08` | 252 | method | hidden | `fcdlg::FCNotesAndRestsPage::OnRestCharactersBtn()` | — | none |
+| `0x10082ae04` | 196 | method | hidden | `fcdlg::FCNotesAndRestsPage::OnSymbolSelect()` | — | none |
+| `0x10082aec8` | 332 | method | hidden | `fcdlg::FCNotesAndRestsPage::OnUseNoteShapes()` | — | none |
+| `0x10082b014` | 80 | method | hidden | `fcdlg::FCNotesAndRestsPage::OnResetNoteColors()` | — | none |
+| `0x10082b064` | 192 | method | hidden | `fcdlg::FCNotesAndRestsPage::OnChangeReplaceCombo()` | — | none |
+| `0x10082b124` | 268 | method | hidden | `fcdlg::FCNotesAndRestsPage::OnChangeScaleDegree()` | — | none |
+| `0x10082b230` | 228 | method | hidden | `fcdlg::FCNotesAndRestsPage::OnNoteColorChanged(unsigned int)` | — | 1. `unsigned int` |
+| `0x10082b314` | 48 | method | hidden | `fcdlg::FCNotesAndRestsPage::OnMSG(unsigned int, long, long)` | — | 1. `unsigned int`<br>2. `long`<br>3. `long` |
+| `0x10082b344` | 160 | method | hidden | `fcdlg::FCNotesAndRestsPage::DoSpin(bool)` | — | 1. `bool` |
+| `0x10082b3e4` | 4 | method | hidden | `fcdlg::FCNotesAndRestsPage::OnOK()` | — | none |
+| `0x10082b3e8` | 1,724 | method | hidden | `fcdlg::FCNotesAndRestsPage::SaveSettings()` | — | none |
+| `0x10082baa4` | 36 | method | hidden | `fcdlg::FCNotesAndRestsPage::OnSetActive()` | — | none |
+| `0x10082bac8` | 952 | method | hidden | `fcdlg::FCNotesAndRestsPage::InstallSettings()` | — | none |
+| `0x10082be80` | 24 | method | hidden | `fcdlg::FCNotesAndRestsPage::OnKillActive()` | — | none |
+| `0x10082be98` | 408 | method | hidden | `fcdlg::FCNotesAndRestsPage::ExtractSettings()` | — | none |
+| `0x10082c030` | 152 | method | hidden | `fcdlg::FCNotesAndRestsPage::doCharSelectionDlg(unsigned int, EFONTIDX)` | — | 1. `unsigned int`<br>2. `EFONTIDX` |
+| `0x10082c0c8` | 84 | library | hidden | `std::__1::map<int, NoteheadType, std::__1::less<int>, std::__1::allocator<std::__1::pair<int const, NoteheadType>>>::at(int const&) const`<br>also `std::__1::map<int, RestType, std::__1::less<int>, std::__1::allocator<std::__1::pair<int const, RestType>>>::at(int const&) const` | — | 1. `int const&`<br>qualifier `const` |
+| `0x10082c11c` | 136 | method | hidden | `fcdlg::FCNotesAndRestsPage::UpdateNoteShapeRBs()` | — | none |
+| `0x10082c1a4` | 112 | method | hidden | `fcdlg::FCNotesAndRestsPage::SetPitchPopupIndexFromScaleDegree()` | — | none |
+| `0x10082c214` | 428 | method | hidden | `fcdlg::FCNotesAndRestsPage::InstallSymbol(fcdlg::NoteHeadPopupIdx, short)` | — | 1. `fcdlg::NoteHeadPopupIdx`<br>2. `short` |
+| `0x10082c3c0` | 196 | method | hidden | `fcdlg::FCNotesAndRestsPage::InstallNoteColors()` | — | none |
+| `0x10082c484` | 200 | method | hidden | `fcdlg::FCNotesAndRestsPage::ExtractSymbol()` | — | none |
+| `0x10082c54c` | 4 | method | hidden | `fcdlg::FCNotesAndRestsPage::LoadSettings()` | — | none |
+| `0x10082c550` | 116 | method | hidden | `fcdlg::FCNotesAndRestsPage::GetScaleDegreeFromPitchPopup()` | — | none |
+| `0x10082c5c4` | 128 | constructor | hidden | `fcdlg::NotesAndRestsData::NotesAndRestsData()` | none (constructor) | none |
+| `0x10082c644` | 72 | library | file-local | `std::__1::__throw_out_of_range(char const*)` | — | 1. `char const*` |
+| `0x10082c68c` | 44 | library | file-local | `std::out_of_range::out_of_range(char const*)` | — | 1. `char const*` |
+| `0x10082c6b8` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x10082c6c8` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x10082c6d8` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x10082c6e0` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
+| `0x10082c6e8` | 932 | static initializer | file-local | `__GLOBAL__sub_I_NotesAndRestsPage.cpp` | `void` | none |
 
 ## Cold parts at the end of the code
 

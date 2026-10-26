@@ -13,6 +13,7 @@
 | Linkage | hidden 75, file-local 23 |
 | Main owners | `BASELINE_WINDOW` 23, `BASELINES` 23, `ftool::NoteMoverTool` 11, `ftool` 9, `std::__1::__function` 9 |
 | Cold parts at the end of the code | 3 (108 bytes) |
+| Signatures | parameter types for 94, return types for 9; see [record layouts](record-layouts.md) |
 | Data placed here | 48 objects: file-local static 20, qualified variable 9, typeinfo 7, typeinfo name 8, vtable 4 |
 | Data bytes | 885 exact, plus at most 848 more |
 | Exception tables | 24 (1,876 bytes) |
@@ -21,106 +22,106 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x10073c080` | 4 | C++ function | hidden | `SetAllowBaselineWindowUpdates(bool)` |
-| `0x10073c084` | 68 | constructor | hidden | `BASELINE_WINDOW::BASELINE_WINDOW()` |
-| `0x10073c0c8` | 72 | destructor | hidden | `BASELINE_WINDOW::~BASELINE_WINDOW()` |
-| `0x10073c110` | 64 | method | hidden | `BASELINE_WINDOW::DestroyBaseLineWnd()` |
-| `0x10073c150` | 4 | destructor | hidden | `BASELINE_WINDOW::~BASELINE_WINDOW()` |
-| `0x10073c154` | 372 | method | hidden | `BASELINE_WINDOW::CreateBaseLineWnd(EWND, int, short, short, int, int, bool)` |
-| `0x10073c2c8` | 16 | method | hidden | `BASELINE_WINDOW::IsOpen() const` |
-| `0x10073c2d8` | 1,124 | method | hidden | `BASELINE_WINDOW::CalcBaseLineRect(EHRECT&, short&, EHRECT*) const` |
-| `0x10073c73c` | 80 | method | hidden | `BASELINE_WINDOW::UpdateBaseLineWnd(int)` |
-| `0x10073c78c` | 688 | method | hidden | `BASELINE_WINDOW::DrawRollOverIcons(EHPOINT const&)` |
-| `0x10073ca3c` | 204 | method | hidden | `BASELINE_WINDOW::MoveBaseLineWnd(int, bool)` |
-| `0x10073cb08` | 8 | method | hidden | `BASELINE_WINDOW::GetIndividualDisplacement() const` |
-| `0x10073cb10` | 576 | method | hidden | `BASELINE_WINDOW::GetDisplacement(BASELINE_WINDOW::ARROW_INDEX) const` |
-| `0x10073cd50` | 168 | method | hidden | `BASELINES::LoadLyricBaselinesRecord(short, short, short, short)` |
-| `0x10073cdf8` | 76 | method | hidden | `BASELINES::LoadBaselinesRecord(short, short, short)` |
-| `0x10073ce44` | 328 | method | hidden | `BASELINE_WINDOW::GetBaseLinePos() const` |
-| `0x10073cf8c` | 496 | method | hidden | `BASELINE_WINDOW::HardBaseLinePos() const` |
-| `0x10073d17c` | 752 | method | hidden | `BASELINE_WINDOW::BumpBaseLineDisp(BASELINE_WINDOW::ARROW_INDEX, int, short)` |
-| `0x10073d46c` | 156 | method | hidden | `BASELINES::SaveLyricBaselinesRecord(short, short, short, short, bool) const` |
-| `0x10073d508` | 580 | method | hidden | `BASELINES::SaveBaselinesRecord(short, short, short, bool) const` |
-| `0x10073d74c` | 504 | method | hidden | `BASELINE_WINDOW::CalculateTrianglePosition(BASELINE_WINDOW::ARROW_INDEX)` |
-| `0x10073d944` | 812 | method | hidden | `BASELINE_WINDOW::DrawBaseLine(int) const` |
-| `0x10073dc70` | 252 | method | hidden | `BASELINE_WINDOW::DrawBaselineGuideAtPosInContext(int, int, int, CGContext*)` |
-| `0x10073dd6c` | 956 | method | hidden | `BASELINE_WINDOW::DisplayBaseLineMessage(BASELINE_WINDOW::ARROW_INDEX) const` |
-| `0x10073e128` | 8 | method | hidden | `BASELINE_WINDOW::IsBaseLineWndClick(EHPOINT const&) const` |
-| `0x10073e130` | 924 | method | hidden | `BASELINE_WINDOW::TrackBaseLineWnd(EHPOINT const&, bool)` |
-| `0x10073e4cc` | 132 | method | hidden | `BASELINE_WINDOW::AdjustCursorAndDrawRollOverIcons(EHPOINT const&)` |
-| `0x10073e550` | 800 | method | hidden | `BASELINE_WINDOW::ContextMenu(EWND, EHPOINT const&)` |
-| `0x10073e870` | 56 | method | hidden | `BASELINES::GetLyricBaselinesInci(short, short, short, short)` |
-| `0x10073e8a8` | 188 | method | hidden | `BASELINES::GetLinkState(short, short, short, short)` |
-| `0x10073e964` | 224 | method | hidden | `BASELINES::SetLinkState(SET_LINK_STATE, short, short, short, short)` |
-| `0x10073ea44` | 196 | method | hidden | `BASELINES::GetTagToUse(short, short)` |
-| `0x10073eb08` | 588 | method | hidden | `BASELINES::SaveLyricBaselinesRecordInci(short, short, short, short, bool) const` |
-| `0x10073ed54` | 120 | method | hidden | `BASELINES::DeleteLyricBaselinesRecord(short, short, short, short)` |
-| `0x10073edcc` | 64 | method | hidden | `BASELINES::ExistLyricBaselinesRecord(short, short, short, short)` |
-| `0x10073ee0c` | 152 | method | hidden | `BASELINES::SweepAllBaselinesRecords(short, short&, short&, short&)` |
-| `0x10073eea4` | 152 | method | hidden | `BASELINES::SweepBackAllBaselinesRecords(short, short&, short&, short&)` |
-| `0x10073ef3c` | 40 | method | hidden | `BASELINES::IsLyricTag(short)` |
-| `0x10073ef64` | 16 | method | hidden | `BASELINES::IsStaffSystemTag(short)` |
-| `0x10073ef74` | 264 | C++ function | hidden | `FindGoodBaseLineIMT(int)` |
-| `0x10073f07c` | 236 | method | hidden | `BASELINES::IsValidExTag(unsigned int)` |
-| `0x10073f168` | 80 | method | hidden | `BASELINES::IsLyricExTag(unsigned int)` |
-| `0x10073f1b8` | 160 | method | hidden | `BASELINES::FX_LoadEData(unsigned int, EDataID const&, void*, int&, FinVersion const&)` |
-| `0x10073f258` | 196 | method | hidden | `BASELINES::FX_SaveEData(unsigned int, EDataID const&, void const*, int, FinVersion const&)` |
-| `0x10073f31c` | 148 | method | hidden | `BASELINES::FX_CreateEData(unsigned int, EDataID&, void const*, int, FinVersion const&)` |
-| `0x10073f3b0` | 72 | method | hidden | `BASELINES::FX_DeleteEData(unsigned int, EDataID const&, FinVersion const&)` |
-| `0x10073f3f8` | 176 | method | hidden | `BASELINES::FX_PreviousEData(unsigned int, EDataID&, void*, int, FinVersion const&)` |
-| `0x10073f4a8` | 176 | method | hidden | `BASELINES::FX_NextEData(unsigned int, EDataID&, void*, int, FinVersion const&)` |
-| `0x10073f558` | 152 | method | hidden | `ftool::NoteMoverTool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` |
-| `0x10073f5f0` | 208 | method | hidden | `ftool::NoteMoverTool::DoKeyDownHandler(TM_KEYDOWN_DATA const&)` |
-| `0x10073f6c0` | 1,776 | method | hidden | `ftool::NoteMoverTool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` |
-| `0x10073fdb0` | 336 | method | hidden | `ftool::NoteMoverTool::DoRightMouseUpHandler(TM_MOUSECLICK_DATA const&)` |
-| `0x10073ff00` | 68 | method | hidden | `ftool::NoteMoverTool::DoScrollHandler(bool)` |
-| `0x10073ff44` | 200 | method | hidden | `ftool::NoteMoverTool::DoPostUpdateHandler()` |
-| `0x10074000c` | 328 | namespace function | file-local | `ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)` |
-| `0x100740154` | 100 | method | hidden | `ftool::NoteMoverTool::DoSelectAllHandler()` |
-| `0x1007401b8` | 2,108 | method | hidden | `ftool::NoteMoverTool::DoMenuHandler(TM_MENU_DATA const&)` |
-| `0x1007409f4` | 136 | method | hidden | `ftool::NoteMoverTool::DoToolExitHandler(ftool::TOOL_INIT_MODE)` |
-| `0x100740a7c` | 496 | method | hidden | `ftool::NoteMoverTool::DoAdjustMenusHandler(EMENU const&)` |
-| `0x100740c6c` | 96 | method | hidden | `ftool::NoteMoverTool::DoMenuGetStateHandler(TM_MENU_GET_STATE_DATA&)` |
-| `0x100740ccc` | 12 | namespace function | hidden | `ftool::GetNoteMoverMode()` |
-| `0x100740cd8` | 24 | namespace function | hidden | `ftool::SetNoteMoverMode(EntryMoverOperation)` |
-| `0x100740cf0` | 28 | namespace function | hidden | `ftool::SetNoteMoverDestination(FINMUSICPOINT const&)` |
-| `0x100740d0c` | 48 | method | hidden | `ftool::EMOVE_DRAG::UpdateStartDrag()` |
-| `0x100740d3c` | 108 | method | hidden | `ftool::EMOVE_DRAG::UpdateEndDrag()` |
-| `0x100740da8` | 64 | method | hidden | `ftool::EMOVE_DRAG::UpdateTrackMouseCallback()` |
-| `0x100740de8` | 2,356 | namespace function | file-local | `ftool::DoFind(bool, short&, short&)` |
-| `0x10074171c` | 880 | namespace function | file-local | `ftool::ShowCurrentMeasure(short, short, bool)` |
-| `0x100741a8c` | 1,016 | namespace function | file-local | `ftool::DoReplace()` |
-| `0x100741e84` | 216 | namespace function | file-local | `ftool::DoUpdateMusic(short&, short&)` |
-| `0x100741f5c` | 348 | namespace function | file-local | `edlg::SearchModeBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x1007420b8` | 1,164 | namespace function | file-local | `edlg::ReplaceSpecialBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x100742544` | 72 | constructor | hidden | `edlg::REPSPECSTUFF::REPSPECSTUFF()` |
-| `0x10074258c` | 536 | namespace function | file-local | `edlg::LoadReplDlg(EDLG, ftool::EReplaceItem const&, short)` |
-| `0x1007427a4` | 132 | namespace function | file-local | `ftool::group_sel(DeprecatedSelectionHandle*, DeprecatedSelectionHandle**)` |
-| `0x100742828` | 4 | destructor | hidden | `ftool::StReportGlobals::~StReportGlobals()` |
-| `0x10074282c` | 84 | constructor | hidden | `ftool::StReportGlobals::StReportGlobals()` |
-| `0x100742880` | 20 | destructor | hidden | `ftool::StReportGlobals::~StReportGlobals()` |
-| `0x100742894` | 4 | library | file-local | `std::__1::__function::__func<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0, std::__1::allocator<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0>, bool (edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)>::~__func()` |
-| `0x100742898` | 4 | library | file-local | `std::__1::__function::__func<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0, std::__1::allocator<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0>, bool (edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)>::~__func()` |
-| `0x10074289c` | 36 | library | file-local | `std::__1::__function::__func<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0, std::__1::allocator<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0>, bool (edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)>::__clone() const` |
-| `0x1007428c0` | 16 | library | file-local | `std::__1::__function::__func<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0, std::__1::allocator<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0>, bool (edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)>::__clone(std::__1::__function::__base<bool (edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)>*) const` |
-| `0x1007428d0` | 4 | library | file-local | `std::__1::__function::__func<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0, std::__1::allocator<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0>, bool (edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)>::destroy()` |
-| `0x1007428d4` | 4 | library | file-local | `std::__1::__function::__func<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0, std::__1::allocator<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0>, bool (edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)>::destroy_deallocate()` |
-| `0x1007428d8` | 568 | library | file-local | `std::__1::__function::__func<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0, std::__1::allocator<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0>, bool (edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)>::operator()(edraw::ENTREPORT const&, edraw::IMTREPORT const&, short&&, short&&, bool&&)` |
-| `0x100742b10` | 84 | library | file-local | `std::__1::__function::__func<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0, std::__1::allocator<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0>, bool (edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)>::target(std::type_info const&) const` |
-| `0x100742b64` | 12 | library | file-local | `std::__1::__function::__func<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0, std::__1::allocator<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0>, bool (edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)>::target_type() const` |
-| `0x100742b70` | 12 | method | hidden | `NoteCallBackEntryReportAndENote::GetEntryNumber() const` |
-| `0x100742b7c` | 12 | method | hidden | `NoteCallBackEntryReportAndENote::GetSymbolicDuration() const` |
-| `0x100742b88` | 12 | method | hidden | `NoteCallBackEntryReportAndENote::GetEduPos() const` |
-| `0x100742b94` | 12 | method | hidden | `NoteCallBackEntryReportAndENote::GetActDur() const` |
-| `0x100742ba0` | 16 | method | hidden | `NoteCallBackEntryReportAndENote::GetCheckedEnharmonics() const` |
-| `0x100742bb0` | 76 | destructor | hidden | `ftool::StReportGlobals::~StReportGlobals()` |
-| `0x100742bfc` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x100742c0c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x100742c1c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x100742c24` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
-| `0x100742c2c` | 568 | static initializer | file-local | `__GLOBAL__sub_I_EMROTS.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x10073c080` | 4 | C++ function | hidden | `SetAllowBaselineWindowUpdates(bool)` | — | 1. `bool` |
+| `0x10073c084` | 68 | constructor | hidden | `BASELINE_WINDOW::BASELINE_WINDOW()` | none (constructor) | none |
+| `0x10073c0c8` | 72 | destructor | hidden | `BASELINE_WINDOW::~BASELINE_WINDOW()` | none (destructor) | none |
+| `0x10073c110` | 64 | method | hidden | `BASELINE_WINDOW::DestroyBaseLineWnd()` | — | none |
+| `0x10073c150` | 4 | destructor | hidden | `BASELINE_WINDOW::~BASELINE_WINDOW()` | none (destructor) | none |
+| `0x10073c154` | 372 | method | hidden | `BASELINE_WINDOW::CreateBaseLineWnd(EWND, int, short, short, int, int, bool)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `int`<br>3. `short`<br>4. `short`<br>5. `int`<br>6. `int`<br>7. `bool` |
+| `0x10073c2c8` | 16 | method | hidden | `BASELINE_WINDOW::IsOpen() const` | — | none<br>qualifier `const` |
+| `0x10073c2d8` | 1,124 | method | hidden | `BASELINE_WINDOW::CalcBaseLineRect(EHRECT&, short&, EHRECT*) const` | — | 1. `EHRECT&` (layout: [EHRECT](record-layouts.md#layout-EHRECT))<br>2. `short&`<br>3. `EHRECT*` (layout: [EHRECT](record-layouts.md#layout-EHRECT))<br>qualifier `const` |
+| `0x10073c73c` | 80 | method | hidden | `BASELINE_WINDOW::UpdateBaseLineWnd(int)` | — | 1. `int` |
+| `0x10073c78c` | 688 | method | hidden | `BASELINE_WINDOW::DrawRollOverIcons(EHPOINT const&)` | — | 1. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT)) |
+| `0x10073ca3c` | 204 | method | hidden | `BASELINE_WINDOW::MoveBaseLineWnd(int, bool)` | — | 1. `int`<br>2. `bool` |
+| `0x10073cb08` | 8 | method | hidden | `BASELINE_WINDOW::GetIndividualDisplacement() const` | — | none<br>qualifier `const` |
+| `0x10073cb10` | 576 | method | hidden | `BASELINE_WINDOW::GetDisplacement(BASELINE_WINDOW::ARROW_INDEX) const` | — | 1. `BASELINE_WINDOW::ARROW_INDEX` (layout: [BASELINE_WINDOW](record-layouts.md#layout-BASELINE_WINDOW))<br>qualifier `const` |
+| `0x10073cd50` | 168 | method | hidden | `BASELINES::LoadLyricBaselinesRecord(short, short, short, short)` | — | 1. `short`<br>2. `short`<br>3. `short`<br>4. `short` |
+| `0x10073cdf8` | 76 | method | hidden | `BASELINES::LoadBaselinesRecord(short, short, short)` | — | 1. `short`<br>2. `short`<br>3. `short` |
+| `0x10073ce44` | 328 | method | hidden | `BASELINE_WINDOW::GetBaseLinePos() const` | — | none<br>qualifier `const` |
+| `0x10073cf8c` | 496 | method | hidden | `BASELINE_WINDOW::HardBaseLinePos() const` | — | none<br>qualifier `const` |
+| `0x10073d17c` | 752 | method | hidden | `BASELINE_WINDOW::BumpBaseLineDisp(BASELINE_WINDOW::ARROW_INDEX, int, short)` | — | 1. `BASELINE_WINDOW::ARROW_INDEX` (layout: [BASELINE_WINDOW](record-layouts.md#layout-BASELINE_WINDOW))<br>2. `int`<br>3. `short` |
+| `0x10073d46c` | 156 | method | hidden | `BASELINES::SaveLyricBaselinesRecord(short, short, short, short, bool) const` | — | 1. `short`<br>2. `short`<br>3. `short`<br>4. `short`<br>5. `bool`<br>qualifier `const` |
+| `0x10073d508` | 580 | method | hidden | `BASELINES::SaveBaselinesRecord(short, short, short, bool) const` | — | 1. `short`<br>2. `short`<br>3. `short`<br>4. `bool`<br>qualifier `const` |
+| `0x10073d74c` | 504 | method | hidden | `BASELINE_WINDOW::CalculateTrianglePosition(BASELINE_WINDOW::ARROW_INDEX)` | — | 1. `BASELINE_WINDOW::ARROW_INDEX` (layout: [BASELINE_WINDOW](record-layouts.md#layout-BASELINE_WINDOW)) |
+| `0x10073d944` | 812 | method | hidden | `BASELINE_WINDOW::DrawBaseLine(int) const` | — | 1. `int`<br>qualifier `const` |
+| `0x10073dc70` | 252 | method | hidden | `BASELINE_WINDOW::DrawBaselineGuideAtPosInContext(int, int, int, CGContext*)` | — | 1. `int`<br>2. `int`<br>3. `int`<br>4. `CGContext*` |
+| `0x10073dd6c` | 956 | method | hidden | `BASELINE_WINDOW::DisplayBaseLineMessage(BASELINE_WINDOW::ARROW_INDEX) const` | — | 1. `BASELINE_WINDOW::ARROW_INDEX` (layout: [BASELINE_WINDOW](record-layouts.md#layout-BASELINE_WINDOW))<br>qualifier `const` |
+| `0x10073e128` | 8 | method | hidden | `BASELINE_WINDOW::IsBaseLineWndClick(EHPOINT const&) const` | — | 1. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT))<br>qualifier `const` |
+| `0x10073e130` | 924 | method | hidden | `BASELINE_WINDOW::TrackBaseLineWnd(EHPOINT const&, bool)` | — | 1. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT))<br>2. `bool` |
+| `0x10073e4cc` | 132 | method | hidden | `BASELINE_WINDOW::AdjustCursorAndDrawRollOverIcons(EHPOINT const&)` | — | 1. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT)) |
+| `0x10073e550` | 800 | method | hidden | `BASELINE_WINDOW::ContextMenu(EWND, EHPOINT const&)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT)) |
+| `0x10073e870` | 56 | method | hidden | `BASELINES::GetLyricBaselinesInci(short, short, short, short)` | — | 1. `short`<br>2. `short`<br>3. `short`<br>4. `short` |
+| `0x10073e8a8` | 188 | method | hidden | `BASELINES::GetLinkState(short, short, short, short)` | — | 1. `short`<br>2. `short`<br>3. `short`<br>4. `short` |
+| `0x10073e964` | 224 | method | hidden | `BASELINES::SetLinkState(SET_LINK_STATE, short, short, short, short)` | — | 1. `SET_LINK_STATE`<br>2. `short`<br>3. `short`<br>4. `short`<br>5. `short` |
+| `0x10073ea44` | 196 | method | hidden | `BASELINES::GetTagToUse(short, short)` | — | 1. `short`<br>2. `short` |
+| `0x10073eb08` | 588 | method | hidden | `BASELINES::SaveLyricBaselinesRecordInci(short, short, short, short, bool) const` | — | 1. `short`<br>2. `short`<br>3. `short`<br>4. `short`<br>5. `bool`<br>qualifier `const` |
+| `0x10073ed54` | 120 | method | hidden | `BASELINES::DeleteLyricBaselinesRecord(short, short, short, short)` | — | 1. `short`<br>2. `short`<br>3. `short`<br>4. `short` |
+| `0x10073edcc` | 64 | method | hidden | `BASELINES::ExistLyricBaselinesRecord(short, short, short, short)` | — | 1. `short`<br>2. `short`<br>3. `short`<br>4. `short` |
+| `0x10073ee0c` | 152 | method | hidden | `BASELINES::SweepAllBaselinesRecords(short, short&, short&, short&)` | — | 1. `short`<br>2. `short&`<br>3. `short&`<br>4. `short&` |
+| `0x10073eea4` | 152 | method | hidden | `BASELINES::SweepBackAllBaselinesRecords(short, short&, short&, short&)` | — | 1. `short`<br>2. `short&`<br>3. `short&`<br>4. `short&` |
+| `0x10073ef3c` | 40 | method | hidden | `BASELINES::IsLyricTag(short)` | — | 1. `short` |
+| `0x10073ef64` | 16 | method | hidden | `BASELINES::IsStaffSystemTag(short)` | — | 1. `short` |
+| `0x10073ef74` | 264 | C++ function | hidden | `FindGoodBaseLineIMT(int)` | — | 1. `int` |
+| `0x10073f07c` | 236 | method | hidden | `BASELINES::IsValidExTag(unsigned int)` | — | 1. `unsigned int` |
+| `0x10073f168` | 80 | method | hidden | `BASELINES::IsLyricExTag(unsigned int)` | — | 1. `unsigned int` |
+| `0x10073f1b8` | 160 | method | hidden | `BASELINES::FX_LoadEData(unsigned int, EDataID const&, void*, int&, FinVersion const&)` | — | 1. `unsigned int`<br>2. `EDataID const&`<br>3. `void*`<br>4. `int&`<br>5. `FinVersion const&` (layout: [FinVersion](record-layouts.md#layout-FinVersion)) |
+| `0x10073f258` | 196 | method | hidden | `BASELINES::FX_SaveEData(unsigned int, EDataID const&, void const*, int, FinVersion const&)` | — | 1. `unsigned int`<br>2. `EDataID const&`<br>3. `void const*`<br>4. `int`<br>5. `FinVersion const&` (layout: [FinVersion](record-layouts.md#layout-FinVersion)) |
+| `0x10073f31c` | 148 | method | hidden | `BASELINES::FX_CreateEData(unsigned int, EDataID&, void const*, int, FinVersion const&)` | — | 1. `unsigned int`<br>2. `EDataID&`<br>3. `void const*`<br>4. `int`<br>5. `FinVersion const&` (layout: [FinVersion](record-layouts.md#layout-FinVersion)) |
+| `0x10073f3b0` | 72 | method | hidden | `BASELINES::FX_DeleteEData(unsigned int, EDataID const&, FinVersion const&)` | — | 1. `unsigned int`<br>2. `EDataID const&`<br>3. `FinVersion const&` (layout: [FinVersion](record-layouts.md#layout-FinVersion)) |
+| `0x10073f3f8` | 176 | method | hidden | `BASELINES::FX_PreviousEData(unsigned int, EDataID&, void*, int, FinVersion const&)` | — | 1. `unsigned int`<br>2. `EDataID&`<br>3. `void*`<br>4. `int`<br>5. `FinVersion const&` (layout: [FinVersion](record-layouts.md#layout-FinVersion)) |
+| `0x10073f4a8` | 176 | method | hidden | `BASELINES::FX_NextEData(unsigned int, EDataID&, void*, int, FinVersion const&)` | — | 1. `unsigned int`<br>2. `EDataID&`<br>3. `void*`<br>4. `int`<br>5. `FinVersion const&` (layout: [FinVersion](record-layouts.md#layout-FinVersion)) |
+| `0x10073f558` | 152 | method | hidden | `ftool::NoteMoverTool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` | — | 1. `ftool::TOOL_INIT_MODE` |
+| `0x10073f5f0` | 208 | method | hidden | `ftool::NoteMoverTool::DoKeyDownHandler(TM_KEYDOWN_DATA const&)` | — | 1. `TM_KEYDOWN_DATA const&` |
+| `0x10073f6c0` | 1,776 | method | hidden | `ftool::NoteMoverTool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` | — | 1. `TM_MOUSECLICK_DATA const&` (layout: [TM_MOUSECLICK_DATA](record-layouts.md#layout-TM_MOUSECLICK_DATA)) |
+| `0x10073fdb0` | 336 | method | hidden | `ftool::NoteMoverTool::DoRightMouseUpHandler(TM_MOUSECLICK_DATA const&)` | — | 1. `TM_MOUSECLICK_DATA const&` (layout: [TM_MOUSECLICK_DATA](record-layouts.md#layout-TM_MOUSECLICK_DATA)) |
+| `0x10073ff00` | 68 | method | hidden | `ftool::NoteMoverTool::DoScrollHandler(bool)` | — | 1. `bool` |
+| `0x10073ff44` | 200 | method | hidden | `ftool::NoteMoverTool::DoPostUpdateHandler()` | — | none |
+| `0x10074000c` | 328 | namespace function | file-local | `ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)` | — | 1. `short`<br>2. `short`<br>3. `short&`<br>4. `short&` |
+| `0x100740154` | 100 | method | hidden | `ftool::NoteMoverTool::DoSelectAllHandler()` | — | none |
+| `0x1007401b8` | 2,108 | method | hidden | `ftool::NoteMoverTool::DoMenuHandler(TM_MENU_DATA const&)` | — | 1. `TM_MENU_DATA const&` |
+| `0x1007409f4` | 136 | method | hidden | `ftool::NoteMoverTool::DoToolExitHandler(ftool::TOOL_INIT_MODE)` | — | 1. `ftool::TOOL_INIT_MODE` |
+| `0x100740a7c` | 496 | method | hidden | `ftool::NoteMoverTool::DoAdjustMenusHandler(EMENU const&)` | — | 1. `EMENU const&` (layout: [EMENU](record-layouts.md#layout-EMENU)) |
+| `0x100740c6c` | 96 | method | hidden | `ftool::NoteMoverTool::DoMenuGetStateHandler(TM_MENU_GET_STATE_DATA&)` | — | 1. `TM_MENU_GET_STATE_DATA&` |
+| `0x100740ccc` | 12 | namespace function | hidden | `ftool::GetNoteMoverMode()` | — | none |
+| `0x100740cd8` | 24 | namespace function | hidden | `ftool::SetNoteMoverMode(EntryMoverOperation)` | — | 1. `EntryMoverOperation` |
+| `0x100740cf0` | 28 | namespace function | hidden | `ftool::SetNoteMoverDestination(FINMUSICPOINT const&)` | — | 1. `FINMUSICPOINT const&` (layout: [FINMUSICPOINT](record-layouts.md#layout-FINMUSICPOINT)) |
+| `0x100740d0c` | 48 | method | hidden | `ftool::EMOVE_DRAG::UpdateStartDrag()` | — | none |
+| `0x100740d3c` | 108 | method | hidden | `ftool::EMOVE_DRAG::UpdateEndDrag()` | — | none |
+| `0x100740da8` | 64 | method | hidden | `ftool::EMOVE_DRAG::UpdateTrackMouseCallback()` | — | none |
+| `0x100740de8` | 2,356 | namespace function | file-local | `ftool::DoFind(bool, short&, short&)` | — | 1. `bool`<br>2. `short&`<br>3. `short&` |
+| `0x10074171c` | 880 | namespace function | file-local | `ftool::ShowCurrentMeasure(short, short, bool)` | — | 1. `short`<br>2. `short`<br>3. `bool` |
+| `0x100741a8c` | 1,016 | namespace function | file-local | `ftool::DoReplace()` | — | none |
+| `0x100741e84` | 216 | namespace function | file-local | `ftool::DoUpdateMusic(short&, short&)` | — | 1. `short&`<br>2. `short&` |
+| `0x100741f5c` | 348 | namespace function | file-local | `edlg::SearchModeBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x1007420b8` | 1,164 | namespace function | file-local | `edlg::ReplaceSpecialBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x100742544` | 72 | constructor | hidden | `edlg::REPSPECSTUFF::REPSPECSTUFF()` | none (constructor) | none |
+| `0x10074258c` | 536 | namespace function | file-local | `edlg::LoadReplDlg(EDLG, ftool::EReplaceItem const&, short)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `ftool::EReplaceItem const&`<br>3. `short` |
+| `0x1007427a4` | 132 | namespace function | file-local | `ftool::group_sel(DeprecatedSelectionHandle*, DeprecatedSelectionHandle**)` | — | 1. `DeprecatedSelectionHandle*`<br>2. `DeprecatedSelectionHandle**` |
+| `0x100742828` | 4 | destructor | hidden | `ftool::StReportGlobals::~StReportGlobals()` | none (destructor) | none |
+| `0x10074282c` | 84 | constructor | hidden | `ftool::StReportGlobals::StReportGlobals()` | none (constructor) | none |
+| `0x100742880` | 20 | destructor | hidden | `ftool::StReportGlobals::~StReportGlobals()` | none (destructor) | none |
+| `0x100742894` | 4 | library | file-local | `std::__1::__function::__func<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0, std::__1::allocator<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0>, bool (edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)>::~__func()` | — | 1. `short`<br>2. `short`<br>3. `short&`<br>4. `short&`<br>qualifier `::$_0, std::__1::allocator<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0>, bool (edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)>::~__func()` |
+| `0x100742898` | 4 | library | file-local | `std::__1::__function::__func<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0, std::__1::allocator<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0>, bool (edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)>::~__func()` | — | 1. `short`<br>2. `short`<br>3. `short&`<br>4. `short&`<br>qualifier `::$_0, std::__1::allocator<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0>, bool (edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)>::~__func()` |
+| `0x10074289c` | 36 | library | file-local | `std::__1::__function::__func<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0, std::__1::allocator<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0>, bool (edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)>::__clone() const` | — | 1. `short`<br>2. `short`<br>3. `short&`<br>4. `short&`<br>qualifier `::$_0, std::__1::allocator<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0>, bool (edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)>::__clone() const` |
+| `0x1007428c0` | 16 | library | file-local | `std::__1::__function::__func<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0, std::__1::allocator<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0>, bool (edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)>::__clone(std::__1::__function::__base<bool (edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)>*) const` | — | 1. `short`<br>2. `short`<br>3. `short&`<br>4. `short&`<br>qualifier `::$_0, std::__1::allocator<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0>, bool (edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)>::__clone(std::__1::__function::__base<bool (edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)>*) const` |
+| `0x1007428d0` | 4 | library | file-local | `std::__1::__function::__func<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0, std::__1::allocator<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0>, bool (edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)>::destroy()` | — | 1. `short`<br>2. `short`<br>3. `short&`<br>4. `short&`<br>qualifier `::$_0, std::__1::allocator<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0>, bool (edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)>::destroy()` |
+| `0x1007428d4` | 4 | library | file-local | `std::__1::__function::__func<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0, std::__1::allocator<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0>, bool (edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)>::destroy_deallocate()` | — | 1. `short`<br>2. `short`<br>3. `short&`<br>4. `short&`<br>qualifier `::$_0, std::__1::allocator<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0>, bool (edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)>::destroy_deallocate()` |
+| `0x1007428d8` | 568 | library | file-local | `std::__1::__function::__func<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0, std::__1::allocator<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0>, bool (edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)>::operator()(edraw::ENTREPORT const&, edraw::IMTREPORT const&, short&&, short&&, bool&&)` | — | 1. `short`<br>2. `short`<br>3. `short&`<br>4. `short&`<br>qualifier `::$_0, std::__1::allocator<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0>, bool (edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)>::operator()(edraw::ENTREPORT const&, edraw::IMTREPORT const&, short&&, short&&, bool&&)` |
+| `0x100742b10` | 84 | library | file-local | `std::__1::__function::__func<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0, std::__1::allocator<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0>, bool (edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)>::target(std::type_info const&) const` | — | 1. `short`<br>2. `short`<br>3. `short&`<br>4. `short&`<br>qualifier `::$_0, std::__1::allocator<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0>, bool (edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)>::target(std::type_info const&) const` |
+| `0x100742b64` | 12 | library | file-local | `std::__1::__function::__func<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0, std::__1::allocator<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0>, bool (edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)>::target_type() const` | — | 1. `short`<br>2. `short`<br>3. `short&`<br>4. `short&`<br>qualifier `::$_0, std::__1::allocator<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0>, bool (edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)>::target_type() const` |
+| `0x100742b70` | 12 | method | hidden | `NoteCallBackEntryReportAndENote::GetEntryNumber() const` | — | none<br>qualifier `const` |
+| `0x100742b7c` | 12 | method | hidden | `NoteCallBackEntryReportAndENote::GetSymbolicDuration() const` | — | none<br>qualifier `const` |
+| `0x100742b88` | 12 | method | hidden | `NoteCallBackEntryReportAndENote::GetEduPos() const` | — | none<br>qualifier `const` |
+| `0x100742b94` | 12 | method | hidden | `NoteCallBackEntryReportAndENote::GetActDur() const` | — | none<br>qualifier `const` |
+| `0x100742ba0` | 16 | method | hidden | `NoteCallBackEntryReportAndENote::GetCheckedEnharmonics() const` | — | none<br>qualifier `const` |
+| `0x100742bb0` | 76 | destructor | hidden | `ftool::StReportGlobals::~StReportGlobals()` | none (destructor) | none |
+| `0x100742bfc` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x100742c0c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x100742c1c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x100742c24` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
+| `0x100742c2c` | 568 | static initializer | file-local | `__GLOBAL__sub_I_EMROTS.CPP` | `void` | none |
 
 ## Cold parts at the end of the code
 

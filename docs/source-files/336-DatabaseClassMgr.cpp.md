@@ -13,6 +13,7 @@
 | Linkage | hidden 5, file-local 1 |
 | Main owners | `DatabaseClassMgr` 3, `FinaleTestDatabaseClassMgrTest` 2, (unqualified) 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 6, return types for 2; see [record layouts](record-layouts.md) |
 | Data placed here | 7 objects: file-local static 3, global 1, typeinfo 1, typeinfo name 1, vtable 1 |
 | Data bytes | 75 exact, plus at most 48 more |
 | Exception tables | 2 (72 bytes) |
@@ -21,14 +22,14 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1005dcdf0` | 44 | method | hidden | `DatabaseClassMgr::GetDatabaseClassMgr(short)` |
-| `0x1005dce1c` | 44 | method | hidden | `DatabaseClassMgr::GetDatabaseClassMgrConst(short)` |
-| `0x1005dce48` | 4 | method | hidden | `DatabaseClassMgr::EncodeText(TEXT_ENCODING, ENCODETEXT_DATA_BASE&)` |
-| `0x1005dce4c` | 456 | method | hidden | `FinaleTestDatabaseClassMgrTest::run(TestResult&)` |
-| `0x1005dd014` | 108 | constructor | hidden | `FinaleTestDatabaseClassMgrTest::FinaleTestDatabaseClassMgrTest()` |
-| `0x1005dd080` | 60 | static initializer | file-local | `__GLOBAL__sub_I_DatabaseClassMgr.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1005dcdf0` | 44 | method | hidden | `DatabaseClassMgr::GetDatabaseClassMgr(short)` | — | 1. `short` |
+| `0x1005dce1c` | 44 | method | hidden | `DatabaseClassMgr::GetDatabaseClassMgrConst(short)` | — | 1. `short` |
+| `0x1005dce48` | 4 | method | hidden | `DatabaseClassMgr::EncodeText(TEXT_ENCODING, ENCODETEXT_DATA_BASE&)` | — | 1. `TEXT_ENCODING`<br>2. `ENCODETEXT_DATA_BASE&` |
+| `0x1005dce4c` | 456 | method | hidden | `FinaleTestDatabaseClassMgrTest::run(TestResult&)` | — | 1. `TestResult&` |
+| `0x1005dd014` | 108 | constructor | hidden | `FinaleTestDatabaseClassMgrTest::FinaleTestDatabaseClassMgrTest()` | none (constructor) | none |
+| `0x1005dd080` | 60 | static initializer | file-local | `__GLOBAL__sub_I_DatabaseClassMgr.cpp` | `void` | none |
 
 ## Data in binary order
 

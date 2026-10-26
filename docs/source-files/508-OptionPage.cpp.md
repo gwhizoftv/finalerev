@@ -13,6 +13,7 @@
 | Linkage | hidden 10, file-local 2 |
 | Main owners | `fcdlg::FCFinOptionPropertyPage` 8, `std::__1::__shared_ptr_emplace<DEFAULT_FONT_DATA, std::__1::allocator<DEFAULT_FONT_DATA>>` 2, `std::__1::unordered_map<short, std::__1::shared_ptr<DocumentOptions>, std::__1::hash<short>, std::__1::equal_to<short>, std::__1::allocator<std::__1::pair<short const, std::__1::shared_ptr<DocumentOptions>>>>` 1, (unqualified) 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 12, return types for 5; see [record layouts](record-layouts.md) |
 | Data placed here | 25 objects: file-local static 20, static member 1, typeinfo 1, typeinfo name 1, vtable 2 |
 | Data bytes | 818 exact, plus at most 336 more |
 | Exception tables | 1 (32 bytes) |
@@ -21,20 +22,20 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x100855118` | 344 | constructor | hidden | `fcdlg::FCFinOptionPropertyPage::FCFinOptionPropertyPage(short, unsigned int)` |
-| `0x100855270` | 4 | destructor | hidden | `fcdlg::FCFinOptionPropertyPage::~FCFinOptionPropertyPage()` |
-| `0x100855274` | 4 | destructor | hidden | `fcdlg::FCFinOptionPropertyPage::~FCFinOptionPropertyPage()` |
-| `0x100855278` | 20 | destructor | hidden | `fcdlg::FCFinOptionPropertyPage::~FCFinOptionPropertyPage()` |
-| `0x10085528c` | 8 | method | hidden | `fcdlg::FCFinOptionPropertyPage::OnWM_COMMAND(int, int, long, long)` |
-| `0x100855294` | 32 | method | hidden | `fcdlg::FCFinOptionPropertyPage::OnValueModified()` |
-| `0x1008552b4` | 4 | method | hidden | `fcdlg::FCFinOptionPropertyPage::OnSetActive()` |
-| `0x1008552b8` | 12 | method | hidden | `fcdlg::FCFinOptionPropertyPage::GetTitle() const` |
-| `0x1008552c4` | 4 | library | file-local | `std::__1::unordered_map<short, std::__1::shared_ptr<DocumentOptions>, std::__1::hash<short>, std::__1::equal_to<short>, std::__1::allocator<std::__1::pair<short const, std::__1::shared_ptr<DocumentOptions>>>>::~unordered_map()` |
-| `0x1008552c8` | 20 | library | hidden | `std::__1::__shared_ptr_emplace<DEFAULT_FONT_DATA, std::__1::allocator<DEFAULT_FONT_DATA>>::~__shared_ptr_emplace()` |
-| `0x1008552dc` | 36 | library | hidden | `std::__1::__shared_ptr_emplace<DEFAULT_FONT_DATA, std::__1::allocator<DEFAULT_FONT_DATA>>::~__shared_ptr_emplace()` |
-| `0x100855300` | 504 | static initializer | file-local | `__GLOBAL__sub_I_OptionPage.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100855118` | 344 | constructor | hidden | `fcdlg::FCFinOptionPropertyPage::FCFinOptionPropertyPage(short, unsigned int)` | none (constructor) | 1. `short`<br>2. `unsigned int` |
+| `0x100855270` | 4 | destructor | hidden | `fcdlg::FCFinOptionPropertyPage::~FCFinOptionPropertyPage()` | none (destructor) | none |
+| `0x100855274` | 4 | destructor | hidden | `fcdlg::FCFinOptionPropertyPage::~FCFinOptionPropertyPage()` | none (destructor) | none |
+| `0x100855278` | 20 | destructor | hidden | `fcdlg::FCFinOptionPropertyPage::~FCFinOptionPropertyPage()` | none (destructor) | none |
+| `0x10085528c` | 8 | method | hidden | `fcdlg::FCFinOptionPropertyPage::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
+| `0x100855294` | 32 | method | hidden | `fcdlg::FCFinOptionPropertyPage::OnValueModified()` | — | none |
+| `0x1008552b4` | 4 | method | hidden | `fcdlg::FCFinOptionPropertyPage::OnSetActive()` | — | none |
+| `0x1008552b8` | 12 | method | hidden | `fcdlg::FCFinOptionPropertyPage::GetTitle() const` | — | none<br>qualifier `const` |
+| `0x1008552c4` | 4 | library | file-local | `std::__1::unordered_map<short, std::__1::shared_ptr<DocumentOptions>, std::__1::hash<short>, std::__1::equal_to<short>, std::__1::allocator<std::__1::pair<short const, std::__1::shared_ptr<DocumentOptions>>>>::~unordered_map()` | — | none |
+| `0x1008552c8` | 20 | library | hidden | `std::__1::__shared_ptr_emplace<DEFAULT_FONT_DATA, std::__1::allocator<DEFAULT_FONT_DATA>>::~__shared_ptr_emplace()` | — | none |
+| `0x1008552dc` | 36 | library | hidden | `std::__1::__shared_ptr_emplace<DEFAULT_FONT_DATA, std::__1::allocator<DEFAULT_FONT_DATA>>::~__shared_ptr_emplace()` | — | none |
+| `0x100855300` | 504 | static initializer | file-local | `__GLOBAL__sub_I_OptionPage.cpp` | `void` | none |
 
 ## Data in binary order
 

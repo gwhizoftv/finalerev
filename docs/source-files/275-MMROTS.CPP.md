@@ -13,6 +13,7 @@
 | Linkage | hidden 180, file-local 20 |
 | Main owners | (unqualified) 40, `IULIST` 37, `EXECSHAPE` 22, `ftool::EditSelectTool` 16, `std::__1` 9 |
 | Cold parts at the end of the code | 14 (600 bytes) |
+| Signatures | parameter types for 196, return types for 39; see [record layouts](record-layouts.md) |
 | Data placed here | 58 objects: file-local static 32, function-local static 5, guard variable 4, typeinfo 6, typeinfo name 6, vtable 5 |
 | Data bytes | 449 exact, plus at most 3,644 more |
 | Exception tables | 39 (6,120 bytes) |
@@ -21,208 +22,208 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1004a1ef8` | 12 | constructor | hidden | `EXECSHAPE::EXECSHAPE(char const*)` |
-| `0x1004a1f04` | 24 | method | hidden | `EXECSHAPE::LoadExecShape(short)` |
-| `0x1004a1f1c` | 56 | constructor | hidden | `EXECSHAPE::EXECSHAPE(short)` |
-| `0x1004a1f54` | 68 | method | hidden | `EXECSHAPE::ReverseBytes()` |
-| `0x1004a1f98` | 20 | method | hidden | `EXECSHAPE::SaveExecShape(short) const` |
-| `0x1004a1fac` | 16 | method | hidden | `EXECSHAPE::ExistExecShape(short)` |
-| `0x1004a1fbc` | 20 | method | hidden | `EXECSHAPE::DeleteExecShape(short)` |
-| `0x1004a1fd0` | 92 | method | hidden | `EXECSHAPE::SweepExecShape(short&)` |
-| `0x1004a202c` | 40 | method | hidden | `EXECSHAPE::GetNewExecShapeCmper()` |
-| `0x1004a2054` | 216 | method | hidden | `EXECSHAPE::DuplicateExecShape(short)` |
-| `0x1004a212c` | 376 | method | hidden | `EXECSHAPE::IsEquivalent(EXECSHAPE const&, EXECSHAPE const&)` |
-| `0x1004a22a4` | 164 | method | hidden | `EXECSHAPE::DeleteLibraryElementAndClose(short)` |
-| `0x1004a2348` | 224 | method | hidden | `EXECSHAPE::ModifyLibAssign(short, short)` |
-| `0x1004a2428` | 216 | method | hidden | `EXECSHAPE::ReplaceLibAssign(short, short)` |
-| `0x1004a2500` | 188 | method | hidden | `EXECSHAPE::SearchLibAssign(short)` |
-| `0x1004a25bc` | 8 | method | hidden | `EXECSHAPE::CanDeleteLibAssign()` |
-| `0x1004a25c4` | 208 | method | hidden | `EXECSHAPE::DeleteLibAssign(short)` |
-| `0x1004a2694` | 860 | method | hidden | `EXECSHAPE::SwapExecutableShape(short, short)` |
-| `0x1004a29f0` | 356 | template instantiation | hidden | `FinVector<EXECLIST>::AddItem(EXECLIST const&)` |
-| `0x1004a2b54` | 64 | destructor | hidden | `FinVector<EXECLIST>::~FinVector()` |
-| `0x1004a2b94` | 172 | method | hidden | `EXECSHAPE::ReplaceShapes(short, short)` |
-| `0x1004a2c40` | 108 | method | hidden | `EXECSHAPE::SearchShapes(short)` |
-| `0x1004a2cac` | 172 | method | hidden | `EXECSHAPE::ModifyShapes(short, short)` |
-| `0x1004a2d58` | 164 | method | hidden | `EXECSHAPE::DeleteShapes(short)` |
-| `0x1004a2dfc` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` |
-| `0x1004a2e44` | 44 | library | file-local | `std::length_error::length_error(char const*)` |
-| `0x1004a2e70` | 64 | destructor | hidden | `FinVector<EXECLIST>::~FinVector()` |
-| `0x1004a2eb0` | 12 | template instantiation | hidden | `FinVector<EXECLIST>::SetSize(int)` |
-| `0x1004a2ebc` | 60 | library | hidden | `std::__1::vector<EXECLIST, std::__1::allocator<EXECLIST>>::resize(unsigned long)` |
-| `0x1004a2ef8` | 448 | library | hidden | `std::__1::vector<EXECLIST, std::__1::allocator<EXECLIST>>::__append(unsigned long)` |
-| `0x1004a30b8` | 120 | library | hidden | `std::__1::__split_buffer<EXECLIST, std::__1::allocator<EXECLIST>&>::__split_buffer(unsigned long, unsigned long, std::__1::allocator<EXECLIST>&)` |
-| `0x1004a3130` | 208 | method | hidden | `LTGRAF::ID_tgfnotes(bool, EKeySig const*)` |
-| `0x1004a3200` | 636 | method | hidden | `TENTRY::ID_tgfentry(bool, EKeySig const*)` |
-| `0x1004a347c` | 308 | namespace function | hidden | `eedit::ID_eEnotes(int, ENOTE&, EKeySig const*)` |
-| `0x1004a35b0` | 64 | method | hidden | `TENTRY::FindNoteID(short) const` |
-| `0x1004a35f0` | 104 | constructor | hidden | `IULIST::IULIST(unsigned short)` |
-| `0x1004a3658` | 288 | method | hidden | `IULIST::LoadIUlist(unsigned short)` |
-| `0x1004a3778` | 4 | constructor | hidden | `IULIST::IULIST(unsigned short)` |
-| `0x1004a377c` | 84 | constructor | hidden | `IULIST::IULIST(IULIST const&)` |
-| `0x1004a37d0` | 68 | operator | hidden | `IULIST::operator=(IULIST const&)` |
-| `0x1004a3814` | 16 | method | hidden | `IULIST::Exist(unsigned short)` |
-| `0x1004a3824` | 108 | method | hidden | `IULIST::Sweep(unsigned short&)` |
-| `0x1004a3890` | 88 | method | hidden | `IULIST::SweepBack(unsigned short&)` |
-| `0x1004a38e8` | 296 | method | hidden | `IULIST::LoadIUlistPart(unsigned short, short)` |
-| `0x1004a3a10` | 12 | method | hidden | `IULIST::SaveIUlist() const` |
-| `0x1004a3a1c` | 332 | method | hidden | `IULIST::SaveIUlist(unsigned short, bool) const` |
-| `0x1004a3b68` | 168 | method | hidden | `IULIST::GetInstFromIUSlot(short, IU_TRACK_TYPE, INSTUSED*) const` |
-| `0x1004a3c10` | 96 | method | hidden | `IULIST::SetInstUsed(short, INSTUSED const&)` |
-| `0x1004a3c70` | 204 | method | hidden | `IULIST::GetIUSlotFromInst(short, IU_TRACK_TYPE, INSTUSED*) const` |
-| `0x1004a3d3c` | 20 | method | hidden | `IULIST::SortByDistanceFromTop()` |
-| `0x1004a3d50` | 212 | template instantiation | hidden | `FinVector<INSTUSED>::SortIfNotSorted(int (*)(INSTUSED const*, INSTUSED const*), int, int)` |
-| `0x1004a3e24` | 28 | C++ function | file-local | `CompIU(INSTUSED const*, INSTUSED const*)` |
-| `0x1004a3e40` | 108 | method | hidden | `IULIST::ResetDistanceFromTopValues()` |
-| `0x1004a3eac` | 88 | method | hidden | `IULIST::GetTopStaffDistanceFromTop() const` |
-| `0x1004a3f04` | 296 | method | hidden | `IULIST::GetBottomStaffRefLine(bool) const` |
-| `0x1004a402c` | 372 | method | hidden | `IULIST::GetStaffSystemBottom(short, bool) const` |
-| `0x1004a41a0` | 220 | method | hidden | `IULIST::GetInstAtVertPos(int, IU_TRACK_TYPE*) const` |
-| `0x1004a427c` | 312 | method | hidden | `IULIST::CountInstruments(IU_TRACK_TYPE) const` |
-| `0x1004a43b4` | 868 | method | hidden | `IULIST::InsertIU(short, INSTUSED const&)` |
-| `0x1004a4718` | 60 | method | hidden | `IULIST::AppendIU(INSTUSED const&)` |
-| `0x1004a4754` | 184 | template instantiation | hidden | `FinVector<INSTUSED>::InsertItem(int, INSTUSED const&)` |
-| `0x1004a480c` | 108 | method | hidden | `IULIST::GetDistanceFromTopStaffLineAbove(short) const` |
-| `0x1004a4878` | 100 | method | hidden | `IULIST::SetDistanceFromTopStaffLineAbove(short, int)` |
-| `0x1004a48dc` | 96 | method | hidden | `IULIST::GetDistanceToTopStaffLineBelow(short) const` |
-| `0x1004a493c` | 676 | method | hidden | `IULIST::ShowInst(short, short)` |
-| `0x1004a4be0` | 128 | method | hidden | `IULIST::GetSlotBeforeHiddenStaff(short, IULIST const&) const` |
-| `0x1004a4c60` | 148 | method | hidden | `IULIST::GetSlotAfterHiddenStaff(short, IULIST const&) const` |
-| `0x1004a4cf4` | 72 | method | hidden | `IULIST::GetDistanceFromTop(short) const` |
-| `0x1004a4d3c` | 144 | method | hidden | `IULIST::SetDistanceFromTop(short, int)` |
-| `0x1004a4dcc` | 88 | method | hidden | `IULIST::AlterDistances(int, short, short)` |
-| `0x1004a4e24` | 380 | method | hidden | `IULIST::GetAlterDistanceMaxValues(short, short, int&, int&, bool)` |
-| `0x1004a4fa0` | 220 | method | hidden | `IULIST::ConvertSlotToMasterSlot(short, IULIST const*) const` |
-| `0x1004a507c` | 188 | method | hidden | `IULIST::GetInstrumentIDList(FinVector<int>&) const` |
-| `0x1004a5138` | 432 | method | hidden | `IULIST::GetLinkedPartsForInst(short, bool, FinVector<short>&)` |
-| `0x1004a52e8` | 12 | method | hidden | `IULIST::GetVoicedLinkedPartsForInst(short, FinVector<short>&)` |
-| `0x1004a52f4` | 1,664 | C++ function | hidden | `ReorderStavesForAllSystems(bool)` |
-| `0x1004a5974` | 328 | C++ function | hidden | `SortStavesByDistanceFromTop(unsigned short, unsigned short)` |
-| `0x1004a5abc` | 140 | operator | hidden | `FinVector<StaffAndSepar>::operator[](int)` |
-| `0x1004a5b48` | 584 | template instantiation | hidden | `FinVector<StaffAndSepar>::InsertItem(int, StaffAndSepar const&)` |
-| `0x1004a5d90` | 64 | destructor | hidden | `FinVector<StaffAndSepar>::~FinVector()` |
-| `0x1004a5dd0` | 188 | library | hidden | `std::__1::vector<INSTUSED, std::__1::allocator<INSTUSED>>::vector(std::__1::vector<INSTUSED, std::__1::allocator<INSTUSED>> const&)` |
-| `0x1004a5e8c` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` |
-| `0x1004a5ed4` | 44 | library | file-local | `std::length_error::length_error(char const*)` |
-| `0x1004a5f00` | 440 | library | hidden | `std::__1::enable_if<__is_cpp17_forward_iterator<INSTUSED*>::value && is_constructible<INSTUSED, std::__1::iterator_traits<INSTUSED*>::reference>::value, void>::type std::__1::vector<INSTUSED, std::__1::allocator<INSTUSED>>::assign<INSTUSED*>(INSTUSED*, INSTUSED*)` |
-| `0x1004a60b8` | 412 | library | file-local | `std::__1::vector<INSTUSED, std::__1::allocator<INSTUSED>>::push_back(INSTUSED const&)` |
-| `0x1004a6254` | 1,488 | library | hidden | `void std::__1::__sort<FinVector<INSTUSED>::SortWithIterators(int (*)(INSTUSED const*, INSTUSED const*), std::__1::__wrap_iter<INSTUSED*> const&, std::__1::__wrap_iter<INSTUSED*> const&)::'lambda'(INSTUSED const&, INSTUSED const&)&, INSTUSED*>(INSTUSED*, INSTUSED*, FinVector<INSTUSED>::SortWithIterators(int (*)(INSTUSED const*, INSTUSED const*), std::__1::__wrap_iter<INSTUSED*> const&, std::__1::__wrap_iter<INSTUSED*> const&)::'lambda'(INSTUSED const&, INSTUSED const&)&)` |
-| `0x1004a6824` | 576 | library | hidden | `unsigned int std::__1::__sort3<FinVector<INSTUSED>::SortWithIterators(int (*)(INSTUSED const*, INSTUSED const*), std::__1::__wrap_iter<INSTUSED*> const&, std::__1::__wrap_iter<INSTUSED*> const&)::'lambda'(INSTUSED const&, INSTUSED const&)&, INSTUSED*>(INSTUSED*, INSTUSED*, INSTUSED*, FinVector<INSTUSED>::SortWithIterators(int (*)(INSTUSED const*, INSTUSED const*), std::__1::__wrap_iter<INSTUSED*> const&, std::__1::__wrap_iter<INSTUSED*> const&)::'lambda'(INSTUSED const&, INSTUSED const&)&)` |
-| `0x1004a6a64` | 404 | library | hidden | `unsigned int std::__1::__sort4<FinVector<INSTUSED>::SortWithIterators(int (*)(INSTUSED const*, INSTUSED const*), std::__1::__wrap_iter<INSTUSED*> const&, std::__1::__wrap_iter<INSTUSED*> const&)::'lambda'(INSTUSED const&, INSTUSED const&)&, INSTUSED*>(INSTUSED*, INSTUSED*, INSTUSED*, INSTUSED*, FinVector<INSTUSED>::SortWithIterators(int (*)(INSTUSED const*, INSTUSED const*), std::__1::__wrap_iter<INSTUSED*> const&, std::__1::__wrap_iter<INSTUSED*> const&)::'lambda'(INSTUSED const&, INSTUSED const&)&)` |
-| `0x1004a6bf8` | 524 | library | hidden | `unsigned int std::__1::__sort5<FinVector<INSTUSED>::SortWithIterators(int (*)(INSTUSED const*, INSTUSED const*), std::__1::__wrap_iter<INSTUSED*> const&, std::__1::__wrap_iter<INSTUSED*> const&)::'lambda'(INSTUSED const&, INSTUSED const&)&, INSTUSED*>(INSTUSED*, INSTUSED*, INSTUSED*, INSTUSED*, INSTUSED*, FinVector<INSTUSED>::SortWithIterators(int (*)(INSTUSED const*, INSTUSED const*), std::__1::__wrap_iter<INSTUSED*> const&, std::__1::__wrap_iter<INSTUSED*> const&)::'lambda'(INSTUSED const&, INSTUSED const&)&)` |
-| `0x1004a6e04` | 276 | library | hidden | `void std::__1::__insertion_sort_3<FinVector<INSTUSED>::SortWithIterators(int (*)(INSTUSED const*, INSTUSED const*), std::__1::__wrap_iter<INSTUSED*> const&, std::__1::__wrap_iter<INSTUSED*> const&)::'lambda'(INSTUSED const&, INSTUSED const&)&, INSTUSED*>(INSTUSED*, INSTUSED*, FinVector<INSTUSED>::SortWithIterators(int (*)(INSTUSED const*, INSTUSED const*), std::__1::__wrap_iter<INSTUSED*> const&, std::__1::__wrap_iter<INSTUSED*> const&)::'lambda'(INSTUSED const&, INSTUSED const&)&)` |
-| `0x1004a6f18` | 584 | library | hidden | `bool std::__1::__insertion_sort_incomplete<FinVector<INSTUSED>::SortWithIterators(int (*)(INSTUSED const*, INSTUSED const*), std::__1::__wrap_iter<INSTUSED*> const&, std::__1::__wrap_iter<INSTUSED*> const&)::'lambda'(INSTUSED const&, INSTUSED const&)&, INSTUSED*>(INSTUSED*, INSTUSED*, FinVector<INSTUSED>::SortWithIterators(int (*)(INSTUSED const*, INSTUSED const*), std::__1::__wrap_iter<INSTUSED*> const&, std::__1::__wrap_iter<INSTUSED*> const&)::'lambda'(INSTUSED const&, INSTUSED const&)&)` |
-| `0x1004a7160` | 892 | library | hidden | `std::__1::vector<INSTUSED, std::__1::allocator<INSTUSED>>::insert(std::__1::__wrap_iter<INSTUSED const*>, INSTUSED const&)` |
-| `0x1004a74dc` | 108 | library | hidden | `std::__1::vector<INSTUSED, std::__1::allocator<INSTUSED>>::__move_range(INSTUSED*, INSTUSED*, INSTUSED*)` |
-| `0x1004a7548` | 248 | library | hidden | `std::__1::vector<INSTUSED, std::__1::allocator<INSTUSED>>::__swap_out_circular_buffer(std::__1::__split_buffer<INSTUSED, std::__1::allocator<INSTUSED>&>&, INSTUSED*)` |
-| `0x1004a7640` | 64 | destructor | hidden | `FinVector<StaffAndSepar>::~FinVector()` |
-| `0x1004a7680` | 12 | template instantiation | hidden | `FinVector<StaffAndSepar>::SetSize(int)` |
-| `0x1004a768c` | 44 | library | hidden | `std::__1::vector<StaffAndSepar, std::__1::allocator<StaffAndSepar>>::resize(unsigned long)` |
-| `0x1004a76b8` | 328 | library | hidden | `std::__1::vector<StaffAndSepar, std::__1::allocator<StaffAndSepar>>::__append(unsigned long)` |
-| `0x1004a7800` | 596 | library | hidden | `std::__1::vector<StaffAndSepar, std::__1::allocator<StaffAndSepar>>::insert(std::__1::__wrap_iter<StaffAndSepar const*>, StaffAndSepar const&)` |
-| `0x1004a7a54` | 136 | library | hidden | `std::__1::vector<StaffAndSepar, std::__1::allocator<StaffAndSepar>>::__move_range(StaffAndSepar*, StaffAndSepar*, StaffAndSepar*)` |
-| `0x1004a7adc` | 168 | library | hidden | `std::__1::vector<StaffAndSepar, std::__1::allocator<StaffAndSepar>>::__swap_out_circular_buffer(std::__1::__split_buffer<StaffAndSepar, std::__1::allocator<StaffAndSepar>&>&, StaffAndSepar*)` |
-| `0x1004a7b84` | 284 | qualified function | hidden | `SMuFL::IsAboveVariant(unsigned int)` |
-| `0x1004a7ca0` | 268 | qualified function | hidden | `SMuFL::IsBelowVariant(unsigned int)` |
-| `0x1004a7dac` | 19,548 | qualified function | hidden | `SMuFL::GetCanonicalOptionalCharTypeFromString(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` |
-| `0x1004aca08` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` |
-| `0x1004acaa4` | 144 | library | hidden | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, SMuFL::CanonicalOptionalCharType>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, SMuFL::CanonicalOptionalCharType>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, SMuFL::CanonicalOptionalCharType>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, SMuFL::CanonicalOptionalCharType>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, SMuFL::CanonicalOptionalCharType>>>::__emplace_hint_unique_key_args<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, SMuFL::CanonicalOptionalCharType> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, SMuFL::CanonicalOptionalCharType>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, SMuFL::CanonicalOptionalCharType>, void*>*, long>, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, SMuFL::CanonicalOptionalCharType> const&)` |
-| `0x1004acb34` | 112 | library | hidden | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, SMuFL::CanonicalOptionalCharType>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, SMuFL::CanonicalOptionalCharType>, void*>>>> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, SMuFL::CanonicalOptionalCharType>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, SMuFL::CanonicalOptionalCharType>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, SMuFL::CanonicalOptionalCharType>>>::__construct_node<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, SMuFL::CanonicalOptionalCharType> const&>(std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, SMuFL::CanonicalOptionalCharType> const&)` |
-| `0x1004acba4` | 76 | library | file-local | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, SMuFL::CanonicalOptionalCharType>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, SMuFL::CanonicalOptionalCharType>, void*>>>>::~unique_ptr()` |
-| `0x1004acbf0` | 128 | library | file-local | `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::operator()(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` |
-| `0x1004acc70` | 64 | destructor | hidden | `SSINSERTLOG::~SSINSERTLOG()` |
-| `0x1004accb0` | 4 | constructor | hidden | `MMMemDefaultOn::MMMemDefaultOn()` |
-| `0x1004accb4` | 52 | destructor | hidden | `MMMemDefaultOn::~MMMemDefaultOn()` |
-| `0x1004acce8` | 16 | constructor | hidden | `PercussionTableEntry::PercussionTableEntry()` |
-| `0x1004accf8` | 20 | constructor | hidden | `ENTACTION::ENTACTION()` |
-| `0x1004acd0c` | 52 | destructor | hidden | `ENTACTION::~ENTACTION()` |
-| `0x1004acd40` | 356 | constructor | hidden | `ENTACTION::ENTACTION(ENTACTION const&)` |
-| `0x1004acea4` | 4 | constructor | hidden | `ENTACTION::ENTACTION(ENTACTION const&)` |
-| `0x1004acea8` | 396 | operator | hidden | `ENTACTION::operator=(ENTACTION const&)` |
-| `0x1004ad034` | 124 | constructor | hidden | `MMMemDefaultOn::MMMemDefaultOn()` |
-| `0x1004ad0b0` | 280 | constructor | hidden | `MMMem::MMMem()` |
-| `0x1004ad1c8` | 132 | method | hidden | `MMMem::DoAllEntryActions()` |
-| `0x1004ad24c` | 4 | constructor | hidden | `MMMem::MMMem()` |
-| `0x1004ad250` | 36 | C++ function | hidden | `GetMMMem()` |
-| `0x1004ad274` | 12 | C++ function | hidden | `GetUseFilterForPaste()` |
-| `0x1004ad280` | 76 | C++ function | hidden | `SetMMMem(MMMem const&)` |
-| `0x1004ad2cc` | 12 | C++ function | hidden | `SetUseFilterForPaste(bool)` |
-| `0x1004ad2d8` | 124 | method | hidden | `ftool::EditSelectTool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` |
-| `0x1004ad354` | 152 | method | hidden | `CSmartFindCommand::DrawSourceRegionBorder()` |
-| `0x1004ad3ec` | 128 | method | hidden | `ftool::EditSelectTool::DoToolExitHandler(ftool::TOOL_INIT_MODE)` |
-| `0x1004ad46c` | 140 | method | hidden | `CSmartFindCommand::EraseSourceRegionBorder()` |
-| `0x1004ad4f8` | 424 | method | hidden | `ftool::EditSelectTool::DoKeyDownHandler(TM_KEYDOWN_DATA const&)` |
-| `0x1004ad6a0` | 660 | C++ function | hidden | `MMInvokeMetaTool(int)` |
-| `0x1004ad934` | 268 | C++ function | hidden | `MMEditClear(FINREGION const&)` |
-| `0x1004ada40` | 340 | C++ function | hidden | `MMEditDeleteMeas(FINREGION const&)` |
-| `0x1004adb94` | 1,568 | C++ function | hidden | `MoveRegionUpOrDown(bool)` |
-| `0x1004ae1b4` | 732 | method | hidden | `ftool::EditSelectTool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` |
-| `0x1004ae490` | 1,096 | C++ function | hidden | `MMDragMetaTools(unsigned short, FINMUSICPOINT const&)` |
-| `0x1004ae8d8` | 920 | method | hidden | `ftool::EditSelectTool::DoStackSelectionHandler(EHPOINT const&, bool)` |
-| `0x1004aec70` | 308 | C++ function | hidden | `DoRegionSelectForRightMouseUp(EHPOINT&, bool)` |
-| `0x1004aeda4` | 116 | method | hidden | `ftool::EditSelectTool::DoSelectAllHandler()` |
-| `0x1004aee18` | 84 | method | hidden | `ftool::EditSelectTool::DoRegionChangePrepareHandler()` |
-| `0x1004aee6c` | 108 | method | hidden | `ftool::EditSelectTool::DoRegionChangeDoneHandler()` |
-| `0x1004aeed8` | 132 | method | hidden | `ftool::EditSelectTool::DoPreUpdateHandler(ftool::UPDATE_MODE)` |
-| `0x1004aef5c` | 116 | method | hidden | `ftool::EditSelectTool::DoPostUpdateHandler()` |
-| `0x1004aefd0` | 132 | method | hidden | `ftool::EditSelectTool::EraseCurrentSelection()` |
-| `0x1004af054` | 108 | method | hidden | `ftool::EditSelectTool::RedrawCurrentSelection()` |
-| `0x1004af0c0` | 24 | method | hidden | `ftool::EditSelectTool::DoPostUpdateInactiveHandler()` |
-| `0x1004af0d8` | 2,540 | C++ function | hidden | `MMEditEdit(FINREGION const&, MMMem&, bool, bool, short const*, bool const*)` |
-| `0x1004afac4` | 348 | C++ function | hidden | `CreateFitMusicGroup(short, short, bool, bool, bool, bool)` |
-| `0x1004afc20` | 272 | method | hidden | `MMMem::LoadActionLists()` |
-| `0x1004afd30` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` |
-| `0x1004afdcc` | 848 | C++ function | hidden | `MMEditErase(FINREGION const&, MMMem*, bool, int, bool, bool)` |
-| `0x1004b011c` | 416 | C++ function | hidden | `MMEraseArticulations(FINREGION const&)` |
-| `0x1004b02bc` | 260 | C++ function | hidden | `MMEditInsMeas(FINMUSICPOINT const&)` |
-| `0x1004b03c0` | 208 | C++ function | hidden | `MMEditAddMeas()` |
-| `0x1004b0490` | 128 | method | hidden | `MMMem::DoNoEntryActions()` |
-| `0x1004b0510` | 4,196 | method | hidden | `ftool::EditSelectTool::DoMenuHandler(TM_MENU_DATA const&)` |
-| `0x1004b1574` | 112 | namespace function | hidden | `edlg::MustBeFullMeasures(EWND, FINREGION const*)` |
-| `0x1004b15e4` | 448 | C++ function | hidden | `DoCopySelectedItemsDlg()` |
-| `0x1004b17a4` | 3,572 | C++ function | hidden | `MassEditTask(int)` |
-| `0x1004b2598` | 720 | method | hidden | `ftool::EditSelectTool::DoAdjustMenusHandler(EMENU const&)` |
-| `0x1004b2868` | 2,392 | method | hidden | `ftool::EditSelectTool::DoMenuGetStateHandler(TM_MENU_GET_STATE_DATA&)` |
-| `0x1004b31c0` | 4 | destructor | hidden | `NOTATIONSTYLE_FLAGS::~NOTATIONSTYLE_FLAGS()`<br>also `TEXT_STYLE_MASK::~TEXT_STYLE_MASK()` |
-| `0x1004b31c4` | 172 | C++ function | hidden | `RebeamRegion(FINREGION const&, TIMESIG const*)` |
-| `0x1004b3270` | 108 | C++ function | hidden | `DoLockRegionToSystems()` |
-| `0x1004b32dc` | 140 | C++ function | hidden | `DoUnlockRegionToSystems()` |
-| `0x1004b3368` | 204 | C++ function | file-local | `BreakFitMusicGroup(short)` |
-| `0x1004b3434` | 1,676 | C++ function | hidden | `FitMusic(short, short)` |
-| `0x1004b3ac0` | 88 | method | hidden | `LOCKMEAS::SweepBack(short&)` |
-| `0x1004b3b18` | 192 | C++ function | hidden | `LockRegionToSystems(FINREGION const&)` |
-| `0x1004b3bd8` | 288 | C++ function | hidden | `UnlockRegionToSystems(FINREGION const&)` |
-| `0x1004b3cf8` | 144 | C++ function | hidden | `FindSystemRange(short, short, short&, short&)` |
-| `0x1004b3d88` | 12 | C++ function | hidden | `GetShowFullMeasureMessage()` |
-| `0x1004b3d94` | 12 | C++ function | hidden | `SetShowFullMeasureMessage(bool)` |
-| `0x1004b3da0` | 212 | namespace function | file-local | `edlg::MustBeFullMeasuresDialogProc(EDLG, unsigned int, long, long, void*)` |
-| `0x1004b3e74` | 12 | C++ function | hidden | `GetShowStyleConflictWarningMessage()` |
-| `0x1004b3e80` | 12 | C++ function | hidden | `SetShowStyleConflictWarningMessage(bool)` |
-| `0x1004b3e8c` | 12 | C++ function | hidden | `GetStyleConflictAction()` |
-| `0x1004b3e98` | 12 | C++ function | hidden | `SetStyleConflictAction(STYLE_CONFLICT_ACTION)` |
-| `0x1004b3ea4` | 92 | namespace function | hidden | `edlg::StaffStyleConflictWarningMessage()` |
-| `0x1004b3f00` | 176 | namespace function | file-local | `edlg::StaffStyleConflictWarningBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x1004b3fb0` | 64 | destructor | hidden | `FinVector<SSINSERTLOGELEM>::~FinVector()` |
-| `0x1004b3ff0` | 64 | destructor | hidden | `FinVector<SSINSERTLOGELEM>::~FinVector()` |
-| `0x1004b4030` | 12 | template instantiation | hidden | `FinVector<SSINSERTLOGELEM>::SetSize(int)` |
-| `0x1004b403c` | 60 | library | hidden | `std::__1::vector<SSINSERTLOGELEM, std::__1::allocator<SSINSERTLOGELEM>>::resize(unsigned long)` |
-| `0x1004b4078` | 460 | library | hidden | `std::__1::vector<SSINSERTLOGELEM, std::__1::allocator<SSINSERTLOGELEM>>::__append(unsigned long)` |
-| `0x1004b4244` | 120 | library | hidden | `std::__1::__split_buffer<SSINSERTLOGELEM, std::__1::allocator<SSINSERTLOGELEM>&>::__split_buffer(unsigned long, unsigned long, std::__1::allocator<SSINSERTLOGELEM>&)` |
-| `0x1004b42bc` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` |
-| `0x1004b4304` | 44 | library | file-local | `std::length_error::length_error(char const*)` |
-| `0x1004b4330` | 56 | destructor | hidden | `PercussionTransposeInfo::~PercussionTransposeInfo()` |
-| `0x1004b4368` | 56 | destructor | hidden | `PercussionTransposeInfo::~PercussionTransposeInfo()` |
-| `0x1004b43a0` | 132 | library | hidden | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<PercussionTableEntry, PercussionTableEntry>, std::__1::__tree_node<std::__1::__value_type<PercussionTableEntry, PercussionTableEntry>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<PercussionTableEntry, PercussionTableEntry>, std::__1::__map_value_compare<PercussionTableEntry, std::__1::__value_type<PercussionTableEntry, PercussionTableEntry>, std::__1::less<PercussionTableEntry>, true>, std::__1::allocator<std::__1::__value_type<PercussionTableEntry, PercussionTableEntry>>>::__emplace_hint_unique_key_args<PercussionTableEntry, std::__1::pair<PercussionTableEntry const, PercussionTableEntry> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<PercussionTableEntry, PercussionTableEntry>, std::__1::__tree_node<std::__1::__value_type<PercussionTableEntry, PercussionTableEntry>, void*>*, long>, PercussionTableEntry const&, std::__1::pair<PercussionTableEntry const, PercussionTableEntry> const&)` |
-| `0x1004b4424` | 372 | library | hidden | `std::__1::__tree_node_base<void*>*& std::__1::__tree<std::__1::__value_type<PercussionTableEntry, PercussionTableEntry>, std::__1::__map_value_compare<PercussionTableEntry, std::__1::__value_type<PercussionTableEntry, PercussionTableEntry>, std::__1::less<PercussionTableEntry>, true>, std::__1::allocator<std::__1::__value_type<PercussionTableEntry, PercussionTableEntry>>>::__find_equal<PercussionTableEntry>(std::__1::__tree_const_iterator<std::__1::__value_type<PercussionTableEntry, PercussionTableEntry>, std::__1::__tree_node<std::__1::__value_type<PercussionTableEntry, PercussionTableEntry>, void*>*, long>, std::__1::__tree_end_node<std::__1::__tree_node_base<void*>*>*&, std::__1::__tree_node_base<void*>*&, PercussionTableEntry const&)` |
-| `0x1004b4598` | 128 | library | hidden | `std::__1::__tree_node_base<void*>*& std::__1::__tree<PercussionTableEntry, std::__1::less<PercussionTableEntry>, std::__1::allocator<PercussionTableEntry>>::__find_equal<PercussionTableEntry>(std::__1::__tree_end_node<std::__1::__tree_node_base<void*>*>*&, PercussionTableEntry const&)`<br>also `std::__1::__tree_node_base<void*>*& std::__1::__tree<std::__1::__value_type<PercussionTableEntry, PercussionTableEntry>, std::__1::__map_value_compare<PercussionTableEntry, std::__1::__value_type<PercussionTableEntry, PercussionTableEntry>, std::__1::less<PercussionTableEntry>, true>, std::__1::allocator<std::__1::__value_type<PercussionTableEntry, PercussionTableEntry>>>::__find_equal<PercussionTableEntry>(std::__1::__tree_end_node<std::__1::__tree_node_base<void*>*>*&, PercussionTableEntry const&)` |
-| `0x1004b4618` | 20 | destructor | hidden | `NOTATIONSTYLE_FLAGS::~NOTATIONSTYLE_FLAGS()`<br>also `TEXT_STYLE_MASK::~TEXT_STYLE_MASK()` |
-| `0x1004b462c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x1004b463c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x1004b464c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x1004b4654` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
-| `0x1004b465c` | 1,352 | static initializer | file-local | `__GLOBAL__sub_I_MMROTS.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1004a1ef8` | 12 | constructor | hidden | `EXECSHAPE::EXECSHAPE(char const*)` | none (constructor) | 1. `char const*` |
+| `0x1004a1f04` | 24 | method | hidden | `EXECSHAPE::LoadExecShape(short)` | — | 1. `short` |
+| `0x1004a1f1c` | 56 | constructor | hidden | `EXECSHAPE::EXECSHAPE(short)` | none (constructor) | 1. `short` |
+| `0x1004a1f54` | 68 | method | hidden | `EXECSHAPE::ReverseBytes()` | — | none |
+| `0x1004a1f98` | 20 | method | hidden | `EXECSHAPE::SaveExecShape(short) const` | — | 1. `short`<br>qualifier `const` |
+| `0x1004a1fac` | 16 | method | hidden | `EXECSHAPE::ExistExecShape(short)` | — | 1. `short` |
+| `0x1004a1fbc` | 20 | method | hidden | `EXECSHAPE::DeleteExecShape(short)` | — | 1. `short` |
+| `0x1004a1fd0` | 92 | method | hidden | `EXECSHAPE::SweepExecShape(short&)` | — | 1. `short&` |
+| `0x1004a202c` | 40 | method | hidden | `EXECSHAPE::GetNewExecShapeCmper()` | — | none |
+| `0x1004a2054` | 216 | method | hidden | `EXECSHAPE::DuplicateExecShape(short)` | — | 1. `short` |
+| `0x1004a212c` | 376 | method | hidden | `EXECSHAPE::IsEquivalent(EXECSHAPE const&, EXECSHAPE const&)` | — | 1. `EXECSHAPE const&`<br>2. `EXECSHAPE const&` |
+| `0x1004a22a4` | 164 | method | hidden | `EXECSHAPE::DeleteLibraryElementAndClose(short)` | — | 1. `short` |
+| `0x1004a2348` | 224 | method | hidden | `EXECSHAPE::ModifyLibAssign(short, short)` | — | 1. `short`<br>2. `short` |
+| `0x1004a2428` | 216 | method | hidden | `EXECSHAPE::ReplaceLibAssign(short, short)` | — | 1. `short`<br>2. `short` |
+| `0x1004a2500` | 188 | method | hidden | `EXECSHAPE::SearchLibAssign(short)` | — | 1. `short` |
+| `0x1004a25bc` | 8 | method | hidden | `EXECSHAPE::CanDeleteLibAssign()` | — | none |
+| `0x1004a25c4` | 208 | method | hidden | `EXECSHAPE::DeleteLibAssign(short)` | — | 1. `short` |
+| `0x1004a2694` | 860 | method | hidden | `EXECSHAPE::SwapExecutableShape(short, short)` | — | 1. `short`<br>2. `short` |
+| `0x1004a29f0` | 356 | template instantiation | hidden | `FinVector<EXECLIST>::AddItem(EXECLIST const&)` | — | 1. `EXECLIST const&` |
+| `0x1004a2b54` | 64 | destructor | hidden | `FinVector<EXECLIST>::~FinVector()` | none (destructor) | none |
+| `0x1004a2b94` | 172 | method | hidden | `EXECSHAPE::ReplaceShapes(short, short)` | — | 1. `short`<br>2. `short` |
+| `0x1004a2c40` | 108 | method | hidden | `EXECSHAPE::SearchShapes(short)` | — | 1. `short` |
+| `0x1004a2cac` | 172 | method | hidden | `EXECSHAPE::ModifyShapes(short, short)` | — | 1. `short`<br>2. `short` |
+| `0x1004a2d58` | 164 | method | hidden | `EXECSHAPE::DeleteShapes(short)` | — | 1. `short` |
+| `0x1004a2dfc` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` | — | 1. `char const*` |
+| `0x1004a2e44` | 44 | library | file-local | `std::length_error::length_error(char const*)` | — | 1. `char const*` |
+| `0x1004a2e70` | 64 | destructor | hidden | `FinVector<EXECLIST>::~FinVector()` | none (destructor) | none |
+| `0x1004a2eb0` | 12 | template instantiation | hidden | `FinVector<EXECLIST>::SetSize(int)` | — | 1. `int` |
+| `0x1004a2ebc` | 60 | library | hidden | `std::__1::vector<EXECLIST, std::__1::allocator<EXECLIST>>::resize(unsigned long)` | — | 1. `unsigned long` |
+| `0x1004a2ef8` | 448 | library | hidden | `std::__1::vector<EXECLIST, std::__1::allocator<EXECLIST>>::__append(unsigned long)` | — | 1. `unsigned long` |
+| `0x1004a30b8` | 120 | library | hidden | `std::__1::__split_buffer<EXECLIST, std::__1::allocator<EXECLIST>&>::__split_buffer(unsigned long, unsigned long, std::__1::allocator<EXECLIST>&)` | — | 1. `unsigned long`<br>2. `unsigned long`<br>3. `std::__1::allocator<EXECLIST>&` |
+| `0x1004a3130` | 208 | method | hidden | `LTGRAF::ID_tgfnotes(bool, EKeySig const*)` | — | 1. `bool`<br>2. `EKeySig const*` |
+| `0x1004a3200` | 636 | method | hidden | `TENTRY::ID_tgfentry(bool, EKeySig const*)` | — | 1. `bool`<br>2. `EKeySig const*` |
+| `0x1004a347c` | 308 | namespace function | hidden | `eedit::ID_eEnotes(int, ENOTE&, EKeySig const*)` | — | 1. `int`<br>2. `ENOTE&`<br>3. `EKeySig const*` |
+| `0x1004a35b0` | 64 | method | hidden | `TENTRY::FindNoteID(short) const` | — | 1. `short`<br>qualifier `const` |
+| `0x1004a35f0` | 104 | constructor | hidden | `IULIST::IULIST(unsigned short)` | none (constructor) | 1. `unsigned short` |
+| `0x1004a3658` | 288 | method | hidden | `IULIST::LoadIUlist(unsigned short)` | — | 1. `unsigned short` |
+| `0x1004a3778` | 4 | constructor | hidden | `IULIST::IULIST(unsigned short)` | none (constructor) | 1. `unsigned short` |
+| `0x1004a377c` | 84 | constructor | hidden | `IULIST::IULIST(IULIST const&)` | none (constructor) | 1. `IULIST const&` |
+| `0x1004a37d0` | 68 | operator | hidden | `IULIST::operator=(IULIST const&)` | — | 1. `IULIST const&` |
+| `0x1004a3814` | 16 | method | hidden | `IULIST::Exist(unsigned short)` | — | 1. `unsigned short` |
+| `0x1004a3824` | 108 | method | hidden | `IULIST::Sweep(unsigned short&)` | — | 1. `unsigned short&` |
+| `0x1004a3890` | 88 | method | hidden | `IULIST::SweepBack(unsigned short&)` | — | 1. `unsigned short&` |
+| `0x1004a38e8` | 296 | method | hidden | `IULIST::LoadIUlistPart(unsigned short, short)` | — | 1. `unsigned short`<br>2. `short` |
+| `0x1004a3a10` | 12 | method | hidden | `IULIST::SaveIUlist() const` | — | none<br>qualifier `const` |
+| `0x1004a3a1c` | 332 | method | hidden | `IULIST::SaveIUlist(unsigned short, bool) const` | — | 1. `unsigned short`<br>2. `bool`<br>qualifier `const` |
+| `0x1004a3b68` | 168 | method | hidden | `IULIST::GetInstFromIUSlot(short, IU_TRACK_TYPE, INSTUSED*) const` | — | 1. `short`<br>2. `IU_TRACK_TYPE`<br>3. `INSTUSED*`<br>qualifier `const` |
+| `0x1004a3c10` | 96 | method | hidden | `IULIST::SetInstUsed(short, INSTUSED const&)` | — | 1. `short`<br>2. `INSTUSED const&` |
+| `0x1004a3c70` | 204 | method | hidden | `IULIST::GetIUSlotFromInst(short, IU_TRACK_TYPE, INSTUSED*) const` | — | 1. `short`<br>2. `IU_TRACK_TYPE`<br>3. `INSTUSED*`<br>qualifier `const` |
+| `0x1004a3d3c` | 20 | method | hidden | `IULIST::SortByDistanceFromTop()` | — | none |
+| `0x1004a3d50` | 212 | template instantiation | hidden | `FinVector<INSTUSED>::SortIfNotSorted(int (*)(INSTUSED const*, INSTUSED const*), int, int)` | — | 1. `int (*)(INSTUSED const*, INSTUSED const*)`<br>2. `int`<br>3. `int` |
+| `0x1004a3e24` | 28 | C++ function | file-local | `CompIU(INSTUSED const*, INSTUSED const*)` | — | 1. `INSTUSED const*`<br>2. `INSTUSED const*` |
+| `0x1004a3e40` | 108 | method | hidden | `IULIST::ResetDistanceFromTopValues()` | — | none |
+| `0x1004a3eac` | 88 | method | hidden | `IULIST::GetTopStaffDistanceFromTop() const` | — | none<br>qualifier `const` |
+| `0x1004a3f04` | 296 | method | hidden | `IULIST::GetBottomStaffRefLine(bool) const` | — | 1. `bool`<br>qualifier `const` |
+| `0x1004a402c` | 372 | method | hidden | `IULIST::GetStaffSystemBottom(short, bool) const` | — | 1. `short`<br>2. `bool`<br>qualifier `const` |
+| `0x1004a41a0` | 220 | method | hidden | `IULIST::GetInstAtVertPos(int, IU_TRACK_TYPE*) const` | — | 1. `int`<br>2. `IU_TRACK_TYPE*`<br>qualifier `const` |
+| `0x1004a427c` | 312 | method | hidden | `IULIST::CountInstruments(IU_TRACK_TYPE) const` | — | 1. `IU_TRACK_TYPE`<br>qualifier `const` |
+| `0x1004a43b4` | 868 | method | hidden | `IULIST::InsertIU(short, INSTUSED const&)` | — | 1. `short`<br>2. `INSTUSED const&` |
+| `0x1004a4718` | 60 | method | hidden | `IULIST::AppendIU(INSTUSED const&)` | — | 1. `INSTUSED const&` |
+| `0x1004a4754` | 184 | template instantiation | hidden | `FinVector<INSTUSED>::InsertItem(int, INSTUSED const&)` | — | 1. `int`<br>2. `INSTUSED const&` |
+| `0x1004a480c` | 108 | method | hidden | `IULIST::GetDistanceFromTopStaffLineAbove(short) const` | — | 1. `short`<br>qualifier `const` |
+| `0x1004a4878` | 100 | method | hidden | `IULIST::SetDistanceFromTopStaffLineAbove(short, int)` | — | 1. `short`<br>2. `int` |
+| `0x1004a48dc` | 96 | method | hidden | `IULIST::GetDistanceToTopStaffLineBelow(short) const` | — | 1. `short`<br>qualifier `const` |
+| `0x1004a493c` | 676 | method | hidden | `IULIST::ShowInst(short, short)` | — | 1. `short`<br>2. `short` |
+| `0x1004a4be0` | 128 | method | hidden | `IULIST::GetSlotBeforeHiddenStaff(short, IULIST const&) const` | — | 1. `short`<br>2. `IULIST const&`<br>qualifier `const` |
+| `0x1004a4c60` | 148 | method | hidden | `IULIST::GetSlotAfterHiddenStaff(short, IULIST const&) const` | — | 1. `short`<br>2. `IULIST const&`<br>qualifier `const` |
+| `0x1004a4cf4` | 72 | method | hidden | `IULIST::GetDistanceFromTop(short) const` | — | 1. `short`<br>qualifier `const` |
+| `0x1004a4d3c` | 144 | method | hidden | `IULIST::SetDistanceFromTop(short, int)` | — | 1. `short`<br>2. `int` |
+| `0x1004a4dcc` | 88 | method | hidden | `IULIST::AlterDistances(int, short, short)` | — | 1. `int`<br>2. `short`<br>3. `short` |
+| `0x1004a4e24` | 380 | method | hidden | `IULIST::GetAlterDistanceMaxValues(short, short, int&, int&, bool)` | — | 1. `short`<br>2. `short`<br>3. `int&`<br>4. `int&`<br>5. `bool` |
+| `0x1004a4fa0` | 220 | method | hidden | `IULIST::ConvertSlotToMasterSlot(short, IULIST const*) const` | — | 1. `short`<br>2. `IULIST const*`<br>qualifier `const` |
+| `0x1004a507c` | 188 | method | hidden | `IULIST::GetInstrumentIDList(FinVector<int>&) const` | — | 1. `FinVector<int>&`<br>qualifier `const` |
+| `0x1004a5138` | 432 | method | hidden | `IULIST::GetLinkedPartsForInst(short, bool, FinVector<short>&)` | — | 1. `short`<br>2. `bool`<br>3. `FinVector<short>&` |
+| `0x1004a52e8` | 12 | method | hidden | `IULIST::GetVoicedLinkedPartsForInst(short, FinVector<short>&)` | — | 1. `short`<br>2. `FinVector<short>&` |
+| `0x1004a52f4` | 1,664 | C++ function | hidden | `ReorderStavesForAllSystems(bool)` | — | 1. `bool` |
+| `0x1004a5974` | 328 | C++ function | hidden | `SortStavesByDistanceFromTop(unsigned short, unsigned short)` | — | 1. `unsigned short`<br>2. `unsigned short` |
+| `0x1004a5abc` | 140 | operator | hidden | `FinVector<StaffAndSepar>::operator[](int)` | — | 1. `int` |
+| `0x1004a5b48` | 584 | template instantiation | hidden | `FinVector<StaffAndSepar>::InsertItem(int, StaffAndSepar const&)` | — | 1. `int`<br>2. `StaffAndSepar const&` |
+| `0x1004a5d90` | 64 | destructor | hidden | `FinVector<StaffAndSepar>::~FinVector()` | none (destructor) | none |
+| `0x1004a5dd0` | 188 | library | hidden | `std::__1::vector<INSTUSED, std::__1::allocator<INSTUSED>>::vector(std::__1::vector<INSTUSED, std::__1::allocator<INSTUSED>> const&)` | — | 1. `std::__1::vector<INSTUSED, std::__1::allocator<INSTUSED>> const&` |
+| `0x1004a5e8c` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` | — | 1. `char const*` |
+| `0x1004a5ed4` | 44 | library | file-local | `std::length_error::length_error(char const*)` | — | 1. `char const*` |
+| `0x1004a5f00` | 440 | library | hidden | `std::__1::enable_if<__is_cpp17_forward_iterator<INSTUSED*>::value && is_constructible<INSTUSED, std::__1::iterator_traits<INSTUSED*>::reference>::value, void>::type std::__1::vector<INSTUSED, std::__1::allocator<INSTUSED>>::assign<INSTUSED*>(INSTUSED*, INSTUSED*)` | `std::__1::enable_if<__is_cpp17_forward_iterator<INSTUSED*>::value && is_constructible<INSTUSED, std::__1::iterator_traits<INSTUSED*>::reference>::value, void>::type` | 1. `INSTUSED*`<br>2. `INSTUSED*` |
+| `0x1004a60b8` | 412 | library | file-local | `std::__1::vector<INSTUSED, std::__1::allocator<INSTUSED>>::push_back(INSTUSED const&)` | — | 1. `INSTUSED const&` |
+| `0x1004a6254` | 1,488 | library | hidden | `void std::__1::__sort<FinVector<INSTUSED>::SortWithIterators(int (*)(INSTUSED const*, INSTUSED const*), std::__1::__wrap_iter<INSTUSED*> const&, std::__1::__wrap_iter<INSTUSED*> const&)::'lambda'(INSTUSED const&, INSTUSED const&)&, INSTUSED*>(INSTUSED*, INSTUSED*, FinVector<INSTUSED>::SortWithIterators(int (*)(INSTUSED const*, INSTUSED const*), std::__1::__wrap_iter<INSTUSED*> const&, std::__1::__wrap_iter<INSTUSED*> const&)::'lambda'(INSTUSED const&, INSTUSED const&)&)` | `void` | 1. `int (*)(INSTUSED const*, INSTUSED const*)`<br>2. `std::__1::__wrap_iter<INSTUSED*> const&`<br>3. `std::__1::__wrap_iter<INSTUSED*> const&`<br>qualifier `::'lambda'(INSTUSED const&, INSTUSED const&)&, INSTUSED*>(INSTUSED*, INSTUSED*, FinVector<INSTUSED>::SortWithIterators(int (*)(INSTUSED const*, INSTUSED const*), std::__1::__wrap_iter<INSTUSED*> const&, std::__1::__wrap_iter<INSTUSED*> const&)::'lambda'(INSTUSED const&, INSTUSED const&)&)` |
+| `0x1004a6824` | 576 | library | hidden | `unsigned int std::__1::__sort3<FinVector<INSTUSED>::SortWithIterators(int (*)(INSTUSED const*, INSTUSED const*), std::__1::__wrap_iter<INSTUSED*> const&, std::__1::__wrap_iter<INSTUSED*> const&)::'lambda'(INSTUSED const&, INSTUSED const&)&, INSTUSED*>(INSTUSED*, INSTUSED*, INSTUSED*, FinVector<INSTUSED>::SortWithIterators(int (*)(INSTUSED const*, INSTUSED const*), std::__1::__wrap_iter<INSTUSED*> const&, std::__1::__wrap_iter<INSTUSED*> const&)::'lambda'(INSTUSED const&, INSTUSED const&)&)` | `unsigned int` | 1. `int (*)(INSTUSED const*, INSTUSED const*)`<br>2. `std::__1::__wrap_iter<INSTUSED*> const&`<br>3. `std::__1::__wrap_iter<INSTUSED*> const&`<br>qualifier `::'lambda'(INSTUSED const&, INSTUSED const&)&, INSTUSED*>(INSTUSED*, INSTUSED*, INSTUSED*, FinVector<INSTUSED>::SortWithIterators(int (*)(INSTUSED const*, INSTUSED const*), std::__1::__wrap_iter<INSTUSED*> const&, std::__1::__wrap_iter<INSTUSED*> const&)::'lambda'(INSTUSED const&, INSTUSED const&)&)` |
+| `0x1004a6a64` | 404 | library | hidden | `unsigned int std::__1::__sort4<FinVector<INSTUSED>::SortWithIterators(int (*)(INSTUSED const*, INSTUSED const*), std::__1::__wrap_iter<INSTUSED*> const&, std::__1::__wrap_iter<INSTUSED*> const&)::'lambda'(INSTUSED const&, INSTUSED const&)&, INSTUSED*>(INSTUSED*, INSTUSED*, INSTUSED*, INSTUSED*, FinVector<INSTUSED>::SortWithIterators(int (*)(INSTUSED const*, INSTUSED const*), std::__1::__wrap_iter<INSTUSED*> const&, std::__1::__wrap_iter<INSTUSED*> const&)::'lambda'(INSTUSED const&, INSTUSED const&)&)` | `unsigned int` | 1. `int (*)(INSTUSED const*, INSTUSED const*)`<br>2. `std::__1::__wrap_iter<INSTUSED*> const&`<br>3. `std::__1::__wrap_iter<INSTUSED*> const&`<br>qualifier `::'lambda'(INSTUSED const&, INSTUSED const&)&, INSTUSED*>(INSTUSED*, INSTUSED*, INSTUSED*, INSTUSED*, FinVector<INSTUSED>::SortWithIterators(int (*)(INSTUSED const*, INSTUSED const*), std::__1::__wrap_iter<INSTUSED*> const&, std::__1::__wrap_iter<INSTUSED*> const&)::'lambda'(INSTUSED const&, INSTUSED const&)&)` |
+| `0x1004a6bf8` | 524 | library | hidden | `unsigned int std::__1::__sort5<FinVector<INSTUSED>::SortWithIterators(int (*)(INSTUSED const*, INSTUSED const*), std::__1::__wrap_iter<INSTUSED*> const&, std::__1::__wrap_iter<INSTUSED*> const&)::'lambda'(INSTUSED const&, INSTUSED const&)&, INSTUSED*>(INSTUSED*, INSTUSED*, INSTUSED*, INSTUSED*, INSTUSED*, FinVector<INSTUSED>::SortWithIterators(int (*)(INSTUSED const*, INSTUSED const*), std::__1::__wrap_iter<INSTUSED*> const&, std::__1::__wrap_iter<INSTUSED*> const&)::'lambda'(INSTUSED const&, INSTUSED const&)&)` | `unsigned int` | 1. `int (*)(INSTUSED const*, INSTUSED const*)`<br>2. `std::__1::__wrap_iter<INSTUSED*> const&`<br>3. `std::__1::__wrap_iter<INSTUSED*> const&`<br>qualifier `::'lambda'(INSTUSED const&, INSTUSED const&)&, INSTUSED*>(INSTUSED*, INSTUSED*, INSTUSED*, INSTUSED*, INSTUSED*, FinVector<INSTUSED>::SortWithIterators(int (*)(INSTUSED const*, INSTUSED const*), std::__1::__wrap_iter<INSTUSED*> const&, std::__1::__wrap_iter<INSTUSED*> const&)::'lambda'(INSTUSED const&, INSTUSED const&)&)` |
+| `0x1004a6e04` | 276 | library | hidden | `void std::__1::__insertion_sort_3<FinVector<INSTUSED>::SortWithIterators(int (*)(INSTUSED const*, INSTUSED const*), std::__1::__wrap_iter<INSTUSED*> const&, std::__1::__wrap_iter<INSTUSED*> const&)::'lambda'(INSTUSED const&, INSTUSED const&)&, INSTUSED*>(INSTUSED*, INSTUSED*, FinVector<INSTUSED>::SortWithIterators(int (*)(INSTUSED const*, INSTUSED const*), std::__1::__wrap_iter<INSTUSED*> const&, std::__1::__wrap_iter<INSTUSED*> const&)::'lambda'(INSTUSED const&, INSTUSED const&)&)` | `void` | 1. `int (*)(INSTUSED const*, INSTUSED const*)`<br>2. `std::__1::__wrap_iter<INSTUSED*> const&`<br>3. `std::__1::__wrap_iter<INSTUSED*> const&`<br>qualifier `::'lambda'(INSTUSED const&, INSTUSED const&)&, INSTUSED*>(INSTUSED*, INSTUSED*, FinVector<INSTUSED>::SortWithIterators(int (*)(INSTUSED const*, INSTUSED const*), std::__1::__wrap_iter<INSTUSED*> const&, std::__1::__wrap_iter<INSTUSED*> const&)::'lambda'(INSTUSED const&, INSTUSED const&)&)` |
+| `0x1004a6f18` | 584 | library | hidden | `bool std::__1::__insertion_sort_incomplete<FinVector<INSTUSED>::SortWithIterators(int (*)(INSTUSED const*, INSTUSED const*), std::__1::__wrap_iter<INSTUSED*> const&, std::__1::__wrap_iter<INSTUSED*> const&)::'lambda'(INSTUSED const&, INSTUSED const&)&, INSTUSED*>(INSTUSED*, INSTUSED*, FinVector<INSTUSED>::SortWithIterators(int (*)(INSTUSED const*, INSTUSED const*), std::__1::__wrap_iter<INSTUSED*> const&, std::__1::__wrap_iter<INSTUSED*> const&)::'lambda'(INSTUSED const&, INSTUSED const&)&)` | `bool` | 1. `int (*)(INSTUSED const*, INSTUSED const*)`<br>2. `std::__1::__wrap_iter<INSTUSED*> const&`<br>3. `std::__1::__wrap_iter<INSTUSED*> const&`<br>qualifier `::'lambda'(INSTUSED const&, INSTUSED const&)&, INSTUSED*>(INSTUSED*, INSTUSED*, FinVector<INSTUSED>::SortWithIterators(int (*)(INSTUSED const*, INSTUSED const*), std::__1::__wrap_iter<INSTUSED*> const&, std::__1::__wrap_iter<INSTUSED*> const&)::'lambda'(INSTUSED const&, INSTUSED const&)&)` |
+| `0x1004a7160` | 892 | library | hidden | `std::__1::vector<INSTUSED, std::__1::allocator<INSTUSED>>::insert(std::__1::__wrap_iter<INSTUSED const*>, INSTUSED const&)` | — | 1. `std::__1::__wrap_iter<INSTUSED const*>`<br>2. `INSTUSED const&` |
+| `0x1004a74dc` | 108 | library | hidden | `std::__1::vector<INSTUSED, std::__1::allocator<INSTUSED>>::__move_range(INSTUSED*, INSTUSED*, INSTUSED*)` | — | 1. `INSTUSED*`<br>2. `INSTUSED*`<br>3. `INSTUSED*` |
+| `0x1004a7548` | 248 | library | hidden | `std::__1::vector<INSTUSED, std::__1::allocator<INSTUSED>>::__swap_out_circular_buffer(std::__1::__split_buffer<INSTUSED, std::__1::allocator<INSTUSED>&>&, INSTUSED*)` | — | 1. `std::__1::__split_buffer<INSTUSED, std::__1::allocator<INSTUSED>&>&`<br>2. `INSTUSED*` |
+| `0x1004a7640` | 64 | destructor | hidden | `FinVector<StaffAndSepar>::~FinVector()` | none (destructor) | none |
+| `0x1004a7680` | 12 | template instantiation | hidden | `FinVector<StaffAndSepar>::SetSize(int)` | — | 1. `int` |
+| `0x1004a768c` | 44 | library | hidden | `std::__1::vector<StaffAndSepar, std::__1::allocator<StaffAndSepar>>::resize(unsigned long)` | — | 1. `unsigned long` |
+| `0x1004a76b8` | 328 | library | hidden | `std::__1::vector<StaffAndSepar, std::__1::allocator<StaffAndSepar>>::__append(unsigned long)` | — | 1. `unsigned long` |
+| `0x1004a7800` | 596 | library | hidden | `std::__1::vector<StaffAndSepar, std::__1::allocator<StaffAndSepar>>::insert(std::__1::__wrap_iter<StaffAndSepar const*>, StaffAndSepar const&)` | — | 1. `std::__1::__wrap_iter<StaffAndSepar const*>`<br>2. `StaffAndSepar const&` |
+| `0x1004a7a54` | 136 | library | hidden | `std::__1::vector<StaffAndSepar, std::__1::allocator<StaffAndSepar>>::__move_range(StaffAndSepar*, StaffAndSepar*, StaffAndSepar*)` | — | 1. `StaffAndSepar*`<br>2. `StaffAndSepar*`<br>3. `StaffAndSepar*` |
+| `0x1004a7adc` | 168 | library | hidden | `std::__1::vector<StaffAndSepar, std::__1::allocator<StaffAndSepar>>::__swap_out_circular_buffer(std::__1::__split_buffer<StaffAndSepar, std::__1::allocator<StaffAndSepar>&>&, StaffAndSepar*)` | — | 1. `std::__1::__split_buffer<StaffAndSepar, std::__1::allocator<StaffAndSepar>&>&`<br>2. `StaffAndSepar*` |
+| `0x1004a7b84` | 284 | qualified function | hidden | `SMuFL::IsAboveVariant(unsigned int)` | — | 1. `unsigned int` |
+| `0x1004a7ca0` | 268 | qualified function | hidden | `SMuFL::IsBelowVariant(unsigned int)` | — | 1. `unsigned int` |
+| `0x1004a7dac` | 19,548 | qualified function | hidden | `SMuFL::GetCanonicalOptionalCharTypeFromString(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | — | 1. `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&` |
+| `0x1004aca08` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` |
+| `0x1004acaa4` | 144 | library | hidden | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, SMuFL::CanonicalOptionalCharType>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, SMuFL::CanonicalOptionalCharType>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, SMuFL::CanonicalOptionalCharType>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, SMuFL::CanonicalOptionalCharType>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, SMuFL::CanonicalOptionalCharType>>>::__emplace_hint_unique_key_args<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, SMuFL::CanonicalOptionalCharType> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, SMuFL::CanonicalOptionalCharType>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, SMuFL::CanonicalOptionalCharType>, void*>*, long>, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, SMuFL::CanonicalOptionalCharType> const&)` | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, SMuFL::CanonicalOptionalCharType>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, SMuFL::CanonicalOptionalCharType>, void*>*, long>, bool>` | 1. `std::__1::__tree_const_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, SMuFL::CanonicalOptionalCharType>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, SMuFL::CanonicalOptionalCharType>, void*>*, long>`<br>2. `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&`<br>3. `std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, SMuFL::CanonicalOptionalCharType> const&` |
+| `0x1004acb34` | 112 | library | hidden | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, SMuFL::CanonicalOptionalCharType>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, SMuFL::CanonicalOptionalCharType>, void*>>>> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, SMuFL::CanonicalOptionalCharType>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, SMuFL::CanonicalOptionalCharType>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, SMuFL::CanonicalOptionalCharType>>>::__construct_node<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, SMuFL::CanonicalOptionalCharType> const&>(std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, SMuFL::CanonicalOptionalCharType> const&)` | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, SMuFL::CanonicalOptionalCharType>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, SMuFL::CanonicalOptionalCharType>, void*>>>>` | 1. `std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, SMuFL::CanonicalOptionalCharType> const&` |
+| `0x1004acba4` | 76 | library | file-local | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, SMuFL::CanonicalOptionalCharType>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, SMuFL::CanonicalOptionalCharType>, void*>>>>::~unique_ptr()` | — | none |
+| `0x1004acbf0` | 128 | library | file-local | `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::operator()(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` | — | none<br>qualifier `(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` |
+| `0x1004acc70` | 64 | destructor | hidden | `SSINSERTLOG::~SSINSERTLOG()` | none (destructor) | none |
+| `0x1004accb0` | 4 | constructor | hidden | `MMMemDefaultOn::MMMemDefaultOn()` | none (constructor) | none |
+| `0x1004accb4` | 52 | destructor | hidden | `MMMemDefaultOn::~MMMemDefaultOn()` | none (destructor) | none |
+| `0x1004acce8` | 16 | constructor | hidden | `PercussionTableEntry::PercussionTableEntry()` | none (constructor) | none |
+| `0x1004accf8` | 20 | constructor | hidden | `ENTACTION::ENTACTION()` | none (constructor) | none |
+| `0x1004acd0c` | 52 | destructor | hidden | `ENTACTION::~ENTACTION()` | none (destructor) | none |
+| `0x1004acd40` | 356 | constructor | hidden | `ENTACTION::ENTACTION(ENTACTION const&)` | none (constructor) | 1. `ENTACTION const&` (layout: [ENTACTION](record-layouts.md#layout-ENTACTION)) |
+| `0x1004acea4` | 4 | constructor | hidden | `ENTACTION::ENTACTION(ENTACTION const&)` | none (constructor) | 1. `ENTACTION const&` (layout: [ENTACTION](record-layouts.md#layout-ENTACTION)) |
+| `0x1004acea8` | 396 | operator | hidden | `ENTACTION::operator=(ENTACTION const&)` | — | 1. `ENTACTION const&` (layout: [ENTACTION](record-layouts.md#layout-ENTACTION)) |
+| `0x1004ad034` | 124 | constructor | hidden | `MMMemDefaultOn::MMMemDefaultOn()` | none (constructor) | none |
+| `0x1004ad0b0` | 280 | constructor | hidden | `MMMem::MMMem()` | none (constructor) | none |
+| `0x1004ad1c8` | 132 | method | hidden | `MMMem::DoAllEntryActions()` | — | none |
+| `0x1004ad24c` | 4 | constructor | hidden | `MMMem::MMMem()` | none (constructor) | none |
+| `0x1004ad250` | 36 | C++ function | hidden | `GetMMMem()` | — | none |
+| `0x1004ad274` | 12 | C++ function | hidden | `GetUseFilterForPaste()` | — | none |
+| `0x1004ad280` | 76 | C++ function | hidden | `SetMMMem(MMMem const&)` | — | 1. `MMMem const&` (layout: [MMMem](record-layouts.md#layout-MMMem)) |
+| `0x1004ad2cc` | 12 | C++ function | hidden | `SetUseFilterForPaste(bool)` | — | 1. `bool` |
+| `0x1004ad2d8` | 124 | method | hidden | `ftool::EditSelectTool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` | — | 1. `ftool::TOOL_INIT_MODE` |
+| `0x1004ad354` | 152 | method | hidden | `CSmartFindCommand::DrawSourceRegionBorder()` | — | none |
+| `0x1004ad3ec` | 128 | method | hidden | `ftool::EditSelectTool::DoToolExitHandler(ftool::TOOL_INIT_MODE)` | — | 1. `ftool::TOOL_INIT_MODE` |
+| `0x1004ad46c` | 140 | method | hidden | `CSmartFindCommand::EraseSourceRegionBorder()` | — | none |
+| `0x1004ad4f8` | 424 | method | hidden | `ftool::EditSelectTool::DoKeyDownHandler(TM_KEYDOWN_DATA const&)` | — | 1. `TM_KEYDOWN_DATA const&` |
+| `0x1004ad6a0` | 660 | C++ function | hidden | `MMInvokeMetaTool(int)` | — | 1. `int` |
+| `0x1004ad934` | 268 | C++ function | hidden | `MMEditClear(FINREGION const&)` | — | 1. `FINREGION const&` (layout: [FINREGION](record-layouts.md#layout-FINREGION)) |
+| `0x1004ada40` | 340 | C++ function | hidden | `MMEditDeleteMeas(FINREGION const&)` | — | 1. `FINREGION const&` (layout: [FINREGION](record-layouts.md#layout-FINREGION)) |
+| `0x1004adb94` | 1,568 | C++ function | hidden | `MoveRegionUpOrDown(bool)` | — | 1. `bool` |
+| `0x1004ae1b4` | 732 | method | hidden | `ftool::EditSelectTool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` | — | 1. `TM_MOUSECLICK_DATA const&` (layout: [TM_MOUSECLICK_DATA](record-layouts.md#layout-TM_MOUSECLICK_DATA)) |
+| `0x1004ae490` | 1,096 | C++ function | hidden | `MMDragMetaTools(unsigned short, FINMUSICPOINT const&)` | — | 1. `unsigned short`<br>2. `FINMUSICPOINT const&` (layout: [FINMUSICPOINT](record-layouts.md#layout-FINMUSICPOINT)) |
+| `0x1004ae8d8` | 920 | method | hidden | `ftool::EditSelectTool::DoStackSelectionHandler(EHPOINT const&, bool)` | — | 1. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT))<br>2. `bool` |
+| `0x1004aec70` | 308 | C++ function | hidden | `DoRegionSelectForRightMouseUp(EHPOINT&, bool)` | — | 1. `EHPOINT&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT))<br>2. `bool` |
+| `0x1004aeda4` | 116 | method | hidden | `ftool::EditSelectTool::DoSelectAllHandler()` | — | none |
+| `0x1004aee18` | 84 | method | hidden | `ftool::EditSelectTool::DoRegionChangePrepareHandler()` | — | none |
+| `0x1004aee6c` | 108 | method | hidden | `ftool::EditSelectTool::DoRegionChangeDoneHandler()` | — | none |
+| `0x1004aeed8` | 132 | method | hidden | `ftool::EditSelectTool::DoPreUpdateHandler(ftool::UPDATE_MODE)` | — | 1. `ftool::UPDATE_MODE` |
+| `0x1004aef5c` | 116 | method | hidden | `ftool::EditSelectTool::DoPostUpdateHandler()` | — | none |
+| `0x1004aefd0` | 132 | method | hidden | `ftool::EditSelectTool::EraseCurrentSelection()` | — | none |
+| `0x1004af054` | 108 | method | hidden | `ftool::EditSelectTool::RedrawCurrentSelection()` | — | none |
+| `0x1004af0c0` | 24 | method | hidden | `ftool::EditSelectTool::DoPostUpdateInactiveHandler()` | — | none |
+| `0x1004af0d8` | 2,540 | C++ function | hidden | `MMEditEdit(FINREGION const&, MMMem&, bool, bool, short const*, bool const*)` | — | 1. `FINREGION const&` (layout: [FINREGION](record-layouts.md#layout-FINREGION))<br>2. `MMMem&` (layout: [MMMem](record-layouts.md#layout-MMMem))<br>3. `bool`<br>4. `bool`<br>5. `short const*`<br>6. `bool const*` |
+| `0x1004afac4` | 348 | C++ function | hidden | `CreateFitMusicGroup(short, short, bool, bool, bool, bool)` | — | 1. `short`<br>2. `short`<br>3. `bool`<br>4. `bool`<br>5. `bool`<br>6. `bool` |
+| `0x1004afc20` | 272 | method | hidden | `MMMem::LoadActionLists()` | — | none |
+| `0x1004afd30` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` |
+| `0x1004afdcc` | 848 | C++ function | hidden | `MMEditErase(FINREGION const&, MMMem*, bool, int, bool, bool)` | — | 1. `FINREGION const&` (layout: [FINREGION](record-layouts.md#layout-FINREGION))<br>2. `MMMem*` (layout: [MMMem](record-layouts.md#layout-MMMem))<br>3. `bool`<br>4. `int`<br>5. `bool`<br>6. `bool` |
+| `0x1004b011c` | 416 | C++ function | hidden | `MMEraseArticulations(FINREGION const&)` | — | 1. `FINREGION const&` (layout: [FINREGION](record-layouts.md#layout-FINREGION)) |
+| `0x1004b02bc` | 260 | C++ function | hidden | `MMEditInsMeas(FINMUSICPOINT const&)` | — | 1. `FINMUSICPOINT const&` (layout: [FINMUSICPOINT](record-layouts.md#layout-FINMUSICPOINT)) |
+| `0x1004b03c0` | 208 | C++ function | hidden | `MMEditAddMeas()` | — | none |
+| `0x1004b0490` | 128 | method | hidden | `MMMem::DoNoEntryActions()` | — | none |
+| `0x1004b0510` | 4,196 | method | hidden | `ftool::EditSelectTool::DoMenuHandler(TM_MENU_DATA const&)` | — | 1. `TM_MENU_DATA const&` |
+| `0x1004b1574` | 112 | namespace function | hidden | `edlg::MustBeFullMeasures(EWND, FINREGION const*)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `FINREGION const*` (layout: [FINREGION](record-layouts.md#layout-FINREGION)) |
+| `0x1004b15e4` | 448 | C++ function | hidden | `DoCopySelectedItemsDlg()` | — | none |
+| `0x1004b17a4` | 3,572 | C++ function | hidden | `MassEditTask(int)` | — | 1. `int` |
+| `0x1004b2598` | 720 | method | hidden | `ftool::EditSelectTool::DoAdjustMenusHandler(EMENU const&)` | — | 1. `EMENU const&` (layout: [EMENU](record-layouts.md#layout-EMENU)) |
+| `0x1004b2868` | 2,392 | method | hidden | `ftool::EditSelectTool::DoMenuGetStateHandler(TM_MENU_GET_STATE_DATA&)` | — | 1. `TM_MENU_GET_STATE_DATA&` |
+| `0x1004b31c0` | 4 | destructor | hidden | `NOTATIONSTYLE_FLAGS::~NOTATIONSTYLE_FLAGS()`<br>also `TEXT_STYLE_MASK::~TEXT_STYLE_MASK()` | none (destructor) | none |
+| `0x1004b31c4` | 172 | C++ function | hidden | `RebeamRegion(FINREGION const&, TIMESIG const*)` | — | 1. `FINREGION const&` (layout: [FINREGION](record-layouts.md#layout-FINREGION))<br>2. `TIMESIG const*` (layout: [TIMESIG](record-layouts.md#layout-TIMESIG)) |
+| `0x1004b3270` | 108 | C++ function | hidden | `DoLockRegionToSystems()` | — | none |
+| `0x1004b32dc` | 140 | C++ function | hidden | `DoUnlockRegionToSystems()` | — | none |
+| `0x1004b3368` | 204 | C++ function | file-local | `BreakFitMusicGroup(short)` | — | 1. `short` |
+| `0x1004b3434` | 1,676 | C++ function | hidden | `FitMusic(short, short)` | — | 1. `short`<br>2. `short` |
+| `0x1004b3ac0` | 88 | method | hidden | `LOCKMEAS::SweepBack(short&)` | — | 1. `short&` |
+| `0x1004b3b18` | 192 | C++ function | hidden | `LockRegionToSystems(FINREGION const&)` | — | 1. `FINREGION const&` (layout: [FINREGION](record-layouts.md#layout-FINREGION)) |
+| `0x1004b3bd8` | 288 | C++ function | hidden | `UnlockRegionToSystems(FINREGION const&)` | — | 1. `FINREGION const&` (layout: [FINREGION](record-layouts.md#layout-FINREGION)) |
+| `0x1004b3cf8` | 144 | C++ function | hidden | `FindSystemRange(short, short, short&, short&)` | — | 1. `short`<br>2. `short`<br>3. `short&`<br>4. `short&` |
+| `0x1004b3d88` | 12 | C++ function | hidden | `GetShowFullMeasureMessage()` | — | none |
+| `0x1004b3d94` | 12 | C++ function | hidden | `SetShowFullMeasureMessage(bool)` | — | 1. `bool` |
+| `0x1004b3da0` | 212 | namespace function | file-local | `edlg::MustBeFullMeasuresDialogProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x1004b3e74` | 12 | C++ function | hidden | `GetShowStyleConflictWarningMessage()` | — | none |
+| `0x1004b3e80` | 12 | C++ function | hidden | `SetShowStyleConflictWarningMessage(bool)` | — | 1. `bool` |
+| `0x1004b3e8c` | 12 | C++ function | hidden | `GetStyleConflictAction()` | — | none |
+| `0x1004b3e98` | 12 | C++ function | hidden | `SetStyleConflictAction(STYLE_CONFLICT_ACTION)` | — | 1. `STYLE_CONFLICT_ACTION` |
+| `0x1004b3ea4` | 92 | namespace function | hidden | `edlg::StaffStyleConflictWarningMessage()` | — | none |
+| `0x1004b3f00` | 176 | namespace function | file-local | `edlg::StaffStyleConflictWarningBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x1004b3fb0` | 64 | destructor | hidden | `FinVector<SSINSERTLOGELEM>::~FinVector()` | none (destructor) | none |
+| `0x1004b3ff0` | 64 | destructor | hidden | `FinVector<SSINSERTLOGELEM>::~FinVector()` | none (destructor) | none |
+| `0x1004b4030` | 12 | template instantiation | hidden | `FinVector<SSINSERTLOGELEM>::SetSize(int)` | — | 1. `int` |
+| `0x1004b403c` | 60 | library | hidden | `std::__1::vector<SSINSERTLOGELEM, std::__1::allocator<SSINSERTLOGELEM>>::resize(unsigned long)` | — | 1. `unsigned long` |
+| `0x1004b4078` | 460 | library | hidden | `std::__1::vector<SSINSERTLOGELEM, std::__1::allocator<SSINSERTLOGELEM>>::__append(unsigned long)` | — | 1. `unsigned long` |
+| `0x1004b4244` | 120 | library | hidden | `std::__1::__split_buffer<SSINSERTLOGELEM, std::__1::allocator<SSINSERTLOGELEM>&>::__split_buffer(unsigned long, unsigned long, std::__1::allocator<SSINSERTLOGELEM>&)` | — | 1. `unsigned long`<br>2. `unsigned long`<br>3. `std::__1::allocator<SSINSERTLOGELEM>&` |
+| `0x1004b42bc` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` | — | 1. `char const*` |
+| `0x1004b4304` | 44 | library | file-local | `std::length_error::length_error(char const*)` | — | 1. `char const*` |
+| `0x1004b4330` | 56 | destructor | hidden | `PercussionTransposeInfo::~PercussionTransposeInfo()` | none (destructor) | none |
+| `0x1004b4368` | 56 | destructor | hidden | `PercussionTransposeInfo::~PercussionTransposeInfo()` | none (destructor) | none |
+| `0x1004b43a0` | 132 | library | hidden | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<PercussionTableEntry, PercussionTableEntry>, std::__1::__tree_node<std::__1::__value_type<PercussionTableEntry, PercussionTableEntry>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<PercussionTableEntry, PercussionTableEntry>, std::__1::__map_value_compare<PercussionTableEntry, std::__1::__value_type<PercussionTableEntry, PercussionTableEntry>, std::__1::less<PercussionTableEntry>, true>, std::__1::allocator<std::__1::__value_type<PercussionTableEntry, PercussionTableEntry>>>::__emplace_hint_unique_key_args<PercussionTableEntry, std::__1::pair<PercussionTableEntry const, PercussionTableEntry> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<PercussionTableEntry, PercussionTableEntry>, std::__1::__tree_node<std::__1::__value_type<PercussionTableEntry, PercussionTableEntry>, void*>*, long>, PercussionTableEntry const&, std::__1::pair<PercussionTableEntry const, PercussionTableEntry> const&)` | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<PercussionTableEntry, PercussionTableEntry>, std::__1::__tree_node<std::__1::__value_type<PercussionTableEntry, PercussionTableEntry>, void*>*, long>, bool>` | 1. `std::__1::__tree_const_iterator<std::__1::__value_type<PercussionTableEntry, PercussionTableEntry>, std::__1::__tree_node<std::__1::__value_type<PercussionTableEntry, PercussionTableEntry>, void*>*, long>`<br>2. `PercussionTableEntry const&`<br>3. `std::__1::pair<PercussionTableEntry const, PercussionTableEntry> const&` |
+| `0x1004b4424` | 372 | library | hidden | `std::__1::__tree_node_base<void*>*& std::__1::__tree<std::__1::__value_type<PercussionTableEntry, PercussionTableEntry>, std::__1::__map_value_compare<PercussionTableEntry, std::__1::__value_type<PercussionTableEntry, PercussionTableEntry>, std::__1::less<PercussionTableEntry>, true>, std::__1::allocator<std::__1::__value_type<PercussionTableEntry, PercussionTableEntry>>>::__find_equal<PercussionTableEntry>(std::__1::__tree_const_iterator<std::__1::__value_type<PercussionTableEntry, PercussionTableEntry>, std::__1::__tree_node<std::__1::__value_type<PercussionTableEntry, PercussionTableEntry>, void*>*, long>, std::__1::__tree_end_node<std::__1::__tree_node_base<void*>*>*&, std::__1::__tree_node_base<void*>*&, PercussionTableEntry const&)` | `std::__1::__tree_node_base<void*>*&` | 1. `std::__1::__tree_const_iterator<std::__1::__value_type<PercussionTableEntry, PercussionTableEntry>, std::__1::__tree_node<std::__1::__value_type<PercussionTableEntry, PercussionTableEntry>, void*>*, long>`<br>2. `std::__1::__tree_end_node<std::__1::__tree_node_base<void*>*>*&`<br>3. `std::__1::__tree_node_base<void*>*&`<br>4. `PercussionTableEntry const&` |
+| `0x1004b4598` | 128 | library | hidden | `std::__1::__tree_node_base<void*>*& std::__1::__tree<PercussionTableEntry, std::__1::less<PercussionTableEntry>, std::__1::allocator<PercussionTableEntry>>::__find_equal<PercussionTableEntry>(std::__1::__tree_end_node<std::__1::__tree_node_base<void*>*>*&, PercussionTableEntry const&)`<br>also `std::__1::__tree_node_base<void*>*& std::__1::__tree<std::__1::__value_type<PercussionTableEntry, PercussionTableEntry>, std::__1::__map_value_compare<PercussionTableEntry, std::__1::__value_type<PercussionTableEntry, PercussionTableEntry>, std::__1::less<PercussionTableEntry>, true>, std::__1::allocator<std::__1::__value_type<PercussionTableEntry, PercussionTableEntry>>>::__find_equal<PercussionTableEntry>(std::__1::__tree_end_node<std::__1::__tree_node_base<void*>*>*&, PercussionTableEntry const&)` | `std::__1::__tree_node_base<void*>*&` | 1. `std::__1::__tree_end_node<std::__1::__tree_node_base<void*>*>*&`<br>2. `PercussionTableEntry const&` |
+| `0x1004b4618` | 20 | destructor | hidden | `NOTATIONSTYLE_FLAGS::~NOTATIONSTYLE_FLAGS()`<br>also `TEXT_STYLE_MASK::~TEXT_STYLE_MASK()` | none (destructor) | none |
+| `0x1004b462c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x1004b463c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x1004b464c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x1004b4654` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
+| `0x1004b465c` | 1,352 | static initializer | file-local | `__GLOBAL__sub_I_MMROTS.CPP` | `void` | none |
 
 ## Cold parts at the end of the code
 

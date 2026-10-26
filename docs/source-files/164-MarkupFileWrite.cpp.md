@@ -13,6 +13,7 @@
 | Linkage | hidden 98, file-local 9 |
 | Main owners | `MarkupFileWriter` 33, `SqliteStatement` 24, `SqliteDatabase` 15, `edlg::CLEFDATA` 6, `std::__1::basic_ofstream<char, std::__1::char_traits<char>>` 5 |
 | Cold parts at the end of the code | 2 (168 bytes) |
+| Signatures | parameter types for 100, return types for 21; see [record layouts](record-layouts.md) |
 | Data placed here | 96 objects: file-local static 59, qualified variable 3, static member 1, typeinfo 12, typeinfo name 12, vtable 9 |
 | Data bytes | 998 exact, plus at most 2,192 more |
 | Exception tables | 36 (1,540 bytes) |
@@ -21,115 +22,115 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1002ef624` | 8 | constructor | hidden | `SqliteDatabase::SqliteDatabase()` |
-| `0x1002ef62c` | 44 | destructor | hidden | `SqliteDatabase::~SqliteDatabase()` |
-| `0x1002ef658` | 76 | method | hidden | `SqliteDatabase::CloseDatabaseConnection(bool)` |
-| `0x1002ef6a4` | 4 | destructor | hidden | `SqliteDatabase::~SqliteDatabase()` |
-| `0x1002ef6a8` | 112 | method | hidden | `SqliteDatabase::OpenDatabaseConnection(char const*, bool, int)` |
-| `0x1002ef718` | 132 | method | hidden | `SqliteDatabase::SetPageSize(int)` |
-| `0x1002ef79c` | 96 | method | hidden | `SqliteDatabase::CopyDatabase(SqliteDatabase&, char const*)` |
-| `0x1002ef7fc` | 20 | method | hidden | `SqliteDatabase::ExecuteCommand(char const*)` |
-| `0x1002ef810` | 28 | method | hidden | `SqliteDatabase::BeginTransaction()` |
-| `0x1002ef82c` | 28 | method | hidden | `SqliteDatabase::CommitTransaction()` |
-| `0x1002ef848` | 28 | method | hidden | `SqliteDatabase::RollbackTransaction()` |
-| `0x1002ef864` | 24 | method | hidden | `SqliteDatabase::GetLastInsertRowId()` |
-| `0x1002ef87c` | 8 | method | hidden | `SqliteDatabase::GetErrorCode()` |
-| `0x1002ef884` | 8 | method | hidden | `SqliteDatabase::GetErrorMessage()` |
-| `0x1002ef88c` | 4 | constructor | hidden | `SqliteStatement::SqliteStatement(char const*, SqliteDatabase&)` |
-| `0x1002ef890` | 8 | method | hidden | `SqliteStatement::Step()` |
-| `0x1002ef898` | 4 | destructor | hidden | `SqliteStatement::~SqliteStatement()` |
-| `0x1002ef89c` | 108 | method | hidden | `SqliteDatabase::GetPageSize()` |
-| `0x1002ef908` | 52 | constructor | hidden | `SqliteStatement::SqliteStatement(char const*)` |
-| `0x1002ef93c` | 148 | constructor | hidden | `SqliteStatement::SqliteStatement(char const*, SqliteDatabase&)` |
-| `0x1002ef9d0` | 72 | method | hidden | `SqliteStatement::CreateStatement(SqliteDatabase&)` |
-| `0x1002efa18` | 40 | library | file-local | `std::__1::map<char const*, int, std::__1::less<char const*>, std::__1::allocator<std::__1::pair<char const* const, int>>>::~map()` |
-| `0x1002efa40` | 144 | constructor | hidden | `SqliteStatement::SqliteStatement(FinUString const&, SqliteDatabase&)` |
-| `0x1002efad0` | 96 | destructor | hidden | `SqliteStatement::~SqliteStatement()` |
-| `0x1002efb30` | 96 | method | hidden | `SqliteStatement::DestroyStatement()` |
-| `0x1002efb90` | 8 | method | hidden | `SqliteStatement::ResetStatement()` |
-| `0x1002efb98` | 236 | method | hidden | `SqliteStatement::GetBindIndex(char const*)` |
-| `0x1002efc84` | 64 | method | hidden | `SqliteStatement::BindNameToNull(char const*)` |
-| `0x1002efcc4` | 72 | method | hidden | `SqliteStatement::BindNameToInt(char const*, int)` |
-| `0x1002efd0c` | 100 | method | hidden | `SqliteStatement::BindNameToString(char const*, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` |
-| `0x1002efd70` | 160 | method | hidden | `SqliteStatement::BindNameToString(char const*, FinString const&)` |
-| `0x1002efe10` | 112 | method | hidden | `SqliteStatement::BindNameToString(char const*, FinUString const&)` |
-| `0x1002efe80` | 184 | method | hidden | `SqliteStatement::BindNameToUUID(char const*, boost::uuids::uuid const&)` |
-| `0x1002eff38` | 144 | method | hidden | `SqliteStatement::GetColumnString(int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>&)` |
-| `0x1002effc8` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` |
-| `0x1002f0064` | 256 | method | hidden | `SqliteStatement::GetColumnIndex(char const*)` |
-| `0x1002f0164` | 56 | method | hidden | `SqliteStatement::GetColumnNameInt(char const*, int&)` |
-| `0x1002f019c` | 156 | method | hidden | `SqliteStatement::GetColumnNameString(char const*, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>&)` |
-| `0x1002f0238` | 180 | method | hidden | `SqliteStatement::GetColumnNameString(char const*, FinString&)` |
-| `0x1002f02ec` | 216 | method | hidden | `SqliteStatement::GetColumnNameUUID(char const*, boost::uuids::uuid&)` |
-| `0x1002f03c4` | 64 | method | hidden | `SqliteStatement::IsColumnNameNull(char const*)` |
-| `0x1002f0404` | 208 | library | hidden | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<char const*, int>, std::__1::__tree_node<std::__1::__value_type<char const*, int>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<char const*, int>, std::__1::__map_value_compare<char const*, std::__1::__value_type<char const*, int>, std::__1::less<char const*>, true>, std::__1::allocator<std::__1::__value_type<char const*, int>>>::__emplace_unique_key_args<char const*, std::__1::pair<char const*, int>>(char const* const&, std::__1::pair<char const*, int>&&)` |
-| `0x1002f04d4` | 756 | C++ function | hidden | `DoExportMIDI()` |
-| `0x1002f07c8` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` |
-| `0x1002f0864` | 396 | namespace function | hidden | `edlg::SingleClefDialog(EWND, short&, bool&, short&, short&, CLEFRANGE&, CLEFMODE&, short&, bool&)` |
-| `0x1002f09f0` | 456 | namespace function | file-local | `edlg::SingleClefBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x1002f0bb8` | 1,056 | method | hidden | `edlg::CLEFDATA::InitSingleClefDialog()` |
-| `0x1002f0fd8` | 316 | method | hidden | `edlg::CLEFDATA::UpdateRangeButtons() const` |
-| `0x1002f1114` | 108 | method | hidden | `edlg::CLEFDATA::UpdateFocusForSelectedRadioButton() const` |
-| `0x1002f1180` | 184 | method | hidden | `edlg::CLEFDATA::UpdateFocusToTextFieldForRadioButton(short, short) const` |
-| `0x1002f1238` | 940 | method | hidden | `edlg::CLEFDATA::CheckDependencies() const` |
-| `0x1002f15e4` | 664 | method | hidden | `edlg::CLEFDATA::DoOKButton()` |
-| `0x1002f187c` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` |
-| `0x1002f1918` | 232 | method | hidden | `MarkupFileWriter::VerifyMusxFileIsValidZip(ENIGMAFILE const&)` |
-| `0x1002f1a00` | 72 | library | hidden | `std::__1::function<ENIGMA_ERROR (ENIGMAFILE const&)>::~function()`<br>also `std::__1::function<short ()>::~function()`<br>also `std::__1::function<void ()>::~function()`<br>also `std::__1::function<void (short, double&, double&)>::~function()` |
-| `0x1002f1a48` | 220 | destructor | hidden | `MarkupFileWriter::~MarkupFileWriter()` |
-| `0x1002f1b24` | 56 | destructor | hidden | `DetailsMarkupWriter::~DetailsMarkupWriter()` |
-| `0x1002f1b5c` | 56 | destructor | hidden | `OthersMarkupWriter::~OthersMarkupWriter()` |
-| `0x1002f1b94` | 4 | destructor | hidden | `MarkupFileWriter::~MarkupFileWriter()` |
-| `0x1002f1b98` | 20 | destructor | hidden | `MarkupFileWriter::~MarkupFileWriter()` |
-| `0x1002f1bac` | 976 | method | hidden | `MarkupFileWriter::InitializeContainerElement(MarkupElement&, SMP_OPTIONS*) const` |
-| `0x1002f1f7c` | 204 | method | hidden | `MarkupFileWriter::CreateContainerFile()` |
-| `0x1002f2048` | 116 | method | hidden | `MarkupFileWriter::WriteContainer(ENIGMAFILE const&)` |
-| `0x1002f20bc` | 276 | library | file-local | `std::__1::vector<ENIGMAFILE, std::__1::allocator<ENIGMAFILE>>::push_back(ENIGMAFILE const&)` |
-| `0x1002f21d0` | 260 | method | hidden | `MarkupFileWriter::CreateMimeTypeFile()` |
-| `0x1002f22d4` | 568 | method | hidden | `MarkupFileWriter::OpenStream(ENIGMAFILE const&, unsigned long)` |
-| `0x1002f250c` | 236 | method | hidden | `MarkupFileWriter::CloseStream(ENIGMAFILE const*)` |
-| `0x1002f25f8` | 440 | method | hidden | `MarkupFileWriter::CreateScoreFile(bool, short)` |
-| `0x1002f27b0` | 408 | method | hidden | `MarkupFileWriter::WriteMarkup(ENIGMAFILE const&)` |
-| `0x1002f2948` | 592 | method | hidden | `MarkupFileWriter::ZipMarkup(ENIGMAFILE&, ENIGMAFILE const&) const` |
-| `0x1002f2b98` | 488 | method | hidden | `MarkupFileWriter::EncryptFile(ENIGMAFILE&, ENIGMAFILE&) const` |
-| `0x1002f2d80` | 400 | method | hidden | `MarkupFileWriter::CreatePresetFiles()` |
-| `0x1002f2f10` | 520 | method | hidden | `MarkupFileWriter::CreateGraphicsFiles()` |
-| `0x1002f3118` | 260 | method | hidden | `MarkupFileWriter::CreateFolder(ENIGMAFILE&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` |
-| `0x1002f321c` | 76 | library | hidden | `std::__1::basic_ofstream<char, std::__1::char_traits<char>>::open(char const*, unsigned int)` |
-| `0x1002f3268` | 216 | C++ function | file-local | `ReportWriteStreamError(std::__1::basic_ofstream<char, std::__1::char_traits<char>> const&, ENIGMAFILE const*)` |
-| `0x1002f3340` | 1,780 | method | hidden | `MarkupFileWriter::CompressFile(ENIGMAFILE&)` |
-| `0x1002f3a34` | 252 | method | hidden | `MarkupFileWriter::AddFilesToArchive(FinString const&, FinString const&)` |
-| `0x1002f3b30` | 152 | method | hidden | `MarkupFileWriter::StreamAllData()` |
-| `0x1002f3bc8` | 232 | method | hidden | `MarkupFileWriter::StreamHeader()` |
-| `0x1002f3cb0` | 228 | method | hidden | `MarkupFileWriter::StreamEntries()` |
-| `0x1002f3d94` | 188 | method | hidden | `MarkupFileWriter::UpdateHeader(ENIGMAFILE const&) const` |
-| `0x1002f3e50` | 268 | method | hidden | `MarkupFileWriter::GetVersionAttributeValue() const` |
-| `0x1002f3f5c` | 76 | method | hidden | `MarkupFileWriter::PrepCurrentFileForSave()` |
-| `0x1002f3fa8` | 144 | method | hidden | `MarkupFileWriter::WriteFinaleFile(ENIGMAFILE&)` |
-| `0x1002f4038` | 492 | method | hidden | `MarkupFileWriter::WriteCompressedFile(ENIGMAFILE&)` |
-| `0x1002f4224` | 72 | method | hidden | `MarkupFileWriter::StartProgressBar()` |
-| `0x1002f426c` | 144 | method | hidden | `MarkupFileWriter::CreateNotationMetadataFile()` |
-| `0x1002f42fc` | 168 | method | hidden | `MarkupFileWriter::WriteUncompressedFile(ENIGMAFILE const&)` |
-| `0x1002f43a4` | 52 | method | hidden | `MarkupFileWriter::DeleteInstance()` |
-| `0x1002f43d8` | 160 | method | hidden | `MarkupFileWriter::WriteNotationMetadata(ENIGMAFILE const&)` |
-| `0x1002f4478` | 56 | destructor | hidden | `DetailsMarkupWriter::~DetailsMarkupWriter()` |
-| `0x1002f44b0` | 56 | destructor | hidden | `OthersMarkupWriter::~OthersMarkupWriter()` |
-| `0x1002f44e8` | 588 | constructor | hidden | `MarkupFileWriter::MarkupFileWriter()` |
-| `0x1002f4734` | 56 | library | hidden | `std::__1::__function::__func<ENIGMA_ERROR (*)(ENIGMAFILE const&), std::__1::allocator<ENIGMA_ERROR (*)(ENIGMAFILE const&)>, ENIGMA_ERROR (ENIGMAFILE const&)>::__clone() const` |
-| `0x1002f476c` | 28 | library | hidden | `std::__1::__function::__func<ENIGMA_ERROR (*)(ENIGMAFILE const&), std::__1::allocator<ENIGMA_ERROR (*)(ENIGMAFILE const&)>, ENIGMA_ERROR (ENIGMAFILE const&)>::__clone(std::__1::__function::__base<ENIGMA_ERROR (ENIGMAFILE const&)>*) const` |
-| `0x1002f4788` | 12 | library | hidden | `std::__1::__function::__func<ENIGMA_ERROR (*)(ENIGMAFILE const&), std::__1::allocator<ENIGMA_ERROR (*)(ENIGMAFILE const&)>, ENIGMA_ERROR (ENIGMAFILE const&)>::operator()(ENIGMAFILE const&)`<br>also `std::__1::__function::__func<MusicSharing* (*)(SharingConfig const&), std::__1::allocator<MusicSharing* (*)(SharingConfig const&)>, MusicSharing* (SharingConfig const&)>::operator()(SharingConfig const&)` |
-| `0x1002f4794` | 100 | library | hidden | `std::__1::__function::__func<ENIGMA_ERROR (*)(ENIGMAFILE const&), std::__1::allocator<ENIGMA_ERROR (*)(ENIGMAFILE const&)>, ENIGMA_ERROR (ENIGMAFILE const&)>::target(std::type_info const&) const` |
-| `0x1002f47f8` | 12 | library | hidden | `std::__1::__function::__func<ENIGMA_ERROR (*)(ENIGMAFILE const&), std::__1::allocator<ENIGMA_ERROR (*)(ENIGMAFILE const&)>, ENIGMA_ERROR (ENIGMAFILE const&)>::target_type() const` |
-| `0x1002f4804` | 20 | library | hidden | `std::__1::__shared_ptr_emplace<std::__1::basic_ofstream<char, std::__1::char_traits<char>>, std::__1::allocator<std::__1::basic_ofstream<char, std::__1::char_traits<char>>>>::~__shared_ptr_emplace()` |
-| `0x1002f4818` | 36 | library | hidden | `std::__1::__shared_ptr_emplace<std::__1::basic_ofstream<char, std::__1::char_traits<char>>, std::__1::allocator<std::__1::basic_ofstream<char, std::__1::char_traits<char>>>>::~__shared_ptr_emplace()` |
-| `0x1002f483c` | 96 | library | hidden | `std::__1::basic_ofstream<char, std::__1::char_traits<char>>::~basic_ofstream()` |
-| `0x1002f489c` | 96 | library | hidden | `std::__1::basic_ofstream<char, std::__1::char_traits<char>>::~basic_ofstream()` |
-| `0x1002f48fc` | 96 | thunk | hidden | `virtual thunk to std::__1::basic_ofstream<char, std::__1::char_traits<char>>::~basic_ofstream()` |
-| `0x1002f495c` | 104 | thunk | hidden | `virtual thunk to std::__1::basic_ofstream<char, std::__1::char_traits<char>>::~basic_ofstream()` |
-| `0x1002f49c4` | 56 | C function | file-local | `___cxx_global_array_dtor` |
-| `0x1002f49fc` | 3,312 | static initializer | file-local | `__GLOBAL__sub_I_MarkupFileWrite.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1002ef624` | 8 | constructor | hidden | `SqliteDatabase::SqliteDatabase()` | none (constructor) | none |
+| `0x1002ef62c` | 44 | destructor | hidden | `SqliteDatabase::~SqliteDatabase()` | none (destructor) | none |
+| `0x1002ef658` | 76 | method | hidden | `SqliteDatabase::CloseDatabaseConnection(bool)` | — | 1. `bool` |
+| `0x1002ef6a4` | 4 | destructor | hidden | `SqliteDatabase::~SqliteDatabase()` | none (destructor) | none |
+| `0x1002ef6a8` | 112 | method | hidden | `SqliteDatabase::OpenDatabaseConnection(char const*, bool, int)` | — | 1. `char const*`<br>2. `bool`<br>3. `int` |
+| `0x1002ef718` | 132 | method | hidden | `SqliteDatabase::SetPageSize(int)` | — | 1. `int` |
+| `0x1002ef79c` | 96 | method | hidden | `SqliteDatabase::CopyDatabase(SqliteDatabase&, char const*)` | — | 1. `SqliteDatabase&`<br>2. `char const*` |
+| `0x1002ef7fc` | 20 | method | hidden | `SqliteDatabase::ExecuteCommand(char const*)` | — | 1. `char const*` |
+| `0x1002ef810` | 28 | method | hidden | `SqliteDatabase::BeginTransaction()` | — | none |
+| `0x1002ef82c` | 28 | method | hidden | `SqliteDatabase::CommitTransaction()` | — | none |
+| `0x1002ef848` | 28 | method | hidden | `SqliteDatabase::RollbackTransaction()` | — | none |
+| `0x1002ef864` | 24 | method | hidden | `SqliteDatabase::GetLastInsertRowId()` | — | none |
+| `0x1002ef87c` | 8 | method | hidden | `SqliteDatabase::GetErrorCode()` | — | none |
+| `0x1002ef884` | 8 | method | hidden | `SqliteDatabase::GetErrorMessage()` | — | none |
+| `0x1002ef88c` | 4 | constructor | hidden | `SqliteStatement::SqliteStatement(char const*, SqliteDatabase&)` | none (constructor) | 1. `char const*`<br>2. `SqliteDatabase&` |
+| `0x1002ef890` | 8 | method | hidden | `SqliteStatement::Step()` | — | none |
+| `0x1002ef898` | 4 | destructor | hidden | `SqliteStatement::~SqliteStatement()` | none (destructor) | none |
+| `0x1002ef89c` | 108 | method | hidden | `SqliteDatabase::GetPageSize()` | — | none |
+| `0x1002ef908` | 52 | constructor | hidden | `SqliteStatement::SqliteStatement(char const*)` | none (constructor) | 1. `char const*` |
+| `0x1002ef93c` | 148 | constructor | hidden | `SqliteStatement::SqliteStatement(char const*, SqliteDatabase&)` | none (constructor) | 1. `char const*`<br>2. `SqliteDatabase&` |
+| `0x1002ef9d0` | 72 | method | hidden | `SqliteStatement::CreateStatement(SqliteDatabase&)` | — | 1. `SqliteDatabase&` |
+| `0x1002efa18` | 40 | library | file-local | `std::__1::map<char const*, int, std::__1::less<char const*>, std::__1::allocator<std::__1::pair<char const* const, int>>>::~map()` | — | none |
+| `0x1002efa40` | 144 | constructor | hidden | `SqliteStatement::SqliteStatement(FinUString const&, SqliteDatabase&)` | none (constructor) | 1. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>2. `SqliteDatabase&` |
+| `0x1002efad0` | 96 | destructor | hidden | `SqliteStatement::~SqliteStatement()` | none (destructor) | none |
+| `0x1002efb30` | 96 | method | hidden | `SqliteStatement::DestroyStatement()` | — | none |
+| `0x1002efb90` | 8 | method | hidden | `SqliteStatement::ResetStatement()` | — | none |
+| `0x1002efb98` | 236 | method | hidden | `SqliteStatement::GetBindIndex(char const*)` | — | 1. `char const*` |
+| `0x1002efc84` | 64 | method | hidden | `SqliteStatement::BindNameToNull(char const*)` | — | 1. `char const*` |
+| `0x1002efcc4` | 72 | method | hidden | `SqliteStatement::BindNameToInt(char const*, int)` | — | 1. `char const*`<br>2. `int` |
+| `0x1002efd0c` | 100 | method | hidden | `SqliteStatement::BindNameToString(char const*, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | — | 1. `char const*`<br>2. `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&` |
+| `0x1002efd70` | 160 | method | hidden | `SqliteStatement::BindNameToString(char const*, FinString const&)` | — | 1. `char const*`<br>2. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString)) |
+| `0x1002efe10` | 112 | method | hidden | `SqliteStatement::BindNameToString(char const*, FinUString const&)` | — | 1. `char const*`<br>2. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString)) |
+| `0x1002efe80` | 184 | method | hidden | `SqliteStatement::BindNameToUUID(char const*, boost::uuids::uuid const&)` | — | 1. `char const*`<br>2. `boost::uuids::uuid const&` (layout: [uuid](record-layouts.md#layout-uuid)) |
+| `0x1002eff38` | 144 | method | hidden | `SqliteStatement::GetColumnString(int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>&)` | — | 1. `int`<br>2. `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>&` |
+| `0x1002effc8` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` |
+| `0x1002f0064` | 256 | method | hidden | `SqliteStatement::GetColumnIndex(char const*)` | — | 1. `char const*` |
+| `0x1002f0164` | 56 | method | hidden | `SqliteStatement::GetColumnNameInt(char const*, int&)` | — | 1. `char const*`<br>2. `int&` |
+| `0x1002f019c` | 156 | method | hidden | `SqliteStatement::GetColumnNameString(char const*, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>&)` | — | 1. `char const*`<br>2. `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>&` |
+| `0x1002f0238` | 180 | method | hidden | `SqliteStatement::GetColumnNameString(char const*, FinString&)` | — | 1. `char const*`<br>2. `FinString&` (layout: [FinString](record-layouts.md#layout-FinString)) |
+| `0x1002f02ec` | 216 | method | hidden | `SqliteStatement::GetColumnNameUUID(char const*, boost::uuids::uuid&)` | — | 1. `char const*`<br>2. `boost::uuids::uuid&` (layout: [uuid](record-layouts.md#layout-uuid)) |
+| `0x1002f03c4` | 64 | method | hidden | `SqliteStatement::IsColumnNameNull(char const*)` | — | 1. `char const*` |
+| `0x1002f0404` | 208 | library | hidden | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<char const*, int>, std::__1::__tree_node<std::__1::__value_type<char const*, int>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<char const*, int>, std::__1::__map_value_compare<char const*, std::__1::__value_type<char const*, int>, std::__1::less<char const*>, true>, std::__1::allocator<std::__1::__value_type<char const*, int>>>::__emplace_unique_key_args<char const*, std::__1::pair<char const*, int>>(char const* const&, std::__1::pair<char const*, int>&&)` | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<char const*, int>, std::__1::__tree_node<std::__1::__value_type<char const*, int>, void*>*, long>, bool>` | 1. `char const* const&`<br>2. `std::__1::pair<char const*, int>&&` |
+| `0x1002f04d4` | 756 | C++ function | hidden | `DoExportMIDI()` | — | none |
+| `0x1002f07c8` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` |
+| `0x1002f0864` | 396 | namespace function | hidden | `edlg::SingleClefDialog(EWND, short&, bool&, short&, short&, CLEFRANGE&, CLEFMODE&, short&, bool&)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `short&`<br>3. `bool&`<br>4. `short&`<br>5. `short&`<br>6. `CLEFRANGE&`<br>7. `CLEFMODE&`<br>8. `short&`<br>9. `bool&` |
+| `0x1002f09f0` | 456 | namespace function | file-local | `edlg::SingleClefBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x1002f0bb8` | 1,056 | method | hidden | `edlg::CLEFDATA::InitSingleClefDialog()` | — | none |
+| `0x1002f0fd8` | 316 | method | hidden | `edlg::CLEFDATA::UpdateRangeButtons() const` | — | none<br>qualifier `const` |
+| `0x1002f1114` | 108 | method | hidden | `edlg::CLEFDATA::UpdateFocusForSelectedRadioButton() const` | — | none<br>qualifier `const` |
+| `0x1002f1180` | 184 | method | hidden | `edlg::CLEFDATA::UpdateFocusToTextFieldForRadioButton(short, short) const` | — | 1. `short`<br>2. `short`<br>qualifier `const` |
+| `0x1002f1238` | 940 | method | hidden | `edlg::CLEFDATA::CheckDependencies() const` | — | none<br>qualifier `const` |
+| `0x1002f15e4` | 664 | method | hidden | `edlg::CLEFDATA::DoOKButton()` | — | none |
+| `0x1002f187c` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` |
+| `0x1002f1918` | 232 | method | hidden | `MarkupFileWriter::VerifyMusxFileIsValidZip(ENIGMAFILE const&)` | — | 1. `ENIGMAFILE const&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE)) |
+| `0x1002f1a00` | 72 | library | hidden | `std::__1::function<ENIGMA_ERROR (ENIGMAFILE const&)>::~function()`<br>also `std::__1::function<short ()>::~function()`<br>also `std::__1::function<void ()>::~function()`<br>also `std::__1::function<void (short, double&, double&)>::~function()` | — | — |
+| `0x1002f1a48` | 220 | destructor | hidden | `MarkupFileWriter::~MarkupFileWriter()` | none (destructor) | none |
+| `0x1002f1b24` | 56 | destructor | hidden | `DetailsMarkupWriter::~DetailsMarkupWriter()` | none (destructor) | none |
+| `0x1002f1b5c` | 56 | destructor | hidden | `OthersMarkupWriter::~OthersMarkupWriter()` | none (destructor) | none |
+| `0x1002f1b94` | 4 | destructor | hidden | `MarkupFileWriter::~MarkupFileWriter()` | none (destructor) | none |
+| `0x1002f1b98` | 20 | destructor | hidden | `MarkupFileWriter::~MarkupFileWriter()` | none (destructor) | none |
+| `0x1002f1bac` | 976 | method | hidden | `MarkupFileWriter::InitializeContainerElement(MarkupElement&, SMP_OPTIONS*) const` | — | 1. `MarkupElement&`<br>2. `SMP_OPTIONS*`<br>qualifier `const` |
+| `0x1002f1f7c` | 204 | method | hidden | `MarkupFileWriter::CreateContainerFile()` | — | none |
+| `0x1002f2048` | 116 | method | hidden | `MarkupFileWriter::WriteContainer(ENIGMAFILE const&)` | — | 1. `ENIGMAFILE const&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE)) |
+| `0x1002f20bc` | 276 | library | file-local | `std::__1::vector<ENIGMAFILE, std::__1::allocator<ENIGMAFILE>>::push_back(ENIGMAFILE const&)` | — | 1. `ENIGMAFILE const&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE)) |
+| `0x1002f21d0` | 260 | method | hidden | `MarkupFileWriter::CreateMimeTypeFile()` | — | none |
+| `0x1002f22d4` | 568 | method | hidden | `MarkupFileWriter::OpenStream(ENIGMAFILE const&, unsigned long)` | — | 1. `ENIGMAFILE const&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE))<br>2. `unsigned long` |
+| `0x1002f250c` | 236 | method | hidden | `MarkupFileWriter::CloseStream(ENIGMAFILE const*)` | — | 1. `ENIGMAFILE const*` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE)) |
+| `0x1002f25f8` | 440 | method | hidden | `MarkupFileWriter::CreateScoreFile(bool, short)` | — | 1. `bool`<br>2. `short` |
+| `0x1002f27b0` | 408 | method | hidden | `MarkupFileWriter::WriteMarkup(ENIGMAFILE const&)` | — | 1. `ENIGMAFILE const&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE)) |
+| `0x1002f2948` | 592 | method | hidden | `MarkupFileWriter::ZipMarkup(ENIGMAFILE&, ENIGMAFILE const&) const` | — | 1. `ENIGMAFILE&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE))<br>2. `ENIGMAFILE const&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE))<br>qualifier `const` |
+| `0x1002f2b98` | 488 | method | hidden | `MarkupFileWriter::EncryptFile(ENIGMAFILE&, ENIGMAFILE&) const` | — | 1. `ENIGMAFILE&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE))<br>2. `ENIGMAFILE&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE))<br>qualifier `const` |
+| `0x1002f2d80` | 400 | method | hidden | `MarkupFileWriter::CreatePresetFiles()` | — | none |
+| `0x1002f2f10` | 520 | method | hidden | `MarkupFileWriter::CreateGraphicsFiles()` | — | none |
+| `0x1002f3118` | 260 | method | hidden | `MarkupFileWriter::CreateFolder(ENIGMAFILE&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | — | 1. `ENIGMAFILE&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE))<br>2. `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&` |
+| `0x1002f321c` | 76 | library | hidden | `std::__1::basic_ofstream<char, std::__1::char_traits<char>>::open(char const*, unsigned int)` | — | 1. `char const*`<br>2. `unsigned int` |
+| `0x1002f3268` | 216 | C++ function | file-local | `ReportWriteStreamError(std::__1::basic_ofstream<char, std::__1::char_traits<char>> const&, ENIGMAFILE const*)` | — | 1. `std::__1::basic_ofstream<char, std::__1::char_traits<char>> const&`<br>2. `ENIGMAFILE const*` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE)) |
+| `0x1002f3340` | 1,780 | method | hidden | `MarkupFileWriter::CompressFile(ENIGMAFILE&)` | — | 1. `ENIGMAFILE&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE)) |
+| `0x1002f3a34` | 252 | method | hidden | `MarkupFileWriter::AddFilesToArchive(FinString const&, FinString const&)` | — | 1. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString))<br>2. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString)) |
+| `0x1002f3b30` | 152 | method | hidden | `MarkupFileWriter::StreamAllData()` | — | none |
+| `0x1002f3bc8` | 232 | method | hidden | `MarkupFileWriter::StreamHeader()` | — | none |
+| `0x1002f3cb0` | 228 | method | hidden | `MarkupFileWriter::StreamEntries()` | — | none |
+| `0x1002f3d94` | 188 | method | hidden | `MarkupFileWriter::UpdateHeader(ENIGMAFILE const&) const` | — | 1. `ENIGMAFILE const&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE))<br>qualifier `const` |
+| `0x1002f3e50` | 268 | method | hidden | `MarkupFileWriter::GetVersionAttributeValue() const` | — | none<br>qualifier `const` |
+| `0x1002f3f5c` | 76 | method | hidden | `MarkupFileWriter::PrepCurrentFileForSave()` | — | none |
+| `0x1002f3fa8` | 144 | method | hidden | `MarkupFileWriter::WriteFinaleFile(ENIGMAFILE&)` | — | 1. `ENIGMAFILE&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE)) |
+| `0x1002f4038` | 492 | method | hidden | `MarkupFileWriter::WriteCompressedFile(ENIGMAFILE&)` | — | 1. `ENIGMAFILE&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE)) |
+| `0x1002f4224` | 72 | method | hidden | `MarkupFileWriter::StartProgressBar()` | — | none |
+| `0x1002f426c` | 144 | method | hidden | `MarkupFileWriter::CreateNotationMetadataFile()` | — | none |
+| `0x1002f42fc` | 168 | method | hidden | `MarkupFileWriter::WriteUncompressedFile(ENIGMAFILE const&)` | — | 1. `ENIGMAFILE const&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE)) |
+| `0x1002f43a4` | 52 | method | hidden | `MarkupFileWriter::DeleteInstance()` | — | none |
+| `0x1002f43d8` | 160 | method | hidden | `MarkupFileWriter::WriteNotationMetadata(ENIGMAFILE const&)` | — | 1. `ENIGMAFILE const&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE)) |
+| `0x1002f4478` | 56 | destructor | hidden | `DetailsMarkupWriter::~DetailsMarkupWriter()` | none (destructor) | none |
+| `0x1002f44b0` | 56 | destructor | hidden | `OthersMarkupWriter::~OthersMarkupWriter()` | none (destructor) | none |
+| `0x1002f44e8` | 588 | constructor | hidden | `MarkupFileWriter::MarkupFileWriter()` | none (constructor) | none |
+| `0x1002f4734` | 56 | library | hidden | `std::__1::__function::__func<ENIGMA_ERROR (*)(ENIGMAFILE const&), std::__1::allocator<ENIGMA_ERROR (*)(ENIGMAFILE const&)>, ENIGMA_ERROR (ENIGMAFILE const&)>::__clone() const` | — | — |
+| `0x1002f476c` | 28 | library | hidden | `std::__1::__function::__func<ENIGMA_ERROR (*)(ENIGMAFILE const&), std::__1::allocator<ENIGMA_ERROR (*)(ENIGMAFILE const&)>, ENIGMA_ERROR (ENIGMAFILE const&)>::__clone(std::__1::__function::__base<ENIGMA_ERROR (ENIGMAFILE const&)>*) const` | — | — |
+| `0x1002f4788` | 12 | library | hidden | `std::__1::__function::__func<ENIGMA_ERROR (*)(ENIGMAFILE const&), std::__1::allocator<ENIGMA_ERROR (*)(ENIGMAFILE const&)>, ENIGMA_ERROR (ENIGMAFILE const&)>::operator()(ENIGMAFILE const&)`<br>also `std::__1::__function::__func<MusicSharing* (*)(SharingConfig const&), std::__1::allocator<MusicSharing* (*)(SharingConfig const&)>, MusicSharing* (SharingConfig const&)>::operator()(SharingConfig const&)` | — | — |
+| `0x1002f4794` | 100 | library | hidden | `std::__1::__function::__func<ENIGMA_ERROR (*)(ENIGMAFILE const&), std::__1::allocator<ENIGMA_ERROR (*)(ENIGMAFILE const&)>, ENIGMA_ERROR (ENIGMAFILE const&)>::target(std::type_info const&) const` | — | — |
+| `0x1002f47f8` | 12 | library | hidden | `std::__1::__function::__func<ENIGMA_ERROR (*)(ENIGMAFILE const&), std::__1::allocator<ENIGMA_ERROR (*)(ENIGMAFILE const&)>, ENIGMA_ERROR (ENIGMAFILE const&)>::target_type() const` | — | — |
+| `0x1002f4804` | 20 | library | hidden | `std::__1::__shared_ptr_emplace<std::__1::basic_ofstream<char, std::__1::char_traits<char>>, std::__1::allocator<std::__1::basic_ofstream<char, std::__1::char_traits<char>>>>::~__shared_ptr_emplace()` | — | none |
+| `0x1002f4818` | 36 | library | hidden | `std::__1::__shared_ptr_emplace<std::__1::basic_ofstream<char, std::__1::char_traits<char>>, std::__1::allocator<std::__1::basic_ofstream<char, std::__1::char_traits<char>>>>::~__shared_ptr_emplace()` | — | none |
+| `0x1002f483c` | 96 | library | hidden | `std::__1::basic_ofstream<char, std::__1::char_traits<char>>::~basic_ofstream()` | — | none |
+| `0x1002f489c` | 96 | library | hidden | `std::__1::basic_ofstream<char, std::__1::char_traits<char>>::~basic_ofstream()` | — | none |
+| `0x1002f48fc` | 96 | thunk | hidden | `virtual thunk to std::__1::basic_ofstream<char, std::__1::char_traits<char>>::~basic_ofstream()` | `virtual thunk to` | none |
+| `0x1002f495c` | 104 | thunk | hidden | `virtual thunk to std::__1::basic_ofstream<char, std::__1::char_traits<char>>::~basic_ofstream()` | `virtual thunk to` | none |
+| `0x1002f49c4` | 56 | C function | file-local | `___cxx_global_array_dtor` | — | — |
+| `0x1002f49fc` | 3,312 | static initializer | file-local | `__GLOBAL__sub_I_MarkupFileWrite.cpp` | `void` | none |
 
 ## Cold parts at the end of the code
 

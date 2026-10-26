@@ -13,6 +13,7 @@
 | Linkage | hidden 32, file-local 11 |
 | Main owners | `fcdlg::FCStemOptionsPage` 14, `FCScrollingTextDialog` 6, (unqualified) 6, `KeySymList` 6, `std::__1` 4 |
 | Cold parts at the end of the code | 3 (108 bytes) |
+| Signatures | parameter types for 35, return types for 12; see [record layouts](record-layouts.md) |
 | Data placed here | 8 objects: function-local static 1, qualified variable 3, static member 1, typeinfo 1, typeinfo name 1, vtable 1 |
 | Data bytes | 756 exact, plus at most 116 more |
 | Exception tables | 15 (420 bytes) |
@@ -21,51 +22,51 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x10083d030` | 400 | constructor | hidden | `FCScrollingTextDialog::FCScrollingTextDialog(FinString const&, FinString const&)` |
-| `0x10083d1c0` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` |
-| `0x10083d25c` | 4 | constructor | hidden | `FCScrollingTextDialog::FCScrollingTextDialog(FinString const&, FinString const&)` |
-| `0x10083d260` | 56 | destructor | hidden | `FCScrollingTextDialog::~FCScrollingTextDialog()` |
-| `0x10083d298` | 4 | destructor | hidden | `FCScrollingTextDialog::~FCScrollingTextDialog()` |
-| `0x10083d29c` | 60 | method | hidden | `FCScrollingTextDialog::RunDialog()` |
-| `0x10083d2d8` | 1,100 | namespace function | file-local | `edlg::ScrollingTextBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x10083d724` | 12 | method | hidden | `FCScrollingTextDialog::setHelpId(ScrollingDialogHelpId)` |
-| `0x10083d730` | 220 | constructor | hidden | `FCScrollingTextDialogData::FCScrollingTextDialogData()` |
-| `0x10083d80c` | 88 | destructor | hidden | `FCScrollingTextDialogData::~FCScrollingTextDialogData()` |
-| `0x10083d864` | 116 | constructor | hidden | `fcdlg::FCStemOptionsPage::FCStemOptionsPage()` |
-| `0x10083d8d8` | 260 | method | hidden | `fcdlg::FCStemOptionsPage::LoadStemSettings()` |
-| `0x10083d9dc` | 4 | constructor | hidden | `fcdlg::FCStemOptionsPage::FCStemOptionsPage()` |
-| `0x10083d9e0` | 56 | destructor | hidden | `fcdlg::FCStemOptionsPage::~FCStemOptionsPage()` |
-| `0x10083da18` | 4 | destructor | hidden | `fcdlg::FCStemOptionsPage::~FCStemOptionsPage()` |
-| `0x10083da1c` | 20 | destructor | hidden | `fcdlg::FCStemOptionsPage::~FCStemOptionsPage()` |
-| `0x10083da30` | 4 | method | hidden | `fcdlg::FCStemOptionsPage::DoDataExchange(void*)` |
-| `0x10083da34` | 116 | method | hidden | `fcdlg::FCStemOptionsPage::OnWM_COMMAND(int, int, long, long)` |
-| `0x10083daa8` | 152 | method | hidden | `fcdlg::FCStemOptionsPage::OnStemConnectionsClicked()` |
-| `0x10083db40` | 276 | method | hidden | `fcdlg::FCStemOptionsPage::OnKillActive()` |
-| `0x10083dc54` | 332 | method | hidden | `fcdlg::FCStemOptionsPage::OnOK()` |
-| `0x10083dda0` | 288 | method | hidden | `fcdlg::FCStemOptionsPage::OnSetActive()` |
-| `0x10083dec0` | 8 | method | hidden | `fcdlg::FCStemOptionsPage::OnInitDialog()` |
-| `0x10083dec8` | 4 | method | hidden | `fcdlg::FCStemOptionsPage::LoadSettings()` |
-| `0x10083decc` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x10083dedc` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x10083deec` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x10083def4` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
-| `0x10083defc` | 68 | method | hidden | `KeySymList::GetKeySymListSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` |
-| `0x10083df40` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` |
-| `0x10083dfdc` | 88 | qualified function | hidden | `KeySymListTags::GetInstance()` |
-| `0x10083e034` | 100 | method | hidden | `KeySymList::SetString(KeySymList&, MarkupElement const&)` |
-| `0x10083e098` | 180 | method | hidden | `KeySymList::CreateMarkupMap()` |
-| `0x10083e14c` | 40 | library | file-local | `std::__1::map<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(KeySymList&, MarkupElement const&), std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, void (*)(KeySymList&, MarkupElement const&)>>>::~map()` |
-| `0x10083e174` | 424 | method | hidden | `KeySymList::CreateKeySymList(MarkupElement const&, void*)` |
-| `0x10083e31c` | 180 | method | hidden | `KeySymList::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` |
-| `0x10083e3d0` | 308 | method | hidden | `KeySymList::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short, unsigned short) const` |
-| `0x10083e504` | 456 | C++ function | hidden | `FixKeySymListTextEncoding_25_3(TEXT_ENCODING)` |
-| `0x10083e6cc` | 164 | library | hidden | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(KeySymList&, MarkupElement const&)>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(KeySymList&, MarkupElement const&)>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(KeySymList&, MarkupElement const&)>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(KeySymList&, MarkupElement const&)>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(KeySymList&, MarkupElement const&)>>>::__emplace_unique_key_args<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>, std::__1::tuple<>>(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>&&, std::__1::tuple<>&&)` |
-| `0x10083e770` | 108 | library | hidden | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(KeySymList&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(KeySymList&, MarkupElement const&)>, void*>>>> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(KeySymList&, MarkupElement const&)>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(KeySymList&, MarkupElement const&)>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(KeySymList&, MarkupElement const&)>>>::__construct_node<std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>, std::__1::tuple<>>(std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>&&, std::__1::tuple<>&&)` |
-| `0x10083e7dc` | 76 | library | file-local | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(KeySymList&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(KeySymList&, MarkupElement const&)>, void*>>>>::~unique_ptr()` |
-| `0x10083e828` | 128 | library | file-local | `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::operator()(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` |
-| `0x10083e8a8` | 184 | static initializer | file-local | `__GLOBAL__sub_I_KeySymListMarkup.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x10083d030` | 400 | constructor | hidden | `FCScrollingTextDialog::FCScrollingTextDialog(FinString const&, FinString const&)` | none (constructor) | 1. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString))<br>2. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString)) |
+| `0x10083d1c0` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` |
+| `0x10083d25c` | 4 | constructor | hidden | `FCScrollingTextDialog::FCScrollingTextDialog(FinString const&, FinString const&)` | none (constructor) | 1. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString))<br>2. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString)) |
+| `0x10083d260` | 56 | destructor | hidden | `FCScrollingTextDialog::~FCScrollingTextDialog()` | none (destructor) | none |
+| `0x10083d298` | 4 | destructor | hidden | `FCScrollingTextDialog::~FCScrollingTextDialog()` | none (destructor) | none |
+| `0x10083d29c` | 60 | method | hidden | `FCScrollingTextDialog::RunDialog()` | — | none |
+| `0x10083d2d8` | 1,100 | namespace function | file-local | `edlg::ScrollingTextBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x10083d724` | 12 | method | hidden | `FCScrollingTextDialog::setHelpId(ScrollingDialogHelpId)` | — | 1. `ScrollingDialogHelpId` |
+| `0x10083d730` | 220 | constructor | hidden | `FCScrollingTextDialogData::FCScrollingTextDialogData()` | none (constructor) | none |
+| `0x10083d80c` | 88 | destructor | hidden | `FCScrollingTextDialogData::~FCScrollingTextDialogData()` | none (destructor) | none |
+| `0x10083d864` | 116 | constructor | hidden | `fcdlg::FCStemOptionsPage::FCStemOptionsPage()` | none (constructor) | none |
+| `0x10083d8d8` | 260 | method | hidden | `fcdlg::FCStemOptionsPage::LoadStemSettings()` | — | none |
+| `0x10083d9dc` | 4 | constructor | hidden | `fcdlg::FCStemOptionsPage::FCStemOptionsPage()` | none (constructor) | none |
+| `0x10083d9e0` | 56 | destructor | hidden | `fcdlg::FCStemOptionsPage::~FCStemOptionsPage()` | none (destructor) | none |
+| `0x10083da18` | 4 | destructor | hidden | `fcdlg::FCStemOptionsPage::~FCStemOptionsPage()` | none (destructor) | none |
+| `0x10083da1c` | 20 | destructor | hidden | `fcdlg::FCStemOptionsPage::~FCStemOptionsPage()` | none (destructor) | none |
+| `0x10083da30` | 4 | method | hidden | `fcdlg::FCStemOptionsPage::DoDataExchange(void*)` | — | 1. `void*` |
+| `0x10083da34` | 116 | method | hidden | `fcdlg::FCStemOptionsPage::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
+| `0x10083daa8` | 152 | method | hidden | `fcdlg::FCStemOptionsPage::OnStemConnectionsClicked()` | — | none |
+| `0x10083db40` | 276 | method | hidden | `fcdlg::FCStemOptionsPage::OnKillActive()` | — | none |
+| `0x10083dc54` | 332 | method | hidden | `fcdlg::FCStemOptionsPage::OnOK()` | — | none |
+| `0x10083dda0` | 288 | method | hidden | `fcdlg::FCStemOptionsPage::OnSetActive()` | — | none |
+| `0x10083dec0` | 8 | method | hidden | `fcdlg::FCStemOptionsPage::OnInitDialog()` | — | none |
+| `0x10083dec8` | 4 | method | hidden | `fcdlg::FCStemOptionsPage::LoadSettings()` | — | none |
+| `0x10083decc` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x10083dedc` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x10083deec` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x10083def4` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
+| `0x10083defc` | 68 | method | hidden | `KeySymList::GetKeySymListSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | — | 1. `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&` |
+| `0x10083df40` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` |
+| `0x10083dfdc` | 88 | qualified function | hidden | `KeySymListTags::GetInstance()` | — | none |
+| `0x10083e034` | 100 | method | hidden | `KeySymList::SetString(KeySymList&, MarkupElement const&)` | — | 1. `KeySymList&`<br>2. `MarkupElement const&` |
+| `0x10083e098` | 180 | method | hidden | `KeySymList::CreateMarkupMap()` | — | none |
+| `0x10083e14c` | 40 | library | file-local | `std::__1::map<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(KeySymList&, MarkupElement const&), std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, void (*)(KeySymList&, MarkupElement const&)>>>::~map()` | — | — |
+| `0x10083e174` | 424 | method | hidden | `KeySymList::CreateKeySymList(MarkupElement const&, void*)` | — | 1. `MarkupElement const&`<br>2. `void*` |
+| `0x10083e31c` | 180 | method | hidden | `KeySymList::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` | — | 1. `std::__1::basic_ostream<char, std::__1::char_traits<char>>&`<br>2. `edb::eDetailKey const&` |
+| `0x10083e3d0` | 308 | method | hidden | `KeySymList::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short, unsigned short) const` | — | 1. `std::__1::basic_ostream<char, std::__1::char_traits<char>>&`<br>2. `unsigned short`<br>3. `unsigned short`<br>qualifier `const` |
+| `0x10083e504` | 456 | C++ function | hidden | `FixKeySymListTextEncoding_25_3(TEXT_ENCODING)` | — | 1. `TEXT_ENCODING` |
+| `0x10083e6cc` | 164 | library | hidden | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(KeySymList&, MarkupElement const&)>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(KeySymList&, MarkupElement const&)>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(KeySymList&, MarkupElement const&)>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(KeySymList&, MarkupElement const&)>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(KeySymList&, MarkupElement const&)>>>::__emplace_unique_key_args<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>, std::__1::tuple<>>(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>&&, std::__1::tuple<>&&)` | — | — |
+| `0x10083e770` | 108 | library | hidden | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(KeySymList&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(KeySymList&, MarkupElement const&)>, void*>>>> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(KeySymList&, MarkupElement const&)>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(KeySymList&, MarkupElement const&)>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(KeySymList&, MarkupElement const&)>>>::__construct_node<std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>, std::__1::tuple<>>(std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>&&, std::__1::tuple<>&&)` | — | — |
+| `0x10083e7dc` | 76 | library | file-local | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(KeySymList&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(KeySymList&, MarkupElement const&)>, void*>>>>::~unique_ptr()` | — | — |
+| `0x10083e828` | 128 | library | file-local | `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::operator()(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` | — | none<br>qualifier `(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` |
+| `0x10083e8a8` | 184 | static initializer | file-local | `__GLOBAL__sub_I_KeySymListMarkup.cpp` | `void` | none |
 
 ## Cold parts at the end of the code
 

@@ -13,6 +13,7 @@
 | Linkage | hidden 46, file-local 11 |
 | Main owners | `fcdlg::FCHyperContDataDlg` 11, (unqualified) 8, `ahLibFConv::ahMutex` 7, `STGRAF` 6, `edraw::StaffSystemInfo` 3 |
 | Cold parts at the end of the code | 20 (772 bytes) |
+| Signatures | parameter types for 53, return types for 15; see [record layouts](record-layouts.md) |
 | Data placed here | 26 objects: file-local static 22, function-local static 1, typeinfo 1, typeinfo name 1, vtable 1 |
 | Data bytes | 669 exact, plus at most 360 more |
 | Exception tables | 18 (1,924 bytes) |
@@ -21,65 +22,65 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1005e1aa0` | 1,412 | method | hidden | `escrb::ScrbList::krunch(short, short, short, TGRAF&, bool, int, TIMESIG const&, EKeySig const&, int)` |
-| `0x1005e2024` | 192 | method | hidden | `escrb::ScrbList::duranal(TGRAF&, int, TIMESIG const&, int)` |
-| `0x1005e20e4` | 416 | namespace function | file-local | `escrb::FigureStemDirection(TENTRY const*, short, short, EKeySig const&)` |
-| `0x1005e2284` | 84 | method | hidden | `edraw::StaffSystemInfo::seq_music(ENIGMASTATE const&, int, int, MSPEC const&, double, bool, bool, int, int, bool, int)` |
-| `0x1005e22d8` | 11,876 | method | hidden | `edraw::StaffSystemInfo::sEupdate_seq_music(ENIGMASTATE const&, int, int, MSPEC const&, double, bool, bool, int, int, bool, SIMPLE_ENTRY_DATA const&, int)` |
-| `0x1005e513c` | 416 | method | hidden | `StaffSpecRangeList::LoadStaffSpecRangeList(StaffSpec const&, short)` |
-| `0x1005e52dc` | 3,060 | method | hidden | `STGRAF::PrepTgrafsForDrawing(TGRAF&, bool&, ALTERNATENOTATION&, short&, EKeySig&, TIMESIG&, bool*, ENIGMASTATE const&, StaffSpecRangeList const&, MSPEC const&, GFHOLD const&, LayerAttributesList const&, int, int, int, int, int, double, double, bool, int)` |
-| `0x1005e5ed0` | 2,600 | method | hidden | `STGRAF::DrawPercMIDIKeyNumbers(short, short, EKeySig const&)` |
-| `0x1005e68f8` | 2,076 | C++ function | hidden | `DrawClefChanges(short, short, short, int, int, int, MSPEC const&, double, bool, int, int, short, edraw::IMTRACKER const&, StaffSpec const&, bool, GFHOLD const*, edraw::IMTStaffInfo const&, short)` |
-| `0x1005e7114` | 4,668 | method | hidden | `edraw::StaffSystemInfo::sEtask_seq_music(ENIGMASTATE const&, short, short, int, int, MSPEC const&, double, bool, int, int, bool, SIMPLE_ENTRY_DATA const&, eEntryInfo*, int)` |
-| `0x1005e8350` | 1,956 | method | hidden | `TGRAF::ApplyAlternateNotation(TGRAF*, int, int, ALTNOTSTUFF const&, short, short, short, MSPEC const&, StaffSpec const&, EKeySig const&, TIMESIG const&)` |
-| `0x1005e8af4` | 532 | C++ function | file-local | `lpshift_pos(TENTRY*, short, double, double)` |
-| `0x1005e8d08` | 392 | method | hidden | `TGRAF::SetupAlternateNotation(short, short, short, MSPEC const&, EKeySig const&, TIMESIG const&)` |
-| `0x1005e8e90` | 492 | method | hidden | `LTGRAF::ApplyRhythmicNotation(int, int, bool, StaffSpec const&, EKeySig const&)` |
-| `0x1005e907c` | 356 | method | hidden | `TGRAF::ApplyRestNotation(int, int, bool)` |
-| `0x1005e91e0` | 276 | method | hidden | `TGroupInfo::group_scaling(short)` |
-| `0x1005e92f4` | 112 | method | hidden | `StaffSpecRangeList::LoadStaffSpecRangeList(short, short)` |
-| `0x1005e9364` | 608 | template instantiation | hidden | `FinVector<StaffSpecRange>::AddItem(StaffSpecRange const&)` |
-| `0x1005e95c4` | 2,760 | method | hidden | `STGRAF::ApplyVoicingRules(short, short, bool*, GFHOLD const&, TIMESIG const&)` |
-| `0x1005ea08c` | 356 | method | hidden | `STGRAF::ClearPositioningForVoicingLayer(short, short, bool*)` |
-| `0x1005ea1f0` | 112 | method | hidden | `TENTRY::GetTEntryNote(short, TENTRY_ENOTE&) const` |
-| `0x1005ea260` | 104 | method | hidden | `TENTRY::SetTEntryNote(short, TENTRY_ENOTE&)` |
-| `0x1005ea2c8` | 676 | method | hidden | `STGRAF::GetShowVoicingLayer(short, short, bool*)` |
-| `0x1005ea56c` | 120 | constructor | hidden | `STGRAF::STGRAF(short, short, short, edraw::EPageMgr*)` |
-| `0x1005ea5e4` | 68 | destructor | hidden | `TGroupInfo::~TGroupInfo()` |
-| `0x1005ea628` | 136 | library | hidden | `std::__1::pair<std::__1::__tree_iterator<GraphicalTNote, std::__1::__tree_node<GraphicalTNote, void*>*, long>, bool> std::__1::__tree<GraphicalTNote, std::__1::less<GraphicalTNote>, std::__1::allocator<GraphicalTNote>>::__emplace_unique_key_args<GraphicalTNote, GraphicalTNote const&>(GraphicalTNote const&, GraphicalTNote const&)` |
-| `0x1005ea6b0` | 164 | library | hidden | `std::__1::__tree_node_base<void*>*& std::__1::__tree<GraphicalTNote, std::__1::less<GraphicalTNote>, std::__1::allocator<GraphicalTNote>>::__find_equal<GraphicalTNote>(std::__1::__tree_end_node<std::__1::__tree_node_base<void*>*>*&, GraphicalTNote const&)` |
-| `0x1005ea754` | 100 | library | file-local | `std::__1::less<GraphicalTNote>::operator()(GraphicalTNote const&, GraphicalTNote const&) const` |
-| `0x1005ea7b8` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x1005ea7c8` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x1005ea7d8` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x1005ea7e0` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
-| `0x1005ea7e8` | 48 | method | hidden | `fcdlg::UpdateSharedDocSuccessController::SetupLayout(fcdlg::MusicSharingPropertyPageLayout&)` |
-| `0x1005ea818` | 48 | method | hidden | `fcdlg::UpdateUnsharedDocSuccessController::SetupLayout(fcdlg::MusicSharingPropertyPageLayout&)` |
-| `0x1005ea848` | 184 | global variable initializer | file-local | `___cxx_global_var_init` |
-| `0x1005ea900` | 144 | constructor | hidden | `ahLibFConv::ahMutex::ahMutex()` |
-| `0x1005ea990` | 60 | template instantiation | hidden | `void ahLibFConv::deletePtr<ahLibFConv::ahMutex_OpaqueMutexData>(ahLibFConv::ahMutex_OpaqueMutexData*&)` |
-| `0x1005ea9cc` | 4 | constructor | hidden | `ahLibFConv::ahMutex::ahMutex()` |
-| `0x1005ea9d0` | 76 | destructor | hidden | `ahLibFConv::ahMutex::~ahMutex()` |
-| `0x1005eaa1c` | 116 | method | hidden | `ahLibFConv::ahMutex::Unlock()` |
-| `0x1005eaa90` | 4 | destructor | hidden | `ahLibFConv::ahMutex::~ahMutex()` |
-| `0x1005eaa94` | 112 | method | hidden | `ahLibFConv::ahMutex::TryLock()` |
-| `0x1005eab04` | 112 | method | hidden | `ahLibFConv::ahMutex::Lock()` |
-| `0x1005eab74` | 40 | library | file-local | `std::__1::map<unsigned long, std::__1::pair<short, short>, std::__1::less<unsigned long>, std::__1::allocator<std::__1::pair<unsigned long const, std::__1::pair<short, short>>>>::~map()` |
-| `0x1005eab9c` | 156 | constructor | hidden | `fcdlg::FCHyperContDataDlg::FCHyperContDataDlg(EWND)` |
-| `0x1005eac38` | 4 | constructor | hidden | `fcdlg::FCHyperContDataDlg::FCHyperContDataDlg(EWND)` |
-| `0x1005eac3c` | 492 | method | hidden | `fcdlg::FCHyperContDataDlg::OnWM_COMMAND(int, int, long, long)` |
-| `0x1005eae28` | 644 | method | hidden | `fcdlg::FCHyperContDataDlg::UpdateDependencies()` |
-| `0x1005eb0ac` | 188 | method | hidden | `fcdlg::FCHyperContDataDlg::OnListen()` |
-| `0x1005eb168` | 256 | method | hidden | `fcdlg::FCHyperContDataDlg::OnInitDialog()` |
-| `0x1005eb268` | 492 | method | hidden | `fcdlg::FCHyperContDataDlg::PopulateControls(escrb::FCHyperCDRecordState const&)` |
-| `0x1005eb454` | 560 | method | hidden | `fcdlg::FCHyperContDataDlg::OnOK()` |
-| `0x1005eb684` | 100 | method | hidden | `fcdlg::FCHyperContDataDlg::OnCancel()` |
-| `0x1005eb6e8` | 336 | namespace function | file-local | `edlg::ContDataListenProc(EDLG, unsigned int, long, long, void*)` |
-| `0x1005eb838` | 4 | destructor | hidden | `fcdlg::FCHyperContDataDlg::~FCHyperContDataDlg()` |
-| `0x1005eb83c` | 20 | destructor | hidden | `fcdlg::FCHyperContDataDlg::~FCHyperContDataDlg()` |
-| `0x1005eb850` | 752 | static initializer | file-local | `__GLOBAL__sub_I_HyperContDataDlg.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1005e1aa0` | 1,412 | method | hidden | `escrb::ScrbList::krunch(short, short, short, TGRAF&, bool, int, TIMESIG const&, EKeySig const&, int)` | — | 1. `short`<br>2. `short`<br>3. `short`<br>4. `TGRAF&`<br>5. `bool`<br>6. `int`<br>7. `TIMESIG const&` (layout: [TIMESIG](record-layouts.md#layout-TIMESIG))<br>8. `EKeySig const&`<br>9. `int` |
+| `0x1005e2024` | 192 | method | hidden | `escrb::ScrbList::duranal(TGRAF&, int, TIMESIG const&, int)` | — | 1. `TGRAF&`<br>2. `int`<br>3. `TIMESIG const&` (layout: [TIMESIG](record-layouts.md#layout-TIMESIG))<br>4. `int` |
+| `0x1005e20e4` | 416 | namespace function | file-local | `escrb::FigureStemDirection(TENTRY const*, short, short, EKeySig const&)` | — | 1. `TENTRY const*`<br>2. `short`<br>3. `short`<br>4. `EKeySig const&` |
+| `0x1005e2284` | 84 | method | hidden | `edraw::StaffSystemInfo::seq_music(ENIGMASTATE const&, int, int, MSPEC const&, double, bool, bool, int, int, bool, int)` | — | 1. `ENIGMASTATE const&`<br>2. `int`<br>3. `int`<br>4. `MSPEC const&` (layout: [MSPEC](record-layouts.md#layout-MSPEC))<br>5. `double`<br>6. `bool`<br>7. `bool`<br>8. `int`<br>9. `int`<br>10. `bool`<br>11. `int` |
+| `0x1005e22d8` | 11,876 | method | hidden | `edraw::StaffSystemInfo::sEupdate_seq_music(ENIGMASTATE const&, int, int, MSPEC const&, double, bool, bool, int, int, bool, SIMPLE_ENTRY_DATA const&, int)` | — | 1. `ENIGMASTATE const&`<br>2. `int`<br>3. `int`<br>4. `MSPEC const&` (layout: [MSPEC](record-layouts.md#layout-MSPEC))<br>5. `double`<br>6. `bool`<br>7. `bool`<br>8. `int`<br>9. `int`<br>10. `bool`<br>11. `SIMPLE_ENTRY_DATA const&`<br>12. `int` |
+| `0x1005e513c` | 416 | method | hidden | `StaffSpecRangeList::LoadStaffSpecRangeList(StaffSpec const&, short)` | — | 1. `StaffSpec const&`<br>2. `short` |
+| `0x1005e52dc` | 3,060 | method | hidden | `STGRAF::PrepTgrafsForDrawing(TGRAF&, bool&, ALTERNATENOTATION&, short&, EKeySig&, TIMESIG&, bool*, ENIGMASTATE const&, StaffSpecRangeList const&, MSPEC const&, GFHOLD const&, LayerAttributesList const&, int, int, int, int, int, double, double, bool, int)` | — | 1. `TGRAF&`<br>2. `bool&`<br>3. `ALTERNATENOTATION&`<br>4. `short&`<br>5. `EKeySig&`<br>6. `TIMESIG&` (layout: [TIMESIG](record-layouts.md#layout-TIMESIG))<br>7. `bool*`<br>8. `ENIGMASTATE const&`<br>9. `StaffSpecRangeList const&`<br>10. `MSPEC const&` (layout: [MSPEC](record-layouts.md#layout-MSPEC))<br>11. `GFHOLD const&`<br>12. `LayerAttributesList const&`<br>13. `int`<br>14. `int`<br>15. `int`<br>16. `int`<br>17. `int`<br>18. `double`<br>19. `double`<br>20. `bool`<br>21. `int` |
+| `0x1005e5ed0` | 2,600 | method | hidden | `STGRAF::DrawPercMIDIKeyNumbers(short, short, EKeySig const&)` | — | 1. `short`<br>2. `short`<br>3. `EKeySig const&` |
+| `0x1005e68f8` | 2,076 | C++ function | hidden | `DrawClefChanges(short, short, short, int, int, int, MSPEC const&, double, bool, int, int, short, edraw::IMTRACKER const&, StaffSpec const&, bool, GFHOLD const*, edraw::IMTStaffInfo const&, short)` | — | 1. `short`<br>2. `short`<br>3. `short`<br>4. `int`<br>5. `int`<br>6. `int`<br>7. `MSPEC const&` (layout: [MSPEC](record-layouts.md#layout-MSPEC))<br>8. `double`<br>9. `bool`<br>10. `int`<br>11. `int`<br>12. `short`<br>13. `edraw::IMTRACKER const&`<br>14. `StaffSpec const&`<br>15. `bool`<br>16. `GFHOLD const*`<br>17. `edraw::IMTStaffInfo const&`<br>18. `short` |
+| `0x1005e7114` | 4,668 | method | hidden | `edraw::StaffSystemInfo::sEtask_seq_music(ENIGMASTATE const&, short, short, int, int, MSPEC const&, double, bool, int, int, bool, SIMPLE_ENTRY_DATA const&, eEntryInfo*, int)` | — | 1. `ENIGMASTATE const&`<br>2. `short`<br>3. `short`<br>4. `int`<br>5. `int`<br>6. `MSPEC const&` (layout: [MSPEC](record-layouts.md#layout-MSPEC))<br>7. `double`<br>8. `bool`<br>9. `int`<br>10. `int`<br>11. `bool`<br>12. `SIMPLE_ENTRY_DATA const&`<br>13. `eEntryInfo*`<br>14. `int` |
+| `0x1005e8350` | 1,956 | method | hidden | `TGRAF::ApplyAlternateNotation(TGRAF*, int, int, ALTNOTSTUFF const&, short, short, short, MSPEC const&, StaffSpec const&, EKeySig const&, TIMESIG const&)` | — | 1. `TGRAF*`<br>2. `int`<br>3. `int`<br>4. `ALTNOTSTUFF const&`<br>5. `short`<br>6. `short`<br>7. `short`<br>8. `MSPEC const&` (layout: [MSPEC](record-layouts.md#layout-MSPEC))<br>9. `StaffSpec const&`<br>10. `EKeySig const&`<br>11. `TIMESIG const&` (layout: [TIMESIG](record-layouts.md#layout-TIMESIG)) |
+| `0x1005e8af4` | 532 | C++ function | file-local | `lpshift_pos(TENTRY*, short, double, double)` | — | 1. `TENTRY*`<br>2. `short`<br>3. `double`<br>4. `double` |
+| `0x1005e8d08` | 392 | method | hidden | `TGRAF::SetupAlternateNotation(short, short, short, MSPEC const&, EKeySig const&, TIMESIG const&)` | — | 1. `short`<br>2. `short`<br>3. `short`<br>4. `MSPEC const&` (layout: [MSPEC](record-layouts.md#layout-MSPEC))<br>5. `EKeySig const&`<br>6. `TIMESIG const&` (layout: [TIMESIG](record-layouts.md#layout-TIMESIG)) |
+| `0x1005e8e90` | 492 | method | hidden | `LTGRAF::ApplyRhythmicNotation(int, int, bool, StaffSpec const&, EKeySig const&)` | — | 1. `int`<br>2. `int`<br>3. `bool`<br>4. `StaffSpec const&`<br>5. `EKeySig const&` |
+| `0x1005e907c` | 356 | method | hidden | `TGRAF::ApplyRestNotation(int, int, bool)` | — | 1. `int`<br>2. `int`<br>3. `bool` |
+| `0x1005e91e0` | 276 | method | hidden | `TGroupInfo::group_scaling(short)` | — | 1. `short` |
+| `0x1005e92f4` | 112 | method | hidden | `StaffSpecRangeList::LoadStaffSpecRangeList(short, short)` | — | 1. `short`<br>2. `short` |
+| `0x1005e9364` | 608 | template instantiation | hidden | `FinVector<StaffSpecRange>::AddItem(StaffSpecRange const&)` | — | 1. `StaffSpecRange const&` |
+| `0x1005e95c4` | 2,760 | method | hidden | `STGRAF::ApplyVoicingRules(short, short, bool*, GFHOLD const&, TIMESIG const&)` | — | 1. `short`<br>2. `short`<br>3. `bool*`<br>4. `GFHOLD const&`<br>5. `TIMESIG const&` (layout: [TIMESIG](record-layouts.md#layout-TIMESIG)) |
+| `0x1005ea08c` | 356 | method | hidden | `STGRAF::ClearPositioningForVoicingLayer(short, short, bool*)` | — | 1. `short`<br>2. `short`<br>3. `bool*` |
+| `0x1005ea1f0` | 112 | method | hidden | `TENTRY::GetTEntryNote(short, TENTRY_ENOTE&) const` | — | 1. `short`<br>2. `TENTRY_ENOTE&`<br>qualifier `const` |
+| `0x1005ea260` | 104 | method | hidden | `TENTRY::SetTEntryNote(short, TENTRY_ENOTE&)` | — | 1. `short`<br>2. `TENTRY_ENOTE&` |
+| `0x1005ea2c8` | 676 | method | hidden | `STGRAF::GetShowVoicingLayer(short, short, bool*)` | — | 1. `short`<br>2. `short`<br>3. `bool*` |
+| `0x1005ea56c` | 120 | constructor | hidden | `STGRAF::STGRAF(short, short, short, edraw::EPageMgr*)` | none (constructor) | 1. `short`<br>2. `short`<br>3. `short`<br>4. `edraw::EPageMgr*` |
+| `0x1005ea5e4` | 68 | destructor | hidden | `TGroupInfo::~TGroupInfo()` | none (destructor) | none |
+| `0x1005ea628` | 136 | library | hidden | `std::__1::pair<std::__1::__tree_iterator<GraphicalTNote, std::__1::__tree_node<GraphicalTNote, void*>*, long>, bool> std::__1::__tree<GraphicalTNote, std::__1::less<GraphicalTNote>, std::__1::allocator<GraphicalTNote>>::__emplace_unique_key_args<GraphicalTNote, GraphicalTNote const&>(GraphicalTNote const&, GraphicalTNote const&)` | `std::__1::pair<std::__1::__tree_iterator<GraphicalTNote, std::__1::__tree_node<GraphicalTNote, void*>*, long>, bool>` | 1. `GraphicalTNote const&`<br>2. `GraphicalTNote const&` |
+| `0x1005ea6b0` | 164 | library | hidden | `std::__1::__tree_node_base<void*>*& std::__1::__tree<GraphicalTNote, std::__1::less<GraphicalTNote>, std::__1::allocator<GraphicalTNote>>::__find_equal<GraphicalTNote>(std::__1::__tree_end_node<std::__1::__tree_node_base<void*>*>*&, GraphicalTNote const&)` | `std::__1::__tree_node_base<void*>*&` | 1. `std::__1::__tree_end_node<std::__1::__tree_node_base<void*>*>*&`<br>2. `GraphicalTNote const&` |
+| `0x1005ea754` | 100 | library | file-local | `std::__1::less<GraphicalTNote>::operator()(GraphicalTNote const&, GraphicalTNote const&) const` | — | none<br>qualifier `(GraphicalTNote const&, GraphicalTNote const&) const` |
+| `0x1005ea7b8` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x1005ea7c8` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x1005ea7d8` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x1005ea7e0` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
+| `0x1005ea7e8` | 48 | method | hidden | `fcdlg::UpdateSharedDocSuccessController::SetupLayout(fcdlg::MusicSharingPropertyPageLayout&)` | — | 1. `fcdlg::MusicSharingPropertyPageLayout&` |
+| `0x1005ea818` | 48 | method | hidden | `fcdlg::UpdateUnsharedDocSuccessController::SetupLayout(fcdlg::MusicSharingPropertyPageLayout&)` | — | 1. `fcdlg::MusicSharingPropertyPageLayout&` |
+| `0x1005ea848` | 184 | global variable initializer | file-local | `___cxx_global_var_init` | `void` | none |
+| `0x1005ea900` | 144 | constructor | hidden | `ahLibFConv::ahMutex::ahMutex()` | none (constructor) | none |
+| `0x1005ea990` | 60 | template instantiation | hidden | `void ahLibFConv::deletePtr<ahLibFConv::ahMutex_OpaqueMutexData>(ahLibFConv::ahMutex_OpaqueMutexData*&)` | `void` | 1. `ahLibFConv::ahMutex_OpaqueMutexData*&` |
+| `0x1005ea9cc` | 4 | constructor | hidden | `ahLibFConv::ahMutex::ahMutex()` | none (constructor) | none |
+| `0x1005ea9d0` | 76 | destructor | hidden | `ahLibFConv::ahMutex::~ahMutex()` | none (destructor) | none |
+| `0x1005eaa1c` | 116 | method | hidden | `ahLibFConv::ahMutex::Unlock()` | — | none |
+| `0x1005eaa90` | 4 | destructor | hidden | `ahLibFConv::ahMutex::~ahMutex()` | none (destructor) | none |
+| `0x1005eaa94` | 112 | method | hidden | `ahLibFConv::ahMutex::TryLock()` | — | none |
+| `0x1005eab04` | 112 | method | hidden | `ahLibFConv::ahMutex::Lock()` | — | none |
+| `0x1005eab74` | 40 | library | file-local | `std::__1::map<unsigned long, std::__1::pair<short, short>, std::__1::less<unsigned long>, std::__1::allocator<std::__1::pair<unsigned long const, std::__1::pair<short, short>>>>::~map()` | — | none |
+| `0x1005eab9c` | 156 | constructor | hidden | `fcdlg::FCHyperContDataDlg::FCHyperContDataDlg(EWND)` | none (constructor) | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
+| `0x1005eac38` | 4 | constructor | hidden | `fcdlg::FCHyperContDataDlg::FCHyperContDataDlg(EWND)` | none (constructor) | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
+| `0x1005eac3c` | 492 | method | hidden | `fcdlg::FCHyperContDataDlg::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
+| `0x1005eae28` | 644 | method | hidden | `fcdlg::FCHyperContDataDlg::UpdateDependencies()` | — | none |
+| `0x1005eb0ac` | 188 | method | hidden | `fcdlg::FCHyperContDataDlg::OnListen()` | — | none |
+| `0x1005eb168` | 256 | method | hidden | `fcdlg::FCHyperContDataDlg::OnInitDialog()` | — | none |
+| `0x1005eb268` | 492 | method | hidden | `fcdlg::FCHyperContDataDlg::PopulateControls(escrb::FCHyperCDRecordState const&)` | — | 1. `escrb::FCHyperCDRecordState const&` |
+| `0x1005eb454` | 560 | method | hidden | `fcdlg::FCHyperContDataDlg::OnOK()` | — | none |
+| `0x1005eb684` | 100 | method | hidden | `fcdlg::FCHyperContDataDlg::OnCancel()` | — | none |
+| `0x1005eb6e8` | 336 | namespace function | file-local | `edlg::ContDataListenProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x1005eb838` | 4 | destructor | hidden | `fcdlg::FCHyperContDataDlg::~FCHyperContDataDlg()` | none (destructor) | none |
+| `0x1005eb83c` | 20 | destructor | hidden | `fcdlg::FCHyperContDataDlg::~FCHyperContDataDlg()` | none (destructor) | none |
+| `0x1005eb850` | 752 | static initializer | file-local | `__GLOBAL__sub_I_HyperContDataDlg.cpp` | `void` | none |
 
 ## Cold parts at the end of the code
 

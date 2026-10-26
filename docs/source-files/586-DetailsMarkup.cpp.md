@@ -13,6 +13,7 @@
 | Linkage | hidden 5, file-local 2 |
 | Main owners | `DetailsMarkupWriter` 4, (unqualified) 2, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 7, return types for 3; see [record layouts](record-layouts.md) |
 | Data placed here | 59 objects: file-local static 58, qualified variable 1 |
 | Data bytes | 0 exact, plus at most 1,233 more |
 | Exception tables | 2 (44 bytes) |
@@ -21,15 +22,15 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1009d5a78` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` |
-| `0x1009d5b14` | 3,812 | constructor | hidden | `DetailsMarkupWriter::DetailsMarkupWriter()` |
-| `0x1009d69f8` | 4 | constructor | hidden | `DetailsMarkupWriter::DetailsMarkupWriter()` |
-| `0x1009d69fc` | 184 | method | hidden | `DetailsMarkupWriter::WriteDetails(std::__1::basic_ofstream<char, std::__1::char_traits<char>>&)` |
-| `0x1009d6ab4` | 224 | method | hidden | `DetailsMarkupWriter::StreamTag(short, std::__1::basic_ofstream<char, std::__1::char_traits<char>>&)` |
-| `0x1009d6b94` | 104 | C++ function | hidden | `IsEntryDetailTag(short)` |
-| `0x1009d6bfc` | 2,068 | static initializer | file-local | `__GLOBAL__sub_I_DetailsMarkup.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1009d5a78` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` |
+| `0x1009d5b14` | 3,812 | constructor | hidden | `DetailsMarkupWriter::DetailsMarkupWriter()` | none (constructor) | none |
+| `0x1009d69f8` | 4 | constructor | hidden | `DetailsMarkupWriter::DetailsMarkupWriter()` | none (constructor) | none |
+| `0x1009d69fc` | 184 | method | hidden | `DetailsMarkupWriter::WriteDetails(std::__1::basic_ofstream<char, std::__1::char_traits<char>>&)` | — | 1. `std::__1::basic_ofstream<char, std::__1::char_traits<char>>&` |
+| `0x1009d6ab4` | 224 | method | hidden | `DetailsMarkupWriter::StreamTag(short, std::__1::basic_ofstream<char, std::__1::char_traits<char>>&)` | — | 1. `short`<br>2. `std::__1::basic_ofstream<char, std::__1::char_traits<char>>&` |
+| `0x1009d6b94` | 104 | C++ function | hidden | `IsEntryDetailTag(short)` | — | 1. `short` |
+| `0x1009d6bfc` | 2,068 | static initializer | file-local | `__GLOBAL__sub_I_DetailsMarkup.cpp` | `void` | none |
 
 ## Data in binary order
 

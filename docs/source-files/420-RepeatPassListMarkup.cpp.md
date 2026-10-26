@@ -13,6 +13,7 @@
 | Linkage | hidden 8, file-local 3 |
 | Main owners | `RepeatPassList` 7, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1, `RepeatPassListTags` 1, `std::__1` 1, (unqualified) 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 10, return types for 1; see [record layouts](record-layouts.md) |
 | Data placed here | 5 objects: file-local static 1, function-local static 1, qualified variable 2, static member 1 |
 | Data bytes | 0 exact, plus at most 136 more |
 | Exception tables | 5 (124 bytes) |
@@ -21,19 +22,19 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1007053ac` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` |
-| `0x100705448` | 88 | qualified function | hidden | `RepeatPassListTags::GetInstance()` |
-| `0x1007054a0` | 68 | method | hidden | `RepeatPassList::GetRepeatPassListSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` |
-| `0x1007054e4` | 180 | method | hidden | `RepeatPassList::CreateMarkupMap()` |
-| `0x100705598` | 40 | library | file-local | `std::__1::map<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(short*, MarkupElement const&), std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, void (*)(short*, MarkupElement const&)>>>::~map()` |
-| `0x1007055c0` | 72 | method | hidden | `RepeatPassList::SetAct(short*, MarkupElement const&)` |
-| `0x100705608` | 228 | method | hidden | `RepeatPassList::SaveActuatorsFromMarkup(MarkupElement const&, short, short)` |
-| `0x1007056ec` | 148 | method | hidden | `RepeatPassList::CreateRepeatPassList(MarkupElement const&, void*)` |
-| `0x100705780` | 204 | method | hidden | `RepeatPassList::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` |
-| `0x10070584c` | 304 | method | hidden | `RepeatPassList::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short, short const*, int)` |
-| `0x10070597c` | 236 | static initializer | file-local | `__GLOBAL__sub_I_RepeatPassListMarkup.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1007053ac` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` |
+| `0x100705448` | 88 | qualified function | hidden | `RepeatPassListTags::GetInstance()` | — | none |
+| `0x1007054a0` | 68 | method | hidden | `RepeatPassList::GetRepeatPassListSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | — | 1. `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&` |
+| `0x1007054e4` | 180 | method | hidden | `RepeatPassList::CreateMarkupMap()` | — | none |
+| `0x100705598` | 40 | library | file-local | `std::__1::map<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(short*, MarkupElement const&), std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, void (*)(short*, MarkupElement const&)>>>::~map()` | — | — |
+| `0x1007055c0` | 72 | method | hidden | `RepeatPassList::SetAct(short*, MarkupElement const&)` | — | 1. `short*`<br>2. `MarkupElement const&` |
+| `0x100705608` | 228 | method | hidden | `RepeatPassList::SaveActuatorsFromMarkup(MarkupElement const&, short, short)` | — | 1. `MarkupElement const&`<br>2. `short`<br>3. `short` |
+| `0x1007056ec` | 148 | method | hidden | `RepeatPassList::CreateRepeatPassList(MarkupElement const&, void*)` | — | 1. `MarkupElement const&`<br>2. `void*` |
+| `0x100705780` | 204 | method | hidden | `RepeatPassList::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | — | 1. `std::__1::basic_ostream<char, std::__1::char_traits<char>>&`<br>2. `edb::eOtherKey const&` |
+| `0x10070584c` | 304 | method | hidden | `RepeatPassList::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short, short const*, int)` | — | 1. `std::__1::basic_ostream<char, std::__1::char_traits<char>>&`<br>2. `unsigned short`<br>3. `short const*`<br>4. `int` |
+| `0x10070597c` | 236 | static initializer | file-local | `__GLOBAL__sub_I_RepeatPassListMarkup.cpp` | `void` | none |
 
 ## Data in binary order
 

@@ -13,6 +13,7 @@
 | Linkage | hidden 47, file-local 1 |
 | Main owners | `fcdlg::FCVSTAUSetupDialog` 28, `VSTAUSetupGlue` 16, (unqualified) 3, `VSTAUSetupState` 1 |
 | Cold parts at the end of the code | 1 (64 bytes) |
+| Signatures | parameter types for 48, return types for 9; see [record layouts](record-layouts.md) |
 | Data placed here | 29 objects: file-local static 21, function-local static 1, guard variable 1, typeinfo 2, typeinfo name 2, vtable 2 |
 | Data bytes | 822 exact, plus at most 1,888 more |
 | Exception tables | 17 (772 bytes) |
@@ -21,56 +22,56 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x100712320` | 144 | method | hidden | `fcdlg::FCVSTAUSetupDialog::GetInstance()` |
-| `0x1007123b0` | 4 | destructor | hidden | `fcdlg::FCVSTAUSetupDialog::~FCVSTAUSetupDialog()` |
-| `0x1007123b4` | 52 | constructor | hidden | `VSTAUSetupGlue::VSTAUSetupGlue()` |
-| `0x1007123e8` | 16 | destructor | hidden | `VSTAUSetupGlue::~VSTAUSetupGlue()` |
-| `0x1007123f8` | 4 | destructor | hidden | `VSTAUSetupGlue::~VSTAUSetupGlue()` |
-| `0x1007123fc` | 8 | method | hidden | `VSTAUSetupGlue::BankHoldsSMSS(short)` |
-| `0x100712404` | 396 | method | hidden | `VSTAUSetupGlue::OnBankInstPopup(short, int, FinUString const&)` |
-| `0x100712590` | 68 | method | hidden | `VSTAUSetupGlue::UnloadPlayerFromBank(short)` |
-| `0x1007125d4` | 8 | method | hidden | `VSTAUSetupGlue::OnBankInstEdit(short)` |
-| `0x1007125dc` | 208 | method | hidden | `VSTAUSetupGlue::OnBankFxPopup(short, int, FinUString const&)` |
-| `0x1007126ac` | 112 | method | hidden | `VSTAUSetupGlue::OnBankFxEdit(short)` |
-| `0x10071271c` | 208 | method | hidden | `VSTAUSetupGlue::OnFinalFxPopup(int, int, FinUString const&)` |
-| `0x1007127ec` | 104 | method | hidden | `VSTAUSetupGlue::OnFinalFxEdit(int)` |
-| `0x100712854` | 16 | method | hidden | `VSTAUSetupGlue::OnBankVolume(short, float)` |
-| `0x100712864` | 16 | method | hidden | `VSTAUSetupGlue::OnFinalMixVolume(float)` |
-| `0x100712874` | 16 | method | hidden | `VSTAUSetupGlue::OnBankFxBypass(short, bool)` |
-| `0x100712884` | 16 | method | hidden | `VSTAUSetupGlue::OnFinalFxBypass(int, bool)` |
-| `0x100712894` | 1,096 | method | hidden | `VSTAUSetupGlue::SynchSetupStateToHost(VSTAUSetupState*, UPopupMenu*, UPopupMenu*, std::__1::shared_ptr<FxInfoSet>)` |
-| `0x100712cdc` | 316 | constructor | hidden | `fcdlg::FCVSTAUSetupDialog::FCVSTAUSetupDialog()` |
-| `0x100712e18` | 724 | method | hidden | `fcdlg::FCVSTAUSetupDialog::OnWM_COMMAND(int, int, long, long)` |
-| `0x1007130ec` | 464 | method | hidden | `fcdlg::FCVSTAUSetupDialog::OnBankInstPopup(short)` |
-| `0x1007132bc` | 476 | method | hidden | `fcdlg::FCVSTAUSetupDialog::OnBankFxPopup(short)` |
-| `0x100713498` | 204 | method | hidden | `fcdlg::FCVSTAUSetupDialog::OnBankVolumeSlider(short, int)` |
-| `0x100713564` | 108 | method | hidden | `fcdlg::FCVSTAUSetupDialog::OnBankClip(short)` |
-| `0x1007135d0` | 488 | method | hidden | `fcdlg::FCVSTAUSetupDialog::OnFinalFxPopup(int)` |
-| `0x1007137b8` | 208 | method | hidden | `fcdlg::FCVSTAUSetupDialog::OnFinalMixVolumeSlider(int)` |
-| `0x100713888` | 64 | method | hidden | `fcdlg::FCVSTAUSetupDialog::OnFinalMixClip()` |
-| `0x1007138c8` | 84 | method | hidden | `fcdlg::FCVSTAUSetupDialog::OnMSG(unsigned int, long, long)` |
-| `0x10071391c` | 220 | method | hidden | `fcdlg::FCVSTAUSetupDialog::CheckClipping()` |
-| `0x1007139f8` | 424 | method | hidden | `fcdlg::FCVSTAUSetupDialog::OnInitDialog()` |
-| `0x100713ba0` | 184 | method | hidden | `fcdlg::FCVSTAUSetupDialog::EmptyAllPopups()` |
-| `0x100713c58` | 280 | method | hidden | `fcdlg::FCVSTAUSetupDialog::SetupDialog()` |
-| `0x100713d70` | 376 | method | hidden | `fcdlg::FCVSTAUSetupDialog::SetupPlugListFromGlue()` |
-| `0x100713ee8` | 612 | method | hidden | `fcdlg::FCVSTAUSetupDialog::SetupFromInternalState()` |
-| `0x10071414c` | 8 | method | hidden | `fcdlg::FCVSTAUSetupDialog::SetupDialogGlue(VSTAUSetupGlue*)` |
-| `0x100714154` | 276 | method | hidden | `fcdlg::FCVSTAUSetupDialog::SetMasterVolumeSlider(float)` |
-| `0x100714268` | 124 | method | hidden | `fcdlg::FCVSTAUSetupDialog::RemoteSetMasterVolume(float)` |
-| `0x1007142e4` | 64 | C++ function | hidden | `SetPopupIndexByString(UPopupMenu&, unsigned short const*)` |
-| `0x100714324` | 240 | method | hidden | `fcdlg::FCVSTAUSetupDialog::UpdateDependencies()` |
-| `0x100714414` | 148 | method | hidden | `fcdlg::FCVSTAUSetupDialog::OnOK()` |
-| `0x1007144a8` | 4 | method | hidden | `fcdlg::FCVSTAUSetupDialog::OnCancel()` |
-| `0x1007144ac` | 172 | method | hidden | `fcdlg::FCVSTAUSetupDialog::SetImageViewImage(short, bool)` |
-| `0x100714558` | 44 | method | hidden | `fcdlg::FCVSTAUSetupDialog::Synchronize()` |
-| `0x100714584` | 204 | C++ function | hidden | `FindPopupIndexOfString(UPopupMenu const&, unsigned short const*)` |
-| `0x100714650` | 20 | destructor | hidden | `fcdlg::FCVSTAUSetupDialog::~FCVSTAUSetupDialog()` |
-| `0x100714664` | 116 | destructor | hidden | `fcdlg::FCVSTAUSetupDialog::~FCVSTAUSetupDialog()` |
-| `0x1007146d8` | 272 | constructor | hidden | `VSTAUSetupState::VSTAUSetupState()` |
-| `0x1007147e8` | 552 | static initializer | file-local | `__GLOBAL__sub_I_VSTAUSetupDlg.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100712320` | 144 | method | hidden | `fcdlg::FCVSTAUSetupDialog::GetInstance()` | — | none |
+| `0x1007123b0` | 4 | destructor | hidden | `fcdlg::FCVSTAUSetupDialog::~FCVSTAUSetupDialog()` | none (destructor) | none |
+| `0x1007123b4` | 52 | constructor | hidden | `VSTAUSetupGlue::VSTAUSetupGlue()` | none (constructor) | none |
+| `0x1007123e8` | 16 | destructor | hidden | `VSTAUSetupGlue::~VSTAUSetupGlue()` | none (destructor) | none |
+| `0x1007123f8` | 4 | destructor | hidden | `VSTAUSetupGlue::~VSTAUSetupGlue()` | none (destructor) | none |
+| `0x1007123fc` | 8 | method | hidden | `VSTAUSetupGlue::BankHoldsSMSS(short)` | — | 1. `short` |
+| `0x100712404` | 396 | method | hidden | `VSTAUSetupGlue::OnBankInstPopup(short, int, FinUString const&)` | — | 1. `short`<br>2. `int`<br>3. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString)) |
+| `0x100712590` | 68 | method | hidden | `VSTAUSetupGlue::UnloadPlayerFromBank(short)` | — | 1. `short` |
+| `0x1007125d4` | 8 | method | hidden | `VSTAUSetupGlue::OnBankInstEdit(short)` | — | 1. `short` |
+| `0x1007125dc` | 208 | method | hidden | `VSTAUSetupGlue::OnBankFxPopup(short, int, FinUString const&)` | — | 1. `short`<br>2. `int`<br>3. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString)) |
+| `0x1007126ac` | 112 | method | hidden | `VSTAUSetupGlue::OnBankFxEdit(short)` | — | 1. `short` |
+| `0x10071271c` | 208 | method | hidden | `VSTAUSetupGlue::OnFinalFxPopup(int, int, FinUString const&)` | — | 1. `int`<br>2. `int`<br>3. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString)) |
+| `0x1007127ec` | 104 | method | hidden | `VSTAUSetupGlue::OnFinalFxEdit(int)` | — | 1. `int` |
+| `0x100712854` | 16 | method | hidden | `VSTAUSetupGlue::OnBankVolume(short, float)` | — | 1. `short`<br>2. `float` |
+| `0x100712864` | 16 | method | hidden | `VSTAUSetupGlue::OnFinalMixVolume(float)` | — | 1. `float` |
+| `0x100712874` | 16 | method | hidden | `VSTAUSetupGlue::OnBankFxBypass(short, bool)` | — | 1. `short`<br>2. `bool` |
+| `0x100712884` | 16 | method | hidden | `VSTAUSetupGlue::OnFinalFxBypass(int, bool)` | — | 1. `int`<br>2. `bool` |
+| `0x100712894` | 1,096 | method | hidden | `VSTAUSetupGlue::SynchSetupStateToHost(VSTAUSetupState*, UPopupMenu*, UPopupMenu*, std::__1::shared_ptr<FxInfoSet>)` | — | 1. `VSTAUSetupState*`<br>2. `UPopupMenu*`<br>3. `UPopupMenu*`<br>4. `std::__1::shared_ptr<FxInfoSet>` |
+| `0x100712cdc` | 316 | constructor | hidden | `fcdlg::FCVSTAUSetupDialog::FCVSTAUSetupDialog()` | none (constructor) | none |
+| `0x100712e18` | 724 | method | hidden | `fcdlg::FCVSTAUSetupDialog::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
+| `0x1007130ec` | 464 | method | hidden | `fcdlg::FCVSTAUSetupDialog::OnBankInstPopup(short)` | — | 1. `short` |
+| `0x1007132bc` | 476 | method | hidden | `fcdlg::FCVSTAUSetupDialog::OnBankFxPopup(short)` | — | 1. `short` |
+| `0x100713498` | 204 | method | hidden | `fcdlg::FCVSTAUSetupDialog::OnBankVolumeSlider(short, int)` | — | 1. `short`<br>2. `int` |
+| `0x100713564` | 108 | method | hidden | `fcdlg::FCVSTAUSetupDialog::OnBankClip(short)` | — | 1. `short` |
+| `0x1007135d0` | 488 | method | hidden | `fcdlg::FCVSTAUSetupDialog::OnFinalFxPopup(int)` | — | 1. `int` |
+| `0x1007137b8` | 208 | method | hidden | `fcdlg::FCVSTAUSetupDialog::OnFinalMixVolumeSlider(int)` | — | 1. `int` |
+| `0x100713888` | 64 | method | hidden | `fcdlg::FCVSTAUSetupDialog::OnFinalMixClip()` | — | none |
+| `0x1007138c8` | 84 | method | hidden | `fcdlg::FCVSTAUSetupDialog::OnMSG(unsigned int, long, long)` | — | 1. `unsigned int`<br>2. `long`<br>3. `long` |
+| `0x10071391c` | 220 | method | hidden | `fcdlg::FCVSTAUSetupDialog::CheckClipping()` | — | none |
+| `0x1007139f8` | 424 | method | hidden | `fcdlg::FCVSTAUSetupDialog::OnInitDialog()` | — | none |
+| `0x100713ba0` | 184 | method | hidden | `fcdlg::FCVSTAUSetupDialog::EmptyAllPopups()` | — | none |
+| `0x100713c58` | 280 | method | hidden | `fcdlg::FCVSTAUSetupDialog::SetupDialog()` | — | none |
+| `0x100713d70` | 376 | method | hidden | `fcdlg::FCVSTAUSetupDialog::SetupPlugListFromGlue()` | — | none |
+| `0x100713ee8` | 612 | method | hidden | `fcdlg::FCVSTAUSetupDialog::SetupFromInternalState()` | — | none |
+| `0x10071414c` | 8 | method | hidden | `fcdlg::FCVSTAUSetupDialog::SetupDialogGlue(VSTAUSetupGlue*)` | — | 1. `VSTAUSetupGlue*` |
+| `0x100714154` | 276 | method | hidden | `fcdlg::FCVSTAUSetupDialog::SetMasterVolumeSlider(float)` | — | 1. `float` |
+| `0x100714268` | 124 | method | hidden | `fcdlg::FCVSTAUSetupDialog::RemoteSetMasterVolume(float)` | — | 1. `float` |
+| `0x1007142e4` | 64 | C++ function | hidden | `SetPopupIndexByString(UPopupMenu&, unsigned short const*)` | — | 1. `UPopupMenu&`<br>2. `unsigned short const*` |
+| `0x100714324` | 240 | method | hidden | `fcdlg::FCVSTAUSetupDialog::UpdateDependencies()` | — | none |
+| `0x100714414` | 148 | method | hidden | `fcdlg::FCVSTAUSetupDialog::OnOK()` | — | none |
+| `0x1007144a8` | 4 | method | hidden | `fcdlg::FCVSTAUSetupDialog::OnCancel()` | — | none |
+| `0x1007144ac` | 172 | method | hidden | `fcdlg::FCVSTAUSetupDialog::SetImageViewImage(short, bool)` | — | 1. `short`<br>2. `bool` |
+| `0x100714558` | 44 | method | hidden | `fcdlg::FCVSTAUSetupDialog::Synchronize()` | — | none |
+| `0x100714584` | 204 | C++ function | hidden | `FindPopupIndexOfString(UPopupMenu const&, unsigned short const*)` | — | 1. `UPopupMenu const&`<br>2. `unsigned short const*` |
+| `0x100714650` | 20 | destructor | hidden | `fcdlg::FCVSTAUSetupDialog::~FCVSTAUSetupDialog()` | none (destructor) | none |
+| `0x100714664` | 116 | destructor | hidden | `fcdlg::FCVSTAUSetupDialog::~FCVSTAUSetupDialog()` | none (destructor) | none |
+| `0x1007146d8` | 272 | constructor | hidden | `VSTAUSetupState::VSTAUSetupState()` | none (constructor) | none |
+| `0x1007147e8` | 552 | static initializer | file-local | `__GLOBAL__sub_I_VSTAUSetupDlg.cpp` | `void` | none |
 
 ## Cold parts at the end of the code
 

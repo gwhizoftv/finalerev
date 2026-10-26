@@ -13,6 +13,7 @@
 | Linkage | hidden 4, file-local 2 |
 | Main owners | `edlg` 4, (unqualified) 2 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 6, return types for 1; see [record layouts](record-layouts.md) |
 | Data placed here | 24 objects: file-local static 24 |
 | Data bytes | 0 exact, plus at most 392 more |
 | Exception tables | 3 (176 bytes) |
@@ -21,14 +22,14 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x10001960c` | 172 | C++ function | hidden | `DoProgramOptions()` |
-| `0x1000196b8` | 620 | namespace function | hidden | `edlg::SetEDLGItemFolder(EDLG, short, EFOLDER)` |
-| `0x100019924` | 64 | namespace function | hidden | `edlg::SetEDLGItemFullPath(EDLG, short, FSRef const&)` |
-| `0x100019964` | 60 | namespace function | hidden | `edlg::SetEDLGItemFullPath(EDLG, short, FSRef const&, HFSUniStr255 const&)` |
-| `0x1000199a0` | 504 | namespace function | file-local | `edlg::SetEDLGItemFullPath(EDLG, short, FSRef const*, HFSUniStr255 const*)` |
-| `0x100019b98` | 616 | static initializer | file-local | `__GLOBAL__sub_I_DOPROGRAMOPTIONS.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x10001960c` | 172 | C++ function | hidden | `DoProgramOptions()` | — | none |
+| `0x1000196b8` | 620 | namespace function | hidden | `edlg::SetEDLGItemFolder(EDLG, short, EFOLDER)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `EFOLDER` |
+| `0x100019924` | 64 | namespace function | hidden | `edlg::SetEDLGItemFullPath(EDLG, short, FSRef const&)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `FSRef const&` |
+| `0x100019964` | 60 | namespace function | hidden | `edlg::SetEDLGItemFullPath(EDLG, short, FSRef const&, HFSUniStr255 const&)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `FSRef const&`<br>4. `HFSUniStr255 const&` (layout: [HFSUniStr255](record-layouts.md#layout-HFSUniStr255)) |
+| `0x1000199a0` | 504 | namespace function | file-local | `edlg::SetEDLGItemFullPath(EDLG, short, FSRef const*, HFSUniStr255 const*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `FSRef const*`<br>4. `HFSUniStr255 const*` (layout: [HFSUniStr255](record-layouts.md#layout-HFSUniStr255)) |
+| `0x100019b98` | 616 | static initializer | file-local | `__GLOBAL__sub_I_DOPROGRAMOPTIONS.CPP` | `void` | none |
 
 ## Data in binary order
 

@@ -13,6 +13,7 @@
 | Linkage | hidden 11, file-local 4 |
 | Main owners | `InsertSymbolInfo` 11, `std::__1` 1, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1, `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>` 1, (unqualified) 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 14, return types for 1; see [record layouts](record-layouts.md) |
 | Data placed here | 23 objects: file-local static 21, qualified variable 1, static member 1 |
 | Data bytes | 0 exact, plus at most 432 more |
 | Exception tables | 2 (88 bytes) |
@@ -21,23 +22,23 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1006b7654` | 84 | method | hidden | `InsertSymbolInfo::ReverseBytes()` |
-| `0x1006b76a8` | 356 | method | hidden | `InsertSymbolInfo::ReadLibRecord(LIBFILE&)` |
-| `0x1006b780c` | 72 | method | hidden | `InsertSymbolInfo::ResetTextInserts(InsertSymbolInfo*, unsigned long)` |
-| `0x1006b7854` | 48 | method | hidden | `InsertSymbolInfo::SetTrackingBefore(InsertSymbolInfo&, MarkupElement const&)` |
-| `0x1006b7884` | 48 | method | hidden | `InsertSymbolInfo::SetTrackingAfter(InsertSymbolInfo&, MarkupElement const&)` |
-| `0x1006b78b4` | 44 | method | hidden | `InsertSymbolInfo::SetBaselineShiftPerc(InsertSymbolInfo&, MarkupElement const&)` |
-| `0x1006b78e0` | 72 | method | hidden | `InsertSymbolInfo::SetSymbolFont(InsertSymbolInfo&, MarkupElement const&)` |
-| `0x1006b7928` | 44 | method | hidden | `InsertSymbolInfo::SetInsertChar(InsertSymbolInfo&, MarkupElement const&)` |
-| `0x1006b7954` | 528 | method | hidden | `InsertSymbolInfo::CreateInsertSymbolInfoMarkupMap()` |
-| `0x1006b7b64` | 40 | library | file-local | `std::__1::map<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(InsertSymbolInfo&, MarkupElement const&), std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, void (*)(InsertSymbolInfo&, MarkupElement const&)>>>::~map()` |
-| `0x1006b7b8c` | 68 | method | hidden | `InsertSymbolInfo::GetInsertSymbolInfoSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` |
-| `0x1006b7bd0` | 20 | method | hidden | `InsertSymbolInfo::PopulateFromMarkup(MarkupElement const&)` |
-| `0x1006b7be4` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` |
-| `0x1006b7c80` | 128 | library | file-local | `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::operator()(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` |
-| `0x1006b7d00` | 704 | static initializer | file-local | `__GLOBAL__sub_I_Inserts.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1006b7654` | 84 | method | hidden | `InsertSymbolInfo::ReverseBytes()` | — | none |
+| `0x1006b76a8` | 356 | method | hidden | `InsertSymbolInfo::ReadLibRecord(LIBFILE&)` | — | 1. `LIBFILE&` |
+| `0x1006b780c` | 72 | method | hidden | `InsertSymbolInfo::ResetTextInserts(InsertSymbolInfo*, unsigned long)` | — | 1. `InsertSymbolInfo*`<br>2. `unsigned long` |
+| `0x1006b7854` | 48 | method | hidden | `InsertSymbolInfo::SetTrackingBefore(InsertSymbolInfo&, MarkupElement const&)` | — | 1. `InsertSymbolInfo&`<br>2. `MarkupElement const&` |
+| `0x1006b7884` | 48 | method | hidden | `InsertSymbolInfo::SetTrackingAfter(InsertSymbolInfo&, MarkupElement const&)` | — | 1. `InsertSymbolInfo&`<br>2. `MarkupElement const&` |
+| `0x1006b78b4` | 44 | method | hidden | `InsertSymbolInfo::SetBaselineShiftPerc(InsertSymbolInfo&, MarkupElement const&)` | — | 1. `InsertSymbolInfo&`<br>2. `MarkupElement const&` |
+| `0x1006b78e0` | 72 | method | hidden | `InsertSymbolInfo::SetSymbolFont(InsertSymbolInfo&, MarkupElement const&)` | — | 1. `InsertSymbolInfo&`<br>2. `MarkupElement const&` |
+| `0x1006b7928` | 44 | method | hidden | `InsertSymbolInfo::SetInsertChar(InsertSymbolInfo&, MarkupElement const&)` | — | 1. `InsertSymbolInfo&`<br>2. `MarkupElement const&` |
+| `0x1006b7954` | 528 | method | hidden | `InsertSymbolInfo::CreateInsertSymbolInfoMarkupMap()` | — | none |
+| `0x1006b7b64` | 40 | library | file-local | `std::__1::map<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(InsertSymbolInfo&, MarkupElement const&), std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, void (*)(InsertSymbolInfo&, MarkupElement const&)>>>::~map()` | — | — |
+| `0x1006b7b8c` | 68 | method | hidden | `InsertSymbolInfo::GetInsertSymbolInfoSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | — | 1. `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&` |
+| `0x1006b7bd0` | 20 | method | hidden | `InsertSymbolInfo::PopulateFromMarkup(MarkupElement const&)` | — | 1. `MarkupElement const&` |
+| `0x1006b7be4` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` |
+| `0x1006b7c80` | 128 | library | file-local | `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::operator()(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` | — | none<br>qualifier `(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` |
+| `0x1006b7d00` | 704 | static initializer | file-local | `__GLOBAL__sub_I_Inserts.cpp` | `void` | none |
 
 ## Data in binary order
 

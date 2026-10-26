@@ -13,6 +13,7 @@
 | Linkage | hidden 5, file-local 15 |
 | Main owners | `edlg` 10, (unqualified) 6, `edlg::TAPSTATESTUFF` 2, `fcdlg::FCHyperContDataDlg` 1, `std::__1::map<UDurationPalette::PaletteButtonKey, short, std::__1::less<UDurationPalette::PaletteButtonKey>, std::__1::allocator<std::__1::pair<UDurationPalette::PaletteButtonKey const, short>>>` 1 |
 | Cold parts at the end of the code | 4 (144 bytes) |
+| Signatures | parameter types for 16, return types for 3; see [record layouts](record-layouts.md) |
 | Data placed here | 23 objects: file-local static 22, qualified variable 1 |
 | Data bytes | 0 exact, plus at most 368 more |
 | Exception tables | 5 (144 bytes) |
@@ -21,28 +22,28 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x100702cb4` | 12 | namespace function | hidden | `edlg::GetShowHyperScribeDialog()` |
-| `0x100702cc0` | 860 | C++ function | hidden | `HyperCommand(TM_MENU_DATA const&)` |
-| `0x10070301c` | 352 | method | hidden | `edlg::TAPSTATESTUFF::TapStatesSpin(EDLG, short)` |
-| `0x10070317c` | 380 | namespace function | file-local | `edlg::HyperPassiveSplitBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x1007032f8` | 104 | destructor | hidden | `fcdlg::FCHyperContDataDlg::~FCHyperContDataDlg()` |
-| `0x100703360` | 1,756 | namespace function | file-local | `edlg::HyperTapSourceBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x100703a3c` | 124 | library | file-local | `std::__1::map<UDurationPalette::PaletteButtonKey, short, std::__1::less<UDurationPalette::PaletteButtonKey>, std::__1::allocator<std::__1::pair<UDurationPalette::PaletteButtonKey const, short>>>::map(std::initializer_list<std::__1::pair<UDurationPalette::PaletteButtonKey const, short>>, std::__1::less<UDurationPalette::PaletteButtonKey> const&)` |
-| `0x100703ab8` | 356 | namespace function | file-local | `edlg::InitTapSourceType(EDLG, escrb::HYPERTAP const&, bool)` |
-| `0x100703c1c` | 108 | namespace function | file-local | `edlg::HyperMIDIEventDialog(EWND, escrb::HYPERTAP&)` |
-| `0x100703c88` | 972 | namespace function | file-local | `edlg::HyperTapStatesBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x100704054` | 92 | constructor | hidden | `edlg::TAPSTATESTUFF::TAPSTATESTUFF()` |
-| `0x1007040b0` | 744 | namespace function | file-local | `edlg::HyperMIDIEventBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x100704398` | 1,724 | namespace function | file-local | `edlg::HyperClickTempoBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x100704a54` | 448 | namespace function | file-local | `edlg::InitClickType(EDLG, escrb::HYPER_START_SIGNAL, escrb::HYPERTAP&)` |
-| `0x100704c14` | 1,304 | namespace function | file-local | `edlg::HyperOptionsBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x10070512c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x10070513c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x10070514c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x100705154` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
-| `0x10070515c` | 592 | static initializer | file-local | `__GLOBAL__sub_I_HYDLGS.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100702cb4` | 12 | namespace function | hidden | `edlg::GetShowHyperScribeDialog()` | — | none |
+| `0x100702cc0` | 860 | C++ function | hidden | `HyperCommand(TM_MENU_DATA const&)` | — | 1. `TM_MENU_DATA const&` |
+| `0x10070301c` | 352 | method | hidden | `edlg::TAPSTATESTUFF::TapStatesSpin(EDLG, short)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short` |
+| `0x10070317c` | 380 | namespace function | file-local | `edlg::HyperPassiveSplitBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x1007032f8` | 104 | destructor | hidden | `fcdlg::FCHyperContDataDlg::~FCHyperContDataDlg()` | none (destructor) | none |
+| `0x100703360` | 1,756 | namespace function | file-local | `edlg::HyperTapSourceBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x100703a3c` | 124 | library | file-local | `std::__1::map<UDurationPalette::PaletteButtonKey, short, std::__1::less<UDurationPalette::PaletteButtonKey>, std::__1::allocator<std::__1::pair<UDurationPalette::PaletteButtonKey const, short>>>::map(std::initializer_list<std::__1::pair<UDurationPalette::PaletteButtonKey const, short>>, std::__1::less<UDurationPalette::PaletteButtonKey> const&)` | — | 1. `std::initializer_list<std::__1::pair<UDurationPalette::PaletteButtonKey const, short>>`<br>2. `std::__1::less<UDurationPalette::PaletteButtonKey> const&` |
+| `0x100703ab8` | 356 | namespace function | file-local | `edlg::InitTapSourceType(EDLG, escrb::HYPERTAP const&, bool)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `escrb::HYPERTAP const&`<br>3. `bool` |
+| `0x100703c1c` | 108 | namespace function | file-local | `edlg::HyperMIDIEventDialog(EWND, escrb::HYPERTAP&)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `escrb::HYPERTAP&` |
+| `0x100703c88` | 972 | namespace function | file-local | `edlg::HyperTapStatesBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x100704054` | 92 | constructor | hidden | `edlg::TAPSTATESTUFF::TAPSTATESTUFF()` | none (constructor) | none |
+| `0x1007040b0` | 744 | namespace function | file-local | `edlg::HyperMIDIEventBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x100704398` | 1,724 | namespace function | file-local | `edlg::HyperClickTempoBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x100704a54` | 448 | namespace function | file-local | `edlg::InitClickType(EDLG, escrb::HYPER_START_SIGNAL, escrb::HYPERTAP&)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `escrb::HYPER_START_SIGNAL`<br>3. `escrb::HYPERTAP&` |
+| `0x100704c14` | 1,304 | namespace function | file-local | `edlg::HyperOptionsBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x10070512c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x10070513c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x10070514c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x100705154` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
+| `0x10070515c` | 592 | static initializer | file-local | `__GLOBAL__sub_I_HYDLGS.CPP` | `void` | none |
 
 ## Cold parts at the end of the code
 

@@ -13,6 +13,7 @@
 | Linkage | hidden 11, file-local 3 |
 | Main owners | `SPLITMEAS` 6, (unqualified) 5, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1, `SplitMeasTags` 1, `std::__1` 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 13, return types for 1; see [record layouts](record-layouts.md) |
 | Data placed here | 4 objects: function-local static 1, qualified variable 2, static member 1 |
 | Data bytes | 0 exact, plus at most 112 more |
 | Exception tables | 5 (128 bytes) |
@@ -21,22 +22,22 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x100451e3c` | 4 | C++ function | hidden | `inttoasc(short, unsigned short*)` |
-| `0x100451e40` | 220 | C++ function | hidden | `short inttoasc<unsigned short>(short, unsigned short*)` |
-| `0x100451f1c` | 4 | C++ function | hidden | `inttoasc(short, char*)` |
-| `0x100451f20` | 216 | C++ function | hidden | `short inttoasc<char>(short, char*)` |
-| `0x100451ff8` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` |
-| `0x100452094` | 88 | qualified function | hidden | `SplitMeasTags::GetInstance()` |
-| `0x1004520ec` | 68 | method | hidden | `SPLITMEAS::GetSplitMeasureSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` |
-| `0x100452130` | 180 | method | hidden | `SPLITMEAS::CreateMarkupMap()` |
-| `0x1004521e4` | 40 | library | file-local | `std::__1::map<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(short*, MarkupElement const&), std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, void (*)(short*, MarkupElement const&)>>>::~map()` |
-| `0x10045220c` | 72 | method | hidden | `SPLITMEAS::SetData(short*, MarkupElement const&)` |
-| `0x100452254` | 280 | method | hidden | `SPLITMEAS::CreateSplitMeas(MarkupElement const&, void*)` |
-| `0x10045236c` | 140 | method | hidden | `SPLITMEAS::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` |
-| `0x1004523f8` | 304 | method | hidden | `SPLITMEAS::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, short const*, int)` |
-| `0x100452528` | 184 | static initializer | file-local | `__GLOBAL__sub_I_SplitMeasMarkup.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100451e3c` | 4 | C++ function | hidden | `inttoasc(short, unsigned short*)` | — | 1. `short`<br>2. `unsigned short*` |
+| `0x100451e40` | 220 | C++ function | hidden | `short inttoasc<unsigned short>(short, unsigned short*)` | — | 1. `short`<br>2. `unsigned short*` |
+| `0x100451f1c` | 4 | C++ function | hidden | `inttoasc(short, char*)` | — | 1. `short`<br>2. `char*` |
+| `0x100451f20` | 216 | C++ function | hidden | `short inttoasc<char>(short, char*)` | — | 1. `short`<br>2. `char*` |
+| `0x100451ff8` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` |
+| `0x100452094` | 88 | qualified function | hidden | `SplitMeasTags::GetInstance()` | — | none |
+| `0x1004520ec` | 68 | method | hidden | `SPLITMEAS::GetSplitMeasureSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | — | 1. `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&` |
+| `0x100452130` | 180 | method | hidden | `SPLITMEAS::CreateMarkupMap()` | — | none |
+| `0x1004521e4` | 40 | library | file-local | `std::__1::map<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(short*, MarkupElement const&), std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, void (*)(short*, MarkupElement const&)>>>::~map()` | — | — |
+| `0x10045220c` | 72 | method | hidden | `SPLITMEAS::SetData(short*, MarkupElement const&)` | — | 1. `short*`<br>2. `MarkupElement const&` |
+| `0x100452254` | 280 | method | hidden | `SPLITMEAS::CreateSplitMeas(MarkupElement const&, void*)` | — | 1. `MarkupElement const&`<br>2. `void*` |
+| `0x10045236c` | 140 | method | hidden | `SPLITMEAS::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | — | 1. `std::__1::basic_ostream<char, std::__1::char_traits<char>>&`<br>2. `edb::eOtherKey const&` |
+| `0x1004523f8` | 304 | method | hidden | `SPLITMEAS::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, short const*, int)` | — | 1. `std::__1::basic_ostream<char, std::__1::char_traits<char>>&`<br>2. `short`<br>3. `short const*`<br>4. `int` |
+| `0x100452528` | 184 | static initializer | file-local | `__GLOBAL__sub_I_SplitMeasMarkup.cpp` | `void` | none |
 
 ## Data in binary order
 

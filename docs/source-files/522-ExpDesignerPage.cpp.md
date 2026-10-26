@@ -13,6 +13,7 @@
 | Linkage | hidden 48, file-local 2 |
 | Main owners | `fcdlg::FCMarkingDesignerPage` 47, `fcdlg` 1, `fcdlg::TextExprEnclosureUpdate` 1, (unqualified) 1 |
 | Cold parts at the end of the code | 1 (64 bytes) |
+| Signatures | parameter types for 50, return types for 6; see [record layouts](record-layouts.md) |
 | Data placed here | 26 objects: file-local static 22, typeinfo 1, typeinfo name 1, vtable 2 |
 | Data bytes | 792 exact, plus at most 360 more |
 | Exception tables | 22 (856 bytes) |
@@ -21,58 +22,58 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x10087ebf8` | 292 | constructor | hidden | `fcdlg::FCMarkingDesignerPage::FCMarkingDesignerPage()` |
-| `0x10087ed1c` | 4 | constructor | hidden | `fcdlg::FCMarkingDesignerPage::FCMarkingDesignerPage()` |
-| `0x10087ed20` | 120 | destructor | hidden | `fcdlg::FCMarkingDesignerPage::~FCMarkingDesignerPage()` |
-| `0x10087ed98` | 4 | destructor | hidden | `fcdlg::FCMarkingDesignerPage::~FCMarkingDesignerPage()` |
-| `0x10087ed9c` | 20 | destructor | hidden | `fcdlg::FCMarkingDesignerPage::~FCMarkingDesignerPage()` |
-| `0x10087edb0` | 12 | method | hidden | `fcdlg::FCMarkingDesignerPage::InitPage(TextExpression&, ShapeExpression&, bool&)` |
-| `0x10087edbc` | 736 | method | hidden | `fcdlg::FCMarkingDesignerPage::UpdateFontControls(bool)` |
-| `0x10087f09c` | 1,072 | method | hidden | `fcdlg::FCMarkingDesignerPage::UpdateFontList(bool, TEXTSTYLE const&, bool)` |
-| `0x10087f4cc` | 4 | method | hidden | `fcdlg::FCMarkingDesignerPage::DoDataExchange(void*)` |
-| `0x10087f4d0` | 500 | method | hidden | `fcdlg::FCMarkingDesignerPage::OnMSG(unsigned int, long, long)` |
-| `0x10087f6c4` | 520 | method | hidden | `fcdlg::FCMarkingDesignerPage::OnWM_COMMAND(int, int, long, long)` |
-| `0x10087f8cc` | 60 | method | hidden | `fcdlg::FCMarkingDesignerPage::OnTextChange()` |
-| `0x10087f908` | 152 | method | hidden | `fcdlg::FCMarkingDesignerPage::OnCategoryFontsCB()` |
-| `0x10087f9a0` | 408 | method | hidden | `fcdlg::FCMarkingDesignerPage::OnFontChange()` |
-| `0x10087fb38` | 320 | method | hidden | `fcdlg::FCMarkingDesignerPage::OnFontSizeChange()` |
-| `0x10087fc78` | 176 | method | hidden | `fcdlg::FCMarkingDesignerPage::OnBoldCB()` |
-| `0x10087fd28` | 188 | method | hidden | `fcdlg::FCMarkingDesignerPage::OnItalicCB()` |
-| `0x10087fde4` | 188 | method | hidden | `fcdlg::FCMarkingDesignerPage::OnUnderlineCB()` |
-| `0x10087fea0` | 188 | method | hidden | `fcdlg::FCMarkingDesignerPage::OnHiddenCB()` |
-| `0x10087ff5c` | 188 | method | hidden | `fcdlg::FCMarkingDesignerPage::OnFixedSizeCB()` |
-| `0x100880018` | 2,464 | method | hidden | `fcdlg::FCMarkingDesignerPage::OnDurationPopup()` |
-| `0x1008809b8` | 220 | method | hidden | `fcdlg::FCMarkingDesignerPage::OnEnclSelchange()` |
-| `0x100880a94` | 112 | method | hidden | `fcdlg::FCMarkingDesignerPage::OnEnclEdit()` |
-| `0x100880b04` | 276 | method | hidden | `fcdlg::FCMarkingDesignerPage::OnCharSettings()` |
-| `0x100880c18` | 144 | method | hidden | `fcdlg::FCMarkingDesignerPage::OnTextRadio()` |
-| `0x100880ca8` | 156 | method | hidden | `fcdlg::FCMarkingDesignerPage::OnShapeRadio()` |
-| `0x100880d44` | 208 | method | hidden | `fcdlg::FCMarkingDesignerPage::OnShapeSelect()` |
-| `0x100880e14` | 136 | method | hidden | `fcdlg::FCMarkingDesignerPage::OnShapeEdit()` |
-| `0x100880e9c` | 128 | method | hidden | `fcdlg::FCMarkingDesignerPage::OnShapeCreate()` |
-| `0x100880f1c` | 124 | method | hidden | `fcdlg::FCMarkingDesignerPage::OnShapeChange()` |
-| `0x100880f98` | 440 | method | hidden | `fcdlg::FCMarkingDesignerPage::OnAutoRehearsalCheckbox()` |
-| `0x100881150` | 312 | method | hidden | `fcdlg::FCMarkingDesignerPage::OnAutoRehearsalStyleChange()` |
-| `0x100881288` | 1,280 | method | hidden | `fcdlg::FCMarkingDesignerPage::OnWM_COMMAND_CATCH_ALL(int, int, long, long)` |
-| `0x100881788` | 332 | method | hidden | `fcdlg::FCMarkingDesignerPage::OnMenuCommand(unsigned int)` |
-| `0x1008818d4` | 1,004 | method | hidden | `fcdlg::FCMarkingDesignerPage::OnInitDialog()` |
-| `0x100881cc0` | 268 | namespace function | file-local | `fcdlg::ShapeFrameProc(ECNTL, unsigned int, long, long, void*)` |
-| `0x100881dcc` | 76 | method | hidden | `fcdlg::FCMarkingDesignerPage::GetDescription()` |
-| `0x100881e18` | 788 | method | hidden | `fcdlg::FCMarkingDesignerPage::InitCategoryFontControls()` |
-| `0x10088212c` | 152 | method | hidden | `fcdlg::FCMarkingDesignerPage::ApplyStyle(TEXTSTYLE const&, TEXT_STYLE_MASK const&)` |
-| `0x1008821c4` | 332 | method | hidden | `fcdlg::FCMarkingDesignerPage::OnKillActive()` |
-| `0x100882310` | 780 | method | hidden | `fcdlg::FCMarkingDesignerPage::ExtractSettings()` |
-| `0x10088261c` | 912 | method | hidden | `fcdlg::FCMarkingDesignerPage::OnSetActive()` |
-| `0x1008829ac` | 628 | method | hidden | `fcdlg::FCMarkingDesignerPage::InstallSettings()` |
-| `0x100882c20` | 20 | method | hidden | `fcdlg::FCMarkingDesignerPage::OnOK()` |
-| `0x100882c34` | 124 | method | hidden | `fcdlg::FCMarkingDesignerPage::ExtractTempoData()` |
-| `0x100882cb0` | 1,332 | method | hidden | `fcdlg::FCMarkingDesignerPage::SetExprTempo(unsigned short const*)` |
-| `0x1008831e4` | 488 | method | hidden | `fcdlg::FCMarkingDesignerPage::TextExprEnclosureDialog()` |
-| `0x1008833cc` | 68 | method | hidden | `fcdlg::FCMarkingDesignerPage::GetUseCategoryFonts()` |
-| `0x100883410` | 216 | method | hidden | `fcdlg::TextExprEnclosureUpdate::CallBack(int, int, ERECT*) const` |
-| `0x1008834e8` | 592 | static initializer | file-local | `__GLOBAL__sub_I_ExpDesignerPage.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x10087ebf8` | 292 | constructor | hidden | `fcdlg::FCMarkingDesignerPage::FCMarkingDesignerPage()` | none (constructor) | none |
+| `0x10087ed1c` | 4 | constructor | hidden | `fcdlg::FCMarkingDesignerPage::FCMarkingDesignerPage()` | none (constructor) | none |
+| `0x10087ed20` | 120 | destructor | hidden | `fcdlg::FCMarkingDesignerPage::~FCMarkingDesignerPage()` | none (destructor) | none |
+| `0x10087ed98` | 4 | destructor | hidden | `fcdlg::FCMarkingDesignerPage::~FCMarkingDesignerPage()` | none (destructor) | none |
+| `0x10087ed9c` | 20 | destructor | hidden | `fcdlg::FCMarkingDesignerPage::~FCMarkingDesignerPage()` | none (destructor) | none |
+| `0x10087edb0` | 12 | method | hidden | `fcdlg::FCMarkingDesignerPage::InitPage(TextExpression&, ShapeExpression&, bool&)` | — | 1. `TextExpression&`<br>2. `ShapeExpression&`<br>3. `bool&` |
+| `0x10087edbc` | 736 | method | hidden | `fcdlg::FCMarkingDesignerPage::UpdateFontControls(bool)` | — | 1. `bool` |
+| `0x10087f09c` | 1,072 | method | hidden | `fcdlg::FCMarkingDesignerPage::UpdateFontList(bool, TEXTSTYLE const&, bool)` | — | 1. `bool`<br>2. `TEXTSTYLE const&`<br>3. `bool` |
+| `0x10087f4cc` | 4 | method | hidden | `fcdlg::FCMarkingDesignerPage::DoDataExchange(void*)` | — | 1. `void*` |
+| `0x10087f4d0` | 500 | method | hidden | `fcdlg::FCMarkingDesignerPage::OnMSG(unsigned int, long, long)` | — | 1. `unsigned int`<br>2. `long`<br>3. `long` |
+| `0x10087f6c4` | 520 | method | hidden | `fcdlg::FCMarkingDesignerPage::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
+| `0x10087f8cc` | 60 | method | hidden | `fcdlg::FCMarkingDesignerPage::OnTextChange()` | — | none |
+| `0x10087f908` | 152 | method | hidden | `fcdlg::FCMarkingDesignerPage::OnCategoryFontsCB()` | — | none |
+| `0x10087f9a0` | 408 | method | hidden | `fcdlg::FCMarkingDesignerPage::OnFontChange()` | — | none |
+| `0x10087fb38` | 320 | method | hidden | `fcdlg::FCMarkingDesignerPage::OnFontSizeChange()` | — | none |
+| `0x10087fc78` | 176 | method | hidden | `fcdlg::FCMarkingDesignerPage::OnBoldCB()` | — | none |
+| `0x10087fd28` | 188 | method | hidden | `fcdlg::FCMarkingDesignerPage::OnItalicCB()` | — | none |
+| `0x10087fde4` | 188 | method | hidden | `fcdlg::FCMarkingDesignerPage::OnUnderlineCB()` | — | none |
+| `0x10087fea0` | 188 | method | hidden | `fcdlg::FCMarkingDesignerPage::OnHiddenCB()` | — | none |
+| `0x10087ff5c` | 188 | method | hidden | `fcdlg::FCMarkingDesignerPage::OnFixedSizeCB()` | — | none |
+| `0x100880018` | 2,464 | method | hidden | `fcdlg::FCMarkingDesignerPage::OnDurationPopup()` | — | none |
+| `0x1008809b8` | 220 | method | hidden | `fcdlg::FCMarkingDesignerPage::OnEnclSelchange()` | — | none |
+| `0x100880a94` | 112 | method | hidden | `fcdlg::FCMarkingDesignerPage::OnEnclEdit()` | — | none |
+| `0x100880b04` | 276 | method | hidden | `fcdlg::FCMarkingDesignerPage::OnCharSettings()` | — | none |
+| `0x100880c18` | 144 | method | hidden | `fcdlg::FCMarkingDesignerPage::OnTextRadio()` | — | none |
+| `0x100880ca8` | 156 | method | hidden | `fcdlg::FCMarkingDesignerPage::OnShapeRadio()` | — | none |
+| `0x100880d44` | 208 | method | hidden | `fcdlg::FCMarkingDesignerPage::OnShapeSelect()` | — | none |
+| `0x100880e14` | 136 | method | hidden | `fcdlg::FCMarkingDesignerPage::OnShapeEdit()` | — | none |
+| `0x100880e9c` | 128 | method | hidden | `fcdlg::FCMarkingDesignerPage::OnShapeCreate()` | — | none |
+| `0x100880f1c` | 124 | method | hidden | `fcdlg::FCMarkingDesignerPage::OnShapeChange()` | — | none |
+| `0x100880f98` | 440 | method | hidden | `fcdlg::FCMarkingDesignerPage::OnAutoRehearsalCheckbox()` | — | none |
+| `0x100881150` | 312 | method | hidden | `fcdlg::FCMarkingDesignerPage::OnAutoRehearsalStyleChange()` | — | none |
+| `0x100881288` | 1,280 | method | hidden | `fcdlg::FCMarkingDesignerPage::OnWM_COMMAND_CATCH_ALL(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
+| `0x100881788` | 332 | method | hidden | `fcdlg::FCMarkingDesignerPage::OnMenuCommand(unsigned int)` | — | 1. `unsigned int` |
+| `0x1008818d4` | 1,004 | method | hidden | `fcdlg::FCMarkingDesignerPage::OnInitDialog()` | — | none |
+| `0x100881cc0` | 268 | namespace function | file-local | `fcdlg::ShapeFrameProc(ECNTL, unsigned int, long, long, void*)` | — | 1. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x100881dcc` | 76 | method | hidden | `fcdlg::FCMarkingDesignerPage::GetDescription()` | — | none |
+| `0x100881e18` | 788 | method | hidden | `fcdlg::FCMarkingDesignerPage::InitCategoryFontControls()` | — | none |
+| `0x10088212c` | 152 | method | hidden | `fcdlg::FCMarkingDesignerPage::ApplyStyle(TEXTSTYLE const&, TEXT_STYLE_MASK const&)` | — | 1. `TEXTSTYLE const&`<br>2. `TEXT_STYLE_MASK const&` |
+| `0x1008821c4` | 332 | method | hidden | `fcdlg::FCMarkingDesignerPage::OnKillActive()` | — | none |
+| `0x100882310` | 780 | method | hidden | `fcdlg::FCMarkingDesignerPage::ExtractSettings()` | — | none |
+| `0x10088261c` | 912 | method | hidden | `fcdlg::FCMarkingDesignerPage::OnSetActive()` | — | none |
+| `0x1008829ac` | 628 | method | hidden | `fcdlg::FCMarkingDesignerPage::InstallSettings()` | — | none |
+| `0x100882c20` | 20 | method | hidden | `fcdlg::FCMarkingDesignerPage::OnOK()` | — | none |
+| `0x100882c34` | 124 | method | hidden | `fcdlg::FCMarkingDesignerPage::ExtractTempoData()` | — | none |
+| `0x100882cb0` | 1,332 | method | hidden | `fcdlg::FCMarkingDesignerPage::SetExprTempo(unsigned short const*)` | — | 1. `unsigned short const*` |
+| `0x1008831e4` | 488 | method | hidden | `fcdlg::FCMarkingDesignerPage::TextExprEnclosureDialog()` | — | none |
+| `0x1008833cc` | 68 | method | hidden | `fcdlg::FCMarkingDesignerPage::GetUseCategoryFonts()` | — | none |
+| `0x100883410` | 216 | method | hidden | `fcdlg::TextExprEnclosureUpdate::CallBack(int, int, ERECT*) const` | — | 1. `int`<br>2. `int`<br>3. `ERECT*`<br>qualifier `const` |
+| `0x1008834e8` | 592 | static initializer | file-local | `__GLOBAL__sub_I_ExpDesignerPage.cpp` | `void` | none |
 
 ## Cold parts at the end of the code
 

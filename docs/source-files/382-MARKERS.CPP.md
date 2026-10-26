@@ -13,6 +13,7 @@
 | Linkage | hidden 63, file-local 20 |
 | Main owners | `BOOKMARK` 20, (unqualified) 14, `BookmarkData` 14, `std::__1::vector<BookmarkSortInfo, std::__1::allocator<BookmarkSortInfo>>` 8, `FinVector<BookmarkSortInfo>` 7 |
 | Cold parts at the end of the code | 8 (288 bytes) |
+| Signatures | parameter types for 79, return types for 16; see [record layouts](record-layouts.md) |
 | Data placed here | 31 objects: file-local static 28, typeinfo 1, typeinfo name 1, vtable 1 |
 | Data bytes | 87 exact, plus at most 448 more |
 | Exception tables | 33 (1,264 bytes) |
@@ -21,91 +22,91 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x100674df4` | 48 | constructor | hidden | `BOOKMARK::BOOKMARK()` |
-| `0x100674e24` | 40 | destructor | hidden | `BOOKMARK::~BOOKMARK()` |
-| `0x100674e4c` | 344 | C++ function | hidden | `DoBookmarksMenu(int)` |
-| `0x100674fa4` | 644 | method | hidden | `BookmarkData::InitMarkDialog()` |
-| `0x100675228` | 2,336 | method | hidden | `BookmarkData::SetBookmarkSettingsInDialog(BOOKMARK const*)` |
-| `0x100675b48` | 364 | method | hidden | `BookmarkData::CheckDependencies(bool)` |
-| `0x100675cb4` | 136 | method | hidden | `BookmarkData::EnableUpdateAndDeleteButtons(bool, bool)` |
-| `0x100675d3c` | 560 | C++ function | file-local | `ShowHideScrollViewStyleSettings(EDLG, bool, bool)` |
-| `0x100675f6c` | 160 | C++ function | file-local | `ShowHideMeasureSettings(EDLG, bool, bool)` |
-| `0x10067600c` | 560 | C++ function | file-local | `ShowHidePageViewStyleSettings(EDLG, bool, bool)` |
-| `0x10067623c` | 240 | method | hidden | `BookmarkData::DisplayCurrentBookmark()` |
-| `0x10067632c` | 172 | C++ function | file-local | `BookmarkList_GetBookCmper(BookmarkList const*, short, unsigned short&)` |
-| `0x1006763d8` | 140 | method | hidden | `BOOKMARK::Load(unsigned short)` |
-| `0x100676464` | 280 | C++ function | file-local | `CalcBookmarkPos(short, EPOINT&)` |
-| `0x10067657c` | 200 | method | hidden | `BookmarkData::GetNextBookmarkName(FinUString&) const` |
-| `0x100676644` | 960 | C++ function | file-local | `SetSavedSettings(EDLG, BOOKMARK const*)` |
-| `0x100676a04` | 616 | method | hidden | `BOOKMARK::SetFromCurrentViewStyle()` |
-| `0x100676c6c` | 96 | constructor | hidden | `BOOKMARK::BOOKMARK(unsigned short)` |
-| `0x100676ccc` | 4 | constructor | hidden | `BOOKMARK::BOOKMARK(unsigned short)` |
-| `0x100676cd0` | 56 | method | hidden | `BOOKMARK::DoBookmark() const` |
-| `0x100676d08` | 396 | method | hidden | `BookmarkData::UpdateBookmarkNameChange()` |
-| `0x100676e94` | 352 | namespace function | file-local | `edlg::ApplySettingsToBookmark(EDLG, BOOKMARK&)` |
-| `0x100676ff4` | 376 | method | hidden | `BookmarkData::BookmarkList_RemoveFromList(short)` |
-| `0x10067716c` | 520 | method | hidden | `BookmarkData::BookmarkList_AddToList()` |
-| `0x100677374` | 292 | method | hidden | `BookmarkData::UpdateBookmark()` |
-| `0x100677498` | 80 | method | hidden | `BOOKMARK::SaveBookmark(unsigned short)` |
-| `0x1006774e8` | 368 | method | hidden | `BookmarkData::AddBookmark(short&)` |
-| `0x100677658` | 108 | method | hidden | `BOOKMARK::CreateBookmark()` |
-| `0x1006776c4` | 164 | method | hidden | `BOOKMARK::Save(unsigned short)` |
-| `0x100677768` | 16 | method | hidden | `BOOKMARK::ExistBookmark(unsigned short)` |
-| `0x100677778` | 184 | method | hidden | `BOOKMARK::DeleteBookmark(unsigned short)` |
-| `0x100677830` | 92 | method | hidden | `BOOKMARK::SweepBookmarks(unsigned short&)` |
-| `0x10067788c` | 92 | method | hidden | `BOOKMARK::SweepBookmarksBack(unsigned short&)` |
-| `0x1006778e8` | 468 | method | hidden | `BOOKMARK::FX_LoadEData(EDataID const&, void*, int, FinVersion const&)` |
-| `0x100677abc` | 400 | method | hidden | `BOOKMARK::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` |
-| `0x100677c4c` | 100 | method | hidden | `BOOKMARK::FX_CreateEData(EDataID&, void const*, int, FinVersion const&)` |
-| `0x100677cb0` | 60 | method | hidden | `BOOKMARK::FX_DeleteEData(EDataID const&, FinVersion const&)` |
-| `0x100677cec` | 104 | method | hidden | `BOOKMARK::FX_PreviousEData(EDataID&, void*, int, FinVersion const&)` |
-| `0x100677d54` | 104 | method | hidden | `BOOKMARK::FX_NextEData(EDataID&, void*, int, FinVersion const&)` |
-| `0x100677dbc` | 140 | method | hidden | `BookmarkData::HandleDeleteAction()` |
-| `0x100677e48` | 52 | destructor | hidden | `FinVector<BookmarkSortInfo>::~FinVector()` |
-| `0x100677e7c` | 40 | constructor | hidden | `BookmarkList::BookmarkList()` |
-| `0x100677ea4` | 108 | destructor | hidden | `BookmarkList::~BookmarkList()` |
-| `0x100677f10` | 4 | destructor | hidden | `BookmarkList::~BookmarkList()` |
-| `0x100677f14` | 492 | method | hidden | `BookmarkList::Init()` |
-| `0x100678100` | 108 | template instantiation | hidden | `FinVector<BookmarkSortInfo>::Sort(int (*)(BookmarkSortInfo const*, BookmarkSortInfo const*), int, int)` |
-| `0x10067816c` | 12 | C++ function | file-local | `BookmarkList_SortProc(BookmarkSortInfo const*, BookmarkSortInfo const*)` |
-| `0x100678178` | 672 | method | hidden | `BookmarkList::BookmarkList_InstallMenu()` |
-| `0x100678418` | 84 | template instantiation | hidden | `FinVector<BookmarkSortInfo>::GetItem(int, BookmarkSortInfo&) const` |
-| `0x10067846c` | 456 | method | hidden | `BookmarkData::HandleClickedSelectionInScrollingList()` |
-| `0x100678634` | 816 | method | hidden | `BookmarkData::CheckActivation()` |
-| `0x100678964` | 332 | C++ function | hidden | `operator==(BOOKMARK const&, BOOKMARK const&)` |
-| `0x100678ab0` | 752 | namespace function | file-local | `edlg::AddMarkDialogBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x100678da0` | 1,036 | namespace function | file-local | `edlg::EditMarkDialogBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x1006791ac` | 420 | namespace function | file-local | `edlg::ApplyPageViewStyleSettings(EDLG, BOOKMARK&)` |
-| `0x100679350` | 540 | namespace function | file-local | `edlg::ApplyScrollViewStyleSettings(EDLG, BOOKMARK&)` |
-| `0x10067956c` | 88 | template instantiation | hidden | `FinVector<BookmarkSortInfo>::DeleteItems(int, int)` |
-| `0x1006795c4` | 180 | library | hidden | `std::__1::vector<BookmarkSortInfo, std::__1::allocator<BookmarkSortInfo>>::erase(std::__1::__wrap_iter<BookmarkSortInfo const*>, std::__1::__wrap_iter<BookmarkSortInfo const*>)` |
-| `0x100679678` | 160 | template instantiation | hidden | `FinVector<BookmarkSortInfo>::InsertItem(int, BookmarkSortInfo const&)` |
-| `0x100679718` | 292 | library | file-local | `std::__1::vector<BookmarkSortInfo, std::__1::allocator<BookmarkSortInfo>>::push_back(BookmarkSortInfo const&)` |
-| `0x10067983c` | 124 | library | hidden | `std::__1::vector<BookmarkSortInfo, std::__1::allocator<BookmarkSortInfo>>::resize(unsigned long)` |
-| `0x1006798b8` | 572 | library | hidden | `std::__1::vector<BookmarkSortInfo, std::__1::allocator<BookmarkSortInfo>>::insert(std::__1::__wrap_iter<BookmarkSortInfo const*>, BookmarkSortInfo const&)` |
-| `0x100679af4` | 148 | library | hidden | `std::__1::vector<BookmarkSortInfo, std::__1::allocator<BookmarkSortInfo>>::__swap_out_circular_buffer(std::__1::__split_buffer<BookmarkSortInfo, std::__1::allocator<BookmarkSortInfo>&>&)`<br>also `std::__1::vector<PercGroupData, std::__1::allocator<PercGroupData>>::__swap_out_circular_buffer(std::__1::__split_buffer<PercGroupData, std::__1::allocator<PercGroupData>&>&)`<br>also `std::__1::vector<STYLEINFO, std::__1::allocator<STYLEINFO>>::__swap_out_circular_buffer(std::__1::__split_buffer<STYLEINFO, std::__1::allocator<STYLEINFO>&>&)` |
-| `0x100679b88` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` |
-| `0x100679bd0` | 44 | library | file-local | `std::length_error::length_error(char const*)` |
-| `0x100679bfc` | 80 | library | hidden | `std::__1::__split_buffer<BookmarkSortInfo, std::__1::allocator<BookmarkSortInfo>&>::~__split_buffer()`<br>also `std::__1::__split_buffer<FNNote, std::__1::allocator<FNNote>&>::~__split_buffer()`<br>also `std::__1::__split_buffer<INST_SETTING, std::__1::allocator<INST_SETTING>&>::~__split_buffer()`<br>also `std::__1::__split_buffer<MNNoteName, std::__1::allocator<MNNoteName>&>::~__split_buffer()`<br>also `std::__1::__split_buffer<PercGroupData, std::__1::allocator<PercGroupData>&>::~__split_buffer()`<br>also `std::__1::__split_buffer<PercussionMIDIMapItem, std::__1::allocator<PercussionMIDIMapItem>&>::~__split_buffer()`<br>also `std::__1::__split_buffer<STYLEINFO, std::__1::allocator<STYLEINFO>&>::~__split_buffer()` |
-| `0x100679c4c` | 332 | library | hidden | `std::__1::vector<BookmarkSortInfo, std::__1::allocator<BookmarkSortInfo>>::__append(unsigned long)` |
-| `0x100679d98` | 204 | library | hidden | `std::__1::vector<BookmarkSortInfo, std::__1::allocator<BookmarkSortInfo>>::__move_range(BookmarkSortInfo*, BookmarkSortInfo*, BookmarkSortInfo*)` |
-| `0x100679e64` | 232 | library | hidden | `std::__1::vector<BookmarkSortInfo, std::__1::allocator<BookmarkSortInfo>>::__swap_out_circular_buffer(std::__1::__split_buffer<BookmarkSortInfo, std::__1::allocator<BookmarkSortInfo>&>&, BookmarkSortInfo*)`<br>also `std::__1::vector<PercGroupData, std::__1::allocator<PercGroupData>>::__swap_out_circular_buffer(std::__1::__split_buffer<PercGroupData, std::__1::allocator<PercGroupData>&>&, PercGroupData*)` |
-| `0x100679f4c` | 52 | destructor | hidden | `FinVector<BookmarkSortInfo>::~FinVector()` |
-| `0x100679f80` | 12 | template instantiation | hidden | `FinVector<BookmarkSortInfo>::SetSize(int)` |
-| `0x100679f8c` | 104 | library | hidden | `std::__1::__vector_base<BookmarkSortInfo, std::__1::allocator<BookmarkSortInfo>>::~__vector_base()`<br>also `std::__1::__vector_base<INST_SETTING, std::__1::allocator<INST_SETTING>>::~__vector_base()`<br>also `std::__1::__vector_base<PercGroupData, std::__1::allocator<PercGroupData>>::~__vector_base()`<br>also `std::__1::__vector_base<PercussionMIDIMapItem, std::__1::allocator<PercussionMIDIMapItem>>::~__vector_base()`<br>also `std::__1::__vector_base<STYLEINFO, std::__1::allocator<STYLEINFO>>::~__vector_base()` |
-| `0x100679ff4` | 1,496 | library | hidden | `void std::__1::__sort<FinVector<BookmarkSortInfo>::SortWithIterators(int (*)(BookmarkSortInfo const*, BookmarkSortInfo const*), std::__1::__wrap_iter<BookmarkSortInfo*> const&, std::__1::__wrap_iter<BookmarkSortInfo*> const&)::'lambda'(BookmarkSortInfo const&, BookmarkSortInfo const&)&, BookmarkSortInfo*>(BookmarkSortInfo*, BookmarkSortInfo*, FinVector<BookmarkSortInfo>::SortWithIterators(int (*)(BookmarkSortInfo const*, BookmarkSortInfo const*), std::__1::__wrap_iter<BookmarkSortInfo*> const&, std::__1::__wrap_iter<BookmarkSortInfo*> const&)::'lambda'(BookmarkSortInfo const&, BookmarkSortInfo const&)&)` |
-| `0x10067a5cc` | 728 | library | hidden | `unsigned int std::__1::__sort3<FinVector<BookmarkSortInfo>::SortWithIterators(int (*)(BookmarkSortInfo const*, BookmarkSortInfo const*), std::__1::__wrap_iter<BookmarkSortInfo*> const&, std::__1::__wrap_iter<BookmarkSortInfo*> const&)::'lambda'(BookmarkSortInfo const&, BookmarkSortInfo const&)&, BookmarkSortInfo*>(BookmarkSortInfo*, BookmarkSortInfo*, BookmarkSortInfo*, FinVector<BookmarkSortInfo>::SortWithIterators(int (*)(BookmarkSortInfo const*, BookmarkSortInfo const*), std::__1::__wrap_iter<BookmarkSortInfo*> const&, std::__1::__wrap_iter<BookmarkSortInfo*> const&)::'lambda'(BookmarkSortInfo const&, BookmarkSortInfo const&)&)` |
-| `0x10067a8a4` | 504 | library | hidden | `unsigned int std::__1::__sort4<FinVector<BookmarkSortInfo>::SortWithIterators(int (*)(BookmarkSortInfo const*, BookmarkSortInfo const*), std::__1::__wrap_iter<BookmarkSortInfo*> const&, std::__1::__wrap_iter<BookmarkSortInfo*> const&)::'lambda'(BookmarkSortInfo const&, BookmarkSortInfo const&)&, BookmarkSortInfo*>(BookmarkSortInfo*, BookmarkSortInfo*, BookmarkSortInfo*, BookmarkSortInfo*, FinVector<BookmarkSortInfo>::SortWithIterators(int (*)(BookmarkSortInfo const*, BookmarkSortInfo const*), std::__1::__wrap_iter<BookmarkSortInfo*> const&, std::__1::__wrap_iter<BookmarkSortInfo*> const&)::'lambda'(BookmarkSortInfo const&, BookmarkSortInfo const&)&)` |
-| `0x10067aa9c` | 644 | library | hidden | `unsigned int std::__1::__sort5<FinVector<BookmarkSortInfo>::SortWithIterators(int (*)(BookmarkSortInfo const*, BookmarkSortInfo const*), std::__1::__wrap_iter<BookmarkSortInfo*> const&, std::__1::__wrap_iter<BookmarkSortInfo*> const&)::'lambda'(BookmarkSortInfo const&, BookmarkSortInfo const&)&, BookmarkSortInfo*>(BookmarkSortInfo*, BookmarkSortInfo*, BookmarkSortInfo*, BookmarkSortInfo*, BookmarkSortInfo*, FinVector<BookmarkSortInfo>::SortWithIterators(int (*)(BookmarkSortInfo const*, BookmarkSortInfo const*), std::__1::__wrap_iter<BookmarkSortInfo*> const&, std::__1::__wrap_iter<BookmarkSortInfo*> const&)::'lambda'(BookmarkSortInfo const&, BookmarkSortInfo const&)&)` |
-| `0x10067ad20` | 312 | library | hidden | `void std::__1::__insertion_sort_3<FinVector<BookmarkSortInfo>::SortWithIterators(int (*)(BookmarkSortInfo const*, BookmarkSortInfo const*), std::__1::__wrap_iter<BookmarkSortInfo*> const&, std::__1::__wrap_iter<BookmarkSortInfo*> const&)::'lambda'(BookmarkSortInfo const&, BookmarkSortInfo const&)&, BookmarkSortInfo*>(BookmarkSortInfo*, BookmarkSortInfo*, FinVector<BookmarkSortInfo>::SortWithIterators(int (*)(BookmarkSortInfo const*, BookmarkSortInfo const*), std::__1::__wrap_iter<BookmarkSortInfo*> const&, std::__1::__wrap_iter<BookmarkSortInfo*> const&)::'lambda'(BookmarkSortInfo const&, BookmarkSortInfo const&)&)` |
-| `0x10067ae58` | 636 | library | hidden | `bool std::__1::__insertion_sort_incomplete<FinVector<BookmarkSortInfo>::SortWithIterators(int (*)(BookmarkSortInfo const*, BookmarkSortInfo const*), std::__1::__wrap_iter<BookmarkSortInfo*> const&, std::__1::__wrap_iter<BookmarkSortInfo*> const&)::'lambda'(BookmarkSortInfo const&, BookmarkSortInfo const&)&, BookmarkSortInfo*>(BookmarkSortInfo*, BookmarkSortInfo*, FinVector<BookmarkSortInfo>::SortWithIterators(int (*)(BookmarkSortInfo const*, BookmarkSortInfo const*), std::__1::__wrap_iter<BookmarkSortInfo*> const&, std::__1::__wrap_iter<BookmarkSortInfo*> const&)::'lambda'(BookmarkSortInfo const&, BookmarkSortInfo const&)&)` |
-| `0x10067b0d4` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x10067b0e4` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x10067b0f4` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x10067b0fc` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
-| `0x10067b104` | 644 | static initializer | file-local | `__GLOBAL__sub_I_MARKERS.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100674df4` | 48 | constructor | hidden | `BOOKMARK::BOOKMARK()` | none (constructor) | none |
+| `0x100674e24` | 40 | destructor | hidden | `BOOKMARK::~BOOKMARK()` | none (destructor) | none |
+| `0x100674e4c` | 344 | C++ function | hidden | `DoBookmarksMenu(int)` | — | 1. `int` |
+| `0x100674fa4` | 644 | method | hidden | `BookmarkData::InitMarkDialog()` | — | none |
+| `0x100675228` | 2,336 | method | hidden | `BookmarkData::SetBookmarkSettingsInDialog(BOOKMARK const*)` | — | 1. `BOOKMARK const*` |
+| `0x100675b48` | 364 | method | hidden | `BookmarkData::CheckDependencies(bool)` | — | 1. `bool` |
+| `0x100675cb4` | 136 | method | hidden | `BookmarkData::EnableUpdateAndDeleteButtons(bool, bool)` | — | 1. `bool`<br>2. `bool` |
+| `0x100675d3c` | 560 | C++ function | file-local | `ShowHideScrollViewStyleSettings(EDLG, bool, bool)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `bool`<br>3. `bool` |
+| `0x100675f6c` | 160 | C++ function | file-local | `ShowHideMeasureSettings(EDLG, bool, bool)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `bool`<br>3. `bool` |
+| `0x10067600c` | 560 | C++ function | file-local | `ShowHidePageViewStyleSettings(EDLG, bool, bool)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `bool`<br>3. `bool` |
+| `0x10067623c` | 240 | method | hidden | `BookmarkData::DisplayCurrentBookmark()` | — | none |
+| `0x10067632c` | 172 | C++ function | file-local | `BookmarkList_GetBookCmper(BookmarkList const*, short, unsigned short&)` | — | 1. `BookmarkList const*`<br>2. `short`<br>3. `unsigned short&` |
+| `0x1006763d8` | 140 | method | hidden | `BOOKMARK::Load(unsigned short)` | — | 1. `unsigned short` |
+| `0x100676464` | 280 | C++ function | file-local | `CalcBookmarkPos(short, EPOINT&)` | — | 1. `short`<br>2. `EPOINT&` |
+| `0x10067657c` | 200 | method | hidden | `BookmarkData::GetNextBookmarkName(FinUString&) const` | — | 1. `FinUString&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>qualifier `const` |
+| `0x100676644` | 960 | C++ function | file-local | `SetSavedSettings(EDLG, BOOKMARK const*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `BOOKMARK const*` |
+| `0x100676a04` | 616 | method | hidden | `BOOKMARK::SetFromCurrentViewStyle()` | — | none |
+| `0x100676c6c` | 96 | constructor | hidden | `BOOKMARK::BOOKMARK(unsigned short)` | none (constructor) | 1. `unsigned short` |
+| `0x100676ccc` | 4 | constructor | hidden | `BOOKMARK::BOOKMARK(unsigned short)` | none (constructor) | 1. `unsigned short` |
+| `0x100676cd0` | 56 | method | hidden | `BOOKMARK::DoBookmark() const` | — | none<br>qualifier `const` |
+| `0x100676d08` | 396 | method | hidden | `BookmarkData::UpdateBookmarkNameChange()` | — | none |
+| `0x100676e94` | 352 | namespace function | file-local | `edlg::ApplySettingsToBookmark(EDLG, BOOKMARK&)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `BOOKMARK&` |
+| `0x100676ff4` | 376 | method | hidden | `BookmarkData::BookmarkList_RemoveFromList(short)` | — | 1. `short` |
+| `0x10067716c` | 520 | method | hidden | `BookmarkData::BookmarkList_AddToList()` | — | none |
+| `0x100677374` | 292 | method | hidden | `BookmarkData::UpdateBookmark()` | — | none |
+| `0x100677498` | 80 | method | hidden | `BOOKMARK::SaveBookmark(unsigned short)` | — | 1. `unsigned short` |
+| `0x1006774e8` | 368 | method | hidden | `BookmarkData::AddBookmark(short&)` | — | 1. `short&` |
+| `0x100677658` | 108 | method | hidden | `BOOKMARK::CreateBookmark()` | — | none |
+| `0x1006776c4` | 164 | method | hidden | `BOOKMARK::Save(unsigned short)` | — | 1. `unsigned short` |
+| `0x100677768` | 16 | method | hidden | `BOOKMARK::ExistBookmark(unsigned short)` | — | 1. `unsigned short` |
+| `0x100677778` | 184 | method | hidden | `BOOKMARK::DeleteBookmark(unsigned short)` | — | 1. `unsigned short` |
+| `0x100677830` | 92 | method | hidden | `BOOKMARK::SweepBookmarks(unsigned short&)` | — | 1. `unsigned short&` |
+| `0x10067788c` | 92 | method | hidden | `BOOKMARK::SweepBookmarksBack(unsigned short&)` | — | 1. `unsigned short&` |
+| `0x1006778e8` | 468 | method | hidden | `BOOKMARK::FX_LoadEData(EDataID const&, void*, int, FinVersion const&)` | — | 1. `EDataID const&`<br>2. `void*`<br>3. `int`<br>4. `FinVersion const&` (layout: [FinVersion](record-layouts.md#layout-FinVersion)) |
+| `0x100677abc` | 400 | method | hidden | `BOOKMARK::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | — | 1. `EDataID const&`<br>2. `void const*`<br>3. `int`<br>4. `FinVersion const&` (layout: [FinVersion](record-layouts.md#layout-FinVersion)) |
+| `0x100677c4c` | 100 | method | hidden | `BOOKMARK::FX_CreateEData(EDataID&, void const*, int, FinVersion const&)` | — | 1. `EDataID&`<br>2. `void const*`<br>3. `int`<br>4. `FinVersion const&` (layout: [FinVersion](record-layouts.md#layout-FinVersion)) |
+| `0x100677cb0` | 60 | method | hidden | `BOOKMARK::FX_DeleteEData(EDataID const&, FinVersion const&)` | — | 1. `EDataID const&`<br>2. `FinVersion const&` (layout: [FinVersion](record-layouts.md#layout-FinVersion)) |
+| `0x100677cec` | 104 | method | hidden | `BOOKMARK::FX_PreviousEData(EDataID&, void*, int, FinVersion const&)` | — | 1. `EDataID&`<br>2. `void*`<br>3. `int`<br>4. `FinVersion const&` (layout: [FinVersion](record-layouts.md#layout-FinVersion)) |
+| `0x100677d54` | 104 | method | hidden | `BOOKMARK::FX_NextEData(EDataID&, void*, int, FinVersion const&)` | — | 1. `EDataID&`<br>2. `void*`<br>3. `int`<br>4. `FinVersion const&` (layout: [FinVersion](record-layouts.md#layout-FinVersion)) |
+| `0x100677dbc` | 140 | method | hidden | `BookmarkData::HandleDeleteAction()` | — | none |
+| `0x100677e48` | 52 | destructor | hidden | `FinVector<BookmarkSortInfo>::~FinVector()` | none (destructor) | none |
+| `0x100677e7c` | 40 | constructor | hidden | `BookmarkList::BookmarkList()` | none (constructor) | none |
+| `0x100677ea4` | 108 | destructor | hidden | `BookmarkList::~BookmarkList()` | none (destructor) | none |
+| `0x100677f10` | 4 | destructor | hidden | `BookmarkList::~BookmarkList()` | none (destructor) | none |
+| `0x100677f14` | 492 | method | hidden | `BookmarkList::Init()` | — | none |
+| `0x100678100` | 108 | template instantiation | hidden | `FinVector<BookmarkSortInfo>::Sort(int (*)(BookmarkSortInfo const*, BookmarkSortInfo const*), int, int)` | — | 1. `int (*)(BookmarkSortInfo const*, BookmarkSortInfo const*)`<br>2. `int`<br>3. `int` |
+| `0x10067816c` | 12 | C++ function | file-local | `BookmarkList_SortProc(BookmarkSortInfo const*, BookmarkSortInfo const*)` | — | 1. `BookmarkSortInfo const*`<br>2. `BookmarkSortInfo const*` |
+| `0x100678178` | 672 | method | hidden | `BookmarkList::BookmarkList_InstallMenu()` | — | none |
+| `0x100678418` | 84 | template instantiation | hidden | `FinVector<BookmarkSortInfo>::GetItem(int, BookmarkSortInfo&) const` | — | 1. `int`<br>2. `BookmarkSortInfo&`<br>qualifier `const` |
+| `0x10067846c` | 456 | method | hidden | `BookmarkData::HandleClickedSelectionInScrollingList()` | — | none |
+| `0x100678634` | 816 | method | hidden | `BookmarkData::CheckActivation()` | — | none |
+| `0x100678964` | 332 | C++ function | hidden | `operator==(BOOKMARK const&, BOOKMARK const&)` | — | 1. `BOOKMARK const&`<br>2. `BOOKMARK const&` |
+| `0x100678ab0` | 752 | namespace function | file-local | `edlg::AddMarkDialogBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x100678da0` | 1,036 | namespace function | file-local | `edlg::EditMarkDialogBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x1006791ac` | 420 | namespace function | file-local | `edlg::ApplyPageViewStyleSettings(EDLG, BOOKMARK&)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `BOOKMARK&` |
+| `0x100679350` | 540 | namespace function | file-local | `edlg::ApplyScrollViewStyleSettings(EDLG, BOOKMARK&)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `BOOKMARK&` |
+| `0x10067956c` | 88 | template instantiation | hidden | `FinVector<BookmarkSortInfo>::DeleteItems(int, int)` | — | 1. `int`<br>2. `int` |
+| `0x1006795c4` | 180 | library | hidden | `std::__1::vector<BookmarkSortInfo, std::__1::allocator<BookmarkSortInfo>>::erase(std::__1::__wrap_iter<BookmarkSortInfo const*>, std::__1::__wrap_iter<BookmarkSortInfo const*>)` | — | 1. `std::__1::__wrap_iter<BookmarkSortInfo const*>`<br>2. `std::__1::__wrap_iter<BookmarkSortInfo const*>` |
+| `0x100679678` | 160 | template instantiation | hidden | `FinVector<BookmarkSortInfo>::InsertItem(int, BookmarkSortInfo const&)` | — | 1. `int`<br>2. `BookmarkSortInfo const&` |
+| `0x100679718` | 292 | library | file-local | `std::__1::vector<BookmarkSortInfo, std::__1::allocator<BookmarkSortInfo>>::push_back(BookmarkSortInfo const&)` | — | 1. `BookmarkSortInfo const&` |
+| `0x10067983c` | 124 | library | hidden | `std::__1::vector<BookmarkSortInfo, std::__1::allocator<BookmarkSortInfo>>::resize(unsigned long)` | — | 1. `unsigned long` |
+| `0x1006798b8` | 572 | library | hidden | `std::__1::vector<BookmarkSortInfo, std::__1::allocator<BookmarkSortInfo>>::insert(std::__1::__wrap_iter<BookmarkSortInfo const*>, BookmarkSortInfo const&)` | — | 1. `std::__1::__wrap_iter<BookmarkSortInfo const*>`<br>2. `BookmarkSortInfo const&` |
+| `0x100679af4` | 148 | library | hidden | `std::__1::vector<BookmarkSortInfo, std::__1::allocator<BookmarkSortInfo>>::__swap_out_circular_buffer(std::__1::__split_buffer<BookmarkSortInfo, std::__1::allocator<BookmarkSortInfo>&>&)`<br>also `std::__1::vector<PercGroupData, std::__1::allocator<PercGroupData>>::__swap_out_circular_buffer(std::__1::__split_buffer<PercGroupData, std::__1::allocator<PercGroupData>&>&)`<br>also `std::__1::vector<STYLEINFO, std::__1::allocator<STYLEINFO>>::__swap_out_circular_buffer(std::__1::__split_buffer<STYLEINFO, std::__1::allocator<STYLEINFO>&>&)` | — | 1. `std::__1::__split_buffer<BookmarkSortInfo, std::__1::allocator<BookmarkSortInfo>&>&` |
+| `0x100679b88` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` | — | 1. `char const*` |
+| `0x100679bd0` | 44 | library | file-local | `std::length_error::length_error(char const*)` | — | 1. `char const*` |
+| `0x100679bfc` | 80 | library | hidden | `std::__1::__split_buffer<BookmarkSortInfo, std::__1::allocator<BookmarkSortInfo>&>::~__split_buffer()`<br>also `std::__1::__split_buffer<FNNote, std::__1::allocator<FNNote>&>::~__split_buffer()`<br>also `std::__1::__split_buffer<INST_SETTING, std::__1::allocator<INST_SETTING>&>::~__split_buffer()`<br>also `std::__1::__split_buffer<MNNoteName, std::__1::allocator<MNNoteName>&>::~__split_buffer()`<br>also `std::__1::__split_buffer<PercGroupData, std::__1::allocator<PercGroupData>&>::~__split_buffer()`<br>also `std::__1::__split_buffer<PercussionMIDIMapItem, std::__1::allocator<PercussionMIDIMapItem>&>::~__split_buffer()`<br>also `std::__1::__split_buffer<STYLEINFO, std::__1::allocator<STYLEINFO>&>::~__split_buffer()` | — | none |
+| `0x100679c4c` | 332 | library | hidden | `std::__1::vector<BookmarkSortInfo, std::__1::allocator<BookmarkSortInfo>>::__append(unsigned long)` | — | 1. `unsigned long` |
+| `0x100679d98` | 204 | library | hidden | `std::__1::vector<BookmarkSortInfo, std::__1::allocator<BookmarkSortInfo>>::__move_range(BookmarkSortInfo*, BookmarkSortInfo*, BookmarkSortInfo*)` | — | 1. `BookmarkSortInfo*`<br>2. `BookmarkSortInfo*`<br>3. `BookmarkSortInfo*` |
+| `0x100679e64` | 232 | library | hidden | `std::__1::vector<BookmarkSortInfo, std::__1::allocator<BookmarkSortInfo>>::__swap_out_circular_buffer(std::__1::__split_buffer<BookmarkSortInfo, std::__1::allocator<BookmarkSortInfo>&>&, BookmarkSortInfo*)`<br>also `std::__1::vector<PercGroupData, std::__1::allocator<PercGroupData>>::__swap_out_circular_buffer(std::__1::__split_buffer<PercGroupData, std::__1::allocator<PercGroupData>&>&, PercGroupData*)` | — | 1. `std::__1::__split_buffer<BookmarkSortInfo, std::__1::allocator<BookmarkSortInfo>&>&`<br>2. `BookmarkSortInfo*` |
+| `0x100679f4c` | 52 | destructor | hidden | `FinVector<BookmarkSortInfo>::~FinVector()` | none (destructor) | none |
+| `0x100679f80` | 12 | template instantiation | hidden | `FinVector<BookmarkSortInfo>::SetSize(int)` | — | 1. `int` |
+| `0x100679f8c` | 104 | library | hidden | `std::__1::__vector_base<BookmarkSortInfo, std::__1::allocator<BookmarkSortInfo>>::~__vector_base()`<br>also `std::__1::__vector_base<INST_SETTING, std::__1::allocator<INST_SETTING>>::~__vector_base()`<br>also `std::__1::__vector_base<PercGroupData, std::__1::allocator<PercGroupData>>::~__vector_base()`<br>also `std::__1::__vector_base<PercussionMIDIMapItem, std::__1::allocator<PercussionMIDIMapItem>>::~__vector_base()`<br>also `std::__1::__vector_base<STYLEINFO, std::__1::allocator<STYLEINFO>>::~__vector_base()` | — | none |
+| `0x100679ff4` | 1,496 | library | hidden | `void std::__1::__sort<FinVector<BookmarkSortInfo>::SortWithIterators(int (*)(BookmarkSortInfo const*, BookmarkSortInfo const*), std::__1::__wrap_iter<BookmarkSortInfo*> const&, std::__1::__wrap_iter<BookmarkSortInfo*> const&)::'lambda'(BookmarkSortInfo const&, BookmarkSortInfo const&)&, BookmarkSortInfo*>(BookmarkSortInfo*, BookmarkSortInfo*, FinVector<BookmarkSortInfo>::SortWithIterators(int (*)(BookmarkSortInfo const*, BookmarkSortInfo const*), std::__1::__wrap_iter<BookmarkSortInfo*> const&, std::__1::__wrap_iter<BookmarkSortInfo*> const&)::'lambda'(BookmarkSortInfo const&, BookmarkSortInfo const&)&)` | `void` | 1. `int (*)(BookmarkSortInfo const*, BookmarkSortInfo const*)`<br>2. `std::__1::__wrap_iter<BookmarkSortInfo*> const&`<br>3. `std::__1::__wrap_iter<BookmarkSortInfo*> const&`<br>qualifier `::'lambda'(BookmarkSortInfo const&, BookmarkSortInfo const&)&, BookmarkSortInfo*>(BookmarkSortInfo*, BookmarkSortInfo*, FinVector<BookmarkSortInfo>::SortWithIterators(int (*)(BookmarkSortInfo const*, BookmarkSortInfo const*), std::__1::__wrap_iter<BookmarkSortInfo*> const&, std::__1::__wrap_iter<BookmarkSortInfo*> const&)::'lambda'(BookmarkSortInfo const&, BookmarkSortInfo const&)&)` |
+| `0x10067a5cc` | 728 | library | hidden | `unsigned int std::__1::__sort3<FinVector<BookmarkSortInfo>::SortWithIterators(int (*)(BookmarkSortInfo const*, BookmarkSortInfo const*), std::__1::__wrap_iter<BookmarkSortInfo*> const&, std::__1::__wrap_iter<BookmarkSortInfo*> const&)::'lambda'(BookmarkSortInfo const&, BookmarkSortInfo const&)&, BookmarkSortInfo*>(BookmarkSortInfo*, BookmarkSortInfo*, BookmarkSortInfo*, FinVector<BookmarkSortInfo>::SortWithIterators(int (*)(BookmarkSortInfo const*, BookmarkSortInfo const*), std::__1::__wrap_iter<BookmarkSortInfo*> const&, std::__1::__wrap_iter<BookmarkSortInfo*> const&)::'lambda'(BookmarkSortInfo const&, BookmarkSortInfo const&)&)` | `unsigned int` | 1. `int (*)(BookmarkSortInfo const*, BookmarkSortInfo const*)`<br>2. `std::__1::__wrap_iter<BookmarkSortInfo*> const&`<br>3. `std::__1::__wrap_iter<BookmarkSortInfo*> const&`<br>qualifier `::'lambda'(BookmarkSortInfo const&, BookmarkSortInfo const&)&, BookmarkSortInfo*>(BookmarkSortInfo*, BookmarkSortInfo*, BookmarkSortInfo*, FinVector<BookmarkSortInfo>::SortWithIterators(int (*)(BookmarkSortInfo const*, BookmarkSortInfo const*), std::__1::__wrap_iter<BookmarkSortInfo*> const&, std::__1::__wrap_iter<BookmarkSortInfo*> const&)::'lambda'(BookmarkSortInfo const&, BookmarkSortInfo const&)&)` |
+| `0x10067a8a4` | 504 | library | hidden | `unsigned int std::__1::__sort4<FinVector<BookmarkSortInfo>::SortWithIterators(int (*)(BookmarkSortInfo const*, BookmarkSortInfo const*), std::__1::__wrap_iter<BookmarkSortInfo*> const&, std::__1::__wrap_iter<BookmarkSortInfo*> const&)::'lambda'(BookmarkSortInfo const&, BookmarkSortInfo const&)&, BookmarkSortInfo*>(BookmarkSortInfo*, BookmarkSortInfo*, BookmarkSortInfo*, BookmarkSortInfo*, FinVector<BookmarkSortInfo>::SortWithIterators(int (*)(BookmarkSortInfo const*, BookmarkSortInfo const*), std::__1::__wrap_iter<BookmarkSortInfo*> const&, std::__1::__wrap_iter<BookmarkSortInfo*> const&)::'lambda'(BookmarkSortInfo const&, BookmarkSortInfo const&)&)` | `unsigned int` | 1. `int (*)(BookmarkSortInfo const*, BookmarkSortInfo const*)`<br>2. `std::__1::__wrap_iter<BookmarkSortInfo*> const&`<br>3. `std::__1::__wrap_iter<BookmarkSortInfo*> const&`<br>qualifier `::'lambda'(BookmarkSortInfo const&, BookmarkSortInfo const&)&, BookmarkSortInfo*>(BookmarkSortInfo*, BookmarkSortInfo*, BookmarkSortInfo*, BookmarkSortInfo*, FinVector<BookmarkSortInfo>::SortWithIterators(int (*)(BookmarkSortInfo const*, BookmarkSortInfo const*), std::__1::__wrap_iter<BookmarkSortInfo*> const&, std::__1::__wrap_iter<BookmarkSortInfo*> const&)::'lambda'(BookmarkSortInfo const&, BookmarkSortInfo const&)&)` |
+| `0x10067aa9c` | 644 | library | hidden | `unsigned int std::__1::__sort5<FinVector<BookmarkSortInfo>::SortWithIterators(int (*)(BookmarkSortInfo const*, BookmarkSortInfo const*), std::__1::__wrap_iter<BookmarkSortInfo*> const&, std::__1::__wrap_iter<BookmarkSortInfo*> const&)::'lambda'(BookmarkSortInfo const&, BookmarkSortInfo const&)&, BookmarkSortInfo*>(BookmarkSortInfo*, BookmarkSortInfo*, BookmarkSortInfo*, BookmarkSortInfo*, BookmarkSortInfo*, FinVector<BookmarkSortInfo>::SortWithIterators(int (*)(BookmarkSortInfo const*, BookmarkSortInfo const*), std::__1::__wrap_iter<BookmarkSortInfo*> const&, std::__1::__wrap_iter<BookmarkSortInfo*> const&)::'lambda'(BookmarkSortInfo const&, BookmarkSortInfo const&)&)` | `unsigned int` | 1. `int (*)(BookmarkSortInfo const*, BookmarkSortInfo const*)`<br>2. `std::__1::__wrap_iter<BookmarkSortInfo*> const&`<br>3. `std::__1::__wrap_iter<BookmarkSortInfo*> const&`<br>qualifier `::'lambda'(BookmarkSortInfo const&, BookmarkSortInfo const&)&, BookmarkSortInfo*>(BookmarkSortInfo*, BookmarkSortInfo*, BookmarkSortInfo*, BookmarkSortInfo*, BookmarkSortInfo*, FinVector<BookmarkSortInfo>::SortWithIterators(int (*)(BookmarkSortInfo const*, BookmarkSortInfo const*), std::__1::__wrap_iter<BookmarkSortInfo*> const&, std::__1::__wrap_iter<BookmarkSortInfo*> const&)::'lambda'(BookmarkSortInfo const&, BookmarkSortInfo const&)&)` |
+| `0x10067ad20` | 312 | library | hidden | `void std::__1::__insertion_sort_3<FinVector<BookmarkSortInfo>::SortWithIterators(int (*)(BookmarkSortInfo const*, BookmarkSortInfo const*), std::__1::__wrap_iter<BookmarkSortInfo*> const&, std::__1::__wrap_iter<BookmarkSortInfo*> const&)::'lambda'(BookmarkSortInfo const&, BookmarkSortInfo const&)&, BookmarkSortInfo*>(BookmarkSortInfo*, BookmarkSortInfo*, FinVector<BookmarkSortInfo>::SortWithIterators(int (*)(BookmarkSortInfo const*, BookmarkSortInfo const*), std::__1::__wrap_iter<BookmarkSortInfo*> const&, std::__1::__wrap_iter<BookmarkSortInfo*> const&)::'lambda'(BookmarkSortInfo const&, BookmarkSortInfo const&)&)` | `void` | 1. `int (*)(BookmarkSortInfo const*, BookmarkSortInfo const*)`<br>2. `std::__1::__wrap_iter<BookmarkSortInfo*> const&`<br>3. `std::__1::__wrap_iter<BookmarkSortInfo*> const&`<br>qualifier `::'lambda'(BookmarkSortInfo const&, BookmarkSortInfo const&)&, BookmarkSortInfo*>(BookmarkSortInfo*, BookmarkSortInfo*, FinVector<BookmarkSortInfo>::SortWithIterators(int (*)(BookmarkSortInfo const*, BookmarkSortInfo const*), std::__1::__wrap_iter<BookmarkSortInfo*> const&, std::__1::__wrap_iter<BookmarkSortInfo*> const&)::'lambda'(BookmarkSortInfo const&, BookmarkSortInfo const&)&)` |
+| `0x10067ae58` | 636 | library | hidden | `bool std::__1::__insertion_sort_incomplete<FinVector<BookmarkSortInfo>::SortWithIterators(int (*)(BookmarkSortInfo const*, BookmarkSortInfo const*), std::__1::__wrap_iter<BookmarkSortInfo*> const&, std::__1::__wrap_iter<BookmarkSortInfo*> const&)::'lambda'(BookmarkSortInfo const&, BookmarkSortInfo const&)&, BookmarkSortInfo*>(BookmarkSortInfo*, BookmarkSortInfo*, FinVector<BookmarkSortInfo>::SortWithIterators(int (*)(BookmarkSortInfo const*, BookmarkSortInfo const*), std::__1::__wrap_iter<BookmarkSortInfo*> const&, std::__1::__wrap_iter<BookmarkSortInfo*> const&)::'lambda'(BookmarkSortInfo const&, BookmarkSortInfo const&)&)` | `bool` | 1. `int (*)(BookmarkSortInfo const*, BookmarkSortInfo const*)`<br>2. `std::__1::__wrap_iter<BookmarkSortInfo*> const&`<br>3. `std::__1::__wrap_iter<BookmarkSortInfo*> const&`<br>qualifier `::'lambda'(BookmarkSortInfo const&, BookmarkSortInfo const&)&, BookmarkSortInfo*>(BookmarkSortInfo*, BookmarkSortInfo*, FinVector<BookmarkSortInfo>::SortWithIterators(int (*)(BookmarkSortInfo const*, BookmarkSortInfo const*), std::__1::__wrap_iter<BookmarkSortInfo*> const&, std::__1::__wrap_iter<BookmarkSortInfo*> const&)::'lambda'(BookmarkSortInfo const&, BookmarkSortInfo const&)&)` |
+| `0x10067b0d4` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x10067b0e4` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x10067b0f4` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x10067b0fc` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
+| `0x10067b104` | 644 | static initializer | file-local | `__GLOBAL__sub_I_MARKERS.CPP` | `void` | none |
 
 ## Cold parts at the end of the code
 

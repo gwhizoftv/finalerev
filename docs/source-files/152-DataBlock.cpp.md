@@ -13,6 +13,7 @@
 | Linkage | hidden 23, file-local 1 |
 | Main owners | `DataBlock` 22, (unqualified) 2 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 24, return types for 6; see [record layouts](record-layouts.md) |
 | Data placed here | 6 objects: file-local static 2, typeinfo 1, typeinfo name 1, vtable 2 |
 | Data bytes | 91 exact, plus at most 56 more |
 | Exception tables | 0 (0 bytes) |
@@ -21,32 +22,32 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1002cafec` | 56 | constructor | hidden | `DataBlock::DataBlock()` |
-| `0x1002cb024` | 148 | constructor | hidden | `DataBlock::DataBlock(DataBlock const&)` |
-| `0x1002cb0b8` | 4 | constructor | hidden | `DataBlock::DataBlock(DataBlock const&)` |
-| `0x1002cb0bc` | 64 | destructor | hidden | `DataBlock::~DataBlock()` |
-| `0x1002cb0fc` | 64 | destructor | hidden | `DataBlock::~DataBlock()` |
-| `0x1002cb13c` | 128 | operator | hidden | `DataBlock::operator=(DataBlock const&)` |
-| `0x1002cb1bc` | 8 | method | hidden | `DataBlock::getDataSize() const` |
-| `0x1002cb1c4` | 36 | operator | hidden | `DataBlock::operator=(long const&)` |
-| `0x1002cb1e8` | 88 | method | hidden | `DataBlock::resize(long const&)` |
-| `0x1002cb240` | 112 | operator | hidden | `DataBlock::operator!=(DataBlock const&)` |
-| `0x1002cb2b0` | 120 | method | hidden | `DataBlock::setData(unsigned char const*, long)` |
-| `0x1002cb328` | 4 | method | hidden | `DataBlock::setData(char const*, long)` |
-| `0x1002cb32c` | 8 | method | hidden | `DataBlock::getData()` |
-| `0x1002cb334` | 8 | method | hidden | `DataBlock::getData() const` |
-| `0x1002cb33c` | 8 | method | hidden | `DataBlock::getDataAsCstring()` |
-| `0x1002cb344` | 76 | method | hidden | `DataBlock::computeCheckSum()` |
-| `0x1002cb390` | 8 | method | hidden | `DataBlock::getCheckSum() const` |
-| `0x1002cb398` | 8 | method | hidden | `DataBlock::setCheckSum(long long)` |
-| `0x1002cb3a0` | 16 | method | hidden | `DataBlock::addToCheckSum(long long)` |
-| `0x1002cb3b0` | 12 | method | hidden | `DataBlock::undefineCheckSum()` |
-| `0x1002cb3bc` | 492 | method | hidden | `DataBlock::loadBlockFromEnigmaArray(unsigned int, unsigned short)` |
-| `0x1002cb5a8` | 136 | method | hidden | `DataBlock::saveEnigmaArrayFromBlock(unsigned int, unsigned short)` |
-| `0x1002cb630` | 448 | C++ function | hidden | `EnigmaOtArray_Create(unsigned int, EDataID const*, short, int, void*)` |
-| `0x1002cb7f0` | 112 | static initializer | file-local | `__GLOBAL__sub_I_DataBlock.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1002cafec` | 56 | constructor | hidden | `DataBlock::DataBlock()` | none (constructor) | none |
+| `0x1002cb024` | 148 | constructor | hidden | `DataBlock::DataBlock(DataBlock const&)` | none (constructor) | 1. `DataBlock const&` |
+| `0x1002cb0b8` | 4 | constructor | hidden | `DataBlock::DataBlock(DataBlock const&)` | none (constructor) | 1. `DataBlock const&` |
+| `0x1002cb0bc` | 64 | destructor | hidden | `DataBlock::~DataBlock()` | none (destructor) | none |
+| `0x1002cb0fc` | 64 | destructor | hidden | `DataBlock::~DataBlock()` | none (destructor) | none |
+| `0x1002cb13c` | 128 | operator | hidden | `DataBlock::operator=(DataBlock const&)` | — | 1. `DataBlock const&` |
+| `0x1002cb1bc` | 8 | method | hidden | `DataBlock::getDataSize() const` | — | none<br>qualifier `const` |
+| `0x1002cb1c4` | 36 | operator | hidden | `DataBlock::operator=(long const&)` | — | 1. `long const&` |
+| `0x1002cb1e8` | 88 | method | hidden | `DataBlock::resize(long const&)` | — | 1. `long const&` |
+| `0x1002cb240` | 112 | operator | hidden | `DataBlock::operator!=(DataBlock const&)` | — | 1. `DataBlock const&` |
+| `0x1002cb2b0` | 120 | method | hidden | `DataBlock::setData(unsigned char const*, long)` | — | 1. `unsigned char const*`<br>2. `long` |
+| `0x1002cb328` | 4 | method | hidden | `DataBlock::setData(char const*, long)` | — | 1. `char const*`<br>2. `long` |
+| `0x1002cb32c` | 8 | method | hidden | `DataBlock::getData()` | — | none |
+| `0x1002cb334` | 8 | method | hidden | `DataBlock::getData() const` | — | none<br>qualifier `const` |
+| `0x1002cb33c` | 8 | method | hidden | `DataBlock::getDataAsCstring()` | — | none |
+| `0x1002cb344` | 76 | method | hidden | `DataBlock::computeCheckSum()` | — | none |
+| `0x1002cb390` | 8 | method | hidden | `DataBlock::getCheckSum() const` | — | none<br>qualifier `const` |
+| `0x1002cb398` | 8 | method | hidden | `DataBlock::setCheckSum(long long)` | — | 1. `long long` |
+| `0x1002cb3a0` | 16 | method | hidden | `DataBlock::addToCheckSum(long long)` | — | 1. `long long` |
+| `0x1002cb3b0` | 12 | method | hidden | `DataBlock::undefineCheckSum()` | — | none |
+| `0x1002cb3bc` | 492 | method | hidden | `DataBlock::loadBlockFromEnigmaArray(unsigned int, unsigned short)` | — | 1. `unsigned int`<br>2. `unsigned short` |
+| `0x1002cb5a8` | 136 | method | hidden | `DataBlock::saveEnigmaArrayFromBlock(unsigned int, unsigned short)` | — | 1. `unsigned int`<br>2. `unsigned short` |
+| `0x1002cb630` | 448 | C++ function | hidden | `EnigmaOtArray_Create(unsigned int, EDataID const*, short, int, void*)` | — | 1. `unsigned int`<br>2. `EDataID const*`<br>3. `short`<br>4. `int`<br>5. `void*` |
+| `0x1002cb7f0` | 112 | static initializer | file-local | `__GLOBAL__sub_I_DataBlock.cpp` | `void` | none |
 
 ## Data in binary order
 

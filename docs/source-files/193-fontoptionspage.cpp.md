@@ -13,6 +13,7 @@
 | Linkage | hidden 20, file-local 5 |
 | Main owners | `fcdlg::FCFontOptionsPage` 14, (unqualified) 6, `MachineIDServer` 3, `ParenAcciCharsManager` 2 |
 | Cold parts at the end of the code | 3 (108 bytes) |
+| Signatures | parameter types for 21, return types for 7; see [record layouts](record-layouts.md) |
 | Data placed here | 37 objects: file-local static 22, function-local static 1, qualified variable 8, typeinfo 2, typeinfo name 1, vtable 3 |
 | Data bytes | 1,420 exact, plus at most 532 more |
 | Exception tables | 4 (220 bytes) |
@@ -21,33 +22,33 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x10035057c` | 152 | C++ function | hidden | `RegisterPerformanceLoggerCategoryAppGeneralLabels()` |
-| `0x100350614` | 428 | method | hidden | `MachineIDServer::GetMachineIDsFromNICs()` |
-| `0x1003507c0` | 4 | method | hidden | `MachineIDServer::GetMachineIDsFromVolumes()` |
-| `0x1003507c4` | 240 | method | hidden | `MachineIDServer::GetMachineIDsFromSystem()` |
-| `0x1003508b4` | 100 | constructor | hidden | `fcdlg::FCFontOptionsPage::FCFontOptionsPage()` |
-| `0x100350918` | 4 | constructor | hidden | `fcdlg::FCFontOptionsPage::FCFontOptionsPage()` |
-| `0x10035091c` | 4 | destructor | hidden | `fcdlg::FCFontOptionsPage::~FCFontOptionsPage()` |
-| `0x100350920` | 20 | destructor | hidden | `fcdlg::FCFontOptionsPage::~FCFontOptionsPage()` |
-| `0x100350934` | 4 | method | hidden | `fcdlg::FCFontOptionsPage::DoDataExchange(void*)` |
-| `0x100350938` | 112 | method | hidden | `fcdlg::FCFontOptionsPage::OnWM_COMMAND(int, int, long, long)` |
-| `0x1003509a8` | 728 | method | hidden | `fcdlg::FCFontOptionsPage::OnFontPopupChange()` |
-| `0x100350c80` | 392 | method | hidden | `fcdlg::FCFontOptionsPage::OnFontButtonClicked(unsigned int)` |
-| `0x100350e08` | 8 | method | hidden | `fcdlg::FCFontOptionsPage::OnKillActive()` |
-| `0x100350e10` | 476 | method | hidden | `fcdlg::FCFontOptionsPage::OnOK()` |
-| `0x100350fec` | 52 | destructor | hidden | `ParenAcciCharsManager::~ParenAcciCharsManager()` |
-| `0x100351020` | 320 | method | hidden | `fcdlg::FCFontOptionsPage::OnSetActive()` |
-| `0x100351160` | 8 | method | hidden | `fcdlg::FCFontOptionsPage::OnInitDialog()` |
-| `0x100351168` | 24 | method | hidden | `fcdlg::FCFontOptionsPage::LoadSettings()` |
-| `0x100351180` | 1,104 | method | hidden | `fcdlg::FCFontOptionsPage::DoSetDefaultMusicFontDlg()` |
-| `0x1003515d0` | 52 | destructor | hidden | `ParenAcciCharsManager::~ParenAcciCharsManager()` |
-| `0x100351604` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x100351614` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x100351624` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x10035162c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
-| `0x100351634` | 596 | static initializer | file-local | `__GLOBAL__sub_I_fontoptionspage.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x10035057c` | 152 | C++ function | hidden | `RegisterPerformanceLoggerCategoryAppGeneralLabels()` | — | none |
+| `0x100350614` | 428 | method | hidden | `MachineIDServer::GetMachineIDsFromNICs()` | — | none |
+| `0x1003507c0` | 4 | method | hidden | `MachineIDServer::GetMachineIDsFromVolumes()` | — | none |
+| `0x1003507c4` | 240 | method | hidden | `MachineIDServer::GetMachineIDsFromSystem()` | — | none |
+| `0x1003508b4` | 100 | constructor | hidden | `fcdlg::FCFontOptionsPage::FCFontOptionsPage()` | none (constructor) | none |
+| `0x100350918` | 4 | constructor | hidden | `fcdlg::FCFontOptionsPage::FCFontOptionsPage()` | none (constructor) | none |
+| `0x10035091c` | 4 | destructor | hidden | `fcdlg::FCFontOptionsPage::~FCFontOptionsPage()` | none (destructor) | none |
+| `0x100350920` | 20 | destructor | hidden | `fcdlg::FCFontOptionsPage::~FCFontOptionsPage()` | none (destructor) | none |
+| `0x100350934` | 4 | method | hidden | `fcdlg::FCFontOptionsPage::DoDataExchange(void*)` | — | 1. `void*` |
+| `0x100350938` | 112 | method | hidden | `fcdlg::FCFontOptionsPage::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
+| `0x1003509a8` | 728 | method | hidden | `fcdlg::FCFontOptionsPage::OnFontPopupChange()` | — | none |
+| `0x100350c80` | 392 | method | hidden | `fcdlg::FCFontOptionsPage::OnFontButtonClicked(unsigned int)` | — | 1. `unsigned int` |
+| `0x100350e08` | 8 | method | hidden | `fcdlg::FCFontOptionsPage::OnKillActive()` | — | none |
+| `0x100350e10` | 476 | method | hidden | `fcdlg::FCFontOptionsPage::OnOK()` | — | none |
+| `0x100350fec` | 52 | destructor | hidden | `ParenAcciCharsManager::~ParenAcciCharsManager()` | none (destructor) | none |
+| `0x100351020` | 320 | method | hidden | `fcdlg::FCFontOptionsPage::OnSetActive()` | — | none |
+| `0x100351160` | 8 | method | hidden | `fcdlg::FCFontOptionsPage::OnInitDialog()` | — | none |
+| `0x100351168` | 24 | method | hidden | `fcdlg::FCFontOptionsPage::LoadSettings()` | — | none |
+| `0x100351180` | 1,104 | method | hidden | `fcdlg::FCFontOptionsPage::DoSetDefaultMusicFontDlg()` | — | none |
+| `0x1003515d0` | 52 | destructor | hidden | `ParenAcciCharsManager::~ParenAcciCharsManager()` | none (destructor) | none |
+| `0x100351604` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x100351614` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x100351624` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x10035162c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
+| `0x100351634` | 596 | static initializer | file-local | `__GLOBAL__sub_I_fontoptionspage.cpp` | `void` | none |
 
 ## Cold parts at the end of the code
 

@@ -13,6 +13,7 @@
 | Linkage | hidden 12, file-local 1 |
 | Main owners | `FCMidiHandler` 9, (unqualified) 3, `FCMidiNoteChannel` 1 |
 | Cold parts at the end of the code | 1 (64 bytes) |
+| Signatures | parameter types for 13, return types for 2; see [record layouts](record-layouts.md) |
 | Data placed here | 23 objects: file-local static 23 |
 | Data bytes | 0 exact, plus at most 368 more |
 | Exception tables | 4 (208 bytes) |
@@ -21,21 +22,21 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x10021d2c4` | 144 | method | hidden | `FCMidiHandler::StartMIDI()` |
-| `0x10021d354` | 104 | method | hidden | `FCMidiHandler::InitMIDIKeyBuffer()` |
-| `0x10021d3bc` | 52 | method | hidden | `FCMidiHandler::ClearMIDIKeyBuffer()` |
-| `0x10021d3f0` | 88 | method | hidden | `FCMidiHandler::StopMIDI()` |
-| `0x10021d448` | 60 | method | hidden | `FCMidiHandler::FlushMIDI()` |
-| `0x10021d484` | 408 | method | hidden | `FCMidiHandler::CaptureMidiChord(NOTATIONSTYLE)` |
-| `0x10021d61c` | 24 | constructor | hidden | `FCMidiNoteChannel::FCMidiNoteChannel(emidi::MIDIPACKET const&)` |
-| `0x10021d634` | 1,812 | method | hidden | `FCMidiHandler::MIDIToEntry(TGRAF&, short, short, short, short, EKeySig const&, StaffSpec const&)` |
-| `0x10021dd48` | 496 | method | hidden | `FCMidiHandler::GetMIDINotes(TENTRY*, short, short, EKeySig const&, STAFF_TRANSPOSITION const&)` |
-| `0x10021df38` | 848 | method | hidden | `FCMidiHandler::TranslateMIDINotes(TGRAF&, short, short, short)` |
-| `0x10021e288` | 12 | C++ function | hidden | `GetTransposeMIDIOnInput()` |
-| `0x10021e294` | 12 | C++ function | hidden | `SetTransposeMIDIOnInput(bool)` |
-| `0x10021e2a0` | 596 | static initializer | file-local | `__GLOBAL__sub_I_MIDIHandler.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x10021d2c4` | 144 | method | hidden | `FCMidiHandler::StartMIDI()` | — | none |
+| `0x10021d354` | 104 | method | hidden | `FCMidiHandler::InitMIDIKeyBuffer()` | — | none |
+| `0x10021d3bc` | 52 | method | hidden | `FCMidiHandler::ClearMIDIKeyBuffer()` | — | none |
+| `0x10021d3f0` | 88 | method | hidden | `FCMidiHandler::StopMIDI()` | — | none |
+| `0x10021d448` | 60 | method | hidden | `FCMidiHandler::FlushMIDI()` | — | none |
+| `0x10021d484` | 408 | method | hidden | `FCMidiHandler::CaptureMidiChord(NOTATIONSTYLE)` | — | 1. `NOTATIONSTYLE` |
+| `0x10021d61c` | 24 | constructor | hidden | `FCMidiNoteChannel::FCMidiNoteChannel(emidi::MIDIPACKET const&)` | none (constructor) | 1. `emidi::MIDIPACKET const&` |
+| `0x10021d634` | 1,812 | method | hidden | `FCMidiHandler::MIDIToEntry(TGRAF&, short, short, short, short, EKeySig const&, StaffSpec const&)` | — | 1. `TGRAF&`<br>2. `short`<br>3. `short`<br>4. `short`<br>5. `short`<br>6. `EKeySig const&`<br>7. `StaffSpec const&` |
+| `0x10021dd48` | 496 | method | hidden | `FCMidiHandler::GetMIDINotes(TENTRY*, short, short, EKeySig const&, STAFF_TRANSPOSITION const&)` | — | 1. `TENTRY*`<br>2. `short`<br>3. `short`<br>4. `EKeySig const&`<br>5. `STAFF_TRANSPOSITION const&` |
+| `0x10021df38` | 848 | method | hidden | `FCMidiHandler::TranslateMIDINotes(TGRAF&, short, short, short)` | — | 1. `TGRAF&`<br>2. `short`<br>3. `short`<br>4. `short` |
+| `0x10021e288` | 12 | C++ function | hidden | `GetTransposeMIDIOnInput()` | — | none |
+| `0x10021e294` | 12 | C++ function | hidden | `SetTransposeMIDIOnInput(bool)` | — | 1. `bool` |
+| `0x10021e2a0` | 596 | static initializer | file-local | `__GLOBAL__sub_I_MIDIHandler.cpp` | `void` | none |
 
 ## Cold parts at the end of the code
 

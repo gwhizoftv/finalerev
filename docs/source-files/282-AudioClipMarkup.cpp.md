@@ -13,6 +13,7 @@
 | Linkage | hidden 19, file-local 5 |
 | Main owners | `AudioClip` 9, `AudioClipEduAttacher` 8, `AudioClipTags` 2, `std::__1` 2, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 22, return types for 2; see [record layouts](record-layouts.md) |
 | Data placed here | 7 objects: function-local static 2, qualified variable 3, static member 2 |
 | Data bytes | 0 exact, plus at most 202 more |
 | Exception tables | 9 (400 bytes) |
@@ -21,32 +22,32 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1004c5e70` | 332 | constructor | hidden | `AudioClipTags::AudioClipTags()` |
-| `0x1004c5fbc` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` |
-| `0x1004c6058` | 80 | method | hidden | `AudioClipTags::GetInstance()` |
-| `0x1004c60a8` | 68 | method | hidden | `AudioClip::GetAudioClipSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` |
-| `0x1004c60ec` | 56 | method | hidden | `AudioClip::SetAudioFileID(AudioClip&, MarkupElement const&)` |
-| `0x1004c6124` | 44 | method | hidden | `AudioClip::SetSampleStart(AudioClip&, MarkupElement const&)` |
-| `0x1004c6150` | 44 | method | hidden | `AudioClip::SetSampleEnd(AudioClip&, MarkupElement const&)` |
-| `0x1004c617c` | 44 | method | hidden | `AudioClip::SetSampleRate(AudioClip&, MarkupElement const&)` |
-| `0x1004c61a8` | 444 | method | hidden | `AudioClip::CreateMarkupMap()` |
-| `0x1004c6364` | 40 | library | file-local | `std::__1::map<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(AudioClip&, MarkupElement const&), std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, void (*)(AudioClip&, MarkupElement const&)>>>::~map()` |
-| `0x1004c638c` | 328 | method | hidden | `AudioClip::CreateAudioClip(MarkupElement const&, void*)` |
-| `0x1004c64d4` | 92 | method | hidden | `AudioClip::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` |
-| `0x1004c6530` | 432 | method | hidden | `AudioClip::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short, unsigned short) const` |
-| `0x1004c66e0` | 68 | method | hidden | `AudioClipEduAttacher::GetAudioClipEduAttacherSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` |
-| `0x1004c6724` | 56 | method | hidden | `AudioClipEduAttacher::SetAudioClipID(AudioClipEduAttacher&, MarkupElement const&)` |
-| `0x1004c675c` | 44 | method | hidden | `AudioClipEduAttacher::SetEldur(AudioClipEduAttacher&, MarkupElement const&)` |
-| `0x1004c6788` | 44 | method | hidden | `AudioClipEduAttacher::SetRepeatPass(AudioClipEduAttacher&, MarkupElement const&)` |
-| `0x1004c67b4` | 360 | method | hidden | `AudioClipEduAttacher::CreateMarkupMap()` |
-| `0x1004c691c` | 40 | library | file-local | `std::__1::map<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(AudioClipEduAttacher&, MarkupElement const&), std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, void (*)(AudioClipEduAttacher&, MarkupElement const&)>>>::~map()` |
-| `0x1004c6944` | 304 | method | hidden | `AudioClipEduAttacher::CreateAudioClipEduAttacher(MarkupElement const&, void*)` |
-| `0x1004c6a74` | 136 | method | hidden | `AudioClipEduAttacher::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` |
-| `0x1004c6afc` | 388 | method | hidden | `AudioClipEduAttacher::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, short, short) const` |
-| `0x1004c6c80` | 128 | library | file-local | `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::operator()(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` |
-| `0x1004c6d00` | 312 | static initializer | file-local | `__GLOBAL__sub_I_AudioClipMarkup.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1004c5e70` | 332 | constructor | hidden | `AudioClipTags::AudioClipTags()` | none (constructor) | none |
+| `0x1004c5fbc` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` |
+| `0x1004c6058` | 80 | method | hidden | `AudioClipTags::GetInstance()` | — | none |
+| `0x1004c60a8` | 68 | method | hidden | `AudioClip::GetAudioClipSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | — | 1. `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&` |
+| `0x1004c60ec` | 56 | method | hidden | `AudioClip::SetAudioFileID(AudioClip&, MarkupElement const&)` | — | 1. `AudioClip&`<br>2. `MarkupElement const&` |
+| `0x1004c6124` | 44 | method | hidden | `AudioClip::SetSampleStart(AudioClip&, MarkupElement const&)` | — | 1. `AudioClip&`<br>2. `MarkupElement const&` |
+| `0x1004c6150` | 44 | method | hidden | `AudioClip::SetSampleEnd(AudioClip&, MarkupElement const&)` | — | 1. `AudioClip&`<br>2. `MarkupElement const&` |
+| `0x1004c617c` | 44 | method | hidden | `AudioClip::SetSampleRate(AudioClip&, MarkupElement const&)` | — | 1. `AudioClip&`<br>2. `MarkupElement const&` |
+| `0x1004c61a8` | 444 | method | hidden | `AudioClip::CreateMarkupMap()` | — | none |
+| `0x1004c6364` | 40 | library | file-local | `std::__1::map<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(AudioClip&, MarkupElement const&), std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, void (*)(AudioClip&, MarkupElement const&)>>>::~map()` | — | — |
+| `0x1004c638c` | 328 | method | hidden | `AudioClip::CreateAudioClip(MarkupElement const&, void*)` | — | 1. `MarkupElement const&`<br>2. `void*` |
+| `0x1004c64d4` | 92 | method | hidden | `AudioClip::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` | — | 1. `std::__1::basic_ostream<char, std::__1::char_traits<char>>&`<br>2. `edb::eDetailKey const&` |
+| `0x1004c6530` | 432 | method | hidden | `AudioClip::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short, unsigned short) const` | — | 1. `std::__1::basic_ostream<char, std::__1::char_traits<char>>&`<br>2. `unsigned short`<br>3. `unsigned short`<br>qualifier `const` |
+| `0x1004c66e0` | 68 | method | hidden | `AudioClipEduAttacher::GetAudioClipEduAttacherSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | — | 1. `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&` |
+| `0x1004c6724` | 56 | method | hidden | `AudioClipEduAttacher::SetAudioClipID(AudioClipEduAttacher&, MarkupElement const&)` | — | 1. `AudioClipEduAttacher&`<br>2. `MarkupElement const&` |
+| `0x1004c675c` | 44 | method | hidden | `AudioClipEduAttacher::SetEldur(AudioClipEduAttacher&, MarkupElement const&)` | — | 1. `AudioClipEduAttacher&`<br>2. `MarkupElement const&` |
+| `0x1004c6788` | 44 | method | hidden | `AudioClipEduAttacher::SetRepeatPass(AudioClipEduAttacher&, MarkupElement const&)` | — | 1. `AudioClipEduAttacher&`<br>2. `MarkupElement const&` |
+| `0x1004c67b4` | 360 | method | hidden | `AudioClipEduAttacher::CreateMarkupMap()` | — | none |
+| `0x1004c691c` | 40 | library | file-local | `std::__1::map<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(AudioClipEduAttacher&, MarkupElement const&), std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, void (*)(AudioClipEduAttacher&, MarkupElement const&)>>>::~map()` | — | — |
+| `0x1004c6944` | 304 | method | hidden | `AudioClipEduAttacher::CreateAudioClipEduAttacher(MarkupElement const&, void*)` | — | 1. `MarkupElement const&`<br>2. `void*` |
+| `0x1004c6a74` | 136 | method | hidden | `AudioClipEduAttacher::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` | — | 1. `std::__1::basic_ostream<char, std::__1::char_traits<char>>&`<br>2. `edb::eDetailKey const&` |
+| `0x1004c6afc` | 388 | method | hidden | `AudioClipEduAttacher::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, short, short) const` | — | 1. `std::__1::basic_ostream<char, std::__1::char_traits<char>>&`<br>2. `short`<br>3. `short`<br>4. `short`<br>qualifier `const` |
+| `0x1004c6c80` | 128 | library | file-local | `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::operator()(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` | — | none<br>qualifier `(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` |
+| `0x1004c6d00` | 312 | static initializer | file-local | `__GLOBAL__sub_I_AudioClipMarkup.cpp` | `void` | none |
 
 ## Data in binary order
 

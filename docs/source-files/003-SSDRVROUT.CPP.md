@@ -13,6 +13,7 @@
 | Linkage | hidden 21, file-local 1 |
 | Main owners | `SOFTSYNTH_DEV` 19, `ahLibFConv::ahList<ahLibFConv::CharString*, 16>` 2, (unqualified) 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 22, return types for 6; see [record layouts](record-layouts.md) |
 | Data placed here | 11 objects: file-local static 1, function-local static 2, guard variable 1, static member 4, typeinfo 1, typeinfo name 1, vtable 1 |
 | Data bytes | 88 exact, plus at most 156 more |
 | Exception tables | 3 (60 bytes) |
@@ -21,30 +22,30 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x100011728` | 48 | constructor | hidden | `SOFTSYNTH_DEV::SOFTSYNTH_DEV()` |
-| `0x100011758` | 48 | constructor | hidden | `SOFTSYNTH_DEV::SOFTSYNTH_DEV()` |
-| `0x100011788` | 104 | destructor | hidden | `SOFTSYNTH_DEV::~SOFTSYNTH_DEV()` |
-| `0x1000117f0` | 4 | destructor | hidden | `SOFTSYNTH_DEV::~SOFTSYNTH_DEV()` |
-| `0x1000117f4` | 20 | destructor | hidden | `SOFTSYNTH_DEV::~SOFTSYNTH_DEV()` |
-| `0x100011808` | 52 | method | hidden | `SOFTSYNTH_DEV::ISOFTSYNTH_DEV()` |
-| `0x10001183c` | 64 | method | hidden | `SOFTSYNTH_DEV::SetSoundFont()` |
-| `0x10001187c` | 48 | method | hidden | `SOFTSYNTH_DEV::Enable()` |
-| `0x1000118ac` | 28 | method | hidden | `SOFTSYNTH_DEV::Disable()` |
-| `0x1000118c8` | 48 | method | hidden | `SOFTSYNTH_DEV::SetSourceVolume(long)` |
-| `0x1000118f8` | 48 | method | hidden | `SOFTSYNTH_DEV::SetOutputSource(long)` |
-| `0x100011928` | 72 | method | hidden | `SOFTSYNTH_DEV::GetSourceVolume()` |
-| `0x100011970` | 72 | method | hidden | `SOFTSYNTH_DEV::GetOutputSource()` |
-| `0x1000119b8` | 72 | method | hidden | `SOFTSYNTH_DEV::GetLatency()` |
-| `0x100011a00` | 284 | method | hidden | `SOFTSYNTH_DEV::GetOutputSources(ahLibFConv::ahList<ahLibFConv::CharString*, 16>&)` |
-| `0x100011b1c` | 192 | method | hidden | `SOFTSYNTH_DEV::GetMidnamNameDoc(ENIGMAFILE&)` |
-| `0x100011bdc` | 256 | method | hidden | `SOFTSYNTH_DEV::TransmitPacketToOS(emidi::MIDIPACKET const&)` |
-| `0x100011cdc` | 12 | method | hidden | `SOFTSYNTH_DEV::GetExtraLatency()` |
-| `0x100011ce8` | 12 | method | hidden | `SOFTSYNTH_DEV::SetExtraLatency(long)` |
-| `0x100011cf4` | 144 | template instantiation | hidden | `ahLibFConv::ahList<ahLibFConv::CharString*, 16>::InsertAt(int, ahLibFConv::CharString*)` |
-| `0x100011d84` | 200 | template instantiation | hidden | `ahLibFConv::ahList<ahLibFConv::CharString*, 16>::SetAllocationSize(int)` |
-| `0x100011e4c` | 60 | static initializer | file-local | `__GLOBAL__sub_I_SSDRVROUT.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100011728` | 48 | constructor | hidden | `SOFTSYNTH_DEV::SOFTSYNTH_DEV()` | none (constructor) | none |
+| `0x100011758` | 48 | constructor | hidden | `SOFTSYNTH_DEV::SOFTSYNTH_DEV()` | none (constructor) | none |
+| `0x100011788` | 104 | destructor | hidden | `SOFTSYNTH_DEV::~SOFTSYNTH_DEV()` | none (destructor) | none |
+| `0x1000117f0` | 4 | destructor | hidden | `SOFTSYNTH_DEV::~SOFTSYNTH_DEV()` | none (destructor) | none |
+| `0x1000117f4` | 20 | destructor | hidden | `SOFTSYNTH_DEV::~SOFTSYNTH_DEV()` | none (destructor) | none |
+| `0x100011808` | 52 | method | hidden | `SOFTSYNTH_DEV::ISOFTSYNTH_DEV()` | — | none |
+| `0x10001183c` | 64 | method | hidden | `SOFTSYNTH_DEV::SetSoundFont()` | — | none |
+| `0x10001187c` | 48 | method | hidden | `SOFTSYNTH_DEV::Enable()` | — | none |
+| `0x1000118ac` | 28 | method | hidden | `SOFTSYNTH_DEV::Disable()` | — | none |
+| `0x1000118c8` | 48 | method | hidden | `SOFTSYNTH_DEV::SetSourceVolume(long)` | — | 1. `long` |
+| `0x1000118f8` | 48 | method | hidden | `SOFTSYNTH_DEV::SetOutputSource(long)` | — | 1. `long` |
+| `0x100011928` | 72 | method | hidden | `SOFTSYNTH_DEV::GetSourceVolume()` | — | none |
+| `0x100011970` | 72 | method | hidden | `SOFTSYNTH_DEV::GetOutputSource()` | — | none |
+| `0x1000119b8` | 72 | method | hidden | `SOFTSYNTH_DEV::GetLatency()` | — | none |
+| `0x100011a00` | 284 | method | hidden | `SOFTSYNTH_DEV::GetOutputSources(ahLibFConv::ahList<ahLibFConv::CharString*, 16>&)` | — | 1. `ahLibFConv::ahList<ahLibFConv::CharString*, 16>&` |
+| `0x100011b1c` | 192 | method | hidden | `SOFTSYNTH_DEV::GetMidnamNameDoc(ENIGMAFILE&)` | — | 1. `ENIGMAFILE&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE)) |
+| `0x100011bdc` | 256 | method | hidden | `SOFTSYNTH_DEV::TransmitPacketToOS(emidi::MIDIPACKET const&)` | — | 1. `emidi::MIDIPACKET const&` |
+| `0x100011cdc` | 12 | method | hidden | `SOFTSYNTH_DEV::GetExtraLatency()` | — | none |
+| `0x100011ce8` | 12 | method | hidden | `SOFTSYNTH_DEV::SetExtraLatency(long)` | — | 1. `long` |
+| `0x100011cf4` | 144 | template instantiation | hidden | `ahLibFConv::ahList<ahLibFConv::CharString*, 16>::InsertAt(int, ahLibFConv::CharString*)` | — | 1. `int`<br>2. `ahLibFConv::CharString*` |
+| `0x100011d84` | 200 | template instantiation | hidden | `ahLibFConv::ahList<ahLibFConv::CharString*, 16>::SetAllocationSize(int)` | — | 1. `int` |
+| `0x100011e4c` | 60 | static initializer | file-local | `__GLOBAL__sub_I_SSDRVROUT.CPP` | `void` | none |
 
 ## Data in binary order
 

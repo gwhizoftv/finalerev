@@ -13,6 +13,7 @@
 | Linkage | hidden 18, file-local 13 |
 | Main owners | `edlg` 13, `MIDIACTION` 9, `UMidiControllerPopup` 4, `edlg::MIDIEXPRESSION_DATA` 2, (unqualified) 2 |
 | Cold parts at the end of the code | 2 (168 bytes) |
+| Signatures | parameter types for 31, return types for 1; see [record layouts](record-layouts.md) |
 | Data placed here | 23 objects: file-local static 21, function-local static 2 |
 | Data bytes | 0 exact, plus at most 352 more |
 | Exception tables | 10 (264 bytes) |
@@ -21,39 +22,39 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x100884c68` | 268 | namespace function | hidden | `edlg::MIDIExpressionDialog(EWND, short&, short&, bool)` |
-| `0x100884d74` | 668 | namespace function | file-local | `edlg::MIDIExpressionBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x100885010` | 248 | qualified function | hidden | `edlg::MIDIEXPRESSION_DATA::InitMIDIExprs(EDLG)` |
-| `0x100885108` | 468 | qualified function | hidden | `UMidiControllerPopup::Init(EDLG, short, short)` |
-| `0x1008852dc` | 340 | qualified function | hidden | `edlg::MIDIEXPRESSION_DATA::SetMIDIExprsDlgItems(bool)` |
-| `0x100885430` | 56 | qualified function | hidden | `UMidiControllerPopup::SetPopup(unsigned char)` |
-| `0x100885468` | 348 | method | hidden | `MIDIACTION::MIDISetToDialog(EWND, int)` |
-| `0x1008855c4` | 1,080 | namespace function | file-local | `edlg::MIDISetToBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x1008859fc` | 360 | method | hidden | `MIDIACTION::telerikLogTempoUse(int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>)` |
-| `0x100885b64` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` |
-| `0x100885c00` | 348 | method | hidden | `MIDIACTION::MIDIScaleDialog(EWND, int)` |
-| `0x100885d5c` | 2,124 | namespace function | file-local | `edlg::MIDIScaleBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x1008865a8` | 348 | method | hidden | `MIDIACTION::MIDIPercentDialog(EWND, int)` |
-| `0x100886704` | 536 | namespace function | file-local | `edlg::MIDIPercentBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x10088691c` | 280 | method | hidden | `MIDIACTION::MIDIFitToTimeDialog(EWND, FINREGION const&)` |
-| `0x100886a34` | 1,616 | namespace function | file-local | `edlg::MIDIFitToTimeBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x100887084` | 348 | method | hidden | `MIDIACTION::MIDIAddDialog(EWND, int)` |
-| `0x1008871e0` | 724 | namespace function | file-local | `edlg::MIDIAddBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x1008874b4` | 348 | method | hidden | `MIDIACTION::MIDILimitDialog(EWND, int)` |
-| `0x100887610` | 912 | namespace function | file-local | `edlg::MIDILimitBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x1008879a0` | 192 | method | hidden | `MIDIACTION::MIDIAlterDialog(EWND, int)` |
-| `0x100887a60` | 688 | namespace function | file-local | `edlg::MIDIAlterBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x100887d10` | 192 | method | hidden | `MIDIACTION::MIDIRandomDialog(EWND, int)` |
-| `0x100887dd0` | 512 | namespace function | file-local | `edlg::MIDIRandomBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x100887fd0` | 92 | C++ function | hidden | `MIDIEditNoteDialog(EWND, short*)` |
-| `0x10088802c` | 540 | namespace function | file-local | `edlg::MIDIEditNoteBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x100888248` | 4 | namespace function | hidden | `edlg::CopyMIDIHowManyTimesDlg(EWND)` |
-| `0x10088824c` | 104 | qualified function | hidden | `UMidiControllerPopup::SetFromPopup()` |
-| `0x1008882b4` | 96 | qualified function | hidden | `UMidiControllerPopup::SetFromEdit()` |
-| `0x100888314` | 160 | namespace function | file-local | `edlg::ControllerListenProc(EDLG, unsigned int, long, long, void*)` |
-| `0x1008883b4` | 548 | static initializer | file-local | `__GLOBAL__sub_I_MIDIDLGS.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100884c68` | 268 | namespace function | hidden | `edlg::MIDIExpressionDialog(EWND, short&, short&, bool)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `short&`<br>3. `short&`<br>4. `bool` |
+| `0x100884d74` | 668 | namespace function | file-local | `edlg::MIDIExpressionBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x100885010` | 248 | qualified function | hidden | `edlg::MIDIEXPRESSION_DATA::InitMIDIExprs(EDLG)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG)) |
+| `0x100885108` | 468 | qualified function | hidden | `UMidiControllerPopup::Init(EDLG, short, short)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `short` |
+| `0x1008852dc` | 340 | qualified function | hidden | `edlg::MIDIEXPRESSION_DATA::SetMIDIExprsDlgItems(bool)` | — | 1. `bool` |
+| `0x100885430` | 56 | qualified function | hidden | `UMidiControllerPopup::SetPopup(unsigned char)` | — | 1. `unsigned char` |
+| `0x100885468` | 348 | method | hidden | `MIDIACTION::MIDISetToDialog(EWND, int)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `int` |
+| `0x1008855c4` | 1,080 | namespace function | file-local | `edlg::MIDISetToBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x1008859fc` | 360 | method | hidden | `MIDIACTION::telerikLogTempoUse(int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>)` | — | 1. `int`<br>2. `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` |
+| `0x100885b64` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` |
+| `0x100885c00` | 348 | method | hidden | `MIDIACTION::MIDIScaleDialog(EWND, int)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `int` |
+| `0x100885d5c` | 2,124 | namespace function | file-local | `edlg::MIDIScaleBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x1008865a8` | 348 | method | hidden | `MIDIACTION::MIDIPercentDialog(EWND, int)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `int` |
+| `0x100886704` | 536 | namespace function | file-local | `edlg::MIDIPercentBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x10088691c` | 280 | method | hidden | `MIDIACTION::MIDIFitToTimeDialog(EWND, FINREGION const&)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `FINREGION const&` (layout: [FINREGION](record-layouts.md#layout-FINREGION)) |
+| `0x100886a34` | 1,616 | namespace function | file-local | `edlg::MIDIFitToTimeBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x100887084` | 348 | method | hidden | `MIDIACTION::MIDIAddDialog(EWND, int)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `int` |
+| `0x1008871e0` | 724 | namespace function | file-local | `edlg::MIDIAddBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x1008874b4` | 348 | method | hidden | `MIDIACTION::MIDILimitDialog(EWND, int)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `int` |
+| `0x100887610` | 912 | namespace function | file-local | `edlg::MIDILimitBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x1008879a0` | 192 | method | hidden | `MIDIACTION::MIDIAlterDialog(EWND, int)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `int` |
+| `0x100887a60` | 688 | namespace function | file-local | `edlg::MIDIAlterBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x100887d10` | 192 | method | hidden | `MIDIACTION::MIDIRandomDialog(EWND, int)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `int` |
+| `0x100887dd0` | 512 | namespace function | file-local | `edlg::MIDIRandomBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x100887fd0` | 92 | C++ function | hidden | `MIDIEditNoteDialog(EWND, short*)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `short*` |
+| `0x10088802c` | 540 | namespace function | file-local | `edlg::MIDIEditNoteBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x100888248` | 4 | namespace function | hidden | `edlg::CopyMIDIHowManyTimesDlg(EWND)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
+| `0x10088824c` | 104 | qualified function | hidden | `UMidiControllerPopup::SetFromPopup()` | — | none |
+| `0x1008882b4` | 96 | qualified function | hidden | `UMidiControllerPopup::SetFromEdit()` | — | none |
+| `0x100888314` | 160 | namespace function | file-local | `edlg::ControllerListenProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x1008883b4` | 548 | static initializer | file-local | `__GLOBAL__sub_I_MIDIDLGS.CPP` | `void` | none |
 
 ## Cold parts at the end of the code
 

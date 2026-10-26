@@ -13,6 +13,7 @@
 | Linkage | hidden 20, file-local 12 |
 | Main owners | `edlg` 17, `SharedLockableBase` 10, `std::__1::__tree<std::__1::__value_type<std::__1::__thread_id, unsigned int>, std::__1::__map_value_compare<std::__1::__thread_id, std::__1::__value_type<std::__1::__thread_id, unsigned int>, std::__1::less<std::__1::__thread_id>, true>, std::__1::allocator<std::__1::__value_type<std::__1::__thread_id, unsigned int>>>` 4, (unqualified) 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 32, return types for 7; see [record layouts](record-layouts.md) |
 | Data placed here | 27 objects: file-local static 22, qualified variable 2, typeinfo 1, typeinfo name 2 |
 | Data bytes | 63 exact, plus at most 417 more |
 | Exception tables | 9 (316 bytes) |
@@ -21,40 +22,40 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1007e9db4` | 428 | method | hidden | `SharedLockableBase::LockExclusive()` |
-| `0x1007e9f60` | 416 | method | hidden | `SharedLockableBase::TryLockExclusive()` |
-| `0x1007ea100` | 672 | method | hidden | `SharedLockableBase::TryLockExclusiveFor(unsigned int)` |
-| `0x1007ea3a0` | 184 | method | hidden | `SharedLockableBase::UnlockExclusive()` |
-| `0x1007ea458` | 424 | method | hidden | `SharedLockableBase::LockShared()` |
-| `0x1007ea600` | 380 | method | hidden | `SharedLockableBase::TryLockShared()` |
-| `0x1007ea77c` | 624 | method | hidden | `SharedLockableBase::TryLockSharedFor(unsigned int)` |
-| `0x1007ea9ec` | 320 | method | hidden | `SharedLockableBase::UnlockShared()` |
-| `0x1007eab2c` | 4 | destructor | hidden | `SharedLockableBase::~SharedLockableBase()` |
-| `0x1007eab30` | 20 | destructor | hidden | `SharedLockableBase::~SharedLockableBase()` |
-| `0x1007eab44` | 124 | library | hidden | `std::__1::__tree_iterator<std::__1::__value_type<std::__1::__thread_id, unsigned int>, std::__1::__tree_node<std::__1::__value_type<std::__1::__thread_id, unsigned int>, void*>*, long> std::__1::__tree<std::__1::__value_type<std::__1::__thread_id, unsigned int>, std::__1::__map_value_compare<std::__1::__thread_id, std::__1::__value_type<std::__1::__thread_id, unsigned int>, std::__1::less<std::__1::__thread_id>, true>, std::__1::allocator<std::__1::__value_type<std::__1::__thread_id, unsigned int>>>::find<std::__1::__thread_id>(std::__1::__thread_id const&)` |
-| `0x1007eabc0` | 136 | library | hidden | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<std::__1::__thread_id, unsigned int>, std::__1::__tree_node<std::__1::__value_type<std::__1::__thread_id, unsigned int>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<std::__1::__thread_id, unsigned int>, std::__1::__map_value_compare<std::__1::__thread_id, std::__1::__value_type<std::__1::__thread_id, unsigned int>, std::__1::less<std::__1::__thread_id>, true>, std::__1::allocator<std::__1::__value_type<std::__1::__thread_id, unsigned int>>>::__emplace_unique_key_args<std::__1::__thread_id, std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::__thread_id const&>, std::__1::tuple<>>(std::__1::__thread_id const&, std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::__thread_id const&>&&, std::__1::tuple<>&&)` |
-| `0x1007eac48` | 152 | library | hidden | `std::__1::__tree_node_base<void*>*& std::__1::__tree<std::__1::__value_type<std::__1::__thread_id, unsigned int>, std::__1::__map_value_compare<std::__1::__thread_id, std::__1::__value_type<std::__1::__thread_id, unsigned int>, std::__1::less<std::__1::__thread_id>, true>, std::__1::allocator<std::__1::__value_type<std::__1::__thread_id, unsigned int>>>::__find_equal<std::__1::__thread_id>(std::__1::__tree_end_node<std::__1::__tree_node_base<void*>*>*&, std::__1::__thread_id const&)` |
-| `0x1007eace0` | 68 | library | hidden | `unsigned long std::__1::__tree<std::__1::__value_type<std::__1::__thread_id, unsigned int>, std::__1::__map_value_compare<std::__1::__thread_id, std::__1::__value_type<std::__1::__thread_id, unsigned int>, std::__1::less<std::__1::__thread_id>, true>, std::__1::allocator<std::__1::__value_type<std::__1::__thread_id, unsigned int>>>::__erase_unique<std::__1::__thread_id>(std::__1::__thread_id const&)` |
-| `0x1007ead24` | 180 | namespace function | hidden | `edlg::ShapeDashDialog(EWND, int&, int&)` |
-| `0x1007eadd8` | 1,332 | namespace function | file-local | `edlg::ShapeDashBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x1007eb30c` | 116 | namespace function | hidden | `edlg::ShapeWidthDialog(EWND, int&)` |
-| `0x1007eb380` | 664 | namespace function | file-local | `edlg::ShapeWidthBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x1007eb618` | 140 | namespace function | hidden | `edlg::ShapeArrowheadSettingsDialog(EWND, LINECAP&)` |
-| `0x1007eb6a4` | 1,136 | namespace function | file-local | `edlg::ShapeArrowheadSettingsBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x1007ebb14` | 168 | namespace function | hidden | `edlg::ArrowheadSelectionDialog(EWND, LINECAP_TYPE, short&, bool)` |
-| `0x1007ebbbc` | 116 | namespace function | hidden | `edlg::ShapeFillDialog(EWND, short&, bool&)` |
-| `0x1007ebc30` | 1,488 | namespace function | file-local | `edlg::ShapeFillBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x1007ec200` | 164 | namespace function | hidden | `edlg::ShapeRulerGridDialog(EWND, EUNIT&, int&)` |
-| `0x1007ec2a4` | 800 | namespace function | file-local | `edlg::ShapeRulerGridBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x1007ec5c4` | 376 | namespace function | file-local | `edlg::DashFrameProc(ECNTL, unsigned int, long, long, void*)` |
-| `0x1007ec73c` | 788 | namespace function | file-local | `edlg::DrawLineInBox(int, int, int, EHRECT const&, LINECAP const*)` |
-| `0x1007eca50` | 312 | namespace function | file-local | `edlg::WidthFrameProc(ECNTL, unsigned int, long, long, void*)` |
-| `0x1007ecb88` | 248 | namespace function | file-local | `edlg::ArrowheadSettingsFrameProc(ECNTL, unsigned int, long, long, void*)` |
-| `0x1007ecc80` | 248 | namespace function | file-local | `edlg::CheckDependencies(EDLG, LINECAP const&)` |
-| `0x1007ecd78` | 864 | namespace function | file-local | `edlg::FillFrameProc(ECNTL, unsigned int, long, long, void*)` |
-| `0x1007ed0d8` | 592 | static initializer | file-local | `__GLOBAL__sub_I_SHDESBOX.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1007e9db4` | 428 | method | hidden | `SharedLockableBase::LockExclusive()` | — | none |
+| `0x1007e9f60` | 416 | method | hidden | `SharedLockableBase::TryLockExclusive()` | — | none |
+| `0x1007ea100` | 672 | method | hidden | `SharedLockableBase::TryLockExclusiveFor(unsigned int)` | — | 1. `unsigned int` |
+| `0x1007ea3a0` | 184 | method | hidden | `SharedLockableBase::UnlockExclusive()` | — | none |
+| `0x1007ea458` | 424 | method | hidden | `SharedLockableBase::LockShared()` | — | none |
+| `0x1007ea600` | 380 | method | hidden | `SharedLockableBase::TryLockShared()` | — | none |
+| `0x1007ea77c` | 624 | method | hidden | `SharedLockableBase::TryLockSharedFor(unsigned int)` | — | 1. `unsigned int` |
+| `0x1007ea9ec` | 320 | method | hidden | `SharedLockableBase::UnlockShared()` | — | none |
+| `0x1007eab2c` | 4 | destructor | hidden | `SharedLockableBase::~SharedLockableBase()` | none (destructor) | none |
+| `0x1007eab30` | 20 | destructor | hidden | `SharedLockableBase::~SharedLockableBase()` | none (destructor) | none |
+| `0x1007eab44` | 124 | library | hidden | `std::__1::__tree_iterator<std::__1::__value_type<std::__1::__thread_id, unsigned int>, std::__1::__tree_node<std::__1::__value_type<std::__1::__thread_id, unsigned int>, void*>*, long> std::__1::__tree<std::__1::__value_type<std::__1::__thread_id, unsigned int>, std::__1::__map_value_compare<std::__1::__thread_id, std::__1::__value_type<std::__1::__thread_id, unsigned int>, std::__1::less<std::__1::__thread_id>, true>, std::__1::allocator<std::__1::__value_type<std::__1::__thread_id, unsigned int>>>::find<std::__1::__thread_id>(std::__1::__thread_id const&)` | `std::__1::__tree_iterator<std::__1::__value_type<std::__1::__thread_id, unsigned int>, std::__1::__tree_node<std::__1::__value_type<std::__1::__thread_id, unsigned int>, void*>*, long>` | 1. `std::__1::__thread_id const&` |
+| `0x1007eabc0` | 136 | library | hidden | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<std::__1::__thread_id, unsigned int>, std::__1::__tree_node<std::__1::__value_type<std::__1::__thread_id, unsigned int>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<std::__1::__thread_id, unsigned int>, std::__1::__map_value_compare<std::__1::__thread_id, std::__1::__value_type<std::__1::__thread_id, unsigned int>, std::__1::less<std::__1::__thread_id>, true>, std::__1::allocator<std::__1::__value_type<std::__1::__thread_id, unsigned int>>>::__emplace_unique_key_args<std::__1::__thread_id, std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::__thread_id const&>, std::__1::tuple<>>(std::__1::__thread_id const&, std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::__thread_id const&>&&, std::__1::tuple<>&&)` | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<std::__1::__thread_id, unsigned int>, std::__1::__tree_node<std::__1::__value_type<std::__1::__thread_id, unsigned int>, void*>*, long>, bool>` | 1. `std::__1::__thread_id const&`<br>2. `std::__1::piecewise_construct_t const&`<br>3. `std::__1::tuple<std::__1::__thread_id const&>&&`<br>4. `std::__1::tuple<>&&` |
+| `0x1007eac48` | 152 | library | hidden | `std::__1::__tree_node_base<void*>*& std::__1::__tree<std::__1::__value_type<std::__1::__thread_id, unsigned int>, std::__1::__map_value_compare<std::__1::__thread_id, std::__1::__value_type<std::__1::__thread_id, unsigned int>, std::__1::less<std::__1::__thread_id>, true>, std::__1::allocator<std::__1::__value_type<std::__1::__thread_id, unsigned int>>>::__find_equal<std::__1::__thread_id>(std::__1::__tree_end_node<std::__1::__tree_node_base<void*>*>*&, std::__1::__thread_id const&)` | `std::__1::__tree_node_base<void*>*&` | 1. `std::__1::__tree_end_node<std::__1::__tree_node_base<void*>*>*&`<br>2. `std::__1::__thread_id const&` |
+| `0x1007eace0` | 68 | library | hidden | `unsigned long std::__1::__tree<std::__1::__value_type<std::__1::__thread_id, unsigned int>, std::__1::__map_value_compare<std::__1::__thread_id, std::__1::__value_type<std::__1::__thread_id, unsigned int>, std::__1::less<std::__1::__thread_id>, true>, std::__1::allocator<std::__1::__value_type<std::__1::__thread_id, unsigned int>>>::__erase_unique<std::__1::__thread_id>(std::__1::__thread_id const&)` | `unsigned long` | 1. `std::__1::__thread_id const&` |
+| `0x1007ead24` | 180 | namespace function | hidden | `edlg::ShapeDashDialog(EWND, int&, int&)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `int&`<br>3. `int&` |
+| `0x1007eadd8` | 1,332 | namespace function | file-local | `edlg::ShapeDashBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x1007eb30c` | 116 | namespace function | hidden | `edlg::ShapeWidthDialog(EWND, int&)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `int&` |
+| `0x1007eb380` | 664 | namespace function | file-local | `edlg::ShapeWidthBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x1007eb618` | 140 | namespace function | hidden | `edlg::ShapeArrowheadSettingsDialog(EWND, LINECAP&)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `LINECAP&` |
+| `0x1007eb6a4` | 1,136 | namespace function | file-local | `edlg::ShapeArrowheadSettingsBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x1007ebb14` | 168 | namespace function | hidden | `edlg::ArrowheadSelectionDialog(EWND, LINECAP_TYPE, short&, bool)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `LINECAP_TYPE`<br>3. `short&`<br>4. `bool` |
+| `0x1007ebbbc` | 116 | namespace function | hidden | `edlg::ShapeFillDialog(EWND, short&, bool&)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `short&`<br>3. `bool&` |
+| `0x1007ebc30` | 1,488 | namespace function | file-local | `edlg::ShapeFillBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x1007ec200` | 164 | namespace function | hidden | `edlg::ShapeRulerGridDialog(EWND, EUNIT&, int&)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `EUNIT&`<br>3. `int&` |
+| `0x1007ec2a4` | 800 | namespace function | file-local | `edlg::ShapeRulerGridBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x1007ec5c4` | 376 | namespace function | file-local | `edlg::DashFrameProc(ECNTL, unsigned int, long, long, void*)` | — | 1. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x1007ec73c` | 788 | namespace function | file-local | `edlg::DrawLineInBox(int, int, int, EHRECT const&, LINECAP const*)` | — | 1. `int`<br>2. `int`<br>3. `int`<br>4. `EHRECT const&` (layout: [EHRECT](record-layouts.md#layout-EHRECT))<br>5. `LINECAP const*` |
+| `0x1007eca50` | 312 | namespace function | file-local | `edlg::WidthFrameProc(ECNTL, unsigned int, long, long, void*)` | — | 1. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x1007ecb88` | 248 | namespace function | file-local | `edlg::ArrowheadSettingsFrameProc(ECNTL, unsigned int, long, long, void*)` | — | 1. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x1007ecc80` | 248 | namespace function | file-local | `edlg::CheckDependencies(EDLG, LINECAP const&)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `LINECAP const&` |
+| `0x1007ecd78` | 864 | namespace function | file-local | `edlg::FillFrameProc(ECNTL, unsigned int, long, long, void*)` | — | 1. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x1007ed0d8` | 592 | static initializer | file-local | `__GLOBAL__sub_I_SHDESBOX.CPP` | `void` | none |
 
 ## Data in binary order
 

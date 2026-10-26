@@ -13,6 +13,8 @@
 | Linkage | hidden 12, file-local 21 |
 | Main owners | `FCCarbonMenuCell` 18, `SoundFontSelect` 8, (unqualified) 7 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 31, return types for 19; see [record layouts](record-layouts.md) |
+| Objective-C classes | [`FCCarbonMenuCell`](objective-c-classes.md#class-FCCarbonMenuCell) |
 | Data placed here | 35 objects: file-local static 24, function-local static 5, guard variable 3, qualified variable 3 |
 | Data bytes | 0 exact, plus at most 45,080 more |
 | Exception tables | 8 (300 bytes) |
@@ -22,41 +24,41 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1006eafc8` | 216 | qualified function | hidden | `SoundFontSelect::SetToDefaultSoundFont()` |
-| `0x1006eb0a0` | 48 | qualified function | hidden | `SoundFontSelect::GetSoundFontFileRep()` |
-| `0x1006eb0d0` | 96 | qualified function | hidden | `SoundFontSelect::SetSoundFontFileRep(FSRef const&)` |
-| `0x1006eb130` | 260 | qualified function | hidden | `SoundFontSelect::SetSoundFontFileRep()` |
-| `0x1006eb234` | 160 | qualified function | hidden | `SoundFontSelect::GetSoundFontFileName()` |
-| `0x1006eb2d4` | 120 | qualified function | hidden | `SoundFontSelect::SelectedSoundFontExists()` |
-| `0x1006eb34c` | 64 | qualified function | hidden | `SoundFontSelect::IsValidSoundFont()` |
-| `0x1006eb38c` | 180 | qualified function | hidden | `SoundFontSelect::CopySoundFontName()` |
-| `0x1006eb440` | 676 | C++ function | hidden | `GetPatchPopupMenu(short, short, objc_object*, bool)` |
-| `0x1006eb6e4` | 156 | C++ function | hidden | `GetPatchNameForStaff(short, objc_object*)` |
-| `0x1006eb780` | 652 | C++ function | hidden | `GetPatchNameFromPopup(FIN_PATCH const&, short, short, objc_object*)` |
-| `0x1006eba0c` | 60 | C++ function | hidden | `ResetPatchPopups()` |
-| `0x1006eba48` | 128 | Objective-C method | file-local | `-[FCCarbonMenuCell initTextCell:]` |
-| `0x1006ebac8` | 52 | Objective-C method | file-local | `-[FCCarbonMenuCell dealloc]` |
-| `0x1006ebafc` | 532 | Objective-C method | file-local | `-[FCCarbonMenuCell drawWithFrame:inView:]` |
-| `0x1006ebd10` | 96 | Objective-C method | file-local | `-[FCCarbonMenuCell hitTestForEvent:inRect:ofView:]` |
-| `0x1006ebd70` | 1,328 | Objective-C method | file-local | `-[FCCarbonMenuCell trackMouse:inRect:ofView:untilMouseUp:]` |
-| `0x1006ec2a0` | 160 | Objective-C method | file-local | `-[FCCarbonMenuCell convertGlobalPointToCarbonPoint:]` |
-| `0x1006ec340` | 20 | Objective-C method | file-local | `-[FCCarbonMenuCell setFinPatch:]` |
-| `0x1006ec354` | 16 | Objective-C method | file-local | `-[FCCarbonMenuCell finPatch]` |
-| `0x1006ec364` | 16 | Objective-C method | file-local | `-[FCCarbonMenuCell setVirtualChannel:]` |
-| `0x1006ec374` | 16 | Objective-C method | file-local | `-[FCCarbonMenuCell virtualChannel]` |
-| `0x1006ec384` | 16 | Objective-C method | file-local | `-[FCCarbonMenuCell setPlaybackRoute:]` |
-| `0x1006ec394` | 16 | Objective-C method | file-local | `-[FCCarbonMenuCell playbackRoute]` |
-| `0x1006ec3a4` | 12 | Objective-C method | file-local | `-[FCCarbonMenuCell setFinPatchText:]` |
-| `0x1006ec3b0` | 12 | Objective-C method | file-local | `-[FCCarbonMenuCell finPatchText]` |
-| `0x1006ec3bc` | 576 | Objective-C method | file-local | `-[FCCarbonMenuCell carbonMenuCell:carbonProcessCommand:]` |
-| `0x1006ec5fc` | 300 | Objective-C method | file-local | `-[FCCarbonMenuCell carbonMenuCell:carbonUpdateCommandStatus:]` |
-| `0x1006ec728` | 4 | Objective-C method | file-local | `-[FCCarbonMenuCell .cxx_destruct]` |
-| `0x1006ec72c` | 16 | Objective-C method | file-local | `-[FCCarbonMenuCell .cxx_construct]` |
-| `0x1006ec73c` | 52 | C function | file-local | `___cxx_global_array_dtor` |
-| `0x1006ec770` | 52 | C function | file-local | `___cxx_global_array_dtor.26` |
-| `0x1006ec7a4` | 688 | static initializer | file-local | `__GLOBAL__sub_I_FCCarbonMenuCell.mm` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1006eafc8` | 216 | qualified function | hidden | `SoundFontSelect::SetToDefaultSoundFont()` | — | none |
+| `0x1006eb0a0` | 48 | qualified function | hidden | `SoundFontSelect::GetSoundFontFileRep()` | — | none |
+| `0x1006eb0d0` | 96 | qualified function | hidden | `SoundFontSelect::SetSoundFontFileRep(FSRef const&)` | — | 1. `FSRef const&` |
+| `0x1006eb130` | 260 | qualified function | hidden | `SoundFontSelect::SetSoundFontFileRep()` | — | none |
+| `0x1006eb234` | 160 | qualified function | hidden | `SoundFontSelect::GetSoundFontFileName()` | — | none |
+| `0x1006eb2d4` | 120 | qualified function | hidden | `SoundFontSelect::SelectedSoundFontExists()` | — | none |
+| `0x1006eb34c` | 64 | qualified function | hidden | `SoundFontSelect::IsValidSoundFont()` | — | none |
+| `0x1006eb38c` | 180 | qualified function | hidden | `SoundFontSelect::CopySoundFontName()` | — | none |
+| `0x1006eb440` | 676 | C++ function | hidden | `GetPatchPopupMenu(short, short, objc_object*, bool)` | — | 1. `short`<br>2. `short`<br>3. `objc_object*`<br>4. `bool` |
+| `0x1006eb6e4` | 156 | C++ function | hidden | `GetPatchNameForStaff(short, objc_object*)` | — | 1. `short`<br>2. `objc_object*` |
+| `0x1006eb780` | 652 | C++ function | hidden | `GetPatchNameFromPopup(FIN_PATCH const&, short, short, objc_object*)` | — | 1. `FIN_PATCH const&` (layout: [FIN_PATCH](record-layouts.md#layout-FIN_PATCH))<br>2. `short`<br>3. `short`<br>4. `objc_object*` |
+| `0x1006eba0c` | 60 | C++ function | hidden | `ResetPatchPopups()` | — | none |
+| `0x1006eba48` | 128 | Objective-C method | file-local | `-[FCCarbonMenuCell initTextCell:]` | `id` | initTextCell: `id` |
+| `0x1006ebac8` | 52 | Objective-C method | file-local | `-[FCCarbonMenuCell dealloc]` | `void` | none |
+| `0x1006ebafc` | 532 | Objective-C method | file-local | `-[FCCarbonMenuCell drawWithFrame:inView:]` | `void` | drawWithFrame: `struct CGRect` (layout: [CGRect](record-layouts.md#layout-CGRect))<br>inView: `id` |
+| `0x1006ebd10` | 96 | Objective-C method | file-local | `-[FCCarbonMenuCell hitTestForEvent:inRect:ofView:]` | `unsigned long long` | hitTestForEvent: `id`<br>inRect: `struct CGRect` (layout: [CGRect](record-layouts.md#layout-CGRect))<br>ofView: `id` |
+| `0x1006ebd70` | 1,328 | Objective-C method | file-local | `-[FCCarbonMenuCell trackMouse:inRect:ofView:untilMouseUp:]` | `bool` | trackMouse: `id`<br>inRect: `struct CGRect` (layout: [CGRect](record-layouts.md#layout-CGRect))<br>ofView: `id`<br>untilMouseUp: `bool` |
+| `0x1006ec2a0` | 160 | Objective-C method | file-local | `-[FCCarbonMenuCell convertGlobalPointToCarbonPoint:]` | `struct EHPOINT` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT)) | convertGlobalPointToCarbonPoint: `struct CGPoint` (layout: [CGPoint](record-layouts.md#layout-CGPoint)) |
+| `0x1006ec340` | 20 | Objective-C method | file-local | `-[FCCarbonMenuCell setFinPatch:]` | `void` | setFinPatch: `struct FIN_PATCH *` (layout: [FIN_PATCH](record-layouts.md#layout-FIN_PATCH)) |
+| `0x1006ec354` | 16 | Objective-C method | file-local | `-[FCCarbonMenuCell finPatch]` | `const struct FIN_PATCH *` (layout: [FIN_PATCH](record-layouts.md#layout-FIN_PATCH)) | none |
+| `0x1006ec364` | 16 | Objective-C method | file-local | `-[FCCarbonMenuCell setVirtualChannel:]` | `void` | setVirtualChannel: `long long` |
+| `0x1006ec374` | 16 | Objective-C method | file-local | `-[FCCarbonMenuCell virtualChannel]` | `long long` | none |
+| `0x1006ec384` | 16 | Objective-C method | file-local | `-[FCCarbonMenuCell setPlaybackRoute:]` | `void` | setPlaybackRoute: `short` |
+| `0x1006ec394` | 16 | Objective-C method | file-local | `-[FCCarbonMenuCell playbackRoute]` | `short` | none |
+| `0x1006ec3a4` | 12 | Objective-C method | file-local | `-[FCCarbonMenuCell setFinPatchText:]` | `void` | setFinPatchText: `id` |
+| `0x1006ec3b0` | 12 | Objective-C method | file-local | `-[FCCarbonMenuCell finPatchText]` | `id` | none |
+| `0x1006ec3bc` | 576 | Objective-C method | file-local | `-[FCCarbonMenuCell carbonMenuCell:carbonProcessCommand:]` | `void` | carbonMenuCell: `id`<br>carbonProcessCommand: `const struct EHICommand *` (layout: [EHICommand](record-layouts.md#layout-EHICommand)) |
+| `0x1006ec5fc` | 300 | Objective-C method | file-local | `-[FCCarbonMenuCell carbonMenuCell:carbonUpdateCommandStatus:]` | `int` | carbonMenuCell: `id`<br>carbonUpdateCommandStatus: `const struct EHICommand *` (layout: [EHICommand](record-layouts.md#layout-EHICommand)) |
+| `0x1006ec728` | 4 | Objective-C method | file-local | `-[FCCarbonMenuCell .cxx_destruct]` | `void` | none |
+| `0x1006ec72c` | 16 | Objective-C method | file-local | `-[FCCarbonMenuCell .cxx_construct]` | `id` | none |
+| `0x1006ec73c` | 52 | C function | file-local | `___cxx_global_array_dtor` | — | — |
+| `0x1006ec770` | 52 | C function | file-local | `___cxx_global_array_dtor.26` | — | — |
+| `0x1006ec7a4` | 688 | static initializer | file-local | `__GLOBAL__sub_I_FCCarbonMenuCell.mm` | `void` | none |
 
 ## Data in binary order
 

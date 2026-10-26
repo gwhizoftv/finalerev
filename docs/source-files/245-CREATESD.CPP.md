@@ -13,6 +13,7 @@
 | Linkage | hidden 7, file-local 1 |
 | Main owners | `edlg::ShapeSelectDialog` 3, `edlg::ExecShapeSelectDialog` 3, `edlg` 1, (unqualified) 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 8, return types for 1; see [record layouts](record-layouts.md) |
 | Data placed here | 22 objects: file-local static 22 |
 | Data bytes | 0 exact, plus at most 360 more |
 | Exception tables | 0 (0 bytes) |
@@ -21,16 +22,16 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1004304c4` | 204 | namespace function | hidden | `edlg::EditShapeDirect(EWND, short&, SHAPE_TYPE)` |
-| `0x100430590` | 228 | method | hidden | `edlg::ShapeSelectDialog::HandleCreateEdit(SelectionDialogItem&, bool)` |
-| `0x100430674` | 240 | method | hidden | `edlg::ExecShapeSelectDialog::HandleCreateEdit(SelectionDialogItem&, bool)` |
-| `0x100430764` | 16 | method | hidden | `edlg::ExecShapeSelectDialog::SetWindowZoom(int)` |
-| `0x100430774` | 16 | method | hidden | `edlg::ExecShapeSelectDialog::GetWindowZoom() const` |
-| `0x100430784` | 16 | method | hidden | `edlg::ShapeSelectDialog::SetWindowZoom(int)` |
-| `0x100430794` | 16 | method | hidden | `edlg::ShapeSelectDialog::GetWindowZoom() const` |
-| `0x1004307a4` | 592 | static initializer | file-local | `__GLOBAL__sub_I_CREATESD.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1004304c4` | 204 | namespace function | hidden | `edlg::EditShapeDirect(EWND, short&, SHAPE_TYPE)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `short&`<br>3. `SHAPE_TYPE` |
+| `0x100430590` | 228 | method | hidden | `edlg::ShapeSelectDialog::HandleCreateEdit(SelectionDialogItem&, bool)` | — | 1. `SelectionDialogItem&`<br>2. `bool` |
+| `0x100430674` | 240 | method | hidden | `edlg::ExecShapeSelectDialog::HandleCreateEdit(SelectionDialogItem&, bool)` | — | 1. `SelectionDialogItem&`<br>2. `bool` |
+| `0x100430764` | 16 | method | hidden | `edlg::ExecShapeSelectDialog::SetWindowZoom(int)` | — | 1. `int` |
+| `0x100430774` | 16 | method | hidden | `edlg::ExecShapeSelectDialog::GetWindowZoom() const` | — | none<br>qualifier `const` |
+| `0x100430784` | 16 | method | hidden | `edlg::ShapeSelectDialog::SetWindowZoom(int)` | — | 1. `int` |
+| `0x100430794` | 16 | method | hidden | `edlg::ShapeSelectDialog::GetWindowZoom() const` | — | none<br>qualifier `const` |
+| `0x1004307a4` | 592 | static initializer | file-local | `__GLOBAL__sub_I_CREATESD.CPP` | `void` | none |
 
 ## Data in binary order
 

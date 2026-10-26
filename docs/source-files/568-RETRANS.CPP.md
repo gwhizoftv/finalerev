@@ -13,6 +13,7 @@
 | Linkage | hidden 14, file-local 6 |
 | Main owners | `FinVector<escrb::FQ_BEATS>` 4, `FinVector<escrb::FQ_CHOP>` 4, `escrb` 4, `std::__1::vector<escrb::FQ_BEATS, std::__1::allocator<escrb::FQ_BEATS>>` 2, `std::__1::vector<escrb::FQ_CHOP, std::__1::allocator<escrb::FQ_CHOP>>` 2 |
 | Cold parts at the end of the code | 1 (64 bytes) |
+| Signatures | parameter types for 20, return types for 5; see [record layouts](record-layouts.md) |
 | Data placed here | 40 objects: file-local static 21, function-local static 7, guard variable 2, qualified variable 4, typeinfo 2, typeinfo name 2, vtable 2 |
 | Data bytes | 171 exact, plus at most 536 more |
 | Exception tables | 2 (140 bytes) |
@@ -21,28 +22,28 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x10097fa28` | 64 | destructor | hidden | `FinVector<escrb::FQ_BEATS>::~FinVector()` |
-| `0x10097fa68` | 64 | destructor | hidden | `FinVector<escrb::FQ_CHOP>::~FinVector()` |
-| `0x10097faa8` | 7,268 | namespace function | hidden | `escrb::retranscribe(FINREGION const&, PROGRESSDATA&)` |
-| `0x10098170c` | 700 | namespace function | file-local | `escrb::setupFloatingQuantBeats(short, short, int, short, escrb::ScrbList const&)` |
-| `0x1009819c8` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` |
-| `0x100981a10` | 44 | library | file-local | `std::length_error::length_error(char const*)` |
-| `0x100981a3c` | 472 | namespace function | file-local | `escrb::mergeScrbBufs(escrb::ScrbList&, escrb::ScrbList&)` |
-| `0x100981c14` | 80 | namespace function | file-local | `escrb::findMaxTime(escrb::ScrbList const&)` |
-| `0x100981c64` | 160 | operator | hidden | `FinVector<escrb::FQ_BEATS>::operator[](int)` |
-| `0x100981d04` | 12 | template instantiation | hidden | `FinVector<escrb::FQ_BEATS>::SetSize(int)` |
-| `0x100981d10` | 160 | operator | hidden | `FinVector<escrb::FQ_CHOP>::operator[](int)` |
-| `0x100981db0` | 12 | template instantiation | hidden | `FinVector<escrb::FQ_CHOP>::SetSize(int)` |
-| `0x100981dbc` | 60 | library | hidden | `std::__1::vector<escrb::FQ_BEATS, std::__1::allocator<escrb::FQ_BEATS>>::resize(unsigned long)` |
-| `0x100981df8` | 448 | library | hidden | `std::__1::vector<escrb::FQ_BEATS, std::__1::allocator<escrb::FQ_BEATS>>::__append(unsigned long)` |
-| `0x100981fb8` | 120 | library | hidden | `std::__1::__split_buffer<escrb::FQ_BEATS, std::__1::allocator<escrb::FQ_BEATS>&>::__split_buffer(unsigned long, unsigned long, std::__1::allocator<escrb::FQ_BEATS>&)`<br>also `std::__1::__split_buffer<escrb::FQ_CHOP, std::__1::allocator<escrb::FQ_CHOP>&>::__split_buffer(unsigned long, unsigned long, std::__1::allocator<escrb::FQ_CHOP>&)` |
-| `0x100982030` | 60 | library | hidden | `std::__1::vector<escrb::FQ_CHOP, std::__1::allocator<escrb::FQ_CHOP>>::resize(unsigned long)` |
-| `0x10098206c` | 404 | library | hidden | `std::__1::vector<escrb::FQ_CHOP, std::__1::allocator<escrb::FQ_CHOP>>::__append(unsigned long)` |
-| `0x100982200` | 64 | destructor | hidden | `FinVector<escrb::FQ_BEATS>::~FinVector()` |
-| `0x100982240` | 64 | destructor | hidden | `FinVector<escrb::FQ_CHOP>::~FinVector()` |
-| `0x100982280` | 720 | static initializer | file-local | `__GLOBAL__sub_I_RETRANS.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x10097fa28` | 64 | destructor | hidden | `FinVector<escrb::FQ_BEATS>::~FinVector()` | none (destructor) | none |
+| `0x10097fa68` | 64 | destructor | hidden | `FinVector<escrb::FQ_CHOP>::~FinVector()` | none (destructor) | none |
+| `0x10097faa8` | 7,268 | namespace function | hidden | `escrb::retranscribe(FINREGION const&, PROGRESSDATA&)` | — | 1. `FINREGION const&` (layout: [FINREGION](record-layouts.md#layout-FINREGION))<br>2. `PROGRESSDATA&` |
+| `0x10098170c` | 700 | namespace function | file-local | `escrb::setupFloatingQuantBeats(short, short, int, short, escrb::ScrbList const&)` | — | 1. `short`<br>2. `short`<br>3. `int`<br>4. `short`<br>5. `escrb::ScrbList const&` |
+| `0x1009819c8` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` | — | 1. `char const*` |
+| `0x100981a10` | 44 | library | file-local | `std::length_error::length_error(char const*)` | — | 1. `char const*` |
+| `0x100981a3c` | 472 | namespace function | file-local | `escrb::mergeScrbBufs(escrb::ScrbList&, escrb::ScrbList&)` | — | 1. `escrb::ScrbList&`<br>2. `escrb::ScrbList&` |
+| `0x100981c14` | 80 | namespace function | file-local | `escrb::findMaxTime(escrb::ScrbList const&)` | — | 1. `escrb::ScrbList const&` |
+| `0x100981c64` | 160 | operator | hidden | `FinVector<escrb::FQ_BEATS>::operator[](int)` | — | 1. `int` |
+| `0x100981d04` | 12 | template instantiation | hidden | `FinVector<escrb::FQ_BEATS>::SetSize(int)` | — | 1. `int` |
+| `0x100981d10` | 160 | operator | hidden | `FinVector<escrb::FQ_CHOP>::operator[](int)` | — | 1. `int` |
+| `0x100981db0` | 12 | template instantiation | hidden | `FinVector<escrb::FQ_CHOP>::SetSize(int)` | — | 1. `int` |
+| `0x100981dbc` | 60 | library | hidden | `std::__1::vector<escrb::FQ_BEATS, std::__1::allocator<escrb::FQ_BEATS>>::resize(unsigned long)` | — | 1. `unsigned long` |
+| `0x100981df8` | 448 | library | hidden | `std::__1::vector<escrb::FQ_BEATS, std::__1::allocator<escrb::FQ_BEATS>>::__append(unsigned long)` | — | 1. `unsigned long` |
+| `0x100981fb8` | 120 | library | hidden | `std::__1::__split_buffer<escrb::FQ_BEATS, std::__1::allocator<escrb::FQ_BEATS>&>::__split_buffer(unsigned long, unsigned long, std::__1::allocator<escrb::FQ_BEATS>&)`<br>also `std::__1::__split_buffer<escrb::FQ_CHOP, std::__1::allocator<escrb::FQ_CHOP>&>::__split_buffer(unsigned long, unsigned long, std::__1::allocator<escrb::FQ_CHOP>&)` | — | 1. `unsigned long`<br>2. `unsigned long`<br>3. `std::__1::allocator<escrb::FQ_BEATS>&` |
+| `0x100982030` | 60 | library | hidden | `std::__1::vector<escrb::FQ_CHOP, std::__1::allocator<escrb::FQ_CHOP>>::resize(unsigned long)` | — | 1. `unsigned long` |
+| `0x10098206c` | 404 | library | hidden | `std::__1::vector<escrb::FQ_CHOP, std::__1::allocator<escrb::FQ_CHOP>>::__append(unsigned long)` | — | 1. `unsigned long` |
+| `0x100982200` | 64 | destructor | hidden | `FinVector<escrb::FQ_BEATS>::~FinVector()` | none (destructor) | none |
+| `0x100982240` | 64 | destructor | hidden | `FinVector<escrb::FQ_CHOP>::~FinVector()` | none (destructor) | none |
+| `0x100982280` | 720 | static initializer | file-local | `__GLOBAL__sub_I_RETRANS.CPP` | `void` | none |
 
 ## Cold parts at the end of the code
 

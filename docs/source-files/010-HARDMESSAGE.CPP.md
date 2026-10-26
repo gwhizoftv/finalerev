@@ -13,6 +13,7 @@
 | Linkage | hidden 13, file-local 2 |
 | Main owners | (unqualified) 12, `MSGBARSTATE` 2, `CTimeLimiter` 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 15, return types for 1; see [record layouts](record-layouts.md) |
 | Data placed here | 4 objects: file-local static 2, function-local static 1, guard variable 1 |
 | Data bytes | 0 exact, plus at most 64 more |
 | Exception tables | 2 (44 bytes) |
@@ -21,23 +22,23 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x10001ef08` | 272 | C++ function | hidden | `CopyMessageText()` |
-| `0x10001f018` | 232 | C++ function | hidden | `HardMessage(int, ...)` |
-| `0x10001f100` | 252 | C++ function | file-local | `SetMessageData(__CFString const*, char*, unsigned long)` |
-| `0x10001f1fc` | 116 | C++ function | hidden | `HardMessage(char const*, ...)` |
-| `0x10001f270` | 228 | C++ function | hidden | `HardMessage(unsigned short const*, ...)` |
-| `0x10001f354` | 20 | C++ function | hidden | `ExitMsgBar()` |
-| `0x10001f368` | 12 | C++ function | hidden | `HardResetMessage()` |
-| `0x10001f374` | 564 | C++ function | hidden | `SetMsgBarMeterLimit(int)` |
-| `0x10001f5a8` | 52 | C++ function | hidden | `GetMsgBarMeterLimit()` |
-| `0x10001f5dc` | 216 | C++ function | hidden | `SetMsgBarMeterValue(int)` |
-| `0x10001f6b4` | 52 | C++ function | hidden | `GetMsgBarMeterValue()` |
-| `0x10001f6e8` | 88 | qualified function | hidden | `CTimeLimiter::IsTime()` |
-| `0x10001f740` | 184 | method | hidden | `MSGBARSTATE::GetMsgBarState()` |
-| `0x10001f7f8` | 48 | method | hidden | `MSGBARSTATE::SetMsgBarState() const` |
-| `0x10001f828` | 64 | static initializer | file-local | `__GLOBAL__sub_I_HARDMESSAGE.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x10001ef08` | 272 | C++ function | hidden | `CopyMessageText()` | — | none |
+| `0x10001f018` | 232 | C++ function | hidden | `HardMessage(int, ...)` | — | 1. `int`<br>2. `...` |
+| `0x10001f100` | 252 | C++ function | file-local | `SetMessageData(__CFString const*, char*, unsigned long)` | — | 1. `__CFString const*`<br>2. `char*`<br>3. `unsigned long` |
+| `0x10001f1fc` | 116 | C++ function | hidden | `HardMessage(char const*, ...)` | — | 1. `char const*`<br>2. `...` |
+| `0x10001f270` | 228 | C++ function | hidden | `HardMessage(unsigned short const*, ...)` | — | 1. `unsigned short const*`<br>2. `...` |
+| `0x10001f354` | 20 | C++ function | hidden | `ExitMsgBar()` | — | none |
+| `0x10001f368` | 12 | C++ function | hidden | `HardResetMessage()` | — | none |
+| `0x10001f374` | 564 | C++ function | hidden | `SetMsgBarMeterLimit(int)` | — | 1. `int` |
+| `0x10001f5a8` | 52 | C++ function | hidden | `GetMsgBarMeterLimit()` | — | none |
+| `0x10001f5dc` | 216 | C++ function | hidden | `SetMsgBarMeterValue(int)` | — | 1. `int` |
+| `0x10001f6b4` | 52 | C++ function | hidden | `GetMsgBarMeterValue()` | — | none |
+| `0x10001f6e8` | 88 | qualified function | hidden | `CTimeLimiter::IsTime()` | — | none |
+| `0x10001f740` | 184 | method | hidden | `MSGBARSTATE::GetMsgBarState()` | — | none |
+| `0x10001f7f8` | 48 | method | hidden | `MSGBARSTATE::SetMsgBarState() const` | — | none<br>qualifier `const` |
+| `0x10001f828` | 64 | static initializer | file-local | `__GLOBAL__sub_I_HARDMESSAGE.CPP` | `void` | none |
 
 ## Data in binary order
 

@@ -13,6 +13,7 @@
 | Linkage | hidden 69, file-local 27 |
 | Main owners | (unqualified) 32, `edlg::SlurPlacementData` 14, `TempoDef` 13, `edlg` 11, `fcdlg::RegistrationWizardPhoneAuthPage` 11 |
 | Cold parts at the end of the code | 26 (996 bytes) |
+| Signatures | parameter types for 91, return types for 11; see [record layouts](record-layouts.md) |
 | Data placed here | 59 objects: file-local static 22, qualified variable 20, typeinfo 6, typeinfo name 6, vtable 5 |
 | Data bytes | 1,288 exact, plus at most 2,415 more |
 | Exception tables | 35 (1,788 bytes) |
@@ -21,104 +22,104 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1004b80ac` | 192 | C++ function | hidden | `DoGotoMeasure(EWND)` |
-| `0x1004b816c` | 68 | C++ function | hidden | `GetLeftmostIMTTracker(edraw::IMTRACKER&)` |
-| `0x1004b81b0` | 128 | C++ function | hidden | `MoveToNewMeasure(edraw::IMTRACKER const&, short)` |
-| `0x1004b8230` | 216 | C++ function | hidden | `MoveToNewMeasurePageViewStyle(edraw::IMTRACKER const&, short)` |
-| `0x1004b8308` | 172 | C++ function | hidden | `GetCenteringMargins(short, MeasureMargins&)` |
-| `0x1004b83b4` | 152 | C++ function | hidden | `FindVisibleInstAtDestination(short)` |
-| `0x1004b844c` | 196 | C++ function | hidden | `SetMinimumMargins(MeasureMargins&)` |
-| `0x1004b8510` | 320 | C++ function | hidden | `GetMeasureStackHeight(short)` |
-| `0x1004b8650` | 380 | namespace function | hidden | `edlg::GotoMeasureBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x1004b87cc` | 48 | constructor | hidden | `fcdlg::RegistrationWizardPhoneAuthPage::RegistrationWizardPhoneAuthPage()` |
-| `0x1004b87fc` | 8 | method | hidden | `fcdlg::RegistrationWizardPhoneAuthPage::OnInitDialog()` |
-| `0x1004b8804` | 4 | method | hidden | `fcdlg::RegistrationWizardPhoneAuthPage::DoDataExchange(void*)` |
-| `0x1004b8808` | 332 | method | hidden | `fcdlg::RegistrationWizardPhoneAuthPage::OnSetActive()` |
-| `0x1004b8954` | 8 | method | hidden | `fcdlg::RegistrationWizardPhoneAuthPage::OnKillActive()` |
-| `0x1004b895c` | 492 | method | hidden | `fcdlg::RegistrationWizardPhoneAuthPage::OnWizardFinish()` |
-| `0x1004b8b48` | 4 | method | hidden | `fcdlg::RegistrationWizardPhoneAuthPage::OnCancel()` |
-| `0x1004b8b4c` | 52 | method | hidden | `fcdlg::RegistrationWizardPhoneAuthPage::OnWM_COMMAND(int, int, long, long)` |
-| `0x1004b8b80` | 144 | method | hidden | `fcdlg::RegistrationWizardPhoneAuthPage::OnUrlButtonClicked()` |
-| `0x1004b8c10` | 48 | destructor | hidden | `fcdlg::RegistrationWizardPhoneAuthPage::~RegistrationWizardPhoneAuthPage()` |
-| `0x1004b8c40` | 52 | destructor | hidden | `fcdlg::RegistrationWizardPhoneAuthPage::~RegistrationWizardPhoneAuthPage()` |
-| `0x1004b8c74` | 856 | namespace function | hidden | `edlg::SlurPlacementDialog(EWND)` |
-| `0x1004b8fcc` | 360 | namespace function | file-local | `edlg::StartPointDragProc(ECNTL, EHPOINT const&, EHPOINT const&, int, int, int, int, int, int, EHRECT const&, void*, short)` |
-| `0x1004b9134` | 476 | namespace function | file-local | `edlg::BothPointsDragProc(ECNTL, EHPOINT const&, EHPOINT const&, int, int, int, int, int, int, EHRECT const&, void*, short)` |
-| `0x1004b9310` | 352 | namespace function | file-local | `edlg::EndPointDragProc(ECNTL, EHPOINT const&, EHPOINT const&, int, int, int, int, int, int, EHRECT const&, void*, short)` |
-| `0x1004b9470` | 2,004 | namespace function | file-local | `edlg::SlurPlacementBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x1004b9c44` | 436 | method | hidden | `edlg::SlurPlacementData::RestoreDocConnectStyles() const` |
-| `0x1004b9df8` | 748 | method | hidden | `edlg::SlurPlacementData::CheckDependencies() const` |
-| `0x1004ba0e4` | 156 | namespace function | file-local | `edlg::GetStylePair(short, edlg::PICT_LIST)` |
-| `0x1004ba180` | 192 | method | hidden | `edlg::SlurPlacementData::PaintSlurEditFrame(ECNTL)` |
-| `0x1004ba240` | 3,484 | method | hidden | `edlg::SlurPlacementData::PaintSlurEditFrame2(ECNTL)` |
-| `0x1004bafdc` | 92 | method | hidden | `edlg::SlurPlacementData::GetSafeIndex() const` |
-| `0x1004bb038` | 116 | namespace function | file-local | `edlg::SSPlacementEntReportCallBack(edraw::ENTREPORT const&)` |
-| `0x1004bb0ac` | 640 | method | hidden | `edlg::SlurPlacementData::SetCurrentDrawContext()` |
-| `0x1004bb32c` | 552 | method | hidden | `edlg::SlurPlacementData::CommitEditText(short, bool) const` |
-| `0x1004bb554` | 532 | method | hidden | `edlg::SlurPlacementData::DisplayDefaultsForCurrentPict() const` |
-| `0x1004bb768` | 620 | method | hidden | `edlg::SlurPlacementData::SetDescriptionText() const` |
-| `0x1004bb9d4` | 84 | method | hidden | `edlg::SlurPlacementData::ExtractDefaultsForCurrentPict() const` |
-| `0x1004bba28` | 476 | method | hidden | `edlg::SlurPlacementData::SaveDocConnectStyles()` |
-| `0x1004bbc04` | 776 | method | hidden | `edlg::SlurPlacementData::ResetOneConnectStyle() const` |
-| `0x1004bbf0c` | 24 | method | hidden | `edlg::STYLE_PAIR_BENDCURVE::GetConnectStyle(short) const`<br>also `edlg::STYLE_PAIR_GLISSANDO::GetConnectStyle(short) const`<br>also `edlg::STYLE_PAIR_SLUR::GetConnectStyle(short) const`<br>also `edlg::STYLE_PAIR_TABSLIDE::GetConnectStyle(short) const` |
-| `0x1004bbf24` | 232 | method | hidden | `edlg::STYLE_PAIR_SLUR::GetDocConnectStyle(int) const` |
-| `0x1004bc00c` | 240 | method | hidden | `edlg::STYLE_PAIR_SLUR::SetDocConnectStyle(int, SSENTCNCTSTYLE const&) const` |
-| `0x1004bc0fc` | 232 | method | hidden | `edlg::STYLE_PAIR_TABSLIDE::GetDocConnectStyle(int) const` |
-| `0x1004bc1e4` | 240 | method | hidden | `edlg::STYLE_PAIR_TABSLIDE::SetDocConnectStyle(int, SSENTCNCTSTYLE const&) const` |
-| `0x1004bc2d4` | 8 | method | hidden | `ahLibFConv::ahAudioFileFormat_AIFF::GetFormatType() const`<br>also `edlg::STYLE_PAIR_GLISSANDO::GetType() const`<br>also `edraw::Meas_Number_Object::GetObjectTool() const` |
-| `0x1004bc2dc` | 232 | method | hidden | `edlg::STYLE_PAIR_GLISSANDO::GetDocConnectStyle(int) const` |
-| `0x1004bc3c4` | 240 | method | hidden | `edlg::STYLE_PAIR_GLISSANDO::SetDocConnectStyle(int, SSENTCNCTSTYLE const&) const` |
-| `0x1004bc4b4` | 8 | method | hidden | `edlg::STYLE_PAIR_BENDCURVE::GetType() const`<br>also `edraw::Key_Sig_Object::GetObjectTool() const` |
-| `0x1004bc4bc` | 232 | method | hidden | `edlg::STYLE_PAIR_BENDCURVE::GetDocConnectStyle(int) const` |
-| `0x1004bc5a4` | 240 | method | hidden | `edlg::STYLE_PAIR_BENDCURVE::SetDocConnectStyle(int, SSENTCNCTSTYLE const&) const` |
-| `0x1004bc694` | 572 | constructor | hidden | `edlg::SlurPlacementData::SlurPlacementData()` |
-| `0x1004bc8d0` | 208 | destructor | hidden | `edlg::SlurPlacementData::~SlurPlacementData()` |
-| `0x1004bc9a0` | 488 | namespace function | file-local | `edlg::SlurEditFrameProc(ECNTL, unsigned int, long, long, void*)` |
-| `0x1004bcb88` | 348 | namespace function | file-local | `edlg::SetupListPictsForPopupIndex(ECNTL, edlg::PICT_LIST, short, short)` |
-| `0x1004bcce4` | 560 | namespace function | file-local | `edlg::DoSelectionChange(EDLG, edlg::SlurPlacementData*)` |
-| `0x1004bcf14` | 272 | constructor | hidden | `SSDRAWCONTEXT_SLUR::SSDRAWCONTEXT_SLUR(SMARTDIR, SLUR_CONNECT_IDX, SLUR_CONNECT_IDX)` |
-| `0x1004bd024` | 136 | constructor | hidden | `SSDRAWCONTEXT_TABSLIDE::SSDRAWCONTEXT_TABSLIDE(SMARTSLOPE, TABSLIDE_CONNECT_IDX, TABSLIDE_CONNECT_IDX)` |
-| `0x1004bd0ac` | 128 | constructor | hidden | `SSDRAWCONTEXT_GLISSANDO::SSDRAWCONTEXT_GLISSANDO(SMARTDIR, GLISSANDO_CONNECT_IDX, GLISSANDO_CONNECT_IDX)` |
-| `0x1004bd12c` | 128 | constructor | hidden | `SSDRAWCONTEXT_BENDCURVE::SSDRAWCONTEXT_BENDCURVE(SMARTDIR, BENDCURVE_CONNECT_IDX, BENDCURVE_CONNECT_IDX)` |
-| `0x1004bd1ac` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x1004bd1bc` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x1004bd1cc` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x1004bd1d4` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
-| `0x1004bd1dc` | 1,632 | C++ function | hidden | `PrintSyllable(unsigned short const**, double, double, TEXTSTYLE&, bool, bool, bool, double*)` |
-| `0x1004bd83c` | 240 | C++ function | file-local | `isPunctuation(unsigned int)` |
-| `0x1004bd92c` | 320 | C++ function | hidden | `GetSyllableWidth(unsigned short const*, ENIGMAFONT const&, bool, double*)` |
-| `0x1004bda6c` | 324 | C++ function | hidden | `RemoveDelimiterFromSyllable(FinUString&, unsigned short const*)` |
-| `0x1004bdbb0` | 6,728 | C++ function | hidden | `EditMidi(FINREGION const&, MIDIACTION&, bool, short, int, MIDIEDITSLICE const*, int, PROGRESSDATA*)` |
-| `0x1004bf5f8` | 376 | C++ function | hidden | `DeleteMidi(FINREGION const&, MIDIACTION const&, MIDIEDITSLICE const*, int, bool)` |
-| `0x1004bf770` | 308 | C++ function | file-local | `DeleteMidiMeas(FINREGION const&, MIDIACTION const&, short, MIDIEDITSLICE const*, int, bool, TIMESIG const&)` |
-| `0x1004bf8a4` | 360 | C++ function | file-local | `DeleteMidiInstMeas(FINREGION const&, MIDIACTION const&, short, short, MIDIEDITSLICE const*, int, bool, TIMESIG const&)` |
-| `0x1004bfa0c` | 2,004 | C++ function | hidden | `CopyMidi(FINREGION const&, FINMUSICPOINT const&, MIDIACTION const&)` |
-| `0x1004c01e0` | 20 | method | hidden | `TempoDef::LoadTempoDef(short, short)` |
-| `0x1004c01f4` | 328 | method | hidden | `TempoDef::InsertTempoDef(short) const` |
-| `0x1004c033c` | 60 | constructor | hidden | `TempoDef::TempoDef(short, short)` |
-| `0x1004c0378` | 88 | method | hidden | `TempoDef::SaveTempoDef(short, short, bool) const` |
-| `0x1004c03d0` | 12 | method | hidden | `TempoDef::Count(short)` |
-| `0x1004c03dc` | 8 | method | hidden | `TempoDef::CheckTempoOrder(short)` |
-| `0x1004c03e4` | 68 | method | hidden | `TempoDef::Delete(short)` |
-| `0x1004c0428` | 376 | method | hidden | `TempoDef::Delete(FINREGION const&)` |
-| `0x1004c05a0` | 64 | method | hidden | `TempoDef::Delete(short, short)` |
-| `0x1004c05e0` | 32 | method | hidden | `TempoDef::DeleteAll()` |
-| `0x1004c0600` | 68 | method | hidden | `TempoDef::Copy(short, short)` |
-| `0x1004c0644` | 100 | method | hidden | `TempoDef::Sweep(short&, short&)` |
-| `0x1004c06a8` | 16 | method | hidden | `TempoDef::Exist(short)` |
-| `0x1004c06b8` | 140 | C++ function | file-local | `CreateBaseMidiExpr(FINREGION const&, MIDIACTION&, short, short)` |
-| `0x1004c0744` | 428 | C++ function | file-local | `CreateESliceMidiExprs(MIDIACTION&, short, short, MIDIEDITSLICE const*, int, bool)` |
-| `0x1004c08f0` | 752 | C++ function | file-local | `CalcMidiExprOrTempoScale(MIDIACTION&, int, int)` |
-| `0x1004c0be0` | 484 | C++ function | file-local | `IsEdurInSlice(int, short, MIDIEDITSLICE const*, int, TIMESIG const&)` |
-| `0x1004c0dc4` | 120 | C++ function | file-local | `MidiActionToMidiExpr(MIDIACTION const&, MidiExprs&)` |
-| `0x1004c0e3c` | 128 | C++ function | file-local | `CreateBaseTempoDef(FINREGION const&, MIDIACTION&, short, TIMESIG const&)` |
-| `0x1004c0ebc` | 436 | C++ function | file-local | `CreateESliceTempoDef(MIDIACTION&, short, TIMESIG const&, MIDIEDITSLICE const*, int, bool)` |
-| `0x1004c1070` | 316 | C++ function | file-local | `GetBeatType(int, int&, TIMESIG const&)` |
-| `0x1004c11ac` | 188 | C++ function | file-local | `FindNoteInSel(int, ENOTE const&, DeprecatedSelectionHandle*, DeprecatedSelectionHandle const*)` |
-| `0x1004c1268` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x1004c1278` | 592 | static initializer | file-local | `__GLOBAL__sub_I_MIDIEDIT.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1004b80ac` | 192 | C++ function | hidden | `DoGotoMeasure(EWND)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
+| `0x1004b816c` | 68 | C++ function | hidden | `GetLeftmostIMTTracker(edraw::IMTRACKER&)` | — | 1. `edraw::IMTRACKER&` |
+| `0x1004b81b0` | 128 | C++ function | hidden | `MoveToNewMeasure(edraw::IMTRACKER const&, short)` | — | 1. `edraw::IMTRACKER const&`<br>2. `short` |
+| `0x1004b8230` | 216 | C++ function | hidden | `MoveToNewMeasurePageViewStyle(edraw::IMTRACKER const&, short)` | — | 1. `edraw::IMTRACKER const&`<br>2. `short` |
+| `0x1004b8308` | 172 | C++ function | hidden | `GetCenteringMargins(short, MeasureMargins&)` | — | 1. `short`<br>2. `MeasureMargins&` |
+| `0x1004b83b4` | 152 | C++ function | hidden | `FindVisibleInstAtDestination(short)` | — | 1. `short` |
+| `0x1004b844c` | 196 | C++ function | hidden | `SetMinimumMargins(MeasureMargins&)` | — | 1. `MeasureMargins&` |
+| `0x1004b8510` | 320 | C++ function | hidden | `GetMeasureStackHeight(short)` | — | 1. `short` |
+| `0x1004b8650` | 380 | namespace function | hidden | `edlg::GotoMeasureBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x1004b87cc` | 48 | constructor | hidden | `fcdlg::RegistrationWizardPhoneAuthPage::RegistrationWizardPhoneAuthPage()` | none (constructor) | none |
+| `0x1004b87fc` | 8 | method | hidden | `fcdlg::RegistrationWizardPhoneAuthPage::OnInitDialog()` | — | none |
+| `0x1004b8804` | 4 | method | hidden | `fcdlg::RegistrationWizardPhoneAuthPage::DoDataExchange(void*)` | — | 1. `void*` |
+| `0x1004b8808` | 332 | method | hidden | `fcdlg::RegistrationWizardPhoneAuthPage::OnSetActive()` | — | none |
+| `0x1004b8954` | 8 | method | hidden | `fcdlg::RegistrationWizardPhoneAuthPage::OnKillActive()` | — | none |
+| `0x1004b895c` | 492 | method | hidden | `fcdlg::RegistrationWizardPhoneAuthPage::OnWizardFinish()` | — | none |
+| `0x1004b8b48` | 4 | method | hidden | `fcdlg::RegistrationWizardPhoneAuthPage::OnCancel()` | — | none |
+| `0x1004b8b4c` | 52 | method | hidden | `fcdlg::RegistrationWizardPhoneAuthPage::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
+| `0x1004b8b80` | 144 | method | hidden | `fcdlg::RegistrationWizardPhoneAuthPage::OnUrlButtonClicked()` | — | none |
+| `0x1004b8c10` | 48 | destructor | hidden | `fcdlg::RegistrationWizardPhoneAuthPage::~RegistrationWizardPhoneAuthPage()` | none (destructor) | none |
+| `0x1004b8c40` | 52 | destructor | hidden | `fcdlg::RegistrationWizardPhoneAuthPage::~RegistrationWizardPhoneAuthPage()` | none (destructor) | none |
+| `0x1004b8c74` | 856 | namespace function | hidden | `edlg::SlurPlacementDialog(EWND)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
+| `0x1004b8fcc` | 360 | namespace function | file-local | `edlg::StartPointDragProc(ECNTL, EHPOINT const&, EHPOINT const&, int, int, int, int, int, int, EHRECT const&, void*, short)` | — | 1. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL))<br>2. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT))<br>3. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT))<br>4. `int`<br>5. `int`<br>6. `int`<br>7. `int`<br>8. `int`<br>9. `int`<br>10. `EHRECT const&` (layout: [EHRECT](record-layouts.md#layout-EHRECT))<br>11. `void*`<br>12. `short` |
+| `0x1004b9134` | 476 | namespace function | file-local | `edlg::BothPointsDragProc(ECNTL, EHPOINT const&, EHPOINT const&, int, int, int, int, int, int, EHRECT const&, void*, short)` | — | 1. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL))<br>2. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT))<br>3. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT))<br>4. `int`<br>5. `int`<br>6. `int`<br>7. `int`<br>8. `int`<br>9. `int`<br>10. `EHRECT const&` (layout: [EHRECT](record-layouts.md#layout-EHRECT))<br>11. `void*`<br>12. `short` |
+| `0x1004b9310` | 352 | namespace function | file-local | `edlg::EndPointDragProc(ECNTL, EHPOINT const&, EHPOINT const&, int, int, int, int, int, int, EHRECT const&, void*, short)` | — | 1. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL))<br>2. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT))<br>3. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT))<br>4. `int`<br>5. `int`<br>6. `int`<br>7. `int`<br>8. `int`<br>9. `int`<br>10. `EHRECT const&` (layout: [EHRECT](record-layouts.md#layout-EHRECT))<br>11. `void*`<br>12. `short` |
+| `0x1004b9470` | 2,004 | namespace function | file-local | `edlg::SlurPlacementBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x1004b9c44` | 436 | method | hidden | `edlg::SlurPlacementData::RestoreDocConnectStyles() const` | — | none<br>qualifier `const` |
+| `0x1004b9df8` | 748 | method | hidden | `edlg::SlurPlacementData::CheckDependencies() const` | — | none<br>qualifier `const` |
+| `0x1004ba0e4` | 156 | namespace function | file-local | `edlg::GetStylePair(short, edlg::PICT_LIST)` | — | 1. `short`<br>2. `edlg::PICT_LIST` |
+| `0x1004ba180` | 192 | method | hidden | `edlg::SlurPlacementData::PaintSlurEditFrame(ECNTL)` | — | 1. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL)) |
+| `0x1004ba240` | 3,484 | method | hidden | `edlg::SlurPlacementData::PaintSlurEditFrame2(ECNTL)` | — | 1. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL)) |
+| `0x1004bafdc` | 92 | method | hidden | `edlg::SlurPlacementData::GetSafeIndex() const` | — | none<br>qualifier `const` |
+| `0x1004bb038` | 116 | namespace function | file-local | `edlg::SSPlacementEntReportCallBack(edraw::ENTREPORT const&)` | — | 1. `edraw::ENTREPORT const&` |
+| `0x1004bb0ac` | 640 | method | hidden | `edlg::SlurPlacementData::SetCurrentDrawContext()` | — | none |
+| `0x1004bb32c` | 552 | method | hidden | `edlg::SlurPlacementData::CommitEditText(short, bool) const` | — | 1. `short`<br>2. `bool`<br>qualifier `const` |
+| `0x1004bb554` | 532 | method | hidden | `edlg::SlurPlacementData::DisplayDefaultsForCurrentPict() const` | — | none<br>qualifier `const` |
+| `0x1004bb768` | 620 | method | hidden | `edlg::SlurPlacementData::SetDescriptionText() const` | — | none<br>qualifier `const` |
+| `0x1004bb9d4` | 84 | method | hidden | `edlg::SlurPlacementData::ExtractDefaultsForCurrentPict() const` | — | none<br>qualifier `const` |
+| `0x1004bba28` | 476 | method | hidden | `edlg::SlurPlacementData::SaveDocConnectStyles()` | — | none |
+| `0x1004bbc04` | 776 | method | hidden | `edlg::SlurPlacementData::ResetOneConnectStyle() const` | — | none<br>qualifier `const` |
+| `0x1004bbf0c` | 24 | method | hidden | `edlg::STYLE_PAIR_BENDCURVE::GetConnectStyle(short) const`<br>also `edlg::STYLE_PAIR_GLISSANDO::GetConnectStyle(short) const`<br>also `edlg::STYLE_PAIR_SLUR::GetConnectStyle(short) const`<br>also `edlg::STYLE_PAIR_TABSLIDE::GetConnectStyle(short) const` | — | 1. `short`<br>qualifier `const` |
+| `0x1004bbf24` | 232 | method | hidden | `edlg::STYLE_PAIR_SLUR::GetDocConnectStyle(int) const` | — | 1. `int`<br>qualifier `const` |
+| `0x1004bc00c` | 240 | method | hidden | `edlg::STYLE_PAIR_SLUR::SetDocConnectStyle(int, SSENTCNCTSTYLE const&) const` | — | 1. `int`<br>2. `SSENTCNCTSTYLE const&`<br>qualifier `const` |
+| `0x1004bc0fc` | 232 | method | hidden | `edlg::STYLE_PAIR_TABSLIDE::GetDocConnectStyle(int) const` | — | 1. `int`<br>qualifier `const` |
+| `0x1004bc1e4` | 240 | method | hidden | `edlg::STYLE_PAIR_TABSLIDE::SetDocConnectStyle(int, SSENTCNCTSTYLE const&) const` | — | 1. `int`<br>2. `SSENTCNCTSTYLE const&`<br>qualifier `const` |
+| `0x1004bc2d4` | 8 | method | hidden | `ahLibFConv::ahAudioFileFormat_AIFF::GetFormatType() const`<br>also `edlg::STYLE_PAIR_GLISSANDO::GetType() const`<br>also `edraw::Meas_Number_Object::GetObjectTool() const` | — | none<br>qualifier `const` |
+| `0x1004bc2dc` | 232 | method | hidden | `edlg::STYLE_PAIR_GLISSANDO::GetDocConnectStyle(int) const` | — | 1. `int`<br>qualifier `const` |
+| `0x1004bc3c4` | 240 | method | hidden | `edlg::STYLE_PAIR_GLISSANDO::SetDocConnectStyle(int, SSENTCNCTSTYLE const&) const` | — | 1. `int`<br>2. `SSENTCNCTSTYLE const&`<br>qualifier `const` |
+| `0x1004bc4b4` | 8 | method | hidden | `edlg::STYLE_PAIR_BENDCURVE::GetType() const`<br>also `edraw::Key_Sig_Object::GetObjectTool() const` | — | none<br>qualifier `const` |
+| `0x1004bc4bc` | 232 | method | hidden | `edlg::STYLE_PAIR_BENDCURVE::GetDocConnectStyle(int) const` | — | 1. `int`<br>qualifier `const` |
+| `0x1004bc5a4` | 240 | method | hidden | `edlg::STYLE_PAIR_BENDCURVE::SetDocConnectStyle(int, SSENTCNCTSTYLE const&) const` | — | 1. `int`<br>2. `SSENTCNCTSTYLE const&`<br>qualifier `const` |
+| `0x1004bc694` | 572 | constructor | hidden | `edlg::SlurPlacementData::SlurPlacementData()` | none (constructor) | none |
+| `0x1004bc8d0` | 208 | destructor | hidden | `edlg::SlurPlacementData::~SlurPlacementData()` | none (destructor) | none |
+| `0x1004bc9a0` | 488 | namespace function | file-local | `edlg::SlurEditFrameProc(ECNTL, unsigned int, long, long, void*)` | — | 1. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x1004bcb88` | 348 | namespace function | file-local | `edlg::SetupListPictsForPopupIndex(ECNTL, edlg::PICT_LIST, short, short)` | — | 1. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL))<br>2. `edlg::PICT_LIST`<br>3. `short`<br>4. `short` |
+| `0x1004bcce4` | 560 | namespace function | file-local | `edlg::DoSelectionChange(EDLG, edlg::SlurPlacementData*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `edlg::SlurPlacementData*` |
+| `0x1004bcf14` | 272 | constructor | hidden | `SSDRAWCONTEXT_SLUR::SSDRAWCONTEXT_SLUR(SMARTDIR, SLUR_CONNECT_IDX, SLUR_CONNECT_IDX)` | none (constructor) | 1. `SMARTDIR`<br>2. `SLUR_CONNECT_IDX`<br>3. `SLUR_CONNECT_IDX` |
+| `0x1004bd024` | 136 | constructor | hidden | `SSDRAWCONTEXT_TABSLIDE::SSDRAWCONTEXT_TABSLIDE(SMARTSLOPE, TABSLIDE_CONNECT_IDX, TABSLIDE_CONNECT_IDX)` | none (constructor) | 1. `SMARTSLOPE`<br>2. `TABSLIDE_CONNECT_IDX`<br>3. `TABSLIDE_CONNECT_IDX` |
+| `0x1004bd0ac` | 128 | constructor | hidden | `SSDRAWCONTEXT_GLISSANDO::SSDRAWCONTEXT_GLISSANDO(SMARTDIR, GLISSANDO_CONNECT_IDX, GLISSANDO_CONNECT_IDX)` | none (constructor) | 1. `SMARTDIR`<br>2. `GLISSANDO_CONNECT_IDX`<br>3. `GLISSANDO_CONNECT_IDX` |
+| `0x1004bd12c` | 128 | constructor | hidden | `SSDRAWCONTEXT_BENDCURVE::SSDRAWCONTEXT_BENDCURVE(SMARTDIR, BENDCURVE_CONNECT_IDX, BENDCURVE_CONNECT_IDX)` | none (constructor) | 1. `SMARTDIR`<br>2. `BENDCURVE_CONNECT_IDX`<br>3. `BENDCURVE_CONNECT_IDX` |
+| `0x1004bd1ac` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x1004bd1bc` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x1004bd1cc` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x1004bd1d4` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
+| `0x1004bd1dc` | 1,632 | C++ function | hidden | `PrintSyllable(unsigned short const**, double, double, TEXTSTYLE&, bool, bool, bool, double*)` | — | 1. `unsigned short const**`<br>2. `double`<br>3. `double`<br>4. `TEXTSTYLE&`<br>5. `bool`<br>6. `bool`<br>7. `bool`<br>8. `double*` |
+| `0x1004bd83c` | 240 | C++ function | file-local | `isPunctuation(unsigned int)` | — | 1. `unsigned int` |
+| `0x1004bd92c` | 320 | C++ function | hidden | `GetSyllableWidth(unsigned short const*, ENIGMAFONT const&, bool, double*)` | — | 1. `unsigned short const*`<br>2. `ENIGMAFONT const&` (layout: [ENIGMAFONT](record-layouts.md#layout-ENIGMAFONT))<br>3. `bool`<br>4. `double*` |
+| `0x1004bda6c` | 324 | C++ function | hidden | `RemoveDelimiterFromSyllable(FinUString&, unsigned short const*)` | — | 1. `FinUString&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>2. `unsigned short const*` |
+| `0x1004bdbb0` | 6,728 | C++ function | hidden | `EditMidi(FINREGION const&, MIDIACTION&, bool, short, int, MIDIEDITSLICE const*, int, PROGRESSDATA*)` | — | 1. `FINREGION const&` (layout: [FINREGION](record-layouts.md#layout-FINREGION))<br>2. `MIDIACTION&`<br>3. `bool`<br>4. `short`<br>5. `int`<br>6. `MIDIEDITSLICE const*`<br>7. `int`<br>8. `PROGRESSDATA*` |
+| `0x1004bf5f8` | 376 | C++ function | hidden | `DeleteMidi(FINREGION const&, MIDIACTION const&, MIDIEDITSLICE const*, int, bool)` | — | 1. `FINREGION const&` (layout: [FINREGION](record-layouts.md#layout-FINREGION))<br>2. `MIDIACTION const&`<br>3. `MIDIEDITSLICE const*`<br>4. `int`<br>5. `bool` |
+| `0x1004bf770` | 308 | C++ function | file-local | `DeleteMidiMeas(FINREGION const&, MIDIACTION const&, short, MIDIEDITSLICE const*, int, bool, TIMESIG const&)` | — | 1. `FINREGION const&` (layout: [FINREGION](record-layouts.md#layout-FINREGION))<br>2. `MIDIACTION const&`<br>3. `short`<br>4. `MIDIEDITSLICE const*`<br>5. `int`<br>6. `bool`<br>7. `TIMESIG const&` (layout: [TIMESIG](record-layouts.md#layout-TIMESIG)) |
+| `0x1004bf8a4` | 360 | C++ function | file-local | `DeleteMidiInstMeas(FINREGION const&, MIDIACTION const&, short, short, MIDIEDITSLICE const*, int, bool, TIMESIG const&)` | — | 1. `FINREGION const&` (layout: [FINREGION](record-layouts.md#layout-FINREGION))<br>2. `MIDIACTION const&`<br>3. `short`<br>4. `short`<br>5. `MIDIEDITSLICE const*`<br>6. `int`<br>7. `bool`<br>8. `TIMESIG const&` (layout: [TIMESIG](record-layouts.md#layout-TIMESIG)) |
+| `0x1004bfa0c` | 2,004 | C++ function | hidden | `CopyMidi(FINREGION const&, FINMUSICPOINT const&, MIDIACTION const&)` | — | 1. `FINREGION const&` (layout: [FINREGION](record-layouts.md#layout-FINREGION))<br>2. `FINMUSICPOINT const&` (layout: [FINMUSICPOINT](record-layouts.md#layout-FINMUSICPOINT))<br>3. `MIDIACTION const&` |
+| `0x1004c01e0` | 20 | method | hidden | `TempoDef::LoadTempoDef(short, short)` | — | 1. `short`<br>2. `short` |
+| `0x1004c01f4` | 328 | method | hidden | `TempoDef::InsertTempoDef(short) const` | — | 1. `short`<br>qualifier `const` |
+| `0x1004c033c` | 60 | constructor | hidden | `TempoDef::TempoDef(short, short)` | none (constructor) | 1. `short`<br>2. `short` |
+| `0x1004c0378` | 88 | method | hidden | `TempoDef::SaveTempoDef(short, short, bool) const` | — | 1. `short`<br>2. `short`<br>3. `bool`<br>qualifier `const` |
+| `0x1004c03d0` | 12 | method | hidden | `TempoDef::Count(short)` | — | 1. `short` |
+| `0x1004c03dc` | 8 | method | hidden | `TempoDef::CheckTempoOrder(short)` | — | 1. `short` |
+| `0x1004c03e4` | 68 | method | hidden | `TempoDef::Delete(short)` | — | 1. `short` |
+| `0x1004c0428` | 376 | method | hidden | `TempoDef::Delete(FINREGION const&)` | — | 1. `FINREGION const&` (layout: [FINREGION](record-layouts.md#layout-FINREGION)) |
+| `0x1004c05a0` | 64 | method | hidden | `TempoDef::Delete(short, short)` | — | 1. `short`<br>2. `short` |
+| `0x1004c05e0` | 32 | method | hidden | `TempoDef::DeleteAll()` | — | none |
+| `0x1004c0600` | 68 | method | hidden | `TempoDef::Copy(short, short)` | — | 1. `short`<br>2. `short` |
+| `0x1004c0644` | 100 | method | hidden | `TempoDef::Sweep(short&, short&)` | — | 1. `short&`<br>2. `short&` |
+| `0x1004c06a8` | 16 | method | hidden | `TempoDef::Exist(short)` | — | 1. `short` |
+| `0x1004c06b8` | 140 | C++ function | file-local | `CreateBaseMidiExpr(FINREGION const&, MIDIACTION&, short, short)` | — | 1. `FINREGION const&` (layout: [FINREGION](record-layouts.md#layout-FINREGION))<br>2. `MIDIACTION&`<br>3. `short`<br>4. `short` |
+| `0x1004c0744` | 428 | C++ function | file-local | `CreateESliceMidiExprs(MIDIACTION&, short, short, MIDIEDITSLICE const*, int, bool)` | — | 1. `MIDIACTION&`<br>2. `short`<br>3. `short`<br>4. `MIDIEDITSLICE const*`<br>5. `int`<br>6. `bool` |
+| `0x1004c08f0` | 752 | C++ function | file-local | `CalcMidiExprOrTempoScale(MIDIACTION&, int, int)` | — | 1. `MIDIACTION&`<br>2. `int`<br>3. `int` |
+| `0x1004c0be0` | 484 | C++ function | file-local | `IsEdurInSlice(int, short, MIDIEDITSLICE const*, int, TIMESIG const&)` | — | 1. `int`<br>2. `short`<br>3. `MIDIEDITSLICE const*`<br>4. `int`<br>5. `TIMESIG const&` (layout: [TIMESIG](record-layouts.md#layout-TIMESIG)) |
+| `0x1004c0dc4` | 120 | C++ function | file-local | `MidiActionToMidiExpr(MIDIACTION const&, MidiExprs&)` | — | 1. `MIDIACTION const&`<br>2. `MidiExprs&` |
+| `0x1004c0e3c` | 128 | C++ function | file-local | `CreateBaseTempoDef(FINREGION const&, MIDIACTION&, short, TIMESIG const&)` | — | 1. `FINREGION const&` (layout: [FINREGION](record-layouts.md#layout-FINREGION))<br>2. `MIDIACTION&`<br>3. `short`<br>4. `TIMESIG const&` (layout: [TIMESIG](record-layouts.md#layout-TIMESIG)) |
+| `0x1004c0ebc` | 436 | C++ function | file-local | `CreateESliceTempoDef(MIDIACTION&, short, TIMESIG const&, MIDIEDITSLICE const*, int, bool)` | — | 1. `MIDIACTION&`<br>2. `short`<br>3. `TIMESIG const&` (layout: [TIMESIG](record-layouts.md#layout-TIMESIG))<br>4. `MIDIEDITSLICE const*`<br>5. `int`<br>6. `bool` |
+| `0x1004c1070` | 316 | C++ function | file-local | `GetBeatType(int, int&, TIMESIG const&)` | — | 1. `int`<br>2. `int&`<br>3. `TIMESIG const&` (layout: [TIMESIG](record-layouts.md#layout-TIMESIG)) |
+| `0x1004c11ac` | 188 | C++ function | file-local | `FindNoteInSel(int, ENOTE const&, DeprecatedSelectionHandle*, DeprecatedSelectionHandle const*)` | — | 1. `int`<br>2. `ENOTE const&`<br>3. `DeprecatedSelectionHandle*`<br>4. `DeprecatedSelectionHandle const*` |
+| `0x1004c1268` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x1004c1278` | 592 | static initializer | file-local | `__GLOBAL__sub_I_MIDIEDIT.CPP` | `void` | none |
 
 ## Cold parts at the end of the code
 

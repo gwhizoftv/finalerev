@@ -13,6 +13,8 @@
 | Linkage | hidden 1, file-local 15 |
 | Main owners | `ChangeInstrumentsController` 10, (unqualified) 5, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1 |
 | Cold parts at the end of the code | 4 (264 bytes) |
+| Signatures | parameter types for 13, return types for 11; see [record layouts](record-layouts.md) |
+| Objective-C classes | [`ChangeInstrumentsController`](objective-c-classes.md#class-ChangeInstrumentsController) |
 | Data placed here | 21 objects: file-local static 21 |
 | Data bytes | 0 exact, plus at most 344 more |
 | Exception tables | 3 (144 bytes) |
@@ -22,24 +24,24 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1002feb70` | 520 | C++ function | hidden | `ChangeInstrumentDialog(void*, int&, bool)` |
-| `0x1002fed78` | 60 | Objective-C method | file-local | `-[ChangeInstrumentsController init]` |
-| `0x1002fedb4` | 476 | Objective-C method | file-local | `-[ChangeInstrumentsController windowDidLoad]` |
-| `0x1002fef90` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` |
-| `0x1002ff02c` | 112 | Objective-C method | file-local | `-[ChangeInstrumentsController windowWillClose:]` |
-| `0x1002ff09c` | 56 | Objective-C method | file-local | `-[ChangeInstrumentsController cancelClicked:]` |
-| `0x1002ff0d4` | 436 | Objective-C method | file-local | `-[ChangeInstrumentsController selectClicked:]` |
-| `0x1002ff288` | 80 | Objective-C method | file-local | `-[ChangeInstrumentsController filterByInstrument:]` |
-| `0x1002ff2d8` | 16 | Objective-C method | file-local | `-[ChangeInstrumentsController instrumentBrowser]` |
-| `0x1002ff2e8` | 16 | Objective-C method | file-local | `-[ChangeInstrumentsController setInstrumentBrowser:]` |
-| `0x1002ff2f8` | 16 | Objective-C method | file-local | `-[ChangeInstrumentsController result]` |
-| `0x1002ff308` | 16 | Objective-C method | file-local | `-[ChangeInstrumentsController setResult:]` |
-| `0x1002ff318` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x1002ff328` | 24 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x1002ff340` | 12 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x1002ff34c` | 552 | static initializer | file-local | `__GLOBAL__sub_I_ChangeInstrumentsController.mm` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1002feb70` | 520 | C++ function | hidden | `ChangeInstrumentDialog(void*, int&, bool)` | — | 1. `void*`<br>2. `int&`<br>3. `bool` |
+| `0x1002fed78` | 60 | Objective-C method | file-local | `-[ChangeInstrumentsController init]` | `id` | none |
+| `0x1002fedb4` | 476 | Objective-C method | file-local | `-[ChangeInstrumentsController windowDidLoad]` | `void` | none |
+| `0x1002fef90` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` |
+| `0x1002ff02c` | 112 | Objective-C method | file-local | `-[ChangeInstrumentsController windowWillClose:]` | `void` | windowWillClose: `id` |
+| `0x1002ff09c` | 56 | Objective-C method | file-local | `-[ChangeInstrumentsController cancelClicked:]` | `void` | cancelClicked: `id` |
+| `0x1002ff0d4` | 436 | Objective-C method | file-local | `-[ChangeInstrumentsController selectClicked:]` | `void` | selectClicked: `id` |
+| `0x1002ff288` | 80 | Objective-C method | file-local | `-[ChangeInstrumentsController filterByInstrument:]` | `void` | filterByInstrument: `struct FCInstrumentData *` (layout: [FCInstrumentData](record-layouts.md#layout-FCInstrumentData)) |
+| `0x1002ff2d8` | 16 | Objective-C method | file-local | `-[ChangeInstrumentsController instrumentBrowser]` | `id` | none |
+| `0x1002ff2e8` | 16 | Objective-C method | file-local | `-[ChangeInstrumentsController setInstrumentBrowser:]` | `void` | setInstrumentBrowser: `id` |
+| `0x1002ff2f8` | 16 | Objective-C method | file-local | `-[ChangeInstrumentsController result]` | `long long` | none |
+| `0x1002ff308` | 16 | Objective-C method | file-local | `-[ChangeInstrumentsController setResult:]` | `void` | setResult: `long long` |
+| `0x1002ff318` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x1002ff328` | 24 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x1002ff340` | 12 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x1002ff34c` | 552 | static initializer | file-local | `__GLOBAL__sub_I_ChangeInstrumentsController.mm` | `void` | none |
 
 ## Cold parts at the end of the code
 

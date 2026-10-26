@@ -13,6 +13,7 @@
 | Linkage | hidden 15, file-local 1 |
 | Main owners | (unqualified) 5, `FinaleTest_ahFileClassTest` 4, `FinaleTest_ahLibMiscTest` 4, `ahLibFConv::ahList<ahLibFConv::ahFile*, 16>` 3 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 16, return types for 10; see [record layouts](record-layouts.md) |
 | Data placed here | 11 objects: global 2, typeinfo 3, typeinfo name 3, vtable 3 |
 | Data bytes | 273 exact, plus at most 48 more |
 | Exception tables | 7 (4,740 bytes) |
@@ -21,24 +22,24 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x100041d08` | 96 | C++ function | hidden | `testIsDirectory(ahLibFConv::CharString)` |
-| `0x100041d68` | 92 | C++ function | hidden | `testDirectoryEndsWith(ahLibFConv::CharString, ahLibFConv::CharString)` |
-| `0x100041dc4` | 132 | C++ function | hidden | `testDirectoryDoesNotEndWith(ahLibFConv::CharString, ahLibFConv::CharString)` |
-| `0x100041e48` | 196 | C++ function | hidden | `testDirectoryContainsFile(ahLibFConv::CharString, ahLibFConv::CharString)` |
-| `0x100041f0c` | 4 | destructor | hidden | `ahLibFConv::ahList<ahLibFConv::ahFile*, 16>::~ahList()` |
-| `0x100041f10` | 48 | destructor | hidden | `FinaleTest_ahFileClassTest::~FinaleTest_ahFileClassTest()` |
-| `0x100041f40` | 22,488 | method | hidden | `FinaleTest_ahFileClassTest::run(TestResult&)` |
-| `0x100047718` | 48 | destructor | hidden | `FinaleTest_ahLibMiscTest::~FinaleTest_ahLibMiscTest()` |
-| `0x100047748` | 856 | method | hidden | `FinaleTest_ahLibMiscTest::run(TestResult&)` |
-| `0x100047aa0` | 48 | destructor | hidden | `FinaleTest_ahFileClassTest::~FinaleTest_ahFileClassTest()` |
-| `0x100047ad0` | 48 | destructor | hidden | `FinaleTest_ahLibMiscTest::~FinaleTest_ahLibMiscTest()` |
-| `0x100047b00` | 108 | constructor | hidden | `FinaleTest_ahFileClassTest::FinaleTest_ahFileClassTest()` |
-| `0x100047b6c` | 108 | constructor | hidden | `FinaleTest_ahLibMiscTest::FinaleTest_ahLibMiscTest()` |
-| `0x100047bd8` | 20 | destructor | hidden | `ahLibFConv::ahList<ahLibFConv::ahFile*, 16>::~ahList()` |
-| `0x100047bec` | 124 | destructor | hidden | `ahLibFConv::ahList<ahLibFConv::ahFile*, 16>::~ahList()` |
-| `0x100047c68` | 100 | static initializer | file-local | `__GLOBAL__sub_I_ahLib_UTest.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100041d08` | 96 | C++ function | hidden | `testIsDirectory(ahLibFConv::CharString)` | — | 1. `ahLibFConv::CharString` |
+| `0x100041d68` | 92 | C++ function | hidden | `testDirectoryEndsWith(ahLibFConv::CharString, ahLibFConv::CharString)` | — | 1. `ahLibFConv::CharString`<br>2. `ahLibFConv::CharString` |
+| `0x100041dc4` | 132 | C++ function | hidden | `testDirectoryDoesNotEndWith(ahLibFConv::CharString, ahLibFConv::CharString)` | — | 1. `ahLibFConv::CharString`<br>2. `ahLibFConv::CharString` |
+| `0x100041e48` | 196 | C++ function | hidden | `testDirectoryContainsFile(ahLibFConv::CharString, ahLibFConv::CharString)` | — | 1. `ahLibFConv::CharString`<br>2. `ahLibFConv::CharString` |
+| `0x100041f0c` | 4 | destructor | hidden | `ahLibFConv::ahList<ahLibFConv::ahFile*, 16>::~ahList()` | none (destructor) | none |
+| `0x100041f10` | 48 | destructor | hidden | `FinaleTest_ahFileClassTest::~FinaleTest_ahFileClassTest()` | none (destructor) | none |
+| `0x100041f40` | 22,488 | method | hidden | `FinaleTest_ahFileClassTest::run(TestResult&)` | — | 1. `TestResult&` |
+| `0x100047718` | 48 | destructor | hidden | `FinaleTest_ahLibMiscTest::~FinaleTest_ahLibMiscTest()` | none (destructor) | none |
+| `0x100047748` | 856 | method | hidden | `FinaleTest_ahLibMiscTest::run(TestResult&)` | — | 1. `TestResult&` |
+| `0x100047aa0` | 48 | destructor | hidden | `FinaleTest_ahFileClassTest::~FinaleTest_ahFileClassTest()` | none (destructor) | none |
+| `0x100047ad0` | 48 | destructor | hidden | `FinaleTest_ahLibMiscTest::~FinaleTest_ahLibMiscTest()` | none (destructor) | none |
+| `0x100047b00` | 108 | constructor | hidden | `FinaleTest_ahFileClassTest::FinaleTest_ahFileClassTest()` | none (constructor) | none |
+| `0x100047b6c` | 108 | constructor | hidden | `FinaleTest_ahLibMiscTest::FinaleTest_ahLibMiscTest()` | none (constructor) | none |
+| `0x100047bd8` | 20 | destructor | hidden | `ahLibFConv::ahList<ahLibFConv::ahFile*, 16>::~ahList()` | none (destructor) | none |
+| `0x100047bec` | 124 | destructor | hidden | `ahLibFConv::ahList<ahLibFConv::ahFile*, 16>::~ahList()` | none (destructor) | none |
+| `0x100047c68` | 100 | static initializer | file-local | `__GLOBAL__sub_I_ahLib_UTest.cpp` | `void` | none |
 
 ## Data in binary order
 

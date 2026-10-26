@@ -13,6 +13,7 @@
 | Linkage | hidden 7, file-local 4 |
 | Main owners | `FinaleAppGlobals` 4, (unqualified) 4, `std::__1::unique_ptr<FinaleStartupSettings, std::__1::default_delete<FinaleStartupSettings>>` 1, `std::__1::unique_ptr<UsageTracking::EventTrackingSuppressor, std::__1::default_delete<UsageTracking::EventTrackingSuppressor>>` 1, `std::__1::unique_ptr<DisplayGlobals, std::__1::default_delete<DisplayGlobals>>` 1 |
 | Cold parts at the end of the code | 1 (24 bytes) |
+| Signatures | parameter types for 11, return types for 5; see [record layouts](record-layouts.md) |
 | Data placed here | none |
 | Data bytes | 0 exact, plus at most 0 more |
 | Exception tables | 3 (44 bytes) |
@@ -21,19 +22,19 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x100506b1c` | 4 | destructor | hidden | `FinaleAppGlobals::~FinaleAppGlobals()` |
-| `0x100506b20` | 116 | method | hidden | `FinaleAppGlobals::init()` |
-| `0x100506b94` | 72 | C++ function | hidden | `void AllocateSubItem<FinaleStartupSettings>(std::__1::unique_ptr<FinaleStartupSettings, std::__1::default_delete<FinaleStartupSettings>>&)` |
-| `0x100506bdc` | 92 | C++ function | hidden | `void AllocateSubItem<UsageTracking::EventTrackingSuppressor>(std::__1::unique_ptr<UsageTracking::EventTrackingSuppressor, std::__1::default_delete<UsageTracking::EventTrackingSuppressor>>&)` |
-| `0x100506c38` | 100 | C++ function | hidden | `void AllocateSubItem<DisplayGlobals>(std::__1::unique_ptr<DisplayGlobals, std::__1::default_delete<DisplayGlobals>>&)` |
-| `0x100506c9c` | 140 | constructor | hidden | `FinaleAppGlobals::FinaleAppGlobals()` |
-| `0x100506d28` | 100 | destructor | hidden | `FinaleAppGlobals::~FinaleAppGlobals()` |
-| `0x100506d8c` | 60 | library | file-local | `std::__1::unique_ptr<FinaleStartupSettings, std::__1::default_delete<FinaleStartupSettings>>::reset(FinaleStartupSettings*)` |
-| `0x100506dc8` | 44 | library | file-local | `std::__1::unique_ptr<UsageTracking::EventTrackingSuppressor, std::__1::default_delete<UsageTracking::EventTrackingSuppressor>>::reset(UsageTracking::EventTrackingSuppressor*)` |
-| `0x100506df4` | 44 | library | file-local | `std::__1::unique_ptr<DisplayGlobals, std::__1::default_delete<DisplayGlobals>>::reset(DisplayGlobals*)` |
-| `0x100506e20` | 60 | static initializer | file-local | `__GLOBAL__sub_I_FinaleAppGlobals.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100506b1c` | 4 | destructor | hidden | `FinaleAppGlobals::~FinaleAppGlobals()` | none (destructor) | none |
+| `0x100506b20` | 116 | method | hidden | `FinaleAppGlobals::init()` | — | none |
+| `0x100506b94` | 72 | C++ function | hidden | `void AllocateSubItem<FinaleStartupSettings>(std::__1::unique_ptr<FinaleStartupSettings, std::__1::default_delete<FinaleStartupSettings>>&)` | — | 1. `std::__1::unique_ptr<FinaleStartupSettings, std::__1::default_delete<FinaleStartupSettings>>&` |
+| `0x100506bdc` | 92 | C++ function | hidden | `void AllocateSubItem<UsageTracking::EventTrackingSuppressor>(std::__1::unique_ptr<UsageTracking::EventTrackingSuppressor, std::__1::default_delete<UsageTracking::EventTrackingSuppressor>>&)` | `void` | 1. `std::__1::unique_ptr<UsageTracking::EventTrackingSuppressor, std::__1::default_delete<UsageTracking::EventTrackingSuppressor>>&` |
+| `0x100506c38` | 100 | C++ function | hidden | `void AllocateSubItem<DisplayGlobals>(std::__1::unique_ptr<DisplayGlobals, std::__1::default_delete<DisplayGlobals>>&)` | — | 1. `std::__1::unique_ptr<DisplayGlobals, std::__1::default_delete<DisplayGlobals>>&` |
+| `0x100506c9c` | 140 | constructor | hidden | `FinaleAppGlobals::FinaleAppGlobals()` | none (constructor) | none |
+| `0x100506d28` | 100 | destructor | hidden | `FinaleAppGlobals::~FinaleAppGlobals()` | none (destructor) | none |
+| `0x100506d8c` | 60 | library | file-local | `std::__1::unique_ptr<FinaleStartupSettings, std::__1::default_delete<FinaleStartupSettings>>::reset(FinaleStartupSettings*)` | — | 1. `FinaleStartupSettings*` |
+| `0x100506dc8` | 44 | library | file-local | `std::__1::unique_ptr<UsageTracking::EventTrackingSuppressor, std::__1::default_delete<UsageTracking::EventTrackingSuppressor>>::reset(UsageTracking::EventTrackingSuppressor*)` | — | 1. `UsageTracking::EventTrackingSuppressor*` |
+| `0x100506df4` | 44 | library | file-local | `std::__1::unique_ptr<DisplayGlobals, std::__1::default_delete<DisplayGlobals>>::reset(DisplayGlobals*)` | — | 1. `DisplayGlobals*` |
+| `0x100506e20` | 60 | static initializer | file-local | `__GLOBAL__sub_I_FinaleAppGlobals.cpp` | `void` | none |
 
 ## Cold parts at the end of the code
 

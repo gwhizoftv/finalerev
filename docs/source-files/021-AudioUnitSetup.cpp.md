@@ -13,6 +13,7 @@
 | Linkage | hidden 3, file-local 1 |
 | Main owners | (unqualified) 4 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 4, return types for 1; see [record layouts](record-layouts.md) |
 | Data placed here | 22 objects: file-local static 22 |
 | Data bytes | 0 exact, plus at most 352 more |
 | Exception tables | 1 (20 bytes) |
@@ -21,12 +22,12 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x100057960` | 224 | C++ function | hidden | `AudioUnitSetupDialog()` |
-| `0x100057a40` | 148 | C++ function | hidden | `IsAudioUnitSetupDialogVisible()` |
-| `0x100057ad4` | 28 | C++ function | hidden | `HideAudioUnitSetupDialog()` |
-| `0x100057af0` | 548 | static initializer | file-local | `__GLOBAL__sub_I_AudioUnitSetup.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100057960` | 224 | C++ function | hidden | `AudioUnitSetupDialog()` | — | none |
+| `0x100057a40` | 148 | C++ function | hidden | `IsAudioUnitSetupDialogVisible()` | — | none |
+| `0x100057ad4` | 28 | C++ function | hidden | `HideAudioUnitSetupDialog()` | — | none |
+| `0x100057af0` | 548 | static initializer | file-local | `__GLOBAL__sub_I_AudioUnitSetup.cpp` | `void` | none |
 
 ## Data in binary order
 

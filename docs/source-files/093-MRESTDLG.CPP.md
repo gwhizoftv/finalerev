@@ -13,6 +13,7 @@
 | Linkage | hidden 1, file-local 1 |
 | Main owners | `edlg` 1, (unqualified) 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 2, return types for 1; see [record layouts](record-layouts.md) |
 | Data placed here | 21 objects: file-local static 21 |
 | Data bytes | 0 exact, plus at most 344 more |
 | Exception tables | 0 (0 bytes) |
@@ -21,10 +22,10 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1001b7d74` | 208 | namespace function | hidden | `edlg::MeasureRestDialog(EWND, MULTIMEASREST&)` |
-| `0x1001b7e44` | 548 | static initializer | file-local | `__GLOBAL__sub_I_MRESTDLG.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1001b7d74` | 208 | namespace function | hidden | `edlg::MeasureRestDialog(EWND, MULTIMEASREST&)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `MULTIMEASREST&` (layout: [MULTIMEASREST](record-layouts.md#layout-MULTIMEASREST)) |
+| `0x1001b7e44` | 548 | static initializer | file-local | `__GLOBAL__sub_I_MRESTDLG.CPP` | `void` | none |
 
 ## Data in binary order
 

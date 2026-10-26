@@ -13,6 +13,7 @@
 | Linkage | hidden 22, file-local 6 |
 | Main owners | `ftool::FinaleTool` 18, (unqualified) 6, `ftool::FinaleIsToolSupportedTest` 2, `ftool::FinaleToolManager` 1, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1 |
 | Cold parts at the end of the code | 5 (296 bytes) |
+| Signatures | parameter types for 23, return types for 3; see [record layouts](record-layouts.md) |
 | Data placed here | 29 objects: block data 1, file-local static 20, qualified variable 1, static member 5, typeinfo 1, vtable 1 |
 | Data bytes | 56 exact, plus at most 408 more |
 | Exception tables | 5 (188 bytes) |
@@ -21,36 +22,36 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1007d06f0` | 1,896 | method | hidden | `ftool::FinaleToolManager::GetFinaleToolFromID(ftool::FINTOOLID)` |
-| `0x1007d0e58` | 92 | method | hidden | `ftool::FinaleTool::Reset()` |
-| `0x1007d0eb4` | 192 | method | hidden | `ftool::FinaleTool::DoToolExit(ftool::TOOL_INIT_MODE, bool)` |
-| `0x1007d0f74` | 288 | method | hidden | `ftool::FinaleTool::DoToolInit(ftool::TOOL_INIT_MODE, bool)` |
-| `0x1007d1094` | 352 | method | hidden | `ftool::FinaleTool::RunCallbackOnGUIThread(ftool::FinaleTool*, void*, std::__1::function<void (void*)>)` |
-| `0x1007d11f4` | 44 | block | file-local | `invocation function for block in ftool::FinaleTool::RunCallbackOnGUIThread(ftool::FinaleTool*, void*, std::__1::function<void (void*)>)` |
-| `0x1007d1220` | 60 | C function | hidden | `___copy_helper_block_e8_40c47_ZTSN5ftool10FinaleTool21GUICallbackParametersE` |
-| `0x1007d125c` | 52 | C function | hidden | `___destroy_helper_block_e8_40c47_ZTSN5ftool10FinaleTool21GUICallbackParametersE` |
-| `0x1007d1290` | 68 | method | hidden | `ftool::FinaleTool::PrepareForDispatch(bool, bool)` |
-| `0x1007d12d4` | 4 | method | hidden | `ftool::FinaleIsToolSupportedTest::run(TestResult&)` |
-| `0x1007d12d8` | 4 | method | hidden | `ftool::FinaleTool::CleanupDispatch()` |
-| `0x1007d12dc` | 656 | method | hidden | `ftool::FinaleTool::PublishToolUsageStartEvent(ftool::FINTOOLID)` |
-| `0x1007d156c` | 432 | method | hidden | `ftool::FinaleTool::PublishToolUsageStopEvent(ftool::FINTOOLID)` |
-| `0x1007d171c` | 36 | method | hidden | `ftool::FinaleTool::DoAltToolInit()` |
-| `0x1007d1740` | 36 | method | hidden | `ftool::FinaleTool::DoAltToolExit()` |
-| `0x1007d1764` | 36 | method | hidden | `ftool::FinaleTool::DoActivateApp()` |
-| `0x1007d1788` | 36 | method | hidden | `ftool::FinaleTool::DoDeactivateApp()` |
-| `0x1007d17ac` | 36 | method | hidden | `ftool::FinaleTool::DoLayerChangeDone(short)` |
-| `0x1007d17d0` | 8 | method | hidden | `ftool::FinaleTool::SendMessage(FINTOOLMSG, long)` |
-| `0x1007d17d8` | 52 | method | hidden | `ftool::FinaleTool::DoMenuShowHide(bool)` |
-| `0x1007d180c` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` |
-| `0x1007d18a8` | 892 | method | hidden | `ftool::FinaleTool::GetToolNameForTracking(ftool::FINTOOLID const&)` |
-| `0x1007d1c24` | 852 | method | hidden | `ftool::FinaleTool::PublishSmartAndSpecialToolUsageEvents(ftool::FINTOOLID)` |
-| `0x1007d1f78` | 108 | constructor | hidden | `ftool::FinaleIsToolSupportedTest::FinaleIsToolSupportedTest()` |
-| `0x1007d1fe4` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x1007d1ff4` | 24 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x1007d200c` | 12 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x1007d2018` | 536 | static initializer | file-local | `__GLOBAL__sub_I_ToolManager.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1007d06f0` | 1,896 | method | hidden | `ftool::FinaleToolManager::GetFinaleToolFromID(ftool::FINTOOLID)` | — | 1. `ftool::FINTOOLID` |
+| `0x1007d0e58` | 92 | method | hidden | `ftool::FinaleTool::Reset()` | — | none |
+| `0x1007d0eb4` | 192 | method | hidden | `ftool::FinaleTool::DoToolExit(ftool::TOOL_INIT_MODE, bool)` | — | 1. `ftool::TOOL_INIT_MODE`<br>2. `bool` |
+| `0x1007d0f74` | 288 | method | hidden | `ftool::FinaleTool::DoToolInit(ftool::TOOL_INIT_MODE, bool)` | — | 1. `ftool::TOOL_INIT_MODE`<br>2. `bool` |
+| `0x1007d1094` | 352 | method | hidden | `ftool::FinaleTool::RunCallbackOnGUIThread(ftool::FinaleTool*, void*, std::__1::function<void (void*)>)` | — | 1. `ftool::FinaleTool*`<br>2. `void*`<br>3. `std::__1::function<void (void*)>` |
+| `0x1007d11f4` | 44 | block | file-local | `invocation function for block in ftool::FinaleTool::RunCallbackOnGUIThread(ftool::FinaleTool*, void*, std::__1::function<void (void*)>)` | `invocation function for block in` | 1. `ftool::FinaleTool*`<br>2. `void*`<br>3. `std::__1::function<void (void*)>` |
+| `0x1007d1220` | 60 | C function | hidden | `___copy_helper_block_e8_40c47_ZTSN5ftool10FinaleTool21GUICallbackParametersE` | — | — |
+| `0x1007d125c` | 52 | C function | hidden | `___destroy_helper_block_e8_40c47_ZTSN5ftool10FinaleTool21GUICallbackParametersE` | — | — |
+| `0x1007d1290` | 68 | method | hidden | `ftool::FinaleTool::PrepareForDispatch(bool, bool)` | — | 1. `bool`<br>2. `bool` |
+| `0x1007d12d4` | 4 | method | hidden | `ftool::FinaleIsToolSupportedTest::run(TestResult&)` | — | 1. `TestResult&` |
+| `0x1007d12d8` | 4 | method | hidden | `ftool::FinaleTool::CleanupDispatch()` | — | none |
+| `0x1007d12dc` | 656 | method | hidden | `ftool::FinaleTool::PublishToolUsageStartEvent(ftool::FINTOOLID)` | — | 1. `ftool::FINTOOLID` |
+| `0x1007d156c` | 432 | method | hidden | `ftool::FinaleTool::PublishToolUsageStopEvent(ftool::FINTOOLID)` | — | 1. `ftool::FINTOOLID` |
+| `0x1007d171c` | 36 | method | hidden | `ftool::FinaleTool::DoAltToolInit()` | — | none |
+| `0x1007d1740` | 36 | method | hidden | `ftool::FinaleTool::DoAltToolExit()` | — | none |
+| `0x1007d1764` | 36 | method | hidden | `ftool::FinaleTool::DoActivateApp()` | — | none |
+| `0x1007d1788` | 36 | method | hidden | `ftool::FinaleTool::DoDeactivateApp()` | — | none |
+| `0x1007d17ac` | 36 | method | hidden | `ftool::FinaleTool::DoLayerChangeDone(short)` | — | 1. `short` |
+| `0x1007d17d0` | 8 | method | hidden | `ftool::FinaleTool::SendMessage(FINTOOLMSG, long)` | — | 1. `FINTOOLMSG`<br>2. `long` |
+| `0x1007d17d8` | 52 | method | hidden | `ftool::FinaleTool::DoMenuShowHide(bool)` | — | 1. `bool` |
+| `0x1007d180c` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` |
+| `0x1007d18a8` | 892 | method | hidden | `ftool::FinaleTool::GetToolNameForTracking(ftool::FINTOOLID const&)` | — | 1. `ftool::FINTOOLID const&` |
+| `0x1007d1c24` | 852 | method | hidden | `ftool::FinaleTool::PublishSmartAndSpecialToolUsageEvents(ftool::FINTOOLID)` | — | 1. `ftool::FINTOOLID` |
+| `0x1007d1f78` | 108 | constructor | hidden | `ftool::FinaleIsToolSupportedTest::FinaleIsToolSupportedTest()` | none (constructor) | none |
+| `0x1007d1fe4` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x1007d1ff4` | 24 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x1007d200c` | 12 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x1007d2018` | 536 | static initializer | file-local | `__GLOBAL__sub_I_ToolManager.cpp` | `void` | none |
 
 ## Cold parts at the end of the code
 

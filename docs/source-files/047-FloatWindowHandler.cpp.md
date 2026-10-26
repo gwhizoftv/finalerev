@@ -13,6 +13,7 @@
 | Linkage | hidden 3, file-local 1 |
 | Main owners | (unqualified) 3, `ETFFILE` 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 4, return types for 1; see [record layouts](record-layouts.md) |
 | Data placed here | 22 objects: file-local static 22 |
 | Data bytes | 0 exact, plus at most 360 more |
 | Exception tables | 0 (0 bytes) |
@@ -21,12 +22,12 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1000d38f8` | 188 | method | hidden | `ETFFILE::WriteETFString(char const*, int, bool)` |
-| `0x1000d39b4` | 184 | C++ function | hidden | `IsFloatingWindow(EWND)` |
-| `0x1000d3a6c` | 108 | C++ function | hidden | `GetFloatWindowVisState(short)` |
-| `0x1000d3ad8` | 592 | static initializer | file-local | `__GLOBAL__sub_I_FloatWindowHandler.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1000d38f8` | 188 | method | hidden | `ETFFILE::WriteETFString(char const*, int, bool)` | — | 1. `char const*`<br>2. `int`<br>3. `bool` |
+| `0x1000d39b4` | 184 | C++ function | hidden | `IsFloatingWindow(EWND)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
+| `0x1000d3a6c` | 108 | C++ function | hidden | `GetFloatWindowVisState(short)` | — | 1. `short` |
+| `0x1000d3ad8` | 592 | static initializer | file-local | `__GLOBAL__sub_I_FloatWindowHandler.cpp` | `void` | none |
 
 ## Data in binary order
 

@@ -13,6 +13,7 @@
 | Linkage | hidden 21, file-local 2 |
 | Main owners | `humanplayback::HP_DataFetcher_Artic` 17, `std::__1::__shared_ptr_emplace<humanplayback::HP_DataFetcher_Fonts, std::__1::allocator<humanplayback::HP_DataFetcher_Fonts>>` 2, `std::__1::__shared_ptr_emplace<humanplayback::HP_DataFetcher_Shape, std::__1::allocator<humanplayback::HP_DataFetcher_Shape>>` 2, (unqualified) 2 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 22, return types for 5; see [record layouts](record-layouts.md) |
 | Data placed here | 16 objects: file-local static 3, function-local static 2, typeinfo 4, typeinfo name 4, vtable 3 |
 | Data bytes | 507 exact, plus at most 1,392 more |
 | Exception tables | 3 (188 bytes) |
@@ -21,31 +22,31 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1006ddce4` | 192 | constructor | hidden | `humanplayback::HP_DataFetcher_Artic::HP_DataFetcher_Artic(humanplayback::ScoreCanvas*)` |
-| `0x1006ddda4` | 4 | constructor | hidden | `humanplayback::HP_DataFetcher_Artic::HP_DataFetcher_Artic(humanplayback::ScoreCanvas*)` |
-| `0x1006ddda8` | 2,004 | method | hidden | `humanplayback::HP_DataFetcher_Artic::FetchArticulation(humanplayback::InfoNote&)` |
-| `0x1006de57c` | 168 | method | hidden | `humanplayback::HP_DataFetcher_Artic::ProcessShapeArticulationForTrills(short, HPFontID&)` |
-| `0x1006de624` | 436 | method | hidden | `humanplayback::HP_DataFetcher_Artic::ProcessShapeArticulation(double, HPFontID&)` |
-| `0x1006de7d8` | 76 | method | hidden | `humanplayback::HP_DataFetcher_Artic::SetupNotePlaybackForArticulation(eedit::ArticDefEdit const&, humanplayback::InfoNote&)` |
-| `0x1006de824` | 1,176 | method | hidden | `humanplayback::HP_DataFetcher_Artic::SetupArticulationForSMuFLFont(humanplayback::InfoNote&, short, unsigned int, short, short, bool, bool)` |
-| `0x1006decbc` | 176 | method | hidden | `humanplayback::HP_DataFetcher_Artic::SetupDynamicForMaestroArticulation(unsigned int, HPFontID&)` |
-| `0x1006ded6c` | 244 | method | hidden | `humanplayback::HP_DataFetcher_Artic::SetupArticulationForJazzFont(humanplayback::InfoNote&, short, short)` |
-| `0x1006dee60` | 128 | method | hidden | `humanplayback::HP_DataFetcher_Artic::SetupArticulationForNovExtraFont(humanplayback::InfoNote&, short, unsigned int)` |
-| `0x1006deee0` | 248 | method | hidden | `humanplayback::HP_DataFetcher_Artic::SetupArticulationForArticFont(humanplayback::InfoNote&, short, unsigned int, HPFontID&)` |
-| `0x1006defd8` | 140 | method | hidden | `humanplayback::HP_DataFetcher_Artic::SetupArticulationForEngraverFontSet(humanplayback::InfoNote&, short, unsigned int, HPFontID&)` |
-| `0x1006df064` | 140 | method | hidden | `humanplayback::HP_DataFetcher_Artic::SetupArticulationForEngraverFontExtras(humanplayback::InfoNote&, short, unsigned int)` |
-| `0x1006df0f0` | 396 | method | hidden | `humanplayback::HP_DataFetcher_Artic::SetupArticulationForUnknownFont(humanplayback::InfoNote&, short, unsigned int, short, bool, bool)` |
-| `0x1006df27c` | 868 | method | hidden | `humanplayback::HP_DataFetcher_Artic::ProcessShapeArticulationForTrills(short, HPFontID&, short&)` |
-| `0x1006df5e0` | 64 | destructor | hidden | `humanplayback::HP_DataFetcher_Artic::~HP_DataFetcher_Artic()` |
-| `0x1006df620` | 64 | destructor | hidden | `humanplayback::HP_DataFetcher_Artic::~HP_DataFetcher_Artic()` |
-| `0x1006df660` | 20 | library | hidden | `std::__1::__shared_ptr_emplace<humanplayback::HP_DataFetcher_Fonts, std::__1::allocator<humanplayback::HP_DataFetcher_Fonts>>::~__shared_ptr_emplace()` |
-| `0x1006df674` | 36 | library | hidden | `std::__1::__shared_ptr_emplace<humanplayback::HP_DataFetcher_Fonts, std::__1::allocator<humanplayback::HP_DataFetcher_Fonts>>::~__shared_ptr_emplace()` |
-| `0x1006df698` | 20 | library | hidden | `std::__1::__shared_ptr_emplace<humanplayback::HP_DataFetcher_Shape, std::__1::allocator<humanplayback::HP_DataFetcher_Shape>>::~__shared_ptr_emplace()` |
-| `0x1006df6ac` | 36 | library | hidden | `std::__1::__shared_ptr_emplace<humanplayback::HP_DataFetcher_Shape, std::__1::allocator<humanplayback::HP_DataFetcher_Shape>>::~__shared_ptr_emplace()` |
-| `0x1006df6d0` | 56 | C function | file-local | `___cxx_global_array_dtor` |
-| `0x1006df708` | 1,308 | static initializer | file-local | `__GLOBAL__sub_I_HP_DataFetcher_Artic.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1006ddce4` | 192 | constructor | hidden | `humanplayback::HP_DataFetcher_Artic::HP_DataFetcher_Artic(humanplayback::ScoreCanvas*)` | none (constructor) | 1. `humanplayback::ScoreCanvas*` |
+| `0x1006ddda4` | 4 | constructor | hidden | `humanplayback::HP_DataFetcher_Artic::HP_DataFetcher_Artic(humanplayback::ScoreCanvas*)` | none (constructor) | 1. `humanplayback::ScoreCanvas*` |
+| `0x1006ddda8` | 2,004 | method | hidden | `humanplayback::HP_DataFetcher_Artic::FetchArticulation(humanplayback::InfoNote&)` | — | 1. `humanplayback::InfoNote&` |
+| `0x1006de57c` | 168 | method | hidden | `humanplayback::HP_DataFetcher_Artic::ProcessShapeArticulationForTrills(short, HPFontID&)` | — | 1. `short`<br>2. `HPFontID&` |
+| `0x1006de624` | 436 | method | hidden | `humanplayback::HP_DataFetcher_Artic::ProcessShapeArticulation(double, HPFontID&)` | — | 1. `double`<br>2. `HPFontID&` |
+| `0x1006de7d8` | 76 | method | hidden | `humanplayback::HP_DataFetcher_Artic::SetupNotePlaybackForArticulation(eedit::ArticDefEdit const&, humanplayback::InfoNote&)` | — | 1. `eedit::ArticDefEdit const&`<br>2. `humanplayback::InfoNote&` |
+| `0x1006de824` | 1,176 | method | hidden | `humanplayback::HP_DataFetcher_Artic::SetupArticulationForSMuFLFont(humanplayback::InfoNote&, short, unsigned int, short, short, bool, bool)` | — | 1. `humanplayback::InfoNote&`<br>2. `short`<br>3. `unsigned int`<br>4. `short`<br>5. `short`<br>6. `bool`<br>7. `bool` |
+| `0x1006decbc` | 176 | method | hidden | `humanplayback::HP_DataFetcher_Artic::SetupDynamicForMaestroArticulation(unsigned int, HPFontID&)` | — | 1. `unsigned int`<br>2. `HPFontID&` |
+| `0x1006ded6c` | 244 | method | hidden | `humanplayback::HP_DataFetcher_Artic::SetupArticulationForJazzFont(humanplayback::InfoNote&, short, short)` | — | 1. `humanplayback::InfoNote&`<br>2. `short`<br>3. `short` |
+| `0x1006dee60` | 128 | method | hidden | `humanplayback::HP_DataFetcher_Artic::SetupArticulationForNovExtraFont(humanplayback::InfoNote&, short, unsigned int)` | — | 1. `humanplayback::InfoNote&`<br>2. `short`<br>3. `unsigned int` |
+| `0x1006deee0` | 248 | method | hidden | `humanplayback::HP_DataFetcher_Artic::SetupArticulationForArticFont(humanplayback::InfoNote&, short, unsigned int, HPFontID&)` | — | 1. `humanplayback::InfoNote&`<br>2. `short`<br>3. `unsigned int`<br>4. `HPFontID&` |
+| `0x1006defd8` | 140 | method | hidden | `humanplayback::HP_DataFetcher_Artic::SetupArticulationForEngraverFontSet(humanplayback::InfoNote&, short, unsigned int, HPFontID&)` | — | 1. `humanplayback::InfoNote&`<br>2. `short`<br>3. `unsigned int`<br>4. `HPFontID&` |
+| `0x1006df064` | 140 | method | hidden | `humanplayback::HP_DataFetcher_Artic::SetupArticulationForEngraverFontExtras(humanplayback::InfoNote&, short, unsigned int)` | — | 1. `humanplayback::InfoNote&`<br>2. `short`<br>3. `unsigned int` |
+| `0x1006df0f0` | 396 | method | hidden | `humanplayback::HP_DataFetcher_Artic::SetupArticulationForUnknownFont(humanplayback::InfoNote&, short, unsigned int, short, bool, bool)` | — | 1. `humanplayback::InfoNote&`<br>2. `short`<br>3. `unsigned int`<br>4. `short`<br>5. `bool`<br>6. `bool` |
+| `0x1006df27c` | 868 | method | hidden | `humanplayback::HP_DataFetcher_Artic::ProcessShapeArticulationForTrills(short, HPFontID&, short&)` | — | 1. `short`<br>2. `HPFontID&`<br>3. `short&` |
+| `0x1006df5e0` | 64 | destructor | hidden | `humanplayback::HP_DataFetcher_Artic::~HP_DataFetcher_Artic()` | none (destructor) | none |
+| `0x1006df620` | 64 | destructor | hidden | `humanplayback::HP_DataFetcher_Artic::~HP_DataFetcher_Artic()` | none (destructor) | none |
+| `0x1006df660` | 20 | library | hidden | `std::__1::__shared_ptr_emplace<humanplayback::HP_DataFetcher_Fonts, std::__1::allocator<humanplayback::HP_DataFetcher_Fonts>>::~__shared_ptr_emplace()` | — | none |
+| `0x1006df674` | 36 | library | hidden | `std::__1::__shared_ptr_emplace<humanplayback::HP_DataFetcher_Fonts, std::__1::allocator<humanplayback::HP_DataFetcher_Fonts>>::~__shared_ptr_emplace()` | — | none |
+| `0x1006df698` | 20 | library | hidden | `std::__1::__shared_ptr_emplace<humanplayback::HP_DataFetcher_Shape, std::__1::allocator<humanplayback::HP_DataFetcher_Shape>>::~__shared_ptr_emplace()` | — | none |
+| `0x1006df6ac` | 36 | library | hidden | `std::__1::__shared_ptr_emplace<humanplayback::HP_DataFetcher_Shape, std::__1::allocator<humanplayback::HP_DataFetcher_Shape>>::~__shared_ptr_emplace()` | — | none |
+| `0x1006df6d0` | 56 | C function | file-local | `___cxx_global_array_dtor` | — | — |
+| `0x1006df708` | 1,308 | static initializer | file-local | `__GLOBAL__sub_I_HP_DataFetcher_Artic.cpp` | `void` | none |
 
 ## Data in binary order
 

@@ -13,6 +13,7 @@
 | Linkage | hidden 1, file-local 1 |
 | Main owners | `edlg::ExprSelectDialog` 1, (unqualified) 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 2, return types for 1; see [record layouts](record-layouts.md) |
 | Data placed here | 22 objects: file-local static 22 |
 | Data bytes | 0 exact, plus at most 360 more |
 | Exception tables | 1 (156 bytes) |
@@ -21,10 +22,10 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1001c3134` | 1,680 | method | hidden | `edlg::ExprSelectDialog::HandleCreateEdit(SelectionDialogItem&, bool)` |
-| `0x1001c37c4` | 592 | static initializer | file-local | `__GLOBAL__sub_I_CREATEDT.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1001c3134` | 1,680 | method | hidden | `edlg::ExprSelectDialog::HandleCreateEdit(SelectionDialogItem&, bool)` | — | 1. `SelectionDialogItem&`<br>2. `bool` |
+| `0x1001c37c4` | 592 | static initializer | file-local | `__GLOBAL__sub_I_CREATEDT.CPP` | `void` | none |
 
 ## Data in binary order
 

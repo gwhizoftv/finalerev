@@ -13,6 +13,7 @@
 | Linkage | hidden 54, file-local 2 |
 | Main owners | `fcdlg::WizardChooseInstrumentsPage` 44, `RealizedInstalledFontLegacy` 5, (unqualified) 2, `std::__1::__shared_ptr_emplace<RealizedInstalledFontLegacy, std::__1::allocator<RealizedInstalledFontLegacy>>` 2, `fcdlg::FCWizardPage` 1 |
 | Cold parts at the end of the code | 2 (136 bytes) |
+| Signatures | parameter types for 56, return types for 6; see [record layouts](record-layouts.md) |
 | Data placed here | 14 objects: static member 3, typeinfo 4, typeinfo name 4, vtable 3 |
 | Data bytes | 1,092 exact, plus at most 36 more |
 | Exception tables | 18 (1,036 bytes) |
@@ -21,64 +22,64 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x100858d60` | 108 | method | hidden | `fcdlg::FCWizardPage::OnSetActive()` |
-| `0x100858dcc` | 284 | constructor | hidden | `fcdlg::WizardChooseInstrumentsPage::WizardChooseInstrumentsPage(unsigned int, FinINIFile&)` |
-| `0x100858ee8` | 104 | destructor | hidden | `fcdlg::WizardChooseInstrumentsPage::~WizardChooseInstrumentsPage()` |
-| `0x100858f50` | 4 | destructor | hidden | `fcdlg::WizardChooseInstrumentsPage::~WizardChooseInstrumentsPage()` |
-| `0x100858f54` | 20 | destructor | hidden | `fcdlg::WizardChooseInstrumentsPage::~WizardChooseInstrumentsPage()` |
-| `0x100858f68` | 4 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::DoDataExchange(void*)` |
-| `0x100858f6c` | 252 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::OnWM_COMMAND(int, int, long, long)` |
-| `0x100859068` | 92 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::OnSetupWizSaveEnsemble()` |
-| `0x1008590c4` | 600 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::OnSetupWizDeleteEnsemble()` |
-| `0x10085931c` | 240 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::OnSelchangeSetupWizEnsemble()` |
-| `0x10085940c` | 432 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::OnSetupRemovepart()` |
-| `0x1008595bc` | 848 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::OnSetupAddpart()` |
-| `0x10085990c` | 452 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::OnSetupMoveUpArrow()` |
-| `0x100859ad0` | 424 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::OnSetupMoveDownArrow()` |
-| `0x100859c78` | 92 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::OnSelchangeSetupGroupsList()` |
-| `0x100859cd4` | 140 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::OnSelchangeSetupPartsList()` |
-| `0x100859d60` | 140 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::OnSelchangeSetupScoreorder()` |
-| `0x100859dec` | 76 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::OnSelchangeSetupFilter()` |
-| `0x100859e38` | 684 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::BuildGroupList(int)` |
-| `0x10085a0e4` | 992 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::BuildPartsList(short, short, short, int)` |
-| `0x10085a4c4` | 36 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::SetEnsembleDirty(bool)` |
-| `0x10085a4e8` | 320 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::InsertPartIntoScore(int, int)` |
-| `0x10085a628` | 276 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::OnAddSpacing()` |
-| `0x10085a73c` | 564 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::DoesEnsembleNameExist(bool, std::__1::vector<FinUString, std::__1::allocator<FinUString>> const&)` |
-| `0x10085a970` | 684 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::SaveEnsembleAs(bool)` |
-| `0x10085ac1c` | 776 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::WriteEnsembleData()` |
-| `0x10085af24` | 132 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::SetEnsemblePopupSelection(bool)` |
-| `0x10085afa8` | 352 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::GetEnsembleInstruments(FinString&)` |
-| `0x10085b108` | 780 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::SetSelectedPartsForEnsemble()` |
-| `0x10085b414` | 220 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::PromptEnsembleSave(bool)` |
-| `0x10085b4f0` | 380 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::LoadEnsembleData()` |
-| `0x10085b66c` | 1,180 | C++ function | hidden | `GetParsedEnsembleInstIDs(FinINIFile const&, FinUString const&)` |
-| `0x10085bb08` | 120 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::InsertPartInEnsemble(int, int&, int&)` |
-| `0x10085bb80` | 484 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::SortScoreList()` |
-| `0x10085bd64` | 556 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::SetControlValues(bool, bool)` |
-| `0x10085bf90` | 124 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::SetScoreOrder()` |
-| `0x10085c00c` | 288 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::BuildFilterPopup()` |
-| `0x10085c12c` | 44 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::OnSetActive()` |
-| `0x10085c158` | 128 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::OnInitDialog()` |
-| `0x10085c1d8` | 204 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::OnKillActive()` |
-| `0x10085c2a4` | 108 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::SaveInstrumentFilterAndUninitPopup()` |
-| `0x10085c310` | 32 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::OnWizardFinish()` |
-| `0x10085c330` | 8 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::OnCancel()` |
-| `0x10085c338` | 244 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::LoadScoreOrderPopup()` |
-| `0x10085c42c` | 328 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::EnableScoreListItems()` |
-| `0x10085c574` | 124 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::OnWizardNext()` |
-| `0x10085c5f0` | 40 | library | file-local | `std::__1::map<unsigned int, double, std::__1::less<unsigned int>, std::__1::allocator<std::__1::pair<unsigned int const, double>>>::~map()` |
-| `0x10085c618` | 232 | method | hidden | `RealizedInstalledFontLegacy::createRealizedInstalledFontLegacy(std::__1::basic_string<char16_t, std::__1::char_traits<char16_t>, std::__1::allocator<char16_t>> const&, ENIGMAFONT const&, std::__1::shared_ptr<InstalledFontManager> const&)` |
-| `0x10085c700` | 4 | method | hidden | `RealizedInstalledFontLegacy::init()` |
-| `0x10085c704` | 312 | method | hidden | `RealizedInstalledFontLegacy::createNewRawCharGlyphInfo(unsigned int) const` |
-| `0x10085c83c` | 4 | method | hidden | `RealizedInstalledFontLegacy::getIntialRawCharGlyphInfoRawWidth(unsigned int) const` |
-| `0x10085c840` | 80 | method | hidden | `RealizedInstalledFontLegacy::getIntialRawCharGlyphInfoIdealBaselineAdjustment(unsigned int) const` |
-| `0x10085c890` | 132 | library | hidden | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<unsigned int, double>, std::__1::__tree_node<std::__1::__value_type<unsigned int, double>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<unsigned int, double>, std::__1::__map_value_compare<unsigned int, std::__1::__value_type<unsigned int, double>, std::__1::less<unsigned int>, true>, std::__1::allocator<std::__1::__value_type<unsigned int, double>>>::__emplace_hint_unique_key_args<unsigned int, std::__1::pair<unsigned int const, double> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<unsigned int, double>, std::__1::__tree_node<std::__1::__value_type<unsigned int, double>, void*>*, long>, unsigned int const&, std::__1::pair<unsigned int const, double> const&)` |
-| `0x10085c914` | 20 | library | hidden | `std::__1::__shared_ptr_emplace<RealizedInstalledFontLegacy, std::__1::allocator<RealizedInstalledFontLegacy>>::~__shared_ptr_emplace()` |
-| `0x10085c928` | 36 | library | hidden | `std::__1::__shared_ptr_emplace<RealizedInstalledFontLegacy, std::__1::allocator<RealizedInstalledFontLegacy>>::~__shared_ptr_emplace()` |
-| `0x10085c94c` | 184 | static initializer | file-local | `__GLOBAL__sub_I_RealizedInstalledFontLegacy.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100858d60` | 108 | method | hidden | `fcdlg::FCWizardPage::OnSetActive()` | — | none |
+| `0x100858dcc` | 284 | constructor | hidden | `fcdlg::WizardChooseInstrumentsPage::WizardChooseInstrumentsPage(unsigned int, FinINIFile&)` | none (constructor) | 1. `unsigned int`<br>2. `FinINIFile&` |
+| `0x100858ee8` | 104 | destructor | hidden | `fcdlg::WizardChooseInstrumentsPage::~WizardChooseInstrumentsPage()` | none (destructor) | none |
+| `0x100858f50` | 4 | destructor | hidden | `fcdlg::WizardChooseInstrumentsPage::~WizardChooseInstrumentsPage()` | none (destructor) | none |
+| `0x100858f54` | 20 | destructor | hidden | `fcdlg::WizardChooseInstrumentsPage::~WizardChooseInstrumentsPage()` | none (destructor) | none |
+| `0x100858f68` | 4 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::DoDataExchange(void*)` | — | 1. `void*` |
+| `0x100858f6c` | 252 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
+| `0x100859068` | 92 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::OnSetupWizSaveEnsemble()` | — | none |
+| `0x1008590c4` | 600 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::OnSetupWizDeleteEnsemble()` | — | none |
+| `0x10085931c` | 240 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::OnSelchangeSetupWizEnsemble()` | — | none |
+| `0x10085940c` | 432 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::OnSetupRemovepart()` | — | none |
+| `0x1008595bc` | 848 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::OnSetupAddpart()` | — | none |
+| `0x10085990c` | 452 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::OnSetupMoveUpArrow()` | — | none |
+| `0x100859ad0` | 424 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::OnSetupMoveDownArrow()` | — | none |
+| `0x100859c78` | 92 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::OnSelchangeSetupGroupsList()` | — | none |
+| `0x100859cd4` | 140 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::OnSelchangeSetupPartsList()` | — | none |
+| `0x100859d60` | 140 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::OnSelchangeSetupScoreorder()` | — | none |
+| `0x100859dec` | 76 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::OnSelchangeSetupFilter()` | — | none |
+| `0x100859e38` | 684 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::BuildGroupList(int)` | — | 1. `int` |
+| `0x10085a0e4` | 992 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::BuildPartsList(short, short, short, int)` | — | 1. `short`<br>2. `short`<br>3. `short`<br>4. `int` |
+| `0x10085a4c4` | 36 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::SetEnsembleDirty(bool)` | — | 1. `bool` |
+| `0x10085a4e8` | 320 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::InsertPartIntoScore(int, int)` | — | 1. `int`<br>2. `int` |
+| `0x10085a628` | 276 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::OnAddSpacing()` | — | none |
+| `0x10085a73c` | 564 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::DoesEnsembleNameExist(bool, std::__1::vector<FinUString, std::__1::allocator<FinUString>> const&)` | — | 1. `bool`<br>2. `std::__1::vector<FinUString, std::__1::allocator<FinUString>> const&` (layout: [FinUString](record-layouts.md#layout-FinUString)) |
+| `0x10085a970` | 684 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::SaveEnsembleAs(bool)` | — | 1. `bool` |
+| `0x10085ac1c` | 776 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::WriteEnsembleData()` | — | none |
+| `0x10085af24` | 132 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::SetEnsemblePopupSelection(bool)` | — | 1. `bool` |
+| `0x10085afa8` | 352 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::GetEnsembleInstruments(FinString&)` | — | 1. `FinString&` (layout: [FinString](record-layouts.md#layout-FinString)) |
+| `0x10085b108` | 780 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::SetSelectedPartsForEnsemble()` | — | none |
+| `0x10085b414` | 220 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::PromptEnsembleSave(bool)` | — | 1. `bool` |
+| `0x10085b4f0` | 380 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::LoadEnsembleData()` | — | none |
+| `0x10085b66c` | 1,180 | C++ function | hidden | `GetParsedEnsembleInstIDs(FinINIFile const&, FinUString const&)` | — | 1. `FinINIFile const&`<br>2. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString)) |
+| `0x10085bb08` | 120 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::InsertPartInEnsemble(int, int&, int&)` | — | 1. `int`<br>2. `int&`<br>3. `int&` |
+| `0x10085bb80` | 484 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::SortScoreList()` | — | none |
+| `0x10085bd64` | 556 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::SetControlValues(bool, bool)` | — | 1. `bool`<br>2. `bool` |
+| `0x10085bf90` | 124 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::SetScoreOrder()` | — | none |
+| `0x10085c00c` | 288 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::BuildFilterPopup()` | — | none |
+| `0x10085c12c` | 44 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::OnSetActive()` | — | none |
+| `0x10085c158` | 128 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::OnInitDialog()` | — | none |
+| `0x10085c1d8` | 204 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::OnKillActive()` | — | none |
+| `0x10085c2a4` | 108 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::SaveInstrumentFilterAndUninitPopup()` | — | none |
+| `0x10085c310` | 32 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::OnWizardFinish()` | — | none |
+| `0x10085c330` | 8 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::OnCancel()` | — | none |
+| `0x10085c338` | 244 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::LoadScoreOrderPopup()` | — | none |
+| `0x10085c42c` | 328 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::EnableScoreListItems()` | — | none |
+| `0x10085c574` | 124 | method | hidden | `fcdlg::WizardChooseInstrumentsPage::OnWizardNext()` | — | none |
+| `0x10085c5f0` | 40 | library | file-local | `std::__1::map<unsigned int, double, std::__1::less<unsigned int>, std::__1::allocator<std::__1::pair<unsigned int const, double>>>::~map()` | — | none |
+| `0x10085c618` | 232 | method | hidden | `RealizedInstalledFontLegacy::createRealizedInstalledFontLegacy(std::__1::basic_string<char16_t, std::__1::char_traits<char16_t>, std::__1::allocator<char16_t>> const&, ENIGMAFONT const&, std::__1::shared_ptr<InstalledFontManager> const&)` | — | 1. `std::__1::basic_string<char16_t, std::__1::char_traits<char16_t>, std::__1::allocator<char16_t>> const&`<br>2. `ENIGMAFONT const&` (layout: [ENIGMAFONT](record-layouts.md#layout-ENIGMAFONT))<br>3. `std::__1::shared_ptr<InstalledFontManager> const&` |
+| `0x10085c700` | 4 | method | hidden | `RealizedInstalledFontLegacy::init()` | — | none |
+| `0x10085c704` | 312 | method | hidden | `RealizedInstalledFontLegacy::createNewRawCharGlyphInfo(unsigned int) const` | — | 1. `unsigned int`<br>qualifier `const` |
+| `0x10085c83c` | 4 | method | hidden | `RealizedInstalledFontLegacy::getIntialRawCharGlyphInfoRawWidth(unsigned int) const` | — | 1. `unsigned int`<br>qualifier `const` |
+| `0x10085c840` | 80 | method | hidden | `RealizedInstalledFontLegacy::getIntialRawCharGlyphInfoIdealBaselineAdjustment(unsigned int) const` | — | 1. `unsigned int`<br>qualifier `const` |
+| `0x10085c890` | 132 | library | hidden | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<unsigned int, double>, std::__1::__tree_node<std::__1::__value_type<unsigned int, double>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<unsigned int, double>, std::__1::__map_value_compare<unsigned int, std::__1::__value_type<unsigned int, double>, std::__1::less<unsigned int>, true>, std::__1::allocator<std::__1::__value_type<unsigned int, double>>>::__emplace_hint_unique_key_args<unsigned int, std::__1::pair<unsigned int const, double> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<unsigned int, double>, std::__1::__tree_node<std::__1::__value_type<unsigned int, double>, void*>*, long>, unsigned int const&, std::__1::pair<unsigned int const, double> const&)` | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<unsigned int, double>, std::__1::__tree_node<std::__1::__value_type<unsigned int, double>, void*>*, long>, bool>` | 1. `std::__1::__tree_const_iterator<std::__1::__value_type<unsigned int, double>, std::__1::__tree_node<std::__1::__value_type<unsigned int, double>, void*>*, long>`<br>2. `unsigned int const&`<br>3. `std::__1::pair<unsigned int const, double> const&` |
+| `0x10085c914` | 20 | library | hidden | `std::__1::__shared_ptr_emplace<RealizedInstalledFontLegacy, std::__1::allocator<RealizedInstalledFontLegacy>>::~__shared_ptr_emplace()` | — | none |
+| `0x10085c928` | 36 | library | hidden | `std::__1::__shared_ptr_emplace<RealizedInstalledFontLegacy, std::__1::allocator<RealizedInstalledFontLegacy>>::~__shared_ptr_emplace()` | — | none |
+| `0x10085c94c` | 184 | static initializer | file-local | `__GLOBAL__sub_I_RealizedInstalledFontLegacy.cpp` | `void` | none |
 
 ## Cold parts at the end of the code
 

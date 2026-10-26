@@ -13,6 +13,7 @@
 | Linkage | hidden 14, file-local 9 |
 | Main owners | `edlg` 8, `edlg::ARTICSTUFF` 7, `fcdlg::FCDataCheckFileMaintDialog` 5, (unqualified) 2, `freg` 1 |
 | Cold parts at the end of the code | 3 (168 bytes) |
+| Signatures | parameter types for 22, return types for 3; see [record layouts](record-layouts.md) |
 | Data placed here | 31 objects: file-local static 22, qualified variable 6, typeinfo 1, typeinfo name 1, vtable 1 |
 | Data bytes | 677 exact, plus at most 368 more |
 | Exception tables | 5 (136 bytes) |
@@ -21,31 +22,31 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1007479d0` | 208 | namespace function | hidden | `freg::RegisterFinaleDialog()` |
-| `0x100747aa0` | 948 | namespace function | file-local | `edlg::RegisterFinaleProc(EDLG, unsigned int, long, long, void*)` |
-| `0x100747e54` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x100747e64` | 56 | constructor | hidden | `fcdlg::FCDataCheckFileMaintDialog::FCDataCheckFileMaintDialog(EWND)` |
-| `0x100747e9c` | 8 | method | hidden | `fcdlg::FCDataCheckFileMaintDialog::OnWM_COMMAND(int, int, long, long)` |
-| `0x100747ea4` | 196 | method | hidden | `fcdlg::FCDataCheckFileMaintDialog::OnInitDialog()` |
-| `0x100747f68` | 264 | method | hidden | `fcdlg::FCDataCheckFileMaintDialog::OnOK()` |
-| `0x100748070` | 100 | method | hidden | `fcdlg::FCDataCheckFileMaintDialog::OnCancel()` |
-| `0x1007480d4` | 116 | namespace function | hidden | `edlg::ArticulationDefDialog(EWND, short&)` |
-| `0x100748148` | 3,260 | namespace function | file-local | `edlg::DefineArticulationBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x100748e04` | 152 | method | hidden | `edlg::ARTICSTUFF::InitArticDefDialog(EDLG)` |
-| `0x100748e9c` | 1,292 | namespace function | file-local | `edlg::ArticSymFrameProc(ECNTL, unsigned int, long, long, void*)` |
-| `0x1007493a8` | 2,268 | method | hidden | `edlg::ARTICSTUFF::LoadArtic(EDLG)` |
-| `0x100749c84` | 168 | method | hidden | `edlg::ARTICSTUFF::GetInitialPlaybackItem() const` |
-| `0x100749d2c` | 324 | method | hidden | `edlg::ARTICSTUFF::LoadPlayPopupValues(EDLG) const` |
-| `0x100749e70` | 96 | namespace function | file-local | `edlg::ArticAutoPositionBitsToItem(ArticDefBase const&)` |
-| `0x100749ed0` | 1,448 | namespace function | file-local | `edlg::CheckArticDefDependencies(EDLG)` |
-| `0x10074a478` | 2,168 | method | hidden | `edlg::ARTICSTUFF::SaveArtic(EDLG)` |
-| `0x10074acf0` | 320 | method | hidden | `edlg::ARTICSTUFF::StorePlayPopupValues(EDLG)` |
-| `0x10074ae30` | 144 | namespace function | file-local | `edlg::ShowHidePlaybackPercent(EDLG, bool)` |
-| `0x10074aec0` | 144 | constructor | hidden | `edlg::ARTICSTUFF::ARTICSTUFF()` |
-| `0x10074af50` | 576 | namespace function | file-local | `edlg::ArticPositioningBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x10074b190` | 592 | static initializer | file-local | `__GLOBAL__sub_I_IMDLG.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1007479d0` | 208 | namespace function | hidden | `freg::RegisterFinaleDialog()` | — | none |
+| `0x100747aa0` | 948 | namespace function | file-local | `edlg::RegisterFinaleProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x100747e54` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x100747e64` | 56 | constructor | hidden | `fcdlg::FCDataCheckFileMaintDialog::FCDataCheckFileMaintDialog(EWND)` | none (constructor) | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
+| `0x100747e9c` | 8 | method | hidden | `fcdlg::FCDataCheckFileMaintDialog::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
+| `0x100747ea4` | 196 | method | hidden | `fcdlg::FCDataCheckFileMaintDialog::OnInitDialog()` | — | none |
+| `0x100747f68` | 264 | method | hidden | `fcdlg::FCDataCheckFileMaintDialog::OnOK()` | — | none |
+| `0x100748070` | 100 | method | hidden | `fcdlg::FCDataCheckFileMaintDialog::OnCancel()` | — | none |
+| `0x1007480d4` | 116 | namespace function | hidden | `edlg::ArticulationDefDialog(EWND, short&)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `short&` |
+| `0x100748148` | 3,260 | namespace function | file-local | `edlg::DefineArticulationBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x100748e04` | 152 | method | hidden | `edlg::ARTICSTUFF::InitArticDefDialog(EDLG)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG)) |
+| `0x100748e9c` | 1,292 | namespace function | file-local | `edlg::ArticSymFrameProc(ECNTL, unsigned int, long, long, void*)` | — | 1. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x1007493a8` | 2,268 | method | hidden | `edlg::ARTICSTUFF::LoadArtic(EDLG)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG)) |
+| `0x100749c84` | 168 | method | hidden | `edlg::ARTICSTUFF::GetInitialPlaybackItem() const` | — | none<br>qualifier `const` |
+| `0x100749d2c` | 324 | method | hidden | `edlg::ARTICSTUFF::LoadPlayPopupValues(EDLG) const` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>qualifier `const` |
+| `0x100749e70` | 96 | namespace function | file-local | `edlg::ArticAutoPositionBitsToItem(ArticDefBase const&)` | — | 1. `ArticDefBase const&` |
+| `0x100749ed0` | 1,448 | namespace function | file-local | `edlg::CheckArticDefDependencies(EDLG)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG)) |
+| `0x10074a478` | 2,168 | method | hidden | `edlg::ARTICSTUFF::SaveArtic(EDLG)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG)) |
+| `0x10074acf0` | 320 | method | hidden | `edlg::ARTICSTUFF::StorePlayPopupValues(EDLG)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG)) |
+| `0x10074ae30` | 144 | namespace function | file-local | `edlg::ShowHidePlaybackPercent(EDLG, bool)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `bool` |
+| `0x10074aec0` | 144 | constructor | hidden | `edlg::ARTICSTUFF::ARTICSTUFF()` | none (constructor) | none |
+| `0x10074af50` | 576 | namespace function | file-local | `edlg::ArticPositioningBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x10074b190` | 592 | static initializer | file-local | `__GLOBAL__sub_I_IMDLG.CPP` | `void` | none |
 
 ## Cold parts at the end of the code
 

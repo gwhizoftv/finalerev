@@ -13,6 +13,7 @@
 | Linkage | hidden 6, file-local 1 |
 | Main owners | `escrb::FinNoteList` 2, `escrb::FinBeatList` 2, `escrb::NoteKey` 2, (unqualified) 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 7, return types for 7; see [record layouts](record-layouts.md) |
 | Data placed here | 8 objects: qualified variable 2, typeinfo 2, typeinfo name 2, vtable 2 |
 | Data bytes | 140 exact, plus at most 64 more |
 | Exception tables | 0 (0 bytes) |
@@ -21,15 +22,15 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1008128a4` | 56 | destructor | hidden | `escrb::FinNoteList::~FinNoteList()` |
-| `0x1008128dc` | 56 | destructor | hidden | `escrb::FinBeatList::~FinBeatList()` |
-| `0x100812914` | 44 | destructor | hidden | `escrb::NoteKey::~NoteKey()` |
-| `0x100812940` | 12 | constructor | hidden | `escrb::NoteKey::NoteKey()` |
-| `0x10081294c` | 56 | destructor | hidden | `escrb::FinNoteList::~FinNoteList()` |
-| `0x100812984` | 56 | destructor | hidden | `escrb::FinBeatList::~FinBeatList()` |
-| `0x1008129bc` | 132 | static initializer | file-local | `__GLOBAL__sub_I_EdbNote.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1008128a4` | 56 | destructor | hidden | `escrb::FinNoteList::~FinNoteList()` | none (destructor) | none |
+| `0x1008128dc` | 56 | destructor | hidden | `escrb::FinBeatList::~FinBeatList()` | none (destructor) | none |
+| `0x100812914` | 44 | destructor | hidden | `escrb::NoteKey::~NoteKey()` | none (destructor) | none |
+| `0x100812940` | 12 | constructor | hidden | `escrb::NoteKey::NoteKey()` | none (constructor) | none |
+| `0x10081294c` | 56 | destructor | hidden | `escrb::FinNoteList::~FinNoteList()` | none (destructor) | none |
+| `0x100812984` | 56 | destructor | hidden | `escrb::FinBeatList::~FinBeatList()` | none (destructor) | none |
+| `0x1008129bc` | 132 | static initializer | file-local | `__GLOBAL__sub_I_EdbNote.CPP` | `void` | none |
 
 ## Data in binary order
 

@@ -13,6 +13,7 @@
 | Linkage | hidden 65, file-local 14 |
 | Main owners | `fcdlg::SetupWizardTemplate` 33, `edlg::STAFF_STYLE_DATA` 23, (unqualified) 9, `edlg` 7, `FCDocumentStyleTreeList` 3 |
 | Cold parts at the end of the code | 5 (208 bytes) |
+| Signatures | parameter types for 75, return types for 12; see [record layouts](record-layouts.md) |
 | Data placed here | 30 objects: file-local static 21, function-local static 1, qualified variable 2, typeinfo 2, typeinfo name 1, vtable 3 |
 | Data bytes | 838 exact, plus at most 372 more |
 | Exception tables | 30 (1,144 bytes) |
@@ -21,87 +22,87 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x10038d6bc` | 196 | namespace function | hidden | `edlg::StaffStyleDialog(EWND, short)` |
-| `0x10038d780` | 80 | namespace function | file-local | `edlg::StaffStyleBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x10038d7d0` | 4,480 | method | hidden | `edlg::STAFF_STYLE_DATA::StaffStyleBoxProc(EDLG, unsigned int, long, long)` |
-| `0x10038e950` | 284 | method | hidden | `edlg::STAFF_STYLE_DATA::InitStaffStyleDialog()` |
-| `0x10038ea6c` | 724 | method | hidden | `edlg::STAFF_STYLE_DATA::LoadStaffStyle(int)` |
-| `0x10038ed40` | 380 | method | hidden | `edlg::STAFF_STYLE_DATA::SaveStaffStyle()` |
-| `0x10038eebc` | 1,768 | method | hidden | `edlg::STAFF_STYLE_DATA::DoNewStyle()` |
-| `0x10038f5a4` | 336 | method | hidden | `edlg::STAFF_STYLE_DATA::DoDeleteStyleButton()` |
-| `0x10038f6f4` | 156 | method | hidden | `edlg::STAFF_STYLE_DATA::UpdateStyleName()` |
-| `0x10038f790` | 340 | namespace function | file-local | `edlg::DisplayStaffName(EDLG, StaffStyle const&, bool)` |
-| `0x10038f8e4` | 244 | method | hidden | `edlg::STAFF_STYLE_DATA::DoPositionButton(bool)` |
-| `0x10038f9d8` | 252 | method | hidden | `edlg::STAFF_STYLE_DATA::DoTransposeButton()` |
-| `0x10038fad4` | 212 | method | hidden | `edlg::STAFF_STYLE_DATA::DoFloatMusicFontButton()` |
-| `0x10038fba8` | 248 | method | hidden | `edlg::STAFF_STYLE_DATA::DoFloatShapeButton()` |
-| `0x10038fca0` | 136 | method | hidden | `edlg::STAFF_STYLE_DATA::UpdateChordCheckboxAndData(TRISTATE)` |
-| `0x10038fd28` | 136 | method | hidden | `edlg::STAFF_STYLE_DATA::UpdateFretboardCheckboxAndData(TRISTATE)` |
-| `0x10038fdb0` | 188 | method | hidden | `edlg::STAFF_STYLE_DATA::DoStaffSetupButton()` |
-| `0x10038fe6c` | 132 | method | hidden | `edlg::STAFF_STYLE_DATA::UpdateStaffSetupPopup()` |
-| `0x10038fef0` | 348 | method | hidden | `edlg::STAFF_STYLE_DATA::ExtractHideStaffSettings()` |
-| `0x10039004c` | 168 | method | hidden | `edlg::STAFF_STYLE_DATA::DoStaffSpin(bool)` |
-| `0x1003900f4` | 260 | method | hidden | `edlg::STAFF_STYLE_DATA::BuildStaffStylePopup()` |
-| `0x1003901f8` | 2,416 | method | hidden | `edlg::STAFF_STYLE_DATA::UpdateDialogBoxControls()` |
-| `0x100390b68` | 284 | method | hidden | `edlg::STAFF_STYLE_DATA::InstallHideStaffControls()` |
-| `0x100390c84` | 112 | method | hidden | `edlg::STAFF_STYLE_DATA::UpdateStylePopupItem()` |
-| `0x100390cf4` | 200 | namespace function | hidden | `edlg::SelectStaffStyleDialog(EWND, short, bool)` |
-| `0x100390dbc` | 724 | namespace function | file-local | `edlg::SelectStaffStyleBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x100391090` | 200 | constructor | hidden | `edlg::STAFF_STYLE_DATA::STAFF_STYLE_DATA()` |
-| `0x100391158` | 80 | destructor | hidden | `edlg::STAFF_STYLE_DATA::~STAFF_STYLE_DATA()` |
-| `0x1003911a8` | 820 | namespace function | file-local | `edlg::BuildStaffStyleAssignList(EDLG, FinVector<STYLEINFO>&, short)` |
-| `0x1003914dc` | 12 | namespace function | file-local | `edlg::StyleListCmpProc(STYLEINFO const*, STYLEINFO const*)` |
-| `0x1003914e8` | 2,440 | method | hidden | `TENTRY::substem(ENIGMASTATE const&, double, double, int, int, STEMTYPE, int, Efix32BoundRect*, Efix32BoundRect*) const` |
-| `0x100391e70` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x100391e80` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x100391e90` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x100391e98` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
-| `0x100391ea0` | 1,068 | C++ function | hidden | `UnTieRegion(FINREGION const&)` |
-| `0x1003922cc` | 412 | C++ function | file-local | `DeleteEntryTCDTieBit(int, bool, short, short const*, short, short)` |
-| `0x100392468` | 292 | C++ function | file-local | `FillTieArray(int, bool, short*, short, bool, short, short)` |
-| `0x10039258c` | 280 | C++ function | file-local | `doFillTieArray(int, bool, short, short*, short, bool, short, short)` |
-| `0x1003926a4` | 332 | constructor | hidden | `fcdlg::SetupWizardTemplate::SetupWizardTemplate(FinINIFile const&, FinINIFile&, DirectoryContentsList*)` |
-| `0x1003927f0` | 4 | constructor | hidden | `fcdlg::SetupWizardTemplate::SetupWizardTemplate(FinINIFile const&, FinINIFile&, DirectoryContentsList*)` |
-| `0x1003927f4` | 128 | destructor | hidden | `fcdlg::SetupWizardTemplate::~SetupWizardTemplate()` |
-| `0x100392874` | 4 | destructor | hidden | `fcdlg::SetupWizardTemplate::~SetupWizardTemplate()` |
-| `0x100392878` | 20 | destructor | hidden | `fcdlg::SetupWizardTemplate::~SetupWizardTemplate()` |
-| `0x10039288c` | 4 | method | hidden | `fcdlg::SetupWizardTemplate::DoDataExchange(void*)` |
-| `0x100392890` | 56 | method | hidden | `fcdlg::SetupWizardTemplate::OnInitDialog()` |
-| `0x1003928c8` | 328 | method | hidden | `fcdlg::SetupWizardTemplate::InitPageControls()` |
-| `0x100392a10` | 140 | method | hidden | `fcdlg::SetupWizardTemplate::InitDocStyleList()` |
-| `0x100392a9c` | 188 | method | hidden | `fcdlg::SetupWizardTemplate::OnSetActive()` |
-| `0x100392b58` | 236 | method | hidden | `fcdlg::SetupWizardTemplate::InitEnsembleList()` |
-| `0x100392c44` | 172 | namespace function | file-local | `fcdlg::FindMatchingPath(FCTreeControl const&, FCTreeControlItem const&, void*)` |
-| `0x100392cf0` | 132 | method | hidden | `fcdlg::SetupWizardTemplate::OnSelchangeDocStyle()` |
-| `0x100392d74` | 196 | method | hidden | `fcdlg::SetupWizardTemplate::OnKillActive()` |
-| `0x100392e38` | 124 | method | hidden | `fcdlg::SetupWizardTemplate::GetDocStyleRelativePath() const` |
-| `0x100392eb4` | 244 | method | hidden | `fcdlg::SetupWizardTemplate::GetDocStyleAbsolutePath() const` |
-| `0x100392fa8` | 80 | method | hidden | `fcdlg::SetupWizardTemplate::OnWizardNext()` |
-| `0x100392ff8` | 124 | method | hidden | `fcdlg::SetupWizardTemplate::GetSelectedDocumentStyle() const` |
-| `0x100393074` | 472 | method | hidden | `fcdlg::SetupWizardTemplate::LoadEnsembleData()` |
-| `0x10039324c` | 252 | method | hidden | `fcdlg::SetupWizardTemplate::ResetSelectedEnsemble()` |
-| `0x100393348` | 280 | method | hidden | `fcdlg::SetupWizardTemplate::OnSelchangeEnsemble()` |
-| `0x100393460` | 108 | method | hidden | `fcdlg::SetupWizardTemplate::UpdatePartPageRadios(bool)` |
-| `0x1003934cc` | 108 | method | hidden | `fcdlg::SetupWizardTemplate::UpdateScorePageRadios(bool)` |
-| `0x100393538` | 324 | method | hidden | `fcdlg::SetupWizardTemplate::OnDeleteEnsembleClicked()` |
-| `0x10039367c` | 228 | method | hidden | `fcdlg::SetupWizardTemplate::GetEnsembleDocStyle() const` |
-| `0x100393760` | 216 | method | hidden | `fcdlg::SetupWizardTemplate::SaveEnsembleDocStyle(FinUString const&)` |
-| `0x100393838` | 704 | method | hidden | `fcdlg::SetupWizardTemplate::SetShowAsterisk(bool)` |
-| `0x100393af8` | 184 | method | hidden | `fcdlg::SetupWizardTemplate::OnAssociateDocStyleClicked()` |
-| `0x100393bb0` | 212 | method | hidden | `fcdlg::SetupWizardTemplate::UpdateAssociateButton()` |
-| `0x100393c84` | 236 | method | hidden | `fcdlg::SetupWizardTemplate::UpdateForDocStyle(bool)` |
-| `0x100393d70` | 96 | method | hidden | `fcdlg::SetupWizardTemplate::OpenDocStyleFile(bool*)` |
-| `0x100393dd0` | 140 | method | hidden | `fcdlg::SetupWizardTemplate::SetPageControlValues()` |
-| `0x100393e5c` | 100 | method | hidden | `fcdlg::SetupWizardTemplate::SetDocStyleDescription()` |
-| `0x100393ec0` | 220 | method | hidden | `fcdlg::SetupWizardTemplate::OnWM_COMMAND(int, int, long, long)` |
-| `0x100393f9c` | 4 | method | hidden | `fcdlg::FinaleGetAdjustedListBoxSelectionTest::run(TestResult&)` |
-| `0x100393fa0` | 144 | constructor | hidden | `FCDocumentStyleTreeList::FCDocumentStyleTreeList()` |
-| `0x100394030` | 52 | destructor | hidden | `FCDocumentStyleTreeList::~FCDocumentStyleTreeList()` |
-| `0x100394064` | 52 | destructor | hidden | `FCDocumentStyleTreeList::~FCDocumentStyleTreeList()` |
-| `0x100394098` | 108 | constructor | hidden | `fcdlg::FinaleGetAdjustedListBoxSelectionTest::FinaleGetAdjustedListBoxSelectionTest()` |
-| `0x100394104` | 580 | static initializer | file-local | `__GLOBAL__sub_I_SetupWizardTemplate.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x10038d6bc` | 196 | namespace function | hidden | `edlg::StaffStyleDialog(EWND, short)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `short` |
+| `0x10038d780` | 80 | namespace function | file-local | `edlg::StaffStyleBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x10038d7d0` | 4,480 | method | hidden | `edlg::STAFF_STYLE_DATA::StaffStyleBoxProc(EDLG, unsigned int, long, long)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long` |
+| `0x10038e950` | 284 | method | hidden | `edlg::STAFF_STYLE_DATA::InitStaffStyleDialog()` | — | none |
+| `0x10038ea6c` | 724 | method | hidden | `edlg::STAFF_STYLE_DATA::LoadStaffStyle(int)` | — | 1. `int` |
+| `0x10038ed40` | 380 | method | hidden | `edlg::STAFF_STYLE_DATA::SaveStaffStyle()` | — | none |
+| `0x10038eebc` | 1,768 | method | hidden | `edlg::STAFF_STYLE_DATA::DoNewStyle()` | — | none |
+| `0x10038f5a4` | 336 | method | hidden | `edlg::STAFF_STYLE_DATA::DoDeleteStyleButton()` | — | none |
+| `0x10038f6f4` | 156 | method | hidden | `edlg::STAFF_STYLE_DATA::UpdateStyleName()` | — | none |
+| `0x10038f790` | 340 | namespace function | file-local | `edlg::DisplayStaffName(EDLG, StaffStyle const&, bool)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `StaffStyle const&`<br>3. `bool` |
+| `0x10038f8e4` | 244 | method | hidden | `edlg::STAFF_STYLE_DATA::DoPositionButton(bool)` | — | 1. `bool` |
+| `0x10038f9d8` | 252 | method | hidden | `edlg::STAFF_STYLE_DATA::DoTransposeButton()` | — | none |
+| `0x10038fad4` | 212 | method | hidden | `edlg::STAFF_STYLE_DATA::DoFloatMusicFontButton()` | — | none |
+| `0x10038fba8` | 248 | method | hidden | `edlg::STAFF_STYLE_DATA::DoFloatShapeButton()` | — | none |
+| `0x10038fca0` | 136 | method | hidden | `edlg::STAFF_STYLE_DATA::UpdateChordCheckboxAndData(TRISTATE)` | — | 1. `TRISTATE` |
+| `0x10038fd28` | 136 | method | hidden | `edlg::STAFF_STYLE_DATA::UpdateFretboardCheckboxAndData(TRISTATE)` | — | 1. `TRISTATE` |
+| `0x10038fdb0` | 188 | method | hidden | `edlg::STAFF_STYLE_DATA::DoStaffSetupButton()` | — | none |
+| `0x10038fe6c` | 132 | method | hidden | `edlg::STAFF_STYLE_DATA::UpdateStaffSetupPopup()` | — | none |
+| `0x10038fef0` | 348 | method | hidden | `edlg::STAFF_STYLE_DATA::ExtractHideStaffSettings()` | — | none |
+| `0x10039004c` | 168 | method | hidden | `edlg::STAFF_STYLE_DATA::DoStaffSpin(bool)` | — | 1. `bool` |
+| `0x1003900f4` | 260 | method | hidden | `edlg::STAFF_STYLE_DATA::BuildStaffStylePopup()` | — | none |
+| `0x1003901f8` | 2,416 | method | hidden | `edlg::STAFF_STYLE_DATA::UpdateDialogBoxControls()` | — | none |
+| `0x100390b68` | 284 | method | hidden | `edlg::STAFF_STYLE_DATA::InstallHideStaffControls()` | — | none |
+| `0x100390c84` | 112 | method | hidden | `edlg::STAFF_STYLE_DATA::UpdateStylePopupItem()` | — | none |
+| `0x100390cf4` | 200 | namespace function | hidden | `edlg::SelectStaffStyleDialog(EWND, short, bool)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `short`<br>3. `bool` |
+| `0x100390dbc` | 724 | namespace function | file-local | `edlg::SelectStaffStyleBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x100391090` | 200 | constructor | hidden | `edlg::STAFF_STYLE_DATA::STAFF_STYLE_DATA()` | none (constructor) | none |
+| `0x100391158` | 80 | destructor | hidden | `edlg::STAFF_STYLE_DATA::~STAFF_STYLE_DATA()` | none (destructor) | none |
+| `0x1003911a8` | 820 | namespace function | file-local | `edlg::BuildStaffStyleAssignList(EDLG, FinVector<STYLEINFO>&, short)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `FinVector<STYLEINFO>&`<br>3. `short` |
+| `0x1003914dc` | 12 | namespace function | file-local | `edlg::StyleListCmpProc(STYLEINFO const*, STYLEINFO const*)` | — | 1. `STYLEINFO const*`<br>2. `STYLEINFO const*` |
+| `0x1003914e8` | 2,440 | method | hidden | `TENTRY::substem(ENIGMASTATE const&, double, double, int, int, STEMTYPE, int, Efix32BoundRect*, Efix32BoundRect*) const` | — | 1. `ENIGMASTATE const&`<br>2. `double`<br>3. `double`<br>4. `int`<br>5. `int`<br>6. `STEMTYPE`<br>7. `int`<br>8. `Efix32BoundRect*`<br>9. `Efix32BoundRect*`<br>qualifier `const` |
+| `0x100391e70` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x100391e80` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x100391e90` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x100391e98` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
+| `0x100391ea0` | 1,068 | C++ function | hidden | `UnTieRegion(FINREGION const&)` | — | 1. `FINREGION const&` (layout: [FINREGION](record-layouts.md#layout-FINREGION)) |
+| `0x1003922cc` | 412 | C++ function | file-local | `DeleteEntryTCDTieBit(int, bool, short, short const*, short, short)` | — | 1. `int`<br>2. `bool`<br>3. `short`<br>4. `short const*`<br>5. `short`<br>6. `short` |
+| `0x100392468` | 292 | C++ function | file-local | `FillTieArray(int, bool, short*, short, bool, short, short)` | — | 1. `int`<br>2. `bool`<br>3. `short*`<br>4. `short`<br>5. `bool`<br>6. `short`<br>7. `short` |
+| `0x10039258c` | 280 | C++ function | file-local | `doFillTieArray(int, bool, short, short*, short, bool, short, short)` | — | 1. `int`<br>2. `bool`<br>3. `short`<br>4. `short*`<br>5. `short`<br>6. `bool`<br>7. `short`<br>8. `short` |
+| `0x1003926a4` | 332 | constructor | hidden | `fcdlg::SetupWizardTemplate::SetupWizardTemplate(FinINIFile const&, FinINIFile&, DirectoryContentsList*)` | none (constructor) | 1. `FinINIFile const&`<br>2. `FinINIFile&`<br>3. `DirectoryContentsList*` |
+| `0x1003927f0` | 4 | constructor | hidden | `fcdlg::SetupWizardTemplate::SetupWizardTemplate(FinINIFile const&, FinINIFile&, DirectoryContentsList*)` | none (constructor) | 1. `FinINIFile const&`<br>2. `FinINIFile&`<br>3. `DirectoryContentsList*` |
+| `0x1003927f4` | 128 | destructor | hidden | `fcdlg::SetupWizardTemplate::~SetupWizardTemplate()` | none (destructor) | none |
+| `0x100392874` | 4 | destructor | hidden | `fcdlg::SetupWizardTemplate::~SetupWizardTemplate()` | none (destructor) | none |
+| `0x100392878` | 20 | destructor | hidden | `fcdlg::SetupWizardTemplate::~SetupWizardTemplate()` | none (destructor) | none |
+| `0x10039288c` | 4 | method | hidden | `fcdlg::SetupWizardTemplate::DoDataExchange(void*)` | — | 1. `void*` |
+| `0x100392890` | 56 | method | hidden | `fcdlg::SetupWizardTemplate::OnInitDialog()` | — | none |
+| `0x1003928c8` | 328 | method | hidden | `fcdlg::SetupWizardTemplate::InitPageControls()` | — | none |
+| `0x100392a10` | 140 | method | hidden | `fcdlg::SetupWizardTemplate::InitDocStyleList()` | — | none |
+| `0x100392a9c` | 188 | method | hidden | `fcdlg::SetupWizardTemplate::OnSetActive()` | — | none |
+| `0x100392b58` | 236 | method | hidden | `fcdlg::SetupWizardTemplate::InitEnsembleList()` | — | none |
+| `0x100392c44` | 172 | namespace function | file-local | `fcdlg::FindMatchingPath(FCTreeControl const&, FCTreeControlItem const&, void*)` | — | 1. `FCTreeControl const&`<br>2. `FCTreeControlItem const&` (layout: [FCTreeControlItem](record-layouts.md#layout-FCTreeControlItem))<br>3. `void*` |
+| `0x100392cf0` | 132 | method | hidden | `fcdlg::SetupWizardTemplate::OnSelchangeDocStyle()` | — | none |
+| `0x100392d74` | 196 | method | hidden | `fcdlg::SetupWizardTemplate::OnKillActive()` | — | none |
+| `0x100392e38` | 124 | method | hidden | `fcdlg::SetupWizardTemplate::GetDocStyleRelativePath() const` | — | none<br>qualifier `const` |
+| `0x100392eb4` | 244 | method | hidden | `fcdlg::SetupWizardTemplate::GetDocStyleAbsolutePath() const` | — | none<br>qualifier `const` |
+| `0x100392fa8` | 80 | method | hidden | `fcdlg::SetupWizardTemplate::OnWizardNext()` | — | none |
+| `0x100392ff8` | 124 | method | hidden | `fcdlg::SetupWizardTemplate::GetSelectedDocumentStyle() const` | — | none<br>qualifier `const` |
+| `0x100393074` | 472 | method | hidden | `fcdlg::SetupWizardTemplate::LoadEnsembleData()` | — | none |
+| `0x10039324c` | 252 | method | hidden | `fcdlg::SetupWizardTemplate::ResetSelectedEnsemble()` | — | none |
+| `0x100393348` | 280 | method | hidden | `fcdlg::SetupWizardTemplate::OnSelchangeEnsemble()` | — | none |
+| `0x100393460` | 108 | method | hidden | `fcdlg::SetupWizardTemplate::UpdatePartPageRadios(bool)` | — | 1. `bool` |
+| `0x1003934cc` | 108 | method | hidden | `fcdlg::SetupWizardTemplate::UpdateScorePageRadios(bool)` | — | 1. `bool` |
+| `0x100393538` | 324 | method | hidden | `fcdlg::SetupWizardTemplate::OnDeleteEnsembleClicked()` | — | none |
+| `0x10039367c` | 228 | method | hidden | `fcdlg::SetupWizardTemplate::GetEnsembleDocStyle() const` | — | none<br>qualifier `const` |
+| `0x100393760` | 216 | method | hidden | `fcdlg::SetupWizardTemplate::SaveEnsembleDocStyle(FinUString const&)` | — | 1. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString)) |
+| `0x100393838` | 704 | method | hidden | `fcdlg::SetupWizardTemplate::SetShowAsterisk(bool)` | — | 1. `bool` |
+| `0x100393af8` | 184 | method | hidden | `fcdlg::SetupWizardTemplate::OnAssociateDocStyleClicked()` | — | none |
+| `0x100393bb0` | 212 | method | hidden | `fcdlg::SetupWizardTemplate::UpdateAssociateButton()` | — | none |
+| `0x100393c84` | 236 | method | hidden | `fcdlg::SetupWizardTemplate::UpdateForDocStyle(bool)` | — | 1. `bool` |
+| `0x100393d70` | 96 | method | hidden | `fcdlg::SetupWizardTemplate::OpenDocStyleFile(bool*)` | — | 1. `bool*` |
+| `0x100393dd0` | 140 | method | hidden | `fcdlg::SetupWizardTemplate::SetPageControlValues()` | — | none |
+| `0x100393e5c` | 100 | method | hidden | `fcdlg::SetupWizardTemplate::SetDocStyleDescription()` | — | none |
+| `0x100393ec0` | 220 | method | hidden | `fcdlg::SetupWizardTemplate::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
+| `0x100393f9c` | 4 | method | hidden | `fcdlg::FinaleGetAdjustedListBoxSelectionTest::run(TestResult&)` | — | 1. `TestResult&` |
+| `0x100393fa0` | 144 | constructor | hidden | `FCDocumentStyleTreeList::FCDocumentStyleTreeList()` | none (constructor) | none |
+| `0x100394030` | 52 | destructor | hidden | `FCDocumentStyleTreeList::~FCDocumentStyleTreeList()` | none (destructor) | none |
+| `0x100394064` | 52 | destructor | hidden | `FCDocumentStyleTreeList::~FCDocumentStyleTreeList()` | none (destructor) | none |
+| `0x100394098` | 108 | constructor | hidden | `fcdlg::FinaleGetAdjustedListBoxSelectionTest::FinaleGetAdjustedListBoxSelectionTest()` | none (constructor) | none |
+| `0x100394104` | 580 | static initializer | file-local | `__GLOBAL__sub_I_SetupWizardTemplate.cpp` | `void` | none |
 
 ## Cold parts at the end of the code
 

@@ -13,6 +13,7 @@
 | Linkage | hidden 4, file-local 1 |
 | Main owners | `edlg::DrumLibSelectDialog` 3, (unqualified) 2 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 5, return types for 1; see [record layouts](record-layouts.md) |
 | Data placed here | 21 objects: file-local static 21 |
 | Data bytes | 0 exact, plus at most 344 more |
 | Exception tables | 0 (0 bytes) |
@@ -21,13 +22,13 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x100976008` | 180 | C++ function | hidden | `SelectDrumMap(EWND, ENIGMAFONT const&, short, bool, short)` |
-| `0x1009760bc` | 200 | method | hidden | `edlg::DrumLibSelectDialog::HandleCreateEdit(SelectionDialogItem&, bool)` |
-| `0x100976184` | 16 | method | hidden | `edlg::DrumLibSelectDialog::SetWindowZoom(int)` |
-| `0x100976194` | 16 | method | hidden | `edlg::DrumLibSelectDialog::GetWindowZoom() const` |
-| `0x1009761a4` | 548 | static initializer | file-local | `__GLOBAL__sub_I_PercLayoutSelection.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100976008` | 180 | C++ function | hidden | `SelectDrumMap(EWND, ENIGMAFONT const&, short, bool, short)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `ENIGMAFONT const&` (layout: [ENIGMAFONT](record-layouts.md#layout-ENIGMAFONT))<br>3. `short`<br>4. `bool`<br>5. `short` |
+| `0x1009760bc` | 200 | method | hidden | `edlg::DrumLibSelectDialog::HandleCreateEdit(SelectionDialogItem&, bool)` | — | 1. `SelectionDialogItem&`<br>2. `bool` |
+| `0x100976184` | 16 | method | hidden | `edlg::DrumLibSelectDialog::SetWindowZoom(int)` | — | 1. `int` |
+| `0x100976194` | 16 | method | hidden | `edlg::DrumLibSelectDialog::GetWindowZoom() const` | — | none<br>qualifier `const` |
+| `0x1009761a4` | 548 | static initializer | file-local | `__GLOBAL__sub_I_PercLayoutSelection.cpp` | `void` | none |
 
 ## Data in binary order
 

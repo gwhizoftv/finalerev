@@ -13,6 +13,7 @@
 | Linkage | hidden 13, file-local 5 |
 | Main owners | `fcdlg::FCAugDotOptionsPage` 13, (unqualified) 5 |
 | Cold parts at the end of the code | 7 (252 bytes) |
+| Signatures | parameter types for 14, return types for 5; see [record layouts](record-layouts.md) |
 | Data placed here | 24 objects: file-local static 21, typeinfo 1, typeinfo name 1, vtable 1 |
 | Data bytes | 758 exact, plus at most 344 more |
 | Exception tables | 3 (148 bytes) |
@@ -21,26 +22,26 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x100300138` | 92 | constructor | hidden | `fcdlg::FCAugDotOptionsPage::FCAugDotOptionsPage()` |
-| `0x100300194` | 448 | method | hidden | `fcdlg::FCAugDotOptionsPage::LoadAugDotSettings()` |
-| `0x100300354` | 4 | constructor | hidden | `fcdlg::FCAugDotOptionsPage::FCAugDotOptionsPage()` |
-| `0x100300358` | 4 | destructor | hidden | `fcdlg::FCAugDotOptionsPage::~FCAugDotOptionsPage()` |
-| `0x10030035c` | 20 | destructor | hidden | `fcdlg::FCAugDotOptionsPage::~FCAugDotOptionsPage()` |
-| `0x100300370` | 4 | method | hidden | `fcdlg::FCAugDotOptionsPage::DoDataExchange(void*)` |
-| `0x100300374` | 156 | method | hidden | `fcdlg::FCAugDotOptionsPage::OnWM_COMMAND(int, int, long, long)` |
-| `0x100300410` | 180 | method | hidden | `fcdlg::FCAugDotOptionsPage::OnSelectClicked()` |
-| `0x1003004c4` | 164 | method | hidden | `fcdlg::FCAugDotOptionsPage::OnKillActive()` |
-| `0x100300568` | 720 | method | hidden | `fcdlg::FCAugDotOptionsPage::OnOK()` |
-| `0x100300838` | 176 | method | hidden | `fcdlg::FCAugDotOptionsPage::OnSetActive()` |
-| `0x1003008e8` | 8 | method | hidden | `fcdlg::FCAugDotOptionsPage::OnInitDialog()` |
-| `0x1003008f0` | 4 | method | hidden | `fcdlg::FCAugDotOptionsPage::LoadSettings()` |
-| `0x1003008f4` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x100300904` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x100300914` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x10030091c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
-| `0x100300924` | 592 | static initializer | file-local | `__GLOBAL__sub_I_augdotoptionspage.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100300138` | 92 | constructor | hidden | `fcdlg::FCAugDotOptionsPage::FCAugDotOptionsPage()` | none (constructor) | none |
+| `0x100300194` | 448 | method | hidden | `fcdlg::FCAugDotOptionsPage::LoadAugDotSettings()` | — | none |
+| `0x100300354` | 4 | constructor | hidden | `fcdlg::FCAugDotOptionsPage::FCAugDotOptionsPage()` | none (constructor) | none |
+| `0x100300358` | 4 | destructor | hidden | `fcdlg::FCAugDotOptionsPage::~FCAugDotOptionsPage()` | none (destructor) | none |
+| `0x10030035c` | 20 | destructor | hidden | `fcdlg::FCAugDotOptionsPage::~FCAugDotOptionsPage()` | none (destructor) | none |
+| `0x100300370` | 4 | method | hidden | `fcdlg::FCAugDotOptionsPage::DoDataExchange(void*)` | — | 1. `void*` |
+| `0x100300374` | 156 | method | hidden | `fcdlg::FCAugDotOptionsPage::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
+| `0x100300410` | 180 | method | hidden | `fcdlg::FCAugDotOptionsPage::OnSelectClicked()` | — | none |
+| `0x1003004c4` | 164 | method | hidden | `fcdlg::FCAugDotOptionsPage::OnKillActive()` | — | none |
+| `0x100300568` | 720 | method | hidden | `fcdlg::FCAugDotOptionsPage::OnOK()` | — | none |
+| `0x100300838` | 176 | method | hidden | `fcdlg::FCAugDotOptionsPage::OnSetActive()` | — | none |
+| `0x1003008e8` | 8 | method | hidden | `fcdlg::FCAugDotOptionsPage::OnInitDialog()` | — | none |
+| `0x1003008f0` | 4 | method | hidden | `fcdlg::FCAugDotOptionsPage::LoadSettings()` | — | none |
+| `0x1003008f4` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x100300904` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x100300914` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x10030091c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
+| `0x100300924` | 592 | static initializer | file-local | `__GLOBAL__sub_I_augdotoptionspage.cpp` | `void` | none |
 
 ## Cold parts at the end of the code
 

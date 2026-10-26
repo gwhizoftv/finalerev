@@ -13,6 +13,7 @@
 | Linkage | hidden 42, file-local 19 |
 | Main owners | `ftool::TupletTool` 21, `ftool` 14, `ftool::TupletDragHelper` 7, `ftool::TupletDragger` 6, `TUPLET_SEL_AUX_INFO` 5 |
 | Cold parts at the end of the code | 5 (180 bytes) |
+| Signatures | parameter types for 57, return types for 9; see [record layouts](record-layouts.md) |
 | Data placed here | 43 objects: file-local static 22, qualified variable 9, typeinfo 4, typeinfo name 4, vtable 4 |
 | Data bytes | 1,014 exact, plus at most 672 more |
 | Exception tables | 18 (556 bytes) |
@@ -21,69 +22,69 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1008c00d8` | 96 | method | hidden | `ftool::TupletTool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` |
-| `0x1008c0138` | 88 | method | hidden | `ftool::TupletTool::DoToolExitHandler(ftool::TOOL_INIT_MODE)` |
-| `0x1008c0190` | 100 | method | hidden | `ftool::TupletTool::DoPaletteDoubleClickHandler(unsigned int)` |
-| `0x1008c01f4` | 1,108 | method | hidden | `ftool::TupletTool::DoKeyDownHandler(TM_KEYDOWN_DATA const&)` |
-| `0x1008c0648` | 1,196 | method | hidden | `ftool::TupletTool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` |
-| `0x1008c0af4` | 212 | method | hidden | `ftool::TupletTool::DoRightMouseUpHandler(TM_MOUSECLICK_DATA const&)` |
-| `0x1008c0bc8` | 112 | method | hidden | `ftool::TupletTool::DoUpdateDoneHandler()` |
-| `0x1008c0c38` | 44 | method | hidden | `ftool::TupletTool::DoLayerChangeDoneHandler(short)` |
-| `0x1008c0c64` | 44 | method | hidden | `ftool::TupletTool::DoScrollHandler(bool)` |
-| `0x1008c0c90` | 52 | method | hidden | `ftool::TupletTool::DoSetCursorHandler(EHPOINT const&)` |
-| `0x1008c0cc4` | 32 | method | hidden | `ftool::TupletTool::DoSelectItemHandler(edraw::HitList_Item const&)` |
-| `0x1008c0ce4` | 488 | namespace function | file-local | `ftool::TP_SelectItemTask(edraw::HitList_Item&, ftool::TupSelection*)` |
-| `0x1008c0ecc` | 308 | method | hidden | `ftool::TupletTool::DoDragItemPrepareHandler(TM_ITEM_DRAG_BEGIN_DATA&)` |
-| `0x1008c1000` | 64 | method | hidden | `ftool::TupletTool::DoDragItemHandler(TM_ITEM_DRAG_DATA const&)` |
-| `0x1008c1040` | 196 | method | hidden | `ftool::TupletDragHelper::UpdateTrackMouseCallback(int, int)` |
-| `0x1008c1104` | 96 | method | hidden | `ftool::TupletTool::DoDragItemDoneHandler(TM_ITEM_DRAG_END_DATA&)` |
-| `0x1008c1164` | 52 | method | hidden | `ftool::TupletTool::DoNudgeItemHandler(TM_ITEM_NUDGE_DATA const&)` |
-| `0x1008c1198` | 152 | namespace function | file-local | `ftool::TP_DoNudge(int)` |
-| `0x1008c1230` | 116 | method | hidden | `ftool::TupletTool::DoItemContextMenuDisplayHandler(TM_ITEM_CONTEXTMENU_DISPLAY_DATA&)` |
-| `0x1008c12a4` | 896 | namespace function | file-local | `ftool::TP_ContextMenu(EWND, ftool::TupSelection const&, EHPOINT const&)` |
-| `0x1008c1624` | 100 | method | hidden | `ftool::TupletTool::DoItemContextMenuCommandHandler(TM_ITEM_CONTEXTMENU_COMMAND_DATA const&)` |
-| `0x1008c1688` | 620 | namespace function | file-local | `ftool::DoTP_ContextMenuCommand(int, ftool::TupSelection&)` |
-| `0x1008c18f4` | 196 | method | hidden | `ftool::TupletTool::DoDeleteHandler(edraw::HitList_Item const&)` |
-| `0x1008c19b8` | 612 | namespace function | file-local | `ftool::DeleteTuplet(int, short, short, short)` |
-| `0x1008c1c1c` | 196 | method | hidden | `ftool::TupletTool::DoClearHandler(edraw::HitList_Item const&)` |
-| `0x1008c1ce0` | 416 | namespace function | file-local | `ftool::ResetTuplet(int, short, short, short)` |
-| `0x1008c1e80` | 172 | method | hidden | `ftool::TupletTool::DoViewPercChangeDoneHandler(short)` |
-| `0x1008c1f2c` | 136 | method | hidden | `ftool::TupletTool::DoMenuHandler(TM_MENU_DATA const&)` |
-| `0x1008c1fb4` | 184 | method | hidden | `ftool::TupletDragHelper::UpdateStartDrag()` |
-| `0x1008c206c` | 216 | method | hidden | `ftool::TupletDragHelper::DrawTuplet(UpdateRectList&, bool)` |
-| `0x1008c2144` | 1,800 | namespace function | file-local | `ftool::TUPalt_select(int, int, short*, short*)` |
-| `0x1008c284c` | 48 | method | hidden | `ftool::TupletDragHelper::UpdateEndDrag()` |
-| `0x1008c287c` | 104 | method | hidden | `TupletDef::GetTupletID(int, short)` |
-| `0x1008c28e4` | 116 | method | hidden | `TupletDef::TupletCallBack(TupletReport const&) const` |
-| `0x1008c2958` | 1,168 | method | hidden | `TupletDef::sTupletReport(TupletReport const&) const` |
-| `0x1008c2de8` | 4 | destructor | hidden | `ftool::TupletDragHelper::~TupletDragHelper()` |
-| `0x1008c2dec` | 20 | destructor | hidden | `ftool::TupletDragHelper::~TupletDragHelper()` |
-| `0x1008c2e00` | 688 | namespace function | file-local | `ftool::DoTupletEdit(int, int, short, short, short)` |
-| `0x1008c30b0` | 492 | namespace function | file-local | `ftool::BuildTupletHandles(int, short, short, TupletEditState, bool)` |
-| `0x1008c329c` | 708 | namespace function | file-local | `ftool::EditTuplet(ftool::TupSelection&)` |
-| `0x1008c3560` | 464 | namespace function | file-local | `ftool::NewTuplet(int, unsigned short, short, short)` |
-| `0x1008c3730` | 52 | destructor | hidden | `ftool::TupletDragger::~TupletDragger()` |
-| `0x1008c3764` | 292 | namespace function | file-local | `ftool::make_TUPL(int, TupletDef const&, short, short)` |
-| `0x1008c3888` | 168 | constructor | hidden | `ftool::TupletDragger::TupletDragger(EOBJID, short, short)` |
-| `0x1008c3930` | 56 | destructor | hidden | `ftool::TupletDragger::~TupletDragger()` |
-| `0x1008c3968` | 72 | method | hidden | `ftool::TupletDragger::UpdateStartDrag()` |
-| `0x1008c39b0` | 116 | method | hidden | `ftool::TupletDragger::UpdateEndDrag()` |
-| `0x1008c3a24` | 84 | method | hidden | `ftool::TupletDragger::UpdateTrackMouseCallback()` |
-| `0x1008c3a78` | 396 | namespace function | file-local | `ftool::ShowTuplet(ftool::TupSelection const&, bool)` |
-| `0x1008c3c04` | 268 | namespace function | file-local | `ftool::LinkTuplet(int)` |
-| `0x1008c3d10` | 108 | constructor | hidden | `TUPLET_SEL_AUX_INFO::TUPLET_SEL_AUX_INFO()` |
-| `0x1008c3d7c` | 72 | method | hidden | `TUPLET_SEL_AUX_INFO::Clone() const` |
-| `0x1008c3dc4` | 124 | operator | hidden | `TUPLET_SEL_AUX_INFO::operator=(SelectionHandleAuxData const&)` |
-| `0x1008c3e40` | 88 | operator | hidden | `TUPLET_SEL_AUX_INFO::operator=(TUPLET_SEL_AUX_INFO const&)` |
-| `0x1008c3e98` | 96 | constructor | hidden | `TUPLET_SEL_AUX_INFO::TUPLET_SEL_AUX_INFO(TUPLET_SEL_AUX_INFO const&)` |
-| `0x1008c3ef8` | 112 | destructor | hidden | `ftool::TupletDragHelper::~TupletDragHelper()` |
-| `0x1008c3f68` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x1008c3f78` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x1008c3f88` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x1008c3f90` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
-| `0x1008c3f98` | 740 | static initializer | file-local | `__GLOBAL__sub_I_TPROTS.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1008c00d8` | 96 | method | hidden | `ftool::TupletTool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` | — | 1. `ftool::TOOL_INIT_MODE` |
+| `0x1008c0138` | 88 | method | hidden | `ftool::TupletTool::DoToolExitHandler(ftool::TOOL_INIT_MODE)` | — | 1. `ftool::TOOL_INIT_MODE` |
+| `0x1008c0190` | 100 | method | hidden | `ftool::TupletTool::DoPaletteDoubleClickHandler(unsigned int)` | — | 1. `unsigned int` |
+| `0x1008c01f4` | 1,108 | method | hidden | `ftool::TupletTool::DoKeyDownHandler(TM_KEYDOWN_DATA const&)` | — | 1. `TM_KEYDOWN_DATA const&` |
+| `0x1008c0648` | 1,196 | method | hidden | `ftool::TupletTool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` | — | 1. `TM_MOUSECLICK_DATA const&` (layout: [TM_MOUSECLICK_DATA](record-layouts.md#layout-TM_MOUSECLICK_DATA)) |
+| `0x1008c0af4` | 212 | method | hidden | `ftool::TupletTool::DoRightMouseUpHandler(TM_MOUSECLICK_DATA const&)` | — | 1. `TM_MOUSECLICK_DATA const&` (layout: [TM_MOUSECLICK_DATA](record-layouts.md#layout-TM_MOUSECLICK_DATA)) |
+| `0x1008c0bc8` | 112 | method | hidden | `ftool::TupletTool::DoUpdateDoneHandler()` | — | none |
+| `0x1008c0c38` | 44 | method | hidden | `ftool::TupletTool::DoLayerChangeDoneHandler(short)` | — | 1. `short` |
+| `0x1008c0c64` | 44 | method | hidden | `ftool::TupletTool::DoScrollHandler(bool)` | — | 1. `bool` |
+| `0x1008c0c90` | 52 | method | hidden | `ftool::TupletTool::DoSetCursorHandler(EHPOINT const&)` | — | 1. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT)) |
+| `0x1008c0cc4` | 32 | method | hidden | `ftool::TupletTool::DoSelectItemHandler(edraw::HitList_Item const&)` | — | 1. `edraw::HitList_Item const&` |
+| `0x1008c0ce4` | 488 | namespace function | file-local | `ftool::TP_SelectItemTask(edraw::HitList_Item&, ftool::TupSelection*)` | — | 1. `edraw::HitList_Item&`<br>2. `ftool::TupSelection*` |
+| `0x1008c0ecc` | 308 | method | hidden | `ftool::TupletTool::DoDragItemPrepareHandler(TM_ITEM_DRAG_BEGIN_DATA&)` | — | 1. `TM_ITEM_DRAG_BEGIN_DATA&` |
+| `0x1008c1000` | 64 | method | hidden | `ftool::TupletTool::DoDragItemHandler(TM_ITEM_DRAG_DATA const&)` | — | 1. `TM_ITEM_DRAG_DATA const&` |
+| `0x1008c1040` | 196 | method | hidden | `ftool::TupletDragHelper::UpdateTrackMouseCallback(int, int)` | — | 1. `int`<br>2. `int` |
+| `0x1008c1104` | 96 | method | hidden | `ftool::TupletTool::DoDragItemDoneHandler(TM_ITEM_DRAG_END_DATA&)` | — | 1. `TM_ITEM_DRAG_END_DATA&` |
+| `0x1008c1164` | 52 | method | hidden | `ftool::TupletTool::DoNudgeItemHandler(TM_ITEM_NUDGE_DATA const&)` | — | 1. `TM_ITEM_NUDGE_DATA const&` |
+| `0x1008c1198` | 152 | namespace function | file-local | `ftool::TP_DoNudge(int)` | — | 1. `int` |
+| `0x1008c1230` | 116 | method | hidden | `ftool::TupletTool::DoItemContextMenuDisplayHandler(TM_ITEM_CONTEXTMENU_DISPLAY_DATA&)` | — | 1. `TM_ITEM_CONTEXTMENU_DISPLAY_DATA&` |
+| `0x1008c12a4` | 896 | namespace function | file-local | `ftool::TP_ContextMenu(EWND, ftool::TupSelection const&, EHPOINT const&)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `ftool::TupSelection const&`<br>3. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT)) |
+| `0x1008c1624` | 100 | method | hidden | `ftool::TupletTool::DoItemContextMenuCommandHandler(TM_ITEM_CONTEXTMENU_COMMAND_DATA const&)` | — | 1. `TM_ITEM_CONTEXTMENU_COMMAND_DATA const&` |
+| `0x1008c1688` | 620 | namespace function | file-local | `ftool::DoTP_ContextMenuCommand(int, ftool::TupSelection&)` | — | 1. `int`<br>2. `ftool::TupSelection&` |
+| `0x1008c18f4` | 196 | method | hidden | `ftool::TupletTool::DoDeleteHandler(edraw::HitList_Item const&)` | — | 1. `edraw::HitList_Item const&` |
+| `0x1008c19b8` | 612 | namespace function | file-local | `ftool::DeleteTuplet(int, short, short, short)` | — | 1. `int`<br>2. `short`<br>3. `short`<br>4. `short` |
+| `0x1008c1c1c` | 196 | method | hidden | `ftool::TupletTool::DoClearHandler(edraw::HitList_Item const&)` | — | 1. `edraw::HitList_Item const&` |
+| `0x1008c1ce0` | 416 | namespace function | file-local | `ftool::ResetTuplet(int, short, short, short)` | — | 1. `int`<br>2. `short`<br>3. `short`<br>4. `short` |
+| `0x1008c1e80` | 172 | method | hidden | `ftool::TupletTool::DoViewPercChangeDoneHandler(short)` | — | 1. `short` |
+| `0x1008c1f2c` | 136 | method | hidden | `ftool::TupletTool::DoMenuHandler(TM_MENU_DATA const&)` | — | 1. `TM_MENU_DATA const&` |
+| `0x1008c1fb4` | 184 | method | hidden | `ftool::TupletDragHelper::UpdateStartDrag()` | — | none |
+| `0x1008c206c` | 216 | method | hidden | `ftool::TupletDragHelper::DrawTuplet(UpdateRectList&, bool)` | — | 1. `UpdateRectList&`<br>2. `bool` |
+| `0x1008c2144` | 1,800 | namespace function | file-local | `ftool::TUPalt_select(int, int, short*, short*)` | — | 1. `int`<br>2. `int`<br>3. `short*`<br>4. `short*` |
+| `0x1008c284c` | 48 | method | hidden | `ftool::TupletDragHelper::UpdateEndDrag()` | — | none |
+| `0x1008c287c` | 104 | method | hidden | `TupletDef::GetTupletID(int, short)` | — | 1. `int`<br>2. `short` |
+| `0x1008c28e4` | 116 | method | hidden | `TupletDef::TupletCallBack(TupletReport const&) const` | — | 1. `TupletReport const&`<br>qualifier `const` |
+| `0x1008c2958` | 1,168 | method | hidden | `TupletDef::sTupletReport(TupletReport const&) const` | — | 1. `TupletReport const&`<br>qualifier `const` |
+| `0x1008c2de8` | 4 | destructor | hidden | `ftool::TupletDragHelper::~TupletDragHelper()` | none (destructor) | none |
+| `0x1008c2dec` | 20 | destructor | hidden | `ftool::TupletDragHelper::~TupletDragHelper()` | none (destructor) | none |
+| `0x1008c2e00` | 688 | namespace function | file-local | `ftool::DoTupletEdit(int, int, short, short, short)` | — | 1. `int`<br>2. `int`<br>3. `short`<br>4. `short`<br>5. `short` |
+| `0x1008c30b0` | 492 | namespace function | file-local | `ftool::BuildTupletHandles(int, short, short, TupletEditState, bool)` | — | 1. `int`<br>2. `short`<br>3. `short`<br>4. `TupletEditState`<br>5. `bool` |
+| `0x1008c329c` | 708 | namespace function | file-local | `ftool::EditTuplet(ftool::TupSelection&)` | — | 1. `ftool::TupSelection&` |
+| `0x1008c3560` | 464 | namespace function | file-local | `ftool::NewTuplet(int, unsigned short, short, short)` | — | 1. `int`<br>2. `unsigned short`<br>3. `short`<br>4. `short` |
+| `0x1008c3730` | 52 | destructor | hidden | `ftool::TupletDragger::~TupletDragger()` | none (destructor) | none |
+| `0x1008c3764` | 292 | namespace function | file-local | `ftool::make_TUPL(int, TupletDef const&, short, short)` | — | 1. `int`<br>2. `TupletDef const&`<br>3. `short`<br>4. `short` |
+| `0x1008c3888` | 168 | constructor | hidden | `ftool::TupletDragger::TupletDragger(EOBJID, short, short)` | none (constructor) | 1. `EOBJID`<br>2. `short`<br>3. `short` |
+| `0x1008c3930` | 56 | destructor | hidden | `ftool::TupletDragger::~TupletDragger()` | none (destructor) | none |
+| `0x1008c3968` | 72 | method | hidden | `ftool::TupletDragger::UpdateStartDrag()` | — | none |
+| `0x1008c39b0` | 116 | method | hidden | `ftool::TupletDragger::UpdateEndDrag()` | — | none |
+| `0x1008c3a24` | 84 | method | hidden | `ftool::TupletDragger::UpdateTrackMouseCallback()` | — | none |
+| `0x1008c3a78` | 396 | namespace function | file-local | `ftool::ShowTuplet(ftool::TupSelection const&, bool)` | — | 1. `ftool::TupSelection const&`<br>2. `bool` |
+| `0x1008c3c04` | 268 | namespace function | file-local | `ftool::LinkTuplet(int)` | — | 1. `int` |
+| `0x1008c3d10` | 108 | constructor | hidden | `TUPLET_SEL_AUX_INFO::TUPLET_SEL_AUX_INFO()` | none (constructor) | none |
+| `0x1008c3d7c` | 72 | method | hidden | `TUPLET_SEL_AUX_INFO::Clone() const` | — | none<br>qualifier `const` |
+| `0x1008c3dc4` | 124 | operator | hidden | `TUPLET_SEL_AUX_INFO::operator=(SelectionHandleAuxData const&)` | — | 1. `SelectionHandleAuxData const&` |
+| `0x1008c3e40` | 88 | operator | hidden | `TUPLET_SEL_AUX_INFO::operator=(TUPLET_SEL_AUX_INFO const&)` | — | 1. `TUPLET_SEL_AUX_INFO const&` |
+| `0x1008c3e98` | 96 | constructor | hidden | `TUPLET_SEL_AUX_INFO::TUPLET_SEL_AUX_INFO(TUPLET_SEL_AUX_INFO const&)` | none (constructor) | 1. `TUPLET_SEL_AUX_INFO const&` |
+| `0x1008c3ef8` | 112 | destructor | hidden | `ftool::TupletDragHelper::~TupletDragHelper()` | none (destructor) | none |
+| `0x1008c3f68` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x1008c3f78` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x1008c3f88` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x1008c3f90` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
+| `0x1008c3f98` | 740 | static initializer | file-local | `__GLOBAL__sub_I_TPROTS.CPP` | `void` | none |
 
 ## Cold parts at the end of the code
 

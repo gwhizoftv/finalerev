@@ -13,6 +13,7 @@
 | Linkage | hidden 329, file-local 25 |
 | Main owners | (unqualified) 185, `StripDupLibItems` 8, `KEYSYMLISTLIB` 7, `FretStyleLib_Pre25_3` 7, `edlg` 6 |
 | Cold parts at the end of the code | 26 (936 bytes) |
+| Signatures | parameter types for 211, return types for 53; see [record layouts](record-layouts.md) |
 | Data placed here | 175 objects: file-local static 27, function-local static 7, guard variable 6, qualified variable 3, typeinfo 44, typeinfo name 44, vtable 44 |
 | Data bytes | 5,089 exact, plus at most 3,347 more |
 | Exception tables | 134 (6,604 bytes) |
@@ -21,362 +22,362 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1003a6a2c` | 8,192 | C++ function | hidden | `MakeFinaleLibrary(EWND, short)` |
-| `0x1003a8a2c` | 780 | namespace function | hidden | `edlg::GetLibNameFromTag(short)` |
-| `0x1003a8d38` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` |
-| `0x1003a8dd4` | 204 | namespace function | hidden | `edlg::GetLibTag(short)` |
-| `0x1003a8ea0` | 328 | namespace function | hidden | `edlg::GetLibButton(short)` |
-| `0x1003a8fe8` | 696 | constructor | hidden | `LIBFILE::LIBFILE(LIBFILE const&)` |
-| `0x1003a92a0` | 124 | library | file-local | `std::__1::shared_ptr<ENCODETEXT_DATA> std::__1::make_shared<ENCODETEXT_DATA, ENCODETEXT_DATA&, void>(ENCODETEXT_DATA&)` |
-| `0x1003a931c` | 4 | constructor | hidden | `LIBFILE::LIBFILE(LIBFILE const&)` |
-| `0x1003a9320` | 456 | operator | hidden | `LIBFILE::operator=(LIBFILE const&)` |
-| `0x1003a94e8` | 180 | method | hidden | `LIBFILE::GetIncident(short, unsigned short)` |
-| `0x1003a959c` | 136 | method | hidden | `LIBFILE::ResetIncident(short, unsigned short)` |
-| `0x1003a9624` | 180 | C++ function | hidden | `LoadFinaleLibrary(EWND)` |
-| `0x1003a96d8` | 1,036 | C++ function | hidden | `LoadFinaleLibrary(EWND, LIBFILE&, bool)` |
-| `0x1003a9ae4` | 972 | C++ function | hidden | `OpenFinaleLibrary(LIBFILE&, EFILE_TYPE)` |
-| `0x1003a9eb0` | 17,436 | C++ function | file-local | `ReadLibData(LIBFILE&, bool&, bool&)` |
-| `0x1003ae2cc` | 68 | constructor | hidden | `KEYSYMLISTLIB::KEYSYMLISTLIB()` |
-| `0x1003ae310` | 140 | method | hidden | `KEYSYMLISTLIB::ReadLibRecord(LIBFILE&)` |
-| `0x1003ae39c` | 116 | method | hidden | `KEYSYMLISTLIB::WriteLibRecord(LIBFILE&) const` |
-| `0x1003ae410` | 108 | method | hidden | `KEYSYMLISTLIB::CloneLibPacket() const` |
-| `0x1003ae47c` | 40 | method | hidden | `KEYSYMLISTLIB::ReverseBytes()` |
-| `0x1003ae4a4` | 820 | C++ function | hidden | `WriteKeySigLibraryBranch(LIBFILE&, short)` |
-| `0x1003ae7d8` | 292 | C++ function | hidden | `WriteLibOthersBasic(LIBFILE&, short, unsigned short)` |
-| `0x1003ae8fc` | 216 | C++ function | file-local | `WriteLibDetails(LIBFILE&, short, unsigned short, unsigned short)` |
-| `0x1003ae9d4` | 48 | destructor | hidden | `KEYSYMLISTLIB::~KEYSYMLISTLIB()` |
-| `0x1003aea04` | 2,148 | C++ function | hidden | `ReadKeySigLibraryBranch(LIBFILE&, short&, bool)` |
-| `0x1003af268` | 316 | C++ function | hidden | `ReadFontLibraryBranch(LIBFILE&, short&, bool, short*)` |
-| `0x1003af3a4` | 612 | method | hidden | `LIBFILE::ProcessFont(EFONTINFO const&, FinString const&, bool&)` |
-| `0x1003af608` | 420 | C++ function | hidden | `WriteLibTextRepeatDef(LIBFILE&, short)` |
-| `0x1003af7ac` | 636 | C++ function | hidden | `ReadLibTextRepeatDef(LIBFILE&, short&, short&, bool)` |
-| `0x1003afa28` | 300 | C++ function | hidden | `WriteShapeDefLibraryBranch(LIBFILE&, short)` |
-| `0x1003afb54` | 408 | C++ function | file-local | `WriteEmbeddedShapeRecords(LIBFILE&, short)` |
-| `0x1003afcec` | 480 | C++ function | hidden | `ReadShapeDefLibraryBranch(LIBFILE&, short&, short&, bool)` |
-| `0x1003afecc` | 952 | C++ function | file-local | `ReadEmbeddedShapeRecords(LIBFILE&, short, bool)` |
-| `0x1003b0284` | 420 | C++ function | hidden | `WriteArticulationLibraryBranch(LIBFILE&, short)` |
-| `0x1003b0428` | 428 | C++ function | hidden | `WriteChordSuffixLibraryBranch(LIBFILE&, short)` |
-| `0x1003b05d4` | 288 | C++ function | hidden | `WriteFretGroupLibraryBranch(LIBFILE&, short)` |
-| `0x1003b06f4` | 140 | C++ function | hidden | `WriteFretStyleLibraryBranch(LIBFILE&, unsigned short)` |
-| `0x1003b0780` | 88 | method | hidden | `FretStyleLib::WriteLibRecord(LIBFILE&) const` |
-| `0x1003b07d8` | 1,408 | method | hidden | `FCFretStyle::ReadLibRecord(LIBFILE&)` |
-| `0x1003b0d58` | 428 | method | hidden | `FCFretStyle_Pre25_3::CopyLibIncidentData(short, OTHERBLOCK const&)` |
-| `0x1003b0f04` | 400 | method | hidden | `FCFretStyle_Pre25_3::ReverseBytesIncident(short)` |
-| `0x1003b1094` | 1,588 | method | hidden | `FCFretStyle::WriteLibRecord(LIBFILE&) const` |
-| `0x1003b16c8` | 424 | method | hidden | `FCFretStyle::ReverseBytes()` |
-| `0x1003b1870` | 132 | method | hidden | `FretStyleLib::ReadLibRecord(LIBFILE&)` |
-| `0x1003b18f4` | 1,044 | method | hidden | `FretStyleLib::ReadLibDependencies(LIBFILE&, bool)` |
-| `0x1003b1d08` | 100 | method | hidden | `FretStyleLib::CloneLibPacket() const` |
-| `0x1003b1d6c` | 8 | method | hidden | `FretStyleLib::ReverseBytes()` |
-| `0x1003b1d74` | 44 | constructor | hidden | `FretStyleLib_Pre25_3::FretStyleLib_Pre25_3()` |
-| `0x1003b1da0` | 60 | constructor | hidden | `FretStyleLib_Pre25_3::FretStyleLib_Pre25_3(FretStyleLib_Pre25_3 const&)` |
-| `0x1003b1ddc` | 4 | destructor | hidden | `FretStyleLib_Pre25_3::~FretStyleLib_Pre25_3()` |
-| `0x1003b1de0` | 4 | destructor | hidden | `FretStyleLib_Pre25_3::~FretStyleLib_Pre25_3()` |
-| `0x1003b1de4` | 204 | method | hidden | `FretStyleLib_Pre25_3::ReadLibRecord(LIBFILE&)` |
-| `0x1003b1eb0` | 1,436 | method | hidden | `FretStyleLib_Pre25_3::ReadLibDependencies(LIBFILE&, bool)` |
-| `0x1003b244c` | 656 | C++ function | hidden | `ReadFontLibraryRecords(LIBFILE&, EFONTINFO&, FinString&, short*)` |
-| `0x1003b26dc` | 76 | method | hidden | `FretStyleLib_Pre25_3::CloneLibPacket() const` |
-| `0x1003b2728` | 572 | C++ function | hidden | `ReadChordSuffixLibraryBranch(LIBFILE&, short, bool)` |
-| `0x1003b2964` | 92 | C++ function | file-local | `GetLibraryTree(short, short)` |
-| `0x1003b29c0` | 128 | qualified function | hidden | `StripDupLibItems::StripDuplicateLibElements(bool, bool, bool, bool)` |
-| `0x1003b2a40` | 1,056 | qualified function | hidden | `StripDupLibItems::StripDupTextExprs(unsigned short, bool)` |
-| `0x1003b2e60` | 1,012 | qualified function | hidden | `StripDupLibItems::StripDupShapeExprs(unsigned short, bool)` |
-| `0x1003b3254` | 1,016 | qualified function | hidden | `StripDupLibItems::StripDupArtics(short, bool)` |
-| `0x1003b364c` | 12 | template instantiation | hidden | `FinVector<TextExprDupData>::SetSize(int)` |
-| `0x1003b3658` | 52 | destructor | hidden | `FinVector<TextExprDupData>::~FinVector()` |
-| `0x1003b368c` | 1,372 | qualified function | hidden | `StripDupLibItems::StripDupTextRepeats(short, bool)` |
-| `0x1003b3be8` | 12 | template instantiation | hidden | `FinVector<TextRepeatDupData>::SetSize(int)` |
-| `0x1003b3bf4` | 376 | operator | hidden | `FinVector<TextRepeatDupData>::operator[](int)` |
-| `0x1003b3d6c` | 52 | destructor | hidden | `FinVector<TextRepeatDupData>::~FinVector()` |
-| `0x1003b3da0` | 392 | template instantiation | hidden | `FinVector<ShapeExprDupData>::AddItem(ShapeExprDupData const&)` |
-| `0x1003b3f28` | 52 | destructor | hidden | `FinVector<ShapeExprDupData>::~FinVector()` |
-| `0x1003b3f5c` | 456 | template instantiation | hidden | `FinVector<ArticDupData>::AddItem(ArticDupData const&)` |
-| `0x1003b4124` | 52 | destructor | hidden | `FinVector<ArticDupData>::~FinVector()` |
-| `0x1003b4158` | 252 | qualified function | hidden | `StripDupLibItems::StripDupSmartLineStyles(unsigned short)` |
-| `0x1003b4254` | 60 | C++ function | hidden | `DeleteLibraryElement(EWND, short, unsigned short, int, bool*, unsigned short, bool)` |
-| `0x1003b4290` | 496 | qualified function | hidden | `StripDupLibItems::StripDupShapes(short)` |
-| `0x1003b4480` | 756 | qualified function | hidden | `StripDupLibItems::StripDupChordSuffixes(short, unsigned short, short, short, bool)` |
-| `0x1003b4774` | 1,208 | C++ function | hidden | `ReadLibTreeOther(LIBFILE&, short, unsigned short, bool, bool, unsigned short&, short&, bool, bool, bool&)` |
-| `0x1003b4c2c` | 364 | C++ function | hidden | `ReadLibOtherBasic(LIBFILE&, short, unsigned short, bool, bool, unsigned short&, short&, bool, bool&)` |
-| `0x1003b4d98` | 712 | C++ function | file-local | `ReadLibString(LIBFILE&, short, unsigned short)` |
-| `0x1003b5060` | 308 | template instantiation | hidden | `FinVector<FONTSUBST>::AddItem(FONTSUBST const&)` |
-| `0x1003b5194` | 68 | qualified function | hidden | `GlobalLibData::UsedByTag(short)` |
-| `0x1003b51d8` | 224 | qualified function | hidden | `GlobalLibData::UpdateGlobalFonts(short, short, short)` |
-| `0x1003b52b8` | 772 | C++ function | hidden | `ReadFontLibrarySubsidiaryRecords(LIBFILE&)` |
-| `0x1003b55bc` | 132 | C++ function | hidden | `ReadLayerOptionsLibrary(LIBFILE&)` |
-| `0x1003b5640` | 1,668 | C++ function | hidden | `WriteStaffStyleLibraryBranch(LIBFILE&, short, bool)` |
-| `0x1003b5cc4` | 3,976 | C++ function | hidden | `ReadStaffStyleLibraryRecord(LIBFILE&)` |
-| `0x1003b6c4c` | 268 | template instantiation | hidden | `FinVector<DetailLibRec>::AddItem(DetailLibRec const&)`<br>also `FinVector<NoteShapes>::AddItem(NoteShapes const&)`<br>also `FinVector<OtherLibRec>::AddItem(OtherLibRec const&)` |
-| `0x1003b6d58` | 448 | C++ function | hidden | `DeleteLibraryElementAndClose(short, unsigned short, bool)` |
-| `0x1003b6f18` | 472 | C++ function | hidden | `DuplicateLibraryElement(short, unsigned short, unsigned short&, bool)` |
-| `0x1003b70f0` | 1,476 | C++ function | hidden | `DeleteLibraryElement(EWND, short, unsigned short, int, DeleteAction&, bool*, unsigned short, bool)` |
-| `0x1003b76b4` | 120 | namespace function | hidden | `edlg::DeleteItemDialog(EWND, short&, int, unsigned short&)` |
-| `0x1003b772c` | 292 | C++ function | file-local | `ReplaceLibraryAssignment(short, unsigned short, unsigned short, short)` |
-| `0x1003b7850` | 1,572 | namespace function | file-local | `edlg::DeleteItemBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x1003b7e74` | 208 | C++ function | hidden | `SwapLibraryElements(short, unsigned short, unsigned short)` |
-| `0x1003b7f44` | 60 | constructor | hidden | `READLIB::READLIB(READLIB const&)` |
-| `0x1003b7f80` | 92 | operator | hidden | `READLIB::operator=(READLIB const&)` |
-| `0x1003b7fdc` | 164 | method | hidden | `READLIB::GetNextLibPacket()` |
-| `0x1003b8080` | 48 | destructor | hidden | `KEYSYMLISTLIB::~KEYSYMLISTLIB()` |
-| `0x1003b80b0` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` |
-| `0x1003b80f8` | 44 | library | file-local | `std::length_error::length_error(char const*)` |
-| `0x1003b8124` | 304 | library | hidden | `std::__1::enable_if<__is_cpp17_forward_iterator<short*>::value && is_constructible<short, std::__1::iterator_traits<short*>::reference>::value, void>::type std::__1::vector<short, std::__1::allocator<short>>::assign<short*>(short*, short*)` |
-| `0x1003b8254` | 164 | library | hidden | `std::__1::vector<FONTSUBST, std::__1::allocator<FONTSUBST>>::vector(std::__1::vector<FONTSUBST, std::__1::allocator<FONTSUBST>> const&)` |
-| `0x1003b82f8` | 68 | library | hidden | `std::__1::vector<FONTSUBST, std::__1::allocator<FONTSUBST>>::__vallocate(unsigned long)`<br>also `std::__1::vector<InstrumentData, std::__1::allocator<InstrumentData>>::__vallocate(unsigned long)`<br>also `std::__1::vector<PercussionMIDIMapItem, std::__1::allocator<PercussionMIDIMapItem>>::__vallocate(unsigned long)` |
-| `0x1003b833c` | 172 | library | hidden | `std::__1::vector<LIBRUSED, std::__1::allocator<LIBRUSED>>::vector(std::__1::vector<LIBRUSED, std::__1::allocator<LIBRUSED>> const&)` |
-| `0x1003b83e8` | 80 | library | hidden | `std::__1::vector<LIBRUSED, std::__1::allocator<LIBRUSED>>::__vallocate(unsigned long)` |
-| `0x1003b8438` | 396 | library | hidden | `std::__1::enable_if<__is_cpp17_forward_iterator<FONTSUBST*>::value && is_constructible<FONTSUBST, std::__1::iterator_traits<FONTSUBST*>::reference>::value, void>::type std::__1::vector<FONTSUBST, std::__1::allocator<FONTSUBST>>::assign<FONTSUBST*>(FONTSUBST*, FONTSUBST*)` |
-| `0x1003b85c4` | 92 | library | hidden | `std::__1::vector<FONTSUBST, std::__1::allocator<FONTSUBST>>::__vdeallocate()` |
-| `0x1003b8620` | 140 | C++ function | hidden | `ENIGMA_ERROR WriteOptionsLibrary<OptionsLib<AlternateNotationOptions, (short)333>>(LIBFILE&)` |
-| `0x1003b86ac` | 388 | C++ function | file-local | `WriteFontOptionsLibrary(LIBFILE&)` |
-| `0x1003b8830` | 156 | C++ function | hidden | `ENIGMA_ERROR WriteOptionsLibrary<OptionsLib<GridGuideOptions, (short)343>>(LIBFILE&)` |
-| `0x1003b88cc` | 224 | C++ function | hidden | `ENIGMA_ERROR WriteOptionsLibrary<OptionsLib<LyricOptions, (short)346>>(LIBFILE&)` |
-| `0x1003b89ac` | 108 | C++ function | hidden | `ENIGMA_ERROR WriteOptionsLibrary<OptionsLib<MultimeasureRestOptions, (short)349>>(LIBFILE&)` |
-| `0x1003b8a18` | 108 | C++ function | hidden | `ENIGMA_ERROR WriteOptionsLibrary<OptionsLib<MusicSpacingOptions, (short)350>>(LIBFILE&)` |
-| `0x1003b8a84` | 180 | C++ function | file-local | `WriteDurationAllotmentLibrary(LIBFILE&)` |
-| `0x1003b8b38` | 116 | C++ function | hidden | `ENIGMA_ERROR WriteOptionsLibrary<OptionsLib<NoteRestOptions, (short)352>>(LIBFILE&)` |
-| `0x1003b8bac` | 96 | C++ function | hidden | `ENIGMA_ERROR WriteOptionsLibrary<OptionsLib<PlaybackOptions, (short)355>>(LIBFILE&)` |
-| `0x1003b8c0c` | 96 | C++ function | hidden | `ENIGMA_ERROR WriteOptionsLibrary<OptionsLib<ScoreManagerOptions, (short)357>>(LIBFILE&)` |
-| `0x1003b8c6c` | 96 | C++ function | hidden | `ENIGMA_ERROR WriteOptionsLibrary<OptionsLib<StaffOptions, (short)359>>(LIBFILE&)` |
-| `0x1003b8ccc` | 408 | C++ function | file-local | `WriteStemConnectionSubsidiaries(LIBFILE&)` |
-| `0x1003b8e64` | 96 | C++ function | hidden | `ENIGMA_ERROR WriteOptionsLibrary<OptionsLib<TieOptions, (short)362>>(LIBFILE&)` |
-| `0x1003b8ec4` | 96 | C++ function | hidden | `ENIGMA_ERROR WriteOptionsLibrary<OptionsLib<TimeSignatureOptions, (short)363>>(LIBFILE&)` |
-| `0x1003b8f24` | 60 | C++ function | hidden | `OptionsLib<AccidentalOptions, (short)332>::WriteLibRecord(LIBFILE&) const` |
-| `0x1003b8f60` | 8 | C++ function | hidden | `OptionsLib<AccidentalOptions, (short)332>::ReadLibRecord(LIBFILE&)` |
-| `0x1003b8f68` | 92 | C++ function | hidden | `OptionsLib<AccidentalOptions, (short)332>::CloneLibPacket() const` |
-| `0x1003b8fc4` | 60 | C++ function | hidden | `OptionsLib<AugmentationDotOptions, (short)334>::WriteLibRecord(LIBFILE&) const` |
-| `0x1003b9000` | 8 | C++ function | hidden | `OptionsLib<AugmentationDotOptions, (short)334>::ReadLibRecord(LIBFILE&)` |
-| `0x1003b9008` | 92 | C++ function | hidden | `OptionsLib<AugmentationDotOptions, (short)334>::CloneLibPacket() const` |
-| `0x1003b9064` | 60 | C++ function | hidden | `OptionsLib<BarlineOptions, (short)335>::WriteLibRecord(LIBFILE&) const` |
-| `0x1003b90a0` | 8 | C++ function | hidden | `OptionsLib<BarlineOptions, (short)335>::ReadLibRecord(LIBFILE&)` |
-| `0x1003b90a8` | 92 | C++ function | hidden | `OptionsLib<BarlineOptions, (short)335>::CloneLibPacket() const` |
-| `0x1003b9104` | 60 | C++ function | hidden | `OptionsLib<BeamOptions, (short)336>::WriteLibRecord(LIBFILE&) const` |
-| `0x1003b9140` | 8 | C++ function | hidden | `OptionsLib<BeamOptions, (short)336>::ReadLibRecord(LIBFILE&)` |
-| `0x1003b9148` | 92 | C++ function | hidden | `OptionsLib<BeamOptions, (short)336>::CloneLibPacket() const` |
-| `0x1003b91a4` | 60 | C++ function | hidden | `OptionsLib<ChordOptions, (short)337>::WriteLibRecord(LIBFILE&) const` |
-| `0x1003b91e0` | 8 | C++ function | hidden | `OptionsLib<ChordOptions, (short)337>::ReadLibRecord(LIBFILE&)` |
-| `0x1003b91e8` | 92 | C++ function | hidden | `OptionsLib<ChordOptions, (short)337>::CloneLibPacket() const` |
-| `0x1003b9244` | 60 | C++ function | hidden | `OptionsLib<ClefOptions, (short)338>::WriteLibRecord(LIBFILE&) const` |
-| `0x1003b9280` | 8 | C++ function | hidden | `OptionsLib<ClefOptions, (short)338>::ReadLibRecord(LIBFILE&)` |
-| `0x1003b9288` | 92 | C++ function | hidden | `OptionsLib<ClefOptions, (short)338>::CloneLibPacket() const` |
-| `0x1003b92e4` | 60 | C++ function | hidden | `OptionsLib<ExtractPartOptions, (short)339>::WriteLibRecord(LIBFILE&) const` |
-| `0x1003b9320` | 8 | C++ function | hidden | `OptionsLib<ExtractPartOptions, (short)339>::ReadLibRecord(LIBFILE&)` |
-| `0x1003b9328` | 92 | C++ function | hidden | `OptionsLib<ExtractPartOptions, (short)339>::CloneLibPacket() const` |
-| `0x1003b9384` | 60 | C++ function | hidden | `OptionsLib<FlagOptions, (short)340>::WriteLibRecord(LIBFILE&) const` |
-| `0x1003b93c0` | 8 | C++ function | hidden | `OptionsLib<FlagOptions, (short)340>::ReadLibRecord(LIBFILE&)` |
-| `0x1003b93c8` | 92 | C++ function | hidden | `OptionsLib<FlagOptions, (short)340>::CloneLibPacket() const` |
-| `0x1003b9424` | 60 | C++ function | hidden | `OptionsLib<AlternateNotationOptions, (short)333>::WriteLibRecord(LIBFILE&) const` |
-| `0x1003b9460` | 8 | C++ function | hidden | `OptionsLib<AlternateNotationOptions, (short)333>::ReadLibRecord(LIBFILE&)` |
-| `0x1003b9468` | 92 | C++ function | hidden | `OptionsLib<AlternateNotationOptions, (short)333>::CloneLibPacket() const` |
-| `0x1003b94c4` | 60 | C++ function | hidden | `OptionsLib<GraceNoteOptions, (short)342>::WriteLibRecord(LIBFILE&) const` |
-| `0x1003b9500` | 8 | C++ function | hidden | `OptionsLib<GraceNoteOptions, (short)342>::ReadLibRecord(LIBFILE&)` |
-| `0x1003b9508` | 92 | C++ function | hidden | `OptionsLib<GraceNoteOptions, (short)342>::CloneLibPacket() const` |
-| `0x1003b9564` | 60 | C++ function | hidden | `OptionsLib<GridGuideOptions, (short)343>::WriteLibRecord(LIBFILE&) const` |
-| `0x1003b95a0` | 52 | C++ function | hidden | `OptionsLib<GridGuideOptions, (short)343>::~OptionsLib()` |
-| `0x1003b95d4` | 52 | C++ function | hidden | `OptionsLib<GridGuideOptions, (short)343>::~OptionsLib()` |
-| `0x1003b9608` | 8 | C++ function | hidden | `OptionsLib<GridGuideOptions, (short)343>::ReadLibRecord(LIBFILE&)` |
-| `0x1003b9610` | 92 | C++ function | hidden | `OptionsLib<GridGuideOptions, (short)343>::CloneLibPacket() const` |
-| `0x1003b966c` | 60 | C++ function | hidden | `OptionsLib<KeySignatureOptions, (short)344>::WriteLibRecord(LIBFILE&) const` |
-| `0x1003b96a8` | 8 | C++ function | hidden | `OptionsLib<KeySignatureOptions, (short)344>::ReadLibRecord(LIBFILE&)` |
-| `0x1003b96b0` | 92 | C++ function | hidden | `OptionsLib<KeySignatureOptions, (short)344>::CloneLibPacket() const` |
-| `0x1003b970c` | 60 | C++ function | hidden | `OptionsLib<LineCurveOptions, (short)345>::WriteLibRecord(LIBFILE&) const` |
-| `0x1003b9748` | 8 | C++ function | hidden | `OptionsLib<LineCurveOptions, (short)345>::ReadLibRecord(LIBFILE&)` |
-| `0x1003b9750` | 92 | C++ function | hidden | `OptionsLib<LineCurveOptions, (short)345>::CloneLibPacket() const` |
-| `0x1003b97ac` | 60 | C++ function | hidden | `OptionsLib<LyricOptions, (short)346>::WriteLibRecord(LIBFILE&) const` |
-| `0x1003b97e8` | 60 | C++ function | hidden | `OptionsLib<LyricOptions, (short)346>::~OptionsLib()` |
-| `0x1003b9824` | 60 | C++ function | hidden | `OptionsLib<LyricOptions, (short)346>::~OptionsLib()` |
-| `0x1003b9860` | 8 | C++ function | hidden | `OptionsLib<LyricOptions, (short)346>::ReadLibRecord(LIBFILE&)` |
-| `0x1003b9868` | 92 | C++ function | hidden | `OptionsLib<LyricOptions, (short)346>::CloneLibPacket() const` |
-| `0x1003b98c4` | 60 | C++ function | hidden | `OptionsLib<MiscOptions, (short)348>::WriteLibRecord(LIBFILE&) const` |
-| `0x1003b9900` | 8 | C++ function | hidden | `OptionsLib<MiscOptions, (short)348>::ReadLibRecord(LIBFILE&)` |
-| `0x1003b9908` | 92 | C++ function | hidden | `OptionsLib<MiscOptions, (short)348>::CloneLibPacket() const` |
-| `0x1003b9964` | 60 | C++ function | hidden | `OptionsLib<MultimeasureRestOptions, (short)349>::WriteLibRecord(LIBFILE&) const` |
-| `0x1003b99a0` | 8 | C++ function | hidden | `OptionsLib<MultimeasureRestOptions, (short)349>::ReadLibRecord(LIBFILE&)` |
-| `0x1003b99a8` | 92 | C++ function | hidden | `OptionsLib<MultimeasureRestOptions, (short)349>::CloneLibPacket() const` |
-| `0x1003b9a04` | 60 | C++ function | hidden | `OptionsLib<MusicSpacingOptions, (short)350>::WriteLibRecord(LIBFILE&) const` |
-| `0x1003b9a40` | 8 | C++ function | hidden | `OptionsLib<MusicSpacingOptions, (short)350>::ReadLibRecord(LIBFILE&)` |
-| `0x1003b9a48` | 92 | C++ function | hidden | `OptionsLib<MusicSpacingOptions, (short)350>::CloneLibPacket() const` |
-| `0x1003b9aa4` | 60 | C++ function | hidden | `OptionsLib<MusicSymbolOptions, (short)351>::WriteLibRecord(LIBFILE&) const` |
-| `0x1003b9ae0` | 8 | C++ function | hidden | `OptionsLib<MusicSymbolOptions, (short)351>::ReadLibRecord(LIBFILE&)` |
-| `0x1003b9ae8` | 92 | C++ function | hidden | `OptionsLib<MusicSymbolOptions, (short)351>::CloneLibPacket() const` |
-| `0x1003b9b44` | 60 | C++ function | hidden | `OptionsLib<NoteRestOptions, (short)352>::WriteLibRecord(LIBFILE&) const` |
-| `0x1003b9b80` | 8 | C++ function | hidden | `OptionsLib<NoteRestOptions, (short)352>::ReadLibRecord(LIBFILE&)` |
-| `0x1003b9b88` | 92 | C++ function | hidden | `OptionsLib<NoteRestOptions, (short)352>::CloneLibPacket() const` |
-| `0x1003b9be4` | 60 | C++ function | hidden | `OptionsLib<PageFormatOptions, (short)353>::WriteLibRecord(LIBFILE&) const` |
-| `0x1003b9c20` | 8 | C++ function | hidden | `OptionsLib<PageFormatOptions, (short)353>::ReadLibRecord(LIBFILE&)` |
-| `0x1003b9c28` | 92 | C++ function | hidden | `OptionsLib<PageFormatOptions, (short)353>::CloneLibPacket() const` |
-| `0x1003b9c84` | 60 | C++ function | hidden | `OptionsLib<PianoBraceBracketOptions, (short)354>::WriteLibRecord(LIBFILE&) const` |
-| `0x1003b9cc0` | 8 | C++ function | hidden | `OptionsLib<PianoBraceBracketOptions, (short)354>::ReadLibRecord(LIBFILE&)` |
-| `0x1003b9cc8` | 92 | C++ function | hidden | `OptionsLib<PianoBraceBracketOptions, (short)354>::CloneLibPacket() const` |
-| `0x1003b9d24` | 60 | C++ function | hidden | `OptionsLib<PlaybackOptions, (short)355>::WriteLibRecord(LIBFILE&) const` |
-| `0x1003b9d60` | 8 | C++ function | hidden | `OptionsLib<PlaybackOptions, (short)355>::ReadLibRecord(LIBFILE&)` |
-| `0x1003b9d68` | 160 | C++ function | hidden | `OptionsLib<PlaybackOptions, (short)355>::CloneLibPacket() const` |
-| `0x1003b9e08` | 156 | constructor | hidden | `PlaybackOptions::PlaybackOptions()` |
-| `0x1003b9ea4` | 60 | C++ function | hidden | `OptionsLib<RepeatOptions, (short)356>::WriteLibRecord(LIBFILE&) const` |
-| `0x1003b9ee0` | 8 | C++ function | hidden | `OptionsLib<RepeatOptions, (short)356>::ReadLibRecord(LIBFILE&)` |
-| `0x1003b9ee8` | 92 | C++ function | hidden | `OptionsLib<RepeatOptions, (short)356>::CloneLibPacket() const` |
-| `0x1003b9f44` | 60 | C++ function | hidden | `OptionsLib<ScoreManagerOptions, (short)357>::WriteLibRecord(LIBFILE&) const` |
-| `0x1003b9f80` | 8 | C++ function | hidden | `OptionsLib<ScoreManagerOptions, (short)357>::ReadLibRecord(LIBFILE&)` |
-| `0x1003b9f88` | 72 | C++ function | hidden | `OptionsLib<ScoreManagerOptions, (short)357>::CloneLibPacket() const` |
-| `0x1003b9fd0` | 60 | C++ function | hidden | `OptionsLib<SmartShapeOptions, (short)358>::WriteLibRecord(LIBFILE&) const` |
-| `0x1003ba00c` | 8 | C++ function | hidden | `OptionsLib<SmartShapeOptions, (short)358>::ReadLibRecord(LIBFILE&)` |
-| `0x1003ba014` | 92 | C++ function | hidden | `OptionsLib<SmartShapeOptions, (short)358>::CloneLibPacket() const` |
-| `0x1003ba070` | 60 | C++ function | hidden | `OptionsLib<StaffOptions, (short)359>::WriteLibRecord(LIBFILE&) const` |
-| `0x1003ba0ac` | 8 | C++ function | hidden | `OptionsLib<StaffOptions, (short)359>::ReadLibRecord(LIBFILE&)` |
-| `0x1003ba0b4` | 72 | C++ function | hidden | `OptionsLib<StaffOptions, (short)359>::CloneLibPacket() const` |
-| `0x1003ba0fc` | 72 | constructor | hidden | `StaffOptions::StaffOptions()` |
-| `0x1003ba144` | 60 | C++ function | hidden | `OptionsLib<StemOptions, (short)360>::WriteLibRecord(LIBFILE&) const` |
-| `0x1003ba180` | 8 | C++ function | hidden | `OptionsLib<StemOptions, (short)360>::ReadLibRecord(LIBFILE&)` |
-| `0x1003ba188` | 92 | C++ function | hidden | `OptionsLib<StemOptions, (short)360>::CloneLibPacket() const` |
-| `0x1003ba1e4` | 60 | C++ function | hidden | `OptionsLib<TextOptions, (short)361>::WriteLibRecord(LIBFILE&) const` |
-| `0x1003ba220` | 8 | C++ function | hidden | `OptionsLib<TextOptions, (short)361>::ReadLibRecord(LIBFILE&)` |
-| `0x1003ba228` | 144 | C++ function | hidden | `OptionsLib<TextOptions, (short)361>::CloneLibPacket() const` |
-| `0x1003ba2b8` | 60 | C++ function | hidden | `OptionsLib<TieOptions, (short)362>::WriteLibRecord(LIBFILE&) const` |
-| `0x1003ba2f4` | 8 | C++ function | hidden | `OptionsLib<TieOptions, (short)362>::ReadLibRecord(LIBFILE&)` |
-| `0x1003ba2fc` | 152 | C++ function | hidden | `OptionsLib<TieOptions, (short)362>::CloneLibPacket() const` |
-| `0x1003ba394` | 60 | C++ function | hidden | `OptionsLib<TimeSignatureOptions, (short)363>::WriteLibRecord(LIBFILE&) const` |
-| `0x1003ba3d0` | 8 | C++ function | hidden | `OptionsLib<TimeSignatureOptions, (short)363>::ReadLibRecord(LIBFILE&)` |
-| `0x1003ba3d8` | 72 | C++ function | hidden | `OptionsLib<TimeSignatureOptions, (short)363>::CloneLibPacket() const` |
-| `0x1003ba420` | 60 | C++ function | hidden | `OptionsLib<TupletOptions, (short)364>::WriteLibRecord(LIBFILE&) const` |
-| `0x1003ba45c` | 8 | C++ function | hidden | `OptionsLib<TupletOptions, (short)364>::ReadLibRecord(LIBFILE&)` |
-| `0x1003ba464` | 72 | C++ function | hidden | `OptionsLib<TupletOptions, (short)364>::CloneLibPacket() const` |
-| `0x1003ba4ac` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<AccidentalOptions, (short)332>>(LIBFILE&)` |
-| `0x1003ba630` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<AlternateNotationOptions, (short)333>>(LIBFILE&)` |
-| `0x1003ba7b4` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<AugmentationDotOptions, (short)334>>(LIBFILE&)` |
-| `0x1003ba938` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<BarlineOptions, (short)335>>(LIBFILE&)` |
-| `0x1003baabc` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<BeamOptions, (short)336>>(LIBFILE&)` |
-| `0x1003bac40` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<ChordOptions, (short)337>>(LIBFILE&)` |
-| `0x1003badc4` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<ClefOptions, (short)338>>(LIBFILE&)` |
-| `0x1003baf48` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<ExtractPartOptions, (short)339>>(LIBFILE&)` |
-| `0x1003bb0cc` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<FlagOptions, (short)340>>(LIBFILE&)` |
-| `0x1003bb250` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<GraceNoteOptions, (short)342>>(LIBFILE&)` |
-| `0x1003bb3d4` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<GridGuideOptions, (short)343>>(LIBFILE&)` |
-| `0x1003bb558` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<KeySignatureOptions, (short)344>>(LIBFILE&)` |
-| `0x1003bb6dc` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<LineCurveOptions, (short)345>>(LIBFILE&)` |
-| `0x1003bb860` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<LyricOptions, (short)346>>(LIBFILE&)` |
-| `0x1003bb9e4` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<MiscOptions, (short)348>>(LIBFILE&)` |
-| `0x1003bbb68` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<MultimeasureRestOptions, (short)349>>(LIBFILE&)` |
-| `0x1003bbcec` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<MusicSpacingOptions, (short)350>>(LIBFILE&)` |
-| `0x1003bbe70` | 140 | C++ function | file-local | `ReadDurationAllotmentLibrary(LIBFILE&)` |
-| `0x1003bbefc` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<MusicSymbolOptions, (short)351>>(LIBFILE&)` |
-| `0x1003bc080` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<NoteRestOptions, (short)352>>(LIBFILE&)` |
-| `0x1003bc204` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<PageFormatOptions, (short)353>>(LIBFILE&)` |
-| `0x1003bc388` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<PianoBraceBracketOptions, (short)354>>(LIBFILE&)` |
-| `0x1003bc50c` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<PlaybackOptions, (short)355>>(LIBFILE&)` |
-| `0x1003bc690` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<RepeatOptions, (short)356>>(LIBFILE&)` |
-| `0x1003bc814` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<ScoreManagerOptions, (short)357>>(LIBFILE&)` |
-| `0x1003bc998` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<SmartShapeOptions, (short)358>>(LIBFILE&)` |
-| `0x1003bcb1c` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<StaffOptions, (short)359>>(LIBFILE&)` |
-| `0x1003bcca0` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<StemOptions, (short)360>>(LIBFILE&)` |
-| `0x1003bce24` | 796 | C++ function | file-local | `ReadStemConnectionSubsidiaries(LIBFILE&)` |
-| `0x1003bd140` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<TextOptions, (short)361>>(LIBFILE&)` |
-| `0x1003bd2c4` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<TieOptions, (short)362>>(LIBFILE&)` |
-| `0x1003bd448` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<TimeSignatureOptions, (short)363>>(LIBFILE&)` |
-| `0x1003bd5cc` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<TupletOptions, (short)364>>(LIBFILE&)` |
-| `0x1003bd750` | 312 | template instantiation | hidden | `FinVector<FontNameLibRec>::AddItem(FontNameLibRec const&)` |
-| `0x1003bd888` | 56 | destructor | hidden | `FontNameLibRec::~FontNameLibRec()` |
-| `0x1003bd8c0` | 132 | operator | hidden | `FinVector<OtherLibRec>::operator[](int)` |
-| `0x1003bd944` | 324 | operator | hidden | `FinVector<FontNameLibRec>::operator[](int)` |
-| `0x1003bda88` | 132 | operator | hidden | `FinVector<DetailLibRec>::operator[](int)` |
-| `0x1003bdb0c` | 312 | template instantiation | hidden | `FinVector<FretGroupLibRec>::AddItem(FretGroupLibRec const&)` |
-| `0x1003bdc44` | 40 | destructor | hidden | `FretGroupLibRec::~FretGroupLibRec()` |
-| `0x1003bdc6c` | 300 | operator | hidden | `FinVector<FretGroupLibRec>::operator[](int)` |
-| `0x1003bdd98` | 52 | destructor | hidden | `FinVector<FretGroupLibRec>::~FinVector()` |
-| `0x1003bddcc` | 64 | destructor | hidden | `FinVector<DetailLibRec>::~FinVector()` |
-| `0x1003bde0c` | 64 | destructor | hidden | `FinVector<OtherLibRec>::~FinVector()` |
-| `0x1003bde4c` | 52 | destructor | hidden | `FinVector<FontNameLibRec>::~FinVector()` |
-| `0x1003bde80` | 52 | destructor | hidden | `FinVector<FontNameLibRec>::~FinVector()` |
-| `0x1003bdeb4` | 12 | template instantiation | hidden | `FinVector<FontNameLibRec>::SetSize(int)` |
-| `0x1003bdec0` | 164 | library | hidden | `std::__1::vector<FontNameLibRec, std::__1::allocator<FontNameLibRec>>::resize(unsigned long)` |
-| `0x1003bdf64` | 340 | library | hidden | `std::__1::vector<FontNameLibRec, std::__1::allocator<FontNameLibRec>>::__append(unsigned long)` |
-| `0x1003be0b8` | 100 | library | hidden | `std::__1::vector<FontNameLibRec, std::__1::allocator<FontNameLibRec>>::__construct_at_end(unsigned long)` |
-| `0x1003be11c` | 148 | library | hidden | `std::__1::vector<FontNameLibRec, std::__1::allocator<FontNameLibRec>>::__swap_out_circular_buffer(std::__1::__split_buffer<FontNameLibRec, std::__1::allocator<FontNameLibRec>&>&)` |
-| `0x1003be1b0` | 124 | library | hidden | `std::__1::__split_buffer<FontNameLibRec, std::__1::allocator<FontNameLibRec>&>::__split_buffer(unsigned long, unsigned long, std::__1::allocator<FontNameLibRec>&)` |
-| `0x1003be22c` | 108 | library | hidden | `std::__1::__split_buffer<FontNameLibRec, std::__1::allocator<FontNameLibRec>&>::~__split_buffer()` |
-| `0x1003be298` | 64 | destructor | hidden | `FinVector<OtherLibRec>::~FinVector()` |
-| `0x1003be2d8` | 12 | template instantiation | hidden | `FinVector<DetailLibRec>::SetSize(int)`<br>also `FinVector<OtherLibRec>::SetSize(int)` |
-| `0x1003be2e4` | 44 | library | hidden | `std::__1::vector<DetailLibRec, std::__1::allocator<DetailLibRec>>::resize(unsigned long)`<br>also `std::__1::vector<OtherLibRec, std::__1::allocator<OtherLibRec>>::resize(unsigned long)` |
-| `0x1003be310` | 292 | library | hidden | `std::__1::vector<DetailLibRec, std::__1::allocator<DetailLibRec>>::__append(unsigned long)`<br>also `std::__1::vector<OtherLibRec, std::__1::allocator<OtherLibRec>>::__append(unsigned long)` |
-| `0x1003be434` | 64 | destructor | hidden | `FinVector<DetailLibRec>::~FinVector()` |
-| `0x1003be474` | 52 | destructor | hidden | `FinVector<FretGroupLibRec>::~FinVector()` |
-| `0x1003be4a8` | 12 | template instantiation | hidden | `FinVector<FretGroupLibRec>::SetSize(int)` |
-| `0x1003be4b4` | 148 | library | hidden | `std::__1::vector<FretGroupLibRec, std::__1::allocator<FretGroupLibRec>>::resize(unsigned long)` |
-| `0x1003be548` | 344 | library | hidden | `std::__1::vector<FretGroupLibRec, std::__1::allocator<FretGroupLibRec>>::__append(unsigned long)` |
-| `0x1003be6a0` | 104 | library | hidden | `std::__1::vector<FretGroupLibRec, std::__1::allocator<FretGroupLibRec>>::__construct_at_end(unsigned long)` |
-| `0x1003be708` | 156 | library | hidden | `std::__1::vector<FretGroupLibRec, std::__1::allocator<FretGroupLibRec>>::__swap_out_circular_buffer(std::__1::__split_buffer<FretGroupLibRec, std::__1::allocator<FretGroupLibRec>&>&)` |
-| `0x1003be7a4` | 124 | library | hidden | `std::__1::__split_buffer<FretGroupLibRec, std::__1::allocator<FretGroupLibRec>&>::__split_buffer(unsigned long, unsigned long, std::__1::allocator<FretGroupLibRec>&)` |
-| `0x1003be820` | 80 | library | hidden | `std::__1::__split_buffer<FretGroupLibRec, std::__1::allocator<FretGroupLibRec>&>::~__split_buffer()` |
-| `0x1003be870` | 104 | library | hidden | `std::__1::__vector_base<FretGroupLibRec, std::__1::allocator<FretGroupLibRec>>::~__vector_base()` |
-| `0x1003be8d8` | 120 | library | hidden | `std::__1::__vector_base<FontNameLibRec, std::__1::allocator<FontNameLibRec>>::~__vector_base()` |
-| `0x1003be950` | 68 | constructor | hidden | `PlaybackRouteName::PlaybackRouteName(short)` |
-| `0x1003be994` | 92 | constructor | hidden | `ShapeExprDupData::ShapeExprDupData()` |
-| `0x1003be9f0` | 76 | destructor | hidden | `ShapeExprDupData::~ShapeExprDupData()` |
-| `0x1003bea3c` | 300 | namespace function | file-local | `edlg::LibFontOptionBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x1003beb68` | 104 | constructor | hidden | `NoteShapesList::NoteShapesList(short, short)` |
-| `0x1003bebd0` | 144 | library | hidden | `std::__1::vector<FCStringData, std::__1::allocator<FCStringData>>::vector(std::__1::vector<FCStringData, std::__1::allocator<FCStringData>> const&)` |
-| `0x1003bec60` | 64 | library | hidden | `std::__1::vector<FCStringData, std::__1::allocator<FCStringData>>::__vallocate(unsigned long)` |
-| `0x1003beca0` | 64 | destructor | hidden | `FinVector<SelectionDialogItem>::~FinVector()` |
-| `0x1003bece0` | 64 | destructor | hidden | `FinVector<SelectionDialogItem>::~FinVector()` |
-| `0x1003bed20` | 12 | template instantiation | hidden | `FinVector<SelectionDialogItem>::SetSize(int)` |
-| `0x1003bed2c` | 44 | library | hidden | `std::__1::vector<SelectionDialogItem, std::__1::allocator<SelectionDialogItem>>::resize(unsigned long)` |
-| `0x1003bed58` | 280 | library | hidden | `std::__1::vector<SelectionDialogItem, std::__1::allocator<SelectionDialogItem>>::__append(unsigned long)` |
-| `0x1003bee70` | 132 | library | hidden | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<unsigned int, int>, std::__1::__tree_node<std::__1::__value_type<unsigned int, int>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<unsigned int, int>, std::__1::__map_value_compare<unsigned int, std::__1::__value_type<unsigned int, int>, std::__1::less<unsigned int>, true>, std::__1::allocator<std::__1::__value_type<unsigned int, int>>>::__emplace_hint_unique_key_args<unsigned int, std::__1::pair<unsigned int const, int> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<unsigned int, int>, std::__1::__tree_node<std::__1::__value_type<unsigned int, int>, void*>*, long>, unsigned int const&, std::__1::pair<unsigned int const, int> const&)`<br>also `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<unsigned int, short>, std::__1::__tree_node<std::__1::__value_type<unsigned int, short>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<unsigned int, short>, std::__1::__map_value_compare<unsigned int, std::__1::__value_type<unsigned int, short>, std::__1::less<unsigned int>, true>, std::__1::allocator<std::__1::__value_type<unsigned int, short>>>::__emplace_hint_unique_key_args<unsigned int, std::__1::pair<unsigned int const, short> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<unsigned int, short>, std::__1::__tree_node<std::__1::__value_type<unsigned int, short>, void*>*, long>, unsigned int const&, std::__1::pair<unsigned int const, short> const&)` |
-| `0x1003beef4` | 20 | library | hidden | `std::__1::__shared_ptr_emplace<ENCODETEXT_DATA, std::__1::allocator<ENCODETEXT_DATA>>::~__shared_ptr_emplace()` |
-| `0x1003bef08` | 36 | library | hidden | `std::__1::__shared_ptr_emplace<ENCODETEXT_DATA, std::__1::allocator<ENCODETEXT_DATA>>::~__shared_ptr_emplace()` |
-| `0x1003bef2c` | 608 | constructor | hidden | `ENCODETEXT_DATA_BASE::ENCODETEXT_DATA_BASE(ENCODETEXT_DATA_BASE const&)` |
-| `0x1003bf18c` | 196 | library | file-local | `std::__1::map<TextType, int, std::__1::less<TextType>, std::__1::allocator<std::__1::pair<TextType const, int>>>::map(std::__1::map<TextType, int, std::__1::less<TextType>, std::__1::allocator<std::__1::pair<TextType const, int>>> const&)` |
-| `0x1003bf250` | 132 | library | hidden | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<MSPage, MSPageLayout>, std::__1::__tree_node<std::__1::__value_type<MSPage, MSPageLayout>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<MSPage, MSPageLayout>, std::__1::__map_value_compare<MSPage, std::__1::__value_type<MSPage, MSPageLayout>, std::__1::less<MSPage>, true>, std::__1::allocator<std::__1::__value_type<MSPage, MSPageLayout>>>::__emplace_hint_unique_key_args<MSPage, std::__1::pair<MSPage const, MSPageLayout> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<MSPage, MSPageLayout>, std::__1::__tree_node<std::__1::__value_type<MSPage, MSPageLayout>, void*>*, long>, MSPage const&, std::__1::pair<MSPage const, MSPageLayout> const&)`<br>also `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<SMuFLRange, int>, std::__1::__tree_node<std::__1::__value_type<SMuFLRange, int>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<SMuFLRange, int>, std::__1::__map_value_compare<SMuFLRange, std::__1::__value_type<SMuFLRange, int>, std::__1::less<SMuFLRange>, true>, std::__1::allocator<std::__1::__value_type<SMuFLRange, int>>>::__emplace_hint_unique_key_args<SMuFLRange, std::__1::pair<SMuFLRange const, int> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<SMuFLRange, int>, std::__1::__tree_node<std::__1::__value_type<SMuFLRange, int>, void*>*, long>, SMuFLRange const&, std::__1::pair<SMuFLRange const, int> const&)`<br>also `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<TextType, bool>, std::__1::__tree_node<std::__1::__value_type<TextType, bool>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<TextType, bool>, std::__1::__map_value_compare<TextType, std::__1::__value_type<TextType, bool>, std::__1::less<TextType>, true>, std::__1::allocator<std::__1::__value_type<TextType, bool>>>::__emplace_hint_unique_key_args<TextType, std::__1::pair<TextType const, bool> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<TextType, bool>, std::__1::__tree_node<std::__1::__value_type<TextType, bool>, void*>*, long>, TextType const&, std::__1::pair<TextType const, bool> const&)`<br>also `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<TextType, int>, std::__1::__tree_node<std::__1::__value_type<TextType, int>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<TextType, int>, std::__1::__map_value_compare<TextType, std::__1::__value_type<TextType, int>, std::__1::less<TextType>, true>, std::__1::allocator<std::__1::__value_type<TextType, int>>>::__emplace_hint_unique_key_args<TextType, std::__1::pair<TextType const, int> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<TextType, int>, std::__1::__tree_node<std::__1::__value_type<TextType, int>, void*>*, long>, TextType const&, std::__1::pair<TextType const, int> const&)`<br>also `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<UDurationPalette::PaletteButtonKey, int>, std::__1::__tree_node<std::__1::__value_type<UDurationPalette::PaletteButtonKey, int>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<UDurationPalette::PaletteButtonKey, int>, std::__1::__map_value_compare<UDurationPalette::PaletteButtonKey, std::__1::__value_type<UDurationPalette::PaletteButtonKey, int>, std::__1::less<UDurationPalette::PaletteButtonKey>, true>, std::__1::allocator<std::__1::__value_type<UDurationPalette::PaletteButtonKey, int>>>::__emplace_hint_unique_key_args<UDurationPalette::PaletteButtonKey, std::__1::pair<UDurationPalette::PaletteButtonKey const, int> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<UDurationPalette::PaletteButtonKey, int>, std::__1::__tree_node<std::__1::__value_type<UDurationPalette::PaletteButtonKey, int>, void*>*, long>, UDurationPalette::PaletteButtonKey const&, std::__1::pair<UDurationPalette::PaletteButtonKey const, int> const&)`<br>also `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<UDurationPalette::PaletteButtonKey, short>, std::__1::__tree_node<std::__1::__value_type<UDurationPalette::PaletteButtonKey, short>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<UDurationPalette::PaletteButtonKey, short>, std::__1::__map_value_compare<UDurationPalette::PaletteButtonKey, std::__1::__value_type<UDurationPalette::PaletteButtonKey, short>, std::__1::less<UDurationPalette::PaletteButtonKey>, true>, std::__1::allocator<std::__1::__value_type<UDurationPalette::PaletteButtonKey, short>>>::__emplace_hint_unique_key_args<UDurationPalette::PaletteButtonKey, std::__1::pair<UDurationPalette::PaletteButtonKey const, short> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<UDurationPalette::PaletteButtonKey, short>, std::__1::__tree_node<std::__1::__value_type<UDurationPalette::PaletteButtonKey, short>, void*>*, long>, UDurationPalette::PaletteButtonKey const&, std::__1::pair<UDurationPalette::PaletteButtonKey const, short> const&)`<br>also `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<int, AccidentalType>, std::__1::__tree_node<std::__1::__value_type<int, AccidentalType>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<int, AccidentalType>, std::__1::__map_value_compare<int, std::__1::__value_type<int, AccidentalType>, std::__1::less<int>, true>, std::__1::allocator<std::__1::__value_type<int, AccidentalType>>>::__emplace_hint_unique_key_args<int, std::__1::pair<int const, AccidentalType> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<int, AccidentalType>, std::__1::__tree_node<std::__1::__value_type<int, AccidentalType>, void*>*, long>, int const&, std::__1::pair<int const, AccidentalType> const&)`<br>also `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<int, AltNoteType>, std::__1::__tree_node<std::__1::__value_type<int, AltNoteType>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<int, AltNoteType>, std::__1::__map_value_compare<int, std::__1::__value_type<int, AltNoteType>, std::__1::less<int>, true>, std::__1::allocator<std::__1::__value_type<int, AltNoteType>>>::__emplace_hint_unique_key_args<int, std::__1::pair<int const, AltNoteType> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<int, AltNoteType>, std::__1::__tree_node<std::__1::__value_type<int, AltNoteType>, void*>*, long>, int const&, std::__1::pair<int const, AltNoteType> const&)`<br>also `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<int, ChordAccidentalType>, std::__1::__tree_node<std::__1::__value_type<int, ChordAccidentalType>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<int, ChordAccidentalType>, std::__1::__map_value_compare<int, std::__1::__value_type<int, ChordAccidentalType>, std::__1::less<int>, true>, std::__1::allocator<std::__1::__value_type<int, ChordAccidentalType>>>::__emplace_hint_unique_key_args<int, std::__1::pair<int const, ChordAccidentalType> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<int, ChordAccidentalType>, std::__1::__tree_node<std::__1::__value_type<int, ChordAccidentalType>, void*>*, long>, int const&, std::__1::pair<int const, ChordAccidentalType> const&)`<br>also `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<int, KeySigType>, std::__1::__tree_node<std::__1::__value_type<int, KeySigType>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<int, KeySigType>, std::__1::__map_value_compare<int, std::__1::__value_type<int, KeySigType>, std::__1::less<int>, true>, std::__1::allocator<std::__1::__value_type<int, KeySigType>>>::__emplace_hint_unique_key_args<int, std::__1::pair<int const, KeySigType> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<int, KeySigType>, std::__1::__tree_node<std::__1::__value_type<int, KeySigType>, void*>*, long>, int const&, std::__1::pair<int const, KeySigType> const&)`<br>also `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<int, NoteheadType>, std::__1::__tree_node<std::__1::__value_type<int, NoteheadType>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<int, NoteheadType>, std::__1::__map_value_compare<int, std::__1::__value_type<int, NoteheadType>, std::__1::less<int>, true>, std::__1::allocator<std::__1::__value_type<int, NoteheadType>>>::__emplace_hint_unique_key_args<int, std::__1::pair<int const, NoteheadType> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<int, NoteheadType>, std::__1::__tree_node<std::__1::__value_type<int, NoteheadType>, void*>*, long>, int const&, std::__1::pair<int const, NoteheadType> const&)`<br>also `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<int, RestType>, std::__1::__tree_node<std::__1::__value_type<int, RestType>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<int, RestType>, std::__1::__map_value_compare<int, std::__1::__value_type<int, RestType>, std::__1::less<int>, true>, std::__1::allocator<std::__1::__value_type<int, RestType>>>::__emplace_hint_unique_key_args<int, std::__1::pair<int const, RestType> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<int, RestType>, std::__1::__tree_node<std::__1::__value_type<int, RestType>, void*>*, long>, int const&, std::__1::pair<int const, RestType> const&)` |
-| `0x1003bf2d4` | 136 | library | hidden | `std::__1::__tree_iterator<std::__1::__value_type<short, short>, std::__1::__tree_node<std::__1::__value_type<short, short>, void*>*, long> std::__1::__tree<std::__1::__value_type<short, short>, std::__1::__map_value_compare<short, std::__1::__value_type<short, short>, std::__1::less<short>, true>, std::__1::allocator<std::__1::__value_type<short, short>>>::__emplace_hint_multi<std::__1::pair<short const, short> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<short, short>, std::__1::__tree_node<std::__1::__value_type<short, short>, void*>*, long>, std::__1::pair<short const, short> const&)` |
-| `0x1003bf35c` | 312 | library | hidden | `std::__1::__tree<std::__1::__value_type<short, short>, std::__1::__map_value_compare<short, std::__1::__value_type<short, short>, std::__1::less<short>, true>, std::__1::allocator<std::__1::__value_type<short, short>>>::__find_leaf(std::__1::__tree_const_iterator<std::__1::__value_type<short, short>, std::__1::__tree_node<std::__1::__value_type<short, short>, void*>*, long>, std::__1::__tree_end_node<std::__1::__tree_node_base<void*>*>*&, short const&)` |
-| `0x1003bf494` | 484 | library | hidden | `void std::__1::__tree<std::__1::__value_type<unsigned int, short>, std::__1::__map_value_compare<unsigned int, std::__1::__value_type<unsigned int, short>, std::__1::less<unsigned int>, true>, std::__1::allocator<std::__1::__value_type<unsigned int, short>>>::__assign_multi<std::__1::__tree_const_iterator<std::__1::__value_type<unsigned int, short>, std::__1::__tree_node<std::__1::__value_type<unsigned int, short>, void*>*, long>>(std::__1::__tree_const_iterator<std::__1::__value_type<unsigned int, short>, std::__1::__tree_node<std::__1::__value_type<unsigned int, short>, void*>*, long>, std::__1::__tree_const_iterator<std::__1::__value_type<unsigned int, short>, std::__1::__tree_node<std::__1::__value_type<unsigned int, short>, void*>*, long>)` |
-| `0x1003bf678` | 96 | library | file-local | `std::__1::__tree<std::__1::__value_type<unsigned int, short>, std::__1::__map_value_compare<unsigned int, std::__1::__value_type<unsigned int, short>, std::__1::less<unsigned int>, true>, std::__1::allocator<std::__1::__value_type<unsigned int, short>>>::_DetachedTreeCache::__advance()` |
-| `0x1003bf6d8` | 148 | library | hidden | `std::__1::__tree_iterator<std::__1::__value_type<unsigned int, short>, std::__1::__tree_node<std::__1::__value_type<unsigned int, short>, void*>*, long> std::__1::__tree<std::__1::__value_type<unsigned int, short>, std::__1::__map_value_compare<unsigned int, std::__1::__value_type<unsigned int, short>, std::__1::less<unsigned int>, true>, std::__1::allocator<std::__1::__value_type<unsigned int, short>>>::__emplace_multi<std::__1::pair<unsigned int const, short> const&>(std::__1::pair<unsigned int const, short> const&)` |
-| `0x1003bf76c` | 208 | library | hidden | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<unsigned int, short>, std::__1::__tree_node<std::__1::__value_type<unsigned int, short>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<unsigned int, short>, std::__1::__map_value_compare<unsigned int, std::__1::__value_type<unsigned int, short>, std::__1::less<unsigned int>, true>, std::__1::allocator<std::__1::__value_type<unsigned int, short>>>::__emplace_unique_key_args<unsigned int, std::__1::piecewise_construct_t const&, std::__1::tuple<unsigned int const&>, std::__1::tuple<>>(unsigned int const&, std::__1::piecewise_construct_t const&, std::__1::tuple<unsigned int const&>&&, std::__1::tuple<>&&)` |
-| `0x1003bf83c` | 208 | library | hidden | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<unsigned int, short>, std::__1::__tree_node<std::__1::__value_type<unsigned int, short>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<unsigned int, short>, std::__1::__map_value_compare<unsigned int, std::__1::__value_type<unsigned int, short>, std::__1::less<unsigned int>, true>, std::__1::allocator<std::__1::__value_type<unsigned int, short>>>::__emplace_unique_key_args<unsigned int, std::__1::pair<unsigned int, short>>(unsigned int const&, std::__1::pair<unsigned int, short>&&)` |
-| `0x1003bf90c` | 52 | destructor | hidden | `FinVector<TextExprDupData>::~FinVector()` |
-| `0x1003bf940` | 88 | library | hidden | `std::__1::__vector_base<TextExprDupData, std::__1::allocator<TextExprDupData>>::~__vector_base()` |
-| `0x1003bf998` | 76 | destructor | hidden | `TextExprDupData::~TextExprDupData()` |
-| `0x1003bf9e4` | 132 | library | hidden | `std::__1::vector<TextExprDupData, std::__1::allocator<TextExprDupData>>::resize(unsigned long)` |
-| `0x1003bfa68` | 372 | library | hidden | `std::__1::vector<TextExprDupData, std::__1::allocator<TextExprDupData>>::__append(unsigned long)` |
-| `0x1003bfbdc` | 204 | library | hidden | `std::__1::vector<TextExprDupData, std::__1::allocator<TextExprDupData>>::__swap_out_circular_buffer(std::__1::__split_buffer<TextExprDupData, std::__1::allocator<TextExprDupData>&>&)` |
-| `0x1003bfca8` | 92 | constructor | hidden | `TextExprDupData::TextExprDupData()` |
-| `0x1003bfd04` | 124 | library | hidden | `std::__1::__split_buffer<TextExprDupData, std::__1::allocator<TextExprDupData>&>::__split_buffer(unsigned long, unsigned long, std::__1::allocator<TextExprDupData>&)` |
-| `0x1003bfd80` | 76 | library | hidden | `std::__1::__split_buffer<TextExprDupData, std::__1::allocator<TextExprDupData>&>::~__split_buffer()` |
-| `0x1003bfdcc` | 52 | destructor | hidden | `FinVector<TextRepeatDupData>::~FinVector()` |
-| `0x1003bfe00` | 88 | library | hidden | `std::__1::__vector_base<TextRepeatDupData, std::__1::allocator<TextRepeatDupData>>::~__vector_base()` |
-| `0x1003bfe58` | 68 | destructor | hidden | `TextRepeatDupData::~TextRepeatDupData()` |
-| `0x1003bfe9c` | 132 | library | hidden | `std::__1::vector<TextRepeatDupData, std::__1::allocator<TextRepeatDupData>>::resize(unsigned long)` |
-| `0x1003bff20` | 372 | library | hidden | `std::__1::vector<TextRepeatDupData, std::__1::allocator<TextRepeatDupData>>::__append(unsigned long)` |
-| `0x1003c0094` | 332 | library | hidden | `std::__1::vector<TextRepeatDupData, std::__1::allocator<TextRepeatDupData>>::__swap_out_circular_buffer(std::__1::__split_buffer<TextRepeatDupData, std::__1::allocator<TextRepeatDupData>&>&)` |
-| `0x1003c01e0` | 216 | constructor | hidden | `TextRepeatDupData::TextRepeatDupData()` |
-| `0x1003c02b8` | 104 | constructor | hidden | `RepeatTextBase::RepeatTextBase()` |
-| `0x1003c0320` | 124 | library | hidden | `std::__1::__split_buffer<TextRepeatDupData, std::__1::allocator<TextRepeatDupData>&>::__split_buffer(unsigned long, unsigned long, std::__1::allocator<TextRepeatDupData>&)` |
-| `0x1003c039c` | 76 | library | hidden | `std::__1::__split_buffer<TextRepeatDupData, std::__1::allocator<TextRepeatDupData>&>::~__split_buffer()` |
-| `0x1003c03e8` | 52 | destructor | hidden | `FinVector<ShapeExprDupData>::~FinVector()` |
-| `0x1003c041c` | 12 | template instantiation | hidden | `FinVector<ShapeExprDupData>::SetSize(int)` |
-| `0x1003c0428` | 132 | library | hidden | `std::__1::vector<ShapeExprDupData, std::__1::allocator<ShapeExprDupData>>::resize(unsigned long)` |
-| `0x1003c04ac` | 372 | library | hidden | `std::__1::vector<ShapeExprDupData, std::__1::allocator<ShapeExprDupData>>::__append(unsigned long)` |
-| `0x1003c0620` | 204 | library | hidden | `std::__1::vector<ShapeExprDupData, std::__1::allocator<ShapeExprDupData>>::__swap_out_circular_buffer(std::__1::__split_buffer<ShapeExprDupData, std::__1::allocator<ShapeExprDupData>&>&)` |
-| `0x1003c06ec` | 124 | library | hidden | `std::__1::__split_buffer<ShapeExprDupData, std::__1::allocator<ShapeExprDupData>&>::__split_buffer(unsigned long, unsigned long, std::__1::allocator<ShapeExprDupData>&)` |
-| `0x1003c0768` | 76 | library | hidden | `std::__1::__split_buffer<ShapeExprDupData, std::__1::allocator<ShapeExprDupData>&>::~__split_buffer()` |
-| `0x1003c07b4` | 88 | library | hidden | `std::__1::__vector_base<ShapeExprDupData, std::__1::allocator<ShapeExprDupData>>::~__vector_base()` |
-| `0x1003c080c` | 52 | destructor | hidden | `FinVector<ArticDupData>::~FinVector()` |
-| `0x1003c0840` | 12 | template instantiation | hidden | `FinVector<ArticDupData>::SetSize(int)` |
-| `0x1003c084c` | 148 | library | hidden | `std::__1::vector<ArticDupData, std::__1::allocator<ArticDupData>>::resize(unsigned long)` |
-| `0x1003c08e0` | 284 | library | hidden | `std::__1::vector<ArticDupData, std::__1::allocator<ArticDupData>>::__append(unsigned long)` |
-| `0x1003c09fc` | 152 | library | hidden | `std::__1::vector<ArticDupData, std::__1::allocator<ArticDupData>>::__construct_at_end(unsigned long)` |
-| `0x1003c0a94` | 152 | library | hidden | `std::__1::__split_buffer<ArticDupData, std::__1::allocator<ArticDupData>&>::__construct_at_end(unsigned long)` |
-| `0x1003c0b2c` | 204 | library | hidden | `std::__1::vector<ArticDupData, std::__1::allocator<ArticDupData>>::__swap_out_circular_buffer(std::__1::__split_buffer<ArticDupData, std::__1::allocator<ArticDupData>&>&)` |
-| `0x1003c0bf8` | 124 | library | hidden | `std::__1::__split_buffer<ArticDupData, std::__1::allocator<ArticDupData>&>::__split_buffer(unsigned long, unsigned long, std::__1::allocator<ArticDupData>&)` |
-| `0x1003c0c74` | 80 | library | hidden | `std::__1::__split_buffer<ArticDupData, std::__1::allocator<ArticDupData>&>::~__split_buffer()` |
-| `0x1003c0cc4` | 104 | library | hidden | `std::__1::__vector_base<ArticDupData, std::__1::allocator<ArticDupData>>::~__vector_base()` |
-| `0x1003c0d2c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x1003c0d3c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x1003c0d4c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x1003c0d54` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
-| `0x1003c0d5c` | 596 | static initializer | file-local | `__GLOBAL__sub_I_LIBROTS.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1003a6a2c` | 8,192 | C++ function | hidden | `MakeFinaleLibrary(EWND, short)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `short` |
+| `0x1003a8a2c` | 780 | namespace function | hidden | `edlg::GetLibNameFromTag(short)` | — | 1. `short` |
+| `0x1003a8d38` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` |
+| `0x1003a8dd4` | 204 | namespace function | hidden | `edlg::GetLibTag(short)` | — | 1. `short` |
+| `0x1003a8ea0` | 328 | namespace function | hidden | `edlg::GetLibButton(short)` | — | 1. `short` |
+| `0x1003a8fe8` | 696 | constructor | hidden | `LIBFILE::LIBFILE(LIBFILE const&)` | none (constructor) | 1. `LIBFILE const&` |
+| `0x1003a92a0` | 124 | library | file-local | `std::__1::shared_ptr<ENCODETEXT_DATA> std::__1::make_shared<ENCODETEXT_DATA, ENCODETEXT_DATA&, void>(ENCODETEXT_DATA&)` | `std::__1::shared_ptr<ENCODETEXT_DATA>` | 1. `ENCODETEXT_DATA&` |
+| `0x1003a931c` | 4 | constructor | hidden | `LIBFILE::LIBFILE(LIBFILE const&)` | none (constructor) | 1. `LIBFILE const&` |
+| `0x1003a9320` | 456 | operator | hidden | `LIBFILE::operator=(LIBFILE const&)` | — | 1. `LIBFILE const&` |
+| `0x1003a94e8` | 180 | method | hidden | `LIBFILE::GetIncident(short, unsigned short)` | — | 1. `short`<br>2. `unsigned short` |
+| `0x1003a959c` | 136 | method | hidden | `LIBFILE::ResetIncident(short, unsigned short)` | — | 1. `short`<br>2. `unsigned short` |
+| `0x1003a9624` | 180 | C++ function | hidden | `LoadFinaleLibrary(EWND)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
+| `0x1003a96d8` | 1,036 | C++ function | hidden | `LoadFinaleLibrary(EWND, LIBFILE&, bool)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `LIBFILE&`<br>3. `bool` |
+| `0x1003a9ae4` | 972 | C++ function | hidden | `OpenFinaleLibrary(LIBFILE&, EFILE_TYPE)` | — | 1. `LIBFILE&`<br>2. `EFILE_TYPE` |
+| `0x1003a9eb0` | 17,436 | C++ function | file-local | `ReadLibData(LIBFILE&, bool&, bool&)` | — | 1. `LIBFILE&`<br>2. `bool&`<br>3. `bool&` |
+| `0x1003ae2cc` | 68 | constructor | hidden | `KEYSYMLISTLIB::KEYSYMLISTLIB()` | none (constructor) | none |
+| `0x1003ae310` | 140 | method | hidden | `KEYSYMLISTLIB::ReadLibRecord(LIBFILE&)` | — | 1. `LIBFILE&` |
+| `0x1003ae39c` | 116 | method | hidden | `KEYSYMLISTLIB::WriteLibRecord(LIBFILE&) const` | — | 1. `LIBFILE&`<br>qualifier `const` |
+| `0x1003ae410` | 108 | method | hidden | `KEYSYMLISTLIB::CloneLibPacket() const` | — | none<br>qualifier `const` |
+| `0x1003ae47c` | 40 | method | hidden | `KEYSYMLISTLIB::ReverseBytes()` | — | none |
+| `0x1003ae4a4` | 820 | C++ function | hidden | `WriteKeySigLibraryBranch(LIBFILE&, short)` | — | 1. `LIBFILE&`<br>2. `short` |
+| `0x1003ae7d8` | 292 | C++ function | hidden | `WriteLibOthersBasic(LIBFILE&, short, unsigned short)` | — | 1. `LIBFILE&`<br>2. `short`<br>3. `unsigned short` |
+| `0x1003ae8fc` | 216 | C++ function | file-local | `WriteLibDetails(LIBFILE&, short, unsigned short, unsigned short)` | — | 1. `LIBFILE&`<br>2. `short`<br>3. `unsigned short`<br>4. `unsigned short` |
+| `0x1003ae9d4` | 48 | destructor | hidden | `KEYSYMLISTLIB::~KEYSYMLISTLIB()` | none (destructor) | none |
+| `0x1003aea04` | 2,148 | C++ function | hidden | `ReadKeySigLibraryBranch(LIBFILE&, short&, bool)` | — | 1. `LIBFILE&`<br>2. `short&`<br>3. `bool` |
+| `0x1003af268` | 316 | C++ function | hidden | `ReadFontLibraryBranch(LIBFILE&, short&, bool, short*)` | — | 1. `LIBFILE&`<br>2. `short&`<br>3. `bool`<br>4. `short*` |
+| `0x1003af3a4` | 612 | method | hidden | `LIBFILE::ProcessFont(EFONTINFO const&, FinString const&, bool&)` | — | 1. `EFONTINFO const&`<br>2. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString))<br>3. `bool&` |
+| `0x1003af608` | 420 | C++ function | hidden | `WriteLibTextRepeatDef(LIBFILE&, short)` | — | 1. `LIBFILE&`<br>2. `short` |
+| `0x1003af7ac` | 636 | C++ function | hidden | `ReadLibTextRepeatDef(LIBFILE&, short&, short&, bool)` | — | 1. `LIBFILE&`<br>2. `short&`<br>3. `short&`<br>4. `bool` |
+| `0x1003afa28` | 300 | C++ function | hidden | `WriteShapeDefLibraryBranch(LIBFILE&, short)` | — | 1. `LIBFILE&`<br>2. `short` |
+| `0x1003afb54` | 408 | C++ function | file-local | `WriteEmbeddedShapeRecords(LIBFILE&, short)` | — | 1. `LIBFILE&`<br>2. `short` |
+| `0x1003afcec` | 480 | C++ function | hidden | `ReadShapeDefLibraryBranch(LIBFILE&, short&, short&, bool)` | — | 1. `LIBFILE&`<br>2. `short&`<br>3. `short&`<br>4. `bool` |
+| `0x1003afecc` | 952 | C++ function | file-local | `ReadEmbeddedShapeRecords(LIBFILE&, short, bool)` | — | 1. `LIBFILE&`<br>2. `short`<br>3. `bool` |
+| `0x1003b0284` | 420 | C++ function | hidden | `WriteArticulationLibraryBranch(LIBFILE&, short)` | — | 1. `LIBFILE&`<br>2. `short` |
+| `0x1003b0428` | 428 | C++ function | hidden | `WriteChordSuffixLibraryBranch(LIBFILE&, short)` | — | 1. `LIBFILE&`<br>2. `short` |
+| `0x1003b05d4` | 288 | C++ function | hidden | `WriteFretGroupLibraryBranch(LIBFILE&, short)` | — | 1. `LIBFILE&`<br>2. `short` |
+| `0x1003b06f4` | 140 | C++ function | hidden | `WriteFretStyleLibraryBranch(LIBFILE&, unsigned short)` | — | 1. `LIBFILE&`<br>2. `unsigned short` |
+| `0x1003b0780` | 88 | method | hidden | `FretStyleLib::WriteLibRecord(LIBFILE&) const` | — | 1. `LIBFILE&`<br>qualifier `const` |
+| `0x1003b07d8` | 1,408 | method | hidden | `FCFretStyle::ReadLibRecord(LIBFILE&)` | — | 1. `LIBFILE&` |
+| `0x1003b0d58` | 428 | method | hidden | `FCFretStyle_Pre25_3::CopyLibIncidentData(short, OTHERBLOCK const&)` | — | 1. `short`<br>2. `OTHERBLOCK const&` |
+| `0x1003b0f04` | 400 | method | hidden | `FCFretStyle_Pre25_3::ReverseBytesIncident(short)` | — | 1. `short` |
+| `0x1003b1094` | 1,588 | method | hidden | `FCFretStyle::WriteLibRecord(LIBFILE&) const` | — | 1. `LIBFILE&`<br>qualifier `const` |
+| `0x1003b16c8` | 424 | method | hidden | `FCFretStyle::ReverseBytes()` | — | none |
+| `0x1003b1870` | 132 | method | hidden | `FretStyleLib::ReadLibRecord(LIBFILE&)` | — | 1. `LIBFILE&` |
+| `0x1003b18f4` | 1,044 | method | hidden | `FretStyleLib::ReadLibDependencies(LIBFILE&, bool)` | — | 1. `LIBFILE&`<br>2. `bool` |
+| `0x1003b1d08` | 100 | method | hidden | `FretStyleLib::CloneLibPacket() const` | — | none<br>qualifier `const` |
+| `0x1003b1d6c` | 8 | method | hidden | `FretStyleLib::ReverseBytes()` | — | none |
+| `0x1003b1d74` | 44 | constructor | hidden | `FretStyleLib_Pre25_3::FretStyleLib_Pre25_3()` | none (constructor) | none |
+| `0x1003b1da0` | 60 | constructor | hidden | `FretStyleLib_Pre25_3::FretStyleLib_Pre25_3(FretStyleLib_Pre25_3 const&)` | none (constructor) | 1. `FretStyleLib_Pre25_3 const&` |
+| `0x1003b1ddc` | 4 | destructor | hidden | `FretStyleLib_Pre25_3::~FretStyleLib_Pre25_3()` | none (destructor) | none |
+| `0x1003b1de0` | 4 | destructor | hidden | `FretStyleLib_Pre25_3::~FretStyleLib_Pre25_3()` | none (destructor) | none |
+| `0x1003b1de4` | 204 | method | hidden | `FretStyleLib_Pre25_3::ReadLibRecord(LIBFILE&)` | — | 1. `LIBFILE&` |
+| `0x1003b1eb0` | 1,436 | method | hidden | `FretStyleLib_Pre25_3::ReadLibDependencies(LIBFILE&, bool)` | — | 1. `LIBFILE&`<br>2. `bool` |
+| `0x1003b244c` | 656 | C++ function | hidden | `ReadFontLibraryRecords(LIBFILE&, EFONTINFO&, FinString&, short*)` | — | 1. `LIBFILE&`<br>2. `EFONTINFO&`<br>3. `FinString&` (layout: [FinString](record-layouts.md#layout-FinString))<br>4. `short*` |
+| `0x1003b26dc` | 76 | method | hidden | `FretStyleLib_Pre25_3::CloneLibPacket() const` | — | none<br>qualifier `const` |
+| `0x1003b2728` | 572 | C++ function | hidden | `ReadChordSuffixLibraryBranch(LIBFILE&, short, bool)` | — | 1. `LIBFILE&`<br>2. `short`<br>3. `bool` |
+| `0x1003b2964` | 92 | C++ function | file-local | `GetLibraryTree(short, short)` | — | 1. `short`<br>2. `short` |
+| `0x1003b29c0` | 128 | qualified function | hidden | `StripDupLibItems::StripDuplicateLibElements(bool, bool, bool, bool)` | — | 1. `bool`<br>2. `bool`<br>3. `bool`<br>4. `bool` |
+| `0x1003b2a40` | 1,056 | qualified function | hidden | `StripDupLibItems::StripDupTextExprs(unsigned short, bool)` | — | 1. `unsigned short`<br>2. `bool` |
+| `0x1003b2e60` | 1,012 | qualified function | hidden | `StripDupLibItems::StripDupShapeExprs(unsigned short, bool)` | — | 1. `unsigned short`<br>2. `bool` |
+| `0x1003b3254` | 1,016 | qualified function | hidden | `StripDupLibItems::StripDupArtics(short, bool)` | — | 1. `short`<br>2. `bool` |
+| `0x1003b364c` | 12 | template instantiation | hidden | `FinVector<TextExprDupData>::SetSize(int)` | — | 1. `int` |
+| `0x1003b3658` | 52 | destructor | hidden | `FinVector<TextExprDupData>::~FinVector()` | none (destructor) | none |
+| `0x1003b368c` | 1,372 | qualified function | hidden | `StripDupLibItems::StripDupTextRepeats(short, bool)` | — | 1. `short`<br>2. `bool` |
+| `0x1003b3be8` | 12 | template instantiation | hidden | `FinVector<TextRepeatDupData>::SetSize(int)` | — | 1. `int` |
+| `0x1003b3bf4` | 376 | operator | hidden | `FinVector<TextRepeatDupData>::operator[](int)` | — | 1. `int` |
+| `0x1003b3d6c` | 52 | destructor | hidden | `FinVector<TextRepeatDupData>::~FinVector()` | none (destructor) | none |
+| `0x1003b3da0` | 392 | template instantiation | hidden | `FinVector<ShapeExprDupData>::AddItem(ShapeExprDupData const&)` | — | 1. `ShapeExprDupData const&` |
+| `0x1003b3f28` | 52 | destructor | hidden | `FinVector<ShapeExprDupData>::~FinVector()` | none (destructor) | none |
+| `0x1003b3f5c` | 456 | template instantiation | hidden | `FinVector<ArticDupData>::AddItem(ArticDupData const&)` | — | 1. `ArticDupData const&` |
+| `0x1003b4124` | 52 | destructor | hidden | `FinVector<ArticDupData>::~FinVector()` | none (destructor) | none |
+| `0x1003b4158` | 252 | qualified function | hidden | `StripDupLibItems::StripDupSmartLineStyles(unsigned short)` | — | 1. `unsigned short` |
+| `0x1003b4254` | 60 | C++ function | hidden | `DeleteLibraryElement(EWND, short, unsigned short, int, bool*, unsigned short, bool)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `short`<br>3. `unsigned short`<br>4. `int`<br>5. `bool*`<br>6. `unsigned short`<br>7. `bool` |
+| `0x1003b4290` | 496 | qualified function | hidden | `StripDupLibItems::StripDupShapes(short)` | — | 1. `short` |
+| `0x1003b4480` | 756 | qualified function | hidden | `StripDupLibItems::StripDupChordSuffixes(short, unsigned short, short, short, bool)` | — | 1. `short`<br>2. `unsigned short`<br>3. `short`<br>4. `short`<br>5. `bool` |
+| `0x1003b4774` | 1,208 | C++ function | hidden | `ReadLibTreeOther(LIBFILE&, short, unsigned short, bool, bool, unsigned short&, short&, bool, bool, bool&)` | — | 1. `LIBFILE&`<br>2. `short`<br>3. `unsigned short`<br>4. `bool`<br>5. `bool`<br>6. `unsigned short&`<br>7. `short&`<br>8. `bool`<br>9. `bool`<br>10. `bool&` |
+| `0x1003b4c2c` | 364 | C++ function | hidden | `ReadLibOtherBasic(LIBFILE&, short, unsigned short, bool, bool, unsigned short&, short&, bool, bool&)` | — | 1. `LIBFILE&`<br>2. `short`<br>3. `unsigned short`<br>4. `bool`<br>5. `bool`<br>6. `unsigned short&`<br>7. `short&`<br>8. `bool`<br>9. `bool&` |
+| `0x1003b4d98` | 712 | C++ function | file-local | `ReadLibString(LIBFILE&, short, unsigned short)` | — | 1. `LIBFILE&`<br>2. `short`<br>3. `unsigned short` |
+| `0x1003b5060` | 308 | template instantiation | hidden | `FinVector<FONTSUBST>::AddItem(FONTSUBST const&)` | — | 1. `FONTSUBST const&` |
+| `0x1003b5194` | 68 | qualified function | hidden | `GlobalLibData::UsedByTag(short)` | — | 1. `short` |
+| `0x1003b51d8` | 224 | qualified function | hidden | `GlobalLibData::UpdateGlobalFonts(short, short, short)` | — | 1. `short`<br>2. `short`<br>3. `short` |
+| `0x1003b52b8` | 772 | C++ function | hidden | `ReadFontLibrarySubsidiaryRecords(LIBFILE&)` | — | 1. `LIBFILE&` |
+| `0x1003b55bc` | 132 | C++ function | hidden | `ReadLayerOptionsLibrary(LIBFILE&)` | — | 1. `LIBFILE&` |
+| `0x1003b5640` | 1,668 | C++ function | hidden | `WriteStaffStyleLibraryBranch(LIBFILE&, short, bool)` | — | 1. `LIBFILE&`<br>2. `short`<br>3. `bool` |
+| `0x1003b5cc4` | 3,976 | C++ function | hidden | `ReadStaffStyleLibraryRecord(LIBFILE&)` | — | 1. `LIBFILE&` |
+| `0x1003b6c4c` | 268 | template instantiation | hidden | `FinVector<DetailLibRec>::AddItem(DetailLibRec const&)`<br>also `FinVector<NoteShapes>::AddItem(NoteShapes const&)`<br>also `FinVector<OtherLibRec>::AddItem(OtherLibRec const&)` | — | 1. `DetailLibRec const&` |
+| `0x1003b6d58` | 448 | C++ function | hidden | `DeleteLibraryElementAndClose(short, unsigned short, bool)` | — | 1. `short`<br>2. `unsigned short`<br>3. `bool` |
+| `0x1003b6f18` | 472 | C++ function | hidden | `DuplicateLibraryElement(short, unsigned short, unsigned short&, bool)` | — | 1. `short`<br>2. `unsigned short`<br>3. `unsigned short&`<br>4. `bool` |
+| `0x1003b70f0` | 1,476 | C++ function | hidden | `DeleteLibraryElement(EWND, short, unsigned short, int, DeleteAction&, bool*, unsigned short, bool)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `short`<br>3. `unsigned short`<br>4. `int`<br>5. `DeleteAction&`<br>6. `bool*`<br>7. `unsigned short`<br>8. `bool` |
+| `0x1003b76b4` | 120 | namespace function | hidden | `edlg::DeleteItemDialog(EWND, short&, int, unsigned short&)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `short&`<br>3. `int`<br>4. `unsigned short&` |
+| `0x1003b772c` | 292 | C++ function | file-local | `ReplaceLibraryAssignment(short, unsigned short, unsigned short, short)` | — | 1. `short`<br>2. `unsigned short`<br>3. `unsigned short`<br>4. `short` |
+| `0x1003b7850` | 1,572 | namespace function | file-local | `edlg::DeleteItemBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x1003b7e74` | 208 | C++ function | hidden | `SwapLibraryElements(short, unsigned short, unsigned short)` | — | 1. `short`<br>2. `unsigned short`<br>3. `unsigned short` |
+| `0x1003b7f44` | 60 | constructor | hidden | `READLIB::READLIB(READLIB const&)` | none (constructor) | 1. `READLIB const&` |
+| `0x1003b7f80` | 92 | operator | hidden | `READLIB::operator=(READLIB const&)` | — | 1. `READLIB const&` |
+| `0x1003b7fdc` | 164 | method | hidden | `READLIB::GetNextLibPacket()` | — | none |
+| `0x1003b8080` | 48 | destructor | hidden | `KEYSYMLISTLIB::~KEYSYMLISTLIB()` | none (destructor) | none |
+| `0x1003b80b0` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` | — | 1. `char const*` |
+| `0x1003b80f8` | 44 | library | file-local | `std::length_error::length_error(char const*)` | — | 1. `char const*` |
+| `0x1003b8124` | 304 | library | hidden | `std::__1::enable_if<__is_cpp17_forward_iterator<short*>::value && is_constructible<short, std::__1::iterator_traits<short*>::reference>::value, void>::type std::__1::vector<short, std::__1::allocator<short>>::assign<short*>(short*, short*)` | `std::__1::enable_if<__is_cpp17_forward_iterator<short*>::value && is_constructible<short, std::__1::iterator_traits<short*>::reference>::value, void>::type` | 1. `short*`<br>2. `short*` |
+| `0x1003b8254` | 164 | library | hidden | `std::__1::vector<FONTSUBST, std::__1::allocator<FONTSUBST>>::vector(std::__1::vector<FONTSUBST, std::__1::allocator<FONTSUBST>> const&)` | — | 1. `std::__1::vector<FONTSUBST, std::__1::allocator<FONTSUBST>> const&` |
+| `0x1003b82f8` | 68 | library | hidden | `std::__1::vector<FONTSUBST, std::__1::allocator<FONTSUBST>>::__vallocate(unsigned long)`<br>also `std::__1::vector<InstrumentData, std::__1::allocator<InstrumentData>>::__vallocate(unsigned long)`<br>also `std::__1::vector<PercussionMIDIMapItem, std::__1::allocator<PercussionMIDIMapItem>>::__vallocate(unsigned long)` | — | 1. `unsigned long` |
+| `0x1003b833c` | 172 | library | hidden | `std::__1::vector<LIBRUSED, std::__1::allocator<LIBRUSED>>::vector(std::__1::vector<LIBRUSED, std::__1::allocator<LIBRUSED>> const&)` | — | 1. `std::__1::vector<LIBRUSED, std::__1::allocator<LIBRUSED>> const&` |
+| `0x1003b83e8` | 80 | library | hidden | `std::__1::vector<LIBRUSED, std::__1::allocator<LIBRUSED>>::__vallocate(unsigned long)` | — | 1. `unsigned long` |
+| `0x1003b8438` | 396 | library | hidden | `std::__1::enable_if<__is_cpp17_forward_iterator<FONTSUBST*>::value && is_constructible<FONTSUBST, std::__1::iterator_traits<FONTSUBST*>::reference>::value, void>::type std::__1::vector<FONTSUBST, std::__1::allocator<FONTSUBST>>::assign<FONTSUBST*>(FONTSUBST*, FONTSUBST*)` | `std::__1::enable_if<__is_cpp17_forward_iterator<FONTSUBST*>::value && is_constructible<FONTSUBST, std::__1::iterator_traits<FONTSUBST*>::reference>::value, void>::type` | 1. `FONTSUBST*`<br>2. `FONTSUBST*` |
+| `0x1003b85c4` | 92 | library | hidden | `std::__1::vector<FONTSUBST, std::__1::allocator<FONTSUBST>>::__vdeallocate()` | — | none |
+| `0x1003b8620` | 140 | C++ function | hidden | `ENIGMA_ERROR WriteOptionsLibrary<OptionsLib<AlternateNotationOptions, (short)333>>(LIBFILE&)` | — | — |
+| `0x1003b86ac` | 388 | C++ function | file-local | `WriteFontOptionsLibrary(LIBFILE&)` | — | 1. `LIBFILE&` |
+| `0x1003b8830` | 156 | C++ function | hidden | `ENIGMA_ERROR WriteOptionsLibrary<OptionsLib<GridGuideOptions, (short)343>>(LIBFILE&)` | — | — |
+| `0x1003b88cc` | 224 | C++ function | hidden | `ENIGMA_ERROR WriteOptionsLibrary<OptionsLib<LyricOptions, (short)346>>(LIBFILE&)` | — | — |
+| `0x1003b89ac` | 108 | C++ function | hidden | `ENIGMA_ERROR WriteOptionsLibrary<OptionsLib<MultimeasureRestOptions, (short)349>>(LIBFILE&)` | — | — |
+| `0x1003b8a18` | 108 | C++ function | hidden | `ENIGMA_ERROR WriteOptionsLibrary<OptionsLib<MusicSpacingOptions, (short)350>>(LIBFILE&)` | — | — |
+| `0x1003b8a84` | 180 | C++ function | file-local | `WriteDurationAllotmentLibrary(LIBFILE&)` | — | 1. `LIBFILE&` |
+| `0x1003b8b38` | 116 | C++ function | hidden | `ENIGMA_ERROR WriteOptionsLibrary<OptionsLib<NoteRestOptions, (short)352>>(LIBFILE&)` | — | — |
+| `0x1003b8bac` | 96 | C++ function | hidden | `ENIGMA_ERROR WriteOptionsLibrary<OptionsLib<PlaybackOptions, (short)355>>(LIBFILE&)` | — | — |
+| `0x1003b8c0c` | 96 | C++ function | hidden | `ENIGMA_ERROR WriteOptionsLibrary<OptionsLib<ScoreManagerOptions, (short)357>>(LIBFILE&)` | — | — |
+| `0x1003b8c6c` | 96 | C++ function | hidden | `ENIGMA_ERROR WriteOptionsLibrary<OptionsLib<StaffOptions, (short)359>>(LIBFILE&)` | — | — |
+| `0x1003b8ccc` | 408 | C++ function | file-local | `WriteStemConnectionSubsidiaries(LIBFILE&)` | — | 1. `LIBFILE&` |
+| `0x1003b8e64` | 96 | C++ function | hidden | `ENIGMA_ERROR WriteOptionsLibrary<OptionsLib<TieOptions, (short)362>>(LIBFILE&)` | — | — |
+| `0x1003b8ec4` | 96 | C++ function | hidden | `ENIGMA_ERROR WriteOptionsLibrary<OptionsLib<TimeSignatureOptions, (short)363>>(LIBFILE&)` | — | — |
+| `0x1003b8f24` | 60 | C++ function | hidden | `OptionsLib<AccidentalOptions, (short)332>::WriteLibRecord(LIBFILE&) const` | — | — |
+| `0x1003b8f60` | 8 | C++ function | hidden | `OptionsLib<AccidentalOptions, (short)332>::ReadLibRecord(LIBFILE&)` | — | — |
+| `0x1003b8f68` | 92 | C++ function | hidden | `OptionsLib<AccidentalOptions, (short)332>::CloneLibPacket() const` | — | — |
+| `0x1003b8fc4` | 60 | C++ function | hidden | `OptionsLib<AugmentationDotOptions, (short)334>::WriteLibRecord(LIBFILE&) const` | — | — |
+| `0x1003b9000` | 8 | C++ function | hidden | `OptionsLib<AugmentationDotOptions, (short)334>::ReadLibRecord(LIBFILE&)` | — | — |
+| `0x1003b9008` | 92 | C++ function | hidden | `OptionsLib<AugmentationDotOptions, (short)334>::CloneLibPacket() const` | — | — |
+| `0x1003b9064` | 60 | C++ function | hidden | `OptionsLib<BarlineOptions, (short)335>::WriteLibRecord(LIBFILE&) const` | — | — |
+| `0x1003b90a0` | 8 | C++ function | hidden | `OptionsLib<BarlineOptions, (short)335>::ReadLibRecord(LIBFILE&)` | — | — |
+| `0x1003b90a8` | 92 | C++ function | hidden | `OptionsLib<BarlineOptions, (short)335>::CloneLibPacket() const` | — | — |
+| `0x1003b9104` | 60 | C++ function | hidden | `OptionsLib<BeamOptions, (short)336>::WriteLibRecord(LIBFILE&) const` | — | — |
+| `0x1003b9140` | 8 | C++ function | hidden | `OptionsLib<BeamOptions, (short)336>::ReadLibRecord(LIBFILE&)` | — | — |
+| `0x1003b9148` | 92 | C++ function | hidden | `OptionsLib<BeamOptions, (short)336>::CloneLibPacket() const` | — | — |
+| `0x1003b91a4` | 60 | C++ function | hidden | `OptionsLib<ChordOptions, (short)337>::WriteLibRecord(LIBFILE&) const` | — | — |
+| `0x1003b91e0` | 8 | C++ function | hidden | `OptionsLib<ChordOptions, (short)337>::ReadLibRecord(LIBFILE&)` | — | — |
+| `0x1003b91e8` | 92 | C++ function | hidden | `OptionsLib<ChordOptions, (short)337>::CloneLibPacket() const` | — | — |
+| `0x1003b9244` | 60 | C++ function | hidden | `OptionsLib<ClefOptions, (short)338>::WriteLibRecord(LIBFILE&) const` | — | — |
+| `0x1003b9280` | 8 | C++ function | hidden | `OptionsLib<ClefOptions, (short)338>::ReadLibRecord(LIBFILE&)` | — | — |
+| `0x1003b9288` | 92 | C++ function | hidden | `OptionsLib<ClefOptions, (short)338>::CloneLibPacket() const` | — | — |
+| `0x1003b92e4` | 60 | C++ function | hidden | `OptionsLib<ExtractPartOptions, (short)339>::WriteLibRecord(LIBFILE&) const` | — | — |
+| `0x1003b9320` | 8 | C++ function | hidden | `OptionsLib<ExtractPartOptions, (short)339>::ReadLibRecord(LIBFILE&)` | — | — |
+| `0x1003b9328` | 92 | C++ function | hidden | `OptionsLib<ExtractPartOptions, (short)339>::CloneLibPacket() const` | — | — |
+| `0x1003b9384` | 60 | C++ function | hidden | `OptionsLib<FlagOptions, (short)340>::WriteLibRecord(LIBFILE&) const` | — | — |
+| `0x1003b93c0` | 8 | C++ function | hidden | `OptionsLib<FlagOptions, (short)340>::ReadLibRecord(LIBFILE&)` | — | — |
+| `0x1003b93c8` | 92 | C++ function | hidden | `OptionsLib<FlagOptions, (short)340>::CloneLibPacket() const` | — | — |
+| `0x1003b9424` | 60 | C++ function | hidden | `OptionsLib<AlternateNotationOptions, (short)333>::WriteLibRecord(LIBFILE&) const` | — | — |
+| `0x1003b9460` | 8 | C++ function | hidden | `OptionsLib<AlternateNotationOptions, (short)333>::ReadLibRecord(LIBFILE&)` | — | — |
+| `0x1003b9468` | 92 | C++ function | hidden | `OptionsLib<AlternateNotationOptions, (short)333>::CloneLibPacket() const` | — | — |
+| `0x1003b94c4` | 60 | C++ function | hidden | `OptionsLib<GraceNoteOptions, (short)342>::WriteLibRecord(LIBFILE&) const` | — | — |
+| `0x1003b9500` | 8 | C++ function | hidden | `OptionsLib<GraceNoteOptions, (short)342>::ReadLibRecord(LIBFILE&)` | — | — |
+| `0x1003b9508` | 92 | C++ function | hidden | `OptionsLib<GraceNoteOptions, (short)342>::CloneLibPacket() const` | — | — |
+| `0x1003b9564` | 60 | C++ function | hidden | `OptionsLib<GridGuideOptions, (short)343>::WriteLibRecord(LIBFILE&) const` | — | — |
+| `0x1003b95a0` | 52 | C++ function | hidden | `OptionsLib<GridGuideOptions, (short)343>::~OptionsLib()` | — | — |
+| `0x1003b95d4` | 52 | C++ function | hidden | `OptionsLib<GridGuideOptions, (short)343>::~OptionsLib()` | — | — |
+| `0x1003b9608` | 8 | C++ function | hidden | `OptionsLib<GridGuideOptions, (short)343>::ReadLibRecord(LIBFILE&)` | — | — |
+| `0x1003b9610` | 92 | C++ function | hidden | `OptionsLib<GridGuideOptions, (short)343>::CloneLibPacket() const` | — | — |
+| `0x1003b966c` | 60 | C++ function | hidden | `OptionsLib<KeySignatureOptions, (short)344>::WriteLibRecord(LIBFILE&) const` | — | — |
+| `0x1003b96a8` | 8 | C++ function | hidden | `OptionsLib<KeySignatureOptions, (short)344>::ReadLibRecord(LIBFILE&)` | — | — |
+| `0x1003b96b0` | 92 | C++ function | hidden | `OptionsLib<KeySignatureOptions, (short)344>::CloneLibPacket() const` | — | — |
+| `0x1003b970c` | 60 | C++ function | hidden | `OptionsLib<LineCurveOptions, (short)345>::WriteLibRecord(LIBFILE&) const` | — | — |
+| `0x1003b9748` | 8 | C++ function | hidden | `OptionsLib<LineCurveOptions, (short)345>::ReadLibRecord(LIBFILE&)` | — | — |
+| `0x1003b9750` | 92 | C++ function | hidden | `OptionsLib<LineCurveOptions, (short)345>::CloneLibPacket() const` | — | — |
+| `0x1003b97ac` | 60 | C++ function | hidden | `OptionsLib<LyricOptions, (short)346>::WriteLibRecord(LIBFILE&) const` | — | — |
+| `0x1003b97e8` | 60 | C++ function | hidden | `OptionsLib<LyricOptions, (short)346>::~OptionsLib()` | — | — |
+| `0x1003b9824` | 60 | C++ function | hidden | `OptionsLib<LyricOptions, (short)346>::~OptionsLib()` | — | — |
+| `0x1003b9860` | 8 | C++ function | hidden | `OptionsLib<LyricOptions, (short)346>::ReadLibRecord(LIBFILE&)` | — | — |
+| `0x1003b9868` | 92 | C++ function | hidden | `OptionsLib<LyricOptions, (short)346>::CloneLibPacket() const` | — | — |
+| `0x1003b98c4` | 60 | C++ function | hidden | `OptionsLib<MiscOptions, (short)348>::WriteLibRecord(LIBFILE&) const` | — | — |
+| `0x1003b9900` | 8 | C++ function | hidden | `OptionsLib<MiscOptions, (short)348>::ReadLibRecord(LIBFILE&)` | — | — |
+| `0x1003b9908` | 92 | C++ function | hidden | `OptionsLib<MiscOptions, (short)348>::CloneLibPacket() const` | — | — |
+| `0x1003b9964` | 60 | C++ function | hidden | `OptionsLib<MultimeasureRestOptions, (short)349>::WriteLibRecord(LIBFILE&) const` | — | — |
+| `0x1003b99a0` | 8 | C++ function | hidden | `OptionsLib<MultimeasureRestOptions, (short)349>::ReadLibRecord(LIBFILE&)` | — | — |
+| `0x1003b99a8` | 92 | C++ function | hidden | `OptionsLib<MultimeasureRestOptions, (short)349>::CloneLibPacket() const` | — | — |
+| `0x1003b9a04` | 60 | C++ function | hidden | `OptionsLib<MusicSpacingOptions, (short)350>::WriteLibRecord(LIBFILE&) const` | — | — |
+| `0x1003b9a40` | 8 | C++ function | hidden | `OptionsLib<MusicSpacingOptions, (short)350>::ReadLibRecord(LIBFILE&)` | — | — |
+| `0x1003b9a48` | 92 | C++ function | hidden | `OptionsLib<MusicSpacingOptions, (short)350>::CloneLibPacket() const` | — | — |
+| `0x1003b9aa4` | 60 | C++ function | hidden | `OptionsLib<MusicSymbolOptions, (short)351>::WriteLibRecord(LIBFILE&) const` | — | — |
+| `0x1003b9ae0` | 8 | C++ function | hidden | `OptionsLib<MusicSymbolOptions, (short)351>::ReadLibRecord(LIBFILE&)` | — | — |
+| `0x1003b9ae8` | 92 | C++ function | hidden | `OptionsLib<MusicSymbolOptions, (short)351>::CloneLibPacket() const` | — | — |
+| `0x1003b9b44` | 60 | C++ function | hidden | `OptionsLib<NoteRestOptions, (short)352>::WriteLibRecord(LIBFILE&) const` | — | — |
+| `0x1003b9b80` | 8 | C++ function | hidden | `OptionsLib<NoteRestOptions, (short)352>::ReadLibRecord(LIBFILE&)` | — | — |
+| `0x1003b9b88` | 92 | C++ function | hidden | `OptionsLib<NoteRestOptions, (short)352>::CloneLibPacket() const` | — | — |
+| `0x1003b9be4` | 60 | C++ function | hidden | `OptionsLib<PageFormatOptions, (short)353>::WriteLibRecord(LIBFILE&) const` | — | — |
+| `0x1003b9c20` | 8 | C++ function | hidden | `OptionsLib<PageFormatOptions, (short)353>::ReadLibRecord(LIBFILE&)` | — | — |
+| `0x1003b9c28` | 92 | C++ function | hidden | `OptionsLib<PageFormatOptions, (short)353>::CloneLibPacket() const` | — | — |
+| `0x1003b9c84` | 60 | C++ function | hidden | `OptionsLib<PianoBraceBracketOptions, (short)354>::WriteLibRecord(LIBFILE&) const` | — | — |
+| `0x1003b9cc0` | 8 | C++ function | hidden | `OptionsLib<PianoBraceBracketOptions, (short)354>::ReadLibRecord(LIBFILE&)` | — | — |
+| `0x1003b9cc8` | 92 | C++ function | hidden | `OptionsLib<PianoBraceBracketOptions, (short)354>::CloneLibPacket() const` | — | — |
+| `0x1003b9d24` | 60 | C++ function | hidden | `OptionsLib<PlaybackOptions, (short)355>::WriteLibRecord(LIBFILE&) const` | — | — |
+| `0x1003b9d60` | 8 | C++ function | hidden | `OptionsLib<PlaybackOptions, (short)355>::ReadLibRecord(LIBFILE&)` | — | — |
+| `0x1003b9d68` | 160 | C++ function | hidden | `OptionsLib<PlaybackOptions, (short)355>::CloneLibPacket() const` | — | — |
+| `0x1003b9e08` | 156 | constructor | hidden | `PlaybackOptions::PlaybackOptions()` | none (constructor) | none |
+| `0x1003b9ea4` | 60 | C++ function | hidden | `OptionsLib<RepeatOptions, (short)356>::WriteLibRecord(LIBFILE&) const` | — | — |
+| `0x1003b9ee0` | 8 | C++ function | hidden | `OptionsLib<RepeatOptions, (short)356>::ReadLibRecord(LIBFILE&)` | — | — |
+| `0x1003b9ee8` | 92 | C++ function | hidden | `OptionsLib<RepeatOptions, (short)356>::CloneLibPacket() const` | — | — |
+| `0x1003b9f44` | 60 | C++ function | hidden | `OptionsLib<ScoreManagerOptions, (short)357>::WriteLibRecord(LIBFILE&) const` | — | — |
+| `0x1003b9f80` | 8 | C++ function | hidden | `OptionsLib<ScoreManagerOptions, (short)357>::ReadLibRecord(LIBFILE&)` | — | — |
+| `0x1003b9f88` | 72 | C++ function | hidden | `OptionsLib<ScoreManagerOptions, (short)357>::CloneLibPacket() const` | — | — |
+| `0x1003b9fd0` | 60 | C++ function | hidden | `OptionsLib<SmartShapeOptions, (short)358>::WriteLibRecord(LIBFILE&) const` | — | — |
+| `0x1003ba00c` | 8 | C++ function | hidden | `OptionsLib<SmartShapeOptions, (short)358>::ReadLibRecord(LIBFILE&)` | — | — |
+| `0x1003ba014` | 92 | C++ function | hidden | `OptionsLib<SmartShapeOptions, (short)358>::CloneLibPacket() const` | — | — |
+| `0x1003ba070` | 60 | C++ function | hidden | `OptionsLib<StaffOptions, (short)359>::WriteLibRecord(LIBFILE&) const` | — | — |
+| `0x1003ba0ac` | 8 | C++ function | hidden | `OptionsLib<StaffOptions, (short)359>::ReadLibRecord(LIBFILE&)` | — | — |
+| `0x1003ba0b4` | 72 | C++ function | hidden | `OptionsLib<StaffOptions, (short)359>::CloneLibPacket() const` | — | — |
+| `0x1003ba0fc` | 72 | constructor | hidden | `StaffOptions::StaffOptions()` | none (constructor) | none |
+| `0x1003ba144` | 60 | C++ function | hidden | `OptionsLib<StemOptions, (short)360>::WriteLibRecord(LIBFILE&) const` | — | — |
+| `0x1003ba180` | 8 | C++ function | hidden | `OptionsLib<StemOptions, (short)360>::ReadLibRecord(LIBFILE&)` | — | — |
+| `0x1003ba188` | 92 | C++ function | hidden | `OptionsLib<StemOptions, (short)360>::CloneLibPacket() const` | — | — |
+| `0x1003ba1e4` | 60 | C++ function | hidden | `OptionsLib<TextOptions, (short)361>::WriteLibRecord(LIBFILE&) const` | — | — |
+| `0x1003ba220` | 8 | C++ function | hidden | `OptionsLib<TextOptions, (short)361>::ReadLibRecord(LIBFILE&)` | — | — |
+| `0x1003ba228` | 144 | C++ function | hidden | `OptionsLib<TextOptions, (short)361>::CloneLibPacket() const` | — | — |
+| `0x1003ba2b8` | 60 | C++ function | hidden | `OptionsLib<TieOptions, (short)362>::WriteLibRecord(LIBFILE&) const` | — | — |
+| `0x1003ba2f4` | 8 | C++ function | hidden | `OptionsLib<TieOptions, (short)362>::ReadLibRecord(LIBFILE&)` | — | — |
+| `0x1003ba2fc` | 152 | C++ function | hidden | `OptionsLib<TieOptions, (short)362>::CloneLibPacket() const` | — | — |
+| `0x1003ba394` | 60 | C++ function | hidden | `OptionsLib<TimeSignatureOptions, (short)363>::WriteLibRecord(LIBFILE&) const` | — | — |
+| `0x1003ba3d0` | 8 | C++ function | hidden | `OptionsLib<TimeSignatureOptions, (short)363>::ReadLibRecord(LIBFILE&)` | — | — |
+| `0x1003ba3d8` | 72 | C++ function | hidden | `OptionsLib<TimeSignatureOptions, (short)363>::CloneLibPacket() const` | — | — |
+| `0x1003ba420` | 60 | C++ function | hidden | `OptionsLib<TupletOptions, (short)364>::WriteLibRecord(LIBFILE&) const` | — | — |
+| `0x1003ba45c` | 8 | C++ function | hidden | `OptionsLib<TupletOptions, (short)364>::ReadLibRecord(LIBFILE&)` | — | — |
+| `0x1003ba464` | 72 | C++ function | hidden | `OptionsLib<TupletOptions, (short)364>::CloneLibPacket() const` | — | — |
+| `0x1003ba4ac` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<AccidentalOptions, (short)332>>(LIBFILE&)` | — | — |
+| `0x1003ba630` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<AlternateNotationOptions, (short)333>>(LIBFILE&)` | — | — |
+| `0x1003ba7b4` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<AugmentationDotOptions, (short)334>>(LIBFILE&)` | — | — |
+| `0x1003ba938` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<BarlineOptions, (short)335>>(LIBFILE&)` | — | — |
+| `0x1003baabc` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<BeamOptions, (short)336>>(LIBFILE&)` | — | — |
+| `0x1003bac40` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<ChordOptions, (short)337>>(LIBFILE&)` | — | — |
+| `0x1003badc4` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<ClefOptions, (short)338>>(LIBFILE&)` | — | — |
+| `0x1003baf48` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<ExtractPartOptions, (short)339>>(LIBFILE&)` | — | — |
+| `0x1003bb0cc` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<FlagOptions, (short)340>>(LIBFILE&)` | — | — |
+| `0x1003bb250` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<GraceNoteOptions, (short)342>>(LIBFILE&)` | — | — |
+| `0x1003bb3d4` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<GridGuideOptions, (short)343>>(LIBFILE&)` | — | — |
+| `0x1003bb558` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<KeySignatureOptions, (short)344>>(LIBFILE&)` | — | — |
+| `0x1003bb6dc` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<LineCurveOptions, (short)345>>(LIBFILE&)` | — | — |
+| `0x1003bb860` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<LyricOptions, (short)346>>(LIBFILE&)` | — | — |
+| `0x1003bb9e4` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<MiscOptions, (short)348>>(LIBFILE&)` | — | — |
+| `0x1003bbb68` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<MultimeasureRestOptions, (short)349>>(LIBFILE&)` | — | — |
+| `0x1003bbcec` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<MusicSpacingOptions, (short)350>>(LIBFILE&)` | — | — |
+| `0x1003bbe70` | 140 | C++ function | file-local | `ReadDurationAllotmentLibrary(LIBFILE&)` | — | 1. `LIBFILE&` |
+| `0x1003bbefc` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<MusicSymbolOptions, (short)351>>(LIBFILE&)` | — | — |
+| `0x1003bc080` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<NoteRestOptions, (short)352>>(LIBFILE&)` | — | — |
+| `0x1003bc204` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<PageFormatOptions, (short)353>>(LIBFILE&)` | — | — |
+| `0x1003bc388` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<PianoBraceBracketOptions, (short)354>>(LIBFILE&)` | — | — |
+| `0x1003bc50c` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<PlaybackOptions, (short)355>>(LIBFILE&)` | — | — |
+| `0x1003bc690` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<RepeatOptions, (short)356>>(LIBFILE&)` | — | — |
+| `0x1003bc814` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<ScoreManagerOptions, (short)357>>(LIBFILE&)` | — | — |
+| `0x1003bc998` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<SmartShapeOptions, (short)358>>(LIBFILE&)` | — | — |
+| `0x1003bcb1c` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<StaffOptions, (short)359>>(LIBFILE&)` | — | — |
+| `0x1003bcca0` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<StemOptions, (short)360>>(LIBFILE&)` | — | — |
+| `0x1003bce24` | 796 | C++ function | file-local | `ReadStemConnectionSubsidiaries(LIBFILE&)` | — | 1. `LIBFILE&` |
+| `0x1003bd140` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<TextOptions, (short)361>>(LIBFILE&)` | — | — |
+| `0x1003bd2c4` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<TieOptions, (short)362>>(LIBFILE&)` | — | — |
+| `0x1003bd448` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<TimeSignatureOptions, (short)363>>(LIBFILE&)` | — | — |
+| `0x1003bd5cc` | 388 | C++ function | hidden | `ENIGMA_ERROR ReadOptionsLibrary<OptionsLib<TupletOptions, (short)364>>(LIBFILE&)` | — | — |
+| `0x1003bd750` | 312 | template instantiation | hidden | `FinVector<FontNameLibRec>::AddItem(FontNameLibRec const&)` | — | 1. `FontNameLibRec const&` |
+| `0x1003bd888` | 56 | destructor | hidden | `FontNameLibRec::~FontNameLibRec()` | none (destructor) | none |
+| `0x1003bd8c0` | 132 | operator | hidden | `FinVector<OtherLibRec>::operator[](int)` | — | 1. `int` |
+| `0x1003bd944` | 324 | operator | hidden | `FinVector<FontNameLibRec>::operator[](int)` | — | 1. `int` |
+| `0x1003bda88` | 132 | operator | hidden | `FinVector<DetailLibRec>::operator[](int)` | — | 1. `int` |
+| `0x1003bdb0c` | 312 | template instantiation | hidden | `FinVector<FretGroupLibRec>::AddItem(FretGroupLibRec const&)` | — | 1. `FretGroupLibRec const&` |
+| `0x1003bdc44` | 40 | destructor | hidden | `FretGroupLibRec::~FretGroupLibRec()` | none (destructor) | none |
+| `0x1003bdc6c` | 300 | operator | hidden | `FinVector<FretGroupLibRec>::operator[](int)` | — | 1. `int` |
+| `0x1003bdd98` | 52 | destructor | hidden | `FinVector<FretGroupLibRec>::~FinVector()` | none (destructor) | none |
+| `0x1003bddcc` | 64 | destructor | hidden | `FinVector<DetailLibRec>::~FinVector()` | none (destructor) | none |
+| `0x1003bde0c` | 64 | destructor | hidden | `FinVector<OtherLibRec>::~FinVector()` | none (destructor) | none |
+| `0x1003bde4c` | 52 | destructor | hidden | `FinVector<FontNameLibRec>::~FinVector()` | none (destructor) | none |
+| `0x1003bde80` | 52 | destructor | hidden | `FinVector<FontNameLibRec>::~FinVector()` | none (destructor) | none |
+| `0x1003bdeb4` | 12 | template instantiation | hidden | `FinVector<FontNameLibRec>::SetSize(int)` | — | 1. `int` |
+| `0x1003bdec0` | 164 | library | hidden | `std::__1::vector<FontNameLibRec, std::__1::allocator<FontNameLibRec>>::resize(unsigned long)` | — | 1. `unsigned long` |
+| `0x1003bdf64` | 340 | library | hidden | `std::__1::vector<FontNameLibRec, std::__1::allocator<FontNameLibRec>>::__append(unsigned long)` | — | 1. `unsigned long` |
+| `0x1003be0b8` | 100 | library | hidden | `std::__1::vector<FontNameLibRec, std::__1::allocator<FontNameLibRec>>::__construct_at_end(unsigned long)` | — | 1. `unsigned long` |
+| `0x1003be11c` | 148 | library | hidden | `std::__1::vector<FontNameLibRec, std::__1::allocator<FontNameLibRec>>::__swap_out_circular_buffer(std::__1::__split_buffer<FontNameLibRec, std::__1::allocator<FontNameLibRec>&>&)` | — | 1. `std::__1::__split_buffer<FontNameLibRec, std::__1::allocator<FontNameLibRec>&>&` |
+| `0x1003be1b0` | 124 | library | hidden | `std::__1::__split_buffer<FontNameLibRec, std::__1::allocator<FontNameLibRec>&>::__split_buffer(unsigned long, unsigned long, std::__1::allocator<FontNameLibRec>&)` | — | 1. `unsigned long`<br>2. `unsigned long`<br>3. `std::__1::allocator<FontNameLibRec>&` |
+| `0x1003be22c` | 108 | library | hidden | `std::__1::__split_buffer<FontNameLibRec, std::__1::allocator<FontNameLibRec>&>::~__split_buffer()` | — | none |
+| `0x1003be298` | 64 | destructor | hidden | `FinVector<OtherLibRec>::~FinVector()` | none (destructor) | none |
+| `0x1003be2d8` | 12 | template instantiation | hidden | `FinVector<DetailLibRec>::SetSize(int)`<br>also `FinVector<OtherLibRec>::SetSize(int)` | — | 1. `int` |
+| `0x1003be2e4` | 44 | library | hidden | `std::__1::vector<DetailLibRec, std::__1::allocator<DetailLibRec>>::resize(unsigned long)`<br>also `std::__1::vector<OtherLibRec, std::__1::allocator<OtherLibRec>>::resize(unsigned long)` | — | 1. `unsigned long` |
+| `0x1003be310` | 292 | library | hidden | `std::__1::vector<DetailLibRec, std::__1::allocator<DetailLibRec>>::__append(unsigned long)`<br>also `std::__1::vector<OtherLibRec, std::__1::allocator<OtherLibRec>>::__append(unsigned long)` | — | 1. `unsigned long` |
+| `0x1003be434` | 64 | destructor | hidden | `FinVector<DetailLibRec>::~FinVector()` | none (destructor) | none |
+| `0x1003be474` | 52 | destructor | hidden | `FinVector<FretGroupLibRec>::~FinVector()` | none (destructor) | none |
+| `0x1003be4a8` | 12 | template instantiation | hidden | `FinVector<FretGroupLibRec>::SetSize(int)` | — | 1. `int` |
+| `0x1003be4b4` | 148 | library | hidden | `std::__1::vector<FretGroupLibRec, std::__1::allocator<FretGroupLibRec>>::resize(unsigned long)` | — | 1. `unsigned long` |
+| `0x1003be548` | 344 | library | hidden | `std::__1::vector<FretGroupLibRec, std::__1::allocator<FretGroupLibRec>>::__append(unsigned long)` | — | 1. `unsigned long` |
+| `0x1003be6a0` | 104 | library | hidden | `std::__1::vector<FretGroupLibRec, std::__1::allocator<FretGroupLibRec>>::__construct_at_end(unsigned long)` | — | 1. `unsigned long` |
+| `0x1003be708` | 156 | library | hidden | `std::__1::vector<FretGroupLibRec, std::__1::allocator<FretGroupLibRec>>::__swap_out_circular_buffer(std::__1::__split_buffer<FretGroupLibRec, std::__1::allocator<FretGroupLibRec>&>&)` | — | 1. `std::__1::__split_buffer<FretGroupLibRec, std::__1::allocator<FretGroupLibRec>&>&` |
+| `0x1003be7a4` | 124 | library | hidden | `std::__1::__split_buffer<FretGroupLibRec, std::__1::allocator<FretGroupLibRec>&>::__split_buffer(unsigned long, unsigned long, std::__1::allocator<FretGroupLibRec>&)` | — | 1. `unsigned long`<br>2. `unsigned long`<br>3. `std::__1::allocator<FretGroupLibRec>&` |
+| `0x1003be820` | 80 | library | hidden | `std::__1::__split_buffer<FretGroupLibRec, std::__1::allocator<FretGroupLibRec>&>::~__split_buffer()` | — | none |
+| `0x1003be870` | 104 | library | hidden | `std::__1::__vector_base<FretGroupLibRec, std::__1::allocator<FretGroupLibRec>>::~__vector_base()` | — | none |
+| `0x1003be8d8` | 120 | library | hidden | `std::__1::__vector_base<FontNameLibRec, std::__1::allocator<FontNameLibRec>>::~__vector_base()` | — | none |
+| `0x1003be950` | 68 | constructor | hidden | `PlaybackRouteName::PlaybackRouteName(short)` | none (constructor) | 1. `short` |
+| `0x1003be994` | 92 | constructor | hidden | `ShapeExprDupData::ShapeExprDupData()` | none (constructor) | none |
+| `0x1003be9f0` | 76 | destructor | hidden | `ShapeExprDupData::~ShapeExprDupData()` | none (destructor) | none |
+| `0x1003bea3c` | 300 | namespace function | file-local | `edlg::LibFontOptionBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x1003beb68` | 104 | constructor | hidden | `NoteShapesList::NoteShapesList(short, short)` | none (constructor) | 1. `short`<br>2. `short` |
+| `0x1003bebd0` | 144 | library | hidden | `std::__1::vector<FCStringData, std::__1::allocator<FCStringData>>::vector(std::__1::vector<FCStringData, std::__1::allocator<FCStringData>> const&)` | — | 1. `std::__1::vector<FCStringData, std::__1::allocator<FCStringData>> const&` |
+| `0x1003bec60` | 64 | library | hidden | `std::__1::vector<FCStringData, std::__1::allocator<FCStringData>>::__vallocate(unsigned long)` | — | 1. `unsigned long` |
+| `0x1003beca0` | 64 | destructor | hidden | `FinVector<SelectionDialogItem>::~FinVector()` | none (destructor) | none |
+| `0x1003bece0` | 64 | destructor | hidden | `FinVector<SelectionDialogItem>::~FinVector()` | none (destructor) | none |
+| `0x1003bed20` | 12 | template instantiation | hidden | `FinVector<SelectionDialogItem>::SetSize(int)` | — | 1. `int` |
+| `0x1003bed2c` | 44 | library | hidden | `std::__1::vector<SelectionDialogItem, std::__1::allocator<SelectionDialogItem>>::resize(unsigned long)` | — | 1. `unsigned long` |
+| `0x1003bed58` | 280 | library | hidden | `std::__1::vector<SelectionDialogItem, std::__1::allocator<SelectionDialogItem>>::__append(unsigned long)` | — | 1. `unsigned long` |
+| `0x1003bee70` | 132 | library | hidden | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<unsigned int, int>, std::__1::__tree_node<std::__1::__value_type<unsigned int, int>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<unsigned int, int>, std::__1::__map_value_compare<unsigned int, std::__1::__value_type<unsigned int, int>, std::__1::less<unsigned int>, true>, std::__1::allocator<std::__1::__value_type<unsigned int, int>>>::__emplace_hint_unique_key_args<unsigned int, std::__1::pair<unsigned int const, int> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<unsigned int, int>, std::__1::__tree_node<std::__1::__value_type<unsigned int, int>, void*>*, long>, unsigned int const&, std::__1::pair<unsigned int const, int> const&)`<br>also `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<unsigned int, short>, std::__1::__tree_node<std::__1::__value_type<unsigned int, short>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<unsigned int, short>, std::__1::__map_value_compare<unsigned int, std::__1::__value_type<unsigned int, short>, std::__1::less<unsigned int>, true>, std::__1::allocator<std::__1::__value_type<unsigned int, short>>>::__emplace_hint_unique_key_args<unsigned int, std::__1::pair<unsigned int const, short> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<unsigned int, short>, std::__1::__tree_node<std::__1::__value_type<unsigned int, short>, void*>*, long>, unsigned int const&, std::__1::pair<unsigned int const, short> const&)` | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<unsigned int, int>, std::__1::__tree_node<std::__1::__value_type<unsigned int, int>, void*>*, long>, bool>` | 1. `std::__1::__tree_const_iterator<std::__1::__value_type<unsigned int, int>, std::__1::__tree_node<std::__1::__value_type<unsigned int, int>, void*>*, long>`<br>2. `unsigned int const&`<br>3. `std::__1::pair<unsigned int const, int> const&` |
+| `0x1003beef4` | 20 | library | hidden | `std::__1::__shared_ptr_emplace<ENCODETEXT_DATA, std::__1::allocator<ENCODETEXT_DATA>>::~__shared_ptr_emplace()` | — | none |
+| `0x1003bef08` | 36 | library | hidden | `std::__1::__shared_ptr_emplace<ENCODETEXT_DATA, std::__1::allocator<ENCODETEXT_DATA>>::~__shared_ptr_emplace()` | — | none |
+| `0x1003bef2c` | 608 | constructor | hidden | `ENCODETEXT_DATA_BASE::ENCODETEXT_DATA_BASE(ENCODETEXT_DATA_BASE const&)` | none (constructor) | 1. `ENCODETEXT_DATA_BASE const&` |
+| `0x1003bf18c` | 196 | library | file-local | `std::__1::map<TextType, int, std::__1::less<TextType>, std::__1::allocator<std::__1::pair<TextType const, int>>>::map(std::__1::map<TextType, int, std::__1::less<TextType>, std::__1::allocator<std::__1::pair<TextType const, int>>> const&)` | — | 1. `std::__1::map<TextType, int, std::__1::less<TextType>, std::__1::allocator<std::__1::pair<TextType const, int>>> const&` |
+| `0x1003bf250` | 132 | library | hidden | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<MSPage, MSPageLayout>, std::__1::__tree_node<std::__1::__value_type<MSPage, MSPageLayout>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<MSPage, MSPageLayout>, std::__1::__map_value_compare<MSPage, std::__1::__value_type<MSPage, MSPageLayout>, std::__1::less<MSPage>, true>, std::__1::allocator<std::__1::__value_type<MSPage, MSPageLayout>>>::__emplace_hint_unique_key_args<MSPage, std::__1::pair<MSPage const, MSPageLayout> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<MSPage, MSPageLayout>, std::__1::__tree_node<std::__1::__value_type<MSPage, MSPageLayout>, void*>*, long>, MSPage const&, std::__1::pair<MSPage const, MSPageLayout> const&)`<br>also `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<SMuFLRange, int>, std::__1::__tree_node<std::__1::__value_type<SMuFLRange, int>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<SMuFLRange, int>, std::__1::__map_value_compare<SMuFLRange, std::__1::__value_type<SMuFLRange, int>, std::__1::less<SMuFLRange>, true>, std::__1::allocator<std::__1::__value_type<SMuFLRange, int>>>::__emplace_hint_unique_key_args<SMuFLRange, std::__1::pair<SMuFLRange const, int> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<SMuFLRange, int>, std::__1::__tree_node<std::__1::__value_type<SMuFLRange, int>, void*>*, long>, SMuFLRange const&, std::__1::pair<SMuFLRange const, int> const&)`<br>also `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<TextType, bool>, std::__1::__tree_node<std::__1::__value_type<TextType, bool>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<TextType, bool>, std::__1::__map_value_compare<TextType, std::__1::__value_type<TextType, bool>, std::__1::less<TextType>, true>, std::__1::allocator<std::__1::__value_type<TextType, bool>>>::__emplace_hint_unique_key_args<TextType, std::__1::pair<TextType const, bool> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<TextType, bool>, std::__1::__tree_node<std::__1::__value_type<TextType, bool>, void*>*, long>, TextType const&, std::__1::pair<TextType const, bool> const&)`<br>also `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<TextType, int>, std::__1::__tree_node<std::__1::__value_type<TextType, int>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<TextType, int>, std::__1::__map_value_compare<TextType, std::__1::__value_type<TextType, int>, std::__1::less<TextType>, true>, std::__1::allocator<std::__1::__value_type<TextType, int>>>::__emplace_hint_unique_key_args<TextType, std::__1::pair<TextType const, int> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<TextType, int>, std::__1::__tree_node<std::__1::__value_type<TextType, int>, void*>*, long>, TextType const&, std::__1::pair<TextType const, int> const&)`<br>also `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<UDurationPalette::PaletteButtonKey, int>, std::__1::__tree_node<std::__1::__value_type<UDurationPalette::PaletteButtonKey, int>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<UDurationPalette::PaletteButtonKey, int>, std::__1::__map_value_compare<UDurationPalette::PaletteButtonKey, std::__1::__value_type<UDurationPalette::PaletteButtonKey, int>, std::__1::less<UDurationPalette::PaletteButtonKey>, true>, std::__1::allocator<std::__1::__value_type<UDurationPalette::PaletteButtonKey, int>>>::__emplace_hint_unique_key_args<UDurationPalette::PaletteButtonKey, std::__1::pair<UDurationPalette::PaletteButtonKey const, int> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<UDurationPalette::PaletteButtonKey, int>, std::__1::__tree_node<std::__1::__value_type<UDurationPalette::PaletteButtonKey, int>, void*>*, long>, UDurationPalette::PaletteButtonKey const&, std::__1::pair<UDurationPalette::PaletteButtonKey const, int> const&)`<br>also `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<UDurationPalette::PaletteButtonKey, short>, std::__1::__tree_node<std::__1::__value_type<UDurationPalette::PaletteButtonKey, short>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<UDurationPalette::PaletteButtonKey, short>, std::__1::__map_value_compare<UDurationPalette::PaletteButtonKey, std::__1::__value_type<UDurationPalette::PaletteButtonKey, short>, std::__1::less<UDurationPalette::PaletteButtonKey>, true>, std::__1::allocator<std::__1::__value_type<UDurationPalette::PaletteButtonKey, short>>>::__emplace_hint_unique_key_args<UDurationPalette::PaletteButtonKey, std::__1::pair<UDurationPalette::PaletteButtonKey const, short> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<UDurationPalette::PaletteButtonKey, short>, std::__1::__tree_node<std::__1::__value_type<UDurationPalette::PaletteButtonKey, short>, void*>*, long>, UDurationPalette::PaletteButtonKey const&, std::__1::pair<UDurationPalette::PaletteButtonKey const, short> const&)`<br>also `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<int, AccidentalType>, std::__1::__tree_node<std::__1::__value_type<int, AccidentalType>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<int, AccidentalType>, std::__1::__map_value_compare<int, std::__1::__value_type<int, AccidentalType>, std::__1::less<int>, true>, std::__1::allocator<std::__1::__value_type<int, AccidentalType>>>::__emplace_hint_unique_key_args<int, std::__1::pair<int const, AccidentalType> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<int, AccidentalType>, std::__1::__tree_node<std::__1::__value_type<int, AccidentalType>, void*>*, long>, int const&, std::__1::pair<int const, AccidentalType> const&)`<br>also `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<int, AltNoteType>, std::__1::__tree_node<std::__1::__value_type<int, AltNoteType>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<int, AltNoteType>, std::__1::__map_value_compare<int, std::__1::__value_type<int, AltNoteType>, std::__1::less<int>, true>, std::__1::allocator<std::__1::__value_type<int, AltNoteType>>>::__emplace_hint_unique_key_args<int, std::__1::pair<int const, AltNoteType> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<int, AltNoteType>, std::__1::__tree_node<std::__1::__value_type<int, AltNoteType>, void*>*, long>, int const&, std::__1::pair<int const, AltNoteType> const&)`<br>also `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<int, ChordAccidentalType>, std::__1::__tree_node<std::__1::__value_type<int, ChordAccidentalType>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<int, ChordAccidentalType>, std::__1::__map_value_compare<int, std::__1::__value_type<int, ChordAccidentalType>, std::__1::less<int>, true>, std::__1::allocator<std::__1::__value_type<int, ChordAccidentalType>>>::__emplace_hint_unique_key_args<int, std::__1::pair<int const, ChordAccidentalType> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<int, ChordAccidentalType>, std::__1::__tree_node<std::__1::__value_type<int, ChordAccidentalType>, void*>*, long>, int const&, std::__1::pair<int const, ChordAccidentalType> const&)`<br>also `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<int, KeySigType>, std::__1::__tree_node<std::__1::__value_type<int, KeySigType>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<int, KeySigType>, std::__1::__map_value_compare<int, std::__1::__value_type<int, KeySigType>, std::__1::less<int>, true>, std::__1::allocator<std::__1::__value_type<int, KeySigType>>>::__emplace_hint_unique_key_args<int, std::__1::pair<int const, KeySigType> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<int, KeySigType>, std::__1::__tree_node<std::__1::__value_type<int, KeySigType>, void*>*, long>, int const&, std::__1::pair<int const, KeySigType> const&)`<br>also `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<int, NoteheadType>, std::__1::__tree_node<std::__1::__value_type<int, NoteheadType>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<int, NoteheadType>, std::__1::__map_value_compare<int, std::__1::__value_type<int, NoteheadType>, std::__1::less<int>, true>, std::__1::allocator<std::__1::__value_type<int, NoteheadType>>>::__emplace_hint_unique_key_args<int, std::__1::pair<int const, NoteheadType> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<int, NoteheadType>, std::__1::__tree_node<std::__1::__value_type<int, NoteheadType>, void*>*, long>, int const&, std::__1::pair<int const, NoteheadType> const&)`<br>also `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<int, RestType>, std::__1::__tree_node<std::__1::__value_type<int, RestType>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<int, RestType>, std::__1::__map_value_compare<int, std::__1::__value_type<int, RestType>, std::__1::less<int>, true>, std::__1::allocator<std::__1::__value_type<int, RestType>>>::__emplace_hint_unique_key_args<int, std::__1::pair<int const, RestType> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<int, RestType>, std::__1::__tree_node<std::__1::__value_type<int, RestType>, void*>*, long>, int const&, std::__1::pair<int const, RestType> const&)` | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<MSPage, MSPageLayout>, std::__1::__tree_node<std::__1::__value_type<MSPage, MSPageLayout>, void*>*, long>, bool>` | 1. `std::__1::__tree_const_iterator<std::__1::__value_type<MSPage, MSPageLayout>, std::__1::__tree_node<std::__1::__value_type<MSPage, MSPageLayout>, void*>*, long>`<br>2. `MSPage const&`<br>3. `std::__1::pair<MSPage const, MSPageLayout> const&` |
+| `0x1003bf2d4` | 136 | library | hidden | `std::__1::__tree_iterator<std::__1::__value_type<short, short>, std::__1::__tree_node<std::__1::__value_type<short, short>, void*>*, long> std::__1::__tree<std::__1::__value_type<short, short>, std::__1::__map_value_compare<short, std::__1::__value_type<short, short>, std::__1::less<short>, true>, std::__1::allocator<std::__1::__value_type<short, short>>>::__emplace_hint_multi<std::__1::pair<short const, short> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<short, short>, std::__1::__tree_node<std::__1::__value_type<short, short>, void*>*, long>, std::__1::pair<short const, short> const&)` | `std::__1::__tree_iterator<std::__1::__value_type<short, short>, std::__1::__tree_node<std::__1::__value_type<short, short>, void*>*, long>` | 1. `std::__1::__tree_const_iterator<std::__1::__value_type<short, short>, std::__1::__tree_node<std::__1::__value_type<short, short>, void*>*, long>`<br>2. `std::__1::pair<short const, short> const&` |
+| `0x1003bf35c` | 312 | library | hidden | `std::__1::__tree<std::__1::__value_type<short, short>, std::__1::__map_value_compare<short, std::__1::__value_type<short, short>, std::__1::less<short>, true>, std::__1::allocator<std::__1::__value_type<short, short>>>::__find_leaf(std::__1::__tree_const_iterator<std::__1::__value_type<short, short>, std::__1::__tree_node<std::__1::__value_type<short, short>, void*>*, long>, std::__1::__tree_end_node<std::__1::__tree_node_base<void*>*>*&, short const&)` | — | 1. `std::__1::__tree_const_iterator<std::__1::__value_type<short, short>, std::__1::__tree_node<std::__1::__value_type<short, short>, void*>*, long>`<br>2. `std::__1::__tree_end_node<std::__1::__tree_node_base<void*>*>*&`<br>3. `short const&` |
+| `0x1003bf494` | 484 | library | hidden | `void std::__1::__tree<std::__1::__value_type<unsigned int, short>, std::__1::__map_value_compare<unsigned int, std::__1::__value_type<unsigned int, short>, std::__1::less<unsigned int>, true>, std::__1::allocator<std::__1::__value_type<unsigned int, short>>>::__assign_multi<std::__1::__tree_const_iterator<std::__1::__value_type<unsigned int, short>, std::__1::__tree_node<std::__1::__value_type<unsigned int, short>, void*>*, long>>(std::__1::__tree_const_iterator<std::__1::__value_type<unsigned int, short>, std::__1::__tree_node<std::__1::__value_type<unsigned int, short>, void*>*, long>, std::__1::__tree_const_iterator<std::__1::__value_type<unsigned int, short>, std::__1::__tree_node<std::__1::__value_type<unsigned int, short>, void*>*, long>)` | `void` | 1. `std::__1::__tree_const_iterator<std::__1::__value_type<unsigned int, short>, std::__1::__tree_node<std::__1::__value_type<unsigned int, short>, void*>*, long>`<br>2. `std::__1::__tree_const_iterator<std::__1::__value_type<unsigned int, short>, std::__1::__tree_node<std::__1::__value_type<unsigned int, short>, void*>*, long>` |
+| `0x1003bf678` | 96 | library | file-local | `std::__1::__tree<std::__1::__value_type<unsigned int, short>, std::__1::__map_value_compare<unsigned int, std::__1::__value_type<unsigned int, short>, std::__1::less<unsigned int>, true>, std::__1::allocator<std::__1::__value_type<unsigned int, short>>>::_DetachedTreeCache::__advance()` | — | none |
+| `0x1003bf6d8` | 148 | library | hidden | `std::__1::__tree_iterator<std::__1::__value_type<unsigned int, short>, std::__1::__tree_node<std::__1::__value_type<unsigned int, short>, void*>*, long> std::__1::__tree<std::__1::__value_type<unsigned int, short>, std::__1::__map_value_compare<unsigned int, std::__1::__value_type<unsigned int, short>, std::__1::less<unsigned int>, true>, std::__1::allocator<std::__1::__value_type<unsigned int, short>>>::__emplace_multi<std::__1::pair<unsigned int const, short> const&>(std::__1::pair<unsigned int const, short> const&)` | `std::__1::__tree_iterator<std::__1::__value_type<unsigned int, short>, std::__1::__tree_node<std::__1::__value_type<unsigned int, short>, void*>*, long>` | 1. `std::__1::pair<unsigned int const, short> const&` |
+| `0x1003bf76c` | 208 | library | hidden | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<unsigned int, short>, std::__1::__tree_node<std::__1::__value_type<unsigned int, short>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<unsigned int, short>, std::__1::__map_value_compare<unsigned int, std::__1::__value_type<unsigned int, short>, std::__1::less<unsigned int>, true>, std::__1::allocator<std::__1::__value_type<unsigned int, short>>>::__emplace_unique_key_args<unsigned int, std::__1::piecewise_construct_t const&, std::__1::tuple<unsigned int const&>, std::__1::tuple<>>(unsigned int const&, std::__1::piecewise_construct_t const&, std::__1::tuple<unsigned int const&>&&, std::__1::tuple<>&&)` | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<unsigned int, short>, std::__1::__tree_node<std::__1::__value_type<unsigned int, short>, void*>*, long>, bool>` | 1. `unsigned int const&`<br>2. `std::__1::piecewise_construct_t const&`<br>3. `std::__1::tuple<unsigned int const&>&&`<br>4. `std::__1::tuple<>&&` |
+| `0x1003bf83c` | 208 | library | hidden | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<unsigned int, short>, std::__1::__tree_node<std::__1::__value_type<unsigned int, short>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<unsigned int, short>, std::__1::__map_value_compare<unsigned int, std::__1::__value_type<unsigned int, short>, std::__1::less<unsigned int>, true>, std::__1::allocator<std::__1::__value_type<unsigned int, short>>>::__emplace_unique_key_args<unsigned int, std::__1::pair<unsigned int, short>>(unsigned int const&, std::__1::pair<unsigned int, short>&&)` | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<unsigned int, short>, std::__1::__tree_node<std::__1::__value_type<unsigned int, short>, void*>*, long>, bool>` | 1. `unsigned int const&`<br>2. `std::__1::pair<unsigned int, short>&&` |
+| `0x1003bf90c` | 52 | destructor | hidden | `FinVector<TextExprDupData>::~FinVector()` | none (destructor) | none |
+| `0x1003bf940` | 88 | library | hidden | `std::__1::__vector_base<TextExprDupData, std::__1::allocator<TextExprDupData>>::~__vector_base()` | — | none |
+| `0x1003bf998` | 76 | destructor | hidden | `TextExprDupData::~TextExprDupData()` | none (destructor) | none |
+| `0x1003bf9e4` | 132 | library | hidden | `std::__1::vector<TextExprDupData, std::__1::allocator<TextExprDupData>>::resize(unsigned long)` | — | 1. `unsigned long` |
+| `0x1003bfa68` | 372 | library | hidden | `std::__1::vector<TextExprDupData, std::__1::allocator<TextExprDupData>>::__append(unsigned long)` | — | 1. `unsigned long` |
+| `0x1003bfbdc` | 204 | library | hidden | `std::__1::vector<TextExprDupData, std::__1::allocator<TextExprDupData>>::__swap_out_circular_buffer(std::__1::__split_buffer<TextExprDupData, std::__1::allocator<TextExprDupData>&>&)` | — | 1. `std::__1::__split_buffer<TextExprDupData, std::__1::allocator<TextExprDupData>&>&` |
+| `0x1003bfca8` | 92 | constructor | hidden | `TextExprDupData::TextExprDupData()` | none (constructor) | none |
+| `0x1003bfd04` | 124 | library | hidden | `std::__1::__split_buffer<TextExprDupData, std::__1::allocator<TextExprDupData>&>::__split_buffer(unsigned long, unsigned long, std::__1::allocator<TextExprDupData>&)` | — | 1. `unsigned long`<br>2. `unsigned long`<br>3. `std::__1::allocator<TextExprDupData>&` |
+| `0x1003bfd80` | 76 | library | hidden | `std::__1::__split_buffer<TextExprDupData, std::__1::allocator<TextExprDupData>&>::~__split_buffer()` | — | none |
+| `0x1003bfdcc` | 52 | destructor | hidden | `FinVector<TextRepeatDupData>::~FinVector()` | none (destructor) | none |
+| `0x1003bfe00` | 88 | library | hidden | `std::__1::__vector_base<TextRepeatDupData, std::__1::allocator<TextRepeatDupData>>::~__vector_base()` | — | none |
+| `0x1003bfe58` | 68 | destructor | hidden | `TextRepeatDupData::~TextRepeatDupData()` | none (destructor) | none |
+| `0x1003bfe9c` | 132 | library | hidden | `std::__1::vector<TextRepeatDupData, std::__1::allocator<TextRepeatDupData>>::resize(unsigned long)` | — | 1. `unsigned long` |
+| `0x1003bff20` | 372 | library | hidden | `std::__1::vector<TextRepeatDupData, std::__1::allocator<TextRepeatDupData>>::__append(unsigned long)` | — | 1. `unsigned long` |
+| `0x1003c0094` | 332 | library | hidden | `std::__1::vector<TextRepeatDupData, std::__1::allocator<TextRepeatDupData>>::__swap_out_circular_buffer(std::__1::__split_buffer<TextRepeatDupData, std::__1::allocator<TextRepeatDupData>&>&)` | — | 1. `std::__1::__split_buffer<TextRepeatDupData, std::__1::allocator<TextRepeatDupData>&>&` |
+| `0x1003c01e0` | 216 | constructor | hidden | `TextRepeatDupData::TextRepeatDupData()` | none (constructor) | none |
+| `0x1003c02b8` | 104 | constructor | hidden | `RepeatTextBase::RepeatTextBase()` | none (constructor) | none |
+| `0x1003c0320` | 124 | library | hidden | `std::__1::__split_buffer<TextRepeatDupData, std::__1::allocator<TextRepeatDupData>&>::__split_buffer(unsigned long, unsigned long, std::__1::allocator<TextRepeatDupData>&)` | — | 1. `unsigned long`<br>2. `unsigned long`<br>3. `std::__1::allocator<TextRepeatDupData>&` |
+| `0x1003c039c` | 76 | library | hidden | `std::__1::__split_buffer<TextRepeatDupData, std::__1::allocator<TextRepeatDupData>&>::~__split_buffer()` | — | none |
+| `0x1003c03e8` | 52 | destructor | hidden | `FinVector<ShapeExprDupData>::~FinVector()` | none (destructor) | none |
+| `0x1003c041c` | 12 | template instantiation | hidden | `FinVector<ShapeExprDupData>::SetSize(int)` | — | 1. `int` |
+| `0x1003c0428` | 132 | library | hidden | `std::__1::vector<ShapeExprDupData, std::__1::allocator<ShapeExprDupData>>::resize(unsigned long)` | — | 1. `unsigned long` |
+| `0x1003c04ac` | 372 | library | hidden | `std::__1::vector<ShapeExprDupData, std::__1::allocator<ShapeExprDupData>>::__append(unsigned long)` | — | 1. `unsigned long` |
+| `0x1003c0620` | 204 | library | hidden | `std::__1::vector<ShapeExprDupData, std::__1::allocator<ShapeExprDupData>>::__swap_out_circular_buffer(std::__1::__split_buffer<ShapeExprDupData, std::__1::allocator<ShapeExprDupData>&>&)` | — | 1. `std::__1::__split_buffer<ShapeExprDupData, std::__1::allocator<ShapeExprDupData>&>&` |
+| `0x1003c06ec` | 124 | library | hidden | `std::__1::__split_buffer<ShapeExprDupData, std::__1::allocator<ShapeExprDupData>&>::__split_buffer(unsigned long, unsigned long, std::__1::allocator<ShapeExprDupData>&)` | — | 1. `unsigned long`<br>2. `unsigned long`<br>3. `std::__1::allocator<ShapeExprDupData>&` |
+| `0x1003c0768` | 76 | library | hidden | `std::__1::__split_buffer<ShapeExprDupData, std::__1::allocator<ShapeExprDupData>&>::~__split_buffer()` | — | none |
+| `0x1003c07b4` | 88 | library | hidden | `std::__1::__vector_base<ShapeExprDupData, std::__1::allocator<ShapeExprDupData>>::~__vector_base()` | — | none |
+| `0x1003c080c` | 52 | destructor | hidden | `FinVector<ArticDupData>::~FinVector()` | none (destructor) | none |
+| `0x1003c0840` | 12 | template instantiation | hidden | `FinVector<ArticDupData>::SetSize(int)` | — | 1. `int` |
+| `0x1003c084c` | 148 | library | hidden | `std::__1::vector<ArticDupData, std::__1::allocator<ArticDupData>>::resize(unsigned long)` | — | 1. `unsigned long` |
+| `0x1003c08e0` | 284 | library | hidden | `std::__1::vector<ArticDupData, std::__1::allocator<ArticDupData>>::__append(unsigned long)` | — | 1. `unsigned long` |
+| `0x1003c09fc` | 152 | library | hidden | `std::__1::vector<ArticDupData, std::__1::allocator<ArticDupData>>::__construct_at_end(unsigned long)` | — | 1. `unsigned long` |
+| `0x1003c0a94` | 152 | library | hidden | `std::__1::__split_buffer<ArticDupData, std::__1::allocator<ArticDupData>&>::__construct_at_end(unsigned long)` | — | 1. `unsigned long` |
+| `0x1003c0b2c` | 204 | library | hidden | `std::__1::vector<ArticDupData, std::__1::allocator<ArticDupData>>::__swap_out_circular_buffer(std::__1::__split_buffer<ArticDupData, std::__1::allocator<ArticDupData>&>&)` | — | 1. `std::__1::__split_buffer<ArticDupData, std::__1::allocator<ArticDupData>&>&` |
+| `0x1003c0bf8` | 124 | library | hidden | `std::__1::__split_buffer<ArticDupData, std::__1::allocator<ArticDupData>&>::__split_buffer(unsigned long, unsigned long, std::__1::allocator<ArticDupData>&)` | — | 1. `unsigned long`<br>2. `unsigned long`<br>3. `std::__1::allocator<ArticDupData>&` |
+| `0x1003c0c74` | 80 | library | hidden | `std::__1::__split_buffer<ArticDupData, std::__1::allocator<ArticDupData>&>::~__split_buffer()` | — | none |
+| `0x1003c0cc4` | 104 | library | hidden | `std::__1::__vector_base<ArticDupData, std::__1::allocator<ArticDupData>>::~__vector_base()` | — | none |
+| `0x1003c0d2c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x1003c0d3c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x1003c0d4c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x1003c0d54` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
+| `0x1003c0d5c` | 596 | static initializer | file-local | `__GLOBAL__sub_I_LIBROTS.CPP` | `void` | none |
 
 ## Cold parts at the end of the code
 

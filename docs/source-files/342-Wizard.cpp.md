@@ -13,6 +13,7 @@
 | Linkage | hidden 10, file-local 7 |
 | Main owners | (unqualified) 15, `std::__1::vector<FinUString, std::__1::allocator<FinUString>>` 1, `PAGEFORMAT` 1 |
 | Cold parts at the end of the code | 6 (216 bytes) |
+| Signatures | parameter types for 13, return types for 2; see [record layouts](record-layouts.md) |
 | Data placed here | 24 objects: file-local static 23, function-local static 1 |
 | Data bytes | 0 exact, plus at most 424 more |
 | Exception tables | 9 (560 bytes) |
@@ -21,25 +22,25 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1005f808c` | 976 | C++ function | hidden | `GetPagePopupEVPUs(FinINIFile const&, int, bool, int&, int&, int&, int&, int&, int&, int&)` |
-| `0x1005f845c` | 800 | C++ function | hidden | `GetPagePopupEVPUs(std::__1::pair<FinUString, FinUString> const&, bool, int&, int&, int&, int&, int&, int&, int&)` |
-| `0x1005f877c` | 828 | C++ function | hidden | `LoadPageSizePopup(FinINIFile const&, UPopupMenu&)` |
-| `0x1005f8ab8` | 1,624 | C++ function | hidden | `SetupPageLayoutScore(EPOINT const&, ERECT const&, int, bool, bool, bool, bool)` |
-| `0x1005f9110` | 480 | C++ function | hidden | `SetupPageLayoutPart(EPOINT const&, ERECT const&, int, bool, bool)` |
-| `0x1005f92f0` | 260 | C++ function | hidden | `IntervalToStaffTrans(tInterval const&, bool)` |
-| `0x1005f93f4` | 100 | C++ function | hidden | `ChromToAbsTCD(int)` |
-| `0x1005f9458` | 240 | C++ function | hidden | `InitSetupWizDocStyleList(DirectoryContentsList&)` |
-| `0x1005f9548` | 164 | C++ function | file-local | `IsAllowedAsDocStyle(FinString const&)` |
-| `0x1005f95ec` | 220 | C++ function | hidden | `ParseString(FinUString const&, std::__1::vector<FinUString, std::__1::allocator<FinUString>>&)` |
-| `0x1005f96c8` | 252 | library | file-local | `std::__1::vector<FinUString, std::__1::allocator<FinUString>>::push_back(FinUString const&)` |
-| `0x1005f97c4` | 60 | constructor | hidden | `PAGEFORMAT::PAGEFORMAT(PAGEFORMAT const&)` |
-| `0x1005f9800` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x1005f9810` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x1005f9820` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x1005f9828` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
-| `0x1005f9830` | 596 | static initializer | file-local | `__GLOBAL__sub_I_Wizard.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1005f808c` | 976 | C++ function | hidden | `GetPagePopupEVPUs(FinINIFile const&, int, bool, int&, int&, int&, int&, int&, int&, int&)` | — | 1. `FinINIFile const&`<br>2. `int`<br>3. `bool`<br>4. `int&`<br>5. `int&`<br>6. `int&`<br>7. `int&`<br>8. `int&`<br>9. `int&`<br>10. `int&` |
+| `0x1005f845c` | 800 | C++ function | hidden | `GetPagePopupEVPUs(std::__1::pair<FinUString, FinUString> const&, bool, int&, int&, int&, int&, int&, int&, int&)` | — | 1. `std::__1::pair<FinUString, FinUString> const&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>2. `bool`<br>3. `int&`<br>4. `int&`<br>5. `int&`<br>6. `int&`<br>7. `int&`<br>8. `int&`<br>9. `int&` |
+| `0x1005f877c` | 828 | C++ function | hidden | `LoadPageSizePopup(FinINIFile const&, UPopupMenu&)` | — | 1. `FinINIFile const&`<br>2. `UPopupMenu&` |
+| `0x1005f8ab8` | 1,624 | C++ function | hidden | `SetupPageLayoutScore(EPOINT const&, ERECT const&, int, bool, bool, bool, bool)` | — | 1. `EPOINT const&`<br>2. `ERECT const&`<br>3. `int`<br>4. `bool`<br>5. `bool`<br>6. `bool`<br>7. `bool` |
+| `0x1005f9110` | 480 | C++ function | hidden | `SetupPageLayoutPart(EPOINT const&, ERECT const&, int, bool, bool)` | — | 1. `EPOINT const&`<br>2. `ERECT const&`<br>3. `int`<br>4. `bool`<br>5. `bool` |
+| `0x1005f92f0` | 260 | C++ function | hidden | `IntervalToStaffTrans(tInterval const&, bool)` | — | 1. `tInterval const&`<br>2. `bool` |
+| `0x1005f93f4` | 100 | C++ function | hidden | `ChromToAbsTCD(int)` | — | 1. `int` |
+| `0x1005f9458` | 240 | C++ function | hidden | `InitSetupWizDocStyleList(DirectoryContentsList&)` | — | 1. `DirectoryContentsList&` |
+| `0x1005f9548` | 164 | C++ function | file-local | `IsAllowedAsDocStyle(FinString const&)` | — | 1. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString)) |
+| `0x1005f95ec` | 220 | C++ function | hidden | `ParseString(FinUString const&, std::__1::vector<FinUString, std::__1::allocator<FinUString>>&)` | — | 1. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>2. `std::__1::vector<FinUString, std::__1::allocator<FinUString>>&` (layout: [FinUString](record-layouts.md#layout-FinUString)) |
+| `0x1005f96c8` | 252 | library | file-local | `std::__1::vector<FinUString, std::__1::allocator<FinUString>>::push_back(FinUString const&)` | — | 1. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString)) |
+| `0x1005f97c4` | 60 | constructor | hidden | `PAGEFORMAT::PAGEFORMAT(PAGEFORMAT const&)` | none (constructor) | 1. `PAGEFORMAT const&` (layout: [PAGEFORMAT](record-layouts.md#layout-PAGEFORMAT)) |
+| `0x1005f9800` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x1005f9810` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x1005f9820` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x1005f9828` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
+| `0x1005f9830` | 596 | static initializer | file-local | `__GLOBAL__sub_I_Wizard.cpp` | `void` | none |
 
 ## Cold parts at the end of the code
 

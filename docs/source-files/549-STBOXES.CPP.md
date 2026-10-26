@@ -13,6 +13,7 @@
 | Linkage | hidden 10, file-local 12 |
 | Main owners | `edlg` 13, (unqualified) 5, `edlg::TIESTUFF` 4 |
 | Cold parts at the end of the code | 9 (364 bytes) |
+| Signatures | parameter types for 18, return types for 2; see [record layouts](record-layouts.md) |
 | Data placed here | 23 objects: file-local static 22, qualified variable 1 |
 | Data bytes | 0 exact, plus at most 368 more |
 | Exception tables | 5 (372 bytes) |
@@ -21,30 +22,30 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1008fd9e8` | 168 | namespace function | hidden | `edlg::SecBeamBreakDialog(EWND, SecBeamBreak&, bool&)` |
-| `0x1008fda90` | 1,108 | namespace function | file-local | `edlg::SecBeamBreakBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x1008fdee4` | 96 | namespace function | hidden | `edlg::BeamExtDialog(EWND, unsigned short&)` |
-| `0x1008fdf44` | 1,312 | namespace function | file-local | `edlg::BeamExtBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x1008fe464` | 104 | namespace function | hidden | `edlg::DotOffsetDialog(EWND, bool&, DotOffset&)` |
-| `0x1008fe4cc` | 808 | namespace function | file-local | `edlg::DotOffsetBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x1008fe7f4` | 292 | namespace function | hidden | `edlg::TieAdjDialog(EWND, TieSpec&, TieSpec const&)` |
-| `0x1008fe918` | 1,364 | namespace function | file-local | `edlg::TieAdjBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x1008fee6c` | 848 | method | hidden | `edlg::TIESTUFF::LoadTieAdjDialog(EDLG)` |
-| `0x1008ff1bc` | 956 | method | hidden | `edlg::TIESTUFF::SaveTieAdjDialog(EDLG)` |
-| `0x1008ff578` | 76 | method | hidden | `edlg::TIESTUFF::SetLocalTieToGlobalSettings()` |
-| `0x1008ff5c4` | 188 | namespace function | hidden | `edlg::AcciSettingsDialog(EWND, eedit::AcciAlterEdit&, unsigned int)` |
-| `0x1008ff680` | 3,656 | namespace function | file-local | `edlg::AcciSettingsBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x1009004c8` | 240 | namespace function | hidden | `edlg::NoteSettingsDialog(EWND, eedit::NoteAlterEdit&, unsigned int, ENIGMAFONT const&)` |
-| `0x1009005b8` | 3,828 | namespace function | file-local | `edlg::NoteSettingsBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x1009014ac` | 224 | namespace function | file-local | `edlg::DoSecBreakThru(EDLG, SecBeamBreak&)` |
-| `0x10090158c` | 168 | constructor | hidden | `edlg::TIESTUFF::TIESTUFF()` |
-| `0x100901634` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x100901644` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x100901654` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x10090165c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
-| `0x100901664` | 592 | static initializer | file-local | `__GLOBAL__sub_I_STBOXES.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1008fd9e8` | 168 | namespace function | hidden | `edlg::SecBeamBreakDialog(EWND, SecBeamBreak&, bool&)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `SecBeamBreak&`<br>3. `bool&` |
+| `0x1008fda90` | 1,108 | namespace function | file-local | `edlg::SecBeamBreakBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x1008fdee4` | 96 | namespace function | hidden | `edlg::BeamExtDialog(EWND, unsigned short&)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `unsigned short&` |
+| `0x1008fdf44` | 1,312 | namespace function | file-local | `edlg::BeamExtBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x1008fe464` | 104 | namespace function | hidden | `edlg::DotOffsetDialog(EWND, bool&, DotOffset&)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `bool&`<br>3. `DotOffset&` |
+| `0x1008fe4cc` | 808 | namespace function | file-local | `edlg::DotOffsetBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x1008fe7f4` | 292 | namespace function | hidden | `edlg::TieAdjDialog(EWND, TieSpec&, TieSpec const&)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `TieSpec&`<br>3. `TieSpec const&` |
+| `0x1008fe918` | 1,364 | namespace function | file-local | `edlg::TieAdjBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x1008fee6c` | 848 | method | hidden | `edlg::TIESTUFF::LoadTieAdjDialog(EDLG)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG)) |
+| `0x1008ff1bc` | 956 | method | hidden | `edlg::TIESTUFF::SaveTieAdjDialog(EDLG)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG)) |
+| `0x1008ff578` | 76 | method | hidden | `edlg::TIESTUFF::SetLocalTieToGlobalSettings()` | — | none |
+| `0x1008ff5c4` | 188 | namespace function | hidden | `edlg::AcciSettingsDialog(EWND, eedit::AcciAlterEdit&, unsigned int)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `eedit::AcciAlterEdit&`<br>3. `unsigned int` |
+| `0x1008ff680` | 3,656 | namespace function | file-local | `edlg::AcciSettingsBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x1009004c8` | 240 | namespace function | hidden | `edlg::NoteSettingsDialog(EWND, eedit::NoteAlterEdit&, unsigned int, ENIGMAFONT const&)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `eedit::NoteAlterEdit&`<br>3. `unsigned int`<br>4. `ENIGMAFONT const&` (layout: [ENIGMAFONT](record-layouts.md#layout-ENIGMAFONT)) |
+| `0x1009005b8` | 3,828 | namespace function | file-local | `edlg::NoteSettingsBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x1009014ac` | 224 | namespace function | file-local | `edlg::DoSecBreakThru(EDLG, SecBeamBreak&)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `SecBeamBreak&` |
+| `0x10090158c` | 168 | constructor | hidden | `edlg::TIESTUFF::TIESTUFF()` | none (constructor) | none |
+| `0x100901634` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x100901644` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x100901654` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x10090165c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
+| `0x100901664` | 592 | static initializer | file-local | `__GLOBAL__sub_I_STBOXES.CPP` | `void` | none |
 
 ## Cold parts at the end of the code
 

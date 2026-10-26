@@ -13,6 +13,7 @@
 | Linkage | hidden 28, file-local 1 |
 | Main owners | `fcdlg::FCExpressionPlaybackPage` 28, (unqualified) 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 29, return types for 6; see [record layouts](record-layouts.md) |
 | Data placed here | 25 objects: file-local static 22, typeinfo 1, typeinfo name 1, vtable 1 |
 | Data bytes | 755 exact, plus at most 360 more |
 | Exception tables | 2 (56 bytes) |
@@ -21,37 +22,37 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x10026b06c` | 284 | constructor | hidden | `fcdlg::FCExpressionPlaybackPage::FCExpressionPlaybackPage()` |
-| `0x10026b188` | 4 | constructor | hidden | `fcdlg::FCExpressionPlaybackPage::FCExpressionPlaybackPage()` |
-| `0x10026b18c` | 116 | destructor | hidden | `fcdlg::FCExpressionPlaybackPage::~FCExpressionPlaybackPage()` |
-| `0x10026b200` | 4 | destructor | hidden | `fcdlg::FCExpressionPlaybackPage::~FCExpressionPlaybackPage()` |
-| `0x10026b204` | 20 | destructor | hidden | `fcdlg::FCExpressionPlaybackPage::~FCExpressionPlaybackPage()` |
-| `0x10026b218` | 16 | method | hidden | `fcdlg::FCExpressionPlaybackPage::InitPage(TextExpression&, ShapeExpression&, bool&, short)` |
-| `0x10026b228` | 4 | method | hidden | `fcdlg::FCExpressionPlaybackPage::DoDataExchange(void*)` |
-| `0x10026b22c` | 192 | method | hidden | `fcdlg::FCExpressionPlaybackPage::OnWM_COMMAND(int, int, long, long)` |
-| `0x10026b2ec` | 84 | method | hidden | `fcdlg::FCExpressionPlaybackPage::OnPlaybackTypeSelchange()` |
-| `0x10026b340` | 60 | method | hidden | `fcdlg::FCExpressionPlaybackPage::OnButtonPress()` |
-| `0x10026b37c` | 64 | method | hidden | `fcdlg::FCExpressionPlaybackPage::OnCtlSelchange()` |
-| `0x10026b3bc` | 188 | method | hidden | `fcdlg::FCExpressionPlaybackPage::DoExecShapeSelect()` |
-| `0x10026b478` | 152 | method | hidden | `fcdlg::FCExpressionPlaybackPage::OnSwingSelchange()` |
-| `0x10026b510` | 64 | method | hidden | `fcdlg::FCExpressionPlaybackPage::OnCtlEditChange()` |
-| `0x10026b550` | 772 | method | hidden | `fcdlg::FCExpressionPlaybackPage::CheckDependencies()` |
-| `0x10026b854` | 256 | method | hidden | `fcdlg::FCExpressionPlaybackPage::DoDumpItem()` |
-| `0x10026b954` | 20 | method | hidden | `fcdlg::FCExpressionPlaybackPage::OnOK()` |
-| `0x10026b968` | 24 | method | hidden | `fcdlg::FCExpressionPlaybackPage::OnKillActive()` |
-| `0x10026b980` | 900 | method | hidden | `fcdlg::FCExpressionPlaybackPage::ExtractSettings()` |
-| `0x10026bd04` | 64 | method | hidden | `fcdlg::FCExpressionPlaybackPage::OnSetActive()` |
-| `0x10026bd44` | 200 | method | hidden | `fcdlg::FCExpressionPlaybackPage::InstallSettings()` |
-| `0x10026be0c` | 336 | method | hidden | `fcdlg::FCExpressionPlaybackPage::OnMatchTempoCB()` |
-| `0x10026bf5c` | 388 | method | hidden | `fcdlg::FCExpressionPlaybackPage::InstallExprPlaySettings(ExprPlay const&)` |
-| `0x10026c0e0` | 520 | method | hidden | `fcdlg::FCExpressionPlaybackPage::OnInitDialog()` |
-| `0x10026c2e8` | 480 | method | hidden | `fcdlg::FCExpressionPlaybackPage::InitPlaybackControls(ExprPlay const&)` |
-| `0x10026c4c8` | 240 | method | hidden | `fcdlg::FCExpressionPlaybackPage::InitTempoControls(short, ExprPlay const&)` |
-| `0x10026c5b8` | 136 | method | hidden | `fcdlg::FCExpressionPlaybackPage::InitPatchControls(short, ExprPlay const&)` |
-| `0x10026c640` | 104 | method | hidden | `fcdlg::FCExpressionPlaybackPage::InitPercMIDIMapControls(short, ExprPlay const&)` |
-| `0x10026c6a8` | 592 | static initializer | file-local | `__GLOBAL__sub_I_ExpPlaybackPage.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x10026b06c` | 284 | constructor | hidden | `fcdlg::FCExpressionPlaybackPage::FCExpressionPlaybackPage()` | none (constructor) | none |
+| `0x10026b188` | 4 | constructor | hidden | `fcdlg::FCExpressionPlaybackPage::FCExpressionPlaybackPage()` | none (constructor) | none |
+| `0x10026b18c` | 116 | destructor | hidden | `fcdlg::FCExpressionPlaybackPage::~FCExpressionPlaybackPage()` | none (destructor) | none |
+| `0x10026b200` | 4 | destructor | hidden | `fcdlg::FCExpressionPlaybackPage::~FCExpressionPlaybackPage()` | none (destructor) | none |
+| `0x10026b204` | 20 | destructor | hidden | `fcdlg::FCExpressionPlaybackPage::~FCExpressionPlaybackPage()` | none (destructor) | none |
+| `0x10026b218` | 16 | method | hidden | `fcdlg::FCExpressionPlaybackPage::InitPage(TextExpression&, ShapeExpression&, bool&, short)` | — | 1. `TextExpression&`<br>2. `ShapeExpression&`<br>3. `bool&`<br>4. `short` |
+| `0x10026b228` | 4 | method | hidden | `fcdlg::FCExpressionPlaybackPage::DoDataExchange(void*)` | — | 1. `void*` |
+| `0x10026b22c` | 192 | method | hidden | `fcdlg::FCExpressionPlaybackPage::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
+| `0x10026b2ec` | 84 | method | hidden | `fcdlg::FCExpressionPlaybackPage::OnPlaybackTypeSelchange()` | — | none |
+| `0x10026b340` | 60 | method | hidden | `fcdlg::FCExpressionPlaybackPage::OnButtonPress()` | — | none |
+| `0x10026b37c` | 64 | method | hidden | `fcdlg::FCExpressionPlaybackPage::OnCtlSelchange()` | — | none |
+| `0x10026b3bc` | 188 | method | hidden | `fcdlg::FCExpressionPlaybackPage::DoExecShapeSelect()` | — | none |
+| `0x10026b478` | 152 | method | hidden | `fcdlg::FCExpressionPlaybackPage::OnSwingSelchange()` | — | none |
+| `0x10026b510` | 64 | method | hidden | `fcdlg::FCExpressionPlaybackPage::OnCtlEditChange()` | — | none |
+| `0x10026b550` | 772 | method | hidden | `fcdlg::FCExpressionPlaybackPage::CheckDependencies()` | — | none |
+| `0x10026b854` | 256 | method | hidden | `fcdlg::FCExpressionPlaybackPage::DoDumpItem()` | — | none |
+| `0x10026b954` | 20 | method | hidden | `fcdlg::FCExpressionPlaybackPage::OnOK()` | — | none |
+| `0x10026b968` | 24 | method | hidden | `fcdlg::FCExpressionPlaybackPage::OnKillActive()` | — | none |
+| `0x10026b980` | 900 | method | hidden | `fcdlg::FCExpressionPlaybackPage::ExtractSettings()` | — | none |
+| `0x10026bd04` | 64 | method | hidden | `fcdlg::FCExpressionPlaybackPage::OnSetActive()` | — | none |
+| `0x10026bd44` | 200 | method | hidden | `fcdlg::FCExpressionPlaybackPage::InstallSettings()` | — | none |
+| `0x10026be0c` | 336 | method | hidden | `fcdlg::FCExpressionPlaybackPage::OnMatchTempoCB()` | — | none |
+| `0x10026bf5c` | 388 | method | hidden | `fcdlg::FCExpressionPlaybackPage::InstallExprPlaySettings(ExprPlay const&)` | — | 1. `ExprPlay const&` |
+| `0x10026c0e0` | 520 | method | hidden | `fcdlg::FCExpressionPlaybackPage::OnInitDialog()` | — | none |
+| `0x10026c2e8` | 480 | method | hidden | `fcdlg::FCExpressionPlaybackPage::InitPlaybackControls(ExprPlay const&)` | — | 1. `ExprPlay const&` |
+| `0x10026c4c8` | 240 | method | hidden | `fcdlg::FCExpressionPlaybackPage::InitTempoControls(short, ExprPlay const&)` | — | 1. `short`<br>2. `ExprPlay const&` |
+| `0x10026c5b8` | 136 | method | hidden | `fcdlg::FCExpressionPlaybackPage::InitPatchControls(short, ExprPlay const&)` | — | 1. `short`<br>2. `ExprPlay const&` |
+| `0x10026c640` | 104 | method | hidden | `fcdlg::FCExpressionPlaybackPage::InitPercMIDIMapControls(short, ExprPlay const&)` | — | 1. `short`<br>2. `ExprPlay const&` |
+| `0x10026c6a8` | 592 | static initializer | file-local | `__GLOBAL__sub_I_ExpPlaybackPage.cpp` | `void` | none |
 
 ## Data in binary order
 

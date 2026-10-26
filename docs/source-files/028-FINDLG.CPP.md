@@ -13,6 +13,8 @@
 | Linkage | hidden 107, file-local 41 |
 | Main owners | `edlg` 34, `FCSelectRegionDlgController` 21, (unqualified) 13, `edlg::FINDLGSTUFF` 9, `FCMeasNumBar` 7 |
 | Cold parts at the end of the code | 4 (264 bytes) |
+| Signatures | parameter types for 145, return types for 53; see [record layouts](record-layouts.md) |
+| Objective-C classes | [`FCMeasNumBar`](objective-c-classes.md#class-FCMeasNumBar), [`FCSelectRegionDlgController`](objective-c-classes.md#class-FCSelectRegionDlgController) |
 | Data placed here | 51 objects: file-local static 21, qualified variable 4, typeinfo 10, typeinfo name 9, vtable 7 |
 | Data bytes | 802 exact, plus at most 457 more |
 | Exception tables | 21 (668 bytes) |
@@ -22,156 +24,156 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x10007dac0` | 52 | Objective-C method | file-local | `-[FCSelectRegionDlgController initWithWindow:]` |
-| `0x10007daf4` | 52 | Objective-C method | file-local | `-[FCSelectRegionDlgController initWithWindowNibName:]` |
-| `0x10007db28` | 16 | Objective-C method | file-local | `-[FCSelectRegionDlgController setSelectionData:]` |
-| `0x10007db38` | 452 | Objective-C method | file-local | `-[FCSelectRegionDlgController windowDidLoad]` |
-| `0x10007dcfc` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` |
-| `0x10007dd98` | 244 | Objective-C method | file-local | `-[FCSelectRegionDlgController dealloc]` |
-| `0x10007de8c` | 1,260 | Objective-C method | file-local | `-[FCSelectRegionDlgController initialize]` |
-| `0x10007e378` | 468 | Objective-C method | file-local | `-[FCSelectRegionDlgController putStaffNames:itemList:trackType:slot:]` |
-| `0x10007e54c` | 64 | Objective-C method | file-local | `-[FCSelectRegionDlgController getStaffNumber:itemList:]` |
-| `0x10007e58c` | 16 | Objective-C method | file-local | `-[FCSelectRegionDlgController onCancel:]` |
-| `0x10007e59c` | 940 | Objective-C method | file-local | `-[FCSelectRegionDlgController onOK:]` |
-| `0x10007e948` | 168 | Objective-C method | file-local | `-[FCSelectRegionDlgController onStaffPopupValueChanged:]` |
-| `0x10007e9f0` | 568 | Objective-C method | file-local | `-[FCSelectRegionDlgController onEDUCheckValueChanged:]` |
-| `0x10007ec28` | 620 | Objective-C method | file-local | `-[FCSelectRegionDlgController onEDUUnitValueChanged:]` |
-| `0x10007ee94` | 12 | Objective-C method | file-local | `-[FCSelectRegionDlgController onHelp:]` |
-| `0x10007eea0` | 508 | Objective-C method | file-local | `-[FCSelectRegionDlgController controlTextDidChange:]` |
-| `0x10007f09c` | 220 | Objective-C method | file-local | `-[FCSelectRegionDlgController controlTextDidEndEditing:]` |
-| `0x10007f178` | 92 | Objective-C method | file-local | `-[FCSelectRegionDlgController control:didFailToFormatString:errorDescription:]` |
-| `0x10007f1d4` | 16 | Objective-C method | file-local | `-[FCSelectRegionDlgController lastValidStartEDU]` |
-| `0x10007f1e4` | 12 | Objective-C method | file-local | `-[FCSelectRegionDlgController setLastValidStartEDU:]` |
-| `0x10007f1f0` | 16 | Objective-C method | file-local | `-[FCSelectRegionDlgController lastValidEndEDU]` |
-| `0x10007f200` | 12 | Objective-C method | file-local | `-[FCSelectRegionDlgController setLastValidEndEDU:]` |
-| `0x10007f20c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x10007f21c` | 24 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x10007f234` | 12 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x10007f240` | 148 | Objective-C method | file-local | `-[FCMeasNumBar awakeFromNib]` |
-| `0x10007f2d4` | 116 | Objective-C method | file-local | `-[FCMeasNumBar dealloc]` |
-| `0x10007f348` | 2,032 | Objective-C method | file-local | `-[FCMeasNumBar drawRect:]` |
-| `0x10007fb38` | 88 | Objective-C method | file-local | `-[FCMeasNumBar scrollWheel:]` |
-| `0x10007fb90` | 80 | Objective-C method | file-local | `-[FCMeasNumBar scroll:]` |
-| `0x10007fbe0` | 16 | Objective-C method | file-local | `-[FCMeasNumBar synchronizedViewContentBoundsDidChange:]` |
-| `0x10007fbf0` | 16 | Objective-C method | file-local | `-[FCMeasNumBar syncMeasNumBarWithDoc]` |
-| `0x10007fc00` | 268 | constructor | hidden | `FCPSFontStream::FCPSFontStream(__CFString const*)` |
-| `0x10007fd0c` | 4 | constructor | hidden | `FCPSFontStream::FCPSFontStream(__CFString const*)` |
-| `0x10007fd10` | 84 | destructor | hidden | `FCPSFontStream::~FCPSFontStream()` |
-| `0x10007fd64` | 4 | destructor | hidden | `FCPSFontStream::~FCPSFontStream()` |
-| `0x10007fd68` | 128 | method | hidden | `FCPSFontStream::GetGlyphIndices(std::__1::vector<unsigned char, std::__1::allocator<unsigned char>> const&, std::__1::vector<unsigned short, std::__1::allocator<unsigned short>>&) const` |
-| `0x10007fde8` | 140 | library | hidden | `std::__1::vector<unsigned char, std::__1::allocator<unsigned char>>::vector(std::__1::vector<unsigned char, std::__1::allocator<unsigned char>> const&)` |
-| `0x10007fe74` | 64 | library | hidden | `std::__1::vector<unsigned char, std::__1::allocator<unsigned char>>::__vallocate(unsigned long)` |
-| `0x10007feb4` | 84 | library | hidden | `std::__1::__tree<unsigned short, std::__1::less<unsigned short>, std::__1::allocator<unsigned short>>::__insert_node_at(std::__1::__tree_end_node<std::__1::__tree_node_base<void*>*>*, std::__1::__tree_node_base<void*>*&, std::__1::__tree_node_base<void*>*)` |
-| `0x10007ff08` | 144 | library | hidden | `std::__1::vector<unsigned short, std::__1::allocator<unsigned short>>::vector(std::__1::vector<unsigned short, std::__1::allocator<unsigned short>> const&)` |
-| `0x10007ff98` | 268 | C++ function | hidden | `IsEDLG(NSWindow*, EDLG*)` |
-| `0x1000800a4` | 44 | C++ function | hidden | `MakeEDLG(EWND)` |
-| `0x1000800d0` | 4 | library | hidden | `std::__1::stack<EDLG, std::__1::deque<EDLG, std::__1::allocator<EDLG>>>::~stack()` |
-| `0x1000800d4` | 52 | destructor | hidden | `NibNameMap::~NibNameMap()` |
-| `0x100080108` | 96 | method | hidden | `edlg::FINDLGSTUFF::GetEDLGItemPtr(short)` |
-| `0x100080168` | 16 | namespace function | hidden | `edlg::AddToModalDialogStack(EDLG)` |
-| `0x100080178` | 12 | namespace function | hidden | `edlg::RemoveFromModalDialogStack(EDLG)` |
-| `0x100080184` | 516 | namespace function | hidden | `edlg::HandleAutoDismiss(EDLG, unsigned int)` |
-| `0x100080388` | 216 | namespace function | hidden | `edlg::FindFinDlgStuff(EWND)` |
-| `0x100080460` | 160 | namespace function | hidden | `edlg::FindFinDlgStuff(EDLG)` |
-| `0x100080500` | 48 | namespace function | hidden | `edlg::FinaleModalDialogBool(EWND, short, long (*)(EDLG, unsigned int, long, long, void*), void*, int, __CFBundle*)` |
-| `0x100080530` | 80 | namespace function | hidden | `edlg::FinaleModalDialogInt(EWND, short, long (*)(EDLG, unsigned int, long, long, void*), void*, int, __CFBundle*)` |
-| `0x100080580` | 1,592 | namespace function | hidden | `edlg::FinaleModelessDialog(EWND, short, long (*)(EDLG, unsigned int, long, long, void*), void*, int, short, bool, int*, __CFBundle*)` |
-| `0x100080bb8` | 60 | namespace function | hidden | `edlg::FinaleEndDialogBool(EDLG, bool)` |
-| `0x100080bf4` | 328 | namespace function | hidden | `edlg::FinaleEndDialogInt(EDLG, int)` |
-| `0x100080d3c` | 356 | namespace function | file-local | `edlg::DisposeFinaleModelessDialog(edlg::FINDLGSTUFF*, bool)` |
-| `0x100080ea0` | 84 | namespace function | hidden | `edlg::IsDialogExiting(EDLG)` |
-| `0x100080ef4` | 8 | namespace function | hidden | `edlg::SetEDLGTimer(ECNTL, short, unsigned int)` |
-| `0x100080efc` | 92 | namespace function | hidden | `edlg::SetEDLGTimer(EWND, short, unsigned int)` |
-| `0x100080f58` | 24 | namespace function | hidden | `edlg::SetEDLGTimer(EDLG, short, unsigned int)` |
-| `0x100080f70` | 8 | namespace function | hidden | `edlg::KillEDLGTimer(ECNTL, short)` |
-| `0x100080f78` | 8 | namespace function | hidden | `edlg::KillEDLGTimer(EWND, short)` |
-| `0x100080f80` | 20 | namespace function | hidden | `edlg::KillEDLGTimer(EDLG, short)` |
-| `0x100080f94` | 40 | C++ function | hidden | `PostWndMessage(EWND, unsigned int, long, long)` |
-| `0x100080fbc` | 88 | C++ function | hidden | `SendWndMessage(EWND, unsigned int, long, long)` |
-| `0x100081014` | 60 | C++ function | hidden | `PostDlgMessage(EDLG, unsigned int, long, long)` |
-| `0x100081050` | 124 | C++ function | hidden | `SendDlgMessage(EDLG, unsigned int, long, long)` |
-| `0x1000810cc` | 92 | namespace function | hidden | `edlg::IsFinaleMovableModalDialog(EWND)` |
-| `0x100081128` | 468 | C++ function | hidden | `CallDlgProc(edlg::FINDLGSTUFF*, unsigned int, long, long)` |
-| `0x1000812fc` | 120 | namespace function | hidden | `edlg::SendFocusMessage(unsigned int, long, long)` |
-| `0x100081374` | 48 | namespace function | hidden | `edlg::IsFinaleDialog(EWND)` |
-| `0x1000813a4` | 1,060 | namespace function | hidden | `edlg::CheckEncoding(EDLG)` |
-| `0x1000817c8` | 1,980 | namespace function | file-local | `edlg::DefDlgProc(EDLG, unsigned int, long, long)` |
-| `0x100081f84` | 236 | namespace function | file-local | `edlg::GenericCallBack(EDLG, unsigned int, long, long, void*)` |
-| `0x100082070` | 168 | method | hidden | `NibNameMap::GetNibNameFromID(short)` |
-| `0x100082118` | 144 | namespace function | file-local | `edlg::RemoveFromDlgStuffChain(edlg::FINDLGSTUFF*)` |
-| `0x1000821a8` | 400 | C++ function | hidden | `ProcessDlgSelect(EDLG, short)` |
-| `0x100082338` | 68 | namespace function | hidden | `edlg::GetDialogData(EDLG)` |
-| `0x10008237c` | 116 | namespace function | hidden | `edlg::EndFinaleModelessDialog(EDLG)` |
-| `0x1000823f0` | 80 | C++ function | hidden | `SetEDLGFocusItem(EDLG, short)` |
-| `0x100082440` | 180 | method | hidden | `edlg::FINDLGSTUFF::AppendEDLGItemList(short)` |
-| `0x1000824f4` | 600 | method | hidden | `edlg::FINDLGSTUFF::InitEDLGItem(short)` |
-| `0x10008274c` | 68 | method | hidden | `edlg::FINDLGSTUFF::ShortenEDLGItemList(short)` |
-| `0x100082790` | 172 | template instantiation | hidden | `PTRLIST<edlg::EDLGItem>::DeleteItems(int, int)` |
-| `0x10008283c` | 368 | method | hidden | `edlg::FINDLGSTUFF::SetRadioButton(short)` |
-| `0x1000829ac` | 312 | method | hidden | `edlg::FINDLGSTUFF::WhichRadioIsChecked(unsigned short)` |
-| `0x100082ae4` | 200 | method | hidden | `edlg::FINDLGSTUFF::GetHelpItemID()` |
-| `0x100082bac` | 212 | method | hidden | `edlg::FINDLGSTUFF::GetAutoGeneratedRadioGroupNum()` |
-| `0x100082c80` | 124 | namespace function | hidden | `edlg::SetEDLGItemTextLimit(EDLG, short, short)` |
-| `0x100082cfc` | 124 | namespace function | hidden | `edlg::SetEDLGItemRadioGroupNum(EDLG, short, unsigned short)` |
-| `0x100082d78` | 120 | namespace function | hidden | `edlg::GetEDLGItemRadioGroupNum(EDLG, short)` |
-| `0x100082df0` | 160 | namespace function | hidden | `edlg::SetEDLGItemAutoCheck(EDLG, short, bool)` |
-| `0x100082e90` | 140 | namespace function | hidden | `edlg::GetDlgItemWantsFocus(EDLG, short)` |
-| `0x100082f1c` | 500 | namespace function | hidden | `edlg::FindFocusableItemNext(EDLG, short)` |
-| `0x100083110` | 124 | method | hidden | `edlg::EDLGItem::GetWantsFocus(EDLG)` |
-| `0x10008318c` | 40 | method | hidden | `edlg::DlgCBItem::ProcessEDLGItemHit(edlg::FINDLGSTUFF&, short)` |
-| `0x1000831b4` | 76 | method | hidden | `edlg::DlgRadioItem::ProcessEDLGItemHit(edlg::FINDLGSTUFF&, short)` |
-| `0x100083200` | 4 | destructor | hidden | `edlg::EDLGItem::~EDLGItem()` |
-| `0x100083204` | 4 | destructor | hidden | `edlg::EDLGItem::~EDLGItem()` |
-| `0x100083208` | 8 | method | hidden | `edlg::EDLGItem::ProcessEDLGItemHit(edlg::FINDLGSTUFF&, short)` |
-| `0x100083210` | 8 | method | hidden | `edlg::EDLGItem::EDLGItemProc(EDLG, unsigned int, long, long)` |
-| `0x100083218` | 56 | method | hidden | `edlg::EDLGItem::Clone() const` |
-| `0x100083250` | 4 | destructor | hidden | `edlg::DlgRadioItem::~DlgRadioItem()` |
-| `0x100083254` | 4 | destructor | hidden | `edlg::DlgRadioItem::~DlgRadioItem()` |
-| `0x100083258` | 64 | method | hidden | `edlg::DlgRadioItem::Clone() const` |
-| `0x100083298` | 72 | library | hidden | `std::__1::__deque_base<EDLG, std::__1::allocator<EDLG>>::~__deque_base()` |
-| `0x1000832e0` | 256 | library | hidden | `std::__1::__deque_base<EDLG, std::__1::allocator<EDLG>>::clear()` |
-| `0x1000833e0` | 76 | library | hidden | `std::__1::__split_buffer<EDLG*, std::__1::allocator<EDLG*>>::~__split_buffer()` |
-| `0x10008342c` | 9,332 | constructor | hidden | `NibNameMap::NibNameMap()` |
-| `0x1000858a0` | 132 | method | hidden | `NibNameMap::AddNibNameToMap(short, char const*)` |
-| `0x100085924` | 52 | destructor | hidden | `NibNameMap::~NibNameMap()` |
-| `0x100085958` | 216 | library | hidden | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<short const, FinUString>, std::__1::__tree_node<std::__1::__value_type<short const, FinUString>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<short const, FinUString>, std::__1::__map_value_compare<short const, std::__1::__value_type<short const, FinUString>, std::__1::less<short const>, true>, std::__1::allocator<std::__1::__value_type<short const, FinUString>>>::__emplace_unique_key_args<short, std::__1::piecewise_construct_t const&, std::__1::tuple<short const&>, std::__1::tuple<>>(short const&, std::__1::piecewise_construct_t const&, std::__1::tuple<short const&>&&, std::__1::tuple<>&&)` |
-| `0x100085a30` | 108 | library | hidden | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<short const, FinUString>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<short const, FinUString>, void*>>>> std::__1::__tree<std::__1::__value_type<short const, FinUString>, std::__1::__map_value_compare<short const, std::__1::__value_type<short const, FinUString>, std::__1::less<short const>, true>, std::__1::allocator<std::__1::__value_type<short const, FinUString>>>::__construct_node<std::__1::piecewise_construct_t const&, std::__1::tuple<short const&>, std::__1::tuple<>>(std::__1::piecewise_construct_t const&, std::__1::tuple<short const&>&&, std::__1::tuple<>&&)` |
-| `0x100085a9c` | 84 | library | hidden | `std::__1::__tree<std::__1::__value_type<short const, FinUString>, std::__1::__map_value_compare<short const, std::__1::__value_type<short const, FinUString>, std::__1::less<short const>, true>, std::__1::allocator<std::__1::__value_type<short const, FinUString>>>::__insert_node_at(std::__1::__tree_end_node<std::__1::__tree_node_base<void*>*>*, std::__1::__tree_node_base<void*>*&, std::__1::__tree_node_base<void*>*)` |
-| `0x100085af0` | 68 | library | file-local | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<short const, FinUString>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<short const, FinUString>, void*>>>>::~unique_ptr()` |
-| `0x100085b34` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` |
-| `0x100085b7c` | 44 | library | file-local | `std::length_error::length_error(char const*)` |
-| `0x100085ba8` | 72 | library | hidden | `std::__1::__tree<std::__1::__value_type<short const, FinUString>, std::__1::__map_value_compare<short const, std::__1::__value_type<short const, FinUString>, std::__1::less<short const>, true>, std::__1::allocator<std::__1::__value_type<short const, FinUString>>>::destroy(std::__1::__tree_node<std::__1::__value_type<short const, FinUString>, void*>*)` |
-| `0x100085bf0` | 4 | destructor | hidden | `PTRLIST<edlg::EDLGItem>::~PTRLIST()` |
-| `0x100085bf4` | 20 | destructor | hidden | `PTRLIST<edlg::EDLGItem>::~PTRLIST()` |
-| `0x100085c08` | 132 | template instantiation | hidden | `PTRLIST<edlg::EDLGItem>::SetSize(int)` |
-| `0x100085c8c` | 60 | destructor | hidden | `FinVector<edlg::EDLGItem*>::~FinVector()` |
-| `0x100085cc8` | 60 | destructor | hidden | `FinVector<edlg::EDLGItem*>::~FinVector()` |
-| `0x100085d04` | 12 | template instantiation | hidden | `FinVector<edlg::EDLGItem*>::SetSize(int)` |
-| `0x100085d10` | 60 | destructor | hidden | `FinVector<edlg::EDLGItem*>::~FinVector()` |
-| `0x100085d4c` | 44 | library | hidden | `std::__1::vector<edlg::EDLGItem*, std::__1::allocator<edlg::EDLGItem*>>::resize(unsigned long)` |
-| `0x100085d78` | 272 | library | hidden | `std::__1::vector<edlg::EDLGItem*, std::__1::allocator<edlg::EDLGItem*>>::__append(unsigned long)` |
-| `0x100085e88` | 100 | destructor | hidden | `PTRLIST<edlg::EDLGItem>::~PTRLIST()` |
-| `0x100085eec` | 76 | destructor | hidden | `edlg::FINDLGSTUFF::~FINDLGSTUFF()` |
-| `0x100085f38` | 88 | namespace function | file-local | `edlg::GetDialogCallbackItem(short, edlg::FINDLGSTUFF&)` |
-| `0x100085f90` | 4 | destructor | hidden | `edlg::DlgCheckBoxDialogItem::~DlgCheckBoxDialogItem()` |
-| `0x100085f94` | 4 | destructor | hidden | `edlg::DlgCheckBoxDialogItem::~DlgCheckBoxDialogItem()` |
-| `0x100085f98` | 64 | method | hidden | `edlg::DlgCheckBoxDialogItem::Clone() const` |
-| `0x100085fd8` | 4 | destructor | hidden | `edlg::DlgEditTextDialogItem::~DlgEditTextDialogItem()` |
-| `0x100085fdc` | 4 | destructor | hidden | `edlg::DlgEditTextDialogItem::~DlgEditTextDialogItem()` |
-| `0x100085fe0` | 72 | method | hidden | `edlg::DlgEditTextDialogItem::Clone() const` |
-| `0x100086028` | 184 | library | hidden | `std::__1::deque<EDLG, std::__1::allocator<EDLG>>::push_back(EDLG const&)` |
-| `0x1000860e0` | 808 | library | hidden | `std::__1::deque<EDLG, std::__1::allocator<EDLG>>::__add_back_capacity()` |
-| `0x100086408` | 292 | library | hidden | `std::__1::__split_buffer<EDLG*, std::__1::allocator<EDLG*>>::push_back(EDLG*&&)` |
-| `0x10008652c` | 296 | library | hidden | `std::__1::__split_buffer<EDLG*, std::__1::allocator<EDLG*>>::push_front(EDLG*&&)` |
-| `0x100086654` | 292 | library | hidden | `std::__1::__split_buffer<EDLG*, std::__1::allocator<EDLG*>&>::push_back(EDLG*&&)` |
-| `0x100086778` | 296 | library | hidden | `std::__1::__split_buffer<EDLG*, std::__1::allocator<EDLG*>&>::push_front(EDLG* const&)` |
-| `0x1000868a0` | 104 | library | hidden | `std::__1::deque<EDLG, std::__1::allocator<EDLG>>::pop_back()` |
-| `0x100086908` | 476 | template instantiation | hidden | `FinVector<edlg::EDLGItem*>::InsertItem(int, edlg::EDLGItem* const&)` |
-| `0x100086ae4` | 588 | library | hidden | `std::__1::vector<edlg::EDLGItem*, std::__1::allocator<edlg::EDLGItem*>>::insert(std::__1::__wrap_iter<edlg::EDLGItem* const*>, edlg::EDLGItem* const&)` |
-| `0x100086d30` | 180 | library | hidden | `std::__1::vector<edlg::EDLGItem*, std::__1::allocator<edlg::EDLGItem*>>::__swap_out_circular_buffer(std::__1::__split_buffer<edlg::EDLGItem*, std::__1::allocator<edlg::EDLGItem*>&>&, edlg::EDLGItem**)` |
-| `0x100086de4` | 656 | static initializer | file-local | `__GLOBAL__sub_I_FINDLG.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x10007dac0` | 52 | Objective-C method | file-local | `-[FCSelectRegionDlgController initWithWindow:]` | `id` | initWithWindow: `id` |
+| `0x10007daf4` | 52 | Objective-C method | file-local | `-[FCSelectRegionDlgController initWithWindowNibName:]` | `id` | initWithWindowNibName: `id` |
+| `0x10007db28` | 16 | Objective-C method | file-local | `-[FCSelectRegionDlgController setSelectionData:]` | `void` | setSelectionData: `struct SETSEL_DATA *` (layout: [SETSEL_DATA](record-layouts.md#layout-SETSEL_DATA)) |
+| `0x10007db38` | 452 | Objective-C method | file-local | `-[FCSelectRegionDlgController windowDidLoad]` | `void` | none |
+| `0x10007dcfc` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` |
+| `0x10007dd98` | 244 | Objective-C method | file-local | `-[FCSelectRegionDlgController dealloc]` | `void` | none |
+| `0x10007de8c` | 1,260 | Objective-C method | file-local | `-[FCSelectRegionDlgController initialize]` | `void` | none |
+| `0x10007e378` | 468 | Objective-C method | file-local | `-[FCSelectRegionDlgController putStaffNames:itemList:trackType:slot:]` | `void` | putStaffNames: `id`<br>itemList: `unsigned short`<br>trackType: `int`<br>slot: `short` |
+| `0x10007e54c` | 64 | Objective-C method | file-local | `-[FCSelectRegionDlgController getStaffNumber:itemList:]` | `short` | getStaffNumber: `id`<br>itemList: `unsigned short` |
+| `0x10007e58c` | 16 | Objective-C method | file-local | `-[FCSelectRegionDlgController onCancel:]` | `void` | onCancel: `id` |
+| `0x10007e59c` | 940 | Objective-C method | file-local | `-[FCSelectRegionDlgController onOK:]` | `void` | onOK: `id` |
+| `0x10007e948` | 168 | Objective-C method | file-local | `-[FCSelectRegionDlgController onStaffPopupValueChanged:]` | `void` | onStaffPopupValueChanged: `id` |
+| `0x10007e9f0` | 568 | Objective-C method | file-local | `-[FCSelectRegionDlgController onEDUCheckValueChanged:]` | `void` | onEDUCheckValueChanged: `id` |
+| `0x10007ec28` | 620 | Objective-C method | file-local | `-[FCSelectRegionDlgController onEDUUnitValueChanged:]` | `void` | onEDUUnitValueChanged: `id` |
+| `0x10007ee94` | 12 | Objective-C method | file-local | `-[FCSelectRegionDlgController onHelp:]` | `void` | onHelp: `id` |
+| `0x10007eea0` | 508 | Objective-C method | file-local | `-[FCSelectRegionDlgController controlTextDidChange:]` | `void` | controlTextDidChange: `id` |
+| `0x10007f09c` | 220 | Objective-C method | file-local | `-[FCSelectRegionDlgController controlTextDidEndEditing:]` | `void` | controlTextDidEndEditing: `id` |
+| `0x10007f178` | 92 | Objective-C method | file-local | `-[FCSelectRegionDlgController control:didFailToFormatString:errorDescription:]` | `bool` | control: `id`<br>didFailToFormatString: `id`<br>errorDescription: `id` |
+| `0x10007f1d4` | 16 | Objective-C method | file-local | `-[FCSelectRegionDlgController lastValidStartEDU]` | `id` | none |
+| `0x10007f1e4` | 12 | Objective-C method | file-local | `-[FCSelectRegionDlgController setLastValidStartEDU:]` | `void` | setLastValidStartEDU: `id` |
+| `0x10007f1f0` | 16 | Objective-C method | file-local | `-[FCSelectRegionDlgController lastValidEndEDU]` | `id` | none |
+| `0x10007f200` | 12 | Objective-C method | file-local | `-[FCSelectRegionDlgController setLastValidEndEDU:]` | `void` | setLastValidEndEDU: `id` |
+| `0x10007f20c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x10007f21c` | 24 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x10007f234` | 12 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x10007f240` | 148 | Objective-C method | file-local | `-[FCMeasNumBar awakeFromNib]` | `void` | none |
+| `0x10007f2d4` | 116 | Objective-C method | file-local | `-[FCMeasNumBar dealloc]` | `void` | none |
+| `0x10007f348` | 2,032 | Objective-C method | file-local | `-[FCMeasNumBar drawRect:]` | `void` | drawRect: `struct CGRect` (layout: [CGRect](record-layouts.md#layout-CGRect)) |
+| `0x10007fb38` | 88 | Objective-C method | file-local | `-[FCMeasNumBar scrollWheel:]` | `void` | scrollWheel: `id` |
+| `0x10007fb90` | 80 | Objective-C method | file-local | `-[FCMeasNumBar scroll:]` | `void` | scroll: `short` |
+| `0x10007fbe0` | 16 | Objective-C method | file-local | `-[FCMeasNumBar synchronizedViewContentBoundsDidChange:]` | `void` | synchronizedViewContentBoundsDidChange: `id` |
+| `0x10007fbf0` | 16 | Objective-C method | file-local | `-[FCMeasNumBar syncMeasNumBarWithDoc]` | `void` | none |
+| `0x10007fc00` | 268 | constructor | hidden | `FCPSFontStream::FCPSFontStream(__CFString const*)` | none (constructor) | 1. `__CFString const*` |
+| `0x10007fd0c` | 4 | constructor | hidden | `FCPSFontStream::FCPSFontStream(__CFString const*)` | none (constructor) | 1. `__CFString const*` |
+| `0x10007fd10` | 84 | destructor | hidden | `FCPSFontStream::~FCPSFontStream()` | none (destructor) | none |
+| `0x10007fd64` | 4 | destructor | hidden | `FCPSFontStream::~FCPSFontStream()` | none (destructor) | none |
+| `0x10007fd68` | 128 | method | hidden | `FCPSFontStream::GetGlyphIndices(std::__1::vector<unsigned char, std::__1::allocator<unsigned char>> const&, std::__1::vector<unsigned short, std::__1::allocator<unsigned short>>&) const` | — | 1. `std::__1::vector<unsigned char, std::__1::allocator<unsigned char>> const&`<br>2. `std::__1::vector<unsigned short, std::__1::allocator<unsigned short>>&`<br>qualifier `const` |
+| `0x10007fde8` | 140 | library | hidden | `std::__1::vector<unsigned char, std::__1::allocator<unsigned char>>::vector(std::__1::vector<unsigned char, std::__1::allocator<unsigned char>> const&)` | — | 1. `std::__1::vector<unsigned char, std::__1::allocator<unsigned char>> const&` |
+| `0x10007fe74` | 64 | library | hidden | `std::__1::vector<unsigned char, std::__1::allocator<unsigned char>>::__vallocate(unsigned long)` | — | 1. `unsigned long` |
+| `0x10007feb4` | 84 | library | hidden | `std::__1::__tree<unsigned short, std::__1::less<unsigned short>, std::__1::allocator<unsigned short>>::__insert_node_at(std::__1::__tree_end_node<std::__1::__tree_node_base<void*>*>*, std::__1::__tree_node_base<void*>*&, std::__1::__tree_node_base<void*>*)` | — | 1. `std::__1::__tree_end_node<std::__1::__tree_node_base<void*>*>*`<br>2. `std::__1::__tree_node_base<void*>*&`<br>3. `std::__1::__tree_node_base<void*>*` |
+| `0x10007ff08` | 144 | library | hidden | `std::__1::vector<unsigned short, std::__1::allocator<unsigned short>>::vector(std::__1::vector<unsigned short, std::__1::allocator<unsigned short>> const&)` | — | 1. `std::__1::vector<unsigned short, std::__1::allocator<unsigned short>> const&` |
+| `0x10007ff98` | 268 | C++ function | hidden | `IsEDLG(NSWindow*, EDLG*)` | — | 1. `NSWindow*`<br>2. `EDLG*` (layout: [EDLG](record-layouts.md#layout-EDLG)) |
+| `0x1000800a4` | 44 | C++ function | hidden | `MakeEDLG(EWND)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
+| `0x1000800d0` | 4 | library | hidden | `std::__1::stack<EDLG, std::__1::deque<EDLG, std::__1::allocator<EDLG>>>::~stack()` | — | none |
+| `0x1000800d4` | 52 | destructor | hidden | `NibNameMap::~NibNameMap()` | none (destructor) | none |
+| `0x100080108` | 96 | method | hidden | `edlg::FINDLGSTUFF::GetEDLGItemPtr(short)` | — | 1. `short` |
+| `0x100080168` | 16 | namespace function | hidden | `edlg::AddToModalDialogStack(EDLG)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG)) |
+| `0x100080178` | 12 | namespace function | hidden | `edlg::RemoveFromModalDialogStack(EDLG)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG)) |
+| `0x100080184` | 516 | namespace function | hidden | `edlg::HandleAutoDismiss(EDLG, unsigned int)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int` |
+| `0x100080388` | 216 | namespace function | hidden | `edlg::FindFinDlgStuff(EWND)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
+| `0x100080460` | 160 | namespace function | hidden | `edlg::FindFinDlgStuff(EDLG)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG)) |
+| `0x100080500` | 48 | namespace function | hidden | `edlg::FinaleModalDialogBool(EWND, short, long (*)(EDLG, unsigned int, long, long, void*), void*, int, __CFBundle*)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `short`<br>3. `long (*)(EDLG, unsigned int, long, long, void*)` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>4. `void*`<br>5. `int`<br>6. `__CFBundle*` |
+| `0x100080530` | 80 | namespace function | hidden | `edlg::FinaleModalDialogInt(EWND, short, long (*)(EDLG, unsigned int, long, long, void*), void*, int, __CFBundle*)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `short`<br>3. `long (*)(EDLG, unsigned int, long, long, void*)` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>4. `void*`<br>5. `int`<br>6. `__CFBundle*` |
+| `0x100080580` | 1,592 | namespace function | hidden | `edlg::FinaleModelessDialog(EWND, short, long (*)(EDLG, unsigned int, long, long, void*), void*, int, short, bool, int*, __CFBundle*)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `short`<br>3. `long (*)(EDLG, unsigned int, long, long, void*)` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>4. `void*`<br>5. `int`<br>6. `short`<br>7. `bool`<br>8. `int*`<br>9. `__CFBundle*` |
+| `0x100080bb8` | 60 | namespace function | hidden | `edlg::FinaleEndDialogBool(EDLG, bool)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `bool` |
+| `0x100080bf4` | 328 | namespace function | hidden | `edlg::FinaleEndDialogInt(EDLG, int)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `int` |
+| `0x100080d3c` | 356 | namespace function | file-local | `edlg::DisposeFinaleModelessDialog(edlg::FINDLGSTUFF*, bool)` | — | 1. `edlg::FINDLGSTUFF*`<br>2. `bool` |
+| `0x100080ea0` | 84 | namespace function | hidden | `edlg::IsDialogExiting(EDLG)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG)) |
+| `0x100080ef4` | 8 | namespace function | hidden | `edlg::SetEDLGTimer(ECNTL, short, unsigned int)` | — | 1. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL))<br>2. `short`<br>3. `unsigned int` |
+| `0x100080efc` | 92 | namespace function | hidden | `edlg::SetEDLGTimer(EWND, short, unsigned int)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `short`<br>3. `unsigned int` |
+| `0x100080f58` | 24 | namespace function | hidden | `edlg::SetEDLGTimer(EDLG, short, unsigned int)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `unsigned int` |
+| `0x100080f70` | 8 | namespace function | hidden | `edlg::KillEDLGTimer(ECNTL, short)` | — | 1. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL))<br>2. `short` |
+| `0x100080f78` | 8 | namespace function | hidden | `edlg::KillEDLGTimer(EWND, short)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `short` |
+| `0x100080f80` | 20 | namespace function | hidden | `edlg::KillEDLGTimer(EDLG, short)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short` |
+| `0x100080f94` | 40 | C++ function | hidden | `PostWndMessage(EWND, unsigned int, long, long)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `unsigned int`<br>3. `long`<br>4. `long` |
+| `0x100080fbc` | 88 | C++ function | hidden | `SendWndMessage(EWND, unsigned int, long, long)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `unsigned int`<br>3. `long`<br>4. `long` |
+| `0x100081014` | 60 | C++ function | hidden | `PostDlgMessage(EDLG, unsigned int, long, long)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long` |
+| `0x100081050` | 124 | C++ function | hidden | `SendDlgMessage(EDLG, unsigned int, long, long)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long` |
+| `0x1000810cc` | 92 | namespace function | hidden | `edlg::IsFinaleMovableModalDialog(EWND)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
+| `0x100081128` | 468 | C++ function | hidden | `CallDlgProc(edlg::FINDLGSTUFF*, unsigned int, long, long)` | — | 1. `edlg::FINDLGSTUFF*`<br>2. `unsigned int`<br>3. `long`<br>4. `long` |
+| `0x1000812fc` | 120 | namespace function | hidden | `edlg::SendFocusMessage(unsigned int, long, long)` | — | 1. `unsigned int`<br>2. `long`<br>3. `long` |
+| `0x100081374` | 48 | namespace function | hidden | `edlg::IsFinaleDialog(EWND)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
+| `0x1000813a4` | 1,060 | namespace function | hidden | `edlg::CheckEncoding(EDLG)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG)) |
+| `0x1000817c8` | 1,980 | namespace function | file-local | `edlg::DefDlgProc(EDLG, unsigned int, long, long)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long` |
+| `0x100081f84` | 236 | namespace function | file-local | `edlg::GenericCallBack(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x100082070` | 168 | method | hidden | `NibNameMap::GetNibNameFromID(short)` | — | 1. `short` |
+| `0x100082118` | 144 | namespace function | file-local | `edlg::RemoveFromDlgStuffChain(edlg::FINDLGSTUFF*)` | — | 1. `edlg::FINDLGSTUFF*` |
+| `0x1000821a8` | 400 | C++ function | hidden | `ProcessDlgSelect(EDLG, short)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short` |
+| `0x100082338` | 68 | namespace function | hidden | `edlg::GetDialogData(EDLG)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG)) |
+| `0x10008237c` | 116 | namespace function | hidden | `edlg::EndFinaleModelessDialog(EDLG)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG)) |
+| `0x1000823f0` | 80 | C++ function | hidden | `SetEDLGFocusItem(EDLG, short)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short` |
+| `0x100082440` | 180 | method | hidden | `edlg::FINDLGSTUFF::AppendEDLGItemList(short)` | — | 1. `short` |
+| `0x1000824f4` | 600 | method | hidden | `edlg::FINDLGSTUFF::InitEDLGItem(short)` | — | 1. `short` |
+| `0x10008274c` | 68 | method | hidden | `edlg::FINDLGSTUFF::ShortenEDLGItemList(short)` | — | 1. `short` |
+| `0x100082790` | 172 | template instantiation | hidden | `PTRLIST<edlg::EDLGItem>::DeleteItems(int, int)` | — | 1. `int`<br>2. `int` |
+| `0x10008283c` | 368 | method | hidden | `edlg::FINDLGSTUFF::SetRadioButton(short)` | — | 1. `short` |
+| `0x1000829ac` | 312 | method | hidden | `edlg::FINDLGSTUFF::WhichRadioIsChecked(unsigned short)` | — | 1. `unsigned short` |
+| `0x100082ae4` | 200 | method | hidden | `edlg::FINDLGSTUFF::GetHelpItemID()` | — | none |
+| `0x100082bac` | 212 | method | hidden | `edlg::FINDLGSTUFF::GetAutoGeneratedRadioGroupNum()` | — | none |
+| `0x100082c80` | 124 | namespace function | hidden | `edlg::SetEDLGItemTextLimit(EDLG, short, short)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `short` |
+| `0x100082cfc` | 124 | namespace function | hidden | `edlg::SetEDLGItemRadioGroupNum(EDLG, short, unsigned short)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `unsigned short` |
+| `0x100082d78` | 120 | namespace function | hidden | `edlg::GetEDLGItemRadioGroupNum(EDLG, short)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short` |
+| `0x100082df0` | 160 | namespace function | hidden | `edlg::SetEDLGItemAutoCheck(EDLG, short, bool)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `bool` |
+| `0x100082e90` | 140 | namespace function | hidden | `edlg::GetDlgItemWantsFocus(EDLG, short)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short` |
+| `0x100082f1c` | 500 | namespace function | hidden | `edlg::FindFocusableItemNext(EDLG, short)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short` |
+| `0x100083110` | 124 | method | hidden | `edlg::EDLGItem::GetWantsFocus(EDLG)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG)) |
+| `0x10008318c` | 40 | method | hidden | `edlg::DlgCBItem::ProcessEDLGItemHit(edlg::FINDLGSTUFF&, short)` | — | 1. `edlg::FINDLGSTUFF&`<br>2. `short` |
+| `0x1000831b4` | 76 | method | hidden | `edlg::DlgRadioItem::ProcessEDLGItemHit(edlg::FINDLGSTUFF&, short)` | — | 1. `edlg::FINDLGSTUFF&`<br>2. `short` |
+| `0x100083200` | 4 | destructor | hidden | `edlg::EDLGItem::~EDLGItem()` | none (destructor) | none |
+| `0x100083204` | 4 | destructor | hidden | `edlg::EDLGItem::~EDLGItem()` | none (destructor) | none |
+| `0x100083208` | 8 | method | hidden | `edlg::EDLGItem::ProcessEDLGItemHit(edlg::FINDLGSTUFF&, short)` | — | 1. `edlg::FINDLGSTUFF&`<br>2. `short` |
+| `0x100083210` | 8 | method | hidden | `edlg::EDLGItem::EDLGItemProc(EDLG, unsigned int, long, long)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long` |
+| `0x100083218` | 56 | method | hidden | `edlg::EDLGItem::Clone() const` | — | none<br>qualifier `const` |
+| `0x100083250` | 4 | destructor | hidden | `edlg::DlgRadioItem::~DlgRadioItem()` | none (destructor) | none |
+| `0x100083254` | 4 | destructor | hidden | `edlg::DlgRadioItem::~DlgRadioItem()` | none (destructor) | none |
+| `0x100083258` | 64 | method | hidden | `edlg::DlgRadioItem::Clone() const` | — | none<br>qualifier `const` |
+| `0x100083298` | 72 | library | hidden | `std::__1::__deque_base<EDLG, std::__1::allocator<EDLG>>::~__deque_base()` | — | none |
+| `0x1000832e0` | 256 | library | hidden | `std::__1::__deque_base<EDLG, std::__1::allocator<EDLG>>::clear()` | — | none |
+| `0x1000833e0` | 76 | library | hidden | `std::__1::__split_buffer<EDLG*, std::__1::allocator<EDLG*>>::~__split_buffer()` | — | none |
+| `0x10008342c` | 9,332 | constructor | hidden | `NibNameMap::NibNameMap()` | none (constructor) | none |
+| `0x1000858a0` | 132 | method | hidden | `NibNameMap::AddNibNameToMap(short, char const*)` | — | 1. `short`<br>2. `char const*` |
+| `0x100085924` | 52 | destructor | hidden | `NibNameMap::~NibNameMap()` | none (destructor) | none |
+| `0x100085958` | 216 | library | hidden | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<short const, FinUString>, std::__1::__tree_node<std::__1::__value_type<short const, FinUString>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<short const, FinUString>, std::__1::__map_value_compare<short const, std::__1::__value_type<short const, FinUString>, std::__1::less<short const>, true>, std::__1::allocator<std::__1::__value_type<short const, FinUString>>>::__emplace_unique_key_args<short, std::__1::piecewise_construct_t const&, std::__1::tuple<short const&>, std::__1::tuple<>>(short const&, std::__1::piecewise_construct_t const&, std::__1::tuple<short const&>&&, std::__1::tuple<>&&)` | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<short const, FinUString>, std::__1::__tree_node<std::__1::__value_type<short const, FinUString>, void*>*, long>, bool>` (layout: [FinUString](record-layouts.md#layout-FinUString)) | 1. `short const&`<br>2. `std::__1::piecewise_construct_t const&`<br>3. `std::__1::tuple<short const&>&&`<br>4. `std::__1::tuple<>&&` |
+| `0x100085a30` | 108 | library | hidden | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<short const, FinUString>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<short const, FinUString>, void*>>>> std::__1::__tree<std::__1::__value_type<short const, FinUString>, std::__1::__map_value_compare<short const, std::__1::__value_type<short const, FinUString>, std::__1::less<short const>, true>, std::__1::allocator<std::__1::__value_type<short const, FinUString>>>::__construct_node<std::__1::piecewise_construct_t const&, std::__1::tuple<short const&>, std::__1::tuple<>>(std::__1::piecewise_construct_t const&, std::__1::tuple<short const&>&&, std::__1::tuple<>&&)` | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<short const, FinUString>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<short const, FinUString>, void*>>>>` (layout: [FinUString](record-layouts.md#layout-FinUString)) | 1. `std::__1::piecewise_construct_t const&`<br>2. `std::__1::tuple<short const&>&&`<br>3. `std::__1::tuple<>&&` |
+| `0x100085a9c` | 84 | library | hidden | `std::__1::__tree<std::__1::__value_type<short const, FinUString>, std::__1::__map_value_compare<short const, std::__1::__value_type<short const, FinUString>, std::__1::less<short const>, true>, std::__1::allocator<std::__1::__value_type<short const, FinUString>>>::__insert_node_at(std::__1::__tree_end_node<std::__1::__tree_node_base<void*>*>*, std::__1::__tree_node_base<void*>*&, std::__1::__tree_node_base<void*>*)` | — | 1. `std::__1::__tree_end_node<std::__1::__tree_node_base<void*>*>*`<br>2. `std::__1::__tree_node_base<void*>*&`<br>3. `std::__1::__tree_node_base<void*>*` |
+| `0x100085af0` | 68 | library | file-local | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<short const, FinUString>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<short const, FinUString>, void*>>>>::~unique_ptr()` | — | none |
+| `0x100085b34` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` | — | 1. `char const*` |
+| `0x100085b7c` | 44 | library | file-local | `std::length_error::length_error(char const*)` | — | 1. `char const*` |
+| `0x100085ba8` | 72 | library | hidden | `std::__1::__tree<std::__1::__value_type<short const, FinUString>, std::__1::__map_value_compare<short const, std::__1::__value_type<short const, FinUString>, std::__1::less<short const>, true>, std::__1::allocator<std::__1::__value_type<short const, FinUString>>>::destroy(std::__1::__tree_node<std::__1::__value_type<short const, FinUString>, void*>*)` | — | 1. `std::__1::__tree_node<std::__1::__value_type<short const, FinUString>, void*>*` (layout: [FinUString](record-layouts.md#layout-FinUString)) |
+| `0x100085bf0` | 4 | destructor | hidden | `PTRLIST<edlg::EDLGItem>::~PTRLIST()` | none (destructor) | none |
+| `0x100085bf4` | 20 | destructor | hidden | `PTRLIST<edlg::EDLGItem>::~PTRLIST()` | none (destructor) | none |
+| `0x100085c08` | 132 | template instantiation | hidden | `PTRLIST<edlg::EDLGItem>::SetSize(int)` | — | 1. `int` |
+| `0x100085c8c` | 60 | destructor | hidden | `FinVector<edlg::EDLGItem*>::~FinVector()` | none (destructor) | none |
+| `0x100085cc8` | 60 | destructor | hidden | `FinVector<edlg::EDLGItem*>::~FinVector()` | none (destructor) | none |
+| `0x100085d04` | 12 | template instantiation | hidden | `FinVector<edlg::EDLGItem*>::SetSize(int)` | — | 1. `int` |
+| `0x100085d10` | 60 | destructor | hidden | `FinVector<edlg::EDLGItem*>::~FinVector()` | none (destructor) | none |
+| `0x100085d4c` | 44 | library | hidden | `std::__1::vector<edlg::EDLGItem*, std::__1::allocator<edlg::EDLGItem*>>::resize(unsigned long)` | — | 1. `unsigned long` |
+| `0x100085d78` | 272 | library | hidden | `std::__1::vector<edlg::EDLGItem*, std::__1::allocator<edlg::EDLGItem*>>::__append(unsigned long)` | — | 1. `unsigned long` |
+| `0x100085e88` | 100 | destructor | hidden | `PTRLIST<edlg::EDLGItem>::~PTRLIST()` | none (destructor) | none |
+| `0x100085eec` | 76 | destructor | hidden | `edlg::FINDLGSTUFF::~FINDLGSTUFF()` | none (destructor) | none |
+| `0x100085f38` | 88 | namespace function | file-local | `edlg::GetDialogCallbackItem(short, edlg::FINDLGSTUFF&)` | — | 1. `short`<br>2. `edlg::FINDLGSTUFF&` |
+| `0x100085f90` | 4 | destructor | hidden | `edlg::DlgCheckBoxDialogItem::~DlgCheckBoxDialogItem()` | none (destructor) | none |
+| `0x100085f94` | 4 | destructor | hidden | `edlg::DlgCheckBoxDialogItem::~DlgCheckBoxDialogItem()` | none (destructor) | none |
+| `0x100085f98` | 64 | method | hidden | `edlg::DlgCheckBoxDialogItem::Clone() const` | — | none<br>qualifier `const` |
+| `0x100085fd8` | 4 | destructor | hidden | `edlg::DlgEditTextDialogItem::~DlgEditTextDialogItem()` | none (destructor) | none |
+| `0x100085fdc` | 4 | destructor | hidden | `edlg::DlgEditTextDialogItem::~DlgEditTextDialogItem()` | none (destructor) | none |
+| `0x100085fe0` | 72 | method | hidden | `edlg::DlgEditTextDialogItem::Clone() const` | — | none<br>qualifier `const` |
+| `0x100086028` | 184 | library | hidden | `std::__1::deque<EDLG, std::__1::allocator<EDLG>>::push_back(EDLG const&)` | — | 1. `EDLG const&` (layout: [EDLG](record-layouts.md#layout-EDLG)) |
+| `0x1000860e0` | 808 | library | hidden | `std::__1::deque<EDLG, std::__1::allocator<EDLG>>::__add_back_capacity()` | — | none |
+| `0x100086408` | 292 | library | hidden | `std::__1::__split_buffer<EDLG*, std::__1::allocator<EDLG*>>::push_back(EDLG*&&)` | — | 1. `EDLG*&&` (layout: [EDLG](record-layouts.md#layout-EDLG)) |
+| `0x10008652c` | 296 | library | hidden | `std::__1::__split_buffer<EDLG*, std::__1::allocator<EDLG*>>::push_front(EDLG*&&)` | — | 1. `EDLG*&&` (layout: [EDLG](record-layouts.md#layout-EDLG)) |
+| `0x100086654` | 292 | library | hidden | `std::__1::__split_buffer<EDLG*, std::__1::allocator<EDLG*>&>::push_back(EDLG*&&)` | — | 1. `EDLG*&&` (layout: [EDLG](record-layouts.md#layout-EDLG)) |
+| `0x100086778` | 296 | library | hidden | `std::__1::__split_buffer<EDLG*, std::__1::allocator<EDLG*>&>::push_front(EDLG* const&)` | — | 1. `EDLG* const&` (layout: [EDLG](record-layouts.md#layout-EDLG)) |
+| `0x1000868a0` | 104 | library | hidden | `std::__1::deque<EDLG, std::__1::allocator<EDLG>>::pop_back()` | — | none |
+| `0x100086908` | 476 | template instantiation | hidden | `FinVector<edlg::EDLGItem*>::InsertItem(int, edlg::EDLGItem* const&)` | — | 1. `int`<br>2. `edlg::EDLGItem* const&` |
+| `0x100086ae4` | 588 | library | hidden | `std::__1::vector<edlg::EDLGItem*, std::__1::allocator<edlg::EDLGItem*>>::insert(std::__1::__wrap_iter<edlg::EDLGItem* const*>, edlg::EDLGItem* const&)` | — | 1. `std::__1::__wrap_iter<edlg::EDLGItem* const*>`<br>2. `edlg::EDLGItem* const&` |
+| `0x100086d30` | 180 | library | hidden | `std::__1::vector<edlg::EDLGItem*, std::__1::allocator<edlg::EDLGItem*>>::__swap_out_circular_buffer(std::__1::__split_buffer<edlg::EDLGItem*, std::__1::allocator<edlg::EDLGItem*>&>&, edlg::EDLGItem**)` | — | 1. `std::__1::__split_buffer<edlg::EDLGItem*, std::__1::allocator<edlg::EDLGItem*>&>&`<br>2. `edlg::EDLGItem**` |
+| `0x100086de4` | 656 | static initializer | file-local | `__GLOBAL__sub_I_FINDLG.CPP` | `void` | none |
 
 ## Cold parts at the end of the code
 

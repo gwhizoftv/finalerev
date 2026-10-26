@@ -13,6 +13,8 @@
 | Linkage | hidden 14, file-local 6 |
 | Main owners | `MusicGlobalsRec` 7, `NSAlert(MCAlertExtensions)` 5, (unqualified) 2, `TestRunOptions` 2, `CommandOptionParser<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>` 2 |
 | Cold parts at the end of the code | 1 (72 bytes) |
+| Signatures | parameter types for 19, return types for 14; see [record layouts](record-layouts.md) |
+| Objective-C classes | [`NSAlert`](objective-c-classes.md#class-NSAlert) |
 | Data placed here | 6 objects: static member 1, typeinfo 2, typeinfo name 1, vtable 2 |
 | Data bytes | 184 exact, plus at most 16 more |
 | Exception tables | 4 (184 bytes) |
@@ -21,28 +23,28 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x100057d14` | 1,288 | C function | hidden | `_main` |
-| `0x10005821c` | 48 | destructor | hidden | `TestRunOptions::~TestRunOptions()` |
-| `0x10005824c` | 4 | destructor | hidden | `CommandOptionParser<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::~CommandOptionParser()` |
-| `0x100058250` | 48 | destructor | hidden | `TestRunOptions::~TestRunOptions()` |
-| `0x100058280` | 4 | destructor | hidden | `CommandOptionParser<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::~CommandOptionParser()` |
-| `0x100058284` | 304 | Objective-C method | file-local | `+[NSAlert(MCAlertExtensions) displayDestructiveOKCancelAlertWithMessage:andInformativeText:]` |
-| `0x1000583b4` | 312 | Objective-C method | file-local | `+[NSAlert(MCAlertExtensions) displayOKCancelAlertWithMessage:andInformativeText:]` |
-| `0x1000584ec` | 136 | Objective-C method | file-local | `+[NSAlert(MCAlertExtensions) displayDestructiveOKCancelAlertWithMessageStringID:andInformativeText:]` |
-| `0x100058574` | 136 | Objective-C method | file-local | `+[NSAlert(MCAlertExtensions) displayOKCancelAlertWithMessageStringID:andInformativeText:]` |
-| `0x1000585fc` | 536 | Objective-C method | file-local | `+[NSAlert(MCAlertExtensions) overwritingPDFAlertUsingURL:]` |
-| `0x100058814` | 4 | library | hidden | `std::__1::shared_ptr<MusicGlobalsRec>::~shared_ptr()` |
-| `0x100058818` | 136 | constructor | hidden | `MusicGlobalsRec::MusicGlobalsRec(EHRECT const&)` |
-| `0x1000588a0` | 4 | constructor | hidden | `MusicGlobalsRec::MusicGlobalsRec(EHRECT const&)` |
-| `0x1000588a4` | 64 | destructor | hidden | `MusicGlobalsRec::~MusicGlobalsRec()` |
-| `0x1000588e4` | 4 | destructor | hidden | `MusicGlobalsRec::~MusicGlobalsRec()` |
-| `0x1000588e8` | 116 | method | hidden | `MusicGlobalsRec::MusicGlobals_Archive(std::__1::shared_ptr<MusicGlobalsRec>)` |
-| `0x10005895c` | 112 | method | hidden | `MusicGlobalsRec::SyncValuesWithActualGlobals()` |
-| `0x1000589cc` | 372 | method | hidden | `MusicGlobalsRec::MusicGlobals_Install(std::__1::shared_ptr<MusicGlobalsRec>)` |
-| `0x100058b40` | 80 | library | hidden | `std::__1::shared_ptr<MusicGlobalsRec>::~shared_ptr()` |
-| `0x100058b90` | 28 | static initializer | file-local | `__GLOBAL__sub_I_UMUSICGLOBALS.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100057d14` | 1,288 | C function | hidden | `_main` | — | — |
+| `0x10005821c` | 48 | destructor | hidden | `TestRunOptions::~TestRunOptions()` | none (destructor) | none |
+| `0x10005824c` | 4 | destructor | hidden | `CommandOptionParser<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::~CommandOptionParser()` | none (destructor) | none |
+| `0x100058250` | 48 | destructor | hidden | `TestRunOptions::~TestRunOptions()` | none (destructor) | none |
+| `0x100058280` | 4 | destructor | hidden | `CommandOptionParser<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::~CommandOptionParser()` | none (destructor) | none |
+| `0x100058284` | 304 | Objective-C method | file-local | `+[NSAlert(MCAlertExtensions) displayDestructiveOKCancelAlertWithMessage:andInformativeText:]` | `bool` | displayDestructiveOKCancelAlertWithMessage: `id`<br>andInformativeText: `id` |
+| `0x1000583b4` | 312 | Objective-C method | file-local | `+[NSAlert(MCAlertExtensions) displayOKCancelAlertWithMessage:andInformativeText:]` | `bool` | displayOKCancelAlertWithMessage: `id`<br>andInformativeText: `id` |
+| `0x1000584ec` | 136 | Objective-C method | file-local | `+[NSAlert(MCAlertExtensions) displayDestructiveOKCancelAlertWithMessageStringID:andInformativeText:]` | `bool` | displayDestructiveOKCancelAlertWithMessageStringID: `long long`<br>andInformativeText: `long long` |
+| `0x100058574` | 136 | Objective-C method | file-local | `+[NSAlert(MCAlertExtensions) displayOKCancelAlertWithMessageStringID:andInformativeText:]` | `bool` | displayOKCancelAlertWithMessageStringID: `long long`<br>andInformativeText: `long long` |
+| `0x1000585fc` | 536 | Objective-C method | file-local | `+[NSAlert(MCAlertExtensions) overwritingPDFAlertUsingURL:]` | `id` | overwritingPDFAlertUsingURL: `id` |
+| `0x100058814` | 4 | library | hidden | `std::__1::shared_ptr<MusicGlobalsRec>::~shared_ptr()` | — | none |
+| `0x100058818` | 136 | constructor | hidden | `MusicGlobalsRec::MusicGlobalsRec(EHRECT const&)` | none (constructor) | 1. `EHRECT const&` (layout: [EHRECT](record-layouts.md#layout-EHRECT)) |
+| `0x1000588a0` | 4 | constructor | hidden | `MusicGlobalsRec::MusicGlobalsRec(EHRECT const&)` | none (constructor) | 1. `EHRECT const&` (layout: [EHRECT](record-layouts.md#layout-EHRECT)) |
+| `0x1000588a4` | 64 | destructor | hidden | `MusicGlobalsRec::~MusicGlobalsRec()` | none (destructor) | none |
+| `0x1000588e4` | 4 | destructor | hidden | `MusicGlobalsRec::~MusicGlobalsRec()` | none (destructor) | none |
+| `0x1000588e8` | 116 | method | hidden | `MusicGlobalsRec::MusicGlobals_Archive(std::__1::shared_ptr<MusicGlobalsRec>)` | — | 1. `std::__1::shared_ptr<MusicGlobalsRec>` |
+| `0x10005895c` | 112 | method | hidden | `MusicGlobalsRec::SyncValuesWithActualGlobals()` | — | none |
+| `0x1000589cc` | 372 | method | hidden | `MusicGlobalsRec::MusicGlobals_Install(std::__1::shared_ptr<MusicGlobalsRec>)` | — | 1. `std::__1::shared_ptr<MusicGlobalsRec>` |
+| `0x100058b40` | 80 | library | hidden | `std::__1::shared_ptr<MusicGlobalsRec>::~shared_ptr()` | — | none |
+| `0x100058b90` | 28 | static initializer | file-local | `__GLOBAL__sub_I_UMUSICGLOBALS.CPP` | `void` | none |
 
 ## Cold parts at the end of the code
 

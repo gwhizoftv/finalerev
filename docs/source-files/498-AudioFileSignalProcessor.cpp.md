@@ -13,6 +13,7 @@
 | Linkage | hidden 10, file-local 1 |
 | Main owners | `NetworkConnection` 7, `AudioFileSignalProcessor` 3, (unqualified) 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 11, return types for 4; see [record layouts](record-layouts.md) |
 | Data placed here | 9 objects: function-local static 1, guard variable 1, qualified variable 1, typeinfo 2, typeinfo name 2, vtable 2 |
 | Data bytes | 143 exact, plus at most 32 more |
 | Exception tables | 1 (12 bytes) |
@@ -21,19 +22,19 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x10082d9c8` | 88 | constructor | hidden | `NetworkConnection::NetworkConnection(char const*)` |
-| `0x10082da20` | 56 | destructor | hidden | `NetworkConnection::~NetworkConnection()` |
-| `0x10082da58` | 56 | destructor | hidden | `NetworkConnection::~NetworkConnection()` |
-| `0x10082da90` | 192 | method | hidden | `NetworkConnection::Open(int, unsigned short)` |
-| `0x10082db50` | 68 | method | hidden | `NetworkConnection::Close()` |
-| `0x10082db94` | 180 | method | hidden | `NetworkConnection::Send(int&, char const*, int, int)` |
-| `0x10082dc48` | 180 | method | hidden | `NetworkConnection::Receive(int&, char*, int, int)` |
-| `0x10082dcfc` | 140 | method | hidden | `AudioFileSignalProcessor::GetInstance()` |
-| `0x10082dd88` | 36 | method | hidden | `AudioFileSignalProcessor::ResetAudioFileSchema()` |
-| `0x10082ddac` | 20 | method | hidden | `AudioFileSignalProcessor::processBlock(juce::AudioBuffer<float>&)` |
-| `0x10082ddc0` | 12 | static initializer | file-local | `__GLOBAL__sub_I_AudioFileSignalProcessor.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x10082d9c8` | 88 | constructor | hidden | `NetworkConnection::NetworkConnection(char const*)` | none (constructor) | 1. `char const*` |
+| `0x10082da20` | 56 | destructor | hidden | `NetworkConnection::~NetworkConnection()` | none (destructor) | none |
+| `0x10082da58` | 56 | destructor | hidden | `NetworkConnection::~NetworkConnection()` | none (destructor) | none |
+| `0x10082da90` | 192 | method | hidden | `NetworkConnection::Open(int, unsigned short)` | — | 1. `int`<br>2. `unsigned short` |
+| `0x10082db50` | 68 | method | hidden | `NetworkConnection::Close()` | — | none |
+| `0x10082db94` | 180 | method | hidden | `NetworkConnection::Send(int&, char const*, int, int)` | — | 1. `int&`<br>2. `char const*`<br>3. `int`<br>4. `int` |
+| `0x10082dc48` | 180 | method | hidden | `NetworkConnection::Receive(int&, char*, int, int)` | — | 1. `int&`<br>2. `char*`<br>3. `int`<br>4. `int` |
+| `0x10082dcfc` | 140 | method | hidden | `AudioFileSignalProcessor::GetInstance()` | — | none |
+| `0x10082dd88` | 36 | method | hidden | `AudioFileSignalProcessor::ResetAudioFileSchema()` | — | none |
+| `0x10082ddac` | 20 | method | hidden | `AudioFileSignalProcessor::processBlock(juce::AudioBuffer<float>&)` | — | 1. `juce::AudioBuffer<float>&` |
+| `0x10082ddc0` | 12 | static initializer | file-local | `__GLOBAL__sub_I_AudioFileSignalProcessor.cpp` | `void` | none |
 
 ## Data in binary order
 

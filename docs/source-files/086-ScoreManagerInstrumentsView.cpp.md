@@ -13,6 +13,7 @@
 | Linkage | hidden 25, file-local 1 |
 | Main owners | `ScoreManagerInstrumentsView` 24, `FCInstAttsForView` 1, (unqualified) 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 26, return types for 6; see [record layouts](record-layouts.md) |
 | Data placed here | 23 objects: file-local static 21, typeinfo name 1, vtable 1 |
 | Data bytes | 270 exact, plus at most 344 more |
 | Exception tables | 8 (608 bytes) |
@@ -21,34 +22,34 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x10017c804` | 40 | constructor | hidden | `ScoreManagerInstrumentsView::ScoreManagerInstrumentsView()` |
-| `0x10017c82c` | 64 | destructor | hidden | `ScoreManagerInstrumentsView::~ScoreManagerInstrumentsView()` |
-| `0x10017c86c` | 4 | destructor | hidden | `ScoreManagerInstrumentsView::~ScoreManagerInstrumentsView()` |
-| `0x10017c870` | 4 | destructor | hidden | `ScoreManagerInstrumentsView::~ScoreManagerInstrumentsView()` |
-| `0x10017c874` | 4 | method | hidden | `ScoreManagerInstrumentsView::RefreshClefs()` |
-| `0x10017c878` | 4 | method | hidden | `ScoreManagerInstrumentsView::RefreshForMIDIOutputDevicesChange()` |
-| `0x10017c87c` | 4 | method | hidden | `ScoreManagerInstrumentsView::RefreshForSplitTypeChange()` |
-| `0x10017c880` | 4 | method | hidden | `ScoreManagerInstrumentsView::AddScoreOrderToMenu(FinString const&, int)` |
-| `0x10017c884` | 20 | method | hidden | `ScoreManagerInstrumentsView::CanUpdateUI() const` |
-| `0x10017c898` | 240 | method | hidden | `ScoreManagerInstrumentsView::RefreshInstrumentList()` |
-| `0x10017c988` | 996 | method | hidden | `ScoreManagerInstrumentsView::RebuildInstrumentList(PlaybackSoundsUpdateType, bool)` |
-| `0x10017cd6c` | 1,044 | method | hidden | `ScoreManagerInstrumentsView::AddTreeNodesForInstrument(IULIST const&, short, short&, ScoreManagerTreeNode*, int, int)` |
-| `0x10017d180` | 828 | method | hidden | `ScoreManagerInstrumentsView::AddStaffToInstrumentNode(ScoreManagerInstrumentNode*, FCInstrumentData const*, short, FinUString const&, FinUString const&, int, int)` |
-| `0x10017d4bc` | 256 | method | hidden | `ScoreManagerInstrumentsView::GetGroupNameToDisplay(short)` |
-| `0x10017d5bc` | 156 | method | hidden | `ScoreManagerInstrumentsView::AddInstrumentChangeToStaffNode(FCInstrumentData const*, short, short, short, bool, FinUString const&, ScoreManagerStaffNode*)` |
-| `0x10017d658` | 576 | method | hidden | `ScoreManagerInstrumentsView::RefreshNames()` |
-| `0x10017d898` | 184 | method | hidden | `ScoreManagerInstrumentsView::UpdateNodeDisplayName(ScoreManagerTreeNode*, FinUString const&, bool, bool)` |
-| `0x10017d950` | 1,656 | method | hidden | `ScoreManagerInstrumentsView::RefreshInstrumentAttributes(bool)` |
-| `0x10017dfc8` | 156 | method | hidden | `ScoreManagerInstrumentsView::GetTranspositionPopupIndex(STAFF_TRANSPOSITION, short)` |
-| `0x10017e064` | 24 | method | hidden | `ScoreManagerInstrumentsView::ChangedNotationStyle(NOTATIONSTYLE)` |
-| `0x10017e07c` | 24 | method | hidden | `ScoreManagerInstrumentsView::PopupIndexToNotationStyle(int)` |
-| `0x10017e094` | 36 | method | hidden | `ScoreManagerInstrumentsView::PopupIndexToStaffSetupType(int)` |
-| `0x10017e0b8` | 4 | method | hidden | `ScoreManagerInstrumentsView::GetTopIndex(int&)` |
-| `0x10017e0bc` | 4 | method | hidden | `ScoreManagerInstrumentsView::SetTopIndex(int)` |
-| `0x10017e0c0` | 132 | constructor | hidden | `FCInstAttsForView::FCInstAttsForView()` |
-| `0x10017e144` | 548 | static initializer | file-local | `__GLOBAL__sub_I_ScoreManagerInstrumentsView.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x10017c804` | 40 | constructor | hidden | `ScoreManagerInstrumentsView::ScoreManagerInstrumentsView()` | none (constructor) | none |
+| `0x10017c82c` | 64 | destructor | hidden | `ScoreManagerInstrumentsView::~ScoreManagerInstrumentsView()` | none (destructor) | none |
+| `0x10017c86c` | 4 | destructor | hidden | `ScoreManagerInstrumentsView::~ScoreManagerInstrumentsView()` | none (destructor) | none |
+| `0x10017c870` | 4 | destructor | hidden | `ScoreManagerInstrumentsView::~ScoreManagerInstrumentsView()` | none (destructor) | none |
+| `0x10017c874` | 4 | method | hidden | `ScoreManagerInstrumentsView::RefreshClefs()` | — | none |
+| `0x10017c878` | 4 | method | hidden | `ScoreManagerInstrumentsView::RefreshForMIDIOutputDevicesChange()` | — | none |
+| `0x10017c87c` | 4 | method | hidden | `ScoreManagerInstrumentsView::RefreshForSplitTypeChange()` | — | none |
+| `0x10017c880` | 4 | method | hidden | `ScoreManagerInstrumentsView::AddScoreOrderToMenu(FinString const&, int)` | — | 1. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString))<br>2. `int` |
+| `0x10017c884` | 20 | method | hidden | `ScoreManagerInstrumentsView::CanUpdateUI() const` | — | none<br>qualifier `const` |
+| `0x10017c898` | 240 | method | hidden | `ScoreManagerInstrumentsView::RefreshInstrumentList()` | — | none |
+| `0x10017c988` | 996 | method | hidden | `ScoreManagerInstrumentsView::RebuildInstrumentList(PlaybackSoundsUpdateType, bool)` | — | 1. `PlaybackSoundsUpdateType`<br>2. `bool` |
+| `0x10017cd6c` | 1,044 | method | hidden | `ScoreManagerInstrumentsView::AddTreeNodesForInstrument(IULIST const&, short, short&, ScoreManagerTreeNode*, int, int)` | — | 1. `IULIST const&`<br>2. `short`<br>3. `short&`<br>4. `ScoreManagerTreeNode*`<br>5. `int`<br>6. `int` |
+| `0x10017d180` | 828 | method | hidden | `ScoreManagerInstrumentsView::AddStaffToInstrumentNode(ScoreManagerInstrumentNode*, FCInstrumentData const*, short, FinUString const&, FinUString const&, int, int)` | — | 1. `ScoreManagerInstrumentNode*`<br>2. `FCInstrumentData const*` (layout: [FCInstrumentData](record-layouts.md#layout-FCInstrumentData))<br>3. `short`<br>4. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>5. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>6. `int`<br>7. `int` |
+| `0x10017d4bc` | 256 | method | hidden | `ScoreManagerInstrumentsView::GetGroupNameToDisplay(short)` | — | 1. `short` |
+| `0x10017d5bc` | 156 | method | hidden | `ScoreManagerInstrumentsView::AddInstrumentChangeToStaffNode(FCInstrumentData const*, short, short, short, bool, FinUString const&, ScoreManagerStaffNode*)` | — | 1. `FCInstrumentData const*` (layout: [FCInstrumentData](record-layouts.md#layout-FCInstrumentData))<br>2. `short`<br>3. `short`<br>4. `short`<br>5. `bool`<br>6. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>7. `ScoreManagerStaffNode*` |
+| `0x10017d658` | 576 | method | hidden | `ScoreManagerInstrumentsView::RefreshNames()` | — | none |
+| `0x10017d898` | 184 | method | hidden | `ScoreManagerInstrumentsView::UpdateNodeDisplayName(ScoreManagerTreeNode*, FinUString const&, bool, bool)` | — | 1. `ScoreManagerTreeNode*`<br>2. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>3. `bool`<br>4. `bool` |
+| `0x10017d950` | 1,656 | method | hidden | `ScoreManagerInstrumentsView::RefreshInstrumentAttributes(bool)` | — | 1. `bool` |
+| `0x10017dfc8` | 156 | method | hidden | `ScoreManagerInstrumentsView::GetTranspositionPopupIndex(STAFF_TRANSPOSITION, short)` | — | 1. `STAFF_TRANSPOSITION`<br>2. `short` |
+| `0x10017e064` | 24 | method | hidden | `ScoreManagerInstrumentsView::ChangedNotationStyle(NOTATIONSTYLE)` | — | 1. `NOTATIONSTYLE` |
+| `0x10017e07c` | 24 | method | hidden | `ScoreManagerInstrumentsView::PopupIndexToNotationStyle(int)` | — | 1. `int` |
+| `0x10017e094` | 36 | method | hidden | `ScoreManagerInstrumentsView::PopupIndexToStaffSetupType(int)` | — | 1. `int` |
+| `0x10017e0b8` | 4 | method | hidden | `ScoreManagerInstrumentsView::GetTopIndex(int&)` | — | 1. `int&` |
+| `0x10017e0bc` | 4 | method | hidden | `ScoreManagerInstrumentsView::SetTopIndex(int)` | — | 1. `int` |
+| `0x10017e0c0` | 132 | constructor | hidden | `FCInstAttsForView::FCInstAttsForView()` | none (constructor) | none |
+| `0x10017e144` | 548 | static initializer | file-local | `__GLOBAL__sub_I_ScoreManagerInstrumentsView.cpp` | `void` | none |
 
 ## Data in binary order
 

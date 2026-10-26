@@ -13,6 +13,8 @@
 | Linkage | file-local 32 |
 | Main owners | `HP_Dynamics_Tab_Controller` 31, (unqualified) 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 32, return types for 32; see [record layouts](record-layouts.md) |
+| Objective-C classes | [`HP_Dynamics_Tab_Controller`](objective-c-classes.md#class-HP_Dynamics_Tab_Controller) |
 | Data placed here | 21 objects: file-local static 21 |
 | Data bytes | 0 exact, plus at most 352 more |
 | Exception tables | 0 (0 bytes) |
@@ -22,40 +24,40 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x100ad2d64` | 64 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller init]` |
-| `0x100ad2da4` | 304 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller dealloc]` |
-| `0x100ad2ed4` | 480 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller SetPrefs:]` |
-| `0x100ad30b4` | 256 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller LockPref:]` |
-| `0x100ad31b4` | 372 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller UpdatePref]` |
-| `0x100ad3328` | 164 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller UpdateSlider:]` |
-| `0x100ad33cc` | 104 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller SetSliderLabel:withLabel:]` |
-| `0x100ad3434` | 16 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller hairpinTypeButton]` |
-| `0x100ad3444` | 12 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller setHairpinTypeButton:]` |
-| `0x100ad3450` | 16 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller hairpinCurveButton]` |
-| `0x100ad3460` | 12 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller setHairpinCurveButton:]` |
-| `0x100ad346c` | 16 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller dynApproachButton]` |
-| `0x100ad347c` | 12 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller setDynApproachButton:]` |
-| `0x100ad3488` | 16 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller autoDimButton]` |
-| `0x100ad3498` | 12 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller setAutoDimButton:]` |
-| `0x100ad34a4` | 16 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller optimzeGPOButton]` |
-| `0x100ad34b4` | 12 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller setOptimzeGPOButton:]` |
-| `0x100ad34c0` | 16 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller hairpinEmphSlider]` |
-| `0x100ad34d0` | 12 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller setHairpinEmphSlider:]` |
-| `0x100ad34dc` | 16 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller ExpresEmphSlider]` |
-| `0x100ad34ec` | 12 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller setExpresEmphSlider:]` |
-| `0x100ad34f8` | 16 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller baseInstSlider]` |
-| `0x100ad3508` | 12 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller setBaseInstSlider:]` |
-| `0x100ad3514` | 16 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller baseVolumeText]` |
-| `0x100ad3524` | 12 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller setBaseVolumeText:]` |
-| `0x100ad3530` | 16 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller hairpinEmphLabel]` |
-| `0x100ad3540` | 12 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller setHairpinEmphLabel:]` |
-| `0x100ad354c` | 16 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller expressEmphLabel]` |
-| `0x100ad355c` | 12 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller setExpressEmphLabel:]` |
-| `0x100ad3568` | 16 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller baseInstLabel]` |
-| `0x100ad3578` | 12 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller setBaseInstLabel:]` |
-| `0x100ad3584` | 536 | static initializer | file-local | `__GLOBAL__sub_I_HP_Options_Dynamics.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100ad2d64` | 64 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller init]` | `id` | none |
+| `0x100ad2da4` | 304 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller dealloc]` | `void` | none |
+| `0x100ad2ed4` | 480 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller SetPrefs:]` | `void` | SetPrefs: `void *` |
+| `0x100ad30b4` | 256 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller LockPref:]` | `void` | LockPref: `bool` |
+| `0x100ad31b4` | 372 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller UpdatePref]` | `void` | none |
+| `0x100ad3328` | 164 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller UpdateSlider:]` | `void` | UpdateSlider: `id` |
+| `0x100ad33cc` | 104 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller SetSliderLabel:withLabel:]` | `void` | SetSliderLabel: `id`<br>withLabel: `id` |
+| `0x100ad3434` | 16 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller hairpinTypeButton]` | `id` | none |
+| `0x100ad3444` | 12 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller setHairpinTypeButton:]` | `void` | setHairpinTypeButton: `id` |
+| `0x100ad3450` | 16 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller hairpinCurveButton]` | `id` | none |
+| `0x100ad3460` | 12 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller setHairpinCurveButton:]` | `void` | setHairpinCurveButton: `id` |
+| `0x100ad346c` | 16 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller dynApproachButton]` | `id` | none |
+| `0x100ad347c` | 12 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller setDynApproachButton:]` | `void` | setDynApproachButton: `id` |
+| `0x100ad3488` | 16 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller autoDimButton]` | `id` | none |
+| `0x100ad3498` | 12 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller setAutoDimButton:]` | `void` | setAutoDimButton: `id` |
+| `0x100ad34a4` | 16 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller optimzeGPOButton]` | `id` | none |
+| `0x100ad34b4` | 12 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller setOptimzeGPOButton:]` | `void` | setOptimzeGPOButton: `id` |
+| `0x100ad34c0` | 16 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller hairpinEmphSlider]` | `id` | none |
+| `0x100ad34d0` | 12 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller setHairpinEmphSlider:]` | `void` | setHairpinEmphSlider: `id` |
+| `0x100ad34dc` | 16 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller ExpresEmphSlider]` | `id` | none |
+| `0x100ad34ec` | 12 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller setExpresEmphSlider:]` | `void` | setExpresEmphSlider: `id` |
+| `0x100ad34f8` | 16 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller baseInstSlider]` | `id` | none |
+| `0x100ad3508` | 12 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller setBaseInstSlider:]` | `void` | setBaseInstSlider: `id` |
+| `0x100ad3514` | 16 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller baseVolumeText]` | `id` | none |
+| `0x100ad3524` | 12 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller setBaseVolumeText:]` | `void` | setBaseVolumeText: `id` |
+| `0x100ad3530` | 16 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller hairpinEmphLabel]` | `id` | none |
+| `0x100ad3540` | 12 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller setHairpinEmphLabel:]` | `void` | setHairpinEmphLabel: `id` |
+| `0x100ad354c` | 16 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller expressEmphLabel]` | `id` | none |
+| `0x100ad355c` | 12 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller setExpressEmphLabel:]` | `void` | setExpressEmphLabel: `id` |
+| `0x100ad3568` | 16 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller baseInstLabel]` | `id` | none |
+| `0x100ad3578` | 12 | Objective-C method | file-local | `-[HP_Dynamics_Tab_Controller setBaseInstLabel:]` | `void` | setBaseInstLabel: `id` |
+| `0x100ad3584` | 536 | static initializer | file-local | `__GLOBAL__sub_I_HP_Options_Dynamics.cpp` | `void` | none |
 
 ## Data in binary order
 

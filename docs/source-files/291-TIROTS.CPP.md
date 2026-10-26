@@ -13,6 +13,7 @@
 | Linkage | hidden 44, file-local 10 |
 | Main owners | `EOFFSCREEN` 18, `ftool::TimeSignatureTool` 10, (unqualified) 9, `escrb::ScrbList` 6, `FinVector<SaveMeasDur>` 4 |
 | Cold parts at the end of the code | 3 (180 bytes) |
+| Signatures | parameter types for 53, return types for 9; see [record layouts](record-layouts.md) |
 | Data placed here | 26 objects: file-local static 21, typeinfo 2, typeinfo name 2, vtable 1 |
 | Data bytes | 134 exact, plus at most 344 more |
 | Exception tables | 16 (972 bytes) |
@@ -21,62 +22,62 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1004eac9c` | 64 | constructor | hidden | `EOFFSCREEN::EOFFSCREEN(EDC, int, int, EOFFSCREEN_DEPTH, bool)` |
-| `0x1004eacdc` | 68 | constructor | hidden | `EOFFSCREEN::EOFFSCREEN(EDC, int, int, int, int, EOFFSCREEN_DEPTH)` |
-| `0x1004ead20` | 228 | method | hidden | `EOFFSCREEN::InitCGBitmapContext(bool)` |
-| `0x1004eae04` | 64 | constructor | hidden | `EOFFSCREEN::EOFFSCREEN(int, int, bool)` |
-| `0x1004eae44` | 80 | method | hidden | `EOFFSCREEN::CopyImage(EOFFSCREEN&) const` |
-| `0x1004eae94` | 88 | constructor | hidden | `EOFFSCREEN::EOFFSCREEN(EOFFSCREEN const&)` |
-| `0x1004eaeec` | 68 | destructor | hidden | `EOFFSCREEN::~EOFFSCREEN()` |
-| `0x1004eaf30` | 4 | destructor | hidden | `EOFFSCREEN::~EOFFSCREEN()` |
-| `0x1004eaf34` | 16 | method | hidden | `EOFFSCREEN::IsValid()` |
-| `0x1004eaf44` | 388 | method | hidden | `EOFFSCREEN::BeginDrawing(bool)` |
-| `0x1004eb0c8` | 124 | method | hidden | `EOFFSCREEN::EndDrawing()` |
-| `0x1004eb144` | 128 | method | hidden | `EOFFSCREEN::CopyImage(EDC, EHRECT const&) const` |
-| `0x1004eb1c4` | 68 | method | hidden | `EOFFSCREEN::CopyImage(EDC, int, int, int, int) const` |
-| `0x1004eb208` | 184 | method | hidden | `EOFFSCREEN::CopyImage(EDC, EHRECT const&, EHPOINT const&) const` |
-| `0x1004eb2c0` | 172 | method | hidden | `EOFFSCREEN::CopyImage(EOFFSCREEN&, EHRECT const&) const` |
-| `0x1004eb36c` | 56 | method | hidden | `EOFFSCREEN::GetDrawingContext() const` |
-| `0x1004eb3a4` | 72 | method | hidden | `EOFFSCREEN::SetupEnigmaPaint(double)` |
-| `0x1004eb3ec` | 32 | method | hidden | `EOFFSCREEN::FinishEnigmaPaint()` |
-| `0x1004eb40c` | 708 | C++ function | hidden | `EraseActivePage()` |
-| `0x1004eb6d0` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x1004eb6e0` | 104 | method | hidden | `escrb::ScrbList::QuantizeFloat(int)` |
-| `0x1004eb748` | 892 | method | hidden | `escrb::ScrbList::fq_resolveBeats(bool, int)` |
-| `0x1004ebac4` | 3,612 | method | hidden | `escrb::ScrbList::fq_scan(int) const` |
-| `0x1004ec8e0` | 356 | method | hidden | `escrb::ScrbList::fq_resolveNotes(bool, int)` |
-| `0x1004eca44` | 932 | method | hidden | `escrb::ScrbList::fq_resolveRests(int)` |
-| `0x1004ecde8` | 224 | method | hidden | `escrb::ScrbList::NextIsRest(short, int) const` |
-| `0x1004ecec8` | 24 | namespace function | file-local | `escrb::fqScanCmpProc(int const*, int const*)` |
-| `0x1004ecee0` | 2,224 | namespace function | hidden | `escrb::fq_tuplize(TGRAF&, short, short, short)` |
-| `0x1004ed790` | 736 | namespace function | file-local | `escrb::fq_intupl(escrb::FQ_BEATS const&, escrb::FQ_BEATS const&, LTGRAF&, short, short, short, short)` |
-| `0x1004eda70` | 48 | method | hidden | `ftool::TimeSignatureTool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` |
-| `0x1004edaa0` | 704 | C++ function | file-local | `Ti_BuildHandles(bool)` |
-| `0x1004edd60` | 32 | method | hidden | `ftool::TimeSignatureTool::DoToolExitHandler(ftool::TOOL_INIT_MODE)` |
-| `0x1004edd80` | 28 | method | hidden | `ftool::TimeSignatureTool::DoUpdateBeginHandler()` |
-| `0x1004edd9c` | 28 | method | hidden | `ftool::TimeSignatureTool::DoUpdateDoneHandler()` |
-| `0x1004eddb8` | 256 | method | hidden | `ftool::TimeSignatureTool::DoSelectItemHandler(edraw::HitList_Item const&)` |
-| `0x1004edeb8` | 808 | C++ function | file-local | `Ti_SelectItemTask(DeprecatedSelectionHandle, unsigned short)` |
-| `0x1004ee1e0` | 64 | method | hidden | `ftool::TimeSignatureTool::DoItemContextMenuDisplayHandler(TM_ITEM_CONTEXTMENU_DISPLAY_DATA&)` |
-| `0x1004ee220` | 192 | C++ function | file-local | `DoTimeSigContextMenu(EWND, EHPOINT const&)` |
-| `0x1004ee2e0` | 196 | method | hidden | `ftool::TimeSignatureTool::DoItemContextMenuCommandHandler(TM_ITEM_CONTEXTMENU_COMMAND_DATA const&)` |
-| `0x1004ee3a4` | 1,100 | C++ function | hidden | `DoTi_ContextMenuCommand(int, edraw::IMTRACKER const&)` |
-| `0x1004ee7f0` | 628 | method | hidden | `ftool::TimeSignatureTool::DoKeyDownHandler(TM_KEYDOWN_DATA const&)` |
-| `0x1004eea64` | 152 | C++ function | file-local | `GetMeasureTimeSig(short, TIMESIG&, TIMESIG&)` |
-| `0x1004eeafc` | 2,132 | C++ function | hidden | `SetTimeSignature(TIMESIG&, TIMESIG&, FINREGION const&)` |
-| `0x1004ef350` | 212 | method | hidden | `ftool::TimeSignatureTool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` |
-| `0x1004ef424` | 184 | method | hidden | `ftool::TimeSignatureTool::DoRightMouseUpHandler(TM_MOUSECLICK_DATA const&)` |
-| `0x1004ef4dc` | 252 | template instantiation | hidden | `FinVector<SaveMeasDur>::AddItem(SaveMeasDur const&)` |
-| `0x1004ef5d8` | 64 | destructor | hidden | `FinVector<SaveMeasDur>::~FinVector()` |
-| `0x1004ef618` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` |
-| `0x1004ef660` | 44 | library | file-local | `std::length_error::length_error(char const*)` |
-| `0x1004ef68c` | 64 | destructor | hidden | `FinVector<SaveMeasDur>::~FinVector()` |
-| `0x1004ef6cc` | 12 | template instantiation | hidden | `FinVector<SaveMeasDur>::SetSize(int)` |
-| `0x1004ef6d8` | 44 | library | hidden | `std::__1::vector<SaveMeasDur, std::__1::allocator<SaveMeasDur>>::resize(unsigned long)` |
-| `0x1004ef704` | 280 | library | hidden | `std::__1::vector<SaveMeasDur, std::__1::allocator<SaveMeasDur>>::__append(unsigned long)` |
-| `0x1004ef81c` | 548 | static initializer | file-local | `__GLOBAL__sub_I_TIROTS.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1004eac9c` | 64 | constructor | hidden | `EOFFSCREEN::EOFFSCREEN(EDC, int, int, EOFFSCREEN_DEPTH, bool)` | none (constructor) | 1. `EDC` (layout: [EDC](record-layouts.md#layout-EDC))<br>2. `int`<br>3. `int`<br>4. `EOFFSCREEN_DEPTH`<br>5. `bool` |
+| `0x1004eacdc` | 68 | constructor | hidden | `EOFFSCREEN::EOFFSCREEN(EDC, int, int, int, int, EOFFSCREEN_DEPTH)` | none (constructor) | 1. `EDC` (layout: [EDC](record-layouts.md#layout-EDC))<br>2. `int`<br>3. `int`<br>4. `int`<br>5. `int`<br>6. `EOFFSCREEN_DEPTH` |
+| `0x1004ead20` | 228 | method | hidden | `EOFFSCREEN::InitCGBitmapContext(bool)` | — | 1. `bool` |
+| `0x1004eae04` | 64 | constructor | hidden | `EOFFSCREEN::EOFFSCREEN(int, int, bool)` | none (constructor) | 1. `int`<br>2. `int`<br>3. `bool` |
+| `0x1004eae44` | 80 | method | hidden | `EOFFSCREEN::CopyImage(EOFFSCREEN&) const` | — | 1. `EOFFSCREEN&`<br>qualifier `const` |
+| `0x1004eae94` | 88 | constructor | hidden | `EOFFSCREEN::EOFFSCREEN(EOFFSCREEN const&)` | none (constructor) | 1. `EOFFSCREEN const&` |
+| `0x1004eaeec` | 68 | destructor | hidden | `EOFFSCREEN::~EOFFSCREEN()` | none (destructor) | none |
+| `0x1004eaf30` | 4 | destructor | hidden | `EOFFSCREEN::~EOFFSCREEN()` | none (destructor) | none |
+| `0x1004eaf34` | 16 | method | hidden | `EOFFSCREEN::IsValid()` | — | none |
+| `0x1004eaf44` | 388 | method | hidden | `EOFFSCREEN::BeginDrawing(bool)` | — | 1. `bool` |
+| `0x1004eb0c8` | 124 | method | hidden | `EOFFSCREEN::EndDrawing()` | — | none |
+| `0x1004eb144` | 128 | method | hidden | `EOFFSCREEN::CopyImage(EDC, EHRECT const&) const` | — | 1. `EDC` (layout: [EDC](record-layouts.md#layout-EDC))<br>2. `EHRECT const&` (layout: [EHRECT](record-layouts.md#layout-EHRECT))<br>qualifier `const` |
+| `0x1004eb1c4` | 68 | method | hidden | `EOFFSCREEN::CopyImage(EDC, int, int, int, int) const` | — | 1. `EDC` (layout: [EDC](record-layouts.md#layout-EDC))<br>2. `int`<br>3. `int`<br>4. `int`<br>5. `int`<br>qualifier `const` |
+| `0x1004eb208` | 184 | method | hidden | `EOFFSCREEN::CopyImage(EDC, EHRECT const&, EHPOINT const&) const` | — | 1. `EDC` (layout: [EDC](record-layouts.md#layout-EDC))<br>2. `EHRECT const&` (layout: [EHRECT](record-layouts.md#layout-EHRECT))<br>3. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT))<br>qualifier `const` |
+| `0x1004eb2c0` | 172 | method | hidden | `EOFFSCREEN::CopyImage(EOFFSCREEN&, EHRECT const&) const` | — | 1. `EOFFSCREEN&`<br>2. `EHRECT const&` (layout: [EHRECT](record-layouts.md#layout-EHRECT))<br>qualifier `const` |
+| `0x1004eb36c` | 56 | method | hidden | `EOFFSCREEN::GetDrawingContext() const` | — | none<br>qualifier `const` |
+| `0x1004eb3a4` | 72 | method | hidden | `EOFFSCREEN::SetupEnigmaPaint(double)` | — | 1. `double` |
+| `0x1004eb3ec` | 32 | method | hidden | `EOFFSCREEN::FinishEnigmaPaint()` | — | none |
+| `0x1004eb40c` | 708 | C++ function | hidden | `EraseActivePage()` | — | none |
+| `0x1004eb6d0` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x1004eb6e0` | 104 | method | hidden | `escrb::ScrbList::QuantizeFloat(int)` | — | 1. `int` |
+| `0x1004eb748` | 892 | method | hidden | `escrb::ScrbList::fq_resolveBeats(bool, int)` | — | 1. `bool`<br>2. `int` |
+| `0x1004ebac4` | 3,612 | method | hidden | `escrb::ScrbList::fq_scan(int) const` | — | 1. `int`<br>qualifier `const` |
+| `0x1004ec8e0` | 356 | method | hidden | `escrb::ScrbList::fq_resolveNotes(bool, int)` | — | 1. `bool`<br>2. `int` |
+| `0x1004eca44` | 932 | method | hidden | `escrb::ScrbList::fq_resolveRests(int)` | — | 1. `int` |
+| `0x1004ecde8` | 224 | method | hidden | `escrb::ScrbList::NextIsRest(short, int) const` | — | 1. `short`<br>2. `int`<br>qualifier `const` |
+| `0x1004ecec8` | 24 | namespace function | file-local | `escrb::fqScanCmpProc(int const*, int const*)` | — | 1. `int const*`<br>2. `int const*` |
+| `0x1004ecee0` | 2,224 | namespace function | hidden | `escrb::fq_tuplize(TGRAF&, short, short, short)` | — | 1. `TGRAF&`<br>2. `short`<br>3. `short`<br>4. `short` |
+| `0x1004ed790` | 736 | namespace function | file-local | `escrb::fq_intupl(escrb::FQ_BEATS const&, escrb::FQ_BEATS const&, LTGRAF&, short, short, short, short)` | — | 1. `escrb::FQ_BEATS const&`<br>2. `escrb::FQ_BEATS const&`<br>3. `LTGRAF&`<br>4. `short`<br>5. `short`<br>6. `short`<br>7. `short` |
+| `0x1004eda70` | 48 | method | hidden | `ftool::TimeSignatureTool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` | — | 1. `ftool::TOOL_INIT_MODE` |
+| `0x1004edaa0` | 704 | C++ function | file-local | `Ti_BuildHandles(bool)` | — | 1. `bool` |
+| `0x1004edd60` | 32 | method | hidden | `ftool::TimeSignatureTool::DoToolExitHandler(ftool::TOOL_INIT_MODE)` | — | 1. `ftool::TOOL_INIT_MODE` |
+| `0x1004edd80` | 28 | method | hidden | `ftool::TimeSignatureTool::DoUpdateBeginHandler()` | — | none |
+| `0x1004edd9c` | 28 | method | hidden | `ftool::TimeSignatureTool::DoUpdateDoneHandler()` | — | none |
+| `0x1004eddb8` | 256 | method | hidden | `ftool::TimeSignatureTool::DoSelectItemHandler(edraw::HitList_Item const&)` | — | 1. `edraw::HitList_Item const&` |
+| `0x1004edeb8` | 808 | C++ function | file-local | `Ti_SelectItemTask(DeprecatedSelectionHandle, unsigned short)` | — | 1. `DeprecatedSelectionHandle`<br>2. `unsigned short` |
+| `0x1004ee1e0` | 64 | method | hidden | `ftool::TimeSignatureTool::DoItemContextMenuDisplayHandler(TM_ITEM_CONTEXTMENU_DISPLAY_DATA&)` | — | 1. `TM_ITEM_CONTEXTMENU_DISPLAY_DATA&` |
+| `0x1004ee220` | 192 | C++ function | file-local | `DoTimeSigContextMenu(EWND, EHPOINT const&)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT)) |
+| `0x1004ee2e0` | 196 | method | hidden | `ftool::TimeSignatureTool::DoItemContextMenuCommandHandler(TM_ITEM_CONTEXTMENU_COMMAND_DATA const&)` | — | 1. `TM_ITEM_CONTEXTMENU_COMMAND_DATA const&` |
+| `0x1004ee3a4` | 1,100 | C++ function | hidden | `DoTi_ContextMenuCommand(int, edraw::IMTRACKER const&)` | — | 1. `int`<br>2. `edraw::IMTRACKER const&` |
+| `0x1004ee7f0` | 628 | method | hidden | `ftool::TimeSignatureTool::DoKeyDownHandler(TM_KEYDOWN_DATA const&)` | — | 1. `TM_KEYDOWN_DATA const&` |
+| `0x1004eea64` | 152 | C++ function | file-local | `GetMeasureTimeSig(short, TIMESIG&, TIMESIG&)` | — | 1. `short`<br>2. `TIMESIG&` (layout: [TIMESIG](record-layouts.md#layout-TIMESIG))<br>3. `TIMESIG&` (layout: [TIMESIG](record-layouts.md#layout-TIMESIG)) |
+| `0x1004eeafc` | 2,132 | C++ function | hidden | `SetTimeSignature(TIMESIG&, TIMESIG&, FINREGION const&)` | — | 1. `TIMESIG&` (layout: [TIMESIG](record-layouts.md#layout-TIMESIG))<br>2. `TIMESIG&` (layout: [TIMESIG](record-layouts.md#layout-TIMESIG))<br>3. `FINREGION const&` (layout: [FINREGION](record-layouts.md#layout-FINREGION)) |
+| `0x1004ef350` | 212 | method | hidden | `ftool::TimeSignatureTool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` | — | 1. `TM_MOUSECLICK_DATA const&` (layout: [TM_MOUSECLICK_DATA](record-layouts.md#layout-TM_MOUSECLICK_DATA)) |
+| `0x1004ef424` | 184 | method | hidden | `ftool::TimeSignatureTool::DoRightMouseUpHandler(TM_MOUSECLICK_DATA const&)` | — | 1. `TM_MOUSECLICK_DATA const&` (layout: [TM_MOUSECLICK_DATA](record-layouts.md#layout-TM_MOUSECLICK_DATA)) |
+| `0x1004ef4dc` | 252 | template instantiation | hidden | `FinVector<SaveMeasDur>::AddItem(SaveMeasDur const&)` | — | 1. `SaveMeasDur const&` |
+| `0x1004ef5d8` | 64 | destructor | hidden | `FinVector<SaveMeasDur>::~FinVector()` | none (destructor) | none |
+| `0x1004ef618` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` | — | 1. `char const*` |
+| `0x1004ef660` | 44 | library | file-local | `std::length_error::length_error(char const*)` | — | 1. `char const*` |
+| `0x1004ef68c` | 64 | destructor | hidden | `FinVector<SaveMeasDur>::~FinVector()` | none (destructor) | none |
+| `0x1004ef6cc` | 12 | template instantiation | hidden | `FinVector<SaveMeasDur>::SetSize(int)` | — | 1. `int` |
+| `0x1004ef6d8` | 44 | library | hidden | `std::__1::vector<SaveMeasDur, std::__1::allocator<SaveMeasDur>>::resize(unsigned long)` | — | 1. `unsigned long` |
+| `0x1004ef704` | 280 | library | hidden | `std::__1::vector<SaveMeasDur, std::__1::allocator<SaveMeasDur>>::__append(unsigned long)` | — | 1. `unsigned long` |
+| `0x1004ef81c` | 548 | static initializer | file-local | `__GLOBAL__sub_I_TIROTS.CPP` | `void` | none |
 
 ## Cold parts at the end of the code
 

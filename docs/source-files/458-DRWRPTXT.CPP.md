@@ -13,6 +13,7 @@
 | Linkage | hidden 14, file-local 3 |
 | Main owners | `freg` 14, (unqualified) 2, `TextRepeatAssign` 1 |
 | Cold parts at the end of the code | 1 (64 bytes) |
+| Signatures | parameter types for 17, return types for 1; see [record layouts](record-layouts.md) |
 | Data placed here | 22 objects: file-local static 21, vtable 1 |
 | Data bytes | 616 exact, plus at most 344 more |
 | Exception tables | 14 (1,000 bytes) |
@@ -21,25 +22,25 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x10078f3d4` | 352 | namespace function | hidden | `freg::GetDemDataHFile()` |
-| `0x10078f534` | 300 | namespace function | hidden | `freg::SetRegistrationData(FinString const&, FinUString const&)` |
-| `0x10078f660` | 264 | namespace function | hidden | `freg::PopNetworkAuthorizationErrorMessage(freg::NetRegError, FinString const&)` |
-| `0x10078f768` | 192 | namespace function | hidden | `freg::DoFinishAuthorizationWizard(fcdlg::FCWizardPage&)` |
-| `0x10078f828` | 60 | namespace function | hidden | `freg::WantRetryInternetConnection(EWND, int, unsigned short)` |
-| `0x10078f864` | 540 | namespace function | hidden | `freg::DoInternetAuthorization(EWND)` |
-| `0x10078fa80` | 616 | namespace function | hidden | `freg::RequestDealerURL(FinString&, FinString&, FinString&)` |
-| `0x10078fce8` | 2,076 | namespace function | file-local | `freg::TransmitAuthorizationQueryToServer(FinString&, FinString&, FinString&)` |
-| `0x100790504` | 476 | namespace function | hidden | `freg::MakeURLQueryKeyValuePair(FinString const&, FinString const&, bool)` |
-| `0x1007906e0` | 460 | namespace function | hidden | `freg::DownloadDataFromURL(FinString const&, unsigned char*, int, CFStreamError&)` |
-| `0x1007908ac` | 808 | namespace function | hidden | `freg::ParseRequestDealerURLResponse(FinString const&, FinString&, FinString&, FinString&)` |
-| `0x100790bd4` | 116 | namespace function | hidden | `freg::MakeURLQueryKeyValuePair(FinString const&, FinUString const&, bool)` |
-| `0x100790c48` | 672 | namespace function | hidden | `freg::ParseAuthorizationResponseFromServer(char const*, FinString&)` |
-| `0x100790ee8` | 272 | namespace function | file-local | `freg::GetXMLTagContents(FinString const&, FinString const&, FinString const&)` |
-| `0x100790ff8` | 348 | C++ function | hidden | `RegisterPerformanceLoggerCategoryEditLabels()` |
-| `0x100791154` | 884 | method | hidden | `TextRepeatAssign::DrawRepeatText(short, int, int, ENIGMAFONT const&, bool, bool, short) const` |
-| `0x1007914c8` | 548 | static initializer | file-local | `__GLOBAL__sub_I_DRWRPTXT.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x10078f3d4` | 352 | namespace function | hidden | `freg::GetDemDataHFile()` | — | none |
+| `0x10078f534` | 300 | namespace function | hidden | `freg::SetRegistrationData(FinString const&, FinUString const&)` | — | 1. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString))<br>2. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString)) |
+| `0x10078f660` | 264 | namespace function | hidden | `freg::PopNetworkAuthorizationErrorMessage(freg::NetRegError, FinString const&)` | — | 1. `freg::NetRegError`<br>2. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString)) |
+| `0x10078f768` | 192 | namespace function | hidden | `freg::DoFinishAuthorizationWizard(fcdlg::FCWizardPage&)` | — | 1. `fcdlg::FCWizardPage&` |
+| `0x10078f828` | 60 | namespace function | hidden | `freg::WantRetryInternetConnection(EWND, int, unsigned short)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `int`<br>3. `unsigned short` |
+| `0x10078f864` | 540 | namespace function | hidden | `freg::DoInternetAuthorization(EWND)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
+| `0x10078fa80` | 616 | namespace function | hidden | `freg::RequestDealerURL(FinString&, FinString&, FinString&)` | — | 1. `FinString&` (layout: [FinString](record-layouts.md#layout-FinString))<br>2. `FinString&` (layout: [FinString](record-layouts.md#layout-FinString))<br>3. `FinString&` (layout: [FinString](record-layouts.md#layout-FinString)) |
+| `0x10078fce8` | 2,076 | namespace function | file-local | `freg::TransmitAuthorizationQueryToServer(FinString&, FinString&, FinString&)` | — | 1. `FinString&` (layout: [FinString](record-layouts.md#layout-FinString))<br>2. `FinString&` (layout: [FinString](record-layouts.md#layout-FinString))<br>3. `FinString&` (layout: [FinString](record-layouts.md#layout-FinString)) |
+| `0x100790504` | 476 | namespace function | hidden | `freg::MakeURLQueryKeyValuePair(FinString const&, FinString const&, bool)` | — | 1. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString))<br>2. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString))<br>3. `bool` |
+| `0x1007906e0` | 460 | namespace function | hidden | `freg::DownloadDataFromURL(FinString const&, unsigned char*, int, CFStreamError&)` | — | 1. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString))<br>2. `unsigned char*`<br>3. `int`<br>4. `CFStreamError&` |
+| `0x1007908ac` | 808 | namespace function | hidden | `freg::ParseRequestDealerURLResponse(FinString const&, FinString&, FinString&, FinString&)` | — | 1. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString))<br>2. `FinString&` (layout: [FinString](record-layouts.md#layout-FinString))<br>3. `FinString&` (layout: [FinString](record-layouts.md#layout-FinString))<br>4. `FinString&` (layout: [FinString](record-layouts.md#layout-FinString)) |
+| `0x100790bd4` | 116 | namespace function | hidden | `freg::MakeURLQueryKeyValuePair(FinString const&, FinUString const&, bool)` | — | 1. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString))<br>2. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>3. `bool` |
+| `0x100790c48` | 672 | namespace function | hidden | `freg::ParseAuthorizationResponseFromServer(char const*, FinString&)` | — | 1. `char const*`<br>2. `FinString&` (layout: [FinString](record-layouts.md#layout-FinString)) |
+| `0x100790ee8` | 272 | namespace function | file-local | `freg::GetXMLTagContents(FinString const&, FinString const&, FinString const&)` | — | 1. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString))<br>2. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString))<br>3. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString)) |
+| `0x100790ff8` | 348 | C++ function | hidden | `RegisterPerformanceLoggerCategoryEditLabels()` | — | none |
+| `0x100791154` | 884 | method | hidden | `TextRepeatAssign::DrawRepeatText(short, int, int, ENIGMAFONT const&, bool, bool, short) const` | — | 1. `short`<br>2. `int`<br>3. `int`<br>4. `ENIGMAFONT const&` (layout: [ENIGMAFONT](record-layouts.md#layout-ENIGMAFONT))<br>5. `bool`<br>6. `bool`<br>7. `short`<br>qualifier `const` |
+| `0x1007914c8` | 548 | static initializer | file-local | `__GLOBAL__sub_I_DRWRPTXT.CPP` | `void` | none |
 
 ## Cold parts at the end of the code
 

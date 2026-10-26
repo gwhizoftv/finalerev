@@ -13,6 +13,7 @@
 | Linkage | hidden 6, file-local 8 |
 | Main owners | (unqualified) 9, `DEFAULT_FONT_DATA` 3, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1, `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>` 1 |
 | Cold parts at the end of the code | 33 (1,188 bytes) |
+| Signatures | parameter types for 10, return types for 1; see [record layouts](record-layouts.md) |
 | Data placed here | 22 objects: file-local static 22 |
 | Data bytes | 0 exact, plus at most 360 more |
 | Exception tables | 7 (1,516 bytes) |
@@ -21,22 +22,22 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x100263718` | 1,620 | method | hidden | `DEFAULT_FONT_DATA::LoadDefaultFontData()` |
-| `0x100263d6c` | 2,012 | method | hidden | `DEFAULT_FONT_DATA::SaveDefaultFontData() const` |
-| `0x100264548` | 2,628 | method | hidden | `DEFAULT_FONT_DATA::SetDefaultMusicFont(ENIGMAFONT const&)` |
-| `0x100264f8c` | 292 | C++ function | hidden | `ImportEngravingDefaultsForDefaultMusicFont()` |
-| `0x1002650b0` | 412 | C++ function | hidden | `ImportEngravingDefaults(std::__1::map<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, double, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, double>>> const&)` |
-| `0x10026524c` | 7,388 | C++ function | hidden | `ImportEngravingDefaults(std::__1::map<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, double, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, double>>> const&, double)` |
-| `0x100266f28` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` |
-| `0x100266fc4` | 332 | C++ function | file-local | `TextContainsChar(short, short, unsigned int)` |
-| `0x100267110` | 128 | library | file-local | `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::operator()(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` |
-| `0x100267190` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x1002671a0` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x1002671b0` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x1002671b8` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
-| `0x1002671c0` | 592 | static initializer | file-local | `__GLOBAL__sub_I_SMFNTDLG.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100263718` | 1,620 | method | hidden | `DEFAULT_FONT_DATA::LoadDefaultFontData()` | — | none |
+| `0x100263d6c` | 2,012 | method | hidden | `DEFAULT_FONT_DATA::SaveDefaultFontData() const` | — | none<br>qualifier `const` |
+| `0x100264548` | 2,628 | method | hidden | `DEFAULT_FONT_DATA::SetDefaultMusicFont(ENIGMAFONT const&)` | — | 1. `ENIGMAFONT const&` (layout: [ENIGMAFONT](record-layouts.md#layout-ENIGMAFONT)) |
+| `0x100264f8c` | 292 | C++ function | hidden | `ImportEngravingDefaultsForDefaultMusicFont()` | — | none |
+| `0x1002650b0` | 412 | C++ function | hidden | `ImportEngravingDefaults(std::__1::map<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, double, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, double>>> const&)` | — | 1. `std::__1::map<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, double, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, double>>> const&` |
+| `0x10026524c` | 7,388 | C++ function | hidden | `ImportEngravingDefaults(std::__1::map<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, double, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, double>>> const&, double)` | — | 1. `std::__1::map<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, double, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, double>>> const&`<br>2. `double` |
+| `0x100266f28` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` |
+| `0x100266fc4` | 332 | C++ function | file-local | `TextContainsChar(short, short, unsigned int)` | — | 1. `short`<br>2. `short`<br>3. `unsigned int` |
+| `0x100267110` | 128 | library | file-local | `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::operator()(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` | — | none<br>qualifier `(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` |
+| `0x100267190` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x1002671a0` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x1002671b0` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x1002671b8` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
+| `0x1002671c0` | 592 | static initializer | file-local | `__GLOBAL__sub_I_SMFNTDLG.CPP` | `void` | none |
 
 ## Cold parts at the end of the code
 

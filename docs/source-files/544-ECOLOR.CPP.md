@@ -13,6 +13,7 @@
 | Linkage | hidden 85, file-local 5 |
 | Main owners | `SSLINESTYLE` 48, `ECOLOR` 19, `ExportNativeGraphic` 11, (unqualified) 6, `EColorSaver` 3 |
 | Cold parts at the end of the code | 5 (208 bytes) |
+| Signatures | parameter types for 86, return types for 11; see [record layouts](record-layouts.md) |
 | Data placed here | 37 objects: file-local static 20, function-local static 7, guard variable 2, qualified variable 5, typeinfo 1, typeinfo name 1, vtable 1 |
 | Data bytes | 158 exact, plus at most 592 more |
 | Exception tables | 10 (444 bytes) |
@@ -21,98 +22,98 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1008e93ec` | 60 | constructor | hidden | `ExportNativeGraphic::ExportNativeGraphic(ERECT*, ERECT*, EFILE_TYPE, ExportGraphicSettings const&)` |
-| `0x1008e9428` | 88 | destructor | hidden | `ExportNativeGraphic::~ExportNativeGraphic()` |
-| `0x1008e9480` | 88 | destructor | hidden | `ExportNativeGraphic::~ExportNativeGraphic()` |
-| `0x1008e94d8` | 8 | method | hidden | `ExportNativeGraphic::IsError(bool) const` |
-| `0x1008e94e0` | 480 | method | hidden | `ExportNativeGraphic::OpenFile(EWND)` |
-| `0x1008e96c0` | 196 | method | hidden | `ExportNativeGraphic::CloseFile()` |
-| `0x1008e9784` | 756 | method | hidden | `ExportNativeGraphic::StartPage()` |
-| `0x1008e9a78` | 896 | C++ function | hidden | `SaveEOFFSCREENAsBitmapGraphic(EOFFSCREEN&, EFILE_TYPE, ENIGMAFILE const&, float)` |
-| `0x1008e9df8` | 44 | method | hidden | `ExportNativeGraphic::WritePage()` |
-| `0x1008e9e24` | 224 | method | hidden | `ExportNativeGraphic::DrawCurrentPage()` |
-| `0x1008e9f04` | 120 | method | hidden | `ExportNativeGraphic::EndPage()` |
-| `0x1008e9f7c` | 16 | method | hidden | `ExportNativeGraphic::CopyCFName() const` |
-| `0x1008e9f8c` | 24 | method | hidden | `SSLINESTYLE::SetLineStyle(SSLINESTYLE_SOLID_PARAMS const&)` |
-| `0x1008e9fa4` | 60 | constructor | hidden | `SSLINESTYLE::SSLINESTYLE(bool)` |
-| `0x1008e9fe0` | 48 | method | hidden | `SSLINESTYLE::LoadSmartShapeLineStyle(unsigned short)` |
-| `0x1008ea010` | 76 | constructor | hidden | `SSLINESTYLE::SSLINESTYLE(unsigned short)` |
-| `0x1008ea05c` | 1,056 | method | hidden | `SSLINESTYLE::DeepCompare(SSLINESTYLE const&) const` |
-| `0x1008ea47c` | 260 | method | hidden | `SSLINESTYLE::ReverseBytes()` |
-| `0x1008ea580` | 20 | method | hidden | `SSLINESTYLE::SaveSmartShapeLineStyle(unsigned short) const` |
-| `0x1008ea594` | 12 | method | hidden | `SSLINESTYLE::GetLineStyle(SSLINESTYLE_SOLID_PARAMS&) const` |
-| `0x1008ea5a0` | 40 | method | hidden | `SSLINESTYLE::SetLineStyle(SSLINESTYLE_DASHED_PARAMS const&)` |
-| `0x1008ea5c8` | 28 | method | hidden | `SSLINESTYLE::GetLineStyle(SSLINESTYLE_DASHED_PARAMS&) const` |
-| `0x1008ea5e4` | 56 | method | hidden | `SSLINESTYLE::SetLineStyle(SSLINESTYLE_CHAR_PARAMS const&)` |
-| `0x1008ea61c` | 36 | method | hidden | `SSLINESTYLE::GetLineStyle(SSLINESTYLE_CHAR_PARAMS&) const` |
-| `0x1008ea640` | 64 | method | hidden | `SSLINESTYLE::GetCustomArrowID(bool) const` |
-| `0x1008ea680` | 80 | method | hidden | `SSLINESTYLE::GetRawTextID(SSLINESTYLE_TEXT) const` |
-| `0x1008ea6d0` | 80 | method | hidden | `SSLINESTYLE::SetRawTextID(SSLINESTYLE_TEXT, short)` |
-| `0x1008ea720` | 128 | method | hidden | `SSLINESTYLE::GetOffset(SSLINESTYLE_TEXT) const` |
-| `0x1008ea7a0` | 96 | method | hidden | `SSLINESTYLE::SetOffset(SSLINESTYLE_TEXT, EPOINT const&)` |
-| `0x1008ea800` | 96 | method | hidden | `SSLINESTYLE::Exist(unsigned short)` |
-| `0x1008ea860` | 296 | method | hidden | `SSLINESTYLE::Delete(unsigned short)` |
-| `0x1008ea988` | 324 | method | hidden | `SSLINESTYLE::Swap(unsigned short, unsigned short)` |
-| `0x1008eaacc` | 20 | method | hidden | `SSLINESTYLE::GetNewCmper()` |
-| `0x1008eaae0` | 140 | method | hidden | `SSLINESTYLE::ReplaceLibAssign(unsigned short, unsigned short)` |
-| `0x1008eab6c` | 476 | method | hidden | `SSLINESTYLE::Duplicate(unsigned short, unsigned short)` |
-| `0x1008ead48` | 256 | method | hidden | `SSLINESTYLE::DeleteLibraryElementAndClose(unsigned short)` |
-| `0x1008eae48` | 144 | method | hidden | `SSLINESTYLE::ModifyLibAssign(unsigned short, short)` |
-| `0x1008eaed8` | 92 | method | hidden | `SSLINESTYLE::Sweep(unsigned short&)` |
-| `0x1008eaf34` | 92 | method | hidden | `SSLINESTYLE::SweepBack(unsigned short&)` |
-| `0x1008eaf90` | 292 | method | hidden | `SSLINESTYLE::SearchLibAssign(unsigned short)` |
-| `0x1008eb0b4` | 8 | method | hidden | `SSLINESTYLE::CanDeleteLibAssign()` |
-| `0x1008eb0bc` | 128 | method | hidden | `SSLINESTYLE::DeleteLibAssign(unsigned short)` |
-| `0x1008eb13c` | 372 | method | hidden | `SSLINESTYLE::ReplaceShapes(short, short)` |
-| `0x1008eb2b0` | 232 | method | hidden | `SSLINESTYLE::SearchShapes(short)` |
-| `0x1008eb398` | 368 | method | hidden | `SSLINESTYLE::ModifyShapes(short, short)` |
-| `0x1008eb508` | 356 | method | hidden | `SSLINESTYLE::DeleteShapes(short)` |
-| `0x1008eb66c` | 236 | method | hidden | `SSLINESTYLE::ReplaceFontID(short, short)` |
-| `0x1008eb758` | 168 | method | hidden | `SSLINESTYLE::SearchFontID(short)` |
-| `0x1008eb800` | 152 | method | hidden | `SSLINESTYLE::MarkFontsInUse(BitVector&)` |
-| `0x1008eb898` | 228 | method | hidden | `SSLINESTYLE::DeleteFontID(short)` |
-| `0x1008eb97c` | 336 | method | hidden | `SSLINESTYLE::ReplaceFonts(ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&)` |
-| `0x1008ebacc` | 344 | method | hidden | `SSLINESTYLE::ScaleFonts(ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, short, short)` |
-| `0x1008ebc24` | 1,072 | method | hidden | `SSLINESTYLE::MakeDefaultSmartLineStyles(FinVersion const&)` |
-| `0x1008ec054` | 600 | method | hidden | `SSLINESTYLE::MakeDefaultBendCurveLineStyle(FinVersion const&)` |
-| `0x1008ec2ac` | 964 | method | hidden | `SSLINESTYLE::FX_LoadEData(EDataID const&, void*, int, FinVersion const&)` |
-| `0x1008ec670` | 924 | method | hidden | `SSLINESTYLE::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` |
-| `0x1008eca0c` | 100 | method | hidden | `SSLINESTYLE::FX_CreateEData(EDataID&, void const*, int, FinVersion const&)` |
-| `0x1008eca70` | 120 | method | hidden | `SSLINESTYLE::FX_DeleteEData(EDataID const&, FinVersion const&)` |
-| `0x1008ecae8` | 104 | method | hidden | `SSLINESTYLE::FX_PreviousEData(EDataID&, void*, int, FinVersion const&)` |
-| `0x1008ecb50` | 104 | method | hidden | `SSLINESTYLE::FX_NextEData(EDataID&, void*, int, FinVersion const&)` |
-| `0x1008ecbb8` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x1008ecbc8` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x1008ecbd8` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x1008ecbe0` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
-| `0x1008ecbe8` | 316 | qualified function | hidden | `humanplayback::HP_DataFetcher_Expressions::ClearHPCreatedExpressions(FINREGION const&)` |
-| `0x1008ecd24` | 240 | constructor | hidden | `ECOLOR::ECOLOR(NSColor*)` |
-| `0x1008ece14` | 4 | constructor | hidden | `ECOLOR::ECOLOR(NSColor*)` |
-| `0x1008ece18` | 8 | method | hidden | `ECOLOR::GetSystemHiliteColor()` |
-| `0x1008ece20` | 640 | method | hidden | `ECOLOR::GetSelectedTextColor(ECOLOR const&, ECOLOR&)` |
-| `0x1008ed0a0` | 20 | method | hidden | `ECOLOR::SetEnigmaItemColor(ECOLOR_ITEM, ECOLOR const&)` |
-| `0x1008ed0b4` | 48 | method | hidden | `ECOLOR::GetTrueEnigmaItemColor(ECOLOR_ITEM, bool, bool, short)` |
-| `0x1008ed0e4` | 364 | method | hidden | `ECOLOR::GetEnigmaItemColor(ECOLOR_ITEM, bool, bool, short)` |
-| `0x1008ed250` | 228 | method | hidden | `ECOLOR::LightenColor(short) const` |
-| `0x1008ed334` | 108 | method | hidden | `ECOLOR::SetEnigmaColorFromItem(ECOLOR_ITEM, bool, bool, short)` |
-| `0x1008ed3a0` | 420 | method | hidden | `ECOLOR::SetTrueEnigmaColorFromItem(ECOLOR_ITEM, bool, bool, short)` |
-| `0x1008ed544` | 140 | method | hidden | `ECOLOR::SetTrueEnigmaColor(ECOLOR const&)` |
-| `0x1008ed5d0` | 16 | method | hidden | `egraf::EGraphicsContext::EGC_GetColor() const` |
-| `0x1008ed5e0` | 12 | method | hidden | `egraf::EGraphicsContext::EGC_SetColor(ECOLOR const&)` |
-| `0x1008ed5ec` | 56 | method | hidden | `ECOLOR::SetEnigmaColorTable(ECOLOR const*, int)` |
-| `0x1008ed624` | 56 | method | hidden | `ECOLOR::GetEnigmaColorTable(ECOLOR*, int)` |
-| `0x1008ed65c` | 12 | method | hidden | `ECOLOR::SetUseEnigmaColoring(bool, bool)` |
-| `0x1008ed668` | 252 | method | hidden | `ECOLOR::SetFromLinkState(GET_LINK_STATE, bool)` |
-| `0x1008ed764` | 12 | method | hidden | `ECOLOR::GetUseLayerColor()` |
-| `0x1008ed770` | 12 | method | hidden | `ECOLOR::SetUseLayerColor(bool)` |
-| `0x1008ed77c` | 224 | method | hidden | `ECOLOR::MakeInterpolatedColor(short)` |
-| `0x1008ed85c` | 160 | method | hidden | `ECOLOR::MakeInterpolatedColor(short, ECOLOR const&, ECOLOR const&)` |
-| `0x1008ed8fc` | 36 | constructor | hidden | `EColorSaver::EColorSaver(bool)` |
-| `0x1008ed920` | 56 | destructor | hidden | `EColorSaver::~EColorSaver()` |
-| `0x1008ed958` | 4 | destructor | hidden | `EColorSaver::~EColorSaver()` |
-| `0x1008ed95c` | 1,080 | static initializer | file-local | `__GLOBAL__sub_I_ECOLOR.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1008e93ec` | 60 | constructor | hidden | `ExportNativeGraphic::ExportNativeGraphic(ERECT*, ERECT*, EFILE_TYPE, ExportGraphicSettings const&)` | none (constructor) | 1. `ERECT*`<br>2. `ERECT*`<br>3. `EFILE_TYPE`<br>4. `ExportGraphicSettings const&` |
+| `0x1008e9428` | 88 | destructor | hidden | `ExportNativeGraphic::~ExportNativeGraphic()` | none (destructor) | none |
+| `0x1008e9480` | 88 | destructor | hidden | `ExportNativeGraphic::~ExportNativeGraphic()` | none (destructor) | none |
+| `0x1008e94d8` | 8 | method | hidden | `ExportNativeGraphic::IsError(bool) const` | — | 1. `bool`<br>qualifier `const` |
+| `0x1008e94e0` | 480 | method | hidden | `ExportNativeGraphic::OpenFile(EWND)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
+| `0x1008e96c0` | 196 | method | hidden | `ExportNativeGraphic::CloseFile()` | — | none |
+| `0x1008e9784` | 756 | method | hidden | `ExportNativeGraphic::StartPage()` | — | none |
+| `0x1008e9a78` | 896 | C++ function | hidden | `SaveEOFFSCREENAsBitmapGraphic(EOFFSCREEN&, EFILE_TYPE, ENIGMAFILE const&, float)` | — | 1. `EOFFSCREEN&`<br>2. `EFILE_TYPE`<br>3. `ENIGMAFILE const&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE))<br>4. `float` |
+| `0x1008e9df8` | 44 | method | hidden | `ExportNativeGraphic::WritePage()` | — | none |
+| `0x1008e9e24` | 224 | method | hidden | `ExportNativeGraphic::DrawCurrentPage()` | — | none |
+| `0x1008e9f04` | 120 | method | hidden | `ExportNativeGraphic::EndPage()` | — | none |
+| `0x1008e9f7c` | 16 | method | hidden | `ExportNativeGraphic::CopyCFName() const` | — | none<br>qualifier `const` |
+| `0x1008e9f8c` | 24 | method | hidden | `SSLINESTYLE::SetLineStyle(SSLINESTYLE_SOLID_PARAMS const&)` | — | 1. `SSLINESTYLE_SOLID_PARAMS const&` |
+| `0x1008e9fa4` | 60 | constructor | hidden | `SSLINESTYLE::SSLINESTYLE(bool)` | none (constructor) | 1. `bool` |
+| `0x1008e9fe0` | 48 | method | hidden | `SSLINESTYLE::LoadSmartShapeLineStyle(unsigned short)` | — | 1. `unsigned short` |
+| `0x1008ea010` | 76 | constructor | hidden | `SSLINESTYLE::SSLINESTYLE(unsigned short)` | none (constructor) | 1. `unsigned short` |
+| `0x1008ea05c` | 1,056 | method | hidden | `SSLINESTYLE::DeepCompare(SSLINESTYLE const&) const` | — | 1. `SSLINESTYLE const&`<br>qualifier `const` |
+| `0x1008ea47c` | 260 | method | hidden | `SSLINESTYLE::ReverseBytes()` | — | none |
+| `0x1008ea580` | 20 | method | hidden | `SSLINESTYLE::SaveSmartShapeLineStyle(unsigned short) const` | — | 1. `unsigned short`<br>qualifier `const` |
+| `0x1008ea594` | 12 | method | hidden | `SSLINESTYLE::GetLineStyle(SSLINESTYLE_SOLID_PARAMS&) const` | — | 1. `SSLINESTYLE_SOLID_PARAMS&`<br>qualifier `const` |
+| `0x1008ea5a0` | 40 | method | hidden | `SSLINESTYLE::SetLineStyle(SSLINESTYLE_DASHED_PARAMS const&)` | — | 1. `SSLINESTYLE_DASHED_PARAMS const&` |
+| `0x1008ea5c8` | 28 | method | hidden | `SSLINESTYLE::GetLineStyle(SSLINESTYLE_DASHED_PARAMS&) const` | — | 1. `SSLINESTYLE_DASHED_PARAMS&`<br>qualifier `const` |
+| `0x1008ea5e4` | 56 | method | hidden | `SSLINESTYLE::SetLineStyle(SSLINESTYLE_CHAR_PARAMS const&)` | — | 1. `SSLINESTYLE_CHAR_PARAMS const&` |
+| `0x1008ea61c` | 36 | method | hidden | `SSLINESTYLE::GetLineStyle(SSLINESTYLE_CHAR_PARAMS&) const` | — | 1. `SSLINESTYLE_CHAR_PARAMS&`<br>qualifier `const` |
+| `0x1008ea640` | 64 | method | hidden | `SSLINESTYLE::GetCustomArrowID(bool) const` | — | 1. `bool`<br>qualifier `const` |
+| `0x1008ea680` | 80 | method | hidden | `SSLINESTYLE::GetRawTextID(SSLINESTYLE_TEXT) const` | — | 1. `SSLINESTYLE_TEXT`<br>qualifier `const` |
+| `0x1008ea6d0` | 80 | method | hidden | `SSLINESTYLE::SetRawTextID(SSLINESTYLE_TEXT, short)` | — | 1. `SSLINESTYLE_TEXT`<br>2. `short` |
+| `0x1008ea720` | 128 | method | hidden | `SSLINESTYLE::GetOffset(SSLINESTYLE_TEXT) const` | — | 1. `SSLINESTYLE_TEXT`<br>qualifier `const` |
+| `0x1008ea7a0` | 96 | method | hidden | `SSLINESTYLE::SetOffset(SSLINESTYLE_TEXT, EPOINT const&)` | — | 1. `SSLINESTYLE_TEXT`<br>2. `EPOINT const&` |
+| `0x1008ea800` | 96 | method | hidden | `SSLINESTYLE::Exist(unsigned short)` | — | 1. `unsigned short` |
+| `0x1008ea860` | 296 | method | hidden | `SSLINESTYLE::Delete(unsigned short)` | — | 1. `unsigned short` |
+| `0x1008ea988` | 324 | method | hidden | `SSLINESTYLE::Swap(unsigned short, unsigned short)` | — | 1. `unsigned short`<br>2. `unsigned short` |
+| `0x1008eaacc` | 20 | method | hidden | `SSLINESTYLE::GetNewCmper()` | — | none |
+| `0x1008eaae0` | 140 | method | hidden | `SSLINESTYLE::ReplaceLibAssign(unsigned short, unsigned short)` | — | 1. `unsigned short`<br>2. `unsigned short` |
+| `0x1008eab6c` | 476 | method | hidden | `SSLINESTYLE::Duplicate(unsigned short, unsigned short)` | — | 1. `unsigned short`<br>2. `unsigned short` |
+| `0x1008ead48` | 256 | method | hidden | `SSLINESTYLE::DeleteLibraryElementAndClose(unsigned short)` | — | 1. `unsigned short` |
+| `0x1008eae48` | 144 | method | hidden | `SSLINESTYLE::ModifyLibAssign(unsigned short, short)` | — | 1. `unsigned short`<br>2. `short` |
+| `0x1008eaed8` | 92 | method | hidden | `SSLINESTYLE::Sweep(unsigned short&)` | — | 1. `unsigned short&` |
+| `0x1008eaf34` | 92 | method | hidden | `SSLINESTYLE::SweepBack(unsigned short&)` | — | 1. `unsigned short&` |
+| `0x1008eaf90` | 292 | method | hidden | `SSLINESTYLE::SearchLibAssign(unsigned short)` | — | 1. `unsigned short` |
+| `0x1008eb0b4` | 8 | method | hidden | `SSLINESTYLE::CanDeleteLibAssign()` | — | none |
+| `0x1008eb0bc` | 128 | method | hidden | `SSLINESTYLE::DeleteLibAssign(unsigned short)` | — | 1. `unsigned short` |
+| `0x1008eb13c` | 372 | method | hidden | `SSLINESTYLE::ReplaceShapes(short, short)` | — | 1. `short`<br>2. `short` |
+| `0x1008eb2b0` | 232 | method | hidden | `SSLINESTYLE::SearchShapes(short)` | — | 1. `short` |
+| `0x1008eb398` | 368 | method | hidden | `SSLINESTYLE::ModifyShapes(short, short)` | — | 1. `short`<br>2. `short` |
+| `0x1008eb508` | 356 | method | hidden | `SSLINESTYLE::DeleteShapes(short)` | — | 1. `short` |
+| `0x1008eb66c` | 236 | method | hidden | `SSLINESTYLE::ReplaceFontID(short, short)` | — | 1. `short`<br>2. `short` |
+| `0x1008eb758` | 168 | method | hidden | `SSLINESTYLE::SearchFontID(short)` | — | 1. `short` |
+| `0x1008eb800` | 152 | method | hidden | `SSLINESTYLE::MarkFontsInUse(BitVector&)` | — | 1. `BitVector&` |
+| `0x1008eb898` | 228 | method | hidden | `SSLINESTYLE::DeleteFontID(short)` | — | 1. `short` |
+| `0x1008eb97c` | 336 | method | hidden | `SSLINESTYLE::ReplaceFonts(ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&)` | — | 1. `ENIGMAFONT const&` (layout: [ENIGMAFONT](record-layouts.md#layout-ENIGMAFONT))<br>2. `ENIGMAFONT const&` (layout: [ENIGMAFONT](record-layouts.md#layout-ENIGMAFONT))<br>3. `ENIGMAFONT const&` (layout: [ENIGMAFONT](record-layouts.md#layout-ENIGMAFONT))<br>4. `ENIGMAFONT const&` (layout: [ENIGMAFONT](record-layouts.md#layout-ENIGMAFONT)) |
+| `0x1008ebacc` | 344 | method | hidden | `SSLINESTYLE::ScaleFonts(ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, short, short)` | — | 1. `ENIGMAFONT const&` (layout: [ENIGMAFONT](record-layouts.md#layout-ENIGMAFONT))<br>2. `ENIGMAFONT const&` (layout: [ENIGMAFONT](record-layouts.md#layout-ENIGMAFONT))<br>3. `ENIGMAFONT const&` (layout: [ENIGMAFONT](record-layouts.md#layout-ENIGMAFONT))<br>4. `ENIGMAFONT const&` (layout: [ENIGMAFONT](record-layouts.md#layout-ENIGMAFONT))<br>5. `short`<br>6. `short` |
+| `0x1008ebc24` | 1,072 | method | hidden | `SSLINESTYLE::MakeDefaultSmartLineStyles(FinVersion const&)` | — | 1. `FinVersion const&` (layout: [FinVersion](record-layouts.md#layout-FinVersion)) |
+| `0x1008ec054` | 600 | method | hidden | `SSLINESTYLE::MakeDefaultBendCurveLineStyle(FinVersion const&)` | — | 1. `FinVersion const&` (layout: [FinVersion](record-layouts.md#layout-FinVersion)) |
+| `0x1008ec2ac` | 964 | method | hidden | `SSLINESTYLE::FX_LoadEData(EDataID const&, void*, int, FinVersion const&)` | — | 1. `EDataID const&`<br>2. `void*`<br>3. `int`<br>4. `FinVersion const&` (layout: [FinVersion](record-layouts.md#layout-FinVersion)) |
+| `0x1008ec670` | 924 | method | hidden | `SSLINESTYLE::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | — | 1. `EDataID const&`<br>2. `void const*`<br>3. `int`<br>4. `FinVersion const&` (layout: [FinVersion](record-layouts.md#layout-FinVersion)) |
+| `0x1008eca0c` | 100 | method | hidden | `SSLINESTYLE::FX_CreateEData(EDataID&, void const*, int, FinVersion const&)` | — | 1. `EDataID&`<br>2. `void const*`<br>3. `int`<br>4. `FinVersion const&` (layout: [FinVersion](record-layouts.md#layout-FinVersion)) |
+| `0x1008eca70` | 120 | method | hidden | `SSLINESTYLE::FX_DeleteEData(EDataID const&, FinVersion const&)` | — | 1. `EDataID const&`<br>2. `FinVersion const&` (layout: [FinVersion](record-layouts.md#layout-FinVersion)) |
+| `0x1008ecae8` | 104 | method | hidden | `SSLINESTYLE::FX_PreviousEData(EDataID&, void*, int, FinVersion const&)` | — | 1. `EDataID&`<br>2. `void*`<br>3. `int`<br>4. `FinVersion const&` (layout: [FinVersion](record-layouts.md#layout-FinVersion)) |
+| `0x1008ecb50` | 104 | method | hidden | `SSLINESTYLE::FX_NextEData(EDataID&, void*, int, FinVersion const&)` | — | 1. `EDataID&`<br>2. `void*`<br>3. `int`<br>4. `FinVersion const&` (layout: [FinVersion](record-layouts.md#layout-FinVersion)) |
+| `0x1008ecbb8` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x1008ecbc8` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x1008ecbd8` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x1008ecbe0` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
+| `0x1008ecbe8` | 316 | qualified function | hidden | `humanplayback::HP_DataFetcher_Expressions::ClearHPCreatedExpressions(FINREGION const&)` | — | 1. `FINREGION const&` (layout: [FINREGION](record-layouts.md#layout-FINREGION)) |
+| `0x1008ecd24` | 240 | constructor | hidden | `ECOLOR::ECOLOR(NSColor*)` | none (constructor) | 1. `NSColor*` |
+| `0x1008ece14` | 4 | constructor | hidden | `ECOLOR::ECOLOR(NSColor*)` | none (constructor) | 1. `NSColor*` |
+| `0x1008ece18` | 8 | method | hidden | `ECOLOR::GetSystemHiliteColor()` | — | none |
+| `0x1008ece20` | 640 | method | hidden | `ECOLOR::GetSelectedTextColor(ECOLOR const&, ECOLOR&)` | — | 1. `ECOLOR const&`<br>2. `ECOLOR&` |
+| `0x1008ed0a0` | 20 | method | hidden | `ECOLOR::SetEnigmaItemColor(ECOLOR_ITEM, ECOLOR const&)` | — | 1. `ECOLOR_ITEM`<br>2. `ECOLOR const&` |
+| `0x1008ed0b4` | 48 | method | hidden | `ECOLOR::GetTrueEnigmaItemColor(ECOLOR_ITEM, bool, bool, short)` | — | 1. `ECOLOR_ITEM`<br>2. `bool`<br>3. `bool`<br>4. `short` |
+| `0x1008ed0e4` | 364 | method | hidden | `ECOLOR::GetEnigmaItemColor(ECOLOR_ITEM, bool, bool, short)` | — | 1. `ECOLOR_ITEM`<br>2. `bool`<br>3. `bool`<br>4. `short` |
+| `0x1008ed250` | 228 | method | hidden | `ECOLOR::LightenColor(short) const` | — | 1. `short`<br>qualifier `const` |
+| `0x1008ed334` | 108 | method | hidden | `ECOLOR::SetEnigmaColorFromItem(ECOLOR_ITEM, bool, bool, short)` | — | 1. `ECOLOR_ITEM`<br>2. `bool`<br>3. `bool`<br>4. `short` |
+| `0x1008ed3a0` | 420 | method | hidden | `ECOLOR::SetTrueEnigmaColorFromItem(ECOLOR_ITEM, bool, bool, short)` | — | 1. `ECOLOR_ITEM`<br>2. `bool`<br>3. `bool`<br>4. `short` |
+| `0x1008ed544` | 140 | method | hidden | `ECOLOR::SetTrueEnigmaColor(ECOLOR const&)` | — | 1. `ECOLOR const&` |
+| `0x1008ed5d0` | 16 | method | hidden | `egraf::EGraphicsContext::EGC_GetColor() const` | — | none<br>qualifier `const` |
+| `0x1008ed5e0` | 12 | method | hidden | `egraf::EGraphicsContext::EGC_SetColor(ECOLOR const&)` | — | 1. `ECOLOR const&` |
+| `0x1008ed5ec` | 56 | method | hidden | `ECOLOR::SetEnigmaColorTable(ECOLOR const*, int)` | — | 1. `ECOLOR const*`<br>2. `int` |
+| `0x1008ed624` | 56 | method | hidden | `ECOLOR::GetEnigmaColorTable(ECOLOR*, int)` | — | 1. `ECOLOR*`<br>2. `int` |
+| `0x1008ed65c` | 12 | method | hidden | `ECOLOR::SetUseEnigmaColoring(bool, bool)` | — | 1. `bool`<br>2. `bool` |
+| `0x1008ed668` | 252 | method | hidden | `ECOLOR::SetFromLinkState(GET_LINK_STATE, bool)` | — | 1. `GET_LINK_STATE`<br>2. `bool` |
+| `0x1008ed764` | 12 | method | hidden | `ECOLOR::GetUseLayerColor()` | — | none |
+| `0x1008ed770` | 12 | method | hidden | `ECOLOR::SetUseLayerColor(bool)` | — | 1. `bool` |
+| `0x1008ed77c` | 224 | method | hidden | `ECOLOR::MakeInterpolatedColor(short)` | — | 1. `short` |
+| `0x1008ed85c` | 160 | method | hidden | `ECOLOR::MakeInterpolatedColor(short, ECOLOR const&, ECOLOR const&)` | — | 1. `short`<br>2. `ECOLOR const&`<br>3. `ECOLOR const&` |
+| `0x1008ed8fc` | 36 | constructor | hidden | `EColorSaver::EColorSaver(bool)` | none (constructor) | 1. `bool` |
+| `0x1008ed920` | 56 | destructor | hidden | `EColorSaver::~EColorSaver()` | none (destructor) | none |
+| `0x1008ed958` | 4 | destructor | hidden | `EColorSaver::~EColorSaver()` | none (destructor) | none |
+| `0x1008ed95c` | 1,080 | static initializer | file-local | `__GLOBAL__sub_I_ECOLOR.CPP` | `void` | none |
 
 ## Cold parts at the end of the code
 

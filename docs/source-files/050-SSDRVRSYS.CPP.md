@@ -13,6 +13,8 @@
 | Linkage | file-local 12 |
 | Main owners | `FCAddMeasureDlgController` 10, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1, (unqualified) 1 |
 | Cold parts at the end of the code | 2 (168 bytes) |
+| Signatures | parameter types for 12, return types for 11; see [record layouts](record-layouts.md) |
+| Objective-C classes | [`FCAddMeasureDlgController`](objective-c-classes.md#class-FCAddMeasureDlgController) |
 | Data placed here | 1 object: file-local static 1 |
 | Data bytes | 0 exact, plus at most 48 more |
 | Exception tables | 1 (40 bytes) |
@@ -22,20 +24,20 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1000dbd80` | 52 | Objective-C method | file-local | `-[FCAddMeasureDlgController initWithWindow:]` |
-| `0x1000dbdb4` | 52 | Objective-C method | file-local | `-[FCAddMeasureDlgController initWithWindowNibName:]` |
-| `0x1000dbde8` | 112 | Objective-C method | file-local | `-[FCAddMeasureDlgController windowDidLoad]` |
-| `0x1000dbe58` | 96 | Objective-C method | file-local | `-[FCAddMeasureDlgController dealloc]` |
-| `0x1000dbeb8` | 16 | Objective-C method | file-local | `-[FCAddMeasureDlgController onCancel:]` |
-| `0x1000dbec8` | 532 | Objective-C method | file-local | `-[FCAddMeasureDlgController onOK:]` |
-| `0x1000dc0dc` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` |
-| `0x1000dc178` | 12 | Objective-C method | file-local | `-[FCAddMeasureDlgController onHelp:]` |
-| `0x1000dc184` | 288 | Objective-C method | file-local | `-[FCAddMeasureDlgController controlTextDidChange:]` |
-| `0x1000dc2a4` | 16 | Objective-C method | file-local | `-[FCAddMeasureDlgController lastValidNumberOfMeasures]` |
-| `0x1000dc2b4` | 12 | Objective-C method | file-local | `-[FCAddMeasureDlgController setLastValidNumberOfMeasures:]` |
-| `0x1000dc2c0` | 60 | static initializer | file-local | `__GLOBAL__sub_I_SSDRVRSYS.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1000dbd80` | 52 | Objective-C method | file-local | `-[FCAddMeasureDlgController initWithWindow:]` | `id` | initWithWindow: `id` |
+| `0x1000dbdb4` | 52 | Objective-C method | file-local | `-[FCAddMeasureDlgController initWithWindowNibName:]` | `id` | initWithWindowNibName: `id` |
+| `0x1000dbde8` | 112 | Objective-C method | file-local | `-[FCAddMeasureDlgController windowDidLoad]` | `void` | none |
+| `0x1000dbe58` | 96 | Objective-C method | file-local | `-[FCAddMeasureDlgController dealloc]` | `void` | none |
+| `0x1000dbeb8` | 16 | Objective-C method | file-local | `-[FCAddMeasureDlgController onCancel:]` | `void` | onCancel: `id` |
+| `0x1000dbec8` | 532 | Objective-C method | file-local | `-[FCAddMeasureDlgController onOK:]` | `void` | onOK: `id` |
+| `0x1000dc0dc` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` |
+| `0x1000dc178` | 12 | Objective-C method | file-local | `-[FCAddMeasureDlgController onHelp:]` | `void` | onHelp: `id` |
+| `0x1000dc184` | 288 | Objective-C method | file-local | `-[FCAddMeasureDlgController controlTextDidChange:]` | `void` | controlTextDidChange: `id` |
+| `0x1000dc2a4` | 16 | Objective-C method | file-local | `-[FCAddMeasureDlgController lastValidNumberOfMeasures]` | `id` | none |
+| `0x1000dc2b4` | 12 | Objective-C method | file-local | `-[FCAddMeasureDlgController setLastValidNumberOfMeasures:]` | `void` | setLastValidNumberOfMeasures: `id` |
+| `0x1000dc2c0` | 60 | static initializer | file-local | `__GLOBAL__sub_I_SSDRVRSYS.CPP` | `void` | none |
 
 ## Cold parts at the end of the code
 
