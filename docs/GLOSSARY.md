@@ -66,8 +66,8 @@ citation may keep a parameter list to name one overload.
 | Term | Meaning | Evidence | Level |
 | --- | --- | --- | --- |
 | `HENTRY` | The **stored entry record**: the form loaded from and saved to the document database and EnigmaXML `<entry>`, including its notes. Linked-part data is merged into it. | `HENTRY::LoadEntry(int, bool)`, `HENTRY::SaveEntry`, `HENTRY::ExistEntry`; markup setters such as `HENTRY::SetDura` and `HENTRY::SetNote`, which take a `MarkupElement`; `HENTRY::ConvertFinEntry`; `edb::EntryRecordList::CreateEntry`; `EntryPartFieldDetail::MergeUnlinkedPartData`. | observed |
-| `TENTRY` | The **working entry**: built from an `HENTRY` and used for drawing, stems, flags, selection, transposition and calculated positions. | `TENTRY::TENTRY(HENTRY const&)`, `TENTRY::CopyEnotesFromHentry`, `TENTRY::DrawStem`, `TENTRY::calcstem`, `TENTRY::SetNoteSelected`, `TENTRY::SetEduPos`, `TENTRY::GetTemp`. | observed |
-| `TGRAF`, TGF | The **working frame**: the `TENTRY` list for one frame, loaded from a stored frame and used for editing. It can be split, and entries can be inserted into it and deleted from it. "TGF" is the same structure in function names and in the outside references. | `TGRAF::LoadFrameToTgraf`, `TGRAF::AddTGFEntry`, `TGRAF::InsertTGFEntry`, `TGRAF::SplitTGF`; PDK Framework: "stored in the document's TGF"; musxdom: "the attributes of a TGF entry frame". | observed |
+| `TENTRY` | The **working entry**: built from an `HENTRY` and used for drawing, stems, flags, selection, transposition and calculated positions. Building one copies a few fields from the `HENTRY` and its notes, and starts all working state empty (see Decompiled evidence). | `TENTRY::TENTRY(HENTRY const&)`, `TENTRY::CopyEnotesFromHentry`, `TENTRY::DrawStem`, `TENTRY::calcstem`, `TENTRY::SetNoteSelected`, `TENTRY::SetEduPos`, `TENTRY::GetTemp`. | observed |
+| `TGRAF`, TGF | The **working frame**: the `TENTRY` list for one staff, measure and layer, loaded from the stored frame that the cell's `GFHOLD` names for that layer, and used for editing. It can be split, and entries can be inserted into it and deleted from it. "TGF" is the same structure in function names and in the outside references. | `TGRAF::LoadFrameToTgraf`, `TGRAF::AddTGFEntry`, `TGRAF::InsertTGFEntry`, `TGRAF::SplitTGF`, `TGRAF::LoadFrameToTgrafBasic` (decompiled below); PDK Framework: "stored in the document's TGF"; musxdom: "the attributes of a TGF entry frame". | observed |
 | `LTGRAF` | Operations over a working frame: positions in time, beams, stems, drawing, search. What L stands for is unknown (perhaps layout or list). | `LTGRAF::ComputeEduPositions`, `LTGRAF::DoBeamStem`, `LTGRAF::DrawBeams`, `LTGRAF::SearchTGF`, `LTGRAF::TgrafToScrbList`. | observed |
 | `GF`, `GFHOLD` | GF is the two-letter tag of the **cell** detail record: one per staff and measure, holding the clef and the frames of layers 1–4. `GFHOLD` is that record (EnigmaXML `gfhold`). The letters themselves are not expanded anywhere. | PDK Framework: `__dt_CellClefInfo = MAKEEXTAG(edDetail,'G','F')`; binary: `GFHOLD::LoadGFHOLD`, `TGRAF::LoadFrameToTgrafAndRetainGfhold`; our builder reads `gfhold` `clefID` and `frame1`–`frame4`. The double underscore marks a name the framework defined itself, and linking the GF tag to `GFHOLD` is our inference. | reference |
 | `FRAMESPEC` | A frame's range of entries, from a start entry to an end entry (EnigmaXML `frameSpec`). | `FRAMESPEC::SetStartEntry`, `FRAMESPEC::SetEndEntry`; our builder walks `startEntry` to `endEntry`. | observed |
@@ -117,13 +117,42 @@ citation may keep a parameter list to name one overload.
 | `piechaud` | Assorted helpers: pickup measures, swing, MIDI key numbers, part expression visibility. The name looks like a person's name; its origin is unknown. | `piechaud::SetPickUpMeasureValue`, `piechaud::SetFinaleSwing`, `piechaud::ConvertNoteToMIDIKeyNumber`. | observed |
 | `std`, `boost`, `icu`, `juce` | Third-party and standard libraries, not Finale's own code. | Namespace names. | observed |
 
+## Decompiled evidence
+
+Three functions were decompiled with REA 6.7.0 and Ghidra 12.1.4 from the pinned
+analysis copy on 2026-10-25. Offsets are bytes. They describe this build only,
+and field names are not recovered.
+
+- **`TENTRY::TENTRY(HENTRY const&)`** (`0x100452a8c`). It copies five fields
+  from the `HENTRY`: 4 bytes at offset 0x0, 2 at 0xC, 2 at 0xE, 4 at 0x10 and
+  2 at 0x14. It skips the `HENTRY`'s bytes 0x4–0xB. It sets roughly 400 bytes
+  of working state to zero or "empty", including a font (`ENIGMAFONT`) and a
+  bounding box initialised to inverted extremes. Then it calls
+  `TENTRY::CopyEnotesFromHentry`. So a `TENTRY` is not a copy of an `HENTRY`:
+  it carries a few of its fields plus fresh calculation and drawing state.
+- **`TENTRY::CopyEnotesFromHentry(HENTRY const&)`** (`0x100452b98`). Unless a
+  flag test on a copied field matches one pattern, it copies 6-byte note
+  records from the `HENTRY` (starting at offset 0x18) into **two** arrays in
+  the `TENTRY`. It stops after the note whose high bit marks it as the last
+  note, or after 12 notes, and stores the count. The binary also has
+  `TENTRY::GetOldNoteInfo` and `TENTRY::SetOldNoteInfo`, which suggests one
+  array keeps the original notes. That is a guess.
+- **`TGRAF::LoadFrameToTgrafBasic(short, short, short)`** (`0x1006897c8`). It
+  clears the `TGRAF` and builds a `GFHOLD` from the first two arguments.
+  `GFHOLD` records are keyed by staff and measure, so those arguments are
+  presumably staff and measure. It reads the frame number for the layer given
+  by the third argument and, if that is non-zero, calls
+  `TGRAF::DoLoadFrameToTgraf`. This is the path our builder follows:
+  `gfhold` (staff, measure) → `frame1`–`frame4` → `frameSpec` → entries.
+
 ## Open questions
 
 - What the letters `H` (in `HENTRY` and `EH…`), `T` and `L` (in `LTGRAF`)
   stand for. The roles are known; the words are not.
-- Whether `TENTRY` copies every `HENTRY` field or calculates some of them, and
-  which `TGRAF` load fills it. Decompiling `TENTRY::TENTRY(HENTRY const&)` and
-  `TGRAF::LoadFrameToTgrafBasic` answers this.
+- What the `HENTRY` fields that `TENTRY` copies, and the eight bytes it skips,
+  hold; which flag pattern stops the note copy; and whether entries can have
+  more than 12 notes outside this copy loop. The decompilation below shows the
+  copying but not the field names.
 - The scale of RTU, and what MI in `FXMI_` stands for.
 - Whether the part attribute is spelled `shared` in every Finale version, and
   whether musxdom's `share` comment is a typo.
