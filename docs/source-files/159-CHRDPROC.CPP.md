@@ -1,0 +1,102 @@
+# CHRDPROC.CPP
+
+[Index](../SOURCE-FILES.md) · range 159 of 635 · previous: [DCDCARAT.CPP](158-DCDCARAT.CPP.md) · next: [LOGINPLA.CPP](160-LOGINPLA.CPP.md)
+
+| Property | Value |
+| --- | --- |
+| Start | `0x1002e58b8` |
+| End (exclusive) | `0x1002e93ac` |
+| Bytes | 15,092 |
+| Functions | 69 (69 names) |
+| Static initializer | `__GLOBAL__sub_I_CHRDPROC.CPP` at `0x1002e915c`, 592 bytes |
+| Types | static initializer 1, global variable initializer 1, method 51, operator 1, namespace function 4, C++ function 2, C function 4, library 5 |
+| Linkage | hidden 59, file-local 10 |
+| Main owners | `MultiStaffInstGroup` 28, `edlg::BRACKETSTUFF` 10, (unqualified) 8, `escrb::ScrbList` 5, `edlg` 4 |
+| Cold parts at the end of the code | 4 (172 bytes) |
+
+This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
+
+## Functions in binary order
+
+| Address | Size | Type | Linkage | Symbol |
+| --- | ---: | --- | --- | --- |
+| `0x1002e58b8` | 116 | method | hidden | `MultiStaffInstGroup::LoadMultiStaffInstGroup(short)` |
+| `0x1002e592c` | 200 | method | hidden | `MultiStaffInstGroup::SaveMultiStaffInstGroup(short) const` |
+| `0x1002e59f4` | 56 | method | hidden | `MultiStaffInstGroup::IsEmpty() const` |
+| `0x1002e5a2c` | 44 | method | hidden | `MultiStaffInstGroup::Delete(short)` |
+| `0x1002e5a58` | 44 | method | hidden | `MultiStaffInstGroup::AddStaff(short)` |
+| `0x1002e5a84` | 56 | method | hidden | `MultiStaffInstGroup::RemoveStaff(short)` |
+| `0x1002e5abc` | 64 | method | hidden | `MultiStaffInstGroup::ContainsStaff(short) const` |
+| `0x1002e5afc` | 48 | method | hidden | `MultiStaffInstGroup::CountStaves() const` |
+| `0x1002e5b2c` | 128 | operator | hidden | `MultiStaffInstGroup::operator[](int) const` |
+| `0x1002e5bac` | 152 | method | hidden | `MultiStaffInstGroup::FindMultiStaffInstGroup(short)` |
+| `0x1002e5c44` | 96 | method | hidden | `MultiStaffInstGroup::Sweep(short&)` |
+| `0x1002e5ca4` | 104 | method | hidden | `MultiStaffInstGroup::FindMultiStaffInstGroupWithStaffGroup(short)` |
+| `0x1002e5d0c` | 40 | method | hidden | `MultiStaffInstGroup::GetNewGroupID()` |
+| `0x1002e5d34` | 148 | method | hidden | `MultiStaffGroupID::Delete(short)` |
+| `0x1002e5dc8` | 96 | method | hidden | `MultiStaffInstGroup::SweepBack(short&)` |
+| `0x1002e5e28` | 156 | method | hidden | `MultiStaffInstGroup::RecalcStaffGroupIDForAllParts(short)` |
+| `0x1002e5ec4` | 548 | method | hidden | `MultiStaffInstGroup::RecalcStaffGroupID(bool)` |
+| `0x1002e60e8` | 116 | method | hidden | `MultiStaffInstGroup::RecalcAllStaffGroupIDsForPart()` |
+| `0x1002e615c` | 260 | method | hidden | `MultiStaffInstGroup::CalculateSlotRange(IULIST const&, short&, short&) const` |
+| `0x1002e6260` | 528 | method | hidden | `MultiStaffInstGroup::GetStaffGroupsForMeasRange(MeasRange, FinVector<short>&, bool, bool) const` |
+| `0x1002e6470` | 164 | method | hidden | `MultiStaffInstGroup::GetTopIUMasterSlot() const` |
+| `0x1002e6514` | 132 | method | hidden | `MultiStaffInstGroup::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` |
+| `0x1002e6598` | 100 | method | hidden | `MultiStaffInstGroup::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` |
+| `0x1002e65fc` | 128 | method | hidden | `MultiStaffInstGroup::FX_CreateEData(EDataID&, void const*, int, FinVersion const&)` |
+| `0x1002e667c` | 52 | method | hidden | `MultiStaffInstGroup::FX_DeleteEData(EDataID const&, FinVersion const&)` |
+| `0x1002e66b0` | 112 | method | hidden | `MultiStaffInstGroup::FX_PreviousEData(EDataID&, void*, int, FinVersion const&)` |
+| `0x1002e6720` | 112 | method | hidden | `MultiStaffInstGroup::FX_NextEData(EDataID&, void*, int, FinVersion const&)` |
+| `0x1002e6790` | 344 | method | hidden | `MultiStaffInstGroup::UpdateStaffNums(std::__1::map<short, short, std::__1::less<short>, std::__1::allocator<std::__1::pair<short const, short>>>)` |
+| `0x1002e68e8` | 196 | library | file-local | `std::__1::map<short, short, std::__1::less<short>, std::__1::allocator<std::__1::pair<short const, short>>>::map(std::__1::map<short, short, std::__1::less<short>, std::__1::allocator<std::__1::pair<short const, short>>> const&)` |
+| `0x1002e69ac` | 152 | method | hidden | `MultiStaffInstGroup::DeleteUnused()` |
+| `0x1002e6a44` | 24 | method | hidden | `MultiStaffGroupID::LoadMultiStaffGroupID(short, short)` |
+| `0x1002e6a5c` | 20 | method | hidden | `MultiStaffGroupID::SaveMultiStaffGroupID(short, short) const` |
+| `0x1002e6a70` | 132 | library | hidden | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<short, short>, std::__1::__tree_node<std::__1::__value_type<short, short>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<short, short>, std::__1::__map_value_compare<short, std::__1::__value_type<short, short>, std::__1::less<short>, true>, std::__1::allocator<std::__1::__value_type<short, short>>>::__emplace_hint_unique_key_args<short, std::__1::pair<short const, short> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<short, short>, std::__1::__tree_node<std::__1::__value_type<short, short>, void*>*, long>, short const&, std::__1::pair<short const, short> const&)` |
+| `0x1002e6af4` | 320 | library | hidden | `std::__1::__tree_node_base<void*>*& std::__1::__tree<std::__1::__value_type<short, short>, std::__1::__map_value_compare<short, std::__1::__value_type<short, short>, std::__1::less<short>, true>, std::__1::allocator<std::__1::__value_type<short, short>>>::__find_equal<short>(std::__1::__tree_const_iterator<std::__1::__value_type<short, short>, std::__1::__tree_node<std::__1::__value_type<short, short>, void*>*, long>, std::__1::__tree_end_node<std::__1::__tree_node_base<void*>*>*&, std::__1::__tree_node_base<void*>*&, short const&)` |
+| `0x1002e6c34` | 104 | library | hidden | `std::__1::__tree_node_base<void*>*& std::__1::__tree<std::__1::__value_type<short, short>, std::__1::__map_value_compare<short, std::__1::__value_type<short, short>, std::__1::less<short>, true>, std::__1::allocator<std::__1::__value_type<short, short>>>::__find_equal<short>(std::__1::__tree_end_node<std::__1::__tree_node_base<void*>*>*&, short const&)` |
+| `0x1002e6c9c` | 220 | method | hidden | `escrb::ScrbList::DeleteShortNotes()` |
+| `0x1002e6d78` | 272 | method | hidden | `escrb::ScrbList::DeleteDuplicateNotes()` |
+| `0x1002e6e88` | 176 | method | hidden | `escrb::ScrbList::DeleteNotesAfterMeasureEnd(int)` |
+| `0x1002e6f38` | 464 | method | hidden | `escrb::ScrbList::ExpandMinimums()` |
+| `0x1002e7108` | 244 | method | hidden | `escrb::ScrbList::RemoveSmallNotes()` |
+| `0x1002e71fc` | 1,132 | C++ function | hidden | `DoSpecialPartExtraction()` |
+| `0x1002e7668` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
+| `0x1002e7678` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
+| `0x1002e7688` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` |
+| `0x1002e7690` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
+| `0x1002e7698` | 104 | namespace function | hidden | `edlg::BracketDialog(EWND, BRACKSPEC*, short)` |
+| `0x1002e7700` | 80 | namespace function | file-local | `edlg::BracketBoxProc(EDLG, unsigned int, long, long, void*)` |
+| `0x1002e7750` | 584 | method | hidden | `edlg::BRACKETSTUFF::BracketBoxProc(EDLG, unsigned int, long, long)` |
+| `0x1002e7998` | 412 | method | hidden | `edlg::BRACKETSTUFF::InitBracketDlg(EDLG)` |
+| `0x1002e7b34` | 292 | method | hidden | `edlg::BRACKETSTUFF::ExtractBracketSettings()` |
+| `0x1002e7c58` | 220 | method | hidden | `edlg::BRACKETSTUFF::AddBracket()` |
+| `0x1002e7d34` | 308 | method | hidden | `edlg::BRACKETSTUFF::DeleteBracket()` |
+| `0x1002e7e68` | 196 | method | hidden | `edlg::BRACKETSTUFF::DoBracketNumberText()` |
+| `0x1002e7f2c` | 340 | method | hidden | `edlg::BRACKETSTUFF::InstallBracketSettings()` |
+| `0x1002e8080` | 128 | method | hidden | `edlg::BRACKETSTUFF::UpdateBracketNum() const` |
+| `0x1002e8100` | 212 | method | hidden | `edlg::BRACKETSTUFF::InitBracket(short)` |
+| `0x1002e81d4` | 356 | method | hidden | `edlg::BRACKETSTUFF::CheckDependencies() const` |
+| `0x1002e8338` | 88 | namespace function | hidden | `edlg::SelectBracketDialog(EWND, BracketType)` |
+| `0x1002e8390` | 440 | namespace function | file-local | `edlg::SelectBracketBoxProc(EDLG, unsigned int, long, long, void*)` |
+| `0x1002e8548` | 232 | C++ function | hidden | `DrawBracketInBox(EHRECT const&, BracketType)` |
+| `0x1002e8630` | 64 | method | hidden | `fcdlg::ConfirmPromptPropertyPageLayout::OnWM_COMMAND(int, int, long, long)` |
+| `0x1002e8670` | 516 | method | hidden | `fcdlg::ConfirmPromptPropertyPageLayout::OnNoClicked()` |
+| `0x1002e8874` | 556 | method | hidden | `fcdlg::ConfirmPromptPropertyPageLayout::OnYesClicked()` |
+| `0x1002e8aa0` | 104 | method | hidden | `fcdlg::ConfirmPromptPropertyPageLayout::OnSetActive()` |
+| `0x1002e8b08` | 52 | library | file-local | `std::__1::__throw_bad_function_call()` |
+| `0x1002e8b3c` | 184 | global variable initializer | file-local | `___cxx_global_var_init.20` |
+| `0x1002e8bf4` | 668 | method | hidden | `ChordAssign::chordproc(short, short, short, int, int, int, eplay::PLAYRESTART&, eplay::PLAYMODE, EKeySig const&, MeasRange const&) const` |
+| `0x1002e8e90` | 716 | method | hidden | `ChordAssign::chordcalc(short*, short, bool, EKeySig const&) const` |
+| `0x1002e915c` | 592 | static initializer | file-local | `__GLOBAL__sub_I_CHRDPROC.CPP` |
+
+## Cold parts at the end of the code
+
+The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
+
+| Address | Size | Type | Linkage | Symbol |
+| --- | ---: | --- | --- | --- |
+| `0x100b0c864` | 36 | cold clone | file-local | `DoSpecialPartExtraction() (.cold.1)`<br>part of `0x1002e71fc` |
+| `0x100b0c888` | 36 | cold clone | file-local | `DoSpecialPartExtraction() (.cold.2)`<br>part of `0x1002e71fc` |
+| `0x100b0c8ac` | 36 | cold clone | file-local | `DoSpecialPartExtraction() (.cold.3)`<br>part of `0x1002e71fc` |
+| `0x100b0c8d0` | 64 | cold clone | file-local | `edlg::BRACKETSTUFF::InitBracket(short) (.cold.1)`<br>part of `0x1002e8100` |

@@ -1,0 +1,58 @@
+# KeysAttribMarkup.cpp
+
+[Index](../SOURCE-FILES.md) · range 593 of 635 · previous: [NamePosMarkup.cpp](592-NamePosMarkup.cpp.md) · next: [NonstandardKeySigDlg.cpp](594-NonstandardKeySigDlg.cpp.md)
+
+| Property | Value |
+| --- | --- |
+| Start | `0x1009fbce8` |
+| End (exclusive) | `0x1009fcd2c` |
+| Bytes | 4,164 |
+| Functions | 36 (36 names) |
+| Static initializer | `__GLOBAL__sub_I_KeysAttribMarkup.cpp` at `0x1009fcc74`, 184 bytes |
+| Types | static initializer 1, constructor 3, destructor 2, method 19, operator 5, library 6 |
+| Linkage | hidden 31, file-local 5 |
+| Main owners | `scoremerger::MergerDocInfo` 14, `KEYSATTRIB` 11, `std::__1` 4, `EPAGERANGE` 2, `KeysAttribTags` 2 |
+| Cold parts at the end of the code | 0 (0 bytes) |
+
+This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
+
+## Functions in binary order
+
+| Address | Size | Type | Linkage | Symbol |
+| --- | ---: | --- | --- | --- |
+| `0x1009fbce8` | 76 | constructor | hidden | `scoremerger::MergerDocInfo::MergerDocInfo()` |
+| `0x1009fbd34` | 76 | constructor | hidden | `scoremerger::MergerDocInfo::MergerDocInfo(ENIGMAFILE const&)` |
+| `0x1009fbd80` | 48 | destructor | hidden | `scoremerger::MergerDocInfo::~MergerDocInfo()` |
+| `0x1009fbdb0` | 48 | destructor | hidden | `scoremerger::MergerDocInfo::~MergerDocInfo()` |
+| `0x1009fbde0` | 84 | operator | hidden | `scoremerger::MergerDocInfo::operator=(scoremerger::MergerDocInfo const&)` |
+| `0x1009fbe34` | 52 | operator | hidden | `scoremerger::MergerDocInfo::operator=(ENIGMAFILE const&)` |
+| `0x1009fbe68` | 136 | operator | hidden | `scoremerger::MergerDocInfo::operator==(scoremerger::MergerDocInfo const&)` |
+| `0x1009fbef0` | 136 | operator | hidden | `scoremerger::MergerDocInfo::operator==(ENIGMAFILE const&)` |
+| `0x1009fbf78` | 100 | method | hidden | `scoremerger::MergerDocInfo::Name() const` |
+| `0x1009fbfdc` | 8 | method | hidden | `scoremerger::MergerDocInfo::Id() const` |
+| `0x1009fbfe4` | 8 | method | hidden | `scoremerger::MergerDocInfo::SetId(short)` |
+| `0x1009fbfec` | 8 | method | hidden | `scoremerger::MergerDocInfo::GetFinalePath(FinPathSpec25&) const` |
+| `0x1009fbff4` | 132 | method | hidden | `scoremerger::MergerDocInfo::Open(bool)` |
+| `0x1009fc078` | 104 | method | hidden | `scoremerger::MergerDocInfo::Save() const` |
+| `0x1009fc0e0` | 76 | method | hidden | `EPAGERANGE::Intersect(EPAGERANGE const&, EPAGERANGE const&, EPAGERANGE*)` |
+| `0x1009fc12c` | 52 | operator | hidden | `EPAGERANGE::operator<(EPAGERANGE const&) const` |
+| `0x1009fc160` | 68 | method | hidden | `KEYSATTRIB::GetKeysAttribSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` |
+| `0x1009fc1a4` | 288 | constructor | hidden | `KeysAttribTags::KeysAttribTags()` |
+| `0x1009fc2c4` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` |
+| `0x1009fc360` | 80 | method | hidden | `KeysAttribTags::GetInstance()` |
+| `0x1009fc3b0` | 44 | method | hidden | `KEYSATTRIB::SetHarmRefer(KEYSATTRIB&, MarkupElement const&)` |
+| `0x1009fc3dc` | 44 | method | hidden | `KEYSATTRIB::SetMiddleCKey(KEYSATTRIB&, MarkupElement const&)` |
+| `0x1009fc408` | 44 | method | hidden | `KEYSATTRIB::SetFontSym(KEYSATTRIB&, MarkupElement const&)` |
+| `0x1009fc434` | 44 | method | hidden | `KEYSATTRIB::SetGotoKey(KEYSATTRIB&, MarkupElement const&)` |
+| `0x1009fc460` | 44 | method | hidden | `KEYSATTRIB::SetSymbolList(KEYSATTRIB&, MarkupElement const&)` |
+| `0x1009fc48c` | 16 | method | hidden | `KEYSATTRIB::SetHasClefOctv(KEYSATTRIB&, MarkupElement const&)` |
+| `0x1009fc49c` | 612 | method | hidden | `KEYSATTRIB::CreateMarkupMap()` |
+| `0x1009fc700` | 40 | library | file-local | `std::__1::map<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(KEYSATTRIB&, MarkupElement const&), std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, void (*)(KEYSATTRIB&, MarkupElement const&)>>>::~map()` |
+| `0x1009fc728` | 268 | method | hidden | `KEYSATTRIB::CreateKeysAttrib(MarkupElement const&, void*)` |
+| `0x1009fc834` | 88 | method | hidden | `KEYSATTRIB::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` |
+| `0x1009fc88c` | 524 | method | hidden | `KEYSATTRIB::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short) const` |
+| `0x1009fca98` | 164 | library | hidden | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(KEYSATTRIB&, MarkupElement const&)>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(KEYSATTRIB&, MarkupElement const&)>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(KEYSATTRIB&, MarkupElement const&)>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(KEYSATTRIB&, MarkupElement const&)>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(KEYSATTRIB&, MarkupElement const&)>>>::__emplace_unique_key_args<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>, std::__1::tuple<>>(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>&&, std::__1::tuple<>&&)` |
+| `0x1009fcb3c` | 108 | library | hidden | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(KEYSATTRIB&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(KEYSATTRIB&, MarkupElement const&)>, void*>>>> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(KEYSATTRIB&, MarkupElement const&)>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(KEYSATTRIB&, MarkupElement const&)>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(KEYSATTRIB&, MarkupElement const&)>>>::__construct_node<std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>, std::__1::tuple<>>(std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>&&, std::__1::tuple<>&&)` |
+| `0x1009fcba8` | 76 | library | file-local | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(KEYSATTRIB&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(KEYSATTRIB&, MarkupElement const&)>, void*>>>>::~unique_ptr()` |
+| `0x1009fcbf4` | 128 | library | file-local | `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::operator()(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` |
+| `0x1009fcc74` | 184 | static initializer | file-local | `__GLOBAL__sub_I_KeysAttribMarkup.cpp` |

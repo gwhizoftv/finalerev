@@ -1,0 +1,35 @@
+# VIH_HelperFunctions.cpp
+
+[Index](../SOURCE-FILES.md) · range 236 of 635 · previous: [StaffToolUtil.cpp](235-StaffToolUtil.cpp.md) · next: [InfoExpression.cpp](237-InfoExpression.cpp.md)
+
+| Property | Value |
+| --- | --- |
+| Start | `0x10042466c` |
+| End (exclusive) | `0x100424b6c` |
+| Bytes | 1,280 |
+| Functions | 13 (13 names) |
+| Static initializer | `__GLOBAL__sub_I_VIH_HelperFunctions.cpp` at `0x100424b60`, 12 bytes |
+| Types | static initializer 1, C++ function 12 |
+| Linkage | hidden 12, file-local 1 |
+| Main owners | (unqualified) 13 |
+| Cold parts at the end of the code | 0 (0 bytes) |
+
+This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
+
+## Functions in binary order
+
+| Address | Size | Type | Linkage | Symbol |
+| --- | ---: | --- | --- | --- |
+| `0x10042466c` | 500 | C++ function | hidden | `ReplaceHardCodedStringsWithResources(ahLibFConv::ahList<ahLibFConv::CharString*, 16>&)` |
+| `0x100424860` | 64 | C++ function | hidden | `VIH_GetInputSources(std::__1::vector<FinUString, std::__1::allocator<FinUString>>&)` |
+| `0x1004248a0` | 52 | C++ function | hidden | `VIH_GetAudioSettings(AudioSettings&)` |
+| `0x1004248d4` | 96 | C++ function | hidden | `VIH_GetInputSource(FinUString&)` |
+| `0x100424934` | 224 | C++ function | hidden | `VIH_SetInputSource(FinUString const&)` |
+| `0x100424a14` | 52 | C++ function | hidden | `VIH_GetDeviceBufferSizeInt()` |
+| `0x100424a48` | 84 | C++ function | hidden | `VIH_SetDeviceBufferSizeInt(int)` |
+| `0x100424a9c` | 36 | C++ function | hidden | `VIH_GetMicVolume()` |
+| `0x100424ac0` | 72 | C++ function | hidden | `VIH_SetMicVolume(float)` |
+| `0x100424b08` | 24 | C++ function | hidden | `VIH_GetInputSignalMagnitude()` |
+| `0x100424b20` | 36 | C++ function | hidden | `VIH_DoInputSignalMagnitudeCalc(bool)` |
+| `0x100424b44` | 28 | C++ function | hidden | `VIH_PlayTestSound()` |
+| `0x100424b60` | 12 | static initializer | file-local | `__GLOBAL__sub_I_VIH_HelperFunctions.cpp` |

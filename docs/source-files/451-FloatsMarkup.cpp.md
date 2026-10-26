@@ -1,0 +1,50 @@
+# FloatsMarkup.cpp
+
+[Index](../SOURCE-FILES.md) · range 451 of 635 · previous: [OptionsMarkup.cpp](450-OptionsMarkup.cpp.md) · next: [OssiaMusicMarkup.cpp](452-OssiaMusicMarkup.cpp.md)
+
+| Property | Value |
+| --- | --- |
+| Start | `0x100776f50` |
+| End (exclusive) | `0x10077817c` |
+| Bytes | 4,652 |
+| Functions | 28 (28 names) |
+| Static initializer | `__GLOBAL__sub_I_FloatsMarkup.cpp` at `0x1007780c4`, 184 bytes |
+| Types | static initializer 1, constructor 1, method 20, library 6 |
+| Linkage | hidden 23, file-local 5 |
+| Main owners | `FloatKeyTime` 19, `std::__1` 4, `FloatKeyTimeTags` 2, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1, `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>` 1 |
+| Cold parts at the end of the code | 0 (0 bytes) |
+
+This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
+
+## Functions in binary order
+
+| Address | Size | Type | Linkage | Symbol |
+| --- | ---: | --- | --- | --- |
+| `0x100776f50` | 680 | constructor | hidden | `FloatKeyTimeTags::FloatKeyTimeTags()` |
+| `0x1007771f8` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` |
+| `0x100777294` | 80 | method | hidden | `FloatKeyTimeTags::GetInstance()` |
+| `0x1007772e4` | 68 | method | hidden | `FloatKeyTime::GetFloatKeyTimeSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` |
+| `0x100777328` | 64 | method | hidden | `FloatKeyTime::SetKey(FloatKeyTime&, MarkupElement const&)` |
+| `0x100777368` | 8 | method | hidden | `FloatKeyTime::SetKeySig(FloatKeyTime&, MarkupElement const&)` |
+| `0x100777370` | 44 | method | hidden | `FloatKeyTime::SetBeats(FloatKeyTime&, MarkupElement const&)` |
+| `0x10077739c` | 44 | method | hidden | `FloatKeyTime::SetDivBeat(FloatKeyTime&, MarkupElement const&)` |
+| `0x1007773c8` | 44 | method | hidden | `FloatKeyTime::SetDispBeats(FloatKeyTime&, MarkupElement const&)` |
+| `0x1007773f4` | 44 | method | hidden | `FloatKeyTime::SetDispDivBeat(FloatKeyTime&, MarkupElement const&)` |
+| `0x100777420` | 16 | method | hidden | `FloatKeyTime::SetDisplayAltNumTsig(FloatKeyTime&, MarkupElement const&)` |
+| `0x100777430` | 16 | method | hidden | `FloatKeyTime::SetDisplayAltDenTsig(FloatKeyTime&, MarkupElement const&)` |
+| `0x100777440` | 16 | method | hidden | `FloatKeyTime::SetDisplayAbbrvTime(FloatKeyTime&, MarkupElement const&)` |
+| `0x100777450` | 16 | method | hidden | `FloatKeyTime::SetAltDenTsig(FloatKeyTime&, MarkupElement const&)` |
+| `0x100777460` | 16 | method | hidden | `FloatKeyTime::SetAltNumTsig(FloatKeyTime&, MarkupElement const&)` |
+| `0x100777470` | 16 | method | hidden | `FloatKeyTime::SetHasDispTime(FloatKeyTime&, MarkupElement const&)` |
+| `0x100777480` | 16 | method | hidden | `FloatKeyTime::SetHasTime(FloatKeyTime&, MarkupElement const&)` |
+| `0x100777490` | 16 | method | hidden | `FloatKeyTime::SetHasKey(FloatKeyTime&, MarkupElement const&)` |
+| `0x1007774a0` | 1,284 | method | hidden | `FloatKeyTime::CreateMarkupMap()` |
+| `0x1007779a4` | 40 | library | file-local | `std::__1::map<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(FloatKeyTime&, MarkupElement const&), std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, void (*)(FloatKeyTime&, MarkupElement const&)>>>::~map()` |
+| `0x1007779cc` | 292 | method | hidden | `FloatKeyTime::CreateFloatKeyTime(MarkupElement const&, void*)` |
+| `0x100777af0` | 84 | method | hidden | `FloatKeyTime::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` |
+| `0x100777b44` | 932 | method | hidden | `FloatKeyTime::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, short) const` |
+| `0x100777ee8` | 164 | library | hidden | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(FloatKeyTime&, MarkupElement const&)>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(FloatKeyTime&, MarkupElement const&)>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(FloatKeyTime&, MarkupElement const&)>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(FloatKeyTime&, MarkupElement const&)>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(FloatKeyTime&, MarkupElement const&)>>>::__emplace_unique_key_args<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>, std::__1::tuple<>>(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>&&, std::__1::tuple<>&&)` |
+| `0x100777f8c` | 108 | library | hidden | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(FloatKeyTime&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(FloatKeyTime&, MarkupElement const&)>, void*>>>> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(FloatKeyTime&, MarkupElement const&)>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(FloatKeyTime&, MarkupElement const&)>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(FloatKeyTime&, MarkupElement const&)>>>::__construct_node<std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>, std::__1::tuple<>>(std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>&&, std::__1::tuple<>&&)` |
+| `0x100777ff8` | 76 | library | file-local | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(FloatKeyTime&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(FloatKeyTime&, MarkupElement const&)>, void*>>>>::~unique_ptr()` |
+| `0x100778044` | 128 | library | file-local | `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::operator()(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` |
+| `0x1007780c4` | 184 | static initializer | file-local | `__GLOBAL__sub_I_FloatsMarkup.cpp` |

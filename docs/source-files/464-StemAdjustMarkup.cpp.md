@@ -1,0 +1,133 @@
+# StemAdjustMarkup.cpp
+
+[Index](../SOURCE-FILES.md) · range 464 of 635 · previous: [LyricOptions.cpp](463-LyricOptions.cpp.md) · next: [WordExtensions.cpp](465-WordExtensions.cpp.md)
+
+| Property | Value |
+| --- | --- |
+| Start | `0x1007ae2c4` |
+| End (exclusive) | `0x1007b13b0` |
+| Bytes | 12,524 |
+| Functions | 111 (111 names) |
+| Static initializer | `__GLOBAL__sub_I_StemAdjustMarkup.cpp` at `0x1007b12a0`, 272 bytes |
+| Types | static initializer 1, constructor 15, destructor 20, method 64, C++ function 5, library 6 |
+| Linkage | hidden 106, file-local 5 |
+| Main owners | `StemAdjust` 12, `METACHORD` 11, `METASHAPE` 11, `METADYNAM` 9, `METATIMESIG` 9 |
+| Cold parts at the end of the code | 0 (0 bytes) |
+
+This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
+
+## Functions in binary order
+
+| Address | Size | Type | Linkage | Symbol |
+| --- | ---: | --- | --- | --- |
+| `0x1007ae2c4` | 20 | constructor | hidden | `METADYNAM::METADYNAM()` |
+| `0x1007ae2d8` | 28 | constructor | hidden | `METADYNAM::METADYNAM(unsigned short, bool)` |
+| `0x1007ae2f4` | 4 | destructor | hidden | `METADYNAM::~METADYNAM()` |
+| `0x1007ae2f8` | 4 | destructor | hidden | `METADYNAM::~METADYNAM()` |
+| `0x1007ae2fc` | 20 | method | hidden | `METADYNAM::LoadMetaToolRecord(unsigned short)` |
+| `0x1007ae310` | 140 | method | hidden | `METADYNAM::SaveMetaToolRecord(unsigned short, bool) const` |
+| `0x1007ae39c` | 96 | method | hidden | `METADYNAM::DeleteMetaToolRecord(unsigned short)` |
+| `0x1007ae3fc` | 232 | method | hidden | `METADYNAM::SearchForMetaTool(unsigned short, bool, unsigned short, bool)` |
+| `0x1007ae4e4` | 96 | method | hidden | `METADYNAM::SweepMetaTool(unsigned short&)` |
+| `0x1007ae544` | 20 | constructor | hidden | `METAREPEAT::METAREPEAT()` |
+| `0x1007ae558` | 4 | destructor | hidden | `METAREPEAT::~METAREPEAT()` |
+| `0x1007ae55c` | 4 | destructor | hidden | `METAREPEAT::~METAREPEAT()` |
+| `0x1007ae560` | 20 | method | hidden | `METAREPEAT::LoadMetaToolRecord(unsigned short)` |
+| `0x1007ae574` | 144 | method | hidden | `METAREPEAT::SaveMetaToolRecord(unsigned short, bool) const` |
+| `0x1007ae604` | 96 | method | hidden | `METAREPEAT::DeleteMetaToolRecord(unsigned short)` |
+| `0x1007ae664` | 208 | method | hidden | `METAREPEAT::SearchForMetaTool(short, unsigned short, bool)` |
+| `0x1007ae734` | 240 | method | hidden | `METAREPEAT::SwapRepeatMetaTools(short, short)` |
+| `0x1007ae824` | 20 | constructor | hidden | `METAARTIC::METAARTIC()` |
+| `0x1007ae838` | 4 | destructor | hidden | `METAARTIC::~METAARTIC()` |
+| `0x1007ae83c` | 4 | destructor | hidden | `METAARTIC::~METAARTIC()` |
+| `0x1007ae840` | 20 | method | hidden | `METAARTIC::LoadMetaToolRecord(unsigned short)` |
+| `0x1007ae854` | 140 | method | hidden | `METAARTIC::SaveMetaToolRecord(unsigned short, bool) const` |
+| `0x1007ae8e0` | 96 | method | hidden | `METAARTIC::DeleteMetaToolRecord(unsigned short)` |
+| `0x1007ae940` | 208 | method | hidden | `METAARTIC::SearchForMetaTool(short, unsigned short, bool)` |
+| `0x1007aea10` | 264 | method | hidden | `METAARTIC::SwapArticMetaTools(short, short)` |
+| `0x1007aeb18` | 52 | constructor | hidden | `METACHORD::METACHORD()` |
+| `0x1007aeb4c` | 4 | destructor | hidden | `METACHORD::~METACHORD()` |
+| `0x1007aeb50` | 4 | destructor | hidden | `METACHORD::~METACHORD()` |
+| `0x1007aeb54` | 48 | method | hidden | `METACHORD::LoadMetaToolRecord(unsigned short)` |
+| `0x1007aeb84` | 152 | method | hidden | `METACHORD::SaveMetaToolRecord(unsigned short, bool) const` |
+| `0x1007aec1c` | 96 | method | hidden | `METACHORD::DeleteMetaToolRecord(unsigned short)` |
+| `0x1007aec7c` | 308 | method | hidden | `METACHORD::SearchForMetaTool(ChordAssign const&, unsigned short)` |
+| `0x1007aedb0` | 300 | method | hidden | `METACHORD::SwapSuffixCMPERS(short, short)` |
+| `0x1007aeedc` | 268 | method | hidden | `METACHORD::DeleteAtSuffix(short)` |
+| `0x1007aefe8` | 340 | method | hidden | `METACHORD::SwapFretIncis(short, short, short)` |
+| `0x1007af13c` | 288 | method | hidden | `METACHORD::DeleteAtFretInci(short, short)` |
+| `0x1007af25c` | 40 | constructor | hidden | `METATUPLET::METATUPLET()` |
+| `0x1007af284` | 4 | destructor | hidden | `METATUPLET::~METATUPLET()` |
+| `0x1007af288` | 4 | destructor | hidden | `METATUPLET::~METATUPLET()` |
+| `0x1007af28c` | 48 | method | hidden | `METATUPLET::LoadMetaToolRecord(unsigned short)` |
+| `0x1007af2bc` | 148 | method | hidden | `METATUPLET::SaveMetaToolRecord(unsigned short, bool) const` |
+| `0x1007af350` | 96 | method | hidden | `METATUPLET::DeleteMetaToolRecord(unsigned short)` |
+| `0x1007af3b0` | 440 | method | hidden | `METATUPLET::SearchForMetaTool(TupletDef const&, unsigned short)` |
+| `0x1007af568` | 24 | constructor | hidden | `METAKEYSIG::METAKEYSIG()` |
+| `0x1007af580` | 20 | constructor | hidden | `METAKEYSIG::METAKEYSIG(char const*)` |
+| `0x1007af594` | 4 | destructor | hidden | `METAKEYSIG::~METAKEYSIG()` |
+| `0x1007af598` | 4 | destructor | hidden | `METAKEYSIG::~METAKEYSIG()` |
+| `0x1007af59c` | 120 | method | hidden | `METAKEYSIG::LoadMetaToolRecord(unsigned short)` |
+| `0x1007af614` | 148 | method | hidden | `METAKEYSIG::SaveMetaToolRecord(unsigned short, bool) const` |
+| `0x1007af6a8` | 96 | method | hidden | `METAKEYSIG::DeleteMetaToolRecord(unsigned short)` |
+| `0x1007af708` | 252 | method | hidden | `METAKEYSIG::SearchForMetaTool(KeySignature const&, short, bool, bool, unsigned short)` |
+| `0x1007af804` | 120 | constructor | hidden | `METATIMESIG::METATIMESIG()` |
+| `0x1007af87c` | 4 | constructor | hidden | `METATIMESIG::METATIMESIG()` |
+| `0x1007af880` | 20 | constructor | hidden | `METATIMESIG::METATIMESIG(char const*)` |
+| `0x1007af894` | 4 | destructor | hidden | `METATIMESIG::~METATIMESIG()` |
+| `0x1007af898` | 4 | destructor | hidden | `METATIMESIG::~METATIMESIG()` |
+| `0x1007af89c` | 124 | method | hidden | `METATIMESIG::LoadMetaToolRecord(unsigned short)` |
+| `0x1007af918` | 144 | method | hidden | `METATIMESIG::SaveMetaToolRecord(unsigned short, bool) const` |
+| `0x1007af9a8` | 148 | method | hidden | `METATIMESIG::DeleteMetaToolRecord(unsigned short)` |
+| `0x1007afa3c` | 192 | method | hidden | `METATIMESIG::SearchForMetaTool(TIMESIG const&, TIMESIG const&, unsigned short)` |
+| `0x1007afafc` | 20 | constructor | hidden | `METASTAFFSTYLE::METASTAFFSTYLE()` |
+| `0x1007afb10` | 4 | destructor | hidden | `METASTAFFSTYLE::~METASTAFFSTYLE()` |
+| `0x1007afb14` | 4 | destructor | hidden | `METASTAFFSTYLE::~METASTAFFSTYLE()` |
+| `0x1007afb18` | 20 | method | hidden | `METASTAFFSTYLE::LoadMetaToolRecord(unsigned short)` |
+| `0x1007afb2c` | 144 | method | hidden | `METASTAFFSTYLE::SaveMetaToolRecord(unsigned short, bool) const` |
+| `0x1007afbbc` | 96 | method | hidden | `METASTAFFSTYLE::DeleteMetaToolRecord(unsigned short)` |
+| `0x1007afc1c` | 208 | method | hidden | `METASTAFFSTYLE::SearchForMetaTool(short, unsigned short, bool)` |
+| `0x1007afcec` | 20 | constructor | hidden | `METACLEF::METACLEF()` |
+| `0x1007afd00` | 4 | destructor | hidden | `METACLEF::~METACLEF()` |
+| `0x1007afd04` | 4 | destructor | hidden | `METACLEF::~METACLEF()` |
+| `0x1007afd08` | 20 | method | hidden | `METACLEF::LoadMetaToolRecord(unsigned short)` |
+| `0x1007afd1c` | 140 | method | hidden | `METACLEF::SaveMetaToolRecord(unsigned short, bool) const` |
+| `0x1007afda8` | 96 | method | hidden | `METACLEF::DeleteMetaToolRecord(unsigned short)` |
+| `0x1007afe08` | 208 | method | hidden | `METACLEF::SearchForMetaTool(short, unsigned short, bool)` |
+| `0x1007afed8` | 20 | constructor | hidden | `METASHAPE::METASHAPE()` |
+| `0x1007afeec` | 4 | destructor | hidden | `METASHAPE::~METASHAPE()` |
+| `0x1007afef0` | 4 | destructor | hidden | `METASHAPE::~METASHAPE()` |
+| `0x1007afef4` | 20 | method | hidden | `METASHAPE::LoadMetaToolRecord(unsigned short)` |
+| `0x1007aff08` | 140 | method | hidden | `METASHAPE::SaveMetaToolRecord(unsigned short, bool) const` |
+| `0x1007aff94` | 40 | method | hidden | `METASHAPE::MetaShapeToFinToolID(unsigned short) const` |
+| `0x1007affbc` | 208 | method | hidden | `METASHAPE::FinToMetaShapeToolID(ftool::FINTOOLID) const` |
+| `0x1007b008c` | 96 | method | hidden | `METASHAPE::DeleteMetaToolRecord(unsigned short)` |
+| `0x1007b00ec` | 308 | method | hidden | `METASHAPE::SearchForMetaTool(bool, ftool::FINTOOLID, unsigned short, unsigned short, bool)` |
+| `0x1007b0220` | 204 | method | hidden | `METASHAPE::SwapLineIDs(unsigned short, unsigned short)` |
+| `0x1007b02ec` | 164 | method | hidden | `METASHAPE::DeleteLineID(unsigned short)` |
+| `0x1007b0390` | 56 | C++ function | hidden | `GetMetaToolKey(TM_KEYDOWN_DATA const&)` |
+| `0x1007b03c8` | 56 | C++ function | hidden | `GetMetaToolKey(TM_MOUSECLICK_DATA const&)` |
+| `0x1007b0400` | 100 | C++ function | hidden | `IsMetaToolRecordEvent(TM_KEYDOWN_DATA const&)` |
+| `0x1007b0464` | 108 | C++ function | hidden | `IsMetaToolActivateEvent(TM_KEYDOWN_DATA const&)` |
+| `0x1007b04d0` | 88 | C++ function | hidden | `IsMetaToolActivateEvent(TM_MOUSECLICK_DATA const&)` |
+| `0x1007b0528` | 108 | method | hidden | `StemAdjust::GetStemAdjustSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, bool)` |
+| `0x1007b0594` | 328 | constructor | hidden | `StemAdjustTags::StemAdjustTags()` |
+| `0x1007b06dc` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` |
+| `0x1007b0778` | 80 | method | hidden | `StemAdjustTags::GetInstance()` |
+| `0x1007b07c8` | 68 | method | hidden | `StemAdjust::SetUpVertAdjust(StemAdjust&, StemAdjust&, MarkupElement const&)` |
+| `0x1007b080c` | 68 | method | hidden | `StemAdjust::SetDownVertAdjust(StemAdjust&, StemAdjust&, MarkupElement const&)` |
+| `0x1007b0850` | 76 | method | hidden | `StemAdjust::SetUpHorzAdjust(StemAdjust&, StemAdjust&, MarkupElement const&)` |
+| `0x1007b089c` | 76 | method | hidden | `StemAdjust::SetDownHorzAdjust(StemAdjust&, StemAdjust&, MarkupElement const&)` |
+| `0x1007b08e8` | 444 | method | hidden | `StemAdjust::CreateMarkupMap()` |
+| `0x1007b0aa4` | 40 | library | file-local | `std::__1::map<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(StemAdjust&, StemAdjust&, MarkupElement const&), std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, void (*)(StemAdjust&, StemAdjust&, MarkupElement const&)>>>::~map()` |
+| `0x1007b0acc` | 156 | method | hidden | `StemAdjust::CreateStemAdjust(MarkupElement const&, void*)` |
+| `0x1007b0b68` | 292 | method | hidden | `StemAdjust::CreateStemAdjust(short, MarkupElement const&, void*)` |
+| `0x1007b0c8c` | 156 | method | hidden | `StemAdjust::CreateBeamStemAdjust(MarkupElement const&, void*)` |
+| `0x1007b0d28` | 176 | method | hidden | `StemAdjust::LoadMask(short, int, short)` |
+| `0x1007b0dd8` | 108 | method | hidden | `StemAdjust::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` |
+| `0x1007b0e44` | 640 | method | hidden | `StemAdjust::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, int, short) const` |
+| `0x1007b10c4` | 128 | library | file-local | `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::operator()(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` |
+| `0x1007b1144` | 164 | library | hidden | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(StemAdjust&, StemAdjust&, MarkupElement const&)>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(StemAdjust&, StemAdjust&, MarkupElement const&)>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(StemAdjust&, StemAdjust&, MarkupElement const&)>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(StemAdjust&, StemAdjust&, MarkupElement const&)>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(StemAdjust&, StemAdjust&, MarkupElement const&)>>>::__emplace_unique_key_args<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>, std::__1::tuple<>>(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>&&, std::__1::tuple<>&&)` |
+| `0x1007b11e8` | 108 | library | hidden | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(StemAdjust&, StemAdjust&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(StemAdjust&, StemAdjust&, MarkupElement const&)>, void*>>>> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(StemAdjust&, StemAdjust&, MarkupElement const&)>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(StemAdjust&, StemAdjust&, MarkupElement const&)>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(StemAdjust&, StemAdjust&, MarkupElement const&)>>>::__construct_node<std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>, std::__1::tuple<>>(std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>&&, std::__1::tuple<>&&)` |
+| `0x1007b1254` | 76 | library | file-local | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(StemAdjust&, StemAdjust&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(StemAdjust&, StemAdjust&, MarkupElement const&)>, void*>>>>::~unique_ptr()` |
+| `0x1007b12a0` | 272 | static initializer | file-local | `__GLOBAL__sub_I_StemAdjustMarkup.cpp` |

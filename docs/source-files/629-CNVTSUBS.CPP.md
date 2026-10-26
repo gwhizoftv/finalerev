@@ -1,0 +1,102 @@
+# CNVTSUBS.CPP
+
+[Index](../SOURCE-FILES.md) · range 629 of 635 · previous: [KEDIALOG.CPP](628-KEDIALOG.CPP.md) · next: [TRANMASK.CPP](630-TRANMASK.CPP.md)
+
+| Property | Value |
+| --- | --- |
+| Start | `0x100ac95d4` |
+| End (exclusive) | `0x100acce9c` |
+| Bytes | 14,536 |
+| Functions | 70 (70 names) |
+| Static initializer | `__GLOBAL__sub_I_CNVTSUBS.CPP` at `0x100accc48`, 596 bytes |
+| Types | static initializer 1, constructor 8, destructor 2, method 44, operator 1, C++ function 13, C function 1 |
+| Linkage | hidden 67, file-local 3 |
+| Main owners | `FCFretStyle` 44, (unqualified) 15, `FCFretStyle_Pre25_3` 5, `FCScoreOrderData` 4, `LTGRAF` 1 |
+| Cold parts at the end of the code | 3 (168 bytes) |
+
+This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
+
+## Functions in binary order
+
+| Address | Size | Type | Linkage | Symbol |
+| --- | ---: | --- | --- | --- |
+| `0x100ac95d4` | 744 | method | hidden | `LTGRAF::rebeam(TIMESIG const&, int, int, bool, bool)` |
+| `0x100ac98bc` | 1,024 | C++ function | hidden | `RebeamEntriesToLyrics(FINREGION const&, LYRBEAM_OPTIONS const&, short)` |
+| `0x100ac9cbc` | 440 | C++ function | file-local | `DoClassicBeaming(TENTRY*, short, short)` |
+| `0x100ac9e74` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
+| `0x100ac9e84` | 276 | method | hidden | `FCFretStyle::Init()` |
+| `0x100ac9f98` | 108 | constructor | hidden | `FCFretStyle::FCFretStyle(bool)` |
+| `0x100aca004` | 148 | method | hidden | `FCFretStyle::LoadFretStyle(unsigned short)` |
+| `0x100aca098` | 104 | constructor | hidden | `FCFretStyle::FCFretStyle(unsigned short)` |
+| `0x100aca100` | 252 | constructor | hidden | `FCFretStyle::FCFretStyle(FCFretStyle const&)` |
+| `0x100aca1fc` | 28 | method | hidden | `FCFretStyle::SetFretNumFont(ENIGMAFONT const&)` |
+| `0x100aca218` | 20 | method | hidden | `FCFretStyle::GetFretNumFont() const` |
+| `0x100aca22c` | 28 | method | hidden | `FCFretStyle::SetFingNumFont(ENIGMAFONT const&)` |
+| `0x100aca248` | 20 | method | hidden | `FCFretStyle::GetFingNumFont() const` |
+| `0x100aca25c` | 4 | constructor | hidden | `FCFretStyle::FCFretStyle(FCFretStyle const&)` |
+| `0x100aca260` | 436 | constructor | hidden | `FCFretStyle::FCFretStyle(FCFretStyle_Pre25_3 const&)` |
+| `0x100aca414` | 152 | operator | hidden | `FCFretStyle::operator=(FCFretStyle const&)` |
+| `0x100aca4ac` | 20 | method | hidden | `FCFretStyle::SetDefNumFrets(unsigned short)` |
+| `0x100aca4c0` | 20 | method | hidden | `FCFretStyle_Pre25_3::GetFretNumFont() const` |
+| `0x100aca4d4` | 20 | method | hidden | `FCFretStyle_Pre25_3::GetFingNumFont() const` |
+| `0x100aca4e8` | 96 | method | hidden | `FCFretStyle::SetName(unsigned short const*)` |
+| `0x100aca548` | 96 | method | hidden | `FCFretStyle::SetFretNumText(unsigned short const*)` |
+| `0x100aca5a8` | 4 | constructor | hidden | `FCFretStyle::FCFretStyle(FCFretStyle_Pre25_3 const&)` |
+| `0x100aca5ac` | 784 | C++ function | hidden | `operator==(FCFretStyle const&, FCFretStyle const&)` |
+| `0x100aca8bc` | 12 | method | hidden | `FCFretStyle::SaveFretStyle(unsigned short, bool)` |
+| `0x100aca8c8` | 168 | method | hidden | `FCFretStyle::SaveFretStyle(bool)` |
+| `0x100aca970` | 20 | method | hidden | `FCFretStyle::GetNewFretStyleCmper()` |
+| `0x100aca984` | 16 | method | hidden | `FCFretStyle::ExistFretStyle(unsigned short)` |
+| `0x100aca994` | 580 | method | hidden | `FCFretStyle::DeleteFretStyle(unsigned short, unsigned short, bool)` |
+| `0x100acabd8` | 348 | method | hidden | `FCFretStyle::StripDupAddedFretStyles(unsigned short)` |
+| `0x100acad34` | 92 | method | hidden | `FCFretStyle::SweepFretStyles(unsigned short&)` |
+| `0x100acad90` | 332 | method | hidden | `FCFretStyle::BuildStylePopup(UPopupValueMenu&, unsigned short)` |
+| `0x100acaedc` | 20 | method | hidden | `FCFretStyle::GetName(unsigned short*, int) const` |
+| `0x100acaef0` | 12 | method | hidden | `FCFretStyle::GetName() const` |
+| `0x100acaefc` | 12 | method | hidden | `FCFretStyle::GetFretNumText() const` |
+| `0x100acaf08` | 20 | method | hidden | `FCFretStyle::GetFretNumText(unsigned short*, int) const` |
+| `0x100acaf1c` | 48 | method | hidden | `FCFretStyle::SetFretNumText(FinUString const&)` |
+| `0x100acaf4c` | 180 | method | hidden | `FCFretStyle::ReplaceLibAssign(unsigned short, unsigned short)` |
+| `0x100acb000` | 108 | method | hidden | `FCFretStyle::SearchLibAssign(unsigned short)` |
+| `0x100acb06c` | 8 | method | hidden | `FCFretStyle::CanDeleteLibAssign()` |
+| `0x100acb074` | 168 | method | hidden | `FCFretStyle::DeleteLibAssign(unsigned short)` |
+| `0x100acb11c` | 336 | method | hidden | `FCFretStyle::ReplaceShapes(short, short)` |
+| `0x100acb26c` | 240 | method | hidden | `FCFretStyle::SearchShapes(short)` |
+| `0x100acb35c` | 348 | method | hidden | `FCFretStyle::ModifyShapes(short, short)` |
+| `0x100acb4b8` | 324 | method | hidden | `FCFretStyle::DeleteShapes(short)` |
+| `0x100acb5fc` | 264 | method | hidden | `FCFretStyle::ReplaceFontID(short, short)` |
+| `0x100acb704` | 192 | method | hidden | `FCFretStyle::SearchFontID(short)` |
+| `0x100acb7c4` | 192 | method | hidden | `FCFretStyle::MarkFontsInUse(BitVector&)` |
+| `0x100acb884` | 256 | method | hidden | `FCFretStyle::DeleteFontID(short)` |
+| `0x100acb984` | 348 | method | hidden | `FCFretStyle::ReplaceFonts(ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&)` |
+| `0x100acbae0` | 372 | method | hidden | `FCFretStyle::ScaleFonts(ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, short, short)` |
+| `0x100acbc54` | 636 | method | hidden | `FCFretStyle::IsEquivalent(FCFretStyle const&, FCFretStyle const&)` |
+| `0x100acbed0` | 32 | constructor | hidden | `FCFretStyle_Pre25_3::FCFretStyle_Pre25_3()` |
+| `0x100acbef0` | 28 | method | hidden | `FCFretStyle_Pre25_3::SetFretNumFont(ENIGMAFONT const&)` |
+| `0x100acbf0c` | 28 | method | hidden | `FCFretStyle_Pre25_3::SetFingNumFont(ENIGMAFONT const&)` |
+| `0x100acbf28` | 1,320 | method | hidden | `TENTRY::CalcNoteVertPos(unsigned short, short, short, short, short, int, StaffSpec const&, EKeySig const&, short*, StaffLocation*) const` |
+| `0x100acc450` | 64 | constructor | hidden | `FCScoreOrderData::FCScoreOrderData(FCInstrumentManager&)` |
+| `0x100acc490` | 56 | destructor | hidden | `FCScoreOrderData::~FCScoreOrderData()` |
+| `0x100acc4c8` | 4 | destructor | hidden | `FCScoreOrderData::~FCScoreOrderData()` |
+| `0x100acc4cc` | 80 | method | hidden | `FCScoreOrderData::GetOrderForInstrumentID(int) const` |
+| `0x100acc51c` | 388 | C++ function | hidden | `ConvertInitialPatchData_Fin370a3()` |
+| `0x100acc6a0` | 32 | C++ function | hidden | `ConvertCHRDSPEC_Fin370a8(OLDCHRD*)` |
+| `0x100acc6c0` | 28 | C++ function | hidden | `ConvertLearnedChordCmpers_Fin370a8(short, short, short&, short&)` |
+| `0x100acc6dc` | 76 | C++ function | hidden | `Convert380_ClefChartLibPacket(OLD_LIBPACKET*)` |
+| `0x100acc728` | 64 | C++ function | hidden | `ConvertAllPlaybackRoutes_2K6v7()` |
+| `0x100acc768` | 288 | C++ function | hidden | `ConvertOnePlaybackRoute_2K6v7(short)` |
+| `0x100acc888` | 68 | C++ function | hidden | `ConvertToNewMeasExpression_Fin2008a13(MeasExprAssign_Pre2k8 const&, MeasExprAssign_Pre2k9&)` |
+| `0x100acc8cc` | 68 | C++ function | hidden | `ConvertFromNewMeasExpression_Fin2008a13(MeasExprAssign_Pre2k9 const&, MeasExprAssign_Pre2k8&)` |
+| `0x100acc910` | 796 | C++ function | hidden | `ConvertMeasNumbRegion_Pre2010toMeasNumbRegion_2010(MeasNumbRegion_PreFin2010b23 const&, MeasNumbRegion_Fin2010b23&)` |
+| `0x100accc2c` | 28 | C++ function | hidden | `Pre2011LyricTagToNewTag(short)` |
+| `0x100accc48` | 596 | static initializer | file-local | `__GLOBAL__sub_I_CNVTSUBS.CPP` |
+
+## Cold parts at the end of the code
+
+The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
+
+| Address | Size | Type | Linkage | Symbol |
+| --- | ---: | --- | --- | --- |
+| `0x100b25524` | 52 | cold clone | file-local | `LTGRAF::rebeam(TIMESIG const&, int, int, bool, bool) (.cold.1)`<br>part of `0x100ac95d4` |
+| `0x100b25558` | 52 | cold clone | file-local | `DoClassicBeaming(TENTRY*, short, short) (.cold.1)`<br>part of `0x100ac9cbc` |
+| `0x100b2558c` | 64 | cold clone | file-local | `TENTRY::CalcNoteVertPos(unsigned short, short, short, short, short, int, StaffSpec const&, EKeySig const&, short*, StaffLocation*) const (.cold.1)`<br>part of `0x100acbf28` |

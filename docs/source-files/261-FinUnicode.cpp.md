@@ -1,0 +1,40 @@
+# FinUnicode.cpp
+
+[Index](../SOURCE-FILES.md) · range 261 of 635 · previous: [PercLayoutDesigner.cpp](260-PercLayoutDesigner.cpp.md) · next: [STRPSMPL.CPP](262-STRPSMPL.CPP.md)
+
+| Property | Value |
+| --- | --- |
+| Start | `0x100463098` |
+| End (exclusive) | `0x100464784` |
+| Bytes | 5,868 |
+| Functions | 18 (18 names) |
+| Static initializer | `__GLOBAL__sub_I_FinUnicode.cpp` at `0x100464720`, 100 bytes |
+| Types | static initializer 1, constructor 2, method 2, C++ function 9, library 4 |
+| Linkage | hidden 13, file-local 5 |
+| Main owners | (unqualified) 10, `FinaleCheckUnicodeTest` 2, `std::__1::vector<icu::UnicodeString, std::__1::allocator<icu::UnicodeString>>` 2, `FinaleTestUnicodeStringSplitTest` 2, `std::__1` 1 |
+| Cold parts at the end of the code | 0 (0 bytes) |
+
+This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
+
+## Functions in binary order
+
+| Address | Size | Type | Linkage | Symbol |
+| --- | ---: | --- | --- | --- |
+| `0x100463098` | 104 | C++ function | hidden | `UnicodeString_to_CFString(icu::UnicodeString const&)` |
+| `0x100463100` | 472 | C++ function | hidden | `FinString_to_UnicodeString(FinString const&)` |
+| `0x1004632d8` | 208 | C++ function | hidden | `UnicodeString_to_FinStringEncoded(icu::UnicodeString const&, TEXT_ENCODING)` |
+| `0x1004633a8` | 388 | C++ function | file-local | `UnicodeString_to_FinStringUTF8(icu::UnicodeString const&)` |
+| `0x10046352c` | 148 | C++ function | hidden | `UnicodeString_to_FinString(icu::UnicodeString const&, bool)` |
+| `0x1004635c0` | 44 | C++ function | hidden | `FinUString_to_UnicodeString(FinUString const&)` |
+| `0x1004635ec` | 140 | C++ function | hidden | `UnicodeString_to_FinUString(icu::UnicodeString const&)` |
+| `0x100463678` | 284 | C++ function | hidden | `CFString_to_UnicodeString(__CFString const* const&)` |
+| `0x100463794` | 784 | method | hidden | `FinaleCheckUnicodeTest::run(TestResult&)` |
+| `0x100463aa4` | 520 | C++ function | hidden | `SplitUnicodeStringList(std::__1::vector<icu::UnicodeString, std::__1::allocator<icu::UnicodeString>>&, icu::UnicodeString const&, icu::UnicodeString const&)` |
+| `0x100463cac` | 276 | library | file-local | `std::__1::vector<icu::UnicodeString, std::__1::allocator<icu::UnicodeString>>::push_back(icu::UnicodeString const&)` |
+| `0x100463dc0` | 1,924 | method | hidden | `FinaleTestUnicodeStringSplitTest::run(TestResult&)` |
+| `0x100464544` | 108 | constructor | hidden | `FinaleCheckUnicodeTest::FinaleCheckUnicodeTest()` |
+| `0x1004645b0` | 108 | constructor | hidden | `FinaleTestUnicodeStringSplitTest::FinaleTestUnicodeStringSplitTest()` |
+| `0x10046461c` | 144 | library | hidden | `std::__1::vector<icu::UnicodeString, std::__1::allocator<icu::UnicodeString>>::__swap_out_circular_buffer(std::__1::__split_buffer<icu::UnicodeString, std::__1::allocator<icu::UnicodeString>&>&)` |
+| `0x1004646ac` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` |
+| `0x1004646f4` | 44 | library | file-local | `std::length_error::length_error(char const*)` |
+| `0x100464720` | 100 | static initializer | file-local | `__GLOBAL__sub_I_FinUnicode.cpp` |

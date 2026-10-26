@@ -1,0 +1,52 @@
+# LOGINPLA.CPP
+
+[Index](../SOURCE-FILES.md) · range 160 of 635 · previous: [CHRDPROC.CPP](159-CHRDPROC.CPP.md) · next: [ShapeDefMarkup.cpp](161-ShapeDefMarkup.cpp.md)
+
+| Property | Value |
+| --- | --- |
+| Start | `0x1002e93ac` |
+| End (exclusive) | `0x1002eb280` |
+| Bytes | 7,892 |
+| Functions | 22 (22 names) |
+| Static initializer | `__GLOBAL__sub_I_LOGINPLA.CPP` at `0x1002eb238`, 72 bytes |
+| Types | static initializer 1, global variable initializer 1, method 10, namespace function 4, C++ function 3, template instantiation 1, library 2 |
+| Linkage | hidden 15, file-local 7 |
+| Main owners | `fcdlg::OverwritePropertyPageLayout` 7, (unqualified) 5, `edlg` 3, `escrb::ScrbList` 2, `std::__1::basic_string<char16_t, std::__1::char_traits<char16_t>, std::__1::allocator<char16_t>>` 1 |
+| Cold parts at the end of the code | 1 (64 bytes) |
+
+This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
+
+## Functions in binary order
+
+| Address | Size | Type | Linkage | Symbol |
+| --- | ---: | --- | --- | --- |
+| `0x1002e93ac` | 64 | method | hidden | `fcdlg::OverwritePropertyPageLayout::OnWM_COMMAND(int, int, long, long)` |
+| `0x1002e93ec` | 700 | method | hidden | `fcdlg::OverwritePropertyPageLayout::OnUploadSeparateClicked()` |
+| `0x1002e96a8` | 740 | method | hidden | `fcdlg::OverwritePropertyPageLayout::OnOverwriteClicked()` |
+| `0x1002e998c` | 8 | method | hidden | `fcdlg::OverwritePropertyPageLayout::OnInitDialog()` |
+| `0x1002e9994` | 188 | library | file-local | `std::__1::basic_string<char16_t, std::__1::char_traits<char16_t>, std::__1::allocator<char16_t>>::basic_string<std::nullptr_t>(char16_t const*)` |
+| `0x1002e9a50` | 84 | method | hidden | `fcdlg::OverwritePropertyPageLayout::HandleNewBundleException(std::exception const&) const` |
+| `0x1002e9aa4` | 236 | method | hidden | `fcdlg::OverwritePropertyPageLayout::CalcNextPageForOverwrite() const` |
+| `0x1002e9b90` | 132 | method | hidden | `fcdlg::OverwritePropertyPageLayout::HandleUpdateException(std::exception const&) const` |
+| `0x1002e9c14` | 52 | library | file-local | `std::__1::__throw_bad_function_call()` |
+| `0x1002e9c48` | 184 | global variable initializer | file-local | `___cxx_global_var_init.20` |
+| `0x1002e9d00` | 36 | namespace function | hidden | `edlg::ExplodeMusicDialog(EWND)` |
+| `0x1002e9d24` | 160 | namespace function | file-local | `edlg::LoadExplodeDialog(edlg::EXPLODE_STUFF&)` |
+| `0x1002e9dc4` | 88 | namespace function | hidden | `edlg::ExplodeMusicDialog(EWND, MM_EXPLODE_OPTIONS&)` |
+| `0x1002e9e1c` | 2,920 | C++ function | hidden | `ExplodeMusic(FINREGION const&, FINMUSICPOINT const&, short, bool)` |
+| `0x1002ea984` | 324 | C++ function | file-local | `GetMultipleSplitStartAndNumber(short, short, short, bool, escrb::SPLIT_EXTRA, escrb::SPLIT_DIR, short const*, short&)` |
+| `0x1002eaac8` | 768 | method | hidden | `escrb::ScrbList::ComputeMultipleSplits(short, bool, escrb::SPLIT_EXTRA, escrb::SPLIT_DIR, short const*)` |
+| `0x1002eadc8` | 264 | method | hidden | `escrb::ScrbList::SplitScrbListMultiple(escrb::ScrbList&, escrb::ScrbList&, short)` |
+| `0x1002eaed0` | 220 | C++ function | hidden | `GetClefForNewExplodedStaff(short)` |
+| `0x1002eafac` | 16 | namespace function | file-local | `escrb::multSplitCmpFunc(void const*, void const*)` |
+| `0x1002eafbc` | 420 | template instantiation | hidden | `FinVector<escrb::SCRBRECORD>::AddItem(escrb::SCRBRECORD const&)` |
+| `0x1002eb160` | 216 | method | hidden | `eplay::FinalePlayback::LogPlayPacket(eplay::PLAYPACKET&, eplay::PLAYMODE)` |
+| `0x1002eb238` | 72 | static initializer | file-local | `__GLOBAL__sub_I_LOGINPLA.CPP` |
+
+## Cold parts at the end of the code
+
+The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
+
+| Address | Size | Type | Linkage | Symbol |
+| --- | ---: | --- | --- | --- |
+| `0x100b0c910` | 64 | cold clone | file-local | `GetClefForNewExplodedStaff(short) (.cold.1)`<br>part of `0x1002eaed0` |

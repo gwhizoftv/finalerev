@@ -1,0 +1,140 @@
+# UniversalString.cpp
+
+[Index](../SOURCE-FILES.md) · range 134 of 635 · previous: [AudioPlayDataMarkup.cpp](133-AudioPlayDataMarkup.cpp.md) · next: [JuceAudioRecordingMech.cpp](135-JuceAudioRecordingMech.cpp.md)
+
+| Property | Value |
+| --- | --- |
+| Start | `0x100257514` |
+| End (exclusive) | `0x10025e0a0` |
+| Bytes | 27,532 |
+| Functions | 118 (118 names) |
+| Static initializer | `__GLOBAL__sub_I_UniversalString.cpp` at `0x10025e064`, 60 bytes |
+| Types | static initializer 1, constructor 15, destructor 5, method 68, operator 22, C++ function 2, library 5 |
+| Linkage | hidden 113, file-local 5 |
+| Main owners | `UniversalString` 80, `StringStyle` 21, `CSmartFindCommand` 9, (unqualified) 3, `std::__1::vector<unsigned short, std::__1::allocator<unsigned short>>` 2 |
+| Cold parts at the end of the code | 0 (0 bytes) |
+
+This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
+
+## Functions in binary order
+
+| Address | Size | Type | Linkage | Symbol |
+| --- | ---: | --- | --- | --- |
+| `0x100257514` | 44 | constructor | hidden | `CSmartFindCommand::CSmartFindCommand()` |
+| `0x100257540` | 472 | method | hidden | `CSmartFindCommand::MenuSetSmartFindRegion()` |
+| `0x100257718` | 296 | method | hidden | `CSmartFindCommand::SetSmartFindRegion()` |
+| `0x100257840` | 112 | method | hidden | `CSmartFindCommand::MenuDeselectSmartFindRegion()` |
+| `0x1002578b0` | 100 | method | hidden | `CSmartFindCommand::IsSmartFindRegionSet() const` |
+| `0x100257914` | 44 | method | hidden | `CSmartFindCommand::CanSetSmartFindRegion() const` |
+| `0x100257940` | 100 | method | hidden | `CSmartFindCommand::OneStaffSelected() const` |
+| `0x1002579a4` | 728 | method | hidden | `CSmartFindCommand::ApplySmartFind()` |
+| `0x100257c7c` | 60 | method | hidden | `CSmartFindCommand::DeselectSourceRegionIfShortened(FINREGION const&)` |
+| `0x100257cb8` | 60 | constructor | hidden | `StringStyle::StringStyle()` |
+| `0x100257cf4` | 60 | destructor | hidden | `StringStyle::~StringStyle()` |
+| `0x100257d30` | 60 | destructor | hidden | `StringStyle::~StringStyle()` |
+| `0x100257d6c` | 72 | method | hidden | `StringStyle::IsNeutral() const` |
+| `0x100257db4` | 124 | constructor | hidden | `StringStyle::StringStyle(StringStyle const&)` |
+| `0x100257e30` | 120 | operator | hidden | `StringStyle::operator=(StringStyle const&)` |
+| `0x100257ea8` | 8 | method | hidden | `StringStyle::setCharsetAndOS(short)` |
+| `0x100257eb0` | 8 | method | hidden | `StringStyle::getFontId() const` |
+| `0x100257eb8` | 8 | method | hidden | `StringStyle::setFontId(short)` |
+| `0x100257ec0` | 8 | method | hidden | `StringStyle::getSize() const` |
+| `0x100257ec8` | 8 | method | hidden | `StringStyle::setSize(short)` |
+| `0x100257ed0` | 8 | method | hidden | `StringStyle::getEffects() const` |
+| `0x100257ed8` | 8 | method | hidden | `StringStyle::setEffects(unsigned short)` |
+| `0x100257ee0` | 8 | method | hidden | `StringStyle::getEffectsMask() const` |
+| `0x100257ee8` | 8 | method | hidden | `StringStyle::setEffectsMask(unsigned short)` |
+| `0x100257ef0` | 8 | method | hidden | `StringStyle::getFlag() const` |
+| `0x100257ef8` | 32 | method | hidden | `StringStyle::setFlagBits(unsigned short, bool)` |
+| `0x100257f18` | 8 | method | hidden | `StringStyle::getFontName() const` |
+| `0x100257f20` | 8 | method | hidden | `StringStyle::setFontName(char const*)` |
+| `0x100257f28` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` |
+| `0x100257fc4` | 732 | method | hidden | `StringStyle::setStyleAndFont(ENIGMAFONT const&, TEXT_STYLE_MASK const&)` |
+| `0x1002582a0` | 4 | constructor | hidden | `UniversalString::UniversalString(FinUString const&)` |
+| `0x1002582a4` | 208 | method | hidden | `UniversalString::ToUTF8() const` |
+| `0x100258374` | 4 | destructor | hidden | `UniversalString::~UniversalString()` |
+| `0x100258378` | 436 | method | hidden | `StringStyle::getStyleMask() const` |
+| `0x10025852c` | 132 | constructor | hidden | `UniversalString::UniversalString()` |
+| `0x1002585b0` | 4 | constructor | hidden | `UniversalString::UniversalString()` |
+| `0x1002585b4` | 140 | constructor | hidden | `UniversalString::UniversalString(UniversalString const&)` |
+| `0x100258640` | 4 | constructor | hidden | `UniversalString::UniversalString(UniversalString const&)` |
+| `0x100258644` | 160 | constructor | hidden | `UniversalString::UniversalString(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` |
+| `0x1002586e4` | 4 | constructor | hidden | `UniversalString::UniversalString(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` |
+| `0x1002586e8` | 148 | constructor | hidden | `UniversalString::UniversalString(char const*)` |
+| `0x10025877c` | 92 | method | hidden | `UniversalString::FromUTF8(char const*)` |
+| `0x1002587d8` | 4 | constructor | hidden | `UniversalString::UniversalString(char const*)` |
+| `0x1002587dc` | 152 | constructor | hidden | `UniversalString::UniversalString(unsigned short const*)` |
+| `0x100258874` | 112 | method | hidden | `UniversalString::FromUTF16(unsigned short const*, long)` |
+| `0x1002588e4` | 4 | constructor | hidden | `UniversalString::UniversalString(unsigned short const*)` |
+| `0x1002588e8` | 164 | constructor | hidden | `UniversalString::UniversalString(FinUString const&)` |
+| `0x10025898c` | 80 | destructor | hidden | `UniversalString::~UniversalString()` |
+| `0x1002589dc` | 20 | destructor | hidden | `UniversalString::~UniversalString()` |
+| `0x1002589f0` | 144 | operator | hidden | `UniversalString::operator=(UniversalString const&)` |
+| `0x100258a80` | 16 | method | hidden | `UniversalString::Size() const` |
+| `0x100258a90` | 80 | operator | hidden | `UniversalString::operator[](long) const` |
+| `0x100258ae0` | 96 | method | hidden | `UniversalString::ClearStyle()` |
+| `0x100258b40` | 36 | operator | hidden | `UniversalString::operator=(char const*)` |
+| `0x100258b64` | 100 | method | hidden | `UniversalString::FromCString(char const*)` |
+| `0x100258bc8` | 20 | method | hidden | `UniversalString::SetString(UniversalString const&)` |
+| `0x100258bdc` | 112 | method | hidden | `UniversalString::SetStyle(StringStyle const&)` |
+| `0x100258c4c` | 8 | method | hidden | `UniversalString::GetStyle()` |
+| `0x100258c54` | 8 | method | hidden | `UniversalString::GetStyle() const` |
+| `0x100258c5c` | 200 | method | hidden | `UniversalString::ToCString() const` |
+| `0x100258d24` | 132 | method | hidden | `UniversalString::ToDynString() const` |
+| `0x100258da8` | 128 | method | hidden | `UniversalString::ToUTF16() const` |
+| `0x100258e28` | 32 | method | hidden | `UniversalString::ReleaseBuffer(unsigned short const*) const` |
+| `0x100258e48` | 104 | method | hidden | `UniversalString::CopyToUTF16Buffer(unsigned short*, long)` |
+| `0x100258eb0` | 88 | method | hidden | `UniversalString::GetFinUString() const` |
+| `0x100258f08` | 204 | method | hidden | `UniversalString::ExtractSubstring(long, long) const` |
+| `0x100258fd4` | 720 | method | hidden | `UniversalString::SearchAndReplace(UniversalString const&, UniversalString const&, unsigned int)` |
+| `0x1002592a4` | 116 | method | hidden | `UniversalString::ReplaceSubstring(UniversalString const&, long, long)` |
+| `0x100259318` | 616 | method | hidden | `UniversalString::Search(UniversalString const&, long, unsigned int) const` |
+| `0x100259580` | 104 | method | hidden | `UniversalString::Search(char const*, long) const` |
+| `0x1002595e8` | 6,084 | method | hidden | `UniversalString::SearchEnigmaExpressionAndReplace(UniversalString const&, UniversalString const&, int&, unsigned int)` |
+| `0x10025adac` | 584 | method | hidden | `UniversalString::ClearupEnigmaStyle()` |
+| `0x10025aff4` | 1,164 | method | hidden | `UniversalString::ConvertEFXtoNFX()` |
+| `0x10025b480` | 1,292 | method | hidden | `UniversalString::GetEnigmaStyle(int) const` |
+| `0x10025b98c` | 200 | C++ function | file-local | `(anonymous namespace)::AreCaselessEqual(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` |
+| `0x10025ba54` | 688 | method | hidden | `UniversalString::CreateEnigmaStyleStringFromStyle()` |
+| `0x10025bd04` | 84 | operator | hidden | `UniversalString::operator+(UniversalString const&)` |
+| `0x10025bd58` | 52 | operator | hidden | `UniversalString::operator+=(UniversalString const&)` |
+| `0x10025bd8c` | 396 | method | hidden | `UniversalString::ExtractNextInteger(long) const` |
+| `0x10025bf18` | 208 | method | hidden | `UniversalString::ExtractStringBeforeComma(UniversalString&, long) const` |
+| `0x10025bfe8` | 96 | operator | hidden | `UniversalString::operator+=(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` |
+| `0x10025c048` | 96 | operator | hidden | `UniversalString::operator+=(char const*)` |
+| `0x10025c0a8` | 180 | operator | hidden | `UniversalString::operator+=(long)` |
+| `0x10025c15c` | 824 | method | hidden | `UniversalString::ConvertCodeToCaret()` |
+| `0x10025c494` | 60 | operator | hidden | `UniversalString::operator=(unsigned short)` |
+| `0x10025c4d0` | 824 | method | hidden | `UniversalString::ConvertCaretToCode()` |
+| `0x10025c808` | 984 | method | hidden | `UniversalString::ConvertUserCaretToCode()` |
+| `0x10025cbe0` | 116 | operator | hidden | `UniversalString::operator==(char const*) const` |
+| `0x10025cc54` | 544 | method | hidden | `UniversalString::ConvertBmpInsertions()` |
+| `0x10025ce74` | 108 | method | hidden | `UniversalString::IsExtendedASCII() const` |
+| `0x10025cee0` | 252 | method | hidden | `UniversalString::MakeRoughForDisplay()` |
+| `0x10025cfdc` | 12 | method | hidden | `UniversalString::MakeLowerCase()` |
+| `0x10025cfe8` | 468 | method | hidden | `UniversalString::RemoveAccents()` |
+| `0x10025d1bc` | 152 | method | hidden | `UniversalString::ConvertCRandLFtoSpace()` |
+| `0x10025d254` | 64 | method | hidden | `UniversalString::AppendLine(UniversalString const&)` |
+| `0x10025d294` | 116 | method | hidden | `UniversalString::AppendLine()` |
+| `0x10025d308` | 132 | method | hidden | `UniversalString::IsTruncated() const` |
+| `0x10025d38c` | 92 | method | hidden | `UniversalString::IsTruncatedBefore() const` |
+| `0x10025d3e8` | 280 | method | hidden | `UniversalString::TruncateForDisplay(long, bool)` |
+| `0x10025d500` | 136 | operator | hidden | `UniversalString::operator+(char const*)` |
+| `0x10025d588` | 84 | C++ function | hidden | `operator+(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, UniversalString const&)` |
+| `0x10025d5dc` | 548 | method | hidden | `UniversalString::GetNextIndexedString() const` |
+| `0x10025d800` | 428 | method | hidden | `UniversalString::GetExpression(short, unsigned short) const` |
+| `0x10025d9ac` | 44 | library | hidden | `std::__1::vector<unsigned short, std::__1::allocator<unsigned short>>::resize(unsigned long, unsigned short const&)` |
+| `0x10025d9d8` | 52 | operator | hidden | `UniversalString::operator=(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` |
+| `0x10025da0c` | 120 | operator | hidden | `UniversalString::operator=(long)` |
+| `0x10025da84` | 52 | operator | hidden | `UniversalString::operator=(DynString const&)` |
+| `0x10025dab8` | 60 | operator | hidden | `UniversalString::operator=(FinUString const&)` |
+| `0x10025daf4` | 120 | operator | hidden | `UniversalString::operator+=(DynString const&)` |
+| `0x10025db6c` | 56 | operator | hidden | `UniversalString::operator==(UniversalString const&) const` |
+| `0x10025dba4` | 56 | operator | hidden | `UniversalString::operator!=(UniversalString const&) const` |
+| `0x10025dbdc` | 44 | operator | hidden | `UniversalString::operator!() const` |
+| `0x10025dc08` | 400 | operator | hidden | `UniversalString::operator\|\|(UniversalString const&) const` |
+| `0x10025dd98` | 292 | operator | hidden | `UniversalString::operator<(UniversalString const&) const` |
+| `0x10025debc` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` |
+| `0x10025df04` | 44 | library | file-local | `std::length_error::length_error(char const*)` |
+| `0x10025df30` | 308 | library | hidden | `std::__1::vector<unsigned short, std::__1::allocator<unsigned short>>::__append(unsigned long, unsigned short const&)` |
+| `0x10025e064` | 60 | static initializer | file-local | `__GLOBAL__sub_I_UniversalString.cpp` |

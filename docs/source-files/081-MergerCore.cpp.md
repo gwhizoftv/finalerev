@@ -1,0 +1,96 @@
+# MergerCore.cpp
+
+[Index](../SOURCE-FILES.md) · range 81 of 635 · previous: [PlogueEngineCallback.cpp](080-PlogueEngineCallback.cpp.md) · next: [PartFormatting.cpp](082-PartFormatting.cpp.md)
+
+| Property | Value |
+| --- | --- |
+| Start | `0x10016bacc` |
+| End (exclusive) | `0x100173f14` |
+| Bytes | 33,864 |
+| Functions | 63 (63 names) |
+| Static initializer | `__GLOBAL__sub_I_MergerCore.cpp` at `0x100173c98`, 636 bytes |
+| Types | static initializer 1, constructor 3, destructor 2, method 47, namespace function 3, C function 4, library 3 |
+| Linkage | hidden 53, file-local 10 |
+| Main owners | `scoremerger::MergerCore` 51, (unqualified) 5, `freg` 2, `edlg` 1, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1 |
+| Cold parts at the end of the code | 4 (172 bytes) |
+
+This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
+
+## Functions in binary order
+
+| Address | Size | Type | Linkage | Symbol |
+| --- | ---: | --- | --- | --- |
+| `0x10016bacc` | 60 | namespace function | hidden | `freg::DoUnregisterDialog()` |
+| `0x10016bb08` | 172 | namespace function | file-local | `edlg::UnregisterDialogProc(EDLG, unsigned int, long, long, void*)` |
+| `0x10016bbb4` | 1,356 | namespace function | file-local | `freg::DeauthorizeApplication()` |
+| `0x10016c100` | 152 | constructor | hidden | `scoremerger::MergerCore::MergerCore(scoremerger::ScoreMergerWrapper&)` |
+| `0x10016c198` | 284 | method | hidden | `scoremerger::MergerCore::loadInstrumentDictionary()` |
+| `0x10016c2b4` | 4 | constructor | hidden | `scoremerger::MergerCore::MergerCore(scoremerger::ScoreMergerWrapper&)` |
+| `0x10016c2b8` | 84 | destructor | hidden | `scoremerger::MergerCore::~MergerCore()` |
+| `0x10016c30c` | 84 | destructor | hidden | `scoremerger::MergerCore::~MergerCore()` |
+| `0x10016c360` | 8 | method | hidden | `scoremerger::MergerCore::getLibrary() const` |
+| `0x10016c368` | 8 | method | hidden | `scoremerger::MergerCore::setLibrary(scoremerger::MergerLibrary const&)` |
+| `0x10016c370` | 12 | method | hidden | `scoremerger::MergerCore::reinitialize()` |
+| `0x10016c37c` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` |
+| `0x10016c418` | 196 | method | hidden | `scoremerger::MergerCore::retrieveRegion(short, short)` |
+| `0x10016c4dc` | 280 | method | hidden | `scoremerger::MergerCore::transferPercussionMap(scoremerger::MergerLibraryItem*)` |
+| `0x10016c5f4` | 160 | method | hidden | `scoremerger::MergerCore::transferRepeatTextAndEnclosure(scoremerger::MergerLibraryItem*)` |
+| `0x10016c694` | 128 | method | hidden | `scoremerger::MergerCore::assignNewStaffMIDIInstrumentToTargetStaff(short, short)` |
+| `0x10016c714` | 1,100 | method | hidden | `scoremerger::MergerCore::createNewStaffMIDIInstrument(short, short, short, short)` |
+| `0x10016cb60` | 2,012 | method | hidden | `scoremerger::MergerCore::transferLibraryItemsToMerger(short, unsigned int, short)` |
+| `0x10016d33c` | 312 | method | hidden | `scoremerger::MergerCore::transferFullTextBlockFromSourceToTarget(short, unsigned int)` |
+| `0x10016d474` | 580 | method | hidden | `scoremerger::MergerCore::adjustSystemsOnMerger(short)` |
+| `0x10016d6b8` | 180 | method | hidden | `scoremerger::MergerCore::cleanupMergerFrozenMeasureAssignment(short)` |
+| `0x10016d76c` | 160 | method | hidden | `scoremerger::MergerCore::clearUpGroupsInTarget(short)` |
+| `0x10016d80c` | 960 | method | hidden | `scoremerger::MergerCore::adjustPickupMeasureTimeSignature(short, short)` |
+| `0x10016dbcc` | 456 | method | hidden | `scoremerger::MergerCore::adjustTargetMeasureNumberRegionsOnMerger(short)` |
+| `0x10016dd94` | 180 | method | hidden | `scoremerger::MergerCore::adjustTargetBookmarksOnMerger(short)` |
+| `0x10016de48` | 444 | method | hidden | `scoremerger::MergerCore::transferPartGroupsToMerger(short)` |
+| `0x10016e004` | 780 | method | hidden | `scoremerger::MergerCore::retrieveGroups(short, bool)` |
+| `0x10016e310` | 408 | method | hidden | `scoremerger::MergerCore::transferGroupsToMerger(short)` |
+| `0x10016e4a8` | 204 | method | hidden | `scoremerger::MergerCore::transferMultiStaffInstrumentsToMerger(short)` |
+| `0x10016e574` | 2,140 | method | hidden | `scoremerger::MergerCore::transferInstrumentsToMerger(short, short)` |
+| `0x10016edd0` | 1,576 | method | hidden | `scoremerger::MergerCore::createMultipleIncidentRecordOnTarget(long long, int, int, unsigned int, short)` |
+| `0x10016f3f8` | 380 | method | hidden | `scoremerger::MergerCore::createAllMeasAssignmentsFromSourceToTarget(short, short)` |
+| `0x10016f574` | 712 | method | hidden | `scoremerger::MergerCore::adjustStaves(short, short)` |
+| `0x10016f83c` | 104 | method | hidden | `scoremerger::MergerCore::clearTargetMultimeasureRests(short)` |
+| `0x10016f8a4` | 656 | method | hidden | `scoremerger::MergerCore::adjustPageTextBlocks(short)` |
+| `0x10016fb34` | 448 | method | hidden | `scoremerger::MergerCore::clearPartNamePageTexts(short)` |
+| `0x10016fcf4` | 1,396 | method | hidden | `scoremerger::MergerCore::convertSourceDocInfoInsertsToText(short const&, short const&) const` |
+| `0x100170268` | 364 | method | hidden | `scoremerger::MergerCore::convertDefaultRestInPickupMeasure()` |
+| `0x1001703d4` | 192 | method | hidden | `scoremerger::MergerCore::makeStaffStylesCopyable()` |
+| `0x100170494` | 192 | method | hidden | `scoremerger::MergerCore::restoreNonCopyableStaffStyles()` |
+| `0x100170554` | 684 | method | hidden | `scoremerger::MergerCore::nameUntitledInstruments(InstrumentStack*)` |
+| `0x100170800` | 116 | method | hidden | `scoremerger::MergerCore::retrieveInstrumentPropertiesFromSourceAndTarget(short, short)` |
+| `0x100170874` | 344 | method | hidden | `scoremerger::MergerCore::checkTimeSignatureUnconsistency()` |
+| `0x1001709cc` | 1,248 | method | hidden | `scoremerger::MergerCore::transferGlobalItemsStage1(short, short)` |
+| `0x100170eac` | 776 | method | hidden | `scoremerger::MergerCore::transferGlobalItemsStage2(short, short)` |
+| `0x1001711b4` | 472 | method | hidden | `scoremerger::MergerCore::transferGlobalItemsStage3(short)` |
+| `0x10017138c` | 232 | method | hidden | `scoremerger::MergerCore::transferGlobalItemsStage4(short, short)` |
+| `0x100171474` | 160 | method | hidden | `scoremerger::MergerCore::adjustNumberOfMeasures(short)` |
+| `0x100171514` | 456 | method | hidden | `scoremerger::MergerCore::createPartsToScoreGroups()` |
+| `0x1001716dc` | 680 | method | hidden | `scoremerger::MergerCore::cleanUpExpressionStaffLists()` |
+| `0x100171984` | 1,248 | method | hidden | `scoremerger::MergerCore::adjustPartsToScoreLayout()` |
+| `0x100171e64` | 124 | method | hidden | `scoremerger::MergerCore::checkLeftRightPages()` |
+| `0x100171ee0` | 136 | method | hidden | `scoremerger::MergerCore::clearStaffOptimization()` |
+| `0x100171f68` | 3,336 | method | hidden | `scoremerger::MergerCore::mergeTwoDocuments(short, short, int)` |
+| `0x100172c70` | 3,880 | method | hidden | `scoremerger::MergerCore::processMerge()` |
+| `0x100173b98` | 92 | constructor | hidden | `EDTGfhold2004::EDTGfhold2004()` |
+| `0x100173bf4` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` |
+| `0x100173c3c` | 44 | library | file-local | `std::length_error::length_error(char const*)` |
+| `0x100173c68` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
+| `0x100173c78` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
+| `0x100173c88` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` |
+| `0x100173c90` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
+| `0x100173c98` | 636 | static initializer | file-local | `__GLOBAL__sub_I_MergerCore.cpp` |
+
+## Cold parts at the end of the code
+
+The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
+
+| Address | Size | Type | Linkage | Symbol |
+| --- | ---: | --- | --- | --- |
+| `0x100b09504` | 64 | cold clone | file-local | `freg::DeauthorizeApplication() (.cold.1)`<br>part of `0x10016bbb4` |
+| `0x100b09544` | 36 | cold clone | file-local | `scoremerger::MergerCore::adjustPartsToScoreLayout() (.cold.1)`<br>part of `0x100171984` |
+| `0x100b09568` | 36 | cold clone | file-local | `scoremerger::MergerCore::adjustPartsToScoreLayout() (.cold.2)`<br>part of `0x100171984` |
+| `0x100b0958c` | 36 | cold clone | file-local | `scoremerger::MergerCore::adjustPartsToScoreLayout() (.cold.3)`<br>part of `0x100171984` |

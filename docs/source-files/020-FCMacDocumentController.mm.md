@@ -1,0 +1,102 @@
+# FCMacDocumentController.mm
+
+[Index](../SOURCE-FILES.md) · range 20 of 635 · previous: [DOMENUCOMMAND.CPP](019-DOMENUCOMMAND.CPP.md) · next: [AudioUnitSetup.cpp](021-AudioUnitSetup.cpp.md)
+
+| Property | Value |
+| --- | --- |
+| Start | `0x100055624` |
+| End (exclusive) | `0x100057960` |
+| Bytes | 9,020 |
+| Functions | 69 (69 names) |
+| Static initializer | `__GLOBAL__sub_I_FCMacDocumentController.mm` at `0x100057710`, 592 bytes |
+| Types | static initializer 1, C function 3, Objective-C method 64, library 1 |
+| Linkage | file-local 69 |
+| Main owners | `FCMacDocumentController` 42, `FCPasteMultipleDlgController` 22, (unqualified) 4, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1 |
+| Cold parts at the end of the code | 4 (264 bytes) |
+
+This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
+
+## Functions in binary order
+
+| Address | Size | Type | Linkage | Symbol |
+| --- | ---: | --- | --- | --- |
+| `0x100055624` | 52 | Objective-C method | file-local | `-[FCPasteMultipleDlgController initWithWindow:]` |
+| `0x100055658` | 516 | Objective-C method | file-local | `-[FCPasteMultipleDlgController windowDidLoad]` |
+| `0x10005585c` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` |
+| `0x1000558f8` | 196 | Objective-C method | file-local | `-[FCPasteMultipleDlgController dealloc]` |
+| `0x1000559bc` | 520 | Objective-C method | file-local | `-[FCPasteMultipleDlgController populateValues]` |
+| `0x100055bc4` | 16 | Objective-C method | file-local | `-[FCPasteMultipleDlgController onCancel:]` |
+| `0x100055bd4` | 728 | Objective-C method | file-local | `-[FCPasteMultipleDlgController onOK:]` |
+| `0x100055eac` | 12 | Objective-C method | file-local | `-[FCPasteMultipleDlgController helpButtonClicked:]` |
+| `0x100055eb8` | 80 | Objective-C method | file-local | `-[FCPasteMultipleDlgController onHorizontalMatrixValueChanged:]` |
+| `0x100055f08` | 80 | Objective-C method | file-local | `-[FCPasteMultipleDlgController onVerticalMatrixValueChanged:]` |
+| `0x100055f58` | 428 | Objective-C method | file-local | `-[FCPasteMultipleDlgController controlTextDidChange:]` |
+| `0x100056104` | 16 | Objective-C method | file-local | `-[FCPasteMultipleDlgController horizontalTimes]` |
+| `0x100056114` | 16 | Objective-C method | file-local | `-[FCPasteMultipleDlgController setHorizontalTimes:]` |
+| `0x100056124` | 16 | Objective-C method | file-local | `-[FCPasteMultipleDlgController horizontalPasteMultiple]` |
+| `0x100056134` | 16 | Objective-C method | file-local | `-[FCPasteMultipleDlgController setHorizontalPasteMultiple:]` |
+| `0x100056144` | 16 | Objective-C method | file-local | `-[FCPasteMultipleDlgController verticalTimes]` |
+| `0x100056154` | 16 | Objective-C method | file-local | `-[FCPasteMultipleDlgController setVerticalTimes:]` |
+| `0x100056164` | 16 | Objective-C method | file-local | `-[FCPasteMultipleDlgController verticalPasteMultiple]` |
+| `0x100056174` | 16 | Objective-C method | file-local | `-[FCPasteMultipleDlgController setVerticalPasteMultiple:]` |
+| `0x100056184` | 16 | Objective-C method | file-local | `-[FCPasteMultipleDlgController lastValidHorizontalRepetition]` |
+| `0x100056194` | 12 | Objective-C method | file-local | `-[FCPasteMultipleDlgController setLastValidHorizontalRepetition:]` |
+| `0x1000561a0` | 16 | Objective-C method | file-local | `-[FCPasteMultipleDlgController lastValidVerticalRepetition]` |
+| `0x1000561b0` | 12 | Objective-C method | file-local | `-[FCPasteMultipleDlgController setLastValidVerticalRepetition:]` |
+| `0x1000561bc` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
+| `0x1000561cc` | 24 | C function | file-local | `_OUTLINED_FUNCTION_1` |
+| `0x1000561e4` | 12 | C function | file-local | `_OUTLINED_FUNCTION_2` |
+| `0x1000561f0` | 284 | Objective-C method | file-local | `-[FCMacDocumentController init]` |
+| `0x10005630c` | 100 | Objective-C method | file-local | `-[FCMacDocumentController dealloc]` |
+| `0x100056370` | 8 | Objective-C method | file-local | `-[FCMacDocumentController openDocument:]` |
+| `0x100056378` | 476 | Objective-C method | file-local | `-[FCMacDocumentController openDocumentWithContentsOfURL:display:documentAlreadyOpen:error:]` |
+| `0x100056554` | 476 | Objective-C method | file-local | `-[FCMacDocumentController typeForContentsOfURL:error:]` |
+| `0x100056730` | 132 | Objective-C method | file-local | `-[FCMacDocumentController documentClassForType:]` |
+| `0x1000567b4` | 52 | Objective-C method | file-local | `-[FCMacDocumentController makeUntitledDocumentOfType:error:]` |
+| `0x1000567e8` | 184 | Objective-C method | file-local | `-[FCMacDocumentController openUntitledDocumentAndDisplay:error:]` |
+| `0x1000568a0` | 236 | Objective-C method | file-local | `-[FCMacDocumentController reopenDocumentForURL:withContentsOfURL:display:completionHandler:]` |
+| `0x10005698c` | 572 | Objective-C method | file-local | `-[FCMacDocumentController newUntitledDocFromURL:display:isDefault:documentAlreadyOpen:]` |
+| `0x100056bc8` | 404 | Objective-C method | file-local | `-[FCMacDocumentController documentController:didReviewAll:contextInfo:]` |
+| `0x100056d5c` | 36 | Objective-C method | file-local | `-[FCMacDocumentController closeAllDocuments:]` |
+| `0x100056d80` | 88 | Objective-C method | file-local | `-[FCMacDocumentController noteNewRecentDocument:]` |
+| `0x100056dd8` | 120 | Objective-C method | file-local | `-[FCMacDocumentController resetBoolMembers]` |
+| `0x100056e50` | 148 | Objective-C method | file-local | `-[FCMacDocumentController setOpenAsTemplate:andUseConversionMsg:andOlderDocsUntitled:andAddToRecentFiles:andHideDialogs:]` |
+| `0x100056ee4` | 368 | Objective-C method | file-local | `-[FCMacDocumentController getOffscreenDocs]` |
+| `0x100057054` | 180 | Objective-C method | file-local | `-[FCMacDocumentController setAsCurrentDoc:]` |
+| `0x100057108` | 108 | Objective-C method | file-local | `-[FCMacDocumentController windowControllerLoseFocus:]` |
+| `0x100057174` | 180 | Objective-C method | file-local | `-[FCMacDocumentController validateUserInterfaceItem:]` |
+| `0x100057228` | 32 | Objective-C method | file-local | `-[FCMacDocumentController removeCurrentWindowController:]` |
+| `0x100057248` | 296 | Objective-C method | file-local | `-[FCMacDocumentController reviewUnsavedDocumentsWithAlertTitle:cancellable:delegate:didReviewAllSelector:contextInfo:]` |
+| `0x100057370` | 296 | Objective-C method | file-local | `-[FCMacDocumentController windowWillClose:]` |
+| `0x100057498` | 208 | Objective-C method | file-local | `-[FCMacDocumentController windowDidBecomeMain:]` |
+| `0x100057568` | 72 | Objective-C method | file-local | `-[FCMacDocumentController cleanupOnTerminate]` |
+| `0x1000575b0` | 52 | Objective-C method | file-local | `-[FCMacDocumentController hideFloatingWindows]` |
+| `0x1000575e4` | 20 | Objective-C method | file-local | `-[FCMacDocumentController openAsTemplate]` |
+| `0x1000575f8` | 16 | Objective-C method | file-local | `-[FCMacDocumentController setOpenAsTemplate:]` |
+| `0x100057608` | 20 | Objective-C method | file-local | `-[FCMacDocumentController useConversionMsg]` |
+| `0x10005761c` | 16 | Objective-C method | file-local | `-[FCMacDocumentController setUseConversionMsg:]` |
+| `0x10005762c` | 20 | Objective-C method | file-local | `-[FCMacDocumentController olderDocsUntitled]` |
+| `0x100057640` | 16 | Objective-C method | file-local | `-[FCMacDocumentController setOlderDocsUntitled:]` |
+| `0x100057650` | 20 | Objective-C method | file-local | `-[FCMacDocumentController addToRecentFiles]` |
+| `0x100057664` | 16 | Objective-C method | file-local | `-[FCMacDocumentController setAddToRecentFiles:]` |
+| `0x100057674` | 20 | Objective-C method | file-local | `-[FCMacDocumentController hideDialogs]` |
+| `0x100057688` | 16 | Objective-C method | file-local | `-[FCMacDocumentController setHideDialogs:]` |
+| `0x100057698` | 16 | Objective-C method | file-local | `-[FCMacDocumentController activeButNotFrontDoc]` |
+| `0x1000576a8` | 16 | Objective-C method | file-local | `-[FCMacDocumentController setActiveButNotFrontDoc:]` |
+| `0x1000576b8` | 16 | Objective-C method | file-local | `-[FCMacDocumentController currentWindowController]` |
+| `0x1000576c8` | 16 | Objective-C method | file-local | `-[FCMacDocumentController setCurrentWindowController:]` |
+| `0x1000576d8` | 20 | Objective-C method | file-local | `-[FCMacDocumentController onReviewDocuments]` |
+| `0x1000576ec` | 20 | Objective-C method | file-local | `-[FCMacDocumentController inDocumentOpen]` |
+| `0x100057700` | 16 | Objective-C method | file-local | `-[FCMacDocumentController setInDocumentOpen:]` |
+| `0x100057710` | 592 | static initializer | file-local | `__GLOBAL__sub_I_FCMacDocumentController.mm` |
+
+## Cold parts at the end of the code
+
+The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
+
+| Address | Size | Type | Linkage | Symbol |
+| --- | ---: | --- | --- | --- |
+| `0x100b06fa8` | 80 | cold clone | file-local | `-[FCPasteMultipleDlgController windowDidLoad].cold.1`<br>part of `0x100055658` |
+| `0x100b06ff8` | 52 | cold clone | file-local | `-[FCPasteMultipleDlgController windowDidLoad].cold.2`<br>part of `0x100055658` |
+| `0x100b0702c` | 80 | cold clone | file-local | `-[FCPasteMultipleDlgController onOK:].cold.1`<br>part of `0x100055bd4` |
+| `0x100b0707c` | 52 | cold clone | file-local | `-[FCPasteMultipleDlgController onOK:].cold.2`<br>part of `0x100055bd4` |

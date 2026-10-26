@@ -1,0 +1,81 @@
+# DirectoryContentsList.cpp
+
+[Index](../SOURCE-FILES.md) · range 604 of 635 · previous: [GridGuideOptions.cpp](603-GridGuideOptions.cpp.md) · next: [CLRMIDIM.CPP](605-CLRMIDIM.CPP.md)
+
+| Property | Value |
+| --- | --- |
+| Start | `0x100a4fa70` |
+| End (exclusive) | `0x100a53958` |
+| Bytes | 16,104 |
+| Functions | 59 (59 names) |
+| Static initializer | `__GLOBAL__sub_I_DirectoryContentsList.cpp` at `0x100a5391c`, 60 bytes |
+| Types | static initializer 1, constructor 6, destructor 11, method 14, C++ function 5, C function 15, template instantiation 2, library 5 |
+| Linkage | hidden 50, file-local 9 |
+| Main owners | (unqualified) 21, `DirectoryContentsList` 10, `CSfntCmapSubtable` 6, `FileNode` 6, `OrderedList` 5 |
+| Cold parts at the end of the code | 0 (0 bytes) |
+
+This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
+
+## Functions in binary order
+
+| Address | Size | Type | Linkage | Symbol |
+| --- | ---: | --- | --- | --- |
+| `0x100a4fa70` | 804 | C function | hidden | `_unzOpen2` |
+| `0x100a4fd94` | 348 | C function | file-local | `_unzlocal_getLong` |
+| `0x100a4fef0` | 208 | C function | file-local | `_unzlocal_getShort` |
+| `0x100a4ffc0` | 104 | C function | hidden | `_unzGoToFirstFile` |
+| `0x100a50028` | 8 | C function | hidden | `_unzOpen` |
+| `0x100a50030` | 80 | C function | hidden | `_unzClose` |
+| `0x100a50080` | 144 | C function | hidden | `_unzCloseCurrentFile` |
+| `0x100a50110` | 32 | C function | hidden | `_unzGetGlobalInfo` |
+| `0x100a50130` | 60 | C function | hidden | `_unzGetCurrentFileInfo` |
+| `0x100a5016c` | 1,016 | C function | file-local | `_unzlocal_GetCurrentFileInfoInternal` |
+| `0x100a50564` | 176 | C function | hidden | `_unzGoToNextFile` |
+| `0x100a50614` | 1,400 | C function | hidden | `_unzOpenCurrentFile3` |
+| `0x100a50b8c` | 20 | C function | hidden | `_unzOpenCurrentFile` |
+| `0x100a50ba0` | 20 | C function | hidden | `_unzOpenCurrentFilePassword` |
+| `0x100a50bb4` | 800 | C function | hidden | `_unzReadCurrentFile` |
+| `0x100a50ed4` | 16 | constructor | hidden | `CSfntCmapSubtable::CSfntCmapSubtable()` |
+| `0x100a50ee4` | 4 | destructor | hidden | `CSfntCmapSubtable::~CSfntCmapSubtable()` |
+| `0x100a50ee8` | 4 | destructor | hidden | `CSfntCmapSubtable::~CSfntCmapSubtable()` |
+| `0x100a50eec` | 4 | destructor | hidden | `CSfntCmapSubtable::~CSfntCmapSubtable()` |
+| `0x100a50ef0` | 336 | method | hidden | `CSfntCmapSubtable::CreateFromStream(CStream*, EncodingSubtable, unsigned int)` |
+| `0x100a51040` | 40 | method | hidden | `CSfntCmapSubtable::GetCmapInfo(unsigned short&, unsigned short&, unsigned short&, unsigned short&) const` |
+| `0x100a51068` | 144 | C++ function | hidden | `GetBottomStaffRefLine(unsigned short, bool)` |
+| `0x100a510f8` | 152 | C++ function | hidden | `GetStaffSystemBottom(unsigned short, short, bool)` |
+| `0x100a51190` | 152 | C++ function | hidden | `GetInstAtVertPos(unsigned short, int, IU_TRACK_TYPE*)` |
+| `0x100a51228` | 72 | destructor | hidden | `OrderedList::~OrderedList()` |
+| `0x100a51270` | 4 | destructor | hidden | `OrderedList::~OrderedList()` |
+| `0x100a51274` | 84 | method | hidden | `OrderedList::Append(void const*)` |
+| `0x100a512c8` | 120 | method | hidden | `OrderedList::Remove(ListItem*)` |
+| `0x100a51340` | 104 | method | hidden | `OrderedList::InsertBefore(void const*, ListItem*)` |
+| `0x100a513a8` | 72 | constructor | hidden | `DirectoryContentsList::DirectoryContentsList()` |
+| `0x100a513f0` | 336 | method | hidden | `DirectoryContentsList::Init(FinString const&, unsigned short, bool (*)(FinString const&))` |
+| `0x100a51540` | 272 | constructor | hidden | `DirectoryContentsList::DirectoryContentsList(ENIGMAFILE const&, unsigned short, bool (*)(FinString const&))` |
+| `0x100a51650` | 4 | constructor | hidden | `DirectoryContentsList::DirectoryContentsList(ENIGMAFILE const&, unsigned short, bool (*)(FinString const&))` |
+| `0x100a51654` | 68 | destructor | hidden | `DirectoryContentsList::~DirectoryContentsList()` |
+| `0x100a51698` | 4 | destructor | hidden | `DirectoryContentsList::~DirectoryContentsList()` |
+| `0x100a5169c` | 20 | destructor | hidden | `DirectoryContentsList::~DirectoryContentsList()` |
+| `0x100a516b0` | 1,384 | method | hidden | `DirectoryContentsList::FindContents(FileNode*)` |
+| `0x100a51c18` | 476 | method | hidden | `DirectoryContentsList::DoStripEmptyDirs(FileNode*)` |
+| `0x100a51df4` | 152 | method | hidden | `DirectoryContentsList::Init(ENIGMAFILE const&, unsigned short, bool (*)(FinString const&))` |
+| `0x100a51e8c` | 180 | method | hidden | `FileNode::AddNewNode(FinString const&, FinString const&, bool)` |
+| `0x100a51f40` | 240 | template instantiation | hidden | `FinVector<FileNode*>::AddItem(FileNode* const&)` |
+| `0x100a52030` | 64 | destructor | hidden | `FinVector<FileNode*>::~FinVector()` |
+| `0x100a52070` | 112 | constructor | hidden | `FileNode::FileNode()` |
+| `0x100a520e0` | 196 | destructor | hidden | `FileNode::~FileNode()` |
+| `0x100a521a4` | 8 | method | hidden | `FileNode::GetName() const` |
+| `0x100a521ac` | 64 | method | hidden | `FileNode::GetDisplayName() const` |
+| `0x100a521ec` | 8 | method | hidden | `FileNode::GetPath() const` |
+| `0x100a521f4` | 4,636 | method | hidden | `FinaleDirectoryContentsListModesTest::run(TestResult&)` |
+| `0x100a53410` | 128 | library | file-local | `std::__1::set<FinUString, std::__1::less<FinUString>, std::__1::allocator<FinUString>>::set(std::initializer_list<FinUString>, std::__1::less<FinUString> const&)` |
+| `0x100a53490` | 348 | C++ function | file-local | `CheckDirectoryContentsList(DirectoryContentsList const&, std::__1::set<FinUString, std::__1::less<FinUString>, std::__1::allocator<FinUString>> const&)` |
+| `0x100a535ec` | 108 | constructor | hidden | `FinaleDirectoryContentsListModesTest::FinaleDirectoryContentsListModesTest()` |
+| `0x100a53658` | 200 | C++ function | file-local | `DirectoryContentsList_AddToSet(FileNode const*, std::__1::set<FinUString, std::__1::less<FinUString>, std::__1::allocator<FinUString>>&)` |
+| `0x100a53720` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` |
+| `0x100a53768` | 44 | library | file-local | `std::length_error::length_error(char const*)` |
+| `0x100a53794` | 64 | destructor | hidden | `FinVector<FileNode*>::~FinVector()` |
+| `0x100a537d4` | 12 | template instantiation | hidden | `FinVector<FileNode*>::SetSize(int)` |
+| `0x100a537e0` | 44 | library | hidden | `std::__1::vector<FileNode*, std::__1::allocator<FileNode*>>::resize(unsigned long)` |
+| `0x100a5380c` | 272 | library | hidden | `std::__1::vector<FileNode*, std::__1::allocator<FileNode*>>::__append(unsigned long)` |
+| `0x100a5391c` | 60 | static initializer | file-local | `__GLOBAL__sub_I_DirectoryContentsList.cpp` |

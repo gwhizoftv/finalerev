@@ -1,0 +1,245 @@
+# EPageMgr.cpp
+
+[Index](../SOURCE-FILES.md) · range 482 of 635 · previous: [RepeatsPage.cpp](481-RepeatsPage.cpp.md) · next: [INITRPTS.CPP](483-INITRPTS.CPP.md)
+
+| Property | Value |
+| --- | --- |
+| Start | `0x1007ee81c` |
+| End (exclusive) | `0x1007f792c` |
+| Bytes | 37,136 |
+| Functions | 202 (202 names) |
+| Static initializer | `__GLOBAL__sub_I_EPageMgr.cpp` at `0x1007f76ec`, 576 bytes |
+| Types | static initializer 1, constructor 6, destructor 15, method 144, operator 2, namespace function 2, C++ function 1, C function 4, template instantiation 4, library 23 |
+| Linkage | hidden 193, file-local 9 |
+| Main owners | `edraw::EPageMgr` 148, (unqualified) 6, `edraw::StPauseDisplayListRecording` 4, `std::__1::list<int, std::__1::allocator<int>>` 4, `FinVector<edraw::StaffSystemInfo>` 3 |
+| Cold parts at the end of the code | 14 (504 bytes) |
+
+This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
+
+## Functions in binary order
+
+| Address | Size | Type | Linkage | Symbol |
+| --- | ---: | --- | --- | --- |
+| `0x1007ee81c` | 4 | constructor | hidden | `edraw::EPageMgr::EPageMgr()` |
+| `0x1007ee820` | 4 | destructor | hidden | `edraw::EPageMgr::~EPageMgr()` |
+| `0x1007ee824` | 12 | method | hidden | `edraw::EPageMgr::GetEPageMgr()` |
+| `0x1007ee830` | 28 | method | hidden | `edraw::EPageMgr::SetEPageMgr(edraw::EPageMgr*)` |
+| `0x1007ee84c` | 104 | method | hidden | `edraw::EPageMgr::GetNearestAttachmentPointInIMT(edraw::IMTRACKER const&, short, int, int, int&, int&, ATTACH_POINT_LIST const*, bool) const` |
+| `0x1007ee8b4` | 576 | method | hidden | `edraw::EPageMgr::GetNearestAttachmentPoint(short, unsigned short, short, short, short, int, int, int, int&, int&, ATTACH_POINT_LIST const*, bool, int) const` |
+| `0x1007eeaf4` | 508 | method | hidden | `edraw::EPageMgr::GetAttachmentPointsInMeasure(FINMUSICPOINT const&, ATTACH_POINT_LIST&, short, bool) const` |
+| `0x1007eecf0` | 436 | method | hidden | `FinaleGetNearestAttachmentPointTest::run(TestResult&)` |
+| `0x1007eeea4` | 268 | method | hidden | `edraw::EPageMgr::FindInstMeasIMT(short, short, edraw::IMTRACKER*) const` |
+| `0x1007eefb0` | 84 | method | hidden | `edraw::EPageMgr::GetEntryEDUsInMeasure(FINMUSICPOINT const&, ATTACH_POINT_LIST&, short) const` |
+| `0x1007ef004` | 96 | method | hidden | `edraw::EPageMgr::FindStaffMeasIMTReportConst(short, short) const` |
+| `0x1007ef064` | 204 | method | hidden | `edraw::EPageMgr::GetAttachmentPointEntReport(short, short, short, int, FinVector<edraw::ENTREPORT>&, int, bool, bool) const` |
+| `0x1007ef130` | 684 | method | hidden | `edraw::EPageMgr::GetAttachmentPointEntReport(int, edraw::IMTRACKER const&, short, int, FinVector<edraw::ENTREPORT>&, int, bool, bool) const` |
+| `0x1007ef3dc` | 64 | method | hidden | `edraw::EPageMgr::GetIMTReportConst(int) const` |
+| `0x1007ef41c` | 296 | template instantiation | hidden | `FinVector<edraw::ENTREPORT>::AddItem(edraw::ENTREPORT const&)` |
+| `0x1007ef544` | 12 | method | hidden | `edraw::EPageMgr::IMTCursorInit()` |
+| `0x1007ef550` | 56 | method | hidden | `edraw::EPageMgr::SetCurrentIMT(int)` |
+| `0x1007ef588` | 12 | method | hidden | `edraw::EPageMgr::IMTCursorExit()` |
+| `0x1007ef594` | 772 | method | hidden | `edraw::EPageMgr::IMTCursor(EHPOINT const&, bool, SELTABLE*, bool)` |
+| `0x1007ef898` | 1,328 | method | hidden | `edraw::EPageMgr::GetClosestIMT(HPOINT const&, edraw::IMTRACKER*, short, short, bool, short*, bool, bool, short) const` |
+| `0x1007efdc8` | 112 | method | hidden | `edraw::EPageMgr::GetIMT(int, edraw::IMTRACKER*) const` |
+| `0x1007efe38` | 396 | method | hidden | `edraw::EPageMgr::HitTestIMTReports(D32RECT const&, unsigned int, short, short, short, short, unsigned short, FinVector<edraw::HitList_Item>&) const` |
+| `0x1007effc4` | 64 | method | hidden | `edraw::EPageMgr::GetIMTReport(int)` |
+| `0x1007f0004` | 64 | method | hidden | `edraw::EPageMgr::GetIMTReportPtr(int)` |
+| `0x1007f0044` | 96 | method | hidden | `edraw::EPageMgr::FindStaffMeasIMTReport(short, short)` |
+| `0x1007f00a4` | 4 | method | hidden | `edraw::EPageMgr::FindEntryReport(short, short, int, edraw::IMTRACKER*)` |
+| `0x1007f00a8` | 204 | method | hidden | `edraw::EPageMgr::FindEntryReportPtr(short, short, int, edraw::IMTRACKER*)` |
+| `0x1007f0174` | 4 | method | hidden | `edraw::EPageMgr::FindEntryReportConst(short, short, int, edraw::IMTRACKER*)` |
+| `0x1007f0178` | 4 | method | hidden | `edraw::EPageMgr::FindEntryReport(int, int, edraw::IMTRACKER*)` |
+| `0x1007f017c` | 108 | method | hidden | `edraw::EPageMgr::FindEntryReportPtr(int, int, edraw::IMTRACKER*)` |
+| `0x1007f01e8` | 4 | method | hidden | `edraw::EPageMgr::FindEntryReportConst(int, int, edraw::IMTRACKER*)` |
+| `0x1007f01ec` | 128 | method | hidden | `edraw::EPageMgr::GetOrCalcEntryReport(short, short, int, edraw::ENTREPORT&)` |
+| `0x1007f026c` | 68 | method | hidden | `edraw::EPageMgr::GetEntryReport(short, short, int, edraw::ENTREPORT*, edraw::IMTRACKER*) const` |
+| `0x1007f02b0` | 220 | method | hidden | `edraw::EPageMgr::CalcEntryReport(short, short, int, edraw::ENTREPORT&)` |
+| `0x1007f038c` | 220 | method | hidden | `edraw::EPageMgr::GetOffscreenIMT(short, short)` |
+| `0x1007f0468` | 96 | namespace function | file-local | `edraw::CalcEntryReportProc(edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool, void*)` |
+| `0x1007f04c8` | 4 | method | hidden | `edraw::EPageMgr::FindEPageReport(edraw::HitList_Item const&)` |
+| `0x1007f04cc` | 464 | method | hidden | `edraw::EPageMgr::FindReportObject(edraw::HitList_Item const&)` |
+| `0x1007f069c` | 4 | method | hidden | `edraw::EPageMgr::FindEPageReportConst(edraw::HitList_Item const&)` |
+| `0x1007f06a0` | 176 | method | hidden | `edraw::EPageMgr::HiliteEntry(short, short, int, HILITE_TYPE, UpdateRectList*) const` |
+| `0x1007f0750` | 172 | method | hidden | `edraw::EPageMgr::HiliteNote(short, short, int, short, HILITE_TYPE) const` |
+| `0x1007f07fc` | 220 | method | hidden | `edraw::EPageMgr::HiliteAudioClip(short, int, HILITE_TYPE)` |
+| `0x1007f08d8` | 28 | method | hidden | `edraw::EPageMgr::CountIMT() const` |
+| `0x1007f08f4` | 108 | C++ function | hidden | `bool HiliteFinListReportObject<edraw::AudioClip_Object>(FinVector<edraw::AudioClip_Object> const&, int, edraw::AudioClip_Object const&, void*)` |
+| `0x1007f0960` | 276 | method | hidden | `edraw::EPageMgr::HitTestAudioClip(short, int, EPOINT const&)` |
+| `0x1007f0a74` | 8 | method | hidden | `edraw::EPageMgr::GetMultiPointTable()` |
+| `0x1007f0a7c` | 8 | method | hidden | `edraw::EPageMgr::GetMultiPointTableConst()` |
+| `0x1007f0a84` | 8 | method | hidden | `edraw::EPageMgr::GetPageAttachedTable()` |
+| `0x1007f0a8c` | 8 | method | hidden | `edraw::EPageMgr::GetPageTable()` |
+| `0x1007f0a94` | 8 | method | hidden | `edraw::EPageMgr::GetPageTableConst() const` |
+| `0x1007f0a9c` | 68 | method | hidden | `edraw::EPageMgr::GetPageRange(EPAGERANGE&) const` |
+| `0x1007f0ae0` | 124 | method | hidden | `edraw::EPageMgr::GetPageRange(short&, short&) const` |
+| `0x1007f0b5c` | 80 | method | hidden | `edraw::EPageMgr::PageIsOnScreen(short) const` |
+| `0x1007f0bac` | 536 | constructor | hidden | `edraw::EPageMgr::EPageMgr()` |
+| `0x1007f0dc4` | 52 | destructor | hidden | `FinVector<edraw::StaffSystemInfo>::~FinVector()` |
+| `0x1007f0df8` | 52 | destructor | hidden | `FinVector<edraw::IMTREPORT>::~FinVector()` |
+| `0x1007f0e2c` | 352 | destructor | hidden | `edraw::EPageMgr::~EPageMgr()` |
+| `0x1007f0f8c` | 20 | destructor | hidden | `edraw::EPageMgr::~EPageMgr()` |
+| `0x1007f0fa0` | 80 | method | hidden | `edraw::EPageMgr::GetGraphicGroup()` |
+| `0x1007f0ff0` | 172 | method | hidden | `edraw::EPageMgr::ClearEPage()` |
+| `0x1007f109c` | 120 | method | hidden | `edraw::EPageMgr::ResetStaffSystemInfoList()` |
+| `0x1007f1114` | 132 | method | hidden | `edraw::EPageMgr::AddIMT(int&)` |
+| `0x1007f1198` | 60 | method | hidden | `edraw::EPageMgr::GetCurrentIMT(edraw::IMTRACKER*)` |
+| `0x1007f11d4` | 100 | method | hidden | `edraw::EPageMgr::GetImtStaffSlotInfo(short, short, edraw::IMTStaffInfo&) const` |
+| `0x1007f1238` | 80 | method | hidden | `edraw::EPageMgr::FindStaffSystemInfoConst(short) const` |
+| `0x1007f1288` | 96 | method | hidden | `edraw::EPageMgr::AddStaffName(short, short, edraw::StaffName_Object const&)` |
+| `0x1007f12e8` | 80 | method | hidden | `edraw::EPageMgr::FindStaffSystemInfo(short)` |
+| `0x1007f1338` | 88 | method | hidden | `edraw::EPageMgr::FindStaffNamePtr(edraw::StaffName_Object const&)` |
+| `0x1007f1390` | 88 | method | hidden | `edraw::EPageMgr::FindStaffNamePtrConst(edraw::StaffName_Object const&) const` |
+| `0x1007f13e8` | 8 | method | hidden | `edraw::EPageMgr::GetPageNum() const` |
+| `0x1007f13f0` | 20 | method | hidden | `edraw::EPageMgr::SetPageNum(short)` |
+| `0x1007f1404` | 12 | method | hidden | `edraw::EPageMgr::SetPageBoundRect(Efix32BoundRect const&)` |
+| `0x1007f1410` | 208 | method | hidden | `edraw::EPageMgr::GetDrawViewStyle() const` |
+| `0x1007f14e0` | 8 | method | hidden | `edraw::EPageMgr::SetDrawViewStyle(ViewStyle::Style)` |
+| `0x1007f14e8` | 116 | method | hidden | `edraw::EPageMgr::SearchIMT(short, short, short, int&) const` |
+| `0x1007f155c` | 100 | method | hidden | `edraw::EPageMgr::FindIMTFast(short, short, short, edraw::IMTRACKER*) const` |
+| `0x1007f15c0` | 76 | namespace function | file-local | `edraw::IMTCompare(void const*, void const*, void const*)` |
+| `0x1007f160c` | 212 | method | hidden | `edraw::EPageMgr::FirstValidIMTInRegion(FINREGION const&, edraw::IMTRACKER*) const` |
+| `0x1007f16e0` | 212 | method | hidden | `edraw::EPageMgr::LastValidIMTInRegion(FINREGION const&, edraw::IMTRACKER*) const` |
+| `0x1007f17b4` | 348 | method | hidden | `edraw::EPageMgr::FindSysInstMeasIMT(short, short, short, edraw::IMTRACKER*) const` |
+| `0x1007f1910` | 140 | method | hidden | `edraw::EPageMgr::FindMeasIMT(short, edraw::IMTRACKER*) const` |
+| `0x1007f199c` | 132 | method | hidden | `edraw::EPageMgr::FindInstIMT(short, edraw::IMTRACKER*) const` |
+| `0x1007f1a20` | 596 | method | hidden | `edraw::EPageMgr::InitPageIMT(short)` |
+| `0x1007f1c74` | 644 | method | hidden | `edraw::EPageMgr::InitFinViewIMT(short)` |
+| `0x1007f1ef8` | 1,152 | method | hidden | `edraw::EPageMgr::InitScrollOrStudioIMT(short)` |
+| `0x1007f2378` | 1,080 | method | hidden | `edraw::EPageMgr::PointToIMT(EHPOINT const&, edraw::IMTRACKER*, int, bool, bool, bool, bool) const` |
+| `0x1007f27b0` | 344 | method | hidden | `edraw::EPageMgr::HitTestEPage(HPOINT const&) const` |
+| `0x1007f2908` | 1,388 | method | hidden | `edraw::EPageMgr::PointToIMTCoerce(EHPOINT&, edraw::IMTRACKER*, int, bool, bool, bool, bool) const` |
+| `0x1007f2e74` | 20 | method | hidden | `edraw::EPageMgr::HardPointToIMT(EHPOINT const&, edraw::IMTRACKER*, int, bool, bool) const` |
+| `0x1007f2e88` | 20 | method | hidden | `edraw::EPageMgr::HardPointToIMTCoerce(EHPOINT&, edraw::IMTRACKER*, int, bool, bool) const` |
+| `0x1007f2e9c` | 24 | method | hidden | `edraw::EPageMgr::VertPointToIMT(EHPOINT const&, edraw::IMTRACKER*, bool) const` |
+| `0x1007f2eb4` | 180 | method | hidden | `edraw::EPageMgr::FindFirstIMTInMeasRange(short, short, edraw::IMTRACKER*, bool, bool) const` |
+| `0x1007f2f68` | 92 | method | hidden | `edraw::EPageMgr::GetTopLeftIMT(edraw::IMTRACKER*, bool, IU_TRACK_TYPE) const` |
+| `0x1007f2fc4` | 480 | method | hidden | `edraw::EPageMgr::TopLeftIMT(EHRECT*, edraw::IMTRACKER*, bool, IU_TRACK_TYPE) const` |
+| `0x1007f31a4` | 68 | method | hidden | `edraw::EPageMgr::GetTopLeftIMTOrFirstIfNotFound() const` |
+| `0x1007f31e8` | 508 | method | hidden | `edraw::EPageMgr::AddIMT_MeasureStack(short, short, short, IULIST const&)` |
+| `0x1007f33e4` | 140 | method | hidden | `edraw::EPageMgr::SetSimpleEntryDrawFlag(short, short, bool)` |
+| `0x1007f3470` | 96 | method | hidden | `edraw::EPageMgr::SetSimpleEntryDrawFlags(bool)` |
+| `0x1007f34d0` | 92 | method | hidden | `edraw::EPageMgr::CountSimpleEntryDrawFlags() const` |
+| `0x1007f352c` | 116 | method | hidden | `edraw::EPageMgr::SetMirrorIMT(short, short, short, bool)` |
+| `0x1007f35a0` | 1,652 | method | hidden | `edraw::EPageMgr::MeasureReport(short, short, short, IULIST const&, int, int, double, double, int, int, int, int, unsigned short, int, int, int, int, StaffSystemSpec const&, int)` |
+| `0x1007f3c14` | 88 | method | hidden | `edraw::EPageMgr::MeasureReport_TimeSig(int, int, int, int, int)` |
+| `0x1007f3c6c` | 88 | method | hidden | `edraw::EPageMgr::MeasureReport_KeySig(int, int, int, int, int)` |
+| `0x1007f3cc4` | 308 | method | hidden | `edraw::EPageMgr::GetSysMeasIMT(short, short, edraw::IMTRACKER&) const` |
+| `0x1007f3df8` | 4 | method | hidden | `edraw::EPageMgr::ProcessEntryReport(short, short, short, edraw::ENTREPORT const&, bool)` |
+| `0x1007f3dfc` | 296 | method | hidden | `edraw::EPageMgr::AddEntryReport(short, short, short, edraw::ENTREPORT const&, bool)` |
+| `0x1007f3f24` | 104 | method | hidden | `edraw::EPageMgr::DeleteEntryReports(short, short, short)` |
+| `0x1007f3f8c` | 204 | method | hidden | `edraw::EPageMgr::FindEntryReportPtr(short, short, int, edraw::IMTRACKER*) const` |
+| `0x1007f4058` | 44 | method | hidden | `edraw::EPageMgr::GetLyricReport(short, short, int, short, short, edraw::Lyric_Object&) const` |
+| `0x1007f4084` | 544 | method | hidden | `edraw::EPageMgr::FindLyricReport(short, short, int, short, short, edraw::Lyric_Object&) const` |
+| `0x1007f42a4` | 156 | operator | hidden | `edraw::Lyric_Object::operator=(edraw::Lyric_Object const&)` |
+| `0x1007f4340` | 772 | method | hidden | `edraw::EPageMgr::MakeEntryReportsForPage(short)` |
+| `0x1007f4644` | 16 | method | hidden | `edraw::EPageMgr::GetDisplayListMode()` |
+| `0x1007f4654` | 64 | method | hidden | `edraw::EPageMgr::StopDisplayListRecording()` |
+| `0x1007f4694` | 172 | method | hidden | `edraw::EPageMgr::ResumeDisplayListRecording()` |
+| `0x1007f4740` | 324 | method | hidden | `edraw::EPageMgr::MakeEntryReportsForInstAndMeas(short, short)` |
+| `0x1007f4884` | 732 | method | hidden | `edraw::EPageMgr::HitTestIMTReports(ERECT const&, unsigned int, short, short, short, short, unsigned short, FinVector<edraw::HitList_Item>&) const` |
+| `0x1007f4b60` | 1,072 | method | hidden | `edraw::EPageMgr::HitTestEPageMgr(D32RECT const&, unsigned int, unsigned short, FinVector<edraw::HitList_Item>&) const` |
+| `0x1007f4f90` | 264 | method | hidden | `edraw::EPageMgr::FindIMTReportObject(edraw::HitList_Item const&)` |
+| `0x1007f5098` | 152 | method | hidden | `edraw::EPageMgr::FindInstMeasIMTStartingAtImtoff(short, short, int)` |
+| `0x1007f5130` | 472 | method | hidden | `edraw::EPageMgr::IterateEntryReports(short, short, short, short, short, bool, bool, bool (*)(edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool, void*), void*)` |
+| `0x1007f5308` | 472 | method | hidden | `edraw::EPageMgr::IterateEntryReports(short, short, short, short, short, bool, bool, bool (*)(edraw::ENTREPORT&, edraw::IMTREPORT&, short, short, bool, void*), void*)` |
+| `0x1007f54e0` | 456 | method | hidden | `edraw::EPageMgr::IterateEntryReports(short, short, short, short, short, bool, bool, IterateEntryRptFunctor&)` |
+| `0x1007f56a8` | 456 | method | hidden | `edraw::EPageMgr::IterateEntryReportsConst(short, short, short, short, short, bool, bool, std::__1::function<bool (edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)>)` |
+| `0x1007f5870` | 220 | method | hidden | `edraw::EPageMgr::AddEntryReport(short, short, short, edraw::IMTREPORT&, edraw::ENTREPORT const&, bool)` |
+| `0x1007f594c` | 112 | method | hidden | `edraw::EPageMgr::GetDispSSysID(int) const` |
+| `0x1007f59bc` | 296 | method | hidden | `edraw::EPageMgr::GetDispSSys(short, edraw::SSYSDISPINFO&) const` |
+| `0x1007f5ae4` | 108 | method | hidden | `edraw::EPageMgr::GetStaffAspect(short, short, STAFF_ASPECT&) const` |
+| `0x1007f5b50` | 116 | method | hidden | `edraw::EPageMgr::GetStaffAspect(edraw::SSYSDISPINFO const&, short, STAFF_ASPECT&) const` |
+| `0x1007f5bc4` | 416 | method | hidden | `edraw::EPageMgr::ConvertRegionToEHRECT(FINREGION const&, EHRECT&) const` |
+| `0x1007f5d64` | 4 | method | hidden | `edraw::EPageMgr::RegionToEHRECT(FINREGION const&, EHRECT&)` |
+| `0x1007f5d68` | 16 | method | hidden | `edraw::EPageMgr::PlayDisplayList(PlayDisplayListContext const&)` |
+| `0x1007f5d78` | 32 | method | hidden | `edraw::EPageMgr::GetDisplayList() const` |
+| `0x1007f5d98` | 56 | method | hidden | `edraw::EPageMgr::PlayDisplayListObject(double, EOBJID, bool, ECOLOR const&)` |
+| `0x1007f5dd0` | 52 | method | hidden | `edraw::EPageMgr::SelectDisplayListObject(EOBJID, bool)` |
+| `0x1007f5e04` | 16 | method | hidden | `edraw::EPageMgr::SelectDisplayListObjectAtOffset(int)` |
+| `0x1007f5e14` | 52 | method | hidden | `edraw::EPageMgr::DeselectDisplayListObject(EOBJID)` |
+| `0x1007f5e48` | 52 | method | hidden | `edraw::EPageMgr::OffsetDisplayListObject(EOBJID, int, int, ECOLOR const*)` |
+| `0x1007f5e7c` | 52 | method | hidden | `edraw::EPageMgr::DeleteDisplayListObject(EOBJID)` |
+| `0x1007f5eb0` | 16 | method | hidden | `edraw::EPageMgr::DeleteSelectedDisplayListObjects()` |
+| `0x1007f5ec0` | 16 | method | hidden | `edraw::EPageMgr::DeleteDisplayListObjectAtOffset(int)` |
+| `0x1007f5ed0` | 172 | method | hidden | `edraw::EPageMgr::StartDisplayListRecording(double)` |
+| `0x1007f5f7c` | 16 | method | hidden | `edraw::EPageMgr::GetDisplayListSize()` |
+| `0x1007f5f8c` | 16 | method | hidden | `edraw::EPageMgr::GetDisplayListObjectIDList(int, int, FinVector<EOBJID>&)` |
+| `0x1007f5f9c` | 16 | method | hidden | `edraw::EPageMgr::FindMeasMarkerObjectOffset(short)` |
+| `0x1007f5fac` | 16 | method | hidden | `edraw::EPageMgr::FindInstMeasMarkerObjectOffset(short, short)` |
+| `0x1007f5fbc` | 52 | method | hidden | `edraw::EPageMgr::MoveDisplayListObjectIntoParentObject(EOBJID, short, short, short, short, Efix32BoundRect const&)` |
+| `0x1007f5ff0` | 24 | method | hidden | `edraw::EPageMgr::GetNextDisplayListObjectID()` |
+| `0x1007f6008` | 48 | method | hidden | `edraw::EPageMgr::GetCurrentDisplayList()` |
+| `0x1007f6038` | 12 | method | hidden | `edraw::EPageMgr::SetHardPageRect(EHRECT const&)` |
+| `0x1007f6044` | 100 | method | hidden | `edraw::EPageMgr::GetHardPageRect(short, EHRECT&)` |
+| `0x1007f60a8` | 228 | method | hidden | `edraw::EPageMgr::LoadMeasNumbRegionList()` |
+| `0x1007f618c` | 56 | method | hidden | `edraw::EPageMgr::PhysicalToLogicalMeasureNumber(short) const` |
+| `0x1007f61c4` | 132 | method | hidden | `edraw::EPageMgr::LogicalToPhysicalMeasureNumber(short) const` |
+| `0x1007f6248` | 8 | method | hidden | `edraw::EPageMgr::GetMeasNumbRegionList() const` |
+| `0x1007f6250` | 92 | method | hidden | `edraw::EPageMgr::CalculateLeftAlignMeasNumOffset(int, bool, int, int, bool)` |
+| `0x1007f62ac` | 84 | constructor | hidden | `edraw::StPauseDisplayListRecording::StPauseDisplayListRecording()` |
+| `0x1007f6300` | 4 | constructor | hidden | `edraw::StPauseDisplayListRecording::StPauseDisplayListRecording()` |
+| `0x1007f6304` | 56 | destructor | hidden | `edraw::StPauseDisplayListRecording::~StPauseDisplayListRecording()` |
+| `0x1007f633c` | 4 | destructor | hidden | `edraw::StPauseDisplayListRecording::~StPauseDisplayListRecording()` |
+| `0x1007f6340` | 220 | operator | hidden | `edraw::ImtReportContainer::iterator::operator*() const` |
+| `0x1007f641c` | 4 | destructor | hidden | `edraw::IMTREPORT::~IMTREPORT()` |
+| `0x1007f6420` | 84 | library | hidden | `void std::__1::list<int, std::__1::allocator<int>>::assign<std::__1::__list_const_iterator<int, void*>>(std::__1::__list_const_iterator<int, void*>, std::__1::__list_const_iterator<int, void*>, std::__1::enable_if<__is_cpp17_input_iterator<std::__1::__list_const_iterator<int, void*>>::value, void>::type*)` |
+| `0x1007f6474` | 264 | library | hidden | `std::__1::__list_iterator<int, void*> std::__1::list<int, std::__1::allocator<int>>::insert<std::__1::__list_const_iterator<int, void*>>(std::__1::__list_const_iterator<int, void*>, std::__1::__list_const_iterator<int, void*>, std::__1::__list_const_iterator<int, void*>, std::__1::enable_if<__is_cpp17_input_iterator<std::__1::__list_const_iterator<int, void*>>::value, void>::type*)` |
+| `0x1007f657c` | 112 | library | hidden | `std::__1::list<int, std::__1::allocator<int>>::erase(std::__1::__list_const_iterator<int, void*>, std::__1::__list_const_iterator<int, void*>)` |
+| `0x1007f65ec` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` |
+| `0x1007f6634` | 44 | library | file-local | `std::length_error::length_error(char const*)` |
+| `0x1007f6660` | 108 | constructor | hidden | `FinaleGetNearestAttachmentPointTest::FinaleGetNearestAttachmentPointTest()` |
+| `0x1007f66cc` | 184 | destructor | hidden | `edraw::MultiPoint_Attached_Table::~MultiPoint_Attached_Table()` |
+| `0x1007f6784` | 128 | constructor | hidden | `edraw::IMTREPORT::IMTREPORT()` |
+| `0x1007f6804` | 64 | destructor | hidden | `FinVector<ArticDrawData>::~FinVector()` |
+| `0x1007f6844` | 64 | destructor | hidden | `FinVector<ArticDrawData>::~FinVector()` |
+| `0x1007f6884` | 12 | template instantiation | hidden | `FinVector<ArticDrawData>::SetSize(int)` |
+| `0x1007f6890` | 68 | library | hidden | `std::__1::vector<ArticDrawData, std::__1::allocator<ArticDrawData>>::resize(unsigned long)` |
+| `0x1007f68d4` | 532 | library | hidden | `std::__1::vector<ArticDrawData, std::__1::allocator<ArticDrawData>>::__append(unsigned long)` |
+| `0x1007f6ae8` | 124 | library | hidden | `std::__1::__split_buffer<ArticDrawData, std::__1::allocator<ArticDrawData>&>::__split_buffer(unsigned long, unsigned long, std::__1::allocator<ArticDrawData>&)` |
+| `0x1007f6b64` | 296 | destructor | hidden | `edraw::IMT_Attached_Table::~IMT_Attached_Table()` |
+| `0x1007f6c8c` | 80 | destructor | hidden | `edraw::IMTREPORT::~IMTREPORT()` |
+| `0x1007f6cdc` | 464 | library | hidden | `std::__1::__list_iterator<int, void*> std::__1::list<int, std::__1::allocator<int>>::__sort<std::__1::__less<int, int>>(std::__1::__list_iterator<int, void*>, std::__1::__list_iterator<int, void*>, unsigned long, std::__1::__less<int, int>&)` |
+| `0x1007f6eac` | 144 | library | hidden | `std::__1::vector<edraw::ENTREPORT, std::__1::allocator<edraw::ENTREPORT>>::__swap_out_circular_buffer(std::__1::__split_buffer<edraw::ENTREPORT, std::__1::allocator<edraw::ENTREPORT>&>&)` |
+| `0x1007f6f3c` | 124 | library | hidden | `std::__1::__split_buffer<edraw::ENTREPORT, std::__1::allocator<edraw::ENTREPORT>&>::__split_buffer(unsigned long, unsigned long, std::__1::allocator<edraw::ENTREPORT>&)` |
+| `0x1007f6fb8` | 84 | library | hidden | `std::__1::__split_buffer<edraw::ENTREPORT, std::__1::allocator<edraw::ENTREPORT>&>::~__split_buffer()` |
+| `0x1007f700c` | 52 | destructor | hidden | `FinVector<edraw::IMTREPORT>::~FinVector()` |
+| `0x1007f7040` | 12 | template instantiation | hidden | `FinVector<edraw::IMTREPORT>::SetSize(int)` |
+| `0x1007f704c` | 132 | library | hidden | `std::__1::vector<edraw::IMTREPORT, std::__1::allocator<edraw::IMTREPORT>>::resize(unsigned long)` |
+| `0x1007f70d0` | 372 | library | hidden | `std::__1::vector<edraw::IMTREPORT, std::__1::allocator<edraw::IMTREPORT>>::__append(unsigned long)` |
+| `0x1007f7244` | 144 | library | hidden | `std::__1::vector<edraw::IMTREPORT, std::__1::allocator<edraw::IMTREPORT>>::__swap_out_circular_buffer(std::__1::__split_buffer<edraw::IMTREPORT, std::__1::allocator<edraw::IMTREPORT>&>&)` |
+| `0x1007f72d4` | 124 | library | hidden | `std::__1::__split_buffer<edraw::IMTREPORT, std::__1::allocator<edraw::IMTREPORT>&>::__split_buffer(unsigned long, unsigned long, std::__1::allocator<edraw::IMTREPORT>&)` |
+| `0x1007f7350` | 76 | library | hidden | `std::__1::__split_buffer<edraw::IMTREPORT, std::__1::allocator<edraw::IMTREPORT>&>::~__split_buffer()` |
+| `0x1007f739c` | 52 | destructor | hidden | `FinVector<edraw::StaffSystemInfo>::~FinVector()` |
+| `0x1007f73d0` | 12 | template instantiation | hidden | `FinVector<edraw::StaffSystemInfo>::SetSize(int)` |
+| `0x1007f73dc` | 132 | library | hidden | `std::__1::vector<edraw::StaffSystemInfo, std::__1::allocator<edraw::StaffSystemInfo>>::resize(unsigned long)` |
+| `0x1007f7460` | 372 | library | hidden | `std::__1::vector<edraw::StaffSystemInfo, std::__1::allocator<edraw::StaffSystemInfo>>::__append(unsigned long)` |
+| `0x1007f75d4` | 20 | library | hidden | `std::__1::__shared_ptr_emplace<egraf::DISPLIST, std::__1::allocator<egraf::DISPLIST>>::~__shared_ptr_emplace()` |
+| `0x1007f75e8` | 36 | library | hidden | `std::__1::__shared_ptr_emplace<egraf::DISPLIST, std::__1::allocator<egraf::DISPLIST>>::~__shared_ptr_emplace()` |
+| `0x1007f760c` | 88 | library | hidden | `std::__1::__vector_base<edraw::IMTREPORT, std::__1::allocator<edraw::IMTREPORT>>::~__vector_base()` |
+| `0x1007f7664` | 88 | library | hidden | `std::__1::__vector_base<edraw::StaffSystemInfo, std::__1::allocator<edraw::StaffSystemInfo>>::~__vector_base()` |
+| `0x1007f76bc` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
+| `0x1007f76cc` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
+| `0x1007f76dc` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` |
+| `0x1007f76e4` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
+| `0x1007f76ec` | 576 | static initializer | file-local | `__GLOBAL__sub_I_EPageMgr.cpp` |
+
+## Cold parts at the end of the code
+
+The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
+
+| Address | Size | Type | Linkage | Symbol |
+| --- | ---: | --- | --- | --- |
+| `0x100b197f0` | 36 | cold clone | file-local | `edraw::EPageMgr::GetDrawViewStyle() const (.cold.1)`<br>part of `0x1007f1410` |
+| `0x100b19814` | 36 | cold clone | file-local | `edraw::EPageMgr::InitPageIMT(short) (.cold.1)`<br>part of `0x1007f1a20` |
+| `0x100b19838` | 36 | cold clone | file-local | `edraw::EPageMgr::InitPageIMT(short) (.cold.2)`<br>part of `0x1007f1a20` |
+| `0x100b1985c` | 36 | cold clone | file-local | `edraw::EPageMgr::InitFinViewIMT(short) (.cold.1)`<br>part of `0x1007f1c74` |
+| `0x100b19880` | 36 | cold clone | file-local | `edraw::EPageMgr::InitScrollOrStudioIMT(short) (.cold.1)`<br>part of `0x1007f1ef8` |
+| `0x100b198a4` | 36 | cold clone | file-local | `edraw::EPageMgr::InitScrollOrStudioIMT(short) (.cold.2)`<br>part of `0x1007f1ef8` |
+| `0x100b198c8` | 36 | cold clone | file-local | `edraw::EPageMgr::PointToIMT(EHPOINT const&, edraw::IMTRACKER*, int, bool, bool, bool, bool) const (.cold.1)`<br>part of `0x1007f2378` |
+| `0x100b198ec` | 36 | cold clone | file-local | `edraw::EPageMgr::HitTestEPage(HPOINT const&) const (.cold.1)`<br>part of `0x1007f27b0` |
+| `0x100b19910` | 36 | cold clone | file-local | `edraw::EPageMgr::PointToIMTCoerce(EHPOINT&, edraw::IMTRACKER*, int, bool, bool, bool, bool) const (.cold.1)`<br>part of `0x1007f2908` |
+| `0x100b19934` | 36 | cold clone | file-local | `edraw::EPageMgr::MakeEntryReportsForPage(short) (.cold.1)`<br>part of `0x1007f4340` |
+| `0x100b19958` | 36 | cold clone | file-local | `edraw::EPageMgr::ResumeDisplayListRecording() (.cold.1)`<br>part of `0x1007f4694` |
+| `0x100b1997c` | 36 | cold clone | file-local | `edraw::EPageMgr::MakeEntryReportsForInstAndMeas(short, short) (.cold.1)`<br>part of `0x1007f4740` |
+| `0x100b199a0` | 36 | cold clone | file-local | `edraw::EPageMgr::MakeEntryReportsForInstAndMeas(short, short) (.cold.2)`<br>part of `0x1007f4740` |
+| `0x100b199c4` | 36 | cold clone | file-local | `edraw::EPageMgr::StartDisplayListRecording(double) (.cold.1)`<br>part of `0x1007f5ed0` |

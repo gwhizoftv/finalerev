@@ -1,0 +1,101 @@
+# GeneralMessageBoxImpl.cpp
+
+[Index](../SOURCE-FILES.md) · range 14 of 635 · previous: [MusicWindowController.mm](013-MusicWindowController.mm.md) · next: [FCMixerWindowController.mm](015-FCMixerWindowController.mm.md)
+
+| Property | Value |
+| --- | --- |
+| Start | `0x100036b14` |
+| End (exclusive) | `0x100039460` |
+| Bytes | 10,572 |
+| Functions | 71 (71 names) |
+| Static initializer | `__GLOBAL__sub_I_GeneralMessageBoxImpl.cpp` at `0x100039440`, 32 bytes |
+| Types | static initializer 1, constructor 4, destructor 8, method 32, operator 1, C++ function 1, template instantiation 4, library 20 |
+| Linkage | hidden 67, file-local 4 |
+| Main owners | `EngineInterface::GeneralMessageBoxImpl` 25, `MIDI_PREF` 13, `std::__1` 8, `std::__1::vector<MIDI_PREF_DEV_INFO, std::__1::allocator<MIDI_PREF_DEV_INFO>>` 7, `FinVector<MIDI_PREF_DEV_INFO>` 6 |
+| Cold parts at the end of the code | 1 (32 bytes) |
+
+This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
+
+## Functions in binary order
+
+| Address | Size | Type | Linkage | Symbol |
+| --- | ---: | --- | --- | --- |
+| `0x100036b14` | 24 | constructor | hidden | `MIDI_PREF::MIDI_PREF()` |
+| `0x100036b2c` | 60 | destructor | hidden | `MIDI_PREF::~MIDI_PREF()` |
+| `0x100036b68` | 60 | destructor | hidden | `MIDI_PREF::~MIDI_PREF()` |
+| `0x100036ba4` | 60 | destructor | hidden | `MIDI_PREF::~MIDI_PREF()` |
+| `0x100036be0` | 104 | constructor | hidden | `MIDI_PREF_DEV_INFO::MIDI_PREF_DEV_INFO(MIDI_PREF_DEV_INFO const&)` |
+| `0x100036c48` | 112 | operator | hidden | `MIDI_PREF_DEV_INFO::operator=(MIDI_PREF_DEV_INFO const&)` |
+| `0x100036cb8` | 44 | method | hidden | `MIDI_PREF_DEV_INFO::SetName(char const*)` |
+| `0x100036ce4` | 192 | method | hidden | `MIDI_PREF_DEV_INFO::SetName(__CFString const*)` |
+| `0x100036da4` | 32 | method | hidden | `MIDI_PREF_DEV_INFO::CopyName() const` |
+| `0x100036dc4` | 216 | C++ function | file-local | `CompareDevicePrefNames(MIDI_PREF_DEV_INFO const*, MIDI_PREF_DEV_INFO const*)` |
+| `0x100036e9c` | 60 | method | hidden | `MIDI_PREF::SetDefaultPref()` |
+| `0x100036ed8` | 548 | method | hidden | `MIDI_PREF::UsePrefResource(MIDI_PREF_RES**)` |
+| `0x1000370fc` | 160 | method | hidden | `MIDI_PREF::GetDevicePref(short, int, MIDI_PREF_DEV_INFO*, short)` |
+| `0x10003719c` | 320 | template instantiation | hidden | `FinVector<MIDI_PREF_DEV_INFO>::FindItem(MIDI_PREF_DEV_INFO const&, MIDI_PREF_DEV_INFO*) const` |
+| `0x1000372dc` | 20 | method | hidden | `MIDI_PREF::SortDevicePrefs()` |
+| `0x1000372f0` | 124 | template instantiation | hidden | `FinVector<MIDI_PREF_DEV_INFO>::Sort(int (*)(MIDI_PREF_DEV_INFO const*, MIDI_PREF_DEV_INFO const*), int, int)` |
+| `0x10003736c` | 76 | method | hidden | `MIDI_PREF::CopyPrefs(MIDI_PREF const&)` |
+| `0x1000373b8` | 100 | method | hidden | `MIDI_PREF::MergeAvailableDevices()` |
+| `0x10003741c` | 264 | method | hidden | `MIDI_PREF::StripUnmappedDevices()` |
+| `0x100037524` | 108 | template instantiation | hidden | `FinVector<MIDI_PREF_DEV_INFO>::DeleteItems(int, int)` |
+| `0x100037590` | 12 | template instantiation | hidden | `FinVector<MIDI_PREF_DEV_INFO>::SetSize(int)` |
+| `0x10003759c` | 8 | method | hidden | `MIDI_PREF::GetMIDISystemID() const` |
+| `0x1000375a4` | 8 | method | hidden | `MIDI_PREF::CanStripDevice(MIDI_PREF_DEV_INFO*)` |
+| `0x1000375ac` | 384 | library | hidden | `std::__1::enable_if<__is_cpp17_forward_iterator<MIDI_PREF_DEV_INFO*>::value && is_constructible<MIDI_PREF_DEV_INFO, std::__1::iterator_traits<MIDI_PREF_DEV_INFO*>::reference>::value, void>::type std::__1::vector<MIDI_PREF_DEV_INFO, std::__1::allocator<MIDI_PREF_DEV_INFO>>::assign<MIDI_PREF_DEV_INFO*>(MIDI_PREF_DEV_INFO*, MIDI_PREF_DEV_INFO*)` |
+| `0x10003772c` | 148 | library | hidden | `std::__1::enable_if<__is_cpp17_forward_iterator<MIDI_PREF_DEV_INFO*>::value, void>::type std::__1::vector<MIDI_PREF_DEV_INFO, std::__1::allocator<MIDI_PREF_DEV_INFO>>::__construct_at_end<MIDI_PREF_DEV_INFO*>(MIDI_PREF_DEV_INFO*, MIDI_PREF_DEV_INFO*, unsigned long)` |
+| `0x1000377c0` | 88 | library | hidden | `std::__1::vector<MIDI_PREF_DEV_INFO, std::__1::allocator<MIDI_PREF_DEV_INFO>>::__vallocate(unsigned long)` |
+| `0x100037818` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` |
+| `0x100037860` | 44 | library | file-local | `std::length_error::length_error(char const*)` |
+| `0x10003788c` | 60 | destructor | hidden | `FinVector<MIDI_PREF_DEV_INFO>::~FinVector()` |
+| `0x1000378c8` | 60 | destructor | hidden | `FinVector<MIDI_PREF_DEV_INFO>::~FinVector()` |
+| `0x100037904` | 68 | library | hidden | `std::__1::vector<MIDI_PREF_DEV_INFO, std::__1::allocator<MIDI_PREF_DEV_INFO>>::resize(unsigned long)` |
+| `0x100037948` | 456 | library | hidden | `std::__1::vector<MIDI_PREF_DEV_INFO, std::__1::allocator<MIDI_PREF_DEV_INFO>>::__append(unsigned long)` |
+| `0x100037b10` | 240 | library | hidden | `std::__1::vector<MIDI_PREF_DEV_INFO, std::__1::allocator<MIDI_PREF_DEV_INFO>>::__swap_out_circular_buffer(std::__1::__split_buffer<MIDI_PREF_DEV_INFO, std::__1::allocator<MIDI_PREF_DEV_INFO>&>&)` |
+| `0x100037c00` | 124 | library | hidden | `std::__1::__split_buffer<MIDI_PREF_DEV_INFO, std::__1::allocator<MIDI_PREF_DEV_INFO>&>::__split_buffer(unsigned long, unsigned long, std::__1::allocator<MIDI_PREF_DEV_INFO>&)` |
+| `0x100037c7c` | 1,584 | library | hidden | `void std::__1::__sort<FinVector<MIDI_PREF_DEV_INFO>::SortWithIterators(int (*)(MIDI_PREF_DEV_INFO const*, MIDI_PREF_DEV_INFO const*), std::__1::__wrap_iter<MIDI_PREF_DEV_INFO*> const&, std::__1::__wrap_iter<MIDI_PREF_DEV_INFO*> const&)::'lambda'(MIDI_PREF_DEV_INFO const&, MIDI_PREF_DEV_INFO const&)&, MIDI_PREF_DEV_INFO*>(MIDI_PREF_DEV_INFO*, MIDI_PREF_DEV_INFO*, FinVector<MIDI_PREF_DEV_INFO>::SortWithIterators(int (*)(MIDI_PREF_DEV_INFO const*, MIDI_PREF_DEV_INFO const*), std::__1::__wrap_iter<MIDI_PREF_DEV_INFO*> const&, std::__1::__wrap_iter<MIDI_PREF_DEV_INFO*> const&)::'lambda'(MIDI_PREF_DEV_INFO const&, MIDI_PREF_DEV_INFO const&)&)` |
+| `0x1000382ac` | 696 | library | hidden | `unsigned int std::__1::__sort3<FinVector<MIDI_PREF_DEV_INFO>::SortWithIterators(int (*)(MIDI_PREF_DEV_INFO const*, MIDI_PREF_DEV_INFO const*), std::__1::__wrap_iter<MIDI_PREF_DEV_INFO*> const&, std::__1::__wrap_iter<MIDI_PREF_DEV_INFO*> const&)::'lambda'(MIDI_PREF_DEV_INFO const&, MIDI_PREF_DEV_INFO const&)&, MIDI_PREF_DEV_INFO*>(MIDI_PREF_DEV_INFO*, MIDI_PREF_DEV_INFO*, MIDI_PREF_DEV_INFO*, FinVector<MIDI_PREF_DEV_INFO>::SortWithIterators(int (*)(MIDI_PREF_DEV_INFO const*, MIDI_PREF_DEV_INFO const*), std::__1::__wrap_iter<MIDI_PREF_DEV_INFO*> const&, std::__1::__wrap_iter<MIDI_PREF_DEV_INFO*> const&)::'lambda'(MIDI_PREF_DEV_INFO const&, MIDI_PREF_DEV_INFO const&)&)` |
+| `0x100038564` | 504 | library | hidden | `unsigned int std::__1::__sort4<FinVector<MIDI_PREF_DEV_INFO>::SortWithIterators(int (*)(MIDI_PREF_DEV_INFO const*, MIDI_PREF_DEV_INFO const*), std::__1::__wrap_iter<MIDI_PREF_DEV_INFO*> const&, std::__1::__wrap_iter<MIDI_PREF_DEV_INFO*> const&)::'lambda'(MIDI_PREF_DEV_INFO const&, MIDI_PREF_DEV_INFO const&)&, MIDI_PREF_DEV_INFO*>(MIDI_PREF_DEV_INFO*, MIDI_PREF_DEV_INFO*, MIDI_PREF_DEV_INFO*, MIDI_PREF_DEV_INFO*, FinVector<MIDI_PREF_DEV_INFO>::SortWithIterators(int (*)(MIDI_PREF_DEV_INFO const*, MIDI_PREF_DEV_INFO const*), std::__1::__wrap_iter<MIDI_PREF_DEV_INFO*> const&, std::__1::__wrap_iter<MIDI_PREF_DEV_INFO*> const&)::'lambda'(MIDI_PREF_DEV_INFO const&, MIDI_PREF_DEV_INFO const&)&)` |
+| `0x10003875c` | 640 | library | hidden | `unsigned int std::__1::__sort5<FinVector<MIDI_PREF_DEV_INFO>::SortWithIterators(int (*)(MIDI_PREF_DEV_INFO const*, MIDI_PREF_DEV_INFO const*), std::__1::__wrap_iter<MIDI_PREF_DEV_INFO*> const&, std::__1::__wrap_iter<MIDI_PREF_DEV_INFO*> const&)::'lambda'(MIDI_PREF_DEV_INFO const&, MIDI_PREF_DEV_INFO const&)&, MIDI_PREF_DEV_INFO*>(MIDI_PREF_DEV_INFO*, MIDI_PREF_DEV_INFO*, MIDI_PREF_DEV_INFO*, MIDI_PREF_DEV_INFO*, MIDI_PREF_DEV_INFO*, FinVector<MIDI_PREF_DEV_INFO>::SortWithIterators(int (*)(MIDI_PREF_DEV_INFO const*, MIDI_PREF_DEV_INFO const*), std::__1::__wrap_iter<MIDI_PREF_DEV_INFO*> const&, std::__1::__wrap_iter<MIDI_PREF_DEV_INFO*> const&)::'lambda'(MIDI_PREF_DEV_INFO const&, MIDI_PREF_DEV_INFO const&)&)` |
+| `0x1000389dc` | 352 | library | hidden | `void std::__1::__insertion_sort_3<FinVector<MIDI_PREF_DEV_INFO>::SortWithIterators(int (*)(MIDI_PREF_DEV_INFO const*, MIDI_PREF_DEV_INFO const*), std::__1::__wrap_iter<MIDI_PREF_DEV_INFO*> const&, std::__1::__wrap_iter<MIDI_PREF_DEV_INFO*> const&)::'lambda'(MIDI_PREF_DEV_INFO const&, MIDI_PREF_DEV_INFO const&)&, MIDI_PREF_DEV_INFO*>(MIDI_PREF_DEV_INFO*, MIDI_PREF_DEV_INFO*, FinVector<MIDI_PREF_DEV_INFO>::SortWithIterators(int (*)(MIDI_PREF_DEV_INFO const*, MIDI_PREF_DEV_INFO const*), std::__1::__wrap_iter<MIDI_PREF_DEV_INFO*> const&, std::__1::__wrap_iter<MIDI_PREF_DEV_INFO*> const&)::'lambda'(MIDI_PREF_DEV_INFO const&, MIDI_PREF_DEV_INFO const&)&)` |
+| `0x100038b3c` | 676 | library | hidden | `bool std::__1::__insertion_sort_incomplete<FinVector<MIDI_PREF_DEV_INFO>::SortWithIterators(int (*)(MIDI_PREF_DEV_INFO const*, MIDI_PREF_DEV_INFO const*), std::__1::__wrap_iter<MIDI_PREF_DEV_INFO*> const&, std::__1::__wrap_iter<MIDI_PREF_DEV_INFO*> const&)::'lambda'(MIDI_PREF_DEV_INFO const&, MIDI_PREF_DEV_INFO const&)&, MIDI_PREF_DEV_INFO*>(MIDI_PREF_DEV_INFO*, MIDI_PREF_DEV_INFO*, FinVector<MIDI_PREF_DEV_INFO>::SortWithIterators(int (*)(MIDI_PREF_DEV_INFO const*, MIDI_PREF_DEV_INFO const*), std::__1::__wrap_iter<MIDI_PREF_DEV_INFO*> const&, std::__1::__wrap_iter<MIDI_PREF_DEV_INFO*> const&)::'lambda'(MIDI_PREF_DEV_INFO const&, MIDI_PREF_DEV_INFO const&)&)` |
+| `0x100038de0` | 144 | library | hidden | `std::__1::vector<MIDI_PREF_DEV_INFO, std::__1::allocator<MIDI_PREF_DEV_INFO>>::erase(std::__1::__wrap_iter<MIDI_PREF_DEV_INFO const*>, std::__1::__wrap_iter<MIDI_PREF_DEV_INFO const*>)` |
+| `0x100038e70` | 72 | library | hidden | `std::__1::function<EngineInterface::DialogResult (EngineInterface::DialogData*)>::~function()` |
+| `0x100038eb8` | 300 | constructor | hidden | `EngineInterface::GeneralMessageBoxImpl::GeneralMessageBoxImpl()` |
+| `0x100038fe4` | 4 | constructor | hidden | `EngineInterface::GeneralMessageBoxImpl::GeneralMessageBoxImpl()` |
+| `0x100038fe8` | 80 | destructor | hidden | `EngineInterface::GeneralMessageBoxImpl::~GeneralMessageBoxImpl()` |
+| `0x100039038` | 4 | destructor | hidden | `EngineInterface::GeneralMessageBoxImpl::~GeneralMessageBoxImpl()` |
+| `0x10003903c` | 20 | destructor | hidden | `EngineInterface::GeneralMessageBoxImpl::~GeneralMessageBoxImpl()` |
+| `0x100039050` | 104 | method | hidden | `EngineInterface::GeneralMessageBoxImpl::SetMessageStr(unsigned int, ...)` |
+| `0x1000390b8` | 104 | method | hidden | `EngineInterface::GeneralMessageBoxImpl::SetTitle(unsigned int, ...)` |
+| `0x100039120` | 104 | method | hidden | `EngineInterface::GeneralMessageBoxImpl::SetSuppressionStr(unsigned int, ...)` |
+| `0x100039188` | 8 | method | hidden | `EngineInterface::GeneralMessageBoxImpl::SetHelpID(unsigned int)` |
+| `0x100039190` | 8 | method | hidden | `EngineInterface::GeneralMessageBoxImpl::SetHelpBaseUrlType(HelpBaseUrl)` |
+| `0x100039198` | 8 | method | hidden | `EngineInterface::GeneralMessageBoxImpl::SetSuppressValue(bool)` |
+| `0x1000391a0` | 12 | method | hidden | `EngineInterface::GeneralMessageBoxImpl::GetMessageText() const` |
+| `0x1000391ac` | 12 | method | hidden | `EngineInterface::GeneralMessageBoxImpl::GetTitle() const` |
+| `0x1000391b8` | 12 | method | hidden | `EngineInterface::GeneralMessageBoxImpl::GetSuppressionStr() const` |
+| `0x1000391c4` | 8 | method | hidden | `EngineInterface::GeneralMessageBoxImpl::GetHelpID() const` |
+| `0x1000391cc` | 8 | method | hidden | `EngineInterface::GeneralMessageBoxImpl::GetHelpBaseUrlType() const` |
+| `0x1000391d4` | 8 | method | hidden | `EngineInterface::GeneralMessageBoxImpl::GetSuppressValue() const` |
+| `0x1000391dc` | 12 | method | hidden | `EngineInterface::GeneralMessageBoxImpl::GetButtonList() const` |
+| `0x1000391e8` | 152 | method | hidden | `EngineInterface::GeneralMessageBoxImpl::GetHasButtonRole(EngineInterface::MB_ButtonRole) const` |
+| `0x100039280` | 8 | method | hidden | `EngineInterface::GeneralMessageBoxImpl::GetHasSuppression() const` |
+| `0x100039288` | 8 | method | hidden | `EngineInterface::GeneralMessageBoxImpl::AddButton(EngineInterface::MB_ButtonRole)` |
+| `0x100039290` | 8 | method | hidden | `EngineInterface::GeneralMessageBoxImpl::SetHasSuppression(bool)` |
+| `0x100039298` | 8 | method | hidden | `EngineInterface::GeneralMessageBoxImpl::GetIcon() const` |
+| `0x1000392a0` | 8 | method | hidden | `EngineInterface::GeneralMessageBoxImpl::SetIcon(EngineInterface::MB_Icon)` |
+| `0x1000392a8` | 68 | method | hidden | `EngineInterface::GeneralMessageBoxImpl::Run(EngineInterface::DialogResult)` |
+| `0x1000392ec` | 104 | library | hidden | `std::__1::__vector_base<EngineInterface::MB_Button, std::__1::allocator<EngineInterface::MB_Button>>::~__vector_base()` |
+| `0x100039354` | 168 | library | hidden | `std::__1::vector<EngineInterface::MB_Button, std::__1::allocator<EngineInterface::MB_Button>>::vector(std::__1::vector<EngineInterface::MB_Button, std::__1::allocator<EngineInterface::MB_Button>> const&)` |
+| `0x1000393fc` | 68 | library | hidden | `std::__1::vector<EngineInterface::MB_Button, std::__1::allocator<EngineInterface::MB_Button>>::__vallocate(unsigned long)` |
+| `0x100039440` | 32 | static initializer | file-local | `__GLOBAL__sub_I_GeneralMessageBoxImpl.cpp` |
+
+## Cold parts at the end of the code
+
+The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
+
+| Address | Size | Type | Linkage | Symbol |
+| --- | ---: | --- | --- | --- |
+| `0x100b06a00` | 32 | cold clone | file-local | `std::__1::vector<MIDI_PREF_DEV_INFO, std::__1::allocator<MIDI_PREF_DEV_INFO>>::__append(unsigned long) (.cold.1)`<br>part of `0x100037948` |

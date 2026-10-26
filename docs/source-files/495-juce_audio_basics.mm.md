@@ -1,0 +1,47 @@
+# juce_audio_basics.mm
+
+[Index](../SOURCE-FILES.md) · range 495 of 635 · previous: [PBCNTLS.CPP](494-PBCNTLS.CPP.md) · next: [NotesAndRestsPage.cpp](496-NotesAndRestsPage.cpp.md)
+
+| Property | Value |
+| --- | --- |
+| Start | `0x100828950` |
+| End (exclusive) | `0x10082922c` |
+| Bytes | 2,268 |
+| Functions | 25 (26 names) |
+| Static initializer | `__GLOBAL__sub_I_juce_audio_basics.mm` at `0x100829200`, 44 bytes |
+| Types | static initializer 1, library 24 |
+| Linkage | hidden 24, file-local 1 |
+| Main owners | `juce::FloatVectorOperations` 5, `juce::MidiBuffer` 5, `juce::MidiBuffer::Iterator` 3, `juce::MidiMessage` 3, `juce::AudioBuffer<float>` 3 |
+| Cold parts at the end of the code | 0 (0 bytes) |
+
+This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
+
+## Functions in binary order
+
+| Address | Size | Type | Linkage | Symbol |
+| --- | ---: | --- | --- | --- |
+| `0x100828950` | 16 | library | hidden | `juce::MidiBuffer::Iterator::Iterator(juce::MidiBuffer const&)` |
+| `0x100828960` | 196 | library | hidden | `juce::MidiBuffer::Iterator::getNextEvent(juce::MidiMessage&, int&)` |
+| `0x100828a24` | 52 | library | hidden | `juce::MidiMessage::~MidiMessage()` |
+| `0x100828a58` | 4 | library | hidden | `juce::MidiBuffer::Iterator::~Iterator()` |
+| `0x100828a5c` | 32 | library | hidden | `juce::FloatVectorOperations::clear(float*, int)` |
+| `0x100828a7c` | 8 | library | hidden | `juce::FloatVectorOperations::copy(float*, float const*, int)` |
+| `0x100828a84` | 56 | library | hidden | `juce::FloatVectorOperations::multiply(float*, float, int)` |
+| `0x100828abc` | 40 | library | hidden | `juce::FloatVectorOperations::convertFixedToFloat(float*, int const*, float, int)` |
+| `0x100828ae4` | 88 | library | hidden | `juce::FloatVectorOperations::findMinAndMax(float const*, int)` |
+| `0x100828b3c` | 16 | library | hidden | `juce::MidiBuffer::MidiBuffer()` |
+| `0x100828b4c` | 40 | library | hidden | `juce::MidiBuffer::~MidiBuffer()` |
+| `0x100828b74` | 8 | library | hidden | `juce::MidiBuffer::clear()` |
+| `0x100828b7c` | 40 | library | hidden | `juce::MidiBuffer::ensureSize(unsigned long)` |
+| `0x100828ba4` | 376 | library | hidden | `juce::MidiBuffer::addEvent(void const*, int, int)` |
+| `0x100828d1c` | 176 | library | hidden | `juce::Array<unsigned char, juce::DummyCriticalSection, 0>::insertMultiple(int, unsigned char, int)` |
+| `0x100828dcc` | 20 | library | hidden | `juce::MidiMessage::MidiMessage(int, double)` |
+| `0x100828de0` | 48 | library | hidden | `juce::MidiMessage::getVelocity() const` |
+| `0x100828e10` | 536 | library | hidden | `juce::AudioBuffer<float>::setSize(int, int, bool, bool, bool)` |
+| `0x100829028` | 92 | library | hidden | `juce::AudioBuffer<float>::clear()` |
+| `0x100829084` | 88 | library | hidden | `juce::AudioBuffer<float>::copyFrom(int, int, juce::AudioBuffer<float> const&, int, int, int)` |
+| `0x1008290dc` | 88 | library | hidden | `juce::ArrayAllocationBase<unsigned char, juce::DummyCriticalSection>::setAllocatedSize(int)` |
+| `0x100829134` | 60 | library | hidden | `juce::HeapBlock<char, false>::realloc(unsigned long, unsigned long)`<br>also `juce::HeapBlock<unsigned char, false>::realloc(unsigned long, unsigned long)` |
+| `0x100829170` | 80 | library | hidden | `juce::HeapBlock<char, true>::allocate(unsigned long, bool)` |
+| `0x1008291c0` | 64 | library | hidden | `juce::HeapBlock<char, true>::malloc(unsigned long, unsigned long)` |
+| `0x100829200` | 44 | static initializer | file-local | `__GLOBAL__sub_I_juce_audio_basics.mm` |
