@@ -1,5 +1,12 @@
 # `.musx` feasibility results: issues #10, #12 and #13
 
+Historical record: issue #40 archives the Swift prototype under
+[archive/swift](../archive/swift/README.md) and adopts C++/Objective-C for new
+development. The results, language decisions, and executed commands below
+retain their original context. To rerun a command against today's checkout,
+replace the old `app/` prefix with `archive/swift/`, and
+`scripts/fixture-decode.swift` with `archive/swift/tools/fixture-decode.swift`.
+
 Investigation date: **2026-10-25 UTC** (2026-10-24 on the host).
 Scope: [PROCESS.md](PROCESS.md), Finale **2014 and later**, stock scores and
 copies of the owner's explicitly selected Movie Score Mutations folder.

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Bounded, investigation-only preparation/verification for the four issue-12 recipes.
 
-Never edits score content. Finale authors all edits. Uses the existing Swift reader.
+Never edits score content. Finale authors all edits. Uses the archived Swift reader.
 The stock hashes and target IDs deliberately make this unsuitable as a general diff
 normalizer: another score/version requires a separately reviewed recipe.
 """
@@ -266,7 +266,7 @@ def verify(run):
             require(item["path"] == str(source) and item["sha256"] == digest and sha(source) == digest, f"Original source changed: {source}")
         decoder = analysis / "fixture-decode"
         command = ["swiftc", "-module-cache-path", str(analysis / "module-cache"), "-O", "-o", str(decoder),
-                   *map(str, sorted((REPO / "app/Sources/MusxKit").glob("*.swift"))), str(REPO / "scripts/fixture-decode.swift")]
+                   *map(str, sorted((REPO / "archive/swift/Sources/MusxKit").glob("*.swift"))), str(REPO / "archive/swift/tools/fixture-decode.swift")]
         write_json(analysis / "commands.json", {"compile": command, "decode": "fixture-decode INPUT OUTPUT.xml; timeout=30s"})
         build = subprocess.run(command, capture_output=True, text=True, timeout=120)
         (analysis / "compile.log").write_text(build.stdout + build.stderr)

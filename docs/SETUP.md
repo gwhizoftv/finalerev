@@ -274,7 +274,26 @@ five-client integration gate.
 
 ## 2. Decide the new app language
 
-**Start with Swift for both the macOS application and the document model/parser.**
+**Current direction, issue #40 (2026-10-26): C++ and Objective-C, using
+Objective-C++ at their boundary.** Use Apple's Clang/macOS SDK with CMake and
+Ninja, with a generated Xcode project available for IDE work. The application
+source tree, targets, and architecture will be decided through coord. The
+initial workspace checks the toolchain; it does not implement a replacement
+viewer or port the score model.
+
+The Swift package and investigation decoder are preserved in
+[archive/swift](../archive/swift/README.md). Swift is excluded from default
+builds/checks; `sh scripts/check.sh --with-swift-archive` explicitly builds and
+tests the archive and compiles the decoder. Historical fixture verification
+still uses that decoder. See section 3 for native build commands.
+
+### Earlier Swift decision (historical)
+
+The following rationale and sections 2.1–2.2 record the archived prototype's
+decisions and ownership contracts. They are evidence for future work, not the
+current native application architecture.
+
+**The original choice was Swift for both the macOS application and the document model/parser.**
 Use SwiftUI for ordinary application UI; use AppKit and Core Graphics where a
 notation canvas needs precise drawing, hit testing, keyboard handling, or
 printing. Keep parsing, serialization and score semantics independent of view
@@ -320,7 +339,8 @@ stock copies that previously failed denigma model export. This is a read/model
 decision; effective timing and saving are not implemented.
 
 The following exact revisions were inspected on **2026-10-25**. These are
-reference pins, not SwiftPM dependencies; `app/Package.swift` remains unchanged.
+reference pins, not SwiftPM dependencies; the manifest is now preserved at
+`archive/swift/Package.swift`.
 
 | Candidate and pin | Selected role | Verified license/notices | Build requirements and limits |
 | --- | --- | --- | --- |
@@ -389,10 +409,10 @@ graphics, full note IDs and linked-part semantics also remains outside this
 slice. Keeping the source bytes increases memory use; no large-score memory or
 performance guarantee is made.
 
-## 3. Establish Xcode when appropriate
+## 3. Native development tools and workspace
 
 Command Line Tools supply compilers and utilities needed for inspection and
-native helper builds. Full Xcode becomes the baseline when creating the Swift
+native helper builds. Full Xcode is the baseline for the Xcode preset and
 macOS app, debugging UI, profiling, testing application behavior, and preparing
 distribution. Select a version supported by the actual host using Apple's
 [Xcode requirements](https://developer.apple.com/support/xcode/) and
@@ -403,12 +423,12 @@ Read-only checks:
 ```bash
 xcode-select -p
 xcrun --find clang
-xcrun swift --version
+xcrun --find clang++
 xcodebuild -version
 ```
 
 The first should identify the active developer directory, the second an existing
-compiler, the third a Swift toolchain, and the fourth a full Xcode version.
+compiler, the third a C++ compiler, and the fourth a full Xcode version.
 With only Command Line Tools selected, `xcodebuild -version` can fail even
 though compiler commands work. Here the selected directory was
 `/Applications/Xcode.app/Contents/Developer`, and all four checks succeeded.
@@ -427,7 +447,48 @@ DEVELOPER_DIR='/Applications/Xcode.app/Contents/Developer' xcodebuild -version
 This environment override applies only to that command; a deliberate
 `xcode-select --switch` would change the default developer directory. Resolve
 selection/version problems before building Ghidra helpers or an app. This
-documentation task runs no installers and creates no Xcode project.
+workspace uses the selected Apple toolchain without changing that selection.
+
+Install CMake (minimum 3.25) and Ninja using Homebrew:
+
+```bash
+brew install cmake ninja
+cmake --version
+ninja --version
+```
+
+The shared [CMake presets](../CMakePresets.json) offer Debug and Release builds
+with Ninja, plus an Xcode generator. From the repository root:
+
+```bash
+cmake --preset debug
+cmake --build --preset debug
+ctest --preset debug --no-tests=error
+
+# Use the same sequence with release for an optimized build.
+cmake --preset xcode
+cmake --build --preset xcode
+ctest --preset xcode --no-tests=error
+open build/xcode/FinaleRev.xcodeproj
+```
+
+The initial `native-toolchain` CTest links a C++ object, an Objective-C object
+using Foundation, and an Objective-C++ caller, then checks the returned value.
+Its tiny sources are generated under the ignored build directory; the future
+application layout remains open. C++17 is used only for this probe and the
+existing extracted-header checks. The application language standard,
+deployment target, and distribution architectures remain coord decisions.
+
+`build/debug/compile_commands.json` supports editor tooling. Generated Ninja
+files and Xcode projects are build outputs; edit CMake inputs and regenerate.
+Keep personal settings in the ignored `CMakeUserPresets.json`. The default
+`sh scripts/check.sh` runs the existing analysis checks plus the Debug
+configure/build/CTest sequence. Swift is only needed for the optional archive
+check and the historical fixture decoder.
+
+References: [CMake presets](https://cmake.org/cmake/help/latest/manual/cmake-presets.7.html),
+[Ninja generator](https://cmake.org/cmake/help/latest/generator/Ninja.html),
+[Xcode generator](https://cmake.org/cmake/help/latest/generator/Xcode.html).
 
 ## 4. Remaining project decisions and milestones
 
