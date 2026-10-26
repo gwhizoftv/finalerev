@@ -1,0 +1,216 @@
+# juce_audio_formats.mm
+
+[Index](../SOURCE-FILES.md) · range 36 of 635 · previous: [FCBaselineView.mm](035-FCBaselineView.mm.md) · next: [ToolPaletteWindowController.mm](037-ToolPaletteWindowController.mm.md)
+
+| Property | Value |
+| --- | --- |
+| Start | `0x1000a4bfc` |
+| End (exclusive) | `0x1000ad3c0` |
+| Bytes | 34,756 |
+| Functions | 194 (194 names) |
+| Static initializer | `__GLOBAL__sub_I_juce_audio_formats.mm` at `0x1000ad3b4`, 12 bytes |
+| Types | static initializer 1, Objective-C method 47, library 146 |
+| Linkage | hidden 145, file-local 49 |
+| Main owners | `FCDurationPaletteView` 47, `juce::MemoryMappedAiffReader` 15, `juce::AiffAudioFormat` 12, `juce::AudioData::Pointer<juce::AudioData::Float32, juce::AudioData::NativeEndian, juce::AudioData::NonInterleaved, juce::AudioData::NonConst>` 10, `juce::AudioData::Pointer<juce::AudioData::Int32, juce::AudioData::NativeEndian, juce::AudioData::NonInterleaved, juce::AudioData::NonConst>` 8 |
+| Cold parts at the end of the code | 0 (0 bytes) |
+
+This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
+
+## Functions in binary order
+
+| Address | Size | Type | Linkage | Symbol |
+| --- | ---: | --- | --- | --- |
+| `0x1000a4bfc` | 88 | Objective-C method | file-local | `-[FCDurationPaletteView initWithFrame:]` |
+| `0x1000a4c54` | 100 | Objective-C method | file-local | `-[FCDurationPaletteView dealloc]` |
+| `0x1000a4cb8` | 376 | Objective-C method | file-local | `-[FCDurationPaletteView initializeValues]` |
+| `0x1000a4e30` | 584 | Objective-C method | file-local | `-[FCDurationPaletteView setupPaletteButtons]` |
+| `0x1000a5078` | 40 | Objective-C method | file-local | `-[FCDurationPaletteView getColumnCount]` |
+| `0x1000a50a0` | 20 | Objective-C method | file-local | `-[FCDurationPaletteView setButtonCount]` |
+| `0x1000a50b4` | 140 | Objective-C method | file-local | `-[FCDurationPaletteView noteInPaletteClicked:]` |
+| `0x1000a5140` | 428 | Objective-C method | file-local | `-[FCDurationPaletteView setButtonAsSelectedForDuration:]` |
+| `0x1000a52ec` | 80 | Objective-C method | file-local | `-[FCDurationPaletteView deselectAllButtons]` |
+| `0x1000a533c` | 448 | Objective-C method | file-local | `-[FCDurationPaletteView enableEDUField:withTotalDuration:]` |
+| `0x1000a54fc` | 228 | Objective-C method | file-local | `-[FCDurationPaletteView getEDUForButtonIndex:andIsDotted:]` |
+| `0x1000a55e0` | 16 | Objective-C method | file-local | `-[FCDurationPaletteView maxNotesInPalette]` |
+| `0x1000a55f0` | 16 | Objective-C method | file-local | `-[FCDurationPaletteView setMaxNotesInPalette:]` |
+| `0x1000a5600` | 16 | Objective-C method | file-local | `-[FCDurationPaletteView nBaseID]` |
+| `0x1000a5610` | 16 | Objective-C method | file-local | `-[FCDurationPaletteView setNBaseID:]` |
+| `0x1000a5620` | 16 | Objective-C method | file-local | `-[FCDurationPaletteView nMaxID]` |
+| `0x1000a5630` | 16 | Objective-C method | file-local | `-[FCDurationPaletteView setNMaxID:]` |
+| `0x1000a5640` | 16 | Objective-C method | file-local | `-[FCDurationPaletteView nBaseDotID]` |
+| `0x1000a5650` | 16 | Objective-C method | file-local | `-[FCDurationPaletteView setNBaseDotID:]` |
+| `0x1000a5660` | 16 | Objective-C method | file-local | `-[FCDurationPaletteView nMaxDotID]` |
+| `0x1000a5670` | 16 | Objective-C method | file-local | `-[FCDurationPaletteView setNMaxDotID:]` |
+| `0x1000a5680` | 16 | Objective-C method | file-local | `-[FCDurationPaletteView chosenButton]` |
+| `0x1000a5690` | 12 | Objective-C method | file-local | `-[FCDurationPaletteView setChosenButton:]` |
+| `0x1000a569c` | 16 | Objective-C method | file-local | `-[FCDurationPaletteView selectNearestEDU]` |
+| `0x1000a56ac` | 16 | Objective-C method | file-local | `-[FCDurationPaletteView setSelectNearestEDU:]` |
+| `0x1000a56bc` | 16 | Objective-C method | file-local | `-[FCDurationPaletteView nTotalColumnCount]` |
+| `0x1000a56cc` | 16 | Objective-C method | file-local | `-[FCDurationPaletteView setNTotalColumnCount:]` |
+| `0x1000a56dc` | 16 | Objective-C method | file-local | `-[FCDurationPaletteView nTotalButtonCount]` |
+| `0x1000a56ec` | 16 | Objective-C method | file-local | `-[FCDurationPaletteView setNTotalButtonCount:]` |
+| `0x1000a56fc` | 16 | Objective-C method | file-local | `-[FCDurationPaletteView buttonWidth]` |
+| `0x1000a570c` | 16 | Objective-C method | file-local | `-[FCDurationPaletteView setButtonWidth:]` |
+| `0x1000a571c` | 16 | Objective-C method | file-local | `-[FCDurationPaletteView buttonHeight]` |
+| `0x1000a572c` | 16 | Objective-C method | file-local | `-[FCDurationPaletteView setButtonHeight:]` |
+| `0x1000a573c` | 16 | Objective-C method | file-local | `-[FCDurationPaletteView buttonWidthOffset]` |
+| `0x1000a574c` | 16 | Objective-C method | file-local | `-[FCDurationPaletteView setButtonWidthOffset:]` |
+| `0x1000a575c` | 16 | Objective-C method | file-local | `-[FCDurationPaletteView buttonHeightOffset]` |
+| `0x1000a576c` | 16 | Objective-C method | file-local | `-[FCDurationPaletteView setButtonHeightOffset:]` |
+| `0x1000a577c` | 16 | Objective-C method | file-local | `-[FCDurationPaletteView buttonPaletteArray]` |
+| `0x1000a578c` | 12 | Objective-C method | file-local | `-[FCDurationPaletteView setButtonPaletteArray:]` |
+| `0x1000a5798` | 16 | Objective-C method | file-local | `-[FCDurationPaletteView nFirstControlEDU]` |
+| `0x1000a57a8` | 16 | Objective-C method | file-local | `-[FCDurationPaletteView setNFirstControlEDU:]` |
+| `0x1000a57b8` | 16 | Objective-C method | file-local | `-[FCDurationPaletteView isStandardMode]` |
+| `0x1000a57c8` | 16 | Objective-C method | file-local | `-[FCDurationPaletteView setIsStandardMode:]` |
+| `0x1000a57d8` | 16 | Objective-C method | file-local | `-[FCDurationPaletteView dummyPlaceholderID]` |
+| `0x1000a57e8` | 16 | Objective-C method | file-local | `-[FCDurationPaletteView setDummyPlaceholderID:]` |
+| `0x1000a57f8` | 16 | Objective-C method | file-local | `-[FCDurationPaletteView delegate]` |
+| `0x1000a5808` | 12 | Objective-C method | file-local | `-[FCDurationPaletteView setDelegate:]` |
+| `0x1000a5814` | 136 | library | hidden | `juce::AudioFormat::AudioFormat(juce::StringRef, juce::StringRef)` |
+| `0x1000a589c` | 4 | library | hidden | `juce::AudioFormat::~AudioFormat()` |
+| `0x1000a58a0` | 4 | library | hidden | `juce::AudioFormat::~AudioFormat()` |
+| `0x1000a58a4` | 132 | library | hidden | `juce::AudioFormat::canHandleFile(juce::File const&)` |
+| `0x1000a5928` | 8 | library | hidden | `juce::AudioFormat::isCompressed()` |
+| `0x1000a5930` | 8 | library | hidden | `juce::AudioFormat::getQualityOptions()` |
+| `0x1000a5938` | 8 | library | hidden | `juce::AudioFormat::createMemoryMappedReader(juce::File const&)` |
+| `0x1000a5940` | 4 | library | hidden | `juce::AiffAudioFormat::AiffAudioFormat()` |
+| `0x1000a5944` | 80 | library | hidden | `juce::AudioFormatReader::~AudioFormatReader()` |
+| `0x1000a5994` | 4 | library | hidden | `juce::AudioFormatReader::~AudioFormatReader()` |
+| `0x1000a5998` | 4 | library | hidden | `juce::AudioFormatReader::~AudioFormatReader()` |
+| `0x1000a599c` | 384 | library | hidden | `juce::AudioFormatReader::read(int* const*, int, long long, int, bool)` |
+| `0x1000a5b1c` | 636 | library | hidden | `juce::AudioFormatReader::read(juce::AudioBuffer<float>*, int, int, long long, bool, bool)` |
+| `0x1000a5d98` | 492 | library | hidden | `juce::AudioFormatReader::readMaxLevels(long long, long long, juce::Range<float>*, int)` |
+| `0x1000a5f84` | 40 | library | hidden | `juce::AudioBuffer<float>::~AudioBuffer()` |
+| `0x1000a5fac` | 184 | library | hidden | `juce::AudioFormatReader::readMaxLevels(long long, long long, float&, float&, float&, float&)` |
+| `0x1000a6064` | 288 | library | hidden | `juce::MemoryMappedAudioFormatReader::MemoryMappedAudioFormatReader(juce::File const&, juce::AudioFormatReader const&, long long, long long, int)` |
+| `0x1000a6184` | 72 | library | hidden | `juce::AudioFormatWriter::~AudioFormatWriter()` |
+| `0x1000a61cc` | 4 | library | hidden | `juce::AudioFormatWriter::~AudioFormatWriter()` |
+| `0x1000a61d0` | 4 | library | hidden | `juce::AudioFormatWriter::~AudioFormatWriter()` |
+| `0x1000a61d4` | 192 | library | hidden | `juce::AudioFormatWriter::writeFromAudioSampleBuffer(juce::AudioBuffer<float> const&, int, int)` |
+| `0x1000a6294` | 656 | library | hidden | `juce::AudioFormatWriter::writeFromFloatArrays(float const* const*, int, int)` |
+| `0x1000a6524` | 8 | library | hidden | `juce::AudioFormatWriter::flush()` |
+| `0x1000a652c` | 116 | library | hidden | `juce::AudioFormatWriter::ThreadedWriter::ThreadedWriter(juce::AudioFormatWriter*, juce::TimeSliceThread&, int)` |
+| `0x1000a65a0` | 4 | library | hidden | `juce::AudioFormatWriter::ThreadedWriter::ThreadedWriter(juce::AudioFormatWriter*, juce::TimeSliceThread&, int)` |
+| `0x1000a65a4` | 52 | library | hidden | `juce::AudioFormatWriter::ThreadedWriter::~ThreadedWriter()` |
+| `0x1000a65d8` | 8 | library | hidden | `juce::AudioFormatWriter::ThreadedWriter::write(float const* const*, int)` |
+| `0x1000a65e0` | 296 | library | hidden | `juce::AudioFormatWriter::ThreadedWriter::Buffer::write(float const* const*, int)` |
+| `0x1000a6708` | 48 | library | hidden | `juce::TimeSliceClient::~TimeSliceClient()` |
+| `0x1000a6738` | 96 | library | hidden | `juce::AiffAudioFormat::AiffAudioFormat()` |
+| `0x1000a6798` | 64 | library | hidden | `juce::AiffAudioFormat::~AiffAudioFormat()` |
+| `0x1000a67d8` | 64 | library | hidden | `juce::AiffAudioFormat::~AiffAudioFormat()` |
+| `0x1000a6818` | 104 | library | hidden | `juce::AiffAudioFormat::getPossibleSampleRates()` |
+| `0x1000a6880` | 96 | library | hidden | `juce::AiffAudioFormat::getPossibleBitDepths()` |
+| `0x1000a68e0` | 8 | library | hidden | `juce::AiffAudioFormat::canDoStereo()` |
+| `0x1000a68e8` | 8 | library | hidden | `juce::AiffAudioFormat::canDoMono()` |
+| `0x1000a68f0` | 140 | library | hidden | `juce::AiffAudioFormat::canHandleFile(juce::File const&)` |
+| `0x1000a697c` | 132 | library | hidden | `juce::AiffAudioFormat::createReaderFor(juce::InputStream*, bool)` |
+| `0x1000a6a00` | 200 | library | hidden | `juce::AiffAudioFormat::createMemoryMappedReader(juce::File const&)` |
+| `0x1000a6ac8` | 4 | library | hidden | `juce::AiffAudioFormatReader::~AiffAudioFormatReader()` |
+| `0x1000a6acc` | 224 | library | hidden | `juce::AiffAudioFormat::createWriterFor(juce::OutputStream*, double, unsigned int, int, juce::StringPairArray const&, int)` |
+| `0x1000a6bac` | 260 | library | hidden | `juce::AudioFormatWriter::ThreadedWriter::Buffer::Buffer(juce::TimeSliceThread&, juce::AudioFormatWriter*, int, int)` |
+| `0x1000a6cb0` | 52 | library | hidden | `juce::ScopedPointer<juce::AudioFormatWriter>::~ScopedPointer()` |
+| `0x1000a6ce4` | 4 | library | hidden | `juce::AudioFormatWriter::ThreadedWriter::Buffer::~Buffer()` |
+| `0x1000a6ce8` | 20 | library | hidden | `juce::AudioFormatWriter::ThreadedWriter::Buffer::~Buffer()` |
+| `0x1000a6cfc` | 4 | library | hidden | `juce::AudioFormatWriter::ThreadedWriter::Buffer::useTimeSlice()` |
+| `0x1000a6d00` | 192 | library | hidden | `juce::AudioFormatWriter::ThreadedWriter::Buffer::~Buffer()` |
+| `0x1000a6dc0` | 384 | library | hidden | `juce::AudioFormatWriter::ThreadedWriter::Buffer::writePendingData()` |
+| `0x1000a6f40` | 3,880 | library | hidden | `juce::AiffAudioFormatReader::AiffAudioFormatReader(juce::InputStream*)` |
+| `0x1000a7e68` | 1,076 | library | hidden | `juce::AiffFileHelpers::InstChunk::copyTo(juce::StringPairArray&) const` |
+| `0x1000a829c` | 512 | library | hidden | `juce::AiffFileHelpers::BASCChunk::addToMetadata(juce::StringPairArray&) const` |
+| `0x1000a849c` | 20 | library | hidden | `juce::AiffAudioFormatReader::~AiffAudioFormatReader()` |
+| `0x1000a84b0` | 436 | library | hidden | `juce::AiffAudioFormatReader::readSamples(int**, int, int, long long, int)` |
+| `0x1000a8664` | 220 | library | hidden | `juce::AiffFileHelpers::BASCChunk::BASCChunk(juce::InputStream&)` |
+| `0x1000a8740` | 152 | library | hidden | `juce::AiffFileHelpers::BASCChunk::setBoolFlag(juce::StringPairArray&, char const*, bool) const` |
+| `0x1000a87d8` | 108 | library | file-local | `juce::AiffFileHelpers::CATEChunk::isValidTag(char const*)` |
+| `0x1000a8844` | 184 | library | hidden | `void juce::AiffAudioFormatReader::copySampleData<juce::AudioData::LittleEndian>(unsigned int, bool, int* const*, int, int, void const*, int, int)` |
+| `0x1000a88fc` | 184 | library | hidden | `void juce::AiffAudioFormatReader::copySampleData<juce::AudioData::BigEndian>(unsigned int, bool, int* const*, int, int, void const*, int, int)` |
+| `0x1000a89b4` | 188 | library | hidden | `void juce::AudioFormatReader::ReadHelper<juce::AudioData::Int32, juce::AudioData::Int8, juce::AudioData::LittleEndian>::read<int>(int* const*, int, int, void const*, int, int)` |
+| `0x1000a8a70` | 188 | library | hidden | `void juce::AudioFormatReader::ReadHelper<juce::AudioData::Int32, juce::AudioData::Int16, juce::AudioData::LittleEndian>::read<int>(int* const*, int, int, void const*, int, int)` |
+| `0x1000a8b2c` | 192 | library | hidden | `void juce::AudioFormatReader::ReadHelper<juce::AudioData::Int32, juce::AudioData::Int24, juce::AudioData::LittleEndian>::read<int>(int* const*, int, int, void const*, int, int)` |
+| `0x1000a8bec` | 192 | library | hidden | `void juce::AudioFormatReader::ReadHelper<juce::AudioData::Float32, juce::AudioData::Float32, juce::AudioData::LittleEndian>::read<int>(int* const*, int, int, void const*, int, int)` |
+| `0x1000a8cac` | 192 | library | hidden | `void juce::AudioFormatReader::ReadHelper<juce::AudioData::Int32, juce::AudioData::Int32, juce::AudioData::LittleEndian>::read<int>(int* const*, int, int, void const*, int, int)` |
+| `0x1000a8d6c` | 184 | library | hidden | `void juce::AudioData::Pointer<juce::AudioData::Int32, juce::AudioData::NativeEndian, juce::AudioData::NonInterleaved, juce::AudioData::NonConst>::convertSamples<juce::AudioData::Pointer<juce::AudioData::Int8, juce::AudioData::LittleEndian, juce::AudioData::Interleaved, juce::AudioData::Const>>(juce::AudioData::Pointer<juce::AudioData::Int8, juce::AudioData::LittleEndian, juce::AudioData::Interleaved, juce::AudioData::Const>, int) const` |
+| `0x1000a8e24` | 180 | library | hidden | `void juce::AudioData::Pointer<juce::AudioData::Int32, juce::AudioData::NativeEndian, juce::AudioData::NonInterleaved, juce::AudioData::NonConst>::convertSamples<juce::AudioData::Pointer<juce::AudioData::Int16, juce::AudioData::LittleEndian, juce::AudioData::Interleaved, juce::AudioData::Const>>(juce::AudioData::Pointer<juce::AudioData::Int16, juce::AudioData::LittleEndian, juce::AudioData::Interleaved, juce::AudioData::Const>, int) const` |
+| `0x1000a8ed8` | 260 | library | hidden | `void juce::AudioData::Pointer<juce::AudioData::Int32, juce::AudioData::NativeEndian, juce::AudioData::NonInterleaved, juce::AudioData::NonConst>::convertSamples<juce::AudioData::Pointer<juce::AudioData::Int24, juce::AudioData::LittleEndian, juce::AudioData::Interleaved, juce::AudioData::Const>>(juce::AudioData::Pointer<juce::AudioData::Int24, juce::AudioData::LittleEndian, juce::AudioData::Interleaved, juce::AudioData::Const>, int) const` |
+| `0x1000a8fdc` | 152 | library | hidden | `void juce::AudioData::Pointer<juce::AudioData::Float32, juce::AudioData::NativeEndian, juce::AudioData::NonInterleaved, juce::AudioData::NonConst>::convertSamples<juce::AudioData::Pointer<juce::AudioData::Float32, juce::AudioData::LittleEndian, juce::AudioData::Interleaved, juce::AudioData::Const>>(juce::AudioData::Pointer<juce::AudioData::Float32, juce::AudioData::LittleEndian, juce::AudioData::Interleaved, juce::AudioData::Const>, int) const` |
+| `0x1000a9074` | 168 | library | hidden | `void juce::AudioData::Pointer<juce::AudioData::Int32, juce::AudioData::NativeEndian, juce::AudioData::NonInterleaved, juce::AudioData::NonConst>::convertSamples<juce::AudioData::Pointer<juce::AudioData::Int32, juce::AudioData::LittleEndian, juce::AudioData::Interleaved, juce::AudioData::Const>>(juce::AudioData::Pointer<juce::AudioData::Int32, juce::AudioData::LittleEndian, juce::AudioData::Interleaved, juce::AudioData::Const>, int) const` |
+| `0x1000a911c` | 188 | library | hidden | `void juce::AudioFormatReader::ReadHelper<juce::AudioData::Int32, juce::AudioData::Int8, juce::AudioData::BigEndian>::read<int>(int* const*, int, int, void const*, int, int)` |
+| `0x1000a91d8` | 188 | library | hidden | `void juce::AudioFormatReader::ReadHelper<juce::AudioData::Int32, juce::AudioData::Int16, juce::AudioData::BigEndian>::read<int>(int* const*, int, int, void const*, int, int)` |
+| `0x1000a9294` | 192 | library | hidden | `void juce::AudioFormatReader::ReadHelper<juce::AudioData::Int32, juce::AudioData::Int24, juce::AudioData::BigEndian>::read<int>(int* const*, int, int, void const*, int, int)` |
+| `0x1000a9354` | 192 | library | hidden | `void juce::AudioFormatReader::ReadHelper<juce::AudioData::Float32, juce::AudioData::Float32, juce::AudioData::BigEndian>::read<int>(int* const*, int, int, void const*, int, int)` |
+| `0x1000a9414` | 192 | library | hidden | `void juce::AudioFormatReader::ReadHelper<juce::AudioData::Int32, juce::AudioData::Int32, juce::AudioData::BigEndian>::read<int>(int* const*, int, int, void const*, int, int)` |
+| `0x1000a94d4` | 184 | library | hidden | `void juce::AudioData::Pointer<juce::AudioData::Int32, juce::AudioData::NativeEndian, juce::AudioData::NonInterleaved, juce::AudioData::NonConst>::convertSamples<juce::AudioData::Pointer<juce::AudioData::Int8, juce::AudioData::BigEndian, juce::AudioData::Interleaved, juce::AudioData::Const>>(juce::AudioData::Pointer<juce::AudioData::Int8, juce::AudioData::BigEndian, juce::AudioData::Interleaved, juce::AudioData::Const>, int) const` |
+| `0x1000a958c` | 192 | library | hidden | `void juce::AudioData::Pointer<juce::AudioData::Int32, juce::AudioData::NativeEndian, juce::AudioData::NonInterleaved, juce::AudioData::NonConst>::convertSamples<juce::AudioData::Pointer<juce::AudioData::Int16, juce::AudioData::BigEndian, juce::AudioData::Interleaved, juce::AudioData::Const>>(juce::AudioData::Pointer<juce::AudioData::Int16, juce::AudioData::BigEndian, juce::AudioData::Interleaved, juce::AudioData::Const>, int) const` |
+| `0x1000a964c` | 260 | library | hidden | `void juce::AudioData::Pointer<juce::AudioData::Int32, juce::AudioData::NativeEndian, juce::AudioData::NonInterleaved, juce::AudioData::NonConst>::convertSamples<juce::AudioData::Pointer<juce::AudioData::Int24, juce::AudioData::BigEndian, juce::AudioData::Interleaved, juce::AudioData::Const>>(juce::AudioData::Pointer<juce::AudioData::Int24, juce::AudioData::BigEndian, juce::AudioData::Interleaved, juce::AudioData::Const>, int) const` |
+| `0x1000a9750` | 160 | library | hidden | `void juce::AudioData::Pointer<juce::AudioData::Float32, juce::AudioData::NativeEndian, juce::AudioData::NonInterleaved, juce::AudioData::NonConst>::convertSamples<juce::AudioData::Pointer<juce::AudioData::Float32, juce::AudioData::BigEndian, juce::AudioData::Interleaved, juce::AudioData::Const>>(juce::AudioData::Pointer<juce::AudioData::Float32, juce::AudioData::BigEndian, juce::AudioData::Interleaved, juce::AudioData::Const>, int) const` |
+| `0x1000a97f0` | 180 | library | hidden | `void juce::AudioData::Pointer<juce::AudioData::Int32, juce::AudioData::NativeEndian, juce::AudioData::NonInterleaved, juce::AudioData::NonConst>::convertSamples<juce::AudioData::Pointer<juce::AudioData::Int32, juce::AudioData::BigEndian, juce::AudioData::Interleaved, juce::AudioData::Const>>(juce::AudioData::Pointer<juce::AudioData::Int32, juce::AudioData::BigEndian, juce::AudioData::Interleaved, juce::AudioData::Const>, int) const` |
+| `0x1000a98a4` | 68 | library | hidden | `juce::MemoryMappedAiffReader::~MemoryMappedAiffReader()` |
+| `0x1000a98e8` | 72 | library | hidden | `juce::MemoryMappedAiffReader::~MemoryMappedAiffReader()` |
+| `0x1000a9930` | 192 | library | hidden | `juce::MemoryMappedAiffReader::readMaxLevels(long long, long long, juce::Range<float>*, int)` |
+| `0x1000a99f0` | 296 | library | hidden | `juce::MemoryMappedAiffReader::readSamples(int**, int, int, long long, int)` |
+| `0x1000a9b18` | 444 | library | hidden | `juce::MemoryMappedAiffReader::getSample(long long, float*) const` |
+| `0x1000a9cd4` | 124 | library | hidden | `void juce::MemoryMappedAiffReader::scanMinAndMax<juce::AudioData::UInt8>(long long, long long, juce::Range<float>*, int) const` |
+| `0x1000a9d50` | 124 | library | hidden | `void juce::MemoryMappedAiffReader::scanMinAndMax<juce::AudioData::Int16>(long long, long long, juce::Range<float>*, int) const` |
+| `0x1000a9dcc` | 124 | library | hidden | `void juce::MemoryMappedAiffReader::scanMinAndMax<juce::AudioData::Int24>(long long, long long, juce::Range<float>*, int) const` |
+| `0x1000a9e48` | 124 | library | hidden | `void juce::MemoryMappedAiffReader::scanMinAndMax<juce::AudioData::Float32>(long long, long long, juce::Range<float>*, int) const` |
+| `0x1000a9ec4` | 124 | library | hidden | `void juce::MemoryMappedAiffReader::scanMinAndMax<juce::AudioData::Int32>(long long, long long, juce::Range<float>*, int) const` |
+| `0x1000a9f40` | 180 | library | hidden | `juce::Range<float> juce::MemoryMappedAiffReader::scanMinAndMaxForChannel<juce::AudioData::UInt8>(int, long long, long long) const` |
+| `0x1000a9ff4` | 136 | library | hidden | `juce::AudioData::Pointer<juce::AudioData::UInt8, juce::AudioData::LittleEndian, juce::AudioData::Interleaved, juce::AudioData::Const>::findMinAndMax(unsigned long) const` |
+| `0x1000aa07c` | 136 | library | hidden | `juce::AudioData::Pointer<juce::AudioData::UInt8, juce::AudioData::BigEndian, juce::AudioData::Interleaved, juce::AudioData::Const>::findMinAndMax(unsigned long) const` |
+| `0x1000aa104` | 180 | library | hidden | `juce::Range<float> juce::MemoryMappedAiffReader::scanMinAndMaxForChannel<juce::AudioData::Int16>(int, long long, long long) const` |
+| `0x1000aa1b8` | 132 | library | hidden | `juce::AudioData::Pointer<juce::AudioData::Int16, juce::AudioData::LittleEndian, juce::AudioData::Interleaved, juce::AudioData::Const>::findMinAndMax(unsigned long) const` |
+| `0x1000aa23c` | 140 | library | hidden | `juce::AudioData::Pointer<juce::AudioData::Int16, juce::AudioData::BigEndian, juce::AudioData::Interleaved, juce::AudioData::Const>::findMinAndMax(unsigned long) const` |
+| `0x1000aa2c8` | 180 | library | hidden | `juce::Range<float> juce::MemoryMappedAiffReader::scanMinAndMaxForChannel<juce::AudioData::Int24>(int, long long, long long) const` |
+| `0x1000aa37c` | 176 | library | hidden | `juce::AudioData::Pointer<juce::AudioData::Int24, juce::AudioData::LittleEndian, juce::AudioData::Interleaved, juce::AudioData::Const>::findMinAndMax(unsigned long) const` |
+| `0x1000aa42c` | 176 | library | hidden | `juce::AudioData::Pointer<juce::AudioData::Int24, juce::AudioData::BigEndian, juce::AudioData::Interleaved, juce::AudioData::Const>::findMinAndMax(unsigned long) const` |
+| `0x1000aa4dc` | 180 | library | hidden | `juce::Range<float> juce::MemoryMappedAiffReader::scanMinAndMaxForChannel<juce::AudioData::Float32>(int, long long, long long) const` |
+| `0x1000aa590` | 100 | library | hidden | `juce::AudioData::Pointer<juce::AudioData::Float32, juce::AudioData::LittleEndian, juce::AudioData::Interleaved, juce::AudioData::Const>::findMinAndMax(unsigned long) const` |
+| `0x1000aa5f4` | 116 | library | hidden | `juce::AudioData::Pointer<juce::AudioData::Float32, juce::AudioData::BigEndian, juce::AudioData::Interleaved, juce::AudioData::Const>::findMinAndMax(unsigned long) const` |
+| `0x1000aa668` | 180 | library | hidden | `juce::Range<float> juce::MemoryMappedAiffReader::scanMinAndMaxForChannel<juce::AudioData::Int32>(int, long long, long long) const` |
+| `0x1000aa71c` | 124 | library | hidden | `juce::AudioData::Pointer<juce::AudioData::Int32, juce::AudioData::LittleEndian, juce::AudioData::Interleaved, juce::AudioData::Const>::findMinAndMax(unsigned long) const` |
+| `0x1000aa798` | 132 | library | hidden | `juce::AudioData::Pointer<juce::AudioData::Int32, juce::AudioData::BigEndian, juce::AudioData::Interleaved, juce::AudioData::Const>::findMinAndMax(unsigned long) const` |
+| `0x1000aa81c` | 188 | library | hidden | `void juce::AudioFormatReader::ReadHelper<juce::AudioData::Float32, juce::AudioData::UInt8, juce::AudioData::LittleEndian>::read<float>(float* const*, int, int, void const*, int, int)` |
+| `0x1000aa8d8` | 188 | library | hidden | `void juce::AudioFormatReader::ReadHelper<juce::AudioData::Float32, juce::AudioData::Int16, juce::AudioData::LittleEndian>::read<float>(float* const*, int, int, void const*, int, int)` |
+| `0x1000aa994` | 192 | library | hidden | `void juce::AudioFormatReader::ReadHelper<juce::AudioData::Float32, juce::AudioData::Int24, juce::AudioData::LittleEndian>::read<float>(float* const*, int, int, void const*, int, int)` |
+| `0x1000aaa54` | 192 | library | hidden | `void juce::AudioFormatReader::ReadHelper<juce::AudioData::Float32, juce::AudioData::Float32, juce::AudioData::LittleEndian>::read<float>(float* const*, int, int, void const*, int, int)` |
+| `0x1000aab14` | 192 | library | hidden | `void juce::AudioFormatReader::ReadHelper<juce::AudioData::Float32, juce::AudioData::Int32, juce::AudioData::LittleEndian>::read<float>(float* const*, int, int, void const*, int, int)` |
+| `0x1000aabd4` | 188 | library | hidden | `void juce::AudioFormatReader::ReadHelper<juce::AudioData::Float32, juce::AudioData::UInt8, juce::AudioData::BigEndian>::read<float>(float* const*, int, int, void const*, int, int)` |
+| `0x1000aac90` | 188 | library | hidden | `void juce::AudioFormatReader::ReadHelper<juce::AudioData::Float32, juce::AudioData::Int16, juce::AudioData::BigEndian>::read<float>(float* const*, int, int, void const*, int, int)` |
+| `0x1000aad4c` | 192 | library | hidden | `void juce::AudioFormatReader::ReadHelper<juce::AudioData::Float32, juce::AudioData::Int24, juce::AudioData::BigEndian>::read<float>(float* const*, int, int, void const*, int, int)` |
+| `0x1000aae0c` | 192 | library | hidden | `void juce::AudioFormatReader::ReadHelper<juce::AudioData::Float32, juce::AudioData::Float32, juce::AudioData::BigEndian>::read<float>(float* const*, int, int, void const*, int, int)` |
+| `0x1000aaecc` | 192 | library | hidden | `void juce::AudioFormatReader::ReadHelper<juce::AudioData::Float32, juce::AudioData::Int32, juce::AudioData::BigEndian>::read<float>(float* const*, int, int, void const*, int, int)` |
+| `0x1000aaf8c` | 204 | library | hidden | `void juce::AudioData::Pointer<juce::AudioData::Float32, juce::AudioData::NativeEndian, juce::AudioData::NonInterleaved, juce::AudioData::NonConst>::convertSamples<juce::AudioData::Pointer<juce::AudioData::UInt8, juce::AudioData::LittleEndian, juce::AudioData::Interleaved, juce::AudioData::Const>>(juce::AudioData::Pointer<juce::AudioData::UInt8, juce::AudioData::LittleEndian, juce::AudioData::Interleaved, juce::AudioData::Const>, int) const` |
+| `0x1000ab058` | 192 | library | hidden | `void juce::AudioData::Pointer<juce::AudioData::Float32, juce::AudioData::NativeEndian, juce::AudioData::NonInterleaved, juce::AudioData::NonConst>::convertSamples<juce::AudioData::Pointer<juce::AudioData::Int16, juce::AudioData::LittleEndian, juce::AudioData::Interleaved, juce::AudioData::Const>>(juce::AudioData::Pointer<juce::AudioData::Int16, juce::AudioData::LittleEndian, juce::AudioData::Interleaved, juce::AudioData::Const>, int) const` |
+| `0x1000ab118` | 248 | library | hidden | `void juce::AudioData::Pointer<juce::AudioData::Float32, juce::AudioData::NativeEndian, juce::AudioData::NonInterleaved, juce::AudioData::NonConst>::convertSamples<juce::AudioData::Pointer<juce::AudioData::Int24, juce::AudioData::LittleEndian, juce::AudioData::Interleaved, juce::AudioData::Const>>(juce::AudioData::Pointer<juce::AudioData::Int24, juce::AudioData::LittleEndian, juce::AudioData::Interleaved, juce::AudioData::Const>, int) const` |
+| `0x1000ab210` | 192 | library | hidden | `void juce::AudioData::Pointer<juce::AudioData::Float32, juce::AudioData::NativeEndian, juce::AudioData::NonInterleaved, juce::AudioData::NonConst>::convertSamples<juce::AudioData::Pointer<juce::AudioData::Int32, juce::AudioData::LittleEndian, juce::AudioData::Interleaved, juce::AudioData::Const>>(juce::AudioData::Pointer<juce::AudioData::Int32, juce::AudioData::LittleEndian, juce::AudioData::Interleaved, juce::AudioData::Const>, int) const` |
+| `0x1000ab2d0` | 204 | library | hidden | `void juce::AudioData::Pointer<juce::AudioData::Float32, juce::AudioData::NativeEndian, juce::AudioData::NonInterleaved, juce::AudioData::NonConst>::convertSamples<juce::AudioData::Pointer<juce::AudioData::UInt8, juce::AudioData::BigEndian, juce::AudioData::Interleaved, juce::AudioData::Const>>(juce::AudioData::Pointer<juce::AudioData::UInt8, juce::AudioData::BigEndian, juce::AudioData::Interleaved, juce::AudioData::Const>, int) const` |
+| `0x1000ab39c` | 208 | library | hidden | `void juce::AudioData::Pointer<juce::AudioData::Float32, juce::AudioData::NativeEndian, juce::AudioData::NonInterleaved, juce::AudioData::NonConst>::convertSamples<juce::AudioData::Pointer<juce::AudioData::Int16, juce::AudioData::BigEndian, juce::AudioData::Interleaved, juce::AudioData::Const>>(juce::AudioData::Pointer<juce::AudioData::Int16, juce::AudioData::BigEndian, juce::AudioData::Interleaved, juce::AudioData::Const>, int) const` |
+| `0x1000ab46c` | 248 | library | hidden | `void juce::AudioData::Pointer<juce::AudioData::Float32, juce::AudioData::NativeEndian, juce::AudioData::NonInterleaved, juce::AudioData::NonConst>::convertSamples<juce::AudioData::Pointer<juce::AudioData::Int24, juce::AudioData::BigEndian, juce::AudioData::Interleaved, juce::AudioData::Const>>(juce::AudioData::Pointer<juce::AudioData::Int24, juce::AudioData::BigEndian, juce::AudioData::Interleaved, juce::AudioData::Const>, int) const` |
+| `0x1000ab564` | 200 | library | hidden | `void juce::AudioData::Pointer<juce::AudioData::Float32, juce::AudioData::NativeEndian, juce::AudioData::NonInterleaved, juce::AudioData::NonConst>::convertSamples<juce::AudioData::Pointer<juce::AudioData::Int32, juce::AudioData::BigEndian, juce::AudioData::Interleaved, juce::AudioData::Const>>(juce::AudioData::Pointer<juce::AudioData::Int32, juce::AudioData::BigEndian, juce::AudioData::Interleaved, juce::AudioData::Const>, int) const` |
+| `0x1000ab62c` | 3,088 | library | hidden | `juce::AiffAudioFormatWriter::AiffAudioFormatWriter(juce::OutputStream*, double, unsigned int, unsigned int, juce::StringPairArray const&)` |
+| `0x1000ac23c` | 440 | library | hidden | `juce::AiffFileHelpers::InstChunk::create(juce::MemoryBlock&, juce::StringPairArray const&)` |
+| `0x1000ac3f4` | 868 | library | hidden | `juce::AiffAudioFormatWriter::writeHeader()` |
+| `0x1000ac758` | 4 | library | hidden | `juce::AiffAudioFormatWriter::~AiffAudioFormatWriter()` |
+| `0x1000ac75c` | 20 | library | hidden | `juce::AiffAudioFormatWriter::~AiffAudioFormatWriter()` |
+| `0x1000ac770` | 348 | library | hidden | `juce::AiffAudioFormatWriter::write(int const**, int)` |
+| `0x1000ac8cc` | 132 | library | hidden | `juce::AiffFileHelpers::InstChunk::getValue8(juce::StringPairArray const&, char const*, char const*)` |
+| `0x1000ac950` | 136 | library | hidden | `juce::AiffFileHelpers::InstChunk::getValue16(juce::StringPairArray const&, char const*, char const*)` |
+| `0x1000ac9d8` | 204 | library | hidden | `juce::AiffAudioFormatWriter::~AiffAudioFormatWriter()` |
+| `0x1000acaa4` | 192 | library | hidden | `juce::AudioFormatWriter::WriteHelper<juce::AudioData::Int8, juce::AudioData::Int32, juce::AudioData::BigEndian>::write(void*, int, int const* const*, int, int)` |
+| `0x1000acb64` | 216 | library | hidden | `juce::AudioFormatWriter::WriteHelper<juce::AudioData::Int16, juce::AudioData::Int32, juce::AudioData::BigEndian>::write(void*, int, int const* const*, int, int)` |
+| `0x1000acc3c` | 240 | library | hidden | `juce::AudioFormatWriter::WriteHelper<juce::AudioData::Int24, juce::AudioData::Int32, juce::AudioData::BigEndian>::write(void*, int, int const* const*, int, int)` |
+| `0x1000acd2c` | 216 | library | hidden | `juce::AudioFormatWriter::WriteHelper<juce::AudioData::Int32, juce::AudioData::Int32, juce::AudioData::BigEndian>::write(void*, int, int const* const*, int, int)` |
+| `0x1000ace04` | 188 | library | hidden | `void juce::AudioData::Pointer<juce::AudioData::Int8, juce::AudioData::BigEndian, juce::AudioData::Interleaved, juce::AudioData::NonConst>::convertSamples<juce::AudioData::Pointer<juce::AudioData::Int32, juce::AudioData::NativeEndian, juce::AudioData::NonInterleaved, juce::AudioData::Const>>(juce::AudioData::Pointer<juce::AudioData::Int32, juce::AudioData::NativeEndian, juce::AudioData::NonInterleaved, juce::AudioData::Const>, int) const` |
+| `0x1000acec0` | 164 | library | hidden | `void juce::AudioData::Pointer<juce::AudioData::Int16, juce::AudioData::BigEndian, juce::AudioData::Interleaved, juce::AudioData::NonConst>::convertSamples<juce::AudioData::Pointer<juce::AudioData::Int32, juce::AudioData::NativeEndian, juce::AudioData::NonInterleaved, juce::AudioData::Const>>(juce::AudioData::Pointer<juce::AudioData::Int32, juce::AudioData::NativeEndian, juce::AudioData::NonInterleaved, juce::AudioData::Const>, int) const` |
+| `0x1000acf64` | 268 | library | hidden | `void juce::AudioData::Pointer<juce::AudioData::Int24, juce::AudioData::BigEndian, juce::AudioData::Interleaved, juce::AudioData::NonConst>::convertSamples<juce::AudioData::Pointer<juce::AudioData::Int32, juce::AudioData::NativeEndian, juce::AudioData::NonInterleaved, juce::AudioData::Const>>(juce::AudioData::Pointer<juce::AudioData::Int32, juce::AudioData::NativeEndian, juce::AudioData::NonInterleaved, juce::AudioData::Const>, int) const` |
+| `0x1000ad070` | 148 | library | hidden | `void juce::AudioData::Pointer<juce::AudioData::Int32, juce::AudioData::BigEndian, juce::AudioData::Interleaved, juce::AudioData::NonConst>::convertSamples<juce::AudioData::Pointer<juce::AudioData::Int32, juce::AudioData::NativeEndian, juce::AudioData::NonInterleaved, juce::AudioData::Const>>(juce::AudioData::Pointer<juce::AudioData::Int32, juce::AudioData::NativeEndian, juce::AudioData::NonInterleaved, juce::AudioData::Const>, int) const` |
+| `0x1000ad104` | 68 | library | hidden | `juce::AudioBuffer<float>::AudioBuffer(int, int)` |
+| `0x1000ad148` | 184 | library | hidden | `juce::AudioBuffer<float>::allocateData()` |
+| `0x1000ad200` | 40 | library | hidden | `juce::HeapBlock<char, true>::~HeapBlock()` |
+| `0x1000ad228` | 48 | library | hidden | `juce::HeapBlockHelper::ThrowOnFail<true>::checkPointer(void*)` |
+| `0x1000ad258` | 92 | library | hidden | `juce::Array<int, juce::DummyCriticalSection, 0>::Array<int>(int const*)` |
+| `0x1000ad2b4` | 108 | library | hidden | `juce::Array<int, juce::DummyCriticalSection, 0>::add(int const&)` |
+| `0x1000ad320` | 88 | library | hidden | `juce::ArrayAllocationBase<int, juce::DummyCriticalSection>::setAllocatedSize(int)` |
+| `0x1000ad378` | 60 | library | hidden | `juce::HeapBlock<int, false>::realloc(unsigned long, unsigned long)` |
+| `0x1000ad3b4` | 12 | static initializer | file-local | `__GLOBAL__sub_I_juce_audio_formats.mm` |

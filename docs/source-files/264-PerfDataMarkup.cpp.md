@@ -1,0 +1,65 @@
+# PerfDataMarkup.cpp
+
+[Index](../SOURCE-FILES.md) · range 264 of 635 · previous: [MergerReportDialog.cpp](263-MergerReportDialog.cpp.md) · next: [DOCUMENT.CPP](265-DOCUMENT.CPP.md)
+
+| Property | Value |
+| --- | --- |
+| Start | `0x10047a99c` |
+| End (exclusive) | `0x10047c8a0` |
+| Bytes | 7,940 |
+| Functions | 43 (45 names) |
+| Static initializer | `__GLOBAL__sub_I_PerfDataMarkup.cpp` at `0x10047c7e8`, 184 bytes |
+| Types | static initializer 1, constructor 2, method 11, operator 1, C++ function 1, Objective-C method 15, library 12 |
+| Linkage | hidden 21, file-local 22 |
+| Main owners | `PrioritizeSoundmaps` 15, `PERFDATA` 10, `std::__1` 5, (unqualified) 2, `std::__1::deque<SoundmapPriority*, std::__1::allocator<SoundmapPriority*>>` 2 |
+| Cold parts at the end of the code | 0 (0 bytes) |
+
+This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
+
+## Functions in binary order
+
+| Address | Size | Type | Linkage | Symbol |
+| --- | ---: | --- | --- | --- |
+| `0x10047a99c` | 188 | C++ function | hidden | `ShowPrioritizeSoundmapsDialog()` |
+| `0x10047aa58` | 120 | Objective-C method | file-local | `-[PrioritizeSoundmaps init]` |
+| `0x10047aad0` | 80 | Objective-C method | file-local | `-[PrioritizeSoundmaps dealloc]` |
+| `0x10047ab20` | 684 | Objective-C method | file-local | `-[PrioritizeSoundmaps windowDidLoad]` |
+| `0x10047adcc` | 128 | Objective-C method | file-local | `-[PrioritizeSoundmaps cancelOrder:]` |
+| `0x10047ae4c` | 824 | Objective-C method | file-local | `-[PrioritizeSoundmaps acceptOrder:]` |
+| `0x10047b184` | 120 | library | hidden | `std::__1::deque<SoundmapPriority*, std::__1::allocator<SoundmapPriority*>>::push_back(SoundmapPriority* const&)` |
+| `0x10047b1fc` | 4 | Objective-C method | file-local | `-[PrioritizeSoundmaps showHelp:]` |
+| `0x10047b200` | 36 | Objective-C method | file-local | `-[PrioritizeSoundmaps numberOfRowsInTableView:]` |
+| `0x10047b224` | 168 | Objective-C method | file-local | `-[PrioritizeSoundmaps tableView:objectValueForTableColumn:row:]` |
+| `0x10047b2cc` | 152 | Objective-C method | file-local | `-[PrioritizeSoundmaps tableView:writeRowsWithIndexes:toPasteboard:]` |
+| `0x10047b364` | 148 | Objective-C method | file-local | `-[PrioritizeSoundmaps tableView:validateDrop:proposedRow:proposedDropOperation:]` |
+| `0x10047b3f8` | 716 | Objective-C method | file-local | `-[PrioritizeSoundmaps tableView:acceptDrop:row:dropOperation:]` |
+| `0x10047b6c4` | 16 | Objective-C method | file-local | `-[PrioritizeSoundmaps tableview]` |
+| `0x10047b6d4` | 16 | Objective-C method | file-local | `-[PrioritizeSoundmaps setTableview:]` |
+| `0x10047b6e4` | 16 | Objective-C method | file-local | `-[PrioritizeSoundmaps content]` |
+| `0x10047b6f4` | 12 | Objective-C method | file-local | `-[PrioritizeSoundmaps setContent:]` |
+| `0x10047b700` | 80 | constructor | hidden | `SoundmapPriority::SoundmapPriority()` |
+| `0x10047b750` | 52 | operator | hidden | `void Deleter::operator()<SoundmapPriority>(SoundmapPriority*)` |
+| `0x10047b784` | 808 | library | hidden | `std::__1::deque<SoundmapPriority*, std::__1::allocator<SoundmapPriority*>>::__add_back_capacity()` |
+| `0x10047baac` | 292 | library | hidden | `std::__1::__split_buffer<SoundmapPriority**, std::__1::allocator<SoundmapPriority**>&>::push_back(SoundmapPriority**&&)`<br>also `std::__1::__split_buffer<SoundmapPriority**, std::__1::allocator<SoundmapPriority**>>::push_back(SoundmapPriority**&&)` |
+| `0x10047bbd0` | 296 | library | hidden | `std::__1::__split_buffer<SoundmapPriority**, std::__1::allocator<SoundmapPriority**>&>::push_front(SoundmapPriority** const&)`<br>also `std::__1::__split_buffer<SoundmapPriority**, std::__1::allocator<SoundmapPriority**>>::push_front(SoundmapPriority**&&)` |
+| `0x10047bcf8` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` |
+| `0x10047bd40` | 44 | library | file-local | `std::length_error::length_error(char const*)` |
+| `0x10047bd6c` | 236 | constructor | hidden | `PerfDataTags::PerfDataTags()` |
+| `0x10047be58` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` |
+| `0x10047bef4` | 80 | method | hidden | `PerfDataTags::GetInstance()` |
+| `0x10047bf44` | 68 | method | hidden | `PERFDATA::GetPerfDataSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` |
+| `0x10047bf88` | 44 | method | hidden | `PERFDATA::SetNoteID(PERFDATA&, MarkupElement const&)` |
+| `0x10047bfb4` | 44 | method | hidden | `PERFDATA::SetStartAdd(PERFDATA&, MarkupElement const&)` |
+| `0x10047bfe0` | 44 | method | hidden | `PERFDATA::SetEndAdd(PERFDATA&, MarkupElement const&)` |
+| `0x10047c00c` | 44 | method | hidden | `PERFDATA::SetKeyAdd(PERFDATA&, MarkupElement const&)` |
+| `0x10047c038` | 44 | method | hidden | `PERFDATA::SetVelocity(PERFDATA&, MarkupElement const&)` |
+| `0x10047c064` | 528 | method | hidden | `PERFDATA::CreateMarkupMap()` |
+| `0x10047c274` | 40 | library | file-local | `std::__1::map<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(PERFDATA&, MarkupElement const&), std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, void (*)(PERFDATA&, MarkupElement const&)>>>::~map()` |
+| `0x10047c29c` | 248 | method | hidden | `PERFDATA::CreatePerfData(MarkupElement const&, void*)` |
+| `0x10047c394` | 148 | method | hidden | `PERFDATA::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` |
+| `0x10047c428` | 484 | method | hidden | `PERFDATA::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, int, short) const` |
+| `0x10047c60c` | 164 | library | hidden | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(PERFDATA&, MarkupElement const&)>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(PERFDATA&, MarkupElement const&)>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(PERFDATA&, MarkupElement const&)>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(PERFDATA&, MarkupElement const&)>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(PERFDATA&, MarkupElement const&)>>>::__emplace_unique_key_args<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>, std::__1::tuple<>>(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>&&, std::__1::tuple<>&&)` |
+| `0x10047c6b0` | 108 | library | hidden | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(PERFDATA&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(PERFDATA&, MarkupElement const&)>, void*>>>> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(PERFDATA&, MarkupElement const&)>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(PERFDATA&, MarkupElement const&)>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(PERFDATA&, MarkupElement const&)>>>::__construct_node<std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>, std::__1::tuple<>>(std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>&&, std::__1::tuple<>&&)` |
+| `0x10047c71c` | 76 | library | file-local | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(PERFDATA&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(PERFDATA&, MarkupElement const&)>, void*>>>>::~unique_ptr()` |
+| `0x10047c768` | 128 | library | file-local | `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::operator()(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` |
+| `0x10047c7e8` | 184 | static initializer | file-local | `__GLOBAL__sub_I_PerfDataMarkup.cpp` |

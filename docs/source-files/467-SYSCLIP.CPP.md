@@ -1,0 +1,46 @@
+# SYSCLIP.CPP
+
+[Index](../SOURCE-FILES.md) · range 467 of 635 · previous: [BCROTS.CPP](466-BCROTS.CPP.md) · next: [FontManagementModuleAccess.cpp](468-FontManagementModuleAccess.cpp.md)
+
+| Property | Value |
+| --- | --- |
+| Start | `0x1007bb420` |
+| End (exclusive) | `0x1007bd11c` |
+| Bytes | 7,420 |
+| Functions | 24 (24 names) |
+| Static initializer | `__GLOBAL__sub_I_SYSCLIP.CPP` at `0x1007bce68`, 692 bytes |
+| Types | static initializer 1, constructor 3, method 3, qualified function 15, C++ function 2 |
+| Linkage | hidden 23, file-local 1 |
+| Main owners | `SYSTEM_CLIP_SERVICE` 15, (unqualified) 3, `FinaleCheckCopyAndPasteTextTest` 2, `FinaleCheckCopyAndPasteUTF8TextTest` 2, `FinaleCheckCopyAndPasteMIDITest` 2 |
+| Cold parts at the end of the code | 0 (0 bytes) |
+
+This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
+
+## Functions in binary order
+
+| Address | Size | Type | Linkage | Symbol |
+| --- | ---: | --- | --- | --- |
+| `0x1007bb420` | 144 | C++ function | hidden | `SetupSystemClipService()` |
+| `0x1007bb4b0` | 48 | C++ function | hidden | `DisposeSystemClipService()` |
+| `0x1007bb4e0` | 12 | qualified function | hidden | `SYSTEM_CLIP_SERVICE::HasDataType(ID_FSL_CLIP_TYPE, NSPasteboard*)` |
+| `0x1007bb4ec` | 100 | qualified function | hidden | `SYSTEM_CLIP_SERVICE::PasteboardContainsDataType(NSString*, NSPasteboard*)` |
+| `0x1007bb550` | 88 | qualified function | hidden | `SYSTEM_CLIP_SERVICE::EmptyClipboard(NSPasteboard**)` |
+| `0x1007bb5a8` | 8 | qualified function | hidden | `SYSTEM_CLIP_SERVICE::OpenClipboard()` |
+| `0x1007bb5b0` | 4 | qualified function | hidden | `SYSTEM_CLIP_SERVICE::CloseClipboard()` |
+| `0x1007bb5b4` | 12 | qualified function | hidden | `SYSTEM_CLIP_SERVICE::PutClipboardData(ID_FSL_CLIP_TYPE, void const*, int, bool, NSPasteboard*)` |
+| `0x1007bb5c0` | 120 | qualified function | hidden | `SYSTEM_CLIP_SERVICE::PutClipboardData(NSString*, void const*, int, bool, NSPasteboard*)` |
+| `0x1007bb638` | 132 | qualified function | hidden | `SYSTEM_CLIP_SERVICE::GetClipboardData(ID_FSL_CLIP_TYPE, SystemClipData&, NSPasteboard*)` |
+| `0x1007bb6bc` | 360 | qualified function | hidden | `SYSTEM_CLIP_SERVICE::GetClipboardData(NSString*, NSMutableData*, NSPasteboard*)` |
+| `0x1007bb824` | 16 | qualified function | hidden | `SYSTEM_CLIP_SERVICE::PutClipboardData(ID_FSL_CLIP_TYPE, SystemClipData&, bool, NSPasteboard*)` |
+| `0x1007bb834` | 364 | qualified function | hidden | `SYSTEM_CLIP_SERVICE::PutClipboardData(NSString*, NSData*, bool, NSPasteboard*)` |
+| `0x1007bb9a0` | 452 | qualified function | hidden | `SYSTEM_CLIP_SERVICE::PasteMIDIFile(FINREGION const&, bool)` |
+| `0x1007bbb64` | 516 | qualified function | hidden | `SYSTEM_CLIP_SERVICE::CopyMIDIFile(FINREGION const&, bool)` |
+| `0x1007bbd68` | 112 | qualified function | hidden | `SYSTEM_CLIP_SERVICE::SetClipboardText(CHAR_LIST*, ID_FSL_CLIP_TYPE, NSPasteboard*)` |
+| `0x1007bbdd8` | 552 | qualified function | hidden | `SYSTEM_CLIP_SERVICE::GetClipboardText(SystemClipData&, ID_FSL_CLIP_TYPE&, NSPasteboard*)` |
+| `0x1007bc000` | 1,036 | method | hidden | `FinaleCheckCopyAndPasteTextTest::run(TestResult&)` |
+| `0x1007bc40c` | 1,116 | method | hidden | `FinaleCheckCopyAndPasteUTF8TextTest::run(TestResult&)` |
+| `0x1007bc868` | 1,212 | method | hidden | `FinaleCheckCopyAndPasteMIDITest::run(TestResult&)` |
+| `0x1007bcd24` | 108 | constructor | hidden | `FinaleCheckCopyAndPasteTextTest::FinaleCheckCopyAndPasteTextTest()` |
+| `0x1007bcd90` | 108 | constructor | hidden | `FinaleCheckCopyAndPasteUTF8TextTest::FinaleCheckCopyAndPasteUTF8TextTest()` |
+| `0x1007bcdfc` | 108 | constructor | hidden | `FinaleCheckCopyAndPasteMIDITest::FinaleCheckCopyAndPasteMIDITest()` |
+| `0x1007bce68` | 692 | static initializer | file-local | `__GLOBAL__sub_I_SYSCLIP.CPP` |

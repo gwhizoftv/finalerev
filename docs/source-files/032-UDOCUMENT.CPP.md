@@ -1,0 +1,171 @@
+# UDOCUMENT.CPP
+
+[Index](../SOURCE-FILES.md) · range 32 of 635 · previous: [FCFondInfo.cpp](031-FCFondInfo.cpp.md) · next: [MMClefObject.mm](033-MMClefObject.mm.md)
+
+| Property | Value |
+| --- | --- |
+| Start | `0x10008cbb8` |
+| End (exclusive) | `0x100091a98` |
+| Bytes | 20,192 |
+| Functions | 139 (139 names) |
+| Static initializer | `__GLOBAL__sub_I_UDOCUMENT.CPP` at `0x100091840`, 600 bytes |
+| Types | static initializer 1, constructor 4, destructor 2, method 73, operator 1, C++ function 27, Objective-C method 24, block 2, library 5 |
+| Linkage | hidden 101, file-local 38 |
+| Main owners | `fcdlg::FCFinaleDialog` 50, (unqualified) 30, `MMClefCollectionItem` 17, `Document` 8, `MMClefCollectionItemView` 7 |
+| Cold parts at the end of the code | 3 (232 bytes) |
+
+This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
+
+## Functions in binary order
+
+| Address | Size | Type | Linkage | Symbol |
+| --- | ---: | --- | --- | --- |
+| `0x10008cbb8` | 52 | Objective-C method | file-local | `-[MMClefCollectionItem viewDidLoad]` |
+| `0x10008cbec` | 140 | Objective-C method | file-local | `-[MMClefCollectionItem viewDidAppear]` |
+| `0x10008cc78` | 408 | Objective-C method | file-local | `-[MMClefCollectionItem dealloc]` |
+| `0x10008ce10` | 388 | Objective-C method | file-local | `-[MMClefCollectionItem observeValueForKeyPath:ofObject:change:context:]` |
+| `0x10008cf94` | 204 | block | file-local | `___71-[MMClefCollectionItem observeValueForKeyPath:ofObject:change:context:]_block_invoke` |
+| `0x10008d060` | 120 | Objective-C method | file-local | `-[MMClefCollectionItem renderClefImage]` |
+| `0x10008d0d8` | 16 | block | file-local | `___39-[MMClefCollectionItem renderClefImage]_block_invoke` |
+| `0x10008d0e8` | 128 | Objective-C method | file-local | `-[MMClefCollectionItem reallyRenderClefImage]` |
+| `0x10008d168` | 112 | Objective-C method | file-local | `-[MMClefCollectionItem enigmaFontChanged:]` |
+| `0x10008d1d8` | 36 | Objective-C method | file-local | `-[MMClefCollectionItem viewWasDoubleClicked:]` |
+| `0x10008d1fc` | 52 | Objective-C method | file-local | `-[MMClefCollectionItem clefCollectionView]` |
+| `0x10008d230` | 728 | Objective-C method | file-local | `-[MMClefCollectionItem setRepresentedObject:]` |
+| `0x10008d508` | 52 | Objective-C method | file-local | `-[MMClefCollectionItem representedObject]` |
+| `0x10008d53c` | 16 | Objective-C method | file-local | `-[MMClefCollectionItem clefImage]` |
+| `0x10008d54c` | 12 | Objective-C method | file-local | `-[MMClefCollectionItem setClefImage:]` |
+| `0x10008d558` | 16 | Objective-C method | file-local | `-[MMClefCollectionItem clefHostingView]` |
+| `0x10008d568` | 16 | Objective-C method | file-local | `-[MMClefCollectionItem setClefHostingView:]` |
+| `0x10008d578` | 20 | Objective-C method | file-local | `-[MMClefCollectionItem observersAdded]` |
+| `0x10008d58c` | 16 | Objective-C method | file-local | `-[MMClefCollectionItem setObserversAdded:]` |
+| `0x10008d59c` | 572 | Objective-C method | file-local | `-[MMClefCollectionItemView awakeFromNib]` |
+| `0x10008d7d8` | 180 | Objective-C method | file-local | `-[MMClefCollectionItemView mouseDown:]` |
+| `0x10008d88c` | 96 | Objective-C method | file-local | `-[MMClefCollectionItemView dealloc]` |
+| `0x10008d8ec` | 16 | Objective-C method | file-local | `-[MMClefCollectionItemView highlightLayer]` |
+| `0x10008d8fc` | 12 | Objective-C method | file-local | `-[MMClefCollectionItemView setHighlightLayer:]` |
+| `0x10008d908` | 16 | Objective-C method | file-local | `-[MMClefCollectionItemView imageView]` |
+| `0x10008d918` | 16 | Objective-C method | file-local | `-[MMClefCollectionItemView setImageView:]` |
+| `0x10008d928` | 120 | method | hidden | `MIDI_OUT_DEV_LIST::TransmitPacket(emidi::MIDIPACKET const&, bool)` |
+| `0x10008d9a0` | 144 | method | hidden | `MIDI_OUT_DEV_LIST::AllNotesOff(bool, bool)` |
+| `0x10008da30` | 100 | method | hidden | `fcdlg::FCFinaleDialog::OnCancel()` |
+| `0x10008da94` | 8 | method | hidden | `fcdlg::FCMacDialog::OnMacPreDestroy(long)` |
+| `0x10008da9c` | 60 | method | hidden | `fcdlg::FCMacDialog::IsCheckboxChecked(short) const` |
+| `0x10008dad8` | 60 | method | hidden | `fcdlg::FCMacDialog::IsRadioButtonChecked(short) const` |
+| `0x10008db14` | 60 | method | hidden | `fcdlg::FCMacDialog::CheckFCDlgRadioButton(short, short, short)` |
+| `0x10008db50` | 60 | method | hidden | `fcdlg::FCMacDialog::CheckFCDlgButton(short, short)` |
+| `0x10008db8c` | 60 | method | hidden | `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, char const*)` |
+| `0x10008dbc8` | 60 | method | hidden | `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, char const*, int)` |
+| `0x10008dc04` | 60 | method | hidden | `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, FinString const&)` |
+| `0x10008dc40` | 60 | method | hidden | `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, FinUString const&)` |
+| `0x10008dc7c` | 60 | method | hidden | `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, int)` |
+| `0x10008dcb8` | 60 | method | hidden | `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, icu::UnicodeString const&)` |
+| `0x10008dcf4` | 68 | method | hidden | `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, __CFString const*)` |
+| `0x10008dd38` | 60 | method | hidden | `fcdlg::FCFinaleDialog::GetFCDlgItem(short) const` |
+| `0x10008dd74` | 60 | method | hidden | `fcdlg::FCFinaleDialog::GetFCDlgItemText(short, char*, int) const` |
+| `0x10008ddb0` | 60 | method | hidden | `fcdlg::FCFinaleDialog::GetFCDlgItemText(short, unsigned short*, int) const` |
+| `0x10008ddec` | 60 | method | hidden | `fcdlg::FCFinaleDialog::GetFCDlgItemText(short, FinString&, int) const` |
+| `0x10008de28` | 60 | method | hidden | `fcdlg::FCFinaleDialog::GetFCDlgItemText(short, FinUString&, int) const` |
+| `0x10008de64` | 60 | method | hidden | `fcdlg::FCFinaleDialog::GetFCDlgItemText(short, icu::UnicodeString&, int) const` |
+| `0x10008dea0` | 60 | method | hidden | `fcdlg::FCFinaleDialog::GetFCDlgItemChar(short) const` |
+| `0x10008dedc` | 60 | method | hidden | `fcdlg::FCFinaleDialog::GetFCDlgItemCharForFont(short, short) const` |
+| `0x10008df18` | 60 | method | hidden | `fcdlg::FCFinaleDialog::SetFCDlgItemChar(short, unsigned int)` |
+| `0x10008df54` | 60 | method | hidden | `fcdlg::FCFinaleDialog::SetFCDlgItemCharForFont(short, unsigned int, short)` |
+| `0x10008df90` | 60 | method | hidden | `fcdlg::FCMacDialog::EnableFCDlgItem(short, bool)` |
+| `0x10008dfcc` | 60 | method | hidden | `fcdlg::FCFinaleDialog::SetFCDlgItemBlank(short, bool)` |
+| `0x10008e008` | 60 | method | hidden | `fcdlg::FCFinaleDialog::IsFCDlgItemBlank(short)` |
+| `0x10008e044` | 60 | method | hidden | `fcdlg::FCFinaleDialog::WhichRadioIsChecked(short, short) const` |
+| `0x10008e080` | 64 | method | hidden | `fcdlg::FCFinaleDialog::SetFCDlgFocus(short)` |
+| `0x10008e0c0` | 60 | method | hidden | `fcdlg::FCFinaleDialog::ResetFCDlgButton(short)` |
+| `0x10008e0fc` | 60 | method | hidden | `fcdlg::FCFinaleDialog::SetFCDlgButton(short)` |
+| `0x10008e138` | 60 | method | hidden | `fcdlg::FCFinaleDialog::GetFCDlgItemTwobyte(short) const` |
+| `0x10008e174` | 60 | method | hidden | `fcdlg::FCFinaleDialog::SetFCDlgItemTwobyte(short, short)` |
+| `0x10008e1b0` | 60 | method | hidden | `fcdlg::FCFinaleDialog::GetFCDlgItemUtwobyte(short) const` |
+| `0x10008e1ec` | 60 | method | hidden | `fcdlg::FCFinaleDialog::SetFCDlgItemUtwobyte(short, unsigned short)` |
+| `0x10008e228` | 60 | method | hidden | `fcdlg::FCFinaleDialog::GetFCDlgItemFourbyte(short) const` |
+| `0x10008e264` | 60 | method | hidden | `fcdlg::FCFinaleDialog::SetFCDlgItemFourbyte(short, int)` |
+| `0x10008e2a0` | 60 | method | hidden | `fcdlg::FCFinaleDialog::GetFCDlgItemUfourbyte(short) const` |
+| `0x10008e2dc` | 60 | method | hidden | `fcdlg::FCFinaleDialog::SetFCDlgItemUfourbyte(short, unsigned int)` |
+| `0x10008e318` | 60 | method | hidden | `fcdlg::FCFinaleDialog::GetFCDlgItemFloat(short) const` |
+| `0x10008e354` | 60 | method | hidden | `fcdlg::FCFinaleDialog::SetFCDlgItemFloat(short, float, short)` |
+| `0x10008e390` | 60 | method | hidden | `fcdlg::FCFinaleDialog::GetFCDlgItemDouble(short) const` |
+| `0x10008e3cc` | 60 | method | hidden | `fcdlg::FCFinaleDialog::SetFCDlgItemDouble(short, double, short)` |
+| `0x10008e408` | 60 | method | hidden | `fcdlg::FCFinaleDialog::GetFCDlgItemTextLength(short) const` |
+| `0x10008e444` | 60 | method | hidden | `fcdlg::FCFinaleDialog::SetFCDlgItemTextLimit(short, short)` |
+| `0x10008e480` | 60 | method | hidden | `fcdlg::FCFinaleDialog::GetFCDlgItemUser(short, EUNIT) const` |
+| `0x10008e4bc` | 60 | method | hidden | `fcdlg::FCFinaleDialog::GetFCDlgItemUserEvpu32(short, EUNIT) const` |
+| `0x10008e4f8` | 60 | method | hidden | `fcdlg::FCFinaleDialog::GetFCDlgItemUserEvpu16(short, EUNIT) const` |
+| `0x10008e534` | 60 | method | hidden | `fcdlg::FCFinaleDialog::GetFCDlgItemUserEfix32(short, EUNIT) const` |
+| `0x10008e570` | 60 | method | hidden | `fcdlg::FCFinaleDialog::GetFCDlgItemUserEfix16(short, EUNIT) const` |
+| `0x10008e5ac` | 60 | method | hidden | `fcdlg::FCFinaleDialog::SetFCDlgItemUser(short, double, EUNIT)` |
+| `0x10008e5e8` | 60 | method | hidden | `fcdlg::FCFinaleDialog::SetFCDlgItemUserEvpu32(short, int, EUNIT)` |
+| `0x10008e624` | 60 | method | hidden | `fcdlg::FCFinaleDialog::SetFCDlgItemUserEvpu16(short, short, EUNIT)` |
+| `0x10008e660` | 60 | method | hidden | `fcdlg::FCFinaleDialog::SetFCDlgItemUserEfix32(short, int, EUNIT)` |
+| `0x10008e69c` | 60 | method | hidden | `fcdlg::FCFinaleDialog::SetFCDlgItemUserEfix16(short, short, EUNIT)` |
+| `0x10008e6d8` | 60 | method | hidden | `fcdlg::FCFinaleDialog::GetControlRect(short, EHRECT&)` |
+| `0x10008e714` | 60 | method | hidden | `fcdlg::FCFinaleDialog::IsFCDlgItemEnabled(short)` |
+| `0x10008e750` | 20 | C++ function | hidden | `GetCharSettingsDlgRect()` |
+| `0x10008e764` | 20 | C++ function | hidden | `SetCharSettingsDlgRect(EHRECT const&)` |
+| `0x10008e778` | 20 | C++ function | hidden | `GetFontDlgRect()` |
+| `0x10008e78c` | 20 | C++ function | hidden | `SetFontDlgRect(EHRECT const&)` |
+| `0x10008e7a0` | 20 | C++ function | hidden | `GetMultFontDlgRect()` |
+| `0x10008e7b4` | 20 | C++ function | hidden | `SetMultFontDlgRect(EHRECT const&)` |
+| `0x10008e7c8` | 232 | C++ function | hidden | `FontDialog(EWND, ENIGMAFONT&, unsigned short const*, bool, bool, bool*)` |
+| `0x10008e8b0` | 432 | C++ function | file-local | `CommonFontDialog(EWND, TEXTSTYLE&, FinUString const&, TEXT_STYLE_MASK const*, TEXT_STYLE_MASK*, bool, bool, bool, bool, bool*)` |
+| `0x10008ea60` | 156 | C++ function | hidden | `FontDialog(EWND, ENIGMAFONT&, FinUString const&, bool, bool, bool*)` |
+| `0x10008eafc` | 152 | C++ function | hidden | `CharacterDialog(EWND, TEXTSTYLE&, unsigned short const*, TEXT_STYLE_MASK const&, TEXT_STYLE_MASK&)` |
+| `0x10008eb94` | 248 | C++ function | hidden | `MultipleFontDialog(EWND, ENIGMAFONT&, unsigned short const*, TEXT_STYLE_MASK const&, TEXT_STYLE_MASK&, bool, bool, bool)` |
+| `0x10008ec8c` | 140 | C++ function | hidden | `MultipleFontDialog(EWND, ENIGMAFONT&, FinUString const&, TEXT_STYLE_MASK const&, TEXT_STYLE_MASK&, bool, bool, bool)` |
+| `0x10008ed18` | 108 | C++ function | hidden | `DoesFontExistOnSystem(short)` |
+| `0x10008ed84` | 152 | C++ function | hidden | `DoesFontExistOnSystem(FinUString const&, unsigned short)` |
+| `0x10008ee1c` | 4,968 | C++ function | file-local | `FONTBoxProc(EDLG, unsigned int, long, long, void*)` |
+| `0x100090184` | 124 | constructor | hidden | `TEXT_BOX_DATA::TEXT_BOX_DATA()` |
+| `0x100090200` | 124 | constructor | hidden | `FontDialogStuff::FontDialogStuff()` |
+| `0x10009027c` | 676 | C++ function | file-local | `SetDlgItemFontPreviewFromTextBoxData(EDLG, FontDialogStuff*)` |
+| `0x100090520` | 92 | C++ function | file-local | `GetDlgItemFontSize(EDLG, short)` |
+| `0x10009057c` | 484 | C++ function | file-local | `UpdateTypefaceList(FontDialogStuff*, bool)` |
+| `0x100090760` | 224 | C++ function | file-local | `GetFontInfoFromFontLists(FontDialogStuff const*, MacFontInfo&)` |
+| `0x100090840` | 352 | C++ function | file-local | `AddMenuItemsToDataBrowser(EMENU, UDlgTable&)` |
+| `0x1000909a0` | 120 | C++ function | file-local | `AddFontName(FontDialogStuff*)` |
+| `0x100090a18` | 264 | operator | hidden | `FinVector<MacFontInfo>::operator[](int) const` |
+| `0x100090b20` | 12 | constructor | hidden | `EngineInterface::MB_ButtonList::MB_ButtonList()` |
+| `0x100090b2c` | 88 | method | hidden | `EngineInterface::MB_ButtonList::AddButton(EngineInterface::MB_ButtonRole)` |
+| `0x100090b84` | 292 | method | hidden | `EngineInterface::MB_ButtonList::AddButton(EngineInterface::MB_Button)` |
+| `0x100090ca8` | 16 | method | hidden | `EngineInterface::MB_ButtonList::GetSize() const` |
+| `0x100090cb8` | 144 | method | hidden | `EngineInterface::MB_ButtonList::GetButtonAtIdx(unsigned int) const` |
+| `0x100090d48` | 136 | constructor | hidden | `EngineInterface::MB_Button::MB_Button(EngineInterface::MB_ButtonRole)` |
+| `0x100090dd0` | 148 | library | hidden | `std::__1::vector<EngineInterface::MB_Button, std::__1::allocator<EngineInterface::MB_Button>>::__swap_out_circular_buffer(std::__1::__split_buffer<EngineInterface::MB_Button, std::__1::allocator<EngineInterface::MB_Button>&>&)` |
+| `0x100090e64` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` |
+| `0x100090eac` | 44 | library | file-local | `std::length_error::length_error(char const*)` |
+| `0x100090ed8` | 80 | library | hidden | `std::__1::__split_buffer<EngineInterface::MB_Button, std::__1::allocator<EngineInterface::MB_Button>&>::~__split_buffer()` |
+| `0x100090f28` | 28 | C++ function | hidden | `HasCurrentDocument()` |
+| `0x100090f44` | 460 | C++ function | hidden | `UpdateTitleBar(bool)` |
+| `0x100091110` | 56 | C++ function | hidden | `SetOverlayFinDragger(FinDragger*)` |
+| `0x100091148` | 124 | C++ function | hidden | `SetOverlayEntryCursor(FCEntryCursor*)` |
+| `0x1000911c4` | 92 | method | hidden | `OverlayEntryCursorDraw::GetInstance()` |
+| `0x100091220` | 72 | C++ function | hidden | `OverlaySetNeedsDisplay(bool)` |
+| `0x100091268` | 28 | method | hidden | `Document::EnigmaDocumentDirtyFlagChanged(EDIRTYFLAG)` |
+| `0x100091284` | 88 | method | hidden | `Document::SaveToFile()` |
+| `0x1000912dc` | 40 | method | hidden | `Document::CopyCFDescriptor() const` |
+| `0x100091304` | 60 | method | hidden | `Document::GetFSRef(FSRef&) const` |
+| `0x100091340` | 648 | method | hidden | `Document::OpenDocument(Document*&, ENIGMAFILE&, bool, fileOpenMode, unsigned char, unsigned char, unsigned char, unsigned char, unsigned char)` |
+| `0x1000915c8` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` |
+| `0x100091664` | 40 | method | hidden | `Document::GetDocument(short)` |
+| `0x10009168c` | 300 | method | hidden | `Document::DoSaveVirtualInstrumentInfo()` |
+| `0x1000917b8` | 28 | method | hidden | `Document::SetCocoaFileURL(__CFURL const*)` |
+| `0x1000917d4` | 52 | C++ function | hidden | `IsSyntheticCommand(int, short&, short&)` |
+| `0x100091808` | 4 | destructor | hidden | `OverlayEntryCursorDraw::~OverlayEntryCursorDraw()` |
+| `0x10009180c` | 4 | destructor | hidden | `OverlayEntryCursorDraw::~OverlayEntryCursorDraw()` |
+| `0x100091810` | 40 | method | hidden | `OverlayEntryCursorDraw::DrawOverlayObject(MusView*)` |
+| `0x100091838` | 8 | method | hidden | `OverlayDrawing::CurrentDocOnly() const` |
+| `0x100091840` | 600 | static initializer | file-local | `__GLOBAL__sub_I_UDOCUMENT.CPP` |
+
+## Cold parts at the end of the code
+
+The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
+
+| Address | Size | Type | Linkage | Symbol |
+| --- | ---: | --- | --- | --- |
+| `0x100b0759c` | 64 | cold clone | file-local | `FONTBoxProc(EDLG, unsigned int, long, long, void*) (.cold.1)`<br>part of `0x10008ee1c` |
+| `0x100b075dc` | 104 | cold clone | file-local | `Document::OpenDocument(Document*&, ENIGMAFILE&, bool, fileOpenMode, unsigned char, unsigned char, unsigned char, unsigned char, unsigned char) (.cold.1)`<br>part of `0x100091340` |
+| `0x100b07644` | 64 | cold clone | file-local | `Document::OpenDocument(Document*&, ENIGMAFILE&, bool, fileOpenMode, unsigned char, unsigned char, unsigned char, unsigned char, unsigned char) (.cold.2)`<br>part of `0x100091340` |

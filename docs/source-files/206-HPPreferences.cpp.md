@@ -1,0 +1,149 @@
+# HPPreferences.cpp
+
+[Index](../SOURCE-FILES.md) · range 206 of 635 · previous: [AudioClipDlg.cpp](205-AudioClipDlg.cpp.md) · next: [ExecShapeMarkup.cpp](207-ExecShapeMarkup.cpp.md)
+
+| Property | Value |
+| --- | --- |
+| Start | `0x100372770` |
+| End (exclusive) | `0x1003763bc` |
+| Bytes | 15,436 |
+| Functions | 127 (127 names) |
+| Static initializer | `__GLOBAL__sub_I_HPPreferences.cpp` at `0x100376380`, 60 bytes |
+| Types | static initializer 1, constructor 11, destructor 8, method 85, operator 3, template instantiation 8, library 11 |
+| Linkage | hidden 122, file-local 5 |
+| Main owners | `FC_HPPref_Data` 37, `humanplayback::PreferencesRoot` 30, `humanplayback::Preferences` 26, `TreeStructure_Base<humanplayback::TechniqueDefinition, TreeItem_Base<humanplayback::TechniqueDefinition>>` 11, `std::__1::vector<TreeItem_Base<humanplayback::TechniqueDefinition>, std::__1::allocator<TreeItem_Base<humanplayback::TechniqueDefinition>>>` 7 |
+| Cold parts at the end of the code | 0 (0 bytes) |
+
+This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
+
+## Functions in binary order
+
+| Address | Size | Type | Linkage | Symbol |
+| --- | ---: | --- | --- | --- |
+| `0x100372770` | 12 | method | hidden | `humanplayback::PreferencesRoot::IsOptimizeVelocityForGarritan() const` |
+| `0x10037277c` | 32 | method | hidden | `humanplayback::PreferencesRoot::SetOptimizeVelocityForGarritan(bool)` |
+| `0x10037279c` | 12 | method | hidden | `humanplayback::PreferencesRoot::IsAutomaticDimimuendo() const` |
+| `0x1003727a8` | 32 | method | hidden | `humanplayback::PreferencesRoot::SetAutomaticDimimuendo(bool)` |
+| `0x1003727c8` | 12 | method | hidden | `humanplayback::PreferencesRoot::IsHumanizeRollsAndTrills() const` |
+| `0x1003727d4` | 32 | method | hidden | `humanplayback::PreferencesRoot::SetHumanizeRollsAndTrills(bool)` |
+| `0x1003727f4` | 12 | method | hidden | `humanplayback::PreferencesRoot::IsShakesUsePitchBend() const` |
+| `0x100372800` | 32 | method | hidden | `humanplayback::PreferencesRoot::SetShakesUsePitchBend(bool)` |
+| `0x100372820` | 12 | method | hidden | `humanplayback::PreferencesRoot::IsGPOEnhancedJazzTonguing() const` |
+| `0x10037282c` | 32 | method | hidden | `humanplayback::PreferencesRoot::SetGPOEnhancedJazzTonguing(bool)` |
+| `0x10037284c` | 12 | method | hidden | `humanplayback::PreferencesRoot::IsGPOEnhancedPercRollsUsingCC() const` |
+| `0x100372858` | 32 | method | hidden | `humanplayback::PreferencesRoot::SetGPOEnhancedPercRollsUsingCC(bool)` |
+| `0x100372878` | 12 | method | hidden | `humanplayback::PreferencesRoot::IsGPOEnhancedStringWindTrillsUsingCC() const` |
+| `0x100372884` | 32 | method | hidden | `humanplayback::PreferencesRoot::SetGPOEnhancedStringWindTrillsUsingCC(bool)` |
+| `0x1003728a4` | 12 | method | hidden | `humanplayback::PreferencesRoot::IsGPOApplySpecialsToKontakt2() const` |
+| `0x1003728b0` | 32 | method | hidden | `humanplayback::PreferencesRoot::SetGPOApplySpecialsToKontakt2(bool)` |
+| `0x1003728d0` | 12 | method | hidden | `humanplayback::PreferencesRoot::IsTimingKeptSafe() const` |
+| `0x1003728dc` | 32 | method | hidden | `humanplayback::PreferencesRoot::SetKeepTimingSafe(bool)` |
+| `0x1003728fc` | 12 | method | hidden | `humanplayback::PreferencesRoot::IsGarritanSoloStringsOptimize() const` |
+| `0x100372908` | 32 | method | hidden | `humanplayback::PreferencesRoot::SetGarritanSoloStringsOptimize(bool)` |
+| `0x100372928` | 12 | method | hidden | `humanplayback::PreferencesRoot::IsDelayGliss() const` |
+| `0x100372934` | 32 | method | hidden | `humanplayback::PreferencesRoot::SetDelayGliss(bool)` |
+| `0x100372954` | 12 | method | hidden | `humanplayback::PreferencesRoot::IsRitardandoBeforeFermata() const` |
+| `0x100372960` | 32 | method | hidden | `humanplayback::PreferencesRoot::SetRitardandoBeforeFermata(bool)` |
+| `0x100372980` | 12 | method | hidden | `humanplayback::PreferencesRoot::IsGarritanSoloStringsAutoVibrato() const` |
+| `0x10037298c` | 32 | method | hidden | `humanplayback::PreferencesRoot::SetGarritanSoloStringsAutoVibrato(bool)` |
+| `0x1003729ac` | 12 | method | hidden | `humanplayback::PreferencesRoot::IsAttachedToFile() const` |
+| `0x1003729b8` | 20 | method | hidden | `humanplayback::PreferencesRoot::SetAttachedToFile(bool)` |
+| `0x1003729cc` | 12 | method | hidden | `humanplayback::PreferencesRoot::IsLocked() const` |
+| `0x1003729d8` | 32 | method | hidden | `humanplayback::PreferencesRoot::SetLocked(bool)` |
+| `0x1003729f8` | 152 | constructor | hidden | `humanplayback::Preferences::Preferences()` |
+| `0x100372a90` | 484 | method | hidden | `humanplayback::Preferences::resetToDefault()` |
+| `0x100372c74` | 52 | destructor | hidden | `TreeStructure_Base<humanplayback::TechniqueDefinition, TreeItem_Base<humanplayback::TechniqueDefinition>>::~TreeStructure_Base()` |
+| `0x100372ca8` | 4 | constructor | hidden | `humanplayback::Preferences::Preferences()` |
+| `0x100372cac` | 144 | constructor | hidden | `humanplayback::Preferences::Preferences(humanplayback::Preferences const&)` |
+| `0x100372d3c` | 4 | constructor | hidden | `humanplayback::Preferences::Preferences(humanplayback::Preferences const&)` |
+| `0x100372d40` | 76 | destructor | hidden | `humanplayback::Preferences::~Preferences()` |
+| `0x100372d8c` | 76 | destructor | hidden | `humanplayback::Preferences::~Preferences()` |
+| `0x100372dd8` | 108 | operator | hidden | `humanplayback::Preferences::operator=(humanplayback::Preferences const&)` |
+| `0x100372e44` | 224 | operator | hidden | `TreeStructure_Base<humanplayback::TechniqueDefinition, TreeItem_Base<humanplayback::TechniqueDefinition>>::operator=(TreeStructure_Base<humanplayback::TechniqueDefinition, TreeItem_Base<humanplayback::TechniqueDefinition>> const&)` |
+| `0x100372f24` | 36 | method | hidden | `humanplayback::Preferences::getTechniqueCount() const` |
+| `0x100372f48` | 8 | method | hidden | `humanplayback::Preferences::clearTechniques()` |
+| `0x100372f50` | 84 | template instantiation | hidden | `TreeStructure_Base<humanplayback::TechniqueDefinition, TreeItem_Base<humanplayback::TechniqueDefinition>>::clear()` |
+| `0x100372fa4` | 1,944 | method | hidden | `humanplayback::Preferences::save(TiXmlElement&) const` |
+| `0x10037373c` | 12 | method | hidden | `humanplayback::Preferences::getName() const` |
+| `0x100373748` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` |
+| `0x1003737e4` | 64 | method | hidden | `humanplayback::Preferences::getTechniqueLine(short) const` |
+| `0x100373824` | 2,144 | method | hidden | `humanplayback::Preferences::load(TiXmlNode const&)` |
+| `0x100374084` | 100 | method | hidden | `TiXmlElement::QueryStringAttribute(char const*, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>*) const` |
+| `0x1003740e8` | 104 | method | hidden | `humanplayback::Preferences::setName(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` |
+| `0x100374150` | 172 | method | hidden | `humanplayback::Preferences::appendTechnique(humanplayback::TechniqueDefinition const&)` |
+| `0x1003741fc` | 512 | method | hidden | `humanplayback::Preferences::SaveToDataBase() const` |
+| `0x1003743fc` | 120 | method | hidden | `humanplayback::Preferences::DeleteAttachedRecords()` |
+| `0x100374474` | 76 | method | hidden | `FC_HPPref_Data::SaveHPPrefData(humanplayback::Preferences const&)` |
+| `0x1003744c0` | 16 | method | hidden | `HPPrefName::SaveHPPrefName(unsigned short)` |
+| `0x1003744d0` | 492 | method | hidden | `humanplayback::Preferences::LoadFromDataBase()` |
+| `0x1003746bc` | 124 | method | hidden | `FC_HPPref_Data::LoadHPPrefData(humanplayback::Preferences&)` |
+| `0x100374738` | 4 | constructor | hidden | `HPPrefName::HPPrefName(unsigned short)` |
+| `0x10037473c` | 8 | method | hidden | `humanplayback::Preferences::setName(FinUString const&)` |
+| `0x100374744` | 64 | method | hidden | `humanplayback::Preferences::getMutableTechniqueLine(short)` |
+| `0x100374784` | 4 | destructor | hidden | `TreeItem_Base<humanplayback::TechniqueDefinition>::~TreeItem_Base()` |
+| `0x100374788` | 108 | template instantiation | hidden | `TreeStructure_Base<humanplayback::TechniqueDefinition, TreeItem_Base<humanplayback::TechniqueDefinition>>::push_back(TreeItem_Base<humanplayback::TechniqueDefinition> const&)` |
+| `0x1003747f4` | 344 | method | hidden | `humanplayback::Preferences::findAllUniversalIDs()` |
+| `0x10037494c` | 68 | method | hidden | `humanplayback::Preferences::getUniversalTechniqueIDfromLine(short)` |
+| `0x100374990` | 648 | method | hidden | `humanplayback::Preferences::getTechniqueCustomExpression(DynString const&, UniversalInstrumentProperty const*) const` |
+| `0x100374c18` | 180 | method | hidden | `humanplayback::Preferences::getPitchOffsetFromTechnique(short, short)` |
+| `0x100374ccc` | 8 | method | hidden | `humanplayback::Preferences::setPrefSetName(FinUString const&)` |
+| `0x100374cd4` | 16 | constructor | hidden | `FC_HPPref_Data::FC_HPPref_Data()` |
+| `0x100374ce4` | 32 | constructor | hidden | `FC_HPPref_Data::FC_HPPref_Data(char const*)` |
+| `0x100374d04` | 44 | operator | hidden | `FC_HPPref_Data::operator=(FC_HPPref_Data const&)` |
+| `0x100374d30` | 48 | method | hidden | `FC_HPPref_Data::LoadHPData(unsigned short)` |
+| `0x100374d60` | 20 | method | hidden | `FC_HPPref_Data::SaveHPData(unsigned short)` |
+| `0x100374d74` | 12 | method | hidden | `FC_HPPref_Data::GetOptimizeVelocityForGarritan() const` |
+| `0x100374d80` | 32 | method | hidden | `FC_HPPref_Data::SetOptimizeVelocityForGarritan(bool)` |
+| `0x100374da0` | 12 | method | hidden | `FC_HPPref_Data::GetAutomaticDiminuendo() const` |
+| `0x100374dac` | 32 | method | hidden | `FC_HPPref_Data::SetAutomaticDiminuendo(bool)` |
+| `0x100374dcc` | 12 | method | hidden | `FC_HPPref_Data::GetHumanizeRollsAndTrills() const` |
+| `0x100374dd8` | 32 | method | hidden | `FC_HPPref_Data::SetHumanizeRollsAndTrills(bool)` |
+| `0x100374df8` | 12 | method | hidden | `FC_HPPref_Data::GetShakesUsePitchBend() const` |
+| `0x100374e04` | 32 | method | hidden | `FC_HPPref_Data::SetShakesUsePitchBend(bool)` |
+| `0x100374e24` | 12 | method | hidden | `FC_HPPref_Data::GetGPOEnhancedJazzTonguing() const` |
+| `0x100374e30` | 32 | method | hidden | `FC_HPPref_Data::SetGPOEnhancedJazzTonguing(bool)` |
+| `0x100374e50` | 12 | method | hidden | `FC_HPPref_Data::GetGPOEnhancedPercRollsUsingCC() const` |
+| `0x100374e5c` | 32 | method | hidden | `FC_HPPref_Data::SetGPOEnhancedPercRollsUsingCC(bool)` |
+| `0x100374e7c` | 12 | method | hidden | `FC_HPPref_Data::GetGPOEnhancedStringWindTrillsUsingCC() const` |
+| `0x100374e88` | 32 | method | hidden | `FC_HPPref_Data::SetGPOEnhancedStringWindTrillsUsingCC(bool)` |
+| `0x100374ea8` | 12 | method | hidden | `FC_HPPref_Data::GetGPOApplySpecialsToKontakt2() const` |
+| `0x100374eb4` | 32 | method | hidden | `FC_HPPref_Data::SetGPOApplySpecialsToKontakt2(bool)` |
+| `0x100374ed4` | 12 | method | hidden | `FC_HPPref_Data::GetKeepTimingSafe() const` |
+| `0x100374ee0` | 32 | method | hidden | `FC_HPPref_Data::SetKeepTimingSafe(bool)` |
+| `0x100374f00` | 12 | method | hidden | `FC_HPPref_Data::GetGarritanSoloStringsOptimize() const` |
+| `0x100374f0c` | 32 | method | hidden | `FC_HPPref_Data::SetGarritanSoloStringsOptimize(bool)` |
+| `0x100374f2c` | 12 | method | hidden | `FC_HPPref_Data::GetDelayGliss() const` |
+| `0x100374f38` | 32 | method | hidden | `FC_HPPref_Data::SetDelayGliss(bool)` |
+| `0x100374f58` | 12 | method | hidden | `FC_HPPref_Data::GetRitardandoBeforeFermata() const` |
+| `0x100374f64` | 32 | method | hidden | `FC_HPPref_Data::SetRitardandoBeforeFermata(bool)` |
+| `0x100374f84` | 12 | method | hidden | `FC_HPPref_Data::GetGarritanSoloStringsAutoVibrato() const` |
+| `0x100374f90` | 32 | method | hidden | `FC_HPPref_Data::SetGarritanSoloStringsAutoVibrato(bool)` |
+| `0x100374fb0` | 12 | method | hidden | `FC_HPPref_Data::GetAttachedToFile() const` |
+| `0x100374fbc` | 20 | method | hidden | `FC_HPPref_Data::SetAttachedToFile(bool)` |
+| `0x100374fd0` | 12 | method | hidden | `FC_HPPref_Data::GetLocked() const` |
+| `0x100374fdc` | 32 | method | hidden | `FC_HPPref_Data::SetLocked(bool)` |
+| `0x100374ffc` | 84 | constructor | hidden | `HPPrefName::HPPrefName(unsigned short)` |
+| `0x100375050` | 64 | destructor | hidden | `TiXmlDocument::~TiXmlDocument()` |
+| `0x100375090` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` |
+| `0x1003750d8` | 44 | library | file-local | `std::length_error::length_error(char const*)` |
+| `0x100375104` | 52 | destructor | hidden | `TreeStructure_Base<humanplayback::TechniqueDefinition, TreeItem_Base<humanplayback::TechniqueDefinition>>::~TreeStructure_Base()` |
+| `0x100375138` | 676 | template instantiation | hidden | `TreeStructure_Base<humanplayback::TechniqueDefinition, TreeItem_Base<humanplayback::TechniqueDefinition>>::duplicateItem(unsigned long)` |
+| `0x1003753dc` | 200 | template instantiation | hidden | `TreeStructure_Base<humanplayback::TechniqueDefinition, TreeItem_Base<humanplayback::TechniqueDefinition>>::getNumChildren(unsigned long) const` |
+| `0x1003754a4` | 400 | template instantiation | hidden | `TreeStructure_Base<humanplayback::TechniqueDefinition, TreeItem_Base<humanplayback::TechniqueDefinition>>::getUniqueName(unsigned long, UniversalString const&) const` |
+| `0x100375634` | 864 | library | hidden | `std::__1::vector<TreeItem_Base<humanplayback::TechniqueDefinition>, std::__1::allocator<TreeItem_Base<humanplayback::TechniqueDefinition>>>::insert(std::__1::__wrap_iter<TreeItem_Base<humanplayback::TechniqueDefinition> const*>, TreeItem_Base<humanplayback::TechniqueDefinition> const&)` |
+| `0x100375994` | 144 | template instantiation | hidden | `TreeStructure_Base<humanplayback::TechniqueDefinition, TreeItem_Base<humanplayback::TechniqueDefinition>>::getParentIDFromUniqueID(unsigned long) const` |
+| `0x100375a24` | 240 | library | hidden | `std::__1::vector<TreeItem_Base<humanplayback::TechniqueDefinition>, std::__1::allocator<TreeItem_Base<humanplayback::TechniqueDefinition>>>::__move_range(TreeItem_Base<humanplayback::TechniqueDefinition>*, TreeItem_Base<humanplayback::TechniqueDefinition>*, TreeItem_Base<humanplayback::TechniqueDefinition>*)` |
+| `0x100375b14` | 224 | library | hidden | `std::__1::vector<TreeItem_Base<humanplayback::TechniqueDefinition>, std::__1::allocator<TreeItem_Base<humanplayback::TechniqueDefinition>>>::__swap_out_circular_buffer(std::__1::__split_buffer<TreeItem_Base<humanplayback::TechniqueDefinition>, std::__1::allocator<TreeItem_Base<humanplayback::TechniqueDefinition>>&>&, TreeItem_Base<humanplayback::TechniqueDefinition>*)` |
+| `0x100375bf4` | 132 | constructor | hidden | `TreeItem_Base<humanplayback::TechniqueDefinition>::TreeItem_Base(TreeItem_Base<humanplayback::TechniqueDefinition> const&)` |
+| `0x100375c78` | 20 | destructor | hidden | `TreeItem_Base<humanplayback::TechniqueDefinition>::~TreeItem_Base()` |
+| `0x100375c8c` | 52 | template instantiation | hidden | `TreeItem_Base<humanplayback::TechniqueDefinition>::clear()` |
+| `0x100375cc0` | 124 | library | hidden | `std::__1::__split_buffer<TreeItem_Base<humanplayback::TechniqueDefinition>, std::__1::allocator<TreeItem_Base<humanplayback::TechniqueDefinition>>&>::__split_buffer(unsigned long, unsigned long, std::__1::allocator<TreeItem_Base<humanplayback::TechniqueDefinition>>&)` |
+| `0x100375d3c` | 324 | constructor | hidden | `TreeStructure_Base<humanplayback::TechniqueDefinition, TreeItem_Base<humanplayback::TechniqueDefinition>>::TreeStructure_Base(TreeStructure_Base<humanplayback::TechniqueDefinition, TreeItem_Base<humanplayback::TechniqueDefinition>> const&)` |
+| `0x100375e80` | 148 | library | hidden | `std::__1::vector<TreeItem_Base<humanplayback::TechniqueDefinition>, std::__1::allocator<TreeItem_Base<humanplayback::TechniqueDefinition>>>::resize(unsigned long)` |
+| `0x100375f14` | 372 | library | hidden | `std::__1::vector<TreeItem_Base<humanplayback::TechniqueDefinition>, std::__1::allocator<TreeItem_Base<humanplayback::TechniqueDefinition>>>::__append(unsigned long)` |
+| `0x100376088` | 144 | library | hidden | `std::__1::vector<TreeItem_Base<humanplayback::TechniqueDefinition>, std::__1::allocator<TreeItem_Base<humanplayback::TechniqueDefinition>>>::__swap_out_circular_buffer(std::__1::__split_buffer<TreeItem_Base<humanplayback::TechniqueDefinition>, std::__1::allocator<TreeItem_Base<humanplayback::TechniqueDefinition>>&>&)` |
+| `0x100376118` | 112 | template instantiation | hidden | `TreeStructure_Base<humanplayback::TechniqueDefinition, TreeItem_Base<humanplayback::TechniqueDefinition>>::setRootContainer()` |
+| `0x100376188` | 276 | library | file-local | `std::__1::vector<TreeItem_Base<humanplayback::TechniqueDefinition>, std::__1::allocator<TreeItem_Base<humanplayback::TechniqueDefinition>>>::push_back(TreeItem_Base<humanplayback::TechniqueDefinition> const&)` |
+| `0x10037629c` | 96 | constructor | hidden | `TreeItem_Base<humanplayback::TechniqueDefinition>::TreeItem_Base()` |
+| `0x1003762fc` | 132 | destructor | hidden | `TreeItem_Base<humanplayback::TechniqueDefinition>::~TreeItem_Base()` |
+| `0x100376380` | 60 | static initializer | file-local | `__GLOBAL__sub_I_HPPreferences.cpp` |

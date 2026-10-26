@@ -1,0 +1,52 @@
+# TextRepeatAssignMarkup.cpp
+
+[Index](../SOURCE-FILES.md) · range 220 of 635 · previous: [RepeatOptions.cpp](219-RepeatOptions.cpp.md) · next: [PrePlogueEngineMidi.cpp](221-PrePlogueEngineMidi.cpp.md)
+
+| Property | Value |
+| --- | --- |
+| Start | `0x1003c820c` |
+| End (exclusive) | `0x1003c9b10` |
+| Bytes | 6,404 |
+| Functions | 30 (30 names) |
+| Static initializer | `__GLOBAL__sub_I_TextRepeatAssignMarkup.cpp` at `0x1003c9a2c`, 228 bytes |
+| Types | static initializer 1, constructor 1, method 22, library 6 |
+| Linkage | hidden 25, file-local 5 |
+| Main owners | `TextRepeatAssign` 21, `std::__1` 4, `TextRepeatAssignTags` 2, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1, `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>` 1 |
+| Cold parts at the end of the code | 0 (0 bytes) |
+
+This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
+
+## Functions in binary order
+
+| Address | Size | Type | Linkage | Symbol |
+| --- | ---: | --- | --- | --- |
+| `0x1003c820c` | 876 | constructor | hidden | `TextRepeatAssignTags::TextRepeatAssignTags()` |
+| `0x1003c8578` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` |
+| `0x1003c8614` | 80 | method | hidden | `TextRepeatAssignTags::GetInstance()` |
+| `0x1003c8664` | 148 | method | hidden | `TextRepeatAssign::LoadMask(TextRepeatAssign&, short, short, short)` |
+| `0x1003c86f8` | 108 | method | hidden | `TextRepeatAssign::GetTextRepeatAssignSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, bool)` |
+| `0x1003c8764` | 56 | method | hidden | `TextRepeatAssign::SetHorzPos(TextRepeatAssign&, TextRepeatAssign&, MarkupElement const&)` |
+| `0x1003c879c` | 52 | method | hidden | `TextRepeatAssign::SetActuate(TextRepeatAssign&, TextRepeatAssign&, MarkupElement const&)` |
+| `0x1003c87d0` | 52 | method | hidden | `TextRepeatAssign::SetTarget(TextRepeatAssign&, TextRepeatAssign&, MarkupElement const&)` |
+| `0x1003c8804` | 52 | method | hidden | `TextRepeatAssign::SetRepnum(TextRepeatAssign&, TextRepeatAssign&, MarkupElement const&)` |
+| `0x1003c8838` | 56 | method | hidden | `TextRepeatAssign::SetVertPos(TextRepeatAssign&, TextRepeatAssign&, MarkupElement const&)` |
+| `0x1003c8870` | 84 | method | hidden | `TextRepeatAssign::SetIndivPlac(TextRepeatAssign&, TextRepeatAssign&, MarkupElement const&)` |
+| `0x1003c88c4` | 60 | method | hidden | `TextRepeatAssign::SetTopStaffOnly(TextRepeatAssign&, TextRepeatAssign&, MarkupElement const&)` |
+| `0x1003c8900` | 60 | method | hidden | `TextRepeatAssign::SetClrOnChange(TextRepeatAssign&, TextRepeatAssign&, MarkupElement const&)` |
+| `0x1003c893c` | 60 | method | hidden | `TextRepeatAssign::SetMultiActuate(TextRepeatAssign&, TextRepeatAssign&, MarkupElement const&)` |
+| `0x1003c8978` | 112 | method | hidden | `TextRepeatAssign::SetAction(TextRepeatAssign&, TextRepeatAssign&, MarkupElement const&)` |
+| `0x1003c89e8` | 60 | method | hidden | `TextRepeatAssign::SetAutoUpdate(TextRepeatAssign&, TextRepeatAssign&, MarkupElement const&)` |
+| `0x1003c8a24` | 112 | method | hidden | `TextRepeatAssign::SetTrigger(TextRepeatAssign&, TextRepeatAssign&, MarkupElement const&)` |
+| `0x1003c8a94` | 60 | method | hidden | `TextRepeatAssign::SetJmpIgnore(TextRepeatAssign&, TextRepeatAssign&, MarkupElement const&)` |
+| `0x1003c8ad0` | 60 | method | hidden | `TextRepeatAssign::SetHidden(TextRepeatAssign&, TextRepeatAssign&, MarkupElement const&)` |
+| `0x1003c8b0c` | 52 | method | hidden | `TextRepeatAssign::SetStaffList(TextRepeatAssign&, TextRepeatAssign&, MarkupElement const&)` |
+| `0x1003c8b40` | 1,368 | method | hidden | `TextRepeatAssign::CreateMarkupMap()` |
+| `0x1003c9098` | 40 | library | file-local | `std::__1::map<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(TextRepeatAssign&, TextRepeatAssign&, MarkupElement const&), std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, void (*)(TextRepeatAssign&, TextRepeatAssign&, MarkupElement const&)>>>::~map()` |
+| `0x1003c90c0` | 332 | method | hidden | `TextRepeatAssign::CreateTextRepeatAssign(MarkupElement const&, void*)` |
+| `0x1003c920c` | 136 | method | hidden | `TextRepeatAssign::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` |
+| `0x1003c9294` | 1,468 | method | hidden | `TextRepeatAssign::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, short, short) const` |
+| `0x1003c9850` | 128 | library | file-local | `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::operator()(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` |
+| `0x1003c98d0` | 164 | library | hidden | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(TextRepeatAssign&, TextRepeatAssign&, MarkupElement const&)>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(TextRepeatAssign&, TextRepeatAssign&, MarkupElement const&)>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(TextRepeatAssign&, TextRepeatAssign&, MarkupElement const&)>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(TextRepeatAssign&, TextRepeatAssign&, MarkupElement const&)>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(TextRepeatAssign&, TextRepeatAssign&, MarkupElement const&)>>>::__emplace_unique_key_args<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>, std::__1::tuple<>>(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>&&, std::__1::tuple<>&&)` |
+| `0x1003c9974` | 108 | library | hidden | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(TextRepeatAssign&, TextRepeatAssign&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(TextRepeatAssign&, TextRepeatAssign&, MarkupElement const&)>, void*>>>> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(TextRepeatAssign&, TextRepeatAssign&, MarkupElement const&)>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(TextRepeatAssign&, TextRepeatAssign&, MarkupElement const&)>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(TextRepeatAssign&, TextRepeatAssign&, MarkupElement const&)>>>::__construct_node<std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>, std::__1::tuple<>>(std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>&&, std::__1::tuple<>&&)` |
+| `0x1003c99e0` | 76 | library | file-local | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(TextRepeatAssign&, TextRepeatAssign&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(TextRepeatAssign&, TextRepeatAssign&, MarkupElement const&)>, void*>>>>::~unique_ptr()` |
+| `0x1003c9a2c` | 228 | static initializer | file-local | `__GLOBAL__sub_I_TextRepeatAssignMarkup.cpp` |

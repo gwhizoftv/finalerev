@@ -1,0 +1,291 @@
+# MusView.mm
+
+[Index](../SOURCE-FILES.md) · range 27 of 635 · previous: [MCPreferences.mm](026-MCPreferences.mm.md) · next: [FINDLG.CPP](028-FINDLG.CPP.md)
+
+| Property | Value |
+| --- | --- |
+| Start | `0x100073170` |
+| End (exclusive) | `0x10007dac0` |
+| Bytes | 43,344 |
+| Functions | 259 (259 names) |
+| Static initializer | `__GLOBAL__sub_I_MusView.mm` at `0x10007d870`, 592 bytes |
+| Types | static initializer 1, constructor 2, destructor 16, method 14, operator 1, C++ function 4, C function 4, Objective-C method 188, template instantiation 2, library 27 |
+| Linkage | hidden 61, file-local 198 |
+| Main owners | `MusView` 183, (unqualified) 9, `ftool::FinaleTool` 7, `DragAndDropOverlayDrawing` 6, `std::__1::__tree<std::__1::__value_type<EPAGERANGE, std::__1::shared_ptr<edraw::EPageMgr>>, std::__1::__map_value_compare<EPAGERANGE, std::__1::__value_type<EPAGERANGE, std::__1::shared_ptr<edraw::EPageMgr>>, std::__1::less<EPAGERANGE>, true>, std::__1::allocator<std::__1::__value_type<EPAGERANGE, std::__1::shared_ptr<edraw::EPageMgr>>>>` 6 |
+| Cold parts at the end of the code | 3 (108 bytes) |
+
+This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
+
+## Functions in binary order
+
+| Address | Size | Type | Linkage | Symbol |
+| --- | ---: | --- | --- | --- |
+| `0x100073170` | 972 | method | hidden | `EnigmaDrawingStuffSaver::DrawingStuffSave(MusView*)` |
+| `0x10007353c` | 172 | method | hidden | `EnigmaDrawingStuffSaver::DrawingStuffRestore()` |
+| `0x1000735e8` | 12 | Objective-C method | file-local | `+[MusView usesResponsiveScrollingForPageViewStyle]` |
+| `0x1000735f4` | 12 | Objective-C method | file-local | `+[MusView setUsesResponsiveScrollingForPageViewStyle:]` |
+| `0x100073600` | 740 | Objective-C method | file-local | `-[MusView initWithFrame:]` |
+| `0x1000738e4` | 740 | Objective-C method | file-local | `-[MusView initWithCoder:]` |
+| `0x100073bc8` | 480 | Objective-C method | file-local | `-[MusView dealloc]` |
+| `0x100073da8` | 316 | Objective-C method | file-local | `-[MusView setupOverlay]` |
+| `0x100073ee4` | 548 | Objective-C method | file-local | `-[MusView awakeFromNib]` |
+| `0x100074108` | 48 | Objective-C method | file-local | `-[MusView getOverlayWindowMusView]` |
+| `0x100074138` | 212 | Objective-C method | file-local | `-[MusView viewWillMoveToWindow:]` |
+| `0x10007420c` | 56 | Objective-C method | file-local | `-[MusView getDragRgn]` |
+| `0x100074244` | 64 | Objective-C method | file-local | `-[MusView setDragRgn:]` |
+| `0x100074284` | 8 | Objective-C method | file-local | `-[MusView acceptsFirstResponder]` |
+| `0x10007428c` | 84 | Objective-C method | file-local | `-[MusView home:ofPage:]` |
+| `0x1000742e0` | 68 | Objective-C method | file-local | `-[MusView lineUpDown:]` |
+| `0x100074324` | 68 | Objective-C method | file-local | `-[MusView lineLeftRight:]` |
+| `0x100074368` | 68 | Objective-C method | file-local | `-[MusView pageUpDown:]` |
+| `0x1000743ac` | 68 | Objective-C method | file-local | `-[MusView pagePrevNext:]` |
+| `0x1000743f0` | 68 | Objective-C method | file-local | `-[MusView pageLeftRight:]` |
+| `0x100074434` | 408 | Objective-C method | file-local | `-[MusView adjustScroll:]` |
+| `0x1000745cc` | 112 | Objective-C method | file-local | `-[MusView keyDown:]` |
+| `0x10007463c` | 120 | Objective-C method | file-local | `-[MusView keyDownForNonEditText:]` |
+| `0x1000746b4` | 44 | Objective-C method | file-local | `-[MusView hasOpenEditText]` |
+| `0x1000746e0` | 548 | Objective-C method | file-local | `-[MusView insertText:replacementRange:]` |
+| `0x100074904` | 84 | method | hidden | `ftool::FinaleTool::DoKeyDown(TM_KEYDOWN_DATA const&)` |
+| `0x100074958` | 4 | destructor | hidden | `TM_KEYDOWN_DATA::~TM_KEYDOWN_DATA()` |
+| `0x10007495c` | 52 | Objective-C method | file-local | `-[MusView doCommandBySelector:]` |
+| `0x100074990` | 56 | Objective-C method | file-local | `-[MusView moveRight:]` |
+| `0x1000749c8` | 56 | Objective-C method | file-local | `-[MusView moveLeft:]` |
+| `0x100074a00` | 56 | Objective-C method | file-local | `-[MusView moveUp:]` |
+| `0x100074a38` | 56 | Objective-C method | file-local | `-[MusView moveUpAndModifySelection:]` |
+| `0x100074a70` | 56 | Objective-C method | file-local | `-[MusView moveDown:]` |
+| `0x100074aa8` | 56 | Objective-C method | file-local | `-[MusView moveDownAndModifySelection:]` |
+| `0x100074ae0` | 56 | Objective-C method | file-local | `-[MusView moveToEndOfDocument:]` |
+| `0x100074b18` | 56 | Objective-C method | file-local | `-[MusView moveToBeginningOfDocument:]` |
+| `0x100074b50` | 56 | Objective-C method | file-local | `-[MusView moveToEndOfDocumentAndModifySelection:]` |
+| `0x100074b88` | 56 | Objective-C method | file-local | `-[MusView moveToBeginningOfDocumentAndModifySelection:]` |
+| `0x100074bc0` | 56 | Objective-C method | file-local | `-[MusView moveWordRight:]` |
+| `0x100074bf8` | 56 | Objective-C method | file-local | `-[MusView moveWordLeft:]` |
+| `0x100074c30` | 56 | Objective-C method | file-local | `-[MusView moveRightAndModifySelection:]` |
+| `0x100074c68` | 56 | Objective-C method | file-local | `-[MusView moveLeftAndModifySelection:]` |
+| `0x100074ca0` | 56 | Objective-C method | file-local | `-[MusView moveWordRightAndModifySelection:]` |
+| `0x100074cd8` | 56 | Objective-C method | file-local | `-[MusView moveWordLeftAndModifySelection:]` |
+| `0x100074d10` | 56 | Objective-C method | file-local | `-[MusView moveToLeftEndOfLine:]` |
+| `0x100074d48` | 56 | Objective-C method | file-local | `-[MusView moveToRightEndOfLine:]` |
+| `0x100074d80` | 56 | Objective-C method | file-local | `-[MusView moveToLeftEndOfLineAndModifySelection:]` |
+| `0x100074db8` | 56 | Objective-C method | file-local | `-[MusView moveToRightEndOfLineAndModifySelection:]` |
+| `0x100074df0` | 56 | Objective-C method | file-local | `-[MusView insertTab:]` |
+| `0x100074e28` | 56 | Objective-C method | file-local | `-[MusView insertBacktab:]` |
+| `0x100074e60` | 56 | Objective-C method | file-local | `-[MusView insertNewline:]` |
+| `0x100074e98` | 56 | Objective-C method | file-local | `-[MusView deleteForward:]` |
+| `0x100074ed0` | 56 | Objective-C method | file-local | `-[MusView deleteBackward:]` |
+| `0x100074f08` | 104 | Objective-C method | file-local | `-[MusView cancelOperation:]` |
+| `0x100074f70` | 532 | Objective-C method | file-local | `-[MusView setMarkedText:selectedRange:replacementRange:]` |
+| `0x100075184` | 148 | Objective-C method | file-local | `-[MusView unmarkText]` |
+| `0x100075218` | 68 | Objective-C method | file-local | `-[MusView selectedRange]` |
+| `0x10007525c` | 20 | Objective-C method | file-local | `-[MusView markedRange]` |
+| `0x100075270` | 28 | Objective-C method | file-local | `-[MusView hasMarkedText]` |
+| `0x10007528c` | 8 | Objective-C method | file-local | `-[MusView attributedSubstringForProposedRange:actualRange:]` |
+| `0x100075294` | 20 | Objective-C method | file-local | `-[MusView validAttributesForMarkedText]` |
+| `0x1000752a8` | 240 | Objective-C method | file-local | `-[MusView firstRectForCharacterRange:actualRange:]` |
+| `0x100075398` | 260 | Objective-C method | file-local | `-[MusView characterIndexForPoint:]` |
+| `0x10007549c` | 156 | Objective-C method | file-local | `-[MusView keyUp:]` |
+| `0x100075538` | 84 | method | hidden | `ftool::FinaleTool::DoKeyUp(TM_KEYDOWN_DATA const&)` |
+| `0x10007558c` | 12 | Objective-C method | file-local | `-[MusView mouseEntered:]` |
+| `0x100075598` | 12 | Objective-C method | file-local | `-[MusView cursorUpdate:]` |
+| `0x1000755a4` | 200 | Objective-C method | file-local | `-[MusView flagsChanged:]` |
+| `0x10007566c` | 12 | Objective-C method | file-local | `-[MusView mouseMoved:]` |
+| `0x100075678` | 72 | Objective-C method | file-local | `-[MusView mouseExited:]` |
+| `0x1000756c0` | 792 | Objective-C method | file-local | `-[MusView mouseDown:]` |
+| `0x1000759d8` | 460 | Objective-C method | file-local | `-[MusView scrollWheel:]` |
+| `0x100075ba4` | 576 | Objective-C method | file-local | `-[MusView doHandGrabberClick:]` |
+| `0x100075de4` | 1,604 | Objective-C method | file-local | `-[MusView mouseDragged:]` |
+| `0x100076428` | 132 | operator | hidden | `FinVector<EHRECT>::operator[](int)` |
+| `0x1000764ac` | 60 | destructor | hidden | `FinVector<EHRECT>::~FinVector()` |
+| `0x1000764e8` | 744 | Objective-C method | file-local | `-[MusView pasteboard:item:provideDataForType:]` |
+| `0x1000767d0` | 4 | destructor | hidden | `LIBFILE::~LIBFILE()` |
+| `0x1000767d4` | 16 | Objective-C method | file-local | `-[MusView draggingSession:sourceOperationMaskForDraggingContext:]` |
+| `0x1000767e4` | 8 | Objective-C method | file-local | `-[MusView ignoreModifierKeysForDraggingSession:]` |
+| `0x1000767ec` | 380 | Objective-C method | file-local | `-[MusView draggingEntered:]` |
+| `0x100076968` | 1,636 | Objective-C method | file-local | `-[MusView draggingUpdated:]` |
+| `0x100076fcc` | 368 | C++ function | file-local | `(anonymous namespace)::NSDataToFinRegion(NSData*)` |
+| `0x10007713c` | 68 | method | hidden | `DragAndDropOverlayDrawing::SetBoxes(FinVector<EHRECT> const&, std::__1::vector<bool, std::__1::allocator<bool>> const&)` |
+| `0x100077180` | 80 | Objective-C method | file-local | `-[MusView draggingExited:]` |
+| `0x1000771d0` | 148 | Objective-C method | file-local | `-[MusView draggingEnded:]` |
+| `0x100077264` | 8 | Objective-C method | file-local | `-[MusView prepareForDragOperation:]` |
+| `0x10007726c` | 1,768 | Objective-C method | file-local | `-[MusView performDragOperation:]` |
+| `0x100077954` | 40 | Objective-C method | file-local | `-[MusView concludeDragOperation:]` |
+| `0x10007797c` | 164 | Objective-C method | file-local | `-[MusView rightMouseDown:]` |
+| `0x100077a20` | 84 | method | hidden | `ftool::FinaleTool::DoRightMouseUp(TM_MOUSECLICK_DATA const&)` |
+| `0x100077a74` | 4 | destructor | hidden | `TM_MOUSECLICK_DATA::~TM_MOUSECLICK_DATA()` |
+| `0x100077a78` | 64 | Objective-C method | file-local | `-[MusView mouseUp:]` |
+| `0x100077ab8` | 952 | Objective-C method | file-local | `-[MusView boundsDidChangeNotification:]` |
+| `0x100077e70` | 84 | method | hidden | `ftool::FinaleTool::DoScroll(bool)` |
+| `0x100077ec4` | 820 | Objective-C method | file-local | `-[MusView scrollTimerHandler:]` |
+| `0x1000781f8` | 12 | Objective-C method | file-local | `-[MusView frameDidChangeNotification:]` |
+| `0x100078204` | 756 | Objective-C method | file-local | `-[MusView syncLayersFrameToVisibleView]` |
+| `0x1000784f8` | 556 | Objective-C method | file-local | `-[MusView fixCursor:]` |
+| `0x100078724` | 84 | method | hidden | `ftool::FinaleTool::DoSetCursor(EHPOINT const&)` |
+| `0x100078778` | 8 | Objective-C method | file-local | `-[MusView isFlipped]` |
+| `0x100078780` | 208 | Objective-C method | file-local | `-[MusView setMainLayerNeedsDisplay:]` |
+| `0x100078850` | 24 | Objective-C method | file-local | `-[MusView hasOverlayFinDragger]` |
+| `0x100078868` | 16 | Objective-C method | file-local | `-[MusView setOverlayFinDragger:]` |
+| `0x100078878` | 124 | Objective-C method | file-local | `-[MusView addOverlayDrawHelper:]` |
+| `0x1000788f4` | 116 | Objective-C method | file-local | `-[MusView removeOverlayDrawHelper:]` |
+| `0x100078968` | 56 | Objective-C method | file-local | `-[MusView setupUpdateMeasureStack:]` |
+| `0x1000789a0` | 56 | Objective-C method | file-local | `-[MusView setupeSTAGEupdateDrawWithInst:andMeas:]` |
+| `0x1000789d8` | 88 | Objective-C method | file-local | `-[MusView setupUpdateEnigmaRegion:]` |
+| `0x100078a30` | 160 | Objective-C method | file-local | `-[MusView clearDrawCounts]` |
+| `0x100078ad0` | 68 | Objective-C method | file-local | `-[MusView clearEPageMgrCache]` |
+| `0x100078b14` | 484 | Objective-C method | file-local | `-[MusView getCachedEPageMgrForPageRange:]` |
+| `0x100078cf8` | 44 | Objective-C method | file-local | `-[MusView areDisplayCallsSynchronous]` |
+| `0x100078d24` | 68 | Objective-C method | file-local | `-[MusView forceDrawMessagesIfNeeded]` |
+| `0x100078d68` | 216 | Objective-C method | file-local | `-[MusView forceDrawMessages]` |
+| `0x100078e40` | 128 | Objective-C method | file-local | `-[MusView display]` |
+| `0x100078ec0` | 176 | Objective-C method | file-local | `-[MusView displayRect:]` |
+| `0x100078f70` | 120 | Objective-C method | file-local | `-[MusView setNeedsDisplay:]` |
+| `0x100078fe8` | 160 | Objective-C method | file-local | `-[MusView setNeedsDisplayInRect:]` |
+| `0x100079088` | 396 | Objective-C method | file-local | `-[MusView setFrame:]` |
+| `0x100079214` | 8 | Objective-C method | file-local | `-[MusView isOpaque]` |
+| `0x10007921c` | 8 | Objective-C method | file-local | `+[MusView isCompatibleWithResponsiveScrolling]` |
+| `0x100079224` | 52 | Objective-C method | file-local | `-[MusView prepareContentInRect:]` |
+| `0x100079258` | 116 | Objective-C method | file-local | `-[MusView viewWillStartLiveScroll:]` |
+| `0x1000792cc` | 68 | Objective-C method | file-local | `-[MusView killScrollEndedTimer]` |
+| `0x100079310` | 148 | Objective-C method | file-local | `-[MusView startScrollEndedTimer:]` |
+| `0x1000793a4` | 128 | Objective-C method | file-local | `-[MusView scrollEndedTimerCallback:]` |
+| `0x100079424` | 116 | C++ function | file-local | `CGRectToEHRECT(CGRect&)` |
+| `0x100079498` | 216 | Objective-C method | file-local | `-[MusView viewDidEndLiveScroll:]` |
+| `0x100079570` | 732 | Objective-C method | file-local | `-[MusView drawLayer:inContext:]` |
+| `0x10007984c` | 440 | Objective-C method | file-local | `-[MusView drawCaret:]` |
+| `0x100079a04` | 1,672 | Objective-C method | file-local | `-[MusView drawOverlay:]` |
+| `0x10007a08c` | 160 | Objective-C method | file-local | `-[MusView okayToDraw]` |
+| `0x10007a12c` | 800 | Objective-C method | file-local | `-[MusView drawRect:]` |
+| `0x10007a44c` | 12 | Objective-C method | file-local | `-[MusView getCGBounds]` |
+| `0x10007a458` | 36 | Objective-C method | file-local | `-[MusView getCGVisibleRect]` |
+| `0x10007a47c` | 68 | Objective-C method | file-local | `-[MusView getEHRECTBounds]` |
+| `0x10007a4c0` | 68 | Objective-C method | file-local | `-[MusView getEHRECTVisibleRect]` |
+| `0x10007a504` | 100 | Objective-C method | file-local | `-[MusView getEHPOINTMouseLocation]` |
+| `0x10007a568` | 160 | Objective-C method | file-local | `-[MusView isFirstMainEnigmaDraw]` |
+| `0x10007a608` | 372 | Objective-C method | file-local | `-[MusView isFirstDraw]` |
+| `0x10007a77c` | 96 | Objective-C method | file-local | `-[MusView resetDrawCountsToFirstDraw]` |
+| `0x10007a7dc` | 1,688 | Objective-C method | file-local | `-[MusView drawInCGContext:withDirtyRect:]` |
+| `0x10007ae74` | 84 | method | hidden | `ftool::FinaleTool::DoPreUpdate(ftool::UPDATE_MODE)` |
+| `0x10007aec8` | 76 | method | hidden | `ftool::FinaleTool::DoPostUpdate()` |
+| `0x10007af14` | 508 | Objective-C method | file-local | `-[MusView drawOverlayBackground:]` |
+| `0x10007b110` | 192 | Objective-C method | file-local | `-[MusView debugDrawX:inContext:]` |
+| `0x10007b1d0` | 48 | Objective-C method | file-local | `-[MusView getMusicDocument]` |
+| `0x10007b200` | 36 | Objective-C method | file-local | `-[MusView getDocumentID]` |
+| `0x10007b224` | 68 | Objective-C method | file-local | `-[MusView beginRegionClearedState]` |
+| `0x10007b268` | 60 | Objective-C method | file-local | `-[MusView endRegionClearedState]` |
+| `0x10007b2a4` | 12 | Objective-C method | file-local | `-[MusView magnifyWithEventBegan]` |
+| `0x10007b2b0` | 128 | Objective-C method | file-local | `-[MusView magnifyWithEventEnded]` |
+| `0x10007b330` | 584 | Objective-C method | file-local | `-[MusView magnifyWithEvent:]` |
+| `0x10007b578` | 268 | Objective-C method | file-local | `-[MusView magnifyTimerProc:]` |
+| `0x10007b684` | 596 | Objective-C method | file-local | `-[MusView magnifyViewBy:forEvent:]` |
+| `0x10007b8d8` | 332 | Objective-C method | file-local | `-[MusView isBeatChartOrSplitPointOpen]` |
+| `0x10007ba24` | 292 | Objective-C method | file-local | `-[MusView defineStaffSet:]` |
+| `0x10007bb48` | 568 | Objective-C method | file-local | `-[MusView useStaffSet:]` |
+| `0x10007bd80` | 4 | Objective-C method | file-local | `-[MusView shouldDelayWindowOrderingForEvent:]` |
+| `0x10007bd84` | 4 | Objective-C method | file-local | `-[MusView acceptsFirstMouse:]` |
+| `0x10007bd88` | 20 | Objective-C method | file-local | `-[MusView mouseIsInSubview]` |
+| `0x10007bd9c` | 16 | Objective-C method | file-local | `-[MusView setMouseIsInSubview:]` |
+| `0x10007bdac` | 20 | Objective-C method | file-local | `-[MusView baselineGuidePos]` |
+| `0x10007bdc0` | 20 | Objective-C method | file-local | `-[MusView setBaselineGuidePos:]` |
+| `0x10007bdd4` | 20 | Objective-C method | file-local | `-[MusView setMarkedRange:]` |
+| `0x10007bde8` | 20 | Objective-C method | file-local | `-[MusView skipNextLeftMouseDown]` |
+| `0x10007bdfc` | 16 | Objective-C method | file-local | `-[MusView setSkipNextLeftMouseDown:]` |
+| `0x10007be0c` | 16 | Objective-C method | file-local | `-[MusView myPlaybackCursor]` |
+| `0x10007be1c` | 12 | Objective-C method | file-local | `-[MusView setMyPlaybackCursor:]` |
+| `0x10007be28` | 64 | Objective-C method | file-local | `-[MusView lastDirtyRect]` |
+| `0x10007be68` | 64 | Objective-C method | file-local | `-[MusView setLastDirtyRect:]` |
+| `0x10007bea8` | 20 | Objective-C method | file-local | `-[MusView inLiveScroll]` |
+| `0x10007bebc` | 16 | Objective-C method | file-local | `-[MusView setInLiveScroll:]` |
+| `0x10007becc` | 20 | Objective-C method | file-local | `-[MusView inLiveHorzScrollForScrolViewStyle]` |
+| `0x10007bee0` | 16 | Objective-C method | file-local | `-[MusView setInLiveHorzScrollForScrolViewStyle:]` |
+| `0x10007bef0` | 16 | Objective-C method | file-local | `-[MusView drawCountSinceLastDrawRequest]` |
+| `0x10007bf00` | 16 | Objective-C method | file-local | `-[MusView setDrawCountSinceLastDrawRequest:]` |
+| `0x10007bf10` | 16 | Objective-C method | file-local | `-[MusView drawCount_VisibleFullDraw]` |
+| `0x10007bf20` | 16 | Objective-C method | file-local | `-[MusView setDrawCount_VisibleFullDraw:]` |
+| `0x10007bf30` | 16 | Objective-C method | file-local | `-[MusView drawCount_PartialVisibleDraw]` |
+| `0x10007bf40` | 16 | Objective-C method | file-local | `-[MusView setDrawCount_PartialVisibleDraw:]` |
+| `0x10007bf50` | 16 | Objective-C method | file-local | `-[MusView drawCount_SinglePageCaching]` |
+| `0x10007bf60` | 16 | Objective-C method | file-local | `-[MusView setDrawCount_SinglePageCaching:]` |
+| `0x10007bf70` | 16 | Objective-C method | file-local | `-[MusView drawCount_eSTAGE_update]` |
+| `0x10007bf80` | 16 | Objective-C method | file-local | `-[MusView setDrawCount_eSTAGE_update:]` |
+| `0x10007bf90` | 16 | Objective-C method | file-local | `-[MusView drawCount_UpdateMeasureStack]` |
+| `0x10007bfa0` | 16 | Objective-C method | file-local | `-[MusView setDrawCount_UpdateMeasureStack:]` |
+| `0x10007bfb0` | 16 | Objective-C method | file-local | `-[MusView drawCount_UpdateEnigmaRegion]` |
+| `0x10007bfc0` | 16 | Objective-C method | file-local | `-[MusView setDrawCount_UpdateEnigmaRegion:]` |
+| `0x10007bfd0` | 60 | Objective-C method | file-local | `-[MusView lastTileSizePoints]` |
+| `0x10007c00c` | 60 | Objective-C method | file-local | `-[MusView setLastTileSizePoints:]` |
+| `0x10007c048` | 20 | Objective-C method | file-local | `-[MusView hasPendingDrawMessage]` |
+| `0x10007c05c` | 16 | Objective-C method | file-local | `-[MusView setHasPendingDrawMessage:]` |
+| `0x10007c06c` | 16 | Objective-C method | file-local | `-[MusView lastTileDrawCount]` |
+| `0x10007c07c` | 16 | Objective-C method | file-local | `-[MusView setLastTileDrawCount:]` |
+| `0x10007c08c` | 16 | Objective-C method | file-local | `-[MusView scrollEndedTimer]` |
+| `0x10007c09c` | 16 | Objective-C method | file-local | `-[MusView setScrollEndedTimer:]` |
+| `0x10007c0ac` | 4 | Objective-C method | file-local | `-[MusView .cxx_destruct]` |
+| `0x10007c0b0` | 152 | Objective-C method | file-local | `-[MusView .cxx_construct]` |
+| `0x10007c148` | 8 | Objective-C method | file-local | `+[OverlayWindowContentView isCompatibleWithResponsiveScrolling]` |
+| `0x10007c150` | 8 | Objective-C method | file-local | `-[OverlayWindowContentView isFlipped]` |
+| `0x10007c158` | 312 | Objective-C method | file-local | `-[OverlayWindowContentView drawRect:]` |
+| `0x10007c290` | 16 | Objective-C method | file-local | `-[OverlayWindowContentView musView]` |
+| `0x10007c2a0` | 16 | Objective-C method | file-local | `-[OverlayWindowContentView setMusView:]` |
+| `0x10007c2b0` | 284 | C++ function | hidden | `AllDocumentMusicViewsDo(void (*)(void*, void*), void*)` |
+| `0x10007c3cc` | 452 | C++ function | hidden | `AllWindowsDo(void (*)(void*, void*), void*)` |
+| `0x10007c590` | 4 | destructor | hidden | `TM_KEYDOWN_DATA::~TM_KEYDOWN_DATA()` |
+| `0x10007c594` | 112 | method | hidden | `TM_KEYDOWN_DATA::Clone() const` |
+| `0x10007c604` | 148 | destructor | hidden | `LIBFILE::~LIBFILE()` |
+| `0x10007c698` | 48 | destructor | hidden | `FontSubstList::~FontSubstList()` |
+| `0x10007c6c8` | 20 | destructor | hidden | `LIBFILE::~LIBFILE()` |
+| `0x10007c6dc` | 48 | destructor | hidden | `FinVector<FONTSUBST>::~FinVector()` |
+| `0x10007c70c` | 48 | destructor | hidden | `FinVector<FONTSUBST>::~FinVector()` |
+| `0x10007c73c` | 12 | template instantiation | hidden | `FinVector<FONTSUBST>::SetSize(int)` |
+| `0x10007c748` | 88 | library | hidden | `std::__1::__vector_base<FONTSUBST, std::__1::allocator<FONTSUBST>>::~__vector_base()` |
+| `0x10007c7a0` | 108 | library | hidden | `std::__1::vector<FONTSUBST, std::__1::allocator<FONTSUBST>>::resize(unsigned long)` |
+| `0x10007c80c` | 332 | library | hidden | `std::__1::vector<FONTSUBST, std::__1::allocator<FONTSUBST>>::__append(unsigned long)` |
+| `0x10007c958` | 164 | library | hidden | `std::__1::vector<FONTSUBST, std::__1::allocator<FONTSUBST>>::__swap_out_circular_buffer(std::__1::__split_buffer<FONTSUBST, std::__1::allocator<FONTSUBST>&>&)` |
+| `0x10007c9fc` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` |
+| `0x10007ca44` | 44 | library | file-local | `std::length_error::length_error(char const*)` |
+| `0x10007ca70` | 76 | library | hidden | `std::__1::__split_buffer<FONTSUBST, std::__1::allocator<FONTSUBST>&>::~__split_buffer()` |
+| `0x10007cabc` | 64 | library | hidden | `std::__1::__tree<std::__1::__value_type<unsigned int, short>, std::__1::__map_value_compare<unsigned int, std::__1::__value_type<unsigned int, short>, std::__1::less<unsigned int>, true>, std::__1::allocator<std::__1::__value_type<unsigned int, short>>>::destroy(std::__1::__tree_node<std::__1::__value_type<unsigned int, short>, void*>*)` |
+| `0x10007cafc` | 80 | library | hidden | `std::__1::shared_ptr<ENCODETEXT_DATA>::~shared_ptr()` |
+| `0x10007cb4c` | 4 | destructor | hidden | `DragAndDropOverlayDrawing::~DragAndDropOverlayDrawing()` |
+| `0x10007cb50` | 20 | destructor | hidden | `DragAndDropOverlayDrawing::~DragAndDropOverlayDrawing()` |
+| `0x10007cb64` | 708 | method | hidden | `DragAndDropOverlayDrawing::DrawOverlayObject(MusView*)` |
+| `0x10007ce28` | 8 | method | hidden | `DragAndDropOverlayDrawing::CurrentDocOnly() const` |
+| `0x10007ce30` | 84 | destructor | hidden | `DragAndDropOverlayDrawing::~DragAndDropOverlayDrawing()` |
+| `0x10007ce84` | 144 | library | hidden | `std::__1::vector<bool, std::__1::allocator<bool>>::operator=(std::__1::vector<bool, std::__1::allocator<bool>> const&)` |
+| `0x10007cf14` | 304 | library | hidden | `std::__1::enable_if<__is_cpp17_forward_iterator<EHRECT*>::value && is_constructible<EHRECT, std::__1::iterator_traits<EHRECT*>::reference>::value, void>::type std::__1::vector<EHRECT, std::__1::allocator<EHRECT>>::assign<EHRECT*>(EHRECT*, EHRECT*)` |
+| `0x10007d044` | 68 | library | hidden | `std::__1::vector<EHRECT, std::__1::allocator<EHRECT>>::__vallocate(unsigned long)` |
+| `0x10007d088` | 68 | library | hidden | `std::__1::vector<bool, std::__1::allocator<bool>>::__vallocate(unsigned long)` |
+| `0x10007d0cc` | 220 | constructor | hidden | `LIBFILE::LIBFILE()` |
+| `0x10007d1a8` | 48 | destructor | hidden | `FontSubstList::~FontSubstList()` |
+| `0x10007d1d8` | 4 | destructor | hidden | `TM_MOUSECLICK_DATA::~TM_MOUSECLICK_DATA()` |
+| `0x10007d1dc` | 72 | method | hidden | `TM_MOUSECLICK_DATA::Clone() const` |
+| `0x10007d224` | 144 | constructor | hidden | `TM_MOUSECLICK_DATA::TM_MOUSECLICK_DATA(TM_MOUSECLICK_DATA const&)` |
+| `0x10007d2b4` | 60 | destructor | hidden | `FinVector<EHRECT>::~FinVector()` |
+| `0x10007d2f0` | 12 | template instantiation | hidden | `FinVector<EHRECT>::SetSize(int)` |
+| `0x10007d2fc` | 44 | library | hidden | `std::__1::vector<EHRECT, std::__1::allocator<EHRECT>>::resize(unsigned long)` |
+| `0x10007d328` | 292 | library | hidden | `std::__1::vector<EHRECT, std::__1::allocator<EHRECT>>::__append(unsigned long)` |
+| `0x10007d44c` | 72 | library | hidden | `std::__1::__tree<std::__1::__value_type<EPAGERANGE, std::__1::shared_ptr<edraw::EPageMgr>>, std::__1::__map_value_compare<EPAGERANGE, std::__1::__value_type<EPAGERANGE, std::__1::shared_ptr<edraw::EPageMgr>>, std::__1::less<EPAGERANGE>, true>, std::__1::allocator<std::__1::__value_type<EPAGERANGE, std::__1::shared_ptr<edraw::EPageMgr>>>>::destroy(std::__1::__tree_node<std::__1::__value_type<EPAGERANGE, std::__1::shared_ptr<edraw::EPageMgr>>, void*>*)` |
+| `0x10007d494` | 80 | library | hidden | `std::__1::shared_ptr<edraw::EPageMgr>::~shared_ptr()` |
+| `0x10007d4e4` | 128 | library | hidden | `std::__1::__tree_iterator<std::__1::__value_type<EPAGERANGE, std::__1::shared_ptr<edraw::EPageMgr>>, std::__1::__tree_node<std::__1::__value_type<EPAGERANGE, std::__1::shared_ptr<edraw::EPageMgr>>, void*>*, long> std::__1::__tree<std::__1::__value_type<EPAGERANGE, std::__1::shared_ptr<edraw::EPageMgr>>, std::__1::__map_value_compare<EPAGERANGE, std::__1::__value_type<EPAGERANGE, std::__1::shared_ptr<edraw::EPageMgr>>, std::__1::less<EPAGERANGE>, true>, std::__1::allocator<std::__1::__value_type<EPAGERANGE, std::__1::shared_ptr<edraw::EPageMgr>>>>::find<EPAGERANGE>(EPAGERANGE const&)` |
+| `0x10007d564` | 172 | library | hidden | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<EPAGERANGE, std::__1::shared_ptr<edraw::EPageMgr>>, std::__1::__tree_node<std::__1::__value_type<EPAGERANGE, std::__1::shared_ptr<edraw::EPageMgr>>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<EPAGERANGE, std::__1::shared_ptr<edraw::EPageMgr>>, std::__1::__map_value_compare<EPAGERANGE, std::__1::__value_type<EPAGERANGE, std::__1::shared_ptr<edraw::EPageMgr>>, std::__1::less<EPAGERANGE>, true>, std::__1::allocator<std::__1::__value_type<EPAGERANGE, std::__1::shared_ptr<edraw::EPageMgr>>>>::__emplace_unique_key_args<EPAGERANGE, std::__1::piecewise_construct_t const&, std::__1::tuple<EPAGERANGE const&>, std::__1::tuple<>>(EPAGERANGE const&, std::__1::piecewise_construct_t const&, std::__1::tuple<EPAGERANGE const&>&&, std::__1::tuple<>&&)` |
+| `0x10007d610` | 164 | library | hidden | `std::__1::__tree_node_base<void*>*& std::__1::__tree<std::__1::__value_type<EPAGERANGE, std::__1::shared_ptr<edraw::EPageMgr>>, std::__1::__map_value_compare<EPAGERANGE, std::__1::__value_type<EPAGERANGE, std::__1::shared_ptr<edraw::EPageMgr>>, std::__1::less<EPAGERANGE>, true>, std::__1::allocator<std::__1::__value_type<EPAGERANGE, std::__1::shared_ptr<edraw::EPageMgr>>>>::__find_equal<EPAGERANGE>(std::__1::__tree_end_node<std::__1::__tree_node_base<void*>*>*&, EPAGERANGE const&)` |
+| `0x10007d6b4` | 84 | library | hidden | `std::__1::__tree<std::__1::__value_type<EPAGERANGE, std::__1::shared_ptr<edraw::EPageMgr>>, std::__1::__map_value_compare<EPAGERANGE, std::__1::__value_type<EPAGERANGE, std::__1::shared_ptr<edraw::EPageMgr>>, std::__1::less<EPAGERANGE>, true>, std::__1::allocator<std::__1::__value_type<EPAGERANGE, std::__1::shared_ptr<edraw::EPageMgr>>>>::__insert_node_at(std::__1::__tree_end_node<std::__1::__tree_node_base<void*>*>*, std::__1::__tree_node_base<void*>*&, std::__1::__tree_node_base<void*>*)` |
+| `0x10007d708` | 68 | library | file-local | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<EPAGERANGE, std::__1::shared_ptr<edraw::EPageMgr>>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<EPAGERANGE, std::__1::shared_ptr<edraw::EPageMgr>>, void*>>>>::~unique_ptr()` |
+| `0x10007d74c` | 16 | library | hidden | `std::__1::__shared_ptr_emplace<edraw::EPageMgr, std::__1::allocator<edraw::EPageMgr>>::~__shared_ptr_emplace()` |
+| `0x10007d75c` | 32 | library | hidden | `std::__1::__shared_ptr_emplace<edraw::EPageMgr, std::__1::allocator<edraw::EPageMgr>>::~__shared_ptr_emplace()` |
+| `0x10007d77c` | 12 | library | hidden | `std::__1::__shared_ptr_emplace<edraw::EPageMgr, std::__1::allocator<edraw::EPageMgr>>::__on_zero_shared()` |
+| `0x10007d788` | 4 | library | hidden | `std::__1::__shared_ptr_emplace<edraw::EPageMgr, std::__1::allocator<edraw::EPageMgr>>::__on_zero_shared_weak()` |
+| `0x10007d78c` | 180 | library | hidden | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<EPAGERANGE, std::__1::shared_ptr<edraw::EPageMgr>>, std::__1::__tree_node<std::__1::__value_type<EPAGERANGE, std::__1::shared_ptr<edraw::EPageMgr>>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<EPAGERANGE, std::__1::shared_ptr<edraw::EPageMgr>>, std::__1::__map_value_compare<EPAGERANGE, std::__1::__value_type<EPAGERANGE, std::__1::shared_ptr<edraw::EPageMgr>>, std::__1::less<EPAGERANGE>, true>, std::__1::allocator<std::__1::__value_type<EPAGERANGE, std::__1::shared_ptr<edraw::EPageMgr>>>>::__emplace_unique_key_args<EPAGERANGE, std::__1::pair<EPAGERANGE, std::__1::shared_ptr<edraw::EPageMgr>>>(EPAGERANGE const&, std::__1::pair<EPAGERANGE, std::__1::shared_ptr<edraw::EPageMgr>>&&)` |
+| `0x10007d840` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
+| `0x10007d850` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
+| `0x10007d860` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` |
+| `0x10007d868` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
+| `0x10007d870` | 592 | static initializer | file-local | `__GLOBAL__sub_I_MusView.mm` |
+
+## Cold parts at the end of the code
+
+The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
+
+| Address | Size | Type | Linkage | Symbol |
+| --- | ---: | --- | --- | --- |
+| `0x100b073e8` | 36 | cold clone | file-local | `-[MusView getCachedEPageMgrForPageRange:].cold.1`<br>part of `0x100078b14` |
+| `0x100b0740c` | 36 | cold clone | file-local | `-[MusView drawLayer:inContext:].cold.1`<br>part of `0x100079570` |
+| `0x100b07430` | 36 | cold clone | file-local | `-[MusView useStaffSet:].cold.1`<br>part of `0x10007bb48` |

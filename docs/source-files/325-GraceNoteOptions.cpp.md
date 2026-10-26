@@ -1,0 +1,138 @@
+# GraceNoteOptions.cpp
+
+[Index](../SOURCE-FILES.md) · range 325 of 635 · previous: [EnigmaFileHeaderMarkup.cpp](324-EnigmaFileHeaderMarkup.cpp.md) · next: [MarkupTagMap.cpp](326-MarkupTagMap.cpp.md)
+
+| Property | Value |
+| --- | --- |
+| Start | `0x1005a8b1c` |
+| End (exclusive) | `0x1005ad13c` |
+| Bytes | 17,952 |
+| Functions | 103 (103 names) |
+| Static initializer | `__GLOBAL__sub_I_GraceNoteOptions.cpp` at `0x1005ace48`, 756 bytes |
+| Types | static initializer 1, constructor 7, destructor 2, method 46, operator 1, C++ function 25, C function 4, library 17 |
+| Linkage | hidden 90, file-local 13 |
+| Main owners | (unqualified) 30, `GraceNoteOptions` 21, `FCListBox` 19, `ahLibFConv::ahAudioBufferConverter` 9, `std::__1` 6 |
+| Cold parts at the end of the code | 6 (216 bytes) |
+
+This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
+
+## Functions in binary order
+
+| Address | Size | Type | Linkage | Symbol |
+| --- | ---: | --- | --- | --- |
+| `0x1005a8b1c` | 72 | C++ function | hidden | `ResetListBox(EDLG, short)` |
+| `0x1005a8b64` | 76 | C++ function | hidden | `GetListBoxSelCount(EDLG, short)` |
+| `0x1005a8bb0` | 232 | C++ function | hidden | `GetListBoxSelItems(EDLG, short, short, int*)` |
+| `0x1005a8c98` | 84 | C++ function | hidden | `GetListBoxSelection(EDLG, short)` |
+| `0x1005a8cec` | 48 | C++ function | hidden | `GetListBoxSelection(ECNTL)` |
+| `0x1005a8d1c` | 88 | C++ function | hidden | `SetListBoxSelection(EDLG, short, short)` |
+| `0x1005a8d74` | 220 | C++ function | hidden | `ListBoxSelItemRange(EDLG, short, short, short, bool)` |
+| `0x1005a8e50` | 72 | C++ function | hidden | `ListBoxDeselectAll(EDLG, short)` |
+| `0x1005a8e98` | 240 | C++ function | hidden | `ListBoxSetRedraw(EDLG, short, bool)` |
+| `0x1005a8f88` | 220 | C++ function | hidden | `GetListBoxString(EDLG, short, short, FinUString&)` |
+| `0x1005a9064` | 72 | C++ function | hidden | `GetListBoxCount(EDLG, short)` |
+| `0x1005a90ac` | 220 | C++ function | hidden | `ListBoxDelete(EDLG, short, short, short)` |
+| `0x1005a9188` | 220 | C++ function | hidden | `ListBoxAdd(EDLG, short, short, short)` |
+| `0x1005a9264` | 224 | C++ function | hidden | `SetListBoxItemData(EDLG, short, short, int)` |
+| `0x1005a9344` | 360 | C++ function | hidden | `SetListBoxItemData(ECNTL, short, int)` |
+| `0x1005a94ac` | 88 | C++ function | hidden | `GetListBoxItemData(EDLG, short, short)` |
+| `0x1005a9504` | 252 | C++ function | hidden | `AddListBoxText(EDLG, short, char const*)` |
+| `0x1005a9600` | 184 | C++ function | hidden | `AddListBoxText(EDLG, short, FinUString const&)` |
+| `0x1005a96b8` | 392 | C++ function | hidden | `AddListBoxText(EDLG, short, icu::UnicodeString const&)` |
+| `0x1005a9840` | 184 | C++ function | hidden | `InsertListBoxText(EDLG, short, FinUString const&, short)` |
+| `0x1005a98f8` | 392 | C++ function | hidden | `InsertListBoxText(EDLG, short, icu::UnicodeString const&, short)` |
+| `0x1005a9a80` | 208 | C++ function | hidden | `DeleteListBoxText(EDLG, short, short)` |
+| `0x1005a9b50` | 292 | C++ function | hidden | `InitListBox(EDLG, short)` |
+| `0x1005a9c74` | 240 | C++ function | hidden | `InitViewBasedListBox(EDLG, short)` |
+| `0x1005a9d64` | 292 | C++ function | hidden | `InitNotationViewBasedListBox(EDLG, short)` |
+| `0x1005a9e88` | 64 | method | hidden | `FCListBox::InitListBox()` |
+| `0x1005a9ec8` | 104 | constructor | hidden | `FCListBox::FCListBox(EDLG, short)` |
+| `0x1005a9f30` | 84 | method | hidden | `FCListBox::InitListBox(EDLG, short)` |
+| `0x1005a9f84` | 68 | method | hidden | `FCListBox::AddListBoxText(char const*)` |
+| `0x1005a9fc8` | 68 | method | hidden | `FCListBox::AddListBoxText(FinUString const&)` |
+| `0x1005aa00c` | 72 | method | hidden | `FCListBox::GetListBoxCount() const` |
+| `0x1005aa054` | 88 | method | hidden | `FCListBox::GetListBoxItemData(int) const` |
+| `0x1005aa0ac` | 76 | method | hidden | `FCListBox::GetListBoxSelItems(int, int*) const` |
+| `0x1005aa0f8` | 64 | method | hidden | `FCListBox::GetListBoxSelection() const` |
+| `0x1005aa138` | 72 | method | hidden | `FCListBox::GetListBoxString(short, FinUString&) const` |
+| `0x1005aa180` | 84 | method | hidden | `FCListBox::ListBoxSelItemRange(int, int, bool)` |
+| `0x1005aa1d4` | 68 | method | hidden | `FCListBox::ListBoxSetRedraw(bool)` |
+| `0x1005aa218` | 72 | method | hidden | `FCListBox::ResetListBox()` |
+| `0x1005aa260` | 92 | method | hidden | `FCListBox::SetListBoxItemData(int, int)` |
+| `0x1005aa2bc` | 72 | method | hidden | `FCListBox::SetListBoxSelection(int)` |
+| `0x1005aa304` | 80 | method | hidden | `FCListBox::ListBoxDelete(int, int)` |
+| `0x1005aa354` | 72 | method | hidden | `FCListBox::InsertListBoxText(FinUString const&, short)` |
+| `0x1005aa39c` | 76 | method | hidden | `FCListBox::GetListBoxSelCount() const` |
+| `0x1005aa3e8` | 72 | method | hidden | `FCListBox::ListBoxDeselectAll()` |
+| `0x1005aa430` | 152 | constructor | hidden | `ahLibFConv::ahAudioBuffer::ahAudioBuffer(int, int, float)` |
+| `0x1005aa4c8` | 136 | library | hidden | `std::__1::valarray<float>::resize(unsigned long, float)` |
+| `0x1005aa550` | 4 | constructor | hidden | `ahLibFConv::ahAudioBuffer::ahAudioBuffer(int, int, float)` |
+| `0x1005aa554` | 4 | destructor | hidden | `ahLibFConv::ahAudioBuffer::~ahAudioBuffer()` |
+| `0x1005aa558` | 120 | library | hidden | `std::__1::vector<std::__1::valarray<float>, std::__1::allocator<std::__1::valarray<float>>>::resize(unsigned long)` |
+| `0x1005aa5d0` | 108 | method | hidden | `ahLibFConv::ahAudioBuffer::Initialize(int, int, float)` |
+| `0x1005aa63c` | 104 | method | hidden | `ahLibFConv::ahAudioBuffer::SetMaxFrames(int)` |
+| `0x1005aa6a4` | 88 | constructor | hidden | `ahLibFConv::ahAudioBufferConverter::ahAudioBufferConverter(int, int, float, float)` |
+| `0x1005aa6fc` | 4 | constructor | hidden | `ahLibFConv::ahAudioBufferConverter::ahAudioBufferConverter(int, int, float, float)` |
+| `0x1005aa700` | 4 | destructor | hidden | `ahLibFConv::ahAudioBufferConverter::~ahAudioBufferConverter()` |
+| `0x1005aa704` | 1,092 | method | hidden | `ahLibFConv::ahAudioBufferConverter::FillArrayFromBytes(std::__1::valarray<float>&, unsigned char*, int, int)` |
+| `0x1005aab48` | 1,124 | method | hidden | `ahLibFConv::ahAudioBufferConverter::FillBytesFromArray(std::__1::valarray<float>&, unsigned char*, int, int)` |
+| `0x1005aafac` | 348 | method | hidden | `ahLibFConv::ahAudioBufferConverter::ConvertFromBytes(unsigned char*)` |
+| `0x1005ab108` | 340 | method | hidden | `ahLibFConv::ahAudioBufferConverter::ConvertToBytes(float, unsigned char*)` |
+| `0x1005ab25c` | 772 | method | hidden | `ahLibFConv::ahAudioBufferConverter::FromBytes(ahLibFConv::ahAudioBuffer&, unsigned char*, int, int, int)` |
+| `0x1005ab560` | 640 | method | hidden | `ahLibFConv::ahAudioBufferConverter::ToBytes(ahLibFConv::ahAudioBuffer&, unsigned char*, int, int, int)` |
+| `0x1005ab7e0` | 96 | library | hidden | `std::__1::vector<std::__1::valarray<float>, std::__1::allocator<std::__1::valarray<float>>>::vector(unsigned long)` |
+| `0x1005ab840` | 100 | library | hidden | `std::__1::__vector_base<std::__1::valarray<float>, std::__1::allocator<std::__1::valarray<float>>>::~__vector_base()` |
+| `0x1005ab8a4` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` |
+| `0x1005ab8ec` | 44 | library | file-local | `std::length_error::length_error(char const*)` |
+| `0x1005ab918` | 76 | library | file-local | `void std::__1::allocator_traits<std::__1::allocator<std::__1::valarray<float>>>::destroy<std::__1::valarray<float>, void>(std::__1::allocator<std::__1::valarray<float>>&, std::__1::valarray<float>*)` |
+| `0x1005ab964` | 340 | library | hidden | `std::__1::vector<std::__1::valarray<float>, std::__1::allocator<std::__1::valarray<float>>>::__append(unsigned long)` |
+| `0x1005abab8` | 76 | library | hidden | `std::__1::__split_buffer<std::__1::valarray<float>, std::__1::allocator<std::__1::valarray<float>>&>::~__split_buffer()` |
+| `0x1005abb04` | 188 | library | hidden | `std::__1::valarray<float>::__assign_range(float const*, float const*)` |
+| `0x1005abbc0` | 288 | constructor | hidden | `GraceNoteOptionsTags::GraceNoteOptionsTags()` |
+| `0x1005abce0` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` |
+| `0x1005abd7c` | 80 | method | hidden | `GraceNoteOptionsTags::GetInstance()` |
+| `0x1005abdcc` | 44 | constructor | hidden | `GraceNoteOptions::GraceNoteOptions(GraceNoteOptions const&)` |
+| `0x1005abdf8` | 36 | operator | hidden | `GraceNoteOptions::operator=(GraceNoteOptions const&)` |
+| `0x1005abe1c` | 68 | method | hidden | `GraceNoteOptions::GetGraceNoteOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` |
+| `0x1005abe60` | 44 | method | hidden | `GraceNoteOptions::SetTabGracePerc(GraceNoteOptions&, MarkupElement const&)` |
+| `0x1005abe8c` | 44 | method | hidden | `GraceNoteOptions::SetGracePerc(GraceNoteOptions&, MarkupElement const&)` |
+| `0x1005abeb8` | 44 | method | hidden | `GraceNoteOptions::SetPlaybackDuration(GraceNoteOptions&, MarkupElement const&)` |
+| `0x1005abee4` | 44 | method | hidden | `GraceNoteOptions::SetGraceBackup(GraceNoteOptions&, MarkupElement const&)` |
+| `0x1005abf10` | 12 | method | hidden | `GraceNoteOptions::SetSlashFlaggedGraceNotes(GraceNoteOptions&, MarkupElement const&)` |
+| `0x1005abf1c` | 44 | method | hidden | `GraceNoteOptions::SetGraceSlashWidth(GraceNoteOptions&, MarkupElement const&)` |
+| `0x1005abf48` | 68 | method | hidden | `GraceNoteOptions::Load()` |
+| `0x1005abf8c` | 108 | method | hidden | `GraceNoteOptions::Reset()` |
+| `0x1005abff8` | 76 | method | hidden | `GraceNoteOptions::Save() const` |
+| `0x1005ac044` | 356 | method | hidden | `GraceNoteOptions::InitializeLibIOList() const` |
+| `0x1005ac1a8` | 140 | method | hidden | `GraceNoteOptions::ReadLibRecord(LIBFILE&)` |
+| `0x1005ac234` | 140 | method | hidden | `GraceNoteOptions::WriteLibRecord(LIBFILE&) const` |
+| `0x1005ac2c0` | 236 | method | hidden | `GraceNoteOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` |
+| `0x1005ac3ac` | 296 | method | hidden | `GraceNoteOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` |
+| `0x1005ac4d4` | 612 | method | hidden | `GraceNoteOptions::CreateMarkupMap()` |
+| `0x1005ac738` | 40 | library | file-local | `std::__1::map<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(GraceNoteOptions&, MarkupElement const&), std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, void (*)(GraceNoteOptions&, MarkupElement const&)>>>::~map()` |
+| `0x1005ac760` | 476 | method | hidden | `GraceNoteOptions::CreateGraceNoteOptions(MarkupElement const&, void*)` |
+| `0x1005ac93c` | 208 | method | hidden | `GraceNoteOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` |
+| `0x1005aca0c` | 508 | method | hidden | `GraceNoteOptions::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` |
+| `0x1005acc08` | 52 | library | file-local | `std::__1::__throw_bad_function_call()` |
+| `0x1005acc3c` | 164 | library | hidden | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(GraceNoteOptions&, MarkupElement const&)>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(GraceNoteOptions&, MarkupElement const&)>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(GraceNoteOptions&, MarkupElement const&)>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(GraceNoteOptions&, MarkupElement const&)>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(GraceNoteOptions&, MarkupElement const&)>>>::__emplace_unique_key_args<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>, std::__1::tuple<>>(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>&&, std::__1::tuple<>&&)` |
+| `0x1005acce0` | 108 | library | hidden | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(GraceNoteOptions&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(GraceNoteOptions&, MarkupElement const&)>, void*>>>> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(GraceNoteOptions&, MarkupElement const&)>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(GraceNoteOptions&, MarkupElement const&)>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(GraceNoteOptions&, MarkupElement const&)>>>::__construct_node<std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>, std::__1::tuple<>>(std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>&&, std::__1::tuple<>&&)` |
+| `0x1005acd4c` | 76 | library | file-local | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(GraceNoteOptions&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(GraceNoteOptions&, MarkupElement const&)>, void*>>>>::~unique_ptr()` |
+| `0x1005acd98` | 128 | library | file-local | `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::operator()(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` |
+| `0x1005ace18` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
+| `0x1005ace28` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
+| `0x1005ace38` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` |
+| `0x1005ace40` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
+| `0x1005ace48` | 756 | static initializer | file-local | `__GLOBAL__sub_I_GraceNoteOptions.cpp` |
+
+## Cold parts at the end of the code
+
+The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
+
+| Address | Size | Type | Linkage | Symbol |
+| --- | ---: | --- | --- | --- |
+| `0x100b13a28` | 36 | cold clone | file-local | `GraceNoteOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&) (.cold.1)`<br>part of `0x1005ac2c0` |
+| `0x100b13a4c` | 36 | cold clone | file-local | `GraceNoteOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&) (.cold.1)`<br>part of `0x1005ac3ac` |
+| `0x100b13a70` | 36 | cold clone | file-local | `GraceNoteOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&) (.cold.2)`<br>part of `0x1005ac3ac` |
+| `0x100b13a94` | 36 | cold clone | file-local | `GraceNoteOptions::CreateGraceNoteOptions(MarkupElement const&, void*) (.cold.1)`<br>part of `0x1005ac760` |
+| `0x100b13ab8` | 36 | cold clone | file-local | `GraceNoteOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) (.cold.1)`<br>part of `0x1005ac93c` |
+| `0x100b13adc` | 36 | cold clone | file-local | `GraceNoteOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) (.cold.2)`<br>part of `0x1005ac93c` |

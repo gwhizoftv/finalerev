@@ -1,0 +1,105 @@
+# ChordSuffixMarkup.cpp
+
+[Index](../SOURCE-FILES.md) · range 521 of 635 · previous: [BeatChartMarkup.cpp](520-BeatChartMarkup.cpp.md) · next: [ExpDesignerPage.cpp](522-ExpDesignerPage.cpp.md)
+
+| Property | Value |
+| --- | --- |
+| Start | `0x10087ae88` |
+| End (exclusive) | `0x10087ebf8` |
+| Bytes | 15,728 |
+| Functions | 61 (61 names) |
+| Static initializer | `__GLOBAL__sub_I_ChordSuffixMarkup.cpp` at `0x10087e9d8`, 544 bytes |
+| Types | static initializer 1, constructor 4, method 32, C++ function 7, C function 4, template instantiation 1, library 12 |
+| Linkage | hidden 49, file-local 12 |
+| Main owners | `MULTIMEASREST` 19, `ChordSuffix` 13, (unqualified) 12, `std::__1` 4, `std::__1::__tree<std::__1::__value_type<FinString, ChordSuffix::Suffix_Flags>, std::__1::__map_value_compare<FinString, std::__1::__value_type<FinString, ChordSuffix::Suffix_Flags>, std::__1::less<FinString>, true>, std::__1::allocator<std::__1::__value_type<FinString, ChordSuffix::Suffix_Flags>>>` 4 |
+| Cold parts at the end of the code | 15 (540 bytes) |
+
+This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
+
+## Functions in binary order
+
+| Address | Size | Type | Linkage | Symbol |
+| --- | ---: | --- | --- | --- |
+| `0x10087ae88` | 2,772 | C++ function | hidden | `CreateMultiMeasureRests(PartExtractMode, short, short)` |
+| `0x10087b95c` | 280 | C++ function | hidden | `DeleteMultiMeasureRests(short, short, short*, short*)` |
+| `0x10087ba74` | 236 | C++ function | file-local | `CheckForMeasureItems(short, short, bool&)` |
+| `0x10087bb60` | 96 | method | hidden | `MULTIMEASREST::Save(short) const` |
+| `0x10087bbc0` | 960 | C++ function | hidden | `CheckForFrame(short, short, bool&)` |
+| `0x10087bf80` | 92 | method | hidden | `MULTIMEASREST::Sweep(short&)` |
+| `0x10087bfdc` | 48 | constructor | hidden | `MULTIMEASREST::MULTIMEASREST(short)` |
+| `0x10087c00c` | 20 | method | hidden | `MULTIMEASREST::Delete(short)` |
+| `0x10087c020` | 260 | C++ function | hidden | `FindMultiMeasureRests(short, short, short*, short*)` |
+| `0x10087c124` | 528 | C++ function | hidden | `RefreshMultiMeasureRests(PartExtractMode, short, short, bool, short*)` |
+| `0x10087c334` | 636 | C++ function | hidden | `RefreshMultiMeasureRests(bool)` |
+| `0x10087c5b0` | 28 | constructor | hidden | `MULTIMEASREST::MULTIMEASREST()` |
+| `0x10087c5cc` | 12 | constructor | hidden | `MULTIMEASREST::MULTIMEASREST(char const*)` |
+| `0x10087c5d8` | 16 | method | hidden | `MULTIMEASREST::Load(short)` |
+| `0x10087c5e8` | 96 | method | hidden | `MULTIMEASREST::Load(short, short)` |
+| `0x10087c648` | 84 | method | hidden | `MULTIMEASREST::Save(short, short) const` |
+| `0x10087c69c` | 92 | method | hidden | `MULTIMEASREST::SweepBack(short&)` |
+| `0x10087c6f8` | 16 | method | hidden | `MULTIMEASREST::Exist(short)` |
+| `0x10087c708` | 20 | method | hidden | `MULTIMEASREST::ExistPart(short, short)` |
+| `0x10087c71c` | 140 | method | hidden | `MULTIMEASREST::IsMeasureInAnyRest(short, MULTIMEASREST&, short&)` |
+| `0x10087c7a8` | 8 | method | hidden | `MULTIMEASREST::IsMusicPointInAnyRest(FINMUSICPOINT const&, MULTIMEASREST&, short&)` |
+| `0x10087c7b0` | 484 | method | hidden | `MULTIMEASREST::ReplaceShapes(short, short)` |
+| `0x10087c994` | 264 | method | hidden | `MULTIMEASREST::SearchShapes(short)` |
+| `0x10087ca9c` | 492 | method | hidden | `MULTIMEASREST::ModifyShapes(short, short)` |
+| `0x10087cc88` | 492 | method | hidden | `MULTIMEASREST::SetStretchHorzForShape(short, bool)` |
+| `0x10087ce74` | 468 | method | hidden | `MULTIMEASREST::DeleteShapes(short)` |
+| `0x10087d048` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
+| `0x10087d058` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
+| `0x10087d068` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` |
+| `0x10087d070` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
+| `0x10087d078` | 384 | constructor | hidden | `ChordSuffixTags::ChordSuffixTags()` |
+| `0x10087d1f8` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` |
+| `0x10087d294` | 80 | method | hidden | `ChordSuffixTags::GetInstance()` |
+| `0x10087d2e4` | 288 | method | hidden | `ChordPrefixMarkup::CreateMarkupMap()` |
+| `0x10087d404` | 40 | library | file-local | `std::__1::map<FinString, ChordSuffix::Suffix_Flags, std::__1::less<FinString>, std::__1::allocator<std::__1::pair<FinString const, ChordSuffix::Suffix_Flags>>>::~map()` |
+| `0x10087d42c` | 328 | template instantiation | hidden | `ChordSuffix::Suffix_Flags const MarkupReaderForEnum::GetEnumerationFromMarkupText<std::__1::map<FinString, ChordSuffix::Suffix_Flags, std::__1::less<FinString>, std::__1::allocator<std::__1::pair<FinString const, ChordSuffix::Suffix_Flags>>>, ChordSuffix::Suffix_Flags, FinString>(std::__1::map<FinString, ChordSuffix::Suffix_Flags, std::__1::less<FinString>, std::__1::allocator<std::__1::pair<FinString const, ChordSuffix::Suffix_Flags>>> const&, ChordSuffix::Suffix_Flags const&, FinString const&)` |
+| `0x10087d574` | 116 | method | hidden | `ChordPrefixMarkup::GetMarkupTextFromChordPrefix(ChordSuffix::Suffix_Flags, bool)` |
+| `0x10087d5e8` | 68 | method | hidden | `ChordSuffix::GetChordSuffixSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` |
+| `0x10087d62c` | 60 | method | hidden | `ChordSuffix::SetSuffix(ChordSuffix&, MarkupElement const&)` |
+| `0x10087d668` | 56 | method | hidden | `ChordSuffix::SetFontID(ChordSuffix&, MarkupElement const&)` |
+| `0x10087d6a0` | 56 | method | hidden | `ChordSuffix::SetFontSize(ChordSuffix&, MarkupElement const&)` |
+| `0x10087d6d8` | 48 | method | hidden | `ChordSuffix::SetEfx(ChordSuffix&, MarkupElement const&)` |
+| `0x10087d708` | 44 | method | hidden | `ChordSuffix::SetXdisp(ChordSuffix&, MarkupElement const&)` |
+| `0x10087d734` | 44 | method | hidden | `ChordSuffix::SetYdisp(ChordSuffix&, MarkupElement const&)` |
+| `0x10087d760` | 16 | method | hidden | `ChordSuffix::SetIsNumber(ChordSuffix&, MarkupElement const&)` |
+| `0x10087d770` | 124 | method | hidden | `ChordSuffix::SetPrefix(ChordSuffix&, MarkupElement const&)` |
+| `0x10087d7ec` | 780 | method | hidden | `ChordSuffix::CreateMarkupMap()` |
+| `0x10087daf8` | 40 | library | file-local | `std::__1::map<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(ChordSuffix&, MarkupElement const&), std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, void (*)(ChordSuffix&, MarkupElement const&)>>>::~map()` |
+| `0x10087db20` | 340 | method | hidden | `ChordSuffix::CreateChordSuffix(MarkupElement const&, void*)` |
+| `0x10087dc74` | 140 | method | hidden | `ChordSuffix::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` |
+| `0x10087dd00` | 724 | method | hidden | `ChordSuffix::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short, short) const` |
+| `0x10087dfd4` | 164 | library | hidden | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<FinString, ChordSuffix::Suffix_Flags>, std::__1::__tree_node<std::__1::__value_type<FinString, ChordSuffix::Suffix_Flags>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<FinString, ChordSuffix::Suffix_Flags>, std::__1::__map_value_compare<FinString, std::__1::__value_type<FinString, ChordSuffix::Suffix_Flags>, std::__1::less<FinString>, true>, std::__1::allocator<std::__1::__value_type<FinString, ChordSuffix::Suffix_Flags>>>::__emplace_unique_key_args<FinString, std::__1::piecewise_construct_t const&, std::__1::tuple<FinString const&>, std::__1::tuple<>>(FinString const&, std::__1::piecewise_construct_t const&, std::__1::tuple<FinString const&>&&, std::__1::tuple<>&&)` |
+| `0x10087e078` | 892 | library | hidden | `std::__1::__tree_node_base<void*>*& std::__1::__tree<std::__1::__value_type<FinString, ChordSuffix::Suffix_Flags>, std::__1::__map_value_compare<FinString, std::__1::__value_type<FinString, ChordSuffix::Suffix_Flags>, std::__1::less<FinString>, true>, std::__1::allocator<std::__1::__value_type<FinString, ChordSuffix::Suffix_Flags>>>::__find_equal<FinString>(std::__1::__tree_end_node<std::__1::__tree_node_base<void*>*>*&, FinString const&)` |
+| `0x10087e3f4` | 108 | library | hidden | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<FinString, ChordSuffix::Suffix_Flags>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<FinString, ChordSuffix::Suffix_Flags>, void*>>>> std::__1::__tree<std::__1::__value_type<FinString, ChordSuffix::Suffix_Flags>, std::__1::__map_value_compare<FinString, std::__1::__value_type<FinString, ChordSuffix::Suffix_Flags>, std::__1::less<FinString>, true>, std::__1::allocator<std::__1::__value_type<FinString, ChordSuffix::Suffix_Flags>>>::__construct_node<std::__1::piecewise_construct_t const&, std::__1::tuple<FinString const&>, std::__1::tuple<>>(std::__1::piecewise_construct_t const&, std::__1::tuple<FinString const&>&&, std::__1::tuple<>&&)` |
+| `0x10087e460` | 68 | library | file-local | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<FinString, ChordSuffix::Suffix_Flags>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<FinString, ChordSuffix::Suffix_Flags>, void*>>>>::~unique_ptr()` |
+| `0x10087e4a4` | 856 | library | hidden | `std::__1::__tree_const_iterator<std::__1::__value_type<FinString, ChordSuffix::Suffix_Flags>, std::__1::__tree_node<std::__1::__value_type<FinString, ChordSuffix::Suffix_Flags>, void*>*, long> std::__1::__tree<std::__1::__value_type<FinString, ChordSuffix::Suffix_Flags>, std::__1::__map_value_compare<FinString, std::__1::__value_type<FinString, ChordSuffix::Suffix_Flags>, std::__1::less<FinString>, true>, std::__1::allocator<std::__1::__value_type<FinString, ChordSuffix::Suffix_Flags>>>::find<FinString>(FinString const&) const` |
+| `0x10087e7fc` | 128 | library | file-local | `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::operator()(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` |
+| `0x10087e87c` | 164 | library | hidden | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(ChordSuffix&, MarkupElement const&)>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(ChordSuffix&, MarkupElement const&)>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(ChordSuffix&, MarkupElement const&)>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(ChordSuffix&, MarkupElement const&)>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(ChordSuffix&, MarkupElement const&)>>>::__emplace_unique_key_args<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>, std::__1::tuple<>>(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>&&, std::__1::tuple<>&&)` |
+| `0x10087e920` | 108 | library | hidden | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(ChordSuffix&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(ChordSuffix&, MarkupElement const&)>, void*>>>> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(ChordSuffix&, MarkupElement const&)>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(ChordSuffix&, MarkupElement const&)>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(ChordSuffix&, MarkupElement const&)>>>::__construct_node<std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>, std::__1::tuple<>>(std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>&&, std::__1::tuple<>&&)` |
+| `0x10087e98c` | 76 | library | file-local | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(ChordSuffix&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(ChordSuffix&, MarkupElement const&)>, void*>>>>::~unique_ptr()` |
+| `0x10087e9d8` | 544 | static initializer | file-local | `__GLOBAL__sub_I_ChordSuffixMarkup.cpp` |
+
+## Cold parts at the end of the code
+
+The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
+
+| Address | Size | Type | Linkage | Symbol |
+| --- | ---: | --- | --- | --- |
+| `0x100b1b4c0` | 36 | cold clone | file-local | `CreateMultiMeasureRests(PartExtractMode, short, short) (.cold.1)`<br>part of `0x10087ae88` |
+| `0x100b1b4e4` | 36 | cold clone | file-local | `CreateMultiMeasureRests(PartExtractMode, short, short) (.cold.2)`<br>part of `0x10087ae88` |
+| `0x100b1b508` | 36 | cold clone | file-local | `CreateMultiMeasureRests(PartExtractMode, short, short) (.cold.3)`<br>part of `0x10087ae88` |
+| `0x100b1b52c` | 36 | cold clone | file-local | `RefreshMultiMeasureRests(bool) (.cold.1)`<br>part of `0x10087c334` |
+| `0x100b1b550` | 36 | cold clone | file-local | `RefreshMultiMeasureRests(bool) (.cold.2)`<br>part of `0x10087c334` |
+| `0x100b1b574` | 36 | cold clone | file-local | `RefreshMultiMeasureRests(bool) (.cold.3)`<br>part of `0x10087c334` |
+| `0x100b1b598` | 36 | cold clone | file-local | `MULTIMEASREST::ReplaceShapes(short, short) (.cold.1)`<br>part of `0x10087c7b0` |
+| `0x100b1b5bc` | 36 | cold clone | file-local | `MULTIMEASREST::ReplaceShapes(short, short) (.cold.2)`<br>part of `0x10087c7b0` |
+| `0x100b1b5e0` | 36 | cold clone | file-local | `MULTIMEASREST::SearchShapes(short) (.cold.1)`<br>part of `0x10087c994` |
+| `0x100b1b604` | 36 | cold clone | file-local | `MULTIMEASREST::ModifyShapes(short, short) (.cold.1)`<br>part of `0x10087ca9c` |
+| `0x100b1b628` | 36 | cold clone | file-local | `MULTIMEASREST::ModifyShapes(short, short) (.cold.2)`<br>part of `0x10087ca9c` |
+| `0x100b1b64c` | 36 | cold clone | file-local | `MULTIMEASREST::SetStretchHorzForShape(short, bool) (.cold.1)`<br>part of `0x10087cc88` |
+| `0x100b1b670` | 36 | cold clone | file-local | `MULTIMEASREST::SetStretchHorzForShape(short, bool) (.cold.2)`<br>part of `0x10087cc88` |
+| `0x100b1b694` | 36 | cold clone | file-local | `MULTIMEASREST::DeleteShapes(short) (.cold.1)`<br>part of `0x10087ce74` |
+| `0x100b1b6b8` | 36 | cold clone | file-local | `MULTIMEASREST::DeleteShapes(short) (.cold.2)`<br>part of `0x10087ce74` |

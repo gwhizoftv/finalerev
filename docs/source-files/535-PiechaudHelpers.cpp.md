@@ -1,0 +1,123 @@
+# PiechaudHelpers.cpp
+
+[Index](../SOURCE-FILES.md) · range 535 of 635 · previous: [FCPartVoicingMarkup.cpp](534-FCPartVoicingMarkup.cpp.md) · next: [TPROTS.CPP](536-TPROTS.CPP.md)
+
+| Property | Value |
+| --- | --- |
+| Start | `0x1008baf3c` |
+| End (exclusive) | `0x1008c00d8` |
+| Bytes | 20,892 |
+| Functions | 86 (86 names) |
+| Static initializer | `__GLOBAL__sub_I_PiechaudHelpers.cpp` at `0x1008bfe5c`, 636 bytes |
+| Types | static initializer 1, namespace function 81, C function 4 |
+| Linkage | hidden 81, file-local 5 |
+| Main owners | `piechaud` 81, (unqualified) 5 |
+| Cold parts at the end of the code | 8 (288 bytes) |
+
+This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
+
+## Functions in binary order
+
+| Address | Size | Type | Linkage | Symbol |
+| --- | ---: | --- | --- | --- |
+| `0x1008baf3c` | 120 | namespace function | hidden | `piechaud::GetHostName()` |
+| `0x1008bafb4` | 2,036 | namespace function | hidden | `piechaud::GetStructureSizeFromTag(unsigned int)` |
+| `0x1008bb7a8` | 136 | namespace function | hidden | `piechaud::GetInci(unsigned int, EDataID*)` |
+| `0x1008bb830` | 1,212 | namespace function | hidden | `piechaud::NextEData(unsigned int, EDataID*, int*, short)` |
+| `0x1008bbcec` | 92 | namespace function | hidden | `piechaud::IsSpecialPartExtractionOn()` |
+| `0x1008bbd48` | 12 | namespace function | hidden | `piechaud::DeleteMultiInciOtherRecord(short, unsigned short)` |
+| `0x1008bbd54` | 96 | namespace function | hidden | `piechaud::LoadNextTextExpression(TextExpression*, unsigned short&)` |
+| `0x1008bbdb4` | 112 | namespace function | hidden | `piechaud::LoadNextMeasTextBlock(MeasTextAssign*, short&, short&, short&)` |
+| `0x1008bbe24` | 744 | namespace function | hidden | `piechaud::GetShapeCheckSum(short)` |
+| `0x1008bc10c` | 140 | namespace function | hidden | `piechaud::CheckFrame(short, short, GFHOLD*)` |
+| `0x1008bc198` | 88 | namespace function | hidden | `piechaud::GetTextBlock(short, EDTTextBlock25_4*)` |
+| `0x1008bc1f0` | 144 | namespace function | hidden | `piechaud::ReplaceInAllRawUnicodeBlocks(UniversalString const&, UniversalString const&, unsigned int)` |
+| `0x1008bc280` | 172 | namespace function | hidden | `piechaud::ReplaceInRawUnicodeBlock(UniversalString const&, UniversalString const&, short, unsigned int)` |
+| `0x1008bc32c` | 184 | namespace function | hidden | `piechaud::GetRawUnicodeBlockContent(unsigned short, UniversalString&, unsigned int)` |
+| `0x1008bc3e4` | 128 | namespace function | hidden | `piechaud::SaveRawUnicodeBlockContent(UniversalString const&, short, unsigned int)` |
+| `0x1008bc464` | 112 | namespace function | hidden | `piechaud::CreateRawUnicodeTextBlock(UniversalString const&, unsigned int)` |
+| `0x1008bc4d4` | 96 | namespace function | hidden | `piechaud::CreateRawUnicodeTextBlock(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, unsigned int)` |
+| `0x1008bc534` | 136 | namespace function | hidden | `piechaud::CreateUnicodeTextBlock(EDTTextBlock25_4&, UniversalString const&, unsigned int)` |
+| `0x1008bc5bc` | 132 | namespace function | hidden | `piechaud::CreateUnicodeTextBlock(EDTTextBlock25_4&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, unsigned int)` |
+| `0x1008bc640` | 132 | namespace function | hidden | `piechaud::GetRawUnicodeBlockContent(short, FinUString&, short)` |
+| `0x1008bc6c4` | 148 | namespace function | hidden | `piechaud::GetRawUTF8BlockContent(unsigned short, unsigned int)` |
+| `0x1008bc758` | 200 | namespace function | hidden | `piechaud::GetTextBlockContent(short, FinString&, short)` |
+| `0x1008bc820` | 156 | namespace function | hidden | `piechaud::GetUnicodeTextBlockContent(short, UniversalString&, short)` |
+| `0x1008bc8bc` | 168 | namespace function | hidden | `piechaud::GetStaffSpecsFromInstrument(short, StaffSpec*)` |
+| `0x1008bc964` | 16 | namespace function | hidden | `piechaud::GetMeasSpecs(short, MSPEC*)` |
+| `0x1008bc974` | 232 | namespace function | hidden | `piechaud::SetMeasSpecs(short, MSPEC const*)` |
+| `0x1008bca5c` | 16 | namespace function | hidden | `piechaud::GetSystemSpecs(short, StaffSystemSpec*)` |
+| `0x1008bca6c` | 116 | namespace function | hidden | `piechaud::CheckLayout()` |
+| `0x1008bcae0` | 124 | namespace function | hidden | `piechaud::GetLeftMostSystemMeasureFromMeasure(short)` |
+| `0x1008bcb5c` | 104 | namespace function | hidden | `piechaud::GetMeasureRepeatStatus(short)` |
+| `0x1008bcbc4` | 260 | namespace function | hidden | `piechaud::SetUpdateLayoutPrefs(short, EDTGeneralPrefs27_3*)` |
+| `0x1008bccc8` | 72 | namespace function | hidden | `piechaud::UpdateLayout(short)` |
+| `0x1008bcd10` | 12 | namespace function | hidden | `piechaud::RedrawMusic()` |
+| `0x1008bcd1c` | 120 | namespace function | hidden | `piechaud::DisplayMessage(EWND, UniversalString const&, unsigned short)` |
+| `0x1008bcd94` | 212 | namespace function | hidden | `piechaud::GetSystemFromMeasure(short, bool)` |
+| `0x1008bce68` | 140 | namespace function | hidden | `piechaud::LockLayout(bool)` |
+| `0x1008bcef4` | 124 | namespace function | hidden | `piechaud::LockOneSystem(short, bool)` |
+| `0x1008bcf70` | 80 | namespace function | hidden | `piechaud::ApplyMusicSpacingToSystem(short)` |
+| `0x1008bcfc0` | 180 | namespace function | hidden | `piechaud::UncheckShowExpressionsForParts()` |
+| `0x1008bd074` | 208 | namespace function | hidden | `piechaud::IsCommonTimeAbbreviate()` |
+| `0x1008bd144` | 180 | namespace function | hidden | `piechaud::GetPickUpMeasureValue()` |
+| `0x1008bd1f8` | 352 | namespace function | hidden | `piechaud::SetPickUpMeasureValue(int)` |
+| `0x1008bd358` | 252 | namespace function | hidden | `piechaud::GetPageFromMeasure(short)` |
+| `0x1008bd454` | 76 | namespace function | hidden | `piechaud::GetPageCount()` |
+| `0x1008bd4a0` | 228 | namespace function | hidden | `piechaud::GetFirstMeasureInPage(short)` |
+| `0x1008bd584` | 88 | namespace function | hidden | `piechaud::StartFinaleEdit(UniversalString)` |
+| `0x1008bd5dc` | 64 | namespace function | hidden | `piechaud::GetPercussionNoteType(int, short)` |
+| `0x1008bd61c` | 48 | namespace function | hidden | `piechaud::SetPercussionNoteType(int, short, unsigned short)` |
+| `0x1008bd64c` | 68 | namespace function | hidden | `piechaud::GetMeasureSmarthapeAssignmentID(short, short)` |
+| `0x1008bd690` | 316 | namespace function | hidden | `piechaud::GetCurrentDocWindowUnicodeName()` |
+| `0x1008bd7cc` | 324 | namespace function | hidden | `piechaud::GetSlotName(short, unsigned short, short)` |
+| `0x1008bd910` | 140 | namespace function | hidden | `piechaud::GetUnstyledFinString(FinString const&)` |
+| `0x1008bd99c` | 384 | namespace function | hidden | `piechaud::GetSmallestGroupNameFromSlot(short, unsigned short, short)` |
+| `0x1008bdb1c` | 504 | namespace function | hidden | `piechaud::GetGroupFromSlot(short, unsigned short, short*, short*, DynString*, bool)` |
+| `0x1008bdd14` | 384 | namespace function | hidden | `piechaud::MakeDisplayStr(FinString const&)` |
+| `0x1008bde94` | 1,444 | namespace function | hidden | `piechaud::GuessUniversalInstrumentProperty(short, DynStringArray const&, FINREGION const&)` |
+| `0x1008be438` | 240 | namespace function | hidden | `piechaud::GetInstrumentUniversalID(short)` |
+| `0x1008be528` | 84 | namespace function | hidden | `piechaud::GetSlotKontaktOrAriaLibraryAndPatch(short, unsigned short, DynString&, DynString&)` |
+| `0x1008be57c` | 336 | namespace function | hidden | `piechaud::GetSlotBaseChannel(short, unsigned short, short*, short*, bool*)` |
+| `0x1008be6cc` | 164 | namespace function | hidden | `piechaud::SetUpPropertiesByPatch(UniversalInstrumentProperty&, DynStringArray const&)` |
+| `0x1008be770` | 1,304 | namespace function | hidden | `piechaud::BuildInstrumentStackForAllStaves(InstrumentStack&, DynStringArray&)` |
+| `0x1008bec88` | 176 | namespace function | hidden | `piechaud::PlaceMeasureExpressionInScore(unsigned short, short, int, short, short)` |
+| `0x1008bed38` | 108 | namespace function | hidden | `piechaud::GetIUMasterSlotCount()` |
+| `0x1008beda4` | 76 | namespace function | hidden | `piechaud::SetIUMasterSlotPanValue(short, short)` |
+| `0x1008bedf0` | 352 | namespace function | hidden | `piechaud::FindFreeVirtualChannel(short)` |
+| `0x1008bef50` | 284 | namespace function | hidden | `piechaud::GetVSTslotName(short, DynString&)` |
+| `0x1008bf06c` | 4 | namespace function | hidden | `piechaud::IsVSTplaybackActive()` |
+| `0x1008bf070` | 84 | namespace function | hidden | `piechaud::AddMIDIMeasureRecord(MidiExprs*, short*, short*, short*)` |
+| `0x1008bf0c4` | 416 | namespace function | hidden | `piechaud::GetChannelDeviceName(short, DynString&)` |
+| `0x1008bf264` | 256 | namespace function | hidden | `piechaud::GetHostID()` |
+| `0x1008bf364` | 1,108 | namespace function | hidden | `piechaud::GetChannelKontaktOrAriaLibraryAndPatch(unsigned short, DynString&, DynString&, bool)` |
+| `0x1008bf7b8` | 120 | namespace function | hidden | `piechaud::IsThisChannelAssigned(short)` |
+| `0x1008bf830` | 184 | namespace function | hidden | `piechaud::IsThereApickUpMeasure()` |
+| `0x1008bf8e8` | 172 | namespace function | hidden | `piechaud::GetFinaleSwing()` |
+| `0x1008bf994` | 204 | namespace function | hidden | `piechaud::SetFinaleSwing(short)` |
+| `0x1008bfa60` | 172 | namespace function | hidden | `piechaud::GetFinaleBaseVelocity()` |
+| `0x1008bfb0c` | 168 | namespace function | hidden | `piechaud::GetTextExpressionVerticalDefault(TextExpression*)` |
+| `0x1008bfbb4` | 288 | namespace function | hidden | `piechaud::GetTargetMeasure(short, bool)` |
+| `0x1008bfcd4` | 68 | namespace function | hidden | `piechaud::HasForwardRepeat(short)` |
+| `0x1008bfd18` | 100 | namespace function | hidden | `piechaud::LoadNextExpr(MeasExprAssign*, short&, short&)` |
+| `0x1008bfd7c` | 176 | namespace function | hidden | `piechaud::ConvertNoteToMIDIKeyNumber(ENOTE const&, short)` |
+| `0x1008bfe2c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
+| `0x1008bfe3c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
+| `0x1008bfe4c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` |
+| `0x1008bfe54` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
+| `0x1008bfe5c` | 636 | static initializer | file-local | `__GLOBAL__sub_I_PiechaudHelpers.cpp` |
+
+## Cold parts at the end of the code
+
+The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
+
+| Address | Size | Type | Linkage | Symbol |
+| --- | ---: | --- | --- | --- |
+| `0x100b1bdbc` | 36 | cold clone | file-local | `piechaud::UncheckShowExpressionsForParts() (.cold.1)`<br>part of `0x1008bcfc0` |
+| `0x100b1bde0` | 36 | cold clone | file-local | `piechaud::IsCommonTimeAbbreviate() (.cold.1)`<br>part of `0x1008bd074` |
+| `0x100b1be04` | 36 | cold clone | file-local | `piechaud::IsCommonTimeAbbreviate() (.cold.2)`<br>part of `0x1008bd074` |
+| `0x100b1be28` | 36 | cold clone | file-local | `piechaud::GetPickUpMeasureValue() (.cold.1)`<br>part of `0x1008bd144` |
+| `0x100b1be4c` | 36 | cold clone | file-local | `piechaud::SetPickUpMeasureValue(int) (.cold.1)`<br>part of `0x1008bd1f8` |
+| `0x100b1be70` | 36 | cold clone | file-local | `piechaud::SetPickUpMeasureValue(int) (.cold.2)`<br>part of `0x1008bd1f8` |
+| `0x100b1be94` | 36 | cold clone | file-local | `piechaud::IsThereApickUpMeasure() (.cold.1)`<br>part of `0x1008bf830` |
+| `0x100b1beb8` | 36 | cold clone | file-local | `piechaud::SetFinaleSwing(short) (.cold.1)`<br>part of `0x1008bf994` |

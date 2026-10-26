@@ -41,6 +41,8 @@ Only files that have a static initializer appear, and the symbol does not say
 which functions a file contains, so this is weaker than the debug-map source
 association discussed in [SCORE-MEMORY-GRAPH.md](SCORE-MEMORY-GRAPH.md#what-can-be-recovered-about-the-original-c-organization).
 It does show how Finale's authors spelled some names out.
+[SOURCE-FILES.md](SOURCE-FILES.md) lists every named file with the functions
+that precede its initializer, which is a wider association.
 
 Each row's **Level** applies to its **Meaning** cell:
 

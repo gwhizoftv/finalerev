@@ -1,0 +1,401 @@
+# DYEXPASG.CPP
+
+[Index](../SOURCE-FILES.md) · range 621 of 635 · previous: [VolumeValueMarkup.cpp](620-VolumeValueMarkup.cpp.md) · next: [AugmentationDotOptions.cpp](622-AugmentationDotOptions.cpp.md)
+
+| Property | Value |
+| --- | --- |
+| Start | `0x100aa1e5c` |
+| End (exclusive) | `0x100ab5e98` |
+| Bytes | 81,980 |
+| Functions | 369 (400 names) |
+| Static initializer | `__GLOBAL__sub_I_DYEXPASG.CPP` at `0x100ab5c44`, 596 bytes |
+| Types | static initializer 1, global variable initializer 1, constructor 37, destructor 5, method 108, operator 17, namespace function 2, C++ function 24, library 174 |
+| Linkage | hidden 331, file-local 38 |
+| Main owners | `FinUString` 87, `FinString` 49, `std::__1::basic_regex<char, std::__1::regex_traits<char>>` 45, (unqualified) 26, `std::__1` 21 |
+| Cold parts at the end of the code | 3 (184 bytes) |
+
+This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
+
+## Functions in binary order
+
+| Address | Size | Type | Linkage | Symbol |
+| --- | ---: | --- | --- | --- |
+| `0x100aa1e5c` | 300 | C++ function | hidden | `compare(FinUString const&, FinUString const&)` |
+| `0x100aa1f88` | 80 | method | hidden | `FinUString::c_str(int) const` |
+| `0x100aa1fd8` | 76 | method | hidden | `FinUString::GetStrLength() const` |
+| `0x100aa2024` | 300 | C++ function | hidden | `icompare(FinUString const&, FinUString const&)` |
+| `0x100aa2150` | 300 | C++ function | hidden | `localizedCompare(FinUString const&, FinUString const&)` |
+| `0x100aa227c` | 36 | constructor | hidden | `FinString::FinString(TEXT_ENCODING)` |
+| `0x100aa22a0` | 316 | method | hidden | `FinString::Allocate(int)` |
+| `0x100aa23dc` | 252 | constructor | hidden | `FinString::FinString(char const*, TEXT_ENCODING)` |
+| `0x100aa24d8` | 4 | constructor | hidden | `FinString::FinString(char const*, TEXT_ENCODING)` |
+| `0x100aa24dc` | 300 | constructor | hidden | `FinString::FinString(char const*, int, TEXT_ENCODING)` |
+| `0x100aa2608` | 4 | constructor | hidden | `FinString::FinString(char const*, int, TEXT_ENCODING)` |
+| `0x100aa260c` | 16 | method | hidden | `FinString::FinStringFromUTF8String(unsigned char const*, TEXT_ENCODING)` |
+| `0x100aa261c` | 192 | C++ function | hidden | `FinUString_to_FinString(FinUString const&, TEXT_ENCODING)` |
+| `0x100aa26dc` | 4 | constructor | hidden | `FinUString::FinUString(char16_t const*)` |
+| `0x100aa26e0` | 320 | operator | hidden | `FinString::operator=(FinString const&)` |
+| `0x100aa2820` | 72 | destructor | hidden | `FinString::~FinString()` |
+| `0x100aa2868` | 72 | destructor | hidden | `FinUString::~FinUString()` |
+| `0x100aa28b0` | 300 | constructor | hidden | `FinString::FinString(char16_t const*)` |
+| `0x100aa29dc` | 292 | method | hidden | `FinString::CopyStringChars(FinString const&)` |
+| `0x100aa2b00` | 72 | constructor | hidden | `FinString::FinString(FinString const&)` |
+| `0x100aa2b48` | 108 | constructor | hidden | `FinString::FinString(FinString const&, TEXT_ENCODING)` |
+| `0x100aa2bb4` | 312 | C++ function | file-local | `ReEncodeFinString(FinString&, TEXT_ENCODING)` |
+| `0x100aa2cec` | 4 | constructor | hidden | `FinString::FinString(FinString const&, TEXT_ENCODING)` |
+| `0x100aa2cf0` | 528 | constructor | hidden | `FinString::FinString(__CFString const*, unsigned int, bool)` |
+| `0x100aa2f00` | 4 | constructor | hidden | `FinString::FinString(__CFString const*, unsigned int, bool)` |
+| `0x100aa2f04` | 492 | constructor | hidden | `FinString::FinString(__CFString const*, char const*, unsigned int, bool)` |
+| `0x100aa30f0` | 4 | constructor | hidden | `FinString::FinString(__CFString const*, char const*, unsigned int, bool)` |
+| `0x100aa30f4` | 72 | destructor | hidden | `FinString::~FinString()` |
+| `0x100aa313c` | 124 | method | hidden | `FinString::char_to_String(char, TEXT_ENCODING)` |
+| `0x100aa31b8` | 108 | operator | hidden | `FinString::operator=(char)` |
+| `0x100aa3224` | 60 | method | hidden | `FinString::int_to_String(int, TEXT_ENCODING)` |
+| `0x100aa3260` | 284 | method | hidden | `FinString::FormatString(char const*, ...)` |
+| `0x100aa337c` | 60 | method | hidden | `FinString::unsignedInt_to_String(unsigned int, TEXT_ENCODING)` |
+| `0x100aa33b8` | 60 | method | hidden | `FinString::long_to_String(long, TEXT_ENCODING)` |
+| `0x100aa33f4` | 64 | method | hidden | `FinString::float_to_String(float, TEXT_ENCODING)` |
+| `0x100aa3434` | 64 | method | hidden | `FinString::float_to_ScientificString(float, TEXT_ENCODING)` |
+| `0x100aa3474` | 60 | method | hidden | `FinString::double_to_ScientificString(double, TEXT_ENCODING)` |
+| `0x100aa34b0` | 396 | method | hidden | `FinString::long_to_HexString(long, TEXT_ENCODING, int)` |
+| `0x100aa363c` | 40 | operator | hidden | `FinString::operator+=(char const*)` |
+| `0x100aa3664` | 40 | operator | hidden | `FinString::operator+=(FinString const&)` |
+| `0x100aa368c` | 196 | method | hidden | `FinString::Pos(char const*, int) const` |
+| `0x100aa3750` | 256 | method | hidden | `FinString::Pos(FinString const&, int) const` |
+| `0x100aa3850` | 292 | method | hidden | `FinString::Insert(FinString const&, int)` |
+| `0x100aa3974` | 588 | method | hidden | `FinString::Insert(char const*, int)` |
+| `0x100aa3bc0` | 408 | method | hidden | `FinString::Delete(int, int)` |
+| `0x100aa3d58` | 404 | method | hidden | `FinString::Copy(int, int) const` |
+| `0x100aa3eec` | 60 | operator | hidden | `FinString::operator+=(char)` |
+| `0x100aa3f28` | 324 | method | hidden | `FinString::SubstituteText(FinString const&, FinString const&)` |
+| `0x100aa406c` | 504 | method | hidden | `FinString::SubstituteTextAt(FinString const&, FinString const&, int)` |
+| `0x100aa4264` | 184 | method | hidden | `FinString::NextDelimiter(char const*, int) const` |
+| `0x100aa431c` | 164 | method | hidden | `FinString::LastDelimiter(char const*) const` |
+| `0x100aa43c0` | 316 | method | hidden | `FinString::NextToken(char const*, int&) const` |
+| `0x100aa44fc` | 1,176 | method | hidden | `FinString::SplitRex(FinString const&) const` |
+| `0x100aa4994` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` |
+| `0x100aa4a30` | 124 | method | hidden | `FinString::GetExtensionPos() const` |
+| `0x100aa4aac` | 244 | method | hidden | `FinString::toLower()` |
+| `0x100aa4ba0` | 112 | method | hidden | `FinString::Truncate(int)` |
+| `0x100aa4c10` | 544 | C++ function | hidden | `operator+(FinString const&, FinString const&)` |
+| `0x100aa4e30` | 560 | C++ function | hidden | `operator+(FinString const&, char const*)` |
+| `0x100aa5060` | 568 | C++ function | hidden | `operator+(char const*, FinString const&)` |
+| `0x100aa5298` | 224 | operator | hidden | `FinString::operator=(char const*)` |
+| `0x100aa5378` | 232 | operator | hidden | `FinString::operator=(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` |
+| `0x100aa5460` | 120 | C++ function | hidden | `LoadFinStringFromResource(int, TEXT_ENCODING)` |
+| `0x100aa54d8` | 64 | C++ function | hidden | `FinStringToAHCharString(FinString const&)` |
+| `0x100aa5518` | 20 | C++ function | hidden | `AHCharStringToFinString(ahLibFConv::CharString const&)` |
+| `0x100aa552c` | 260 | constructor | hidden | `ahLibFConv::CharString::CharString(FinString const&)` |
+| `0x100aa5630` | 92 | method | hidden | `ahLibFConv::ahFile::Write(FinString const&)` |
+| `0x100aa568c` | 92 | method | hidden | `ahLibFConv::ahFile::Write(char const*)` |
+| `0x100aa56e8` | 100 | method | hidden | `ahLibFConv::ahFile::WriteLine(FinString const&, ahLibFConv::EOL_TYPE)` |
+| `0x100aa574c` | 532 | method | hidden | `ENIGMAFILE::ReadEnigmaFileLine(FinUString&)` |
+| `0x100aa5960` | 32 | constructor | hidden | `FinUString::FinUString()` |
+| `0x100aa5980` | 236 | operator | hidden | `FinUString::operator=(FinUString const&)` |
+| `0x100aa5a6c` | 112 | operator | hidden | `FinUString::operator+=(unsigned short const*)` |
+| `0x100aa5adc` | 552 | method | hidden | `ENIGMAFILE::ReadEnigmaFileLine(FinString&)` |
+| `0x100aa5d04` | 224 | method | hidden | `ENIGMAFILE::ReadEnigmaFileString(FinString&)` |
+| `0x100aa5de4` | 144 | method | hidden | `ENIGMAFILE::ReadEnigmaFileString(FinUString&)` |
+| `0x100aa5e74` | 268 | method | hidden | `FinUString::Allocate(int)` |
+| `0x100aa5f80` | 148 | method | hidden | `FinUString::str(int)` |
+| `0x100aa6014` | 200 | method | hidden | `ENIGMAFILE::ReadEnigmaFile(FinString&)` |
+| `0x100aa60dc` | 184 | method | hidden | `ENIGMAFILE::WriteEnigmaFileLine(FinUString const&)` |
+| `0x100aa6194` | 340 | method | hidden | `ENIGMAFILE::WriteEnigmaFileLine(FinString const&)` |
+| `0x100aa62e8` | 200 | method | hidden | `ENIGMAFILE::WriteEnigmaFileString(FinString const&)` |
+| `0x100aa63b0` | 224 | method | hidden | `ENIGMAFILE::WriteEnigmaFileString(FinUString const&)` |
+| `0x100aa6490` | 32 | constructor | hidden | `FinUString::FinUString()` |
+| `0x100aa64b0` | 160 | constructor | hidden | `FinUString::FinUString(char const*, TEXT_ENCODING)` |
+| `0x100aa6550` | 112 | method | hidden | `FinUString::CFStringToBuffer(__CFString const*)` |
+| `0x100aa65c0` | 4 | constructor | hidden | `FinUString::FinUString(char const*, TEXT_ENCODING)` |
+| `0x100aa65c4` | 192 | constructor | hidden | `FinUString::FinUString(char const*, int, TEXT_ENCODING)` |
+| `0x100aa6684` | 4 | constructor | hidden | `FinUString::FinUString(char const*, int, TEXT_ENCODING)` |
+| `0x100aa6688` | 168 | constructor | hidden | `FinUString::FinUString(unsigned short const*)` |
+| `0x100aa6730` | 4 | constructor | hidden | `FinUString::FinUString(unsigned short const*)` |
+| `0x100aa6734` | 144 | constructor | hidden | `FinUString::FinUString(unsigned short const*, int)` |
+| `0x100aa67c4` | 4 | constructor | hidden | `FinUString::FinUString(unsigned short const*, int)` |
+| `0x100aa67c8` | 44 | constructor | hidden | `FinUString::FinUString(char, TEXT_ENCODING)` |
+| `0x100aa67f4` | 40 | constructor | hidden | `FinUString::FinUString(unsigned short)` |
+| `0x100aa681c` | 152 | constructor | hidden | `FinUString::FinUString(unsigned int)` |
+| `0x100aa68b4` | 104 | C++ function | hidden | `HardWideToBuf(unsigned int, unsigned short*, int, int&)` |
+| `0x100aa691c` | 4 | constructor | hidden | `FinUString::FinUString(unsigned int)` |
+| `0x100aa6920` | 264 | constructor | hidden | `FinUString::FinUString(wchar_t const*)` |
+| `0x100aa6a28` | 4 | constructor | hidden | `FinUString::FinUString(wchar_t const*)` |
+| `0x100aa6a2c` | 220 | constructor | hidden | `FinUString::FinUString(FinUString const&)` |
+| `0x100aa6b08` | 4 | constructor | hidden | `FinUString::FinUString(FinUString const&)` |
+| `0x100aa6b0c` | 172 | method | hidden | `FinUString::SetFromUnicodeString(icu::UnicodeString const&)` |
+| `0x100aa6bb8` | 132 | method | hidden | `FinUString::Clear()` |
+| `0x100aa6c3c` | 60 | operator | hidden | `FinUString::operator=(char)` |
+| `0x100aa6c78` | 60 | operator | hidden | `FinUString::operator=(unsigned short)` |
+| `0x100aa6cb4` | 152 | operator | hidden | `FinUString::operator=(unsigned int)` |
+| `0x100aa6d4c` | 108 | constructor | hidden | `FinUString::FinUString(__CFString const*)` |
+| `0x100aa6db8` | 4 | constructor | hidden | `FinUString::FinUString(__CFString const*)` |
+| `0x100aa6dbc` | 8 | constructor | hidden | `FinUString::FinUString(HFSUniStr255&)` |
+| `0x100aa6dc4` | 148 | operator | hidden | `FinUString::operator=(unsigned short const*)` |
+| `0x100aa6e58` | 36 | operator | hidden | `FinUString::operator=(__CFString const*)` |
+| `0x100aa6e7c` | 72 | destructor | hidden | `FinUString::~FinUString()` |
+| `0x100aa6ec4` | 72 | destructor | hidden | `FinUString::~FinUString()` |
+| `0x100aa6f0c` | 112 | C++ function | hidden | `LoadFinUStringFromResource(int)` |
+| `0x100aa6f7c` | 192 | C++ function | hidden | `FinString_to_FinUString(FinString const&)` |
+| `0x100aa703c` | 140 | method | hidden | `FinUString::char_to_String(char)` |
+| `0x100aa70c8` | 40 | method | hidden | `FinUString::int_to_String(int)` |
+| `0x100aa70f0` | 228 | method | hidden | `FinUString::FormatString(char const*, ...)` |
+| `0x100aa71d4` | 40 | method | hidden | `FinUString::unsignedInt_to_String(unsigned int)` |
+| `0x100aa71fc` | 40 | method | hidden | `FinUString::long_to_String(long)` |
+| `0x100aa7224` | 40 | method | hidden | `FinUString::long_to_HexString(long)` |
+| `0x100aa724c` | 316 | method | hidden | `FinUString::FormatString(unsigned short const*, ...)` |
+| `0x100aa7388` | 188 | method | hidden | `FinUString::toUpper()` |
+| `0x100aa7444` | 188 | method | hidden | `FinUString::toLower()` |
+| `0x100aa7500` | 284 | method | hidden | `FinUString::GetExtension() const` |
+| `0x100aa761c` | 264 | method | hidden | `FinUString::GetExtensionPos() const` |
+| `0x100aa7724` | 284 | method | hidden | `FinUString::Copy(int, int) const` |
+| `0x100aa7840` | 236 | method | hidden | `FinUString::LastDelimiter(FinUString const&) const` |
+| `0x100aa792c` | 20 | method | hidden | `FinUString::Trim()` |
+| `0x100aa7940` | 256 | method | hidden | `FinUString::TrimLeft()` |
+| `0x100aa7a40` | 252 | method | hidden | `FinUString::TrimRight()` |
+| `0x100aa7b3c` | 264 | method | hidden | `FinUString::Delete(int, int)` |
+| `0x100aa7c44` | 596 | method | hidden | `FinUString::TrimCharsRight(FinUString const&)` |
+| `0x100aa7e98` | 20 | method | hidden | `FinUString::IsEmpty() const` |
+| `0x100aa7eac` | 60 | method | hidden | `FinUString::Pos(FinUString const&, int) const` |
+| `0x100aa7ee8` | 120 | method | hidden | `FinUString::Truncate(int)` |
+| `0x100aa7f60` | 276 | method | hidden | `FinUString::StripWhitespace()` |
+| `0x100aa8074` | 4 | method | hidden | `FinUString::ProcessAmpersandsForUIDisplay()` |
+| `0x100aa8078` | 360 | method | hidden | `FinUString::Insert(unsigned short const*, int)` |
+| `0x100aa81e0` | 164 | operator | hidden | `FinUString::operator+=(FinUString const&)` |
+| `0x100aa8284` | 132 | operator | hidden | `FinUString::operator+=(unsigned short)` |
+| `0x100aa8308` | 180 | operator | hidden | `FinUString::operator+=(unsigned int)` |
+| `0x100aa83bc` | 324 | C++ function | hidden | `operator+(FinUString const&, FinUString const&)` |
+| `0x100aa8500` | 176 | method | hidden | `FinUString::ReverseBytes()` |
+| `0x100aa85b0` | 368 | method | hidden | `FinUString::Pos(unsigned short const*, int) const` |
+| `0x100aa8720` | 252 | method | hidden | `FinUString::DeleteIsolatedSurrogate(int)` |
+| `0x100aa881c` | 60 | method | hidden | `FinUString::Insert(FinUString const&, int)` |
+| `0x100aa8858` | 184 | method | hidden | `FinUString::ReplaceParamText(int, FinUString const&, unsigned short)` |
+| `0x100aa8910` | 440 | method | hidden | `FinUString::ReplaceParamText(int, FinUString const&, FinUString const&)` |
+| `0x100aa8ac8` | 164 | method | hidden | `FinUString::SubstituteText(FinUString const&, FinUString const&)` |
+| `0x100aa8b6c` | 364 | method | hidden | `FinUString::SubstituteTextAt(FinUString const&, FinUString const&, int)` |
+| `0x100aa8cd8` | 220 | method | hidden | `FinUString::NextDelimiter(unsigned short const*, int) const` |
+| `0x100aa8db4` | 248 | method | hidden | `FinUString::NextDelimiter(FinUString const&, int) const` |
+| `0x100aa8eac` | 192 | method | hidden | `FinUString::LastDelimiter(unsigned short const*) const` |
+| `0x100aa8f6c` | 328 | method | hidden | `FinUString::NextDelimiterStr(unsigned short const*, int&) const` |
+| `0x100aa90b4` | 340 | method | hidden | `FinUString::LastDelimiterStr(unsigned short const*) const` |
+| `0x100aa9208` | 504 | method | hidden | `FinUString::Split(FinUString const&) const` |
+| `0x100aa9400` | 244 | library | file-local | `std::__1::vector<FinUString, std::__1::allocator<FinUString>>::push_back(FinUString&&)` |
+| `0x100aa94f4` | 548 | method | hidden | `FinUString::SplitRex(FinUString const&) const` |
+| `0x100aa9718` | 144 | method | hidden | `FinUString::to_int() const` |
+| `0x100aa97a8` | 152 | method | hidden | `FinUString::to_long() const` |
+| `0x100aa9840` | 160 | method | hidden | `FinUString::to_double() const` |
+| `0x100aa98e0` | 180 | method | hidden | `FinUString::to_c_string(unsigned short*, int) const` |
+| `0x100aa9994` | 216 | method | hidden | `FinUString::to_c_string(char*, int, TEXT_ENCODING) const` |
+| `0x100aa9a6c` | 124 | method | hidden | `FinUString::uuid_to_String(boost::uuids::uuid const&)` |
+| `0x100aa9ae8` | 292 | C++ function | hidden | `CFString_to_FinUString(__CFString const* const&)` |
+| `0x100aa9c0c` | 144 | C++ function | hidden | `FinUString_to_CFString(FinUString const&)` |
+| `0x100aa9c9c` | 72 | C++ function | hidden | `HardNextChar(unsigned short const*, int, unsigned int*)` |
+| `0x100aa9ce4` | 164 | C++ function | hidden | `HardNextChar(unsigned char const*, int, unsigned int*)` |
+| `0x100aa9d88` | 256 | C++ function | hidden | `ConvertFirstCharacterOfFinUStringToSingleCharacterWithEncoding(FinUString const&, TEXT_ENCODING)` |
+| `0x100aa9e88` | 232 | C++ function | hidden | `FinUString_to_u16string(FinUString const&)` |
+| `0x100aa9f70` | 272 | C++ function | hidden | `FinUString_to_u32string(FinUString const&)` |
+| `0x100aaa080` | 484 | C++ function | hidden | `FinUString_to_SymbolEncodedFinUString(FinUString const&)` |
+| `0x100aaa264` | 388 | C++ function | hidden | `SymbolEncodedFinUString_to_FinUString(FinUString const&)` |
+| `0x100aaa3e8` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` |
+| `0x100aaa430` | 44 | library | file-local | `std::length_error::length_error(char const*)` |
+| `0x100aaa45c` | 92 | library | hidden | `std::__1::regex_traits<char>::regex_traits()` |
+| `0x100aaa4b8` | 472 | library | hidden | `char const* std::__1::basic_regex<char, std::__1::regex_traits<char>>::__parse<char const*>(char const*, char const*)` |
+| `0x100aaa690` | 76 | library | file-local | `void std::__1::__throw_regex_error<(std::__1::regex_constants::error_type)17>()` |
+| `0x100aaa6dc` | 296 | library | hidden | `char const* std::__1::basic_regex<char, std::__1::regex_traits<char>>::__parse_ecma_exp<char const*>(char const*, char const*)` |
+| `0x100aaa804` | 300 | library | hidden | `char const* std::__1::basic_regex<char, std::__1::regex_traits<char>>::__parse_basic_reg_exp<char const*>(char const*, char const*)` |
+| `0x100aaa930` | 160 | library | hidden | `char const* std::__1::basic_regex<char, std::__1::regex_traits<char>>::__parse_extended_reg_exp<char const*>(char const*, char const*)` |
+| `0x100aaa9d0` | 320 | library | hidden | `char const* std::__1::basic_regex<char, std::__1::regex_traits<char>>::__parse_grep<char const*>(char const*, char const*)` |
+| `0x100aaab10` | 320 | library | hidden | `char const* std::__1::basic_regex<char, std::__1::regex_traits<char>>::__parse_egrep<char const*>(char const*, char const*)` |
+| `0x100aaac50` | 76 | library | file-local | `void std::__1::__throw_regex_error<(std::__1::regex_constants::error_type)14>()` |
+| `0x100aaac9c` | 12 | library | hidden | `std::__1::__end_state<char>::__exec(std::__1::__state<char>&) const` |
+| `0x100aaaca8` | 4 | library | file-local | `std::__1::__node<char>::__exec_split(bool, std::__1::__state<char>&) const` |
+| `0x100aaacac` | 4 | library | file-local | `std::__1::__node<char>::__exec(std::__1::__state<char>&) const` |
+| `0x100aaacb0` | 100 | library | hidden | `std::__1::__shared_ptr_pointer<std::__1::__empty_state<char>*, std::__1::shared_ptr<std::__1::__empty_state<char>>::__shared_ptr_default_delete<std::__1::__empty_state<char>, std::__1::__empty_state<char>>, std::__1::allocator<std::__1::__empty_state<char>>>::__get_deleter(std::type_info const&) const` |
+| `0x100aaad14` | 68 | library | hidden | `std::__1::__back_ref<char>::~__back_ref()`<br>also `std::__1::__begin_marked_subexpression<char>::~__begin_marked_subexpression()`<br>also `std::__1::__empty_state<char>::~__empty_state()`<br>also `std::__1::__end_marked_subexpression<char>::~__end_marked_subexpression()`<br>also `std::__1::__l_anchor_multiline<char>::~__l_anchor_multiline()`<br>also `std::__1::__match_any<char>::~__match_any()`<br>also `std::__1::__match_any_but_newline<char>::~__match_any_but_newline()`<br>also `std::__1::__match_char<char>::~__match_char()`<br>also `std::__1::__owns_one_state<char>::~__owns_one_state()`<br>also `std::__1::__r_anchor_multiline<char>::~__r_anchor_multiline()` |
+| `0x100aaad58` | 68 | library | hidden | `std::__1::__back_ref<char>::~__back_ref()`<br>also `std::__1::__begin_marked_subexpression<char>::~__begin_marked_subexpression()`<br>also `std::__1::__empty_state<char>::~__empty_state()`<br>also `std::__1::__end_marked_subexpression<char>::~__end_marked_subexpression()`<br>also `std::__1::__l_anchor_multiline<char>::~__l_anchor_multiline()`<br>also `std::__1::__match_any<char>::~__match_any()`<br>also `std::__1::__match_any_but_newline<char>::~__match_any_but_newline()`<br>also `std::__1::__match_char<char>::~__match_char()`<br>also `std::__1::__owns_one_state<char>::~__owns_one_state()`<br>also `std::__1::__r_anchor_multiline<char>::~__r_anchor_multiline()` |
+| `0x100aaad9c` | 20 | library | hidden | `std::__1::__empty_non_own_state<char>::__exec(std::__1::__state<char>&) const`<br>also `std::__1::__empty_state<char>::__exec(std::__1::__state<char>&) const` |
+| `0x100aaadb0` | 176 | library | hidden | `std::__1::basic_regex<char, std::__1::regex_traits<char>>::__push_alternation(std::__1::__owns_one_state<char>*, std::__1::__owns_one_state<char>*)` |
+| `0x100aaae60` | 148 | library | hidden | `char const* std::__1::basic_regex<char, std::__1::regex_traits<char>>::__parse_term<char const*>(char const*, char const*)` |
+| `0x100aaaef4` | 720 | library | hidden | `char const* std::__1::basic_regex<char, std::__1::regex_traits<char>>::__parse_assertion<char const*>(char const*, char const*)` |
+| `0x100aab1c4` | 504 | library | hidden | `char const* std::__1::basic_regex<char, std::__1::regex_traits<char>>::__parse_atom<char const*>(char const*, char const*)` |
+| `0x100aab3bc` | 768 | library | hidden | `char const* std::__1::basic_regex<char, std::__1::regex_traits<char>>::__parse_ERE_dupl_symbol<char const*>(char const*, char const*, std::__1::__owns_one_state<char>*, unsigned int, unsigned int)` |
+| `0x100aab6bc` | 116 | library | hidden | `std::__1::basic_regex<char, std::__1::regex_traits<char>>::__push_word_boundary(bool)` |
+| `0x100aab730` | 180 | library | hidden | `std::__1::basic_regex<char, std::__1::regex_traits<char>>::__push_lookahead(std::__1::basic_regex<char, std::__1::regex_traits<char>> const&, bool, unsigned int)` |
+| `0x100aab7e4` | 76 | library | file-local | `void std::__1::__throw_regex_error<(std::__1::regex_constants::error_type)6>()` |
+| `0x100aab830` | 96 | library | hidden | `std::__1::__l_anchor_multiline<char>::__exec(std::__1::__state<char>&) const` |
+| `0x100aab890` | 80 | library | hidden | `std::__1::__r_anchor_multiline<char>::__exec(std::__1::__state<char>&) const` |
+| `0x100aab8e0` | 88 | library | hidden | `std::__1::__word_boundary<char, std::__1::regex_traits<char>>::~__word_boundary()` |
+| `0x100aab938` | 88 | library | hidden | `std::__1::__word_boundary<char, std::__1::regex_traits<char>>::~__word_boundary()` |
+| `0x100aab990` | 276 | library | hidden | `std::__1::__word_boundary<char, std::__1::regex_traits<char>>::__exec(std::__1::__state<char>&) const` |
+| `0x100aabaa4` | 104 | library | hidden | `std::__1::__lookahead<char, std::__1::regex_traits<char>>::~__lookahead()` |
+| `0x100aabb0c` | 104 | library | hidden | `std::__1::__lookahead<char, std::__1::regex_traits<char>>::~__lookahead()` |
+| `0x100aabb74` | 400 | library | hidden | `std::__1::__lookahead<char, std::__1::regex_traits<char>>::__exec(std::__1::__state<char>&) const` |
+| `0x100aabd04` | 112 | library | hidden | `std::__1::match_results<char const*, std::__1::allocator<std::__1::sub_match<char const*>>>::__init(unsigned int, char const*, char const*, bool)` |
+| `0x100aabd74` | 828 | library | hidden | `bool std::__1::basic_regex<char, std::__1::regex_traits<char>>::__match_at_start_ecma<std::__1::allocator<std::__1::sub_match<char const*>>>(char const*, char const*, std::__1::match_results<char const*, std::__1::allocator<std::__1::sub_match<char const*>>>&, std::__1::regex_constants::match_flag_type, bool) const` |
+| `0x100aac0b0` | 368 | library | hidden | `std::__1::vector<std::__1::sub_match<char const*>, std::__1::allocator<std::__1::sub_match<char const*>>>::assign(unsigned long, std::__1::sub_match<char const*> const&)` |
+| `0x100aac220` | 400 | library | file-local | `std::__1::vector<std::__1::__state<char>, std::__1::allocator<std::__1::__state<char>>>::push_back(std::__1::__state<char>&&)` |
+| `0x100aac3b0` | 60 | library | hidden | `std::__1::vector<std::__1::sub_match<char const*>, std::__1::allocator<std::__1::sub_match<char const*>>>::resize(unsigned long, std::__1::sub_match<char const*> const&)` |
+| `0x100aac3ec` | 44 | library | hidden | `std::__1::vector<std::__1::pair<unsigned long, char const*>, std::__1::allocator<std::__1::pair<unsigned long, char const*>>>::resize(unsigned long)` |
+| `0x100aac418` | 76 | library | file-local | `void std::__1::__throw_regex_error<(std::__1::regex_constants::error_type)12>()` |
+| `0x100aac464` | 76 | library | file-local | `void std::__1::__throw_regex_error<(std::__1::regex_constants::error_type)16>()` |
+| `0x100aac4b0` | 188 | library | hidden | `std::__1::vector<std::__1::__state<char>, std::__1::allocator<std::__1::__state<char>>>::__swap_out_circular_buffer(std::__1::__split_buffer<std::__1::__state<char>, std::__1::allocator<std::__1::__state<char>>&>&)` |
+| `0x100aac56c` | 120 | library | hidden | `std::__1::__split_buffer<std::__1::__state<char>, std::__1::allocator<std::__1::__state<char>>&>::__split_buffer(unsigned long, unsigned long, std::__1::allocator<std::__1::__state<char>>&)` |
+| `0x100aac5e4` | 76 | library | hidden | `std::__1::__split_buffer<std::__1::__state<char>, std::__1::allocator<std::__1::__state<char>>&>::~__split_buffer()` |
+| `0x100aac630` | 68 | library | file-local | `void std::__1::allocator_traits<std::__1::allocator<std::__1::__state<char>>>::destroy<std::__1::__state<char>, void>(std::__1::allocator<std::__1::__state<char>>&, std::__1::__state<char>*)` |
+| `0x100aac674` | 408 | library | hidden | `std::__1::vector<std::__1::sub_match<char const*>, std::__1::allocator<std::__1::sub_match<char const*>>>::__append(unsigned long, std::__1::sub_match<char const*> const&)` |
+| `0x100aac80c` | 120 | library | hidden | `std::__1::__split_buffer<FinUString, std::__1::allocator<FinUString>&>::__split_buffer(unsigned long, unsigned long, std::__1::allocator<FinUString>&)`<br>also `std::__1::__split_buffer<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::allocator<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>&>::__split_buffer(unsigned long, unsigned long, std::__1::allocator<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>&)`<br>also `std::__1::__split_buffer<std::__1::sub_match<char const*>, std::__1::allocator<std::__1::sub_match<char const*>>&>::__split_buffer(unsigned long, unsigned long, std::__1::allocator<std::__1::sub_match<char const*>>&)`<br>also `std::__1::__split_buffer<std::__1::sub_match<std::__1::__wrap_iter<char const*>>, std::__1::allocator<std::__1::sub_match<std::__1::__wrap_iter<char const*>>>&>::__split_buffer(unsigned long, unsigned long, std::__1::allocator<std::__1::sub_match<std::__1::__wrap_iter<char const*>>>&)` |
+| `0x100aac884` | 272 | library | hidden | `std::__1::vector<std::__1::pair<unsigned long, char const*>, std::__1::allocator<std::__1::pair<unsigned long, char const*>>>::__append(unsigned long)` |
+| `0x100aac994` | 172 | library | hidden | `std::__1::vector<std::__1::sub_match<char const*>, std::__1::allocator<std::__1::sub_match<char const*>>>::vector(std::__1::vector<std::__1::sub_match<char const*>, std::__1::allocator<std::__1::sub_match<char const*>>> const&)` |
+| `0x100aaca40` | 144 | library | hidden | `std::__1::vector<std::__1::pair<unsigned long, char const*>, std::__1::allocator<std::__1::pair<unsigned long, char const*>>>::vector(std::__1::vector<std::__1::pair<unsigned long, char const*>, std::__1::allocator<std::__1::pair<unsigned long, char const*>>> const&)` |
+| `0x100aacad0` | 100 | library | hidden | `std::__1::__vector_base<std::__1::__state<char>, std::__1::allocator<std::__1::__state<char>>>::~__vector_base()` |
+| `0x100aacb34` | 160 | library | hidden | `char const* std::__1::basic_regex<char, std::__1::regex_traits<char>>::__parse_atom_escape<char const*>(char const*, char const*)` |
+| `0x100aacbd4` | 272 | library | hidden | `char const* std::__1::basic_regex<char, std::__1::regex_traits<char>>::__parse_bracket_expression<char const*>(char const*, char const*)` |
+| `0x100aacce4` | 100 | library | hidden | `std::__1::basic_regex<char, std::__1::regex_traits<char>>::__push_begin_marked_subexpression()` |
+| `0x100aacd48` | 92 | library | hidden | `std::__1::basic_regex<char, std::__1::regex_traits<char>>::__push_end_marked_subexpression(unsigned int)` |
+| `0x100aacda4` | 76 | library | file-local | `void std::__1::__throw_regex_error<(std::__1::regex_constants::error_type)11>()` |
+| `0x100aacdf0` | 76 | library | file-local | `void std::__1::__throw_regex_error<(std::__1::regex_constants::error_type)3>()` |
+| `0x100aace3c` | 188 | library | hidden | `char const* std::__1::basic_regex<char, std::__1::regex_traits<char>>::__parse_decimal_escape<char const*>(char const*, char const*)` |
+| `0x100aacef8` | 712 | library | hidden | `char const* std::__1::basic_regex<char, std::__1::regex_traits<char>>::__parse_character_escape<char const*>(char const*, char const*, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>*)` |
+| `0x100aad1c0` | 328 | library | hidden | `std::__1::basic_regex<char, std::__1::regex_traits<char>>::__push_char(char)` |
+| `0x100aad308` | 76 | library | file-local | `void std::__1::__throw_regex_error<(std::__1::regex_constants::error_type)4>()` |
+| `0x100aad354` | 208 | library | hidden | `std::__1::basic_regex<char, std::__1::regex_traits<char>>::__push_back_ref(int)` |
+| `0x100aad424` | 88 | library | hidden | `std::__1::__match_char_icase<char, std::__1::regex_traits<char>>::~__match_char_icase()` |
+| `0x100aad47c` | 88 | library | hidden | `std::__1::__match_char_icase<char, std::__1::regex_traits<char>>::~__match_char_icase()` |
+| `0x100aad4d4` | 120 | library | hidden | `std::__1::__match_char_icase<char, std::__1::regex_traits<char>>::__exec(std::__1::__state<char>&) const` |
+| `0x100aad54c` | 88 | library | hidden | `std::__1::__match_char_collate<char, std::__1::regex_traits<char>>::~__match_char_collate()` |
+| `0x100aad5a4` | 88 | library | hidden | `std::__1::__match_char_collate<char, std::__1::regex_traits<char>>::~__match_char_collate()` |
+| `0x100aad5fc` | 72 | library | hidden | `std::__1::__match_char_collate<char, std::__1::regex_traits<char>>::__exec(std::__1::__state<char>&) const` |
+| `0x100aad644` | 72 | library | hidden | `std::__1::__match_char<char>::__exec(std::__1::__state<char>&) const` |
+| `0x100aad68c` | 88 | library | hidden | `std::__1::__back_ref_icase<char, std::__1::regex_traits<char>>::~__back_ref_icase()` |
+| `0x100aad6e4` | 88 | library | hidden | `std::__1::__back_ref_icase<char, std::__1::regex_traits<char>>::~__back_ref_icase()` |
+| `0x100aad73c` | 256 | library | hidden | `std::__1::__back_ref_icase<char, std::__1::regex_traits<char>>::__exec(std::__1::__state<char>&) const` |
+| `0x100aad83c` | 88 | library | hidden | `std::__1::__back_ref_collate<char, std::__1::regex_traits<char>>::~__back_ref_collate()` |
+| `0x100aad894` | 88 | library | hidden | `std::__1::__back_ref_collate<char, std::__1::regex_traits<char>>::~__back_ref_collate()` |
+| `0x100aad8ec` | 152 | library | hidden | `std::__1::__back_ref_collate<char, std::__1::regex_traits<char>>::__exec(std::__1::__state<char>&) const` |
+| `0x100aad984` | 192 | library | hidden | `std::__1::__back_ref<char>::__exec(std::__1::__state<char>&) const` |
+| `0x100aada44` | 472 | library | hidden | `std::__1::basic_regex<char, std::__1::regex_traits<char>>::__start_matching_list(bool)` |
+| `0x100aadc1c` | 488 | library | file-local | `std::__1::__bracket_expression<char, std::__1::regex_traits<char>>::__add_char(char)` |
+| `0x100aade04` | 152 | library | hidden | `std::__1::__bracket_expression<char, std::__1::regex_traits<char>>::~__bracket_expression()` |
+| `0x100aade9c` | 152 | library | hidden | `std::__1::__bracket_expression<char, std::__1::regex_traits<char>>::~__bracket_expression()` |
+| `0x100aadf34` | 2,072 | library | hidden | `std::__1::__bracket_expression<char, std::__1::regex_traits<char>>::__exec(std::__1::__state<char>&) const` |
+| `0x100aae74c` | 112 | library | hidden | `std::__1::__vector_base<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::allocator<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>>::~__vector_base()`<br>also `std::__1::__vector_base<std::__1::basic_string<char16_t, std::__1::char_traits<char16_t>, std::__1::allocator<char16_t>>, std::__1::allocator<std::__1::basic_string<char16_t, std::__1::char_traits<char16_t>, std::__1::allocator<char16_t>>>>::~__vector_base()` |
+| `0x100aae7bc` | 100 | library | hidden | `std::__1::__vector_base<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>>>::~__vector_base()` |
+| `0x100aae820` | 68 | library | file-local | `void std::__1::allocator_traits<std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>>>::destroy<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, void>(std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>>&, std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>*)` |
+| `0x100aae864` | 272 | library | hidden | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> std::__1::regex_traits<char>::transform<char*>(char*, char*) const` |
+| `0x100aae974` | 556 | library | hidden | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> std::__1::regex_traits<char>::__lookup_collatename<char*>(char*, char*, char) const` |
+| `0x100aaeba0` | 360 | library | hidden | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> std::__1::regex_traits<char>::__transform_primary<char*>(char*, char*, char) const` |
+| `0x100aaed08` | 76 | library | file-local | `void std::__1::__throw_regex_error<(std::__1::regex_constants::error_type)5>()` |
+| `0x100aaed54` | 1,968 | library | hidden | `char const* std::__1::basic_regex<char, std::__1::regex_traits<char>>::__parse_expression_term<char const*>(char const*, char const*, std::__1::__bracket_expression<char, std::__1::regex_traits<char>>*)` |
+| `0x100aaf504` | 788 | library | hidden | `char const* std::__1::basic_regex<char, std::__1::regex_traits<char>>::__parse_equivalence_class<char const*>(char const*, char const*, std::__1::__bracket_expression<char, std::__1::regex_traits<char>>*)` |
+| `0x100aaf818` | 204 | library | hidden | `char const* std::__1::basic_regex<char, std::__1::regex_traits<char>>::__parse_character_class<char const*>(char const*, char const*, std::__1::__bracket_expression<char, std::__1::regex_traits<char>>*)` |
+| `0x100aaf8e4` | 248 | library | hidden | `char const* std::__1::basic_regex<char, std::__1::regex_traits<char>>::__parse_collating_symbol<char const*>(char const*, char const*, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>&)` |
+| `0x100aaf9dc` | 740 | library | hidden | `char const* std::__1::basic_regex<char, std::__1::regex_traits<char>>::__parse_class_escape<char const*>(char const*, char const*, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>&, std::__1::__bracket_expression<char, std::__1::regex_traits<char>>*)` |
+| `0x100aafcc0` | 472 | library | hidden | `char const* std::__1::basic_regex<char, std::__1::regex_traits<char>>::__parse_awk_escape<char const*>(char const*, char const*, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>*)` |
+| `0x100aafe98` | 336 | library | file-local | `std::__1::__bracket_expression<char, std::__1::regex_traits<char>>::__add_digraph(char, char)` |
+| `0x100aaffe8` | 76 | library | file-local | `void std::__1::__throw_regex_error<(std::__1::regex_constants::error_type)1>()` |
+| `0x100ab0034` | 556 | library | hidden | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> std::__1::regex_traits<char>::__lookup_collatename<char const*>(char const*, char const*, char) const` |
+| `0x100ab0260` | 344 | library | hidden | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> std::__1::regex_traits<char>::__transform_primary<std::__1::__wrap_iter<char*>>(std::__1::__wrap_iter<char*>, std::__1::__wrap_iter<char*>, char) const` |
+| `0x100ab03b8` | 96 | library | hidden | `std::__1::__split_buffer<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::allocator<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>&>::~__split_buffer()`<br>also `std::__1::__split_buffer<std::__1::basic_string<char16_t, std::__1::char_traits<char16_t>, std::__1::allocator<char16_t>>, std::__1::allocator<std::__1::basic_string<char16_t, std::__1::char_traits<char16_t>, std::__1::allocator<char16_t>>>&>::~__split_buffer()` |
+| `0x100ab0418` | 76 | library | file-local | `void std::__1::__throw_regex_error<(std::__1::regex_constants::error_type)2>()` |
+| `0x100ab0464` | 300 | library | hidden | `unsigned int std::__1::regex_traits<char>::__lookup_classname<char const*>(char const*, char const*, bool, char) const` |
+| `0x100ab0590` | 420 | library | file-local | `std::__1::vector<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>>>::push_back(std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>&&)` |
+| `0x100ab0734` | 256 | library | hidden | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> std::__1::regex_traits<char>::transform<std::__1::__wrap_iter<char*>>(std::__1::__wrap_iter<char*>, std::__1::__wrap_iter<char*>) const` |
+| `0x100ab0834` | 76 | library | file-local | `void std::__1::__throw_regex_error<(std::__1::regex_constants::error_type)9>()` |
+| `0x100ab0880` | 120 | library | hidden | `std::__1::__split_buffer<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>>&>::__split_buffer(unsigned long, unsigned long, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>>&)` |
+| `0x100ab08f8` | 76 | library | hidden | `std::__1::__split_buffer<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>>&>::~__split_buffer()` |
+| `0x100ab0944` | 48 | library | hidden | `std::__1::__begin_marked_subexpression<char>::__exec(std::__1::__state<char>&) const` |
+| `0x100ab0974` | 56 | library | hidden | `std::__1::__end_marked_subexpression<char>::__exec(std::__1::__state<char>&) const` |
+| `0x100ab09ac` | 388 | library | hidden | `std::__1::basic_regex<char, std::__1::regex_traits<char>>::__push_loop(unsigned long, unsigned long, std::__1::__owns_one_state<char>*, unsigned long, unsigned long, bool)` |
+| `0x100ab0b30` | 156 | library | hidden | `char const* std::__1::basic_regex<char, std::__1::regex_traits<char>>::__parse_DUP_COUNT<char const*>(char const*, char const*, int&)` |
+| `0x100ab0bcc` | 76 | library | file-local | `void std::__1::__throw_regex_error<(std::__1::regex_constants::error_type)8>()` |
+| `0x100ab0c18` | 76 | library | file-local | `void std::__1::__throw_regex_error<(std::__1::regex_constants::error_type)7>()` |
+| `0x100ab0c64` | 104 | library | hidden | `std::__1::__alternate<char>::~__alternate()`<br>also `std::__1::__loop<char>::~__loop()`<br>also `std::__1::__owns_two_states<char>::~__owns_two_states()` |
+| `0x100ab0ccc` | 104 | library | hidden | `std::__1::__alternate<char>::~__alternate()`<br>also `std::__1::__loop<char>::~__loop()`<br>also `std::__1::__owns_two_states<char>::~__owns_two_states()` |
+| `0x100ab0d34` | 192 | library | hidden | `std::__1::__loop<char>::__exec(std::__1::__state<char>&) const` |
+| `0x100ab0df4` | 48 | library | hidden | `std::__1::__loop<char>::__exec_split(bool, std::__1::__state<char>&) const` |
+| `0x100ab0e24` | 84 | library | file-local | `std::__1::__loop<char>::__init_repeat(std::__1::__state<char>&) const` |
+| `0x100ab0e78` | 20 | library | hidden | `std::__1::__repeat_one_loop<char>::__exec(std::__1::__state<char>&) const` |
+| `0x100ab0e8c` | 12 | library | hidden | `std::__1::__alternate<char>::__exec(std::__1::__state<char>&) const` |
+| `0x100ab0e98` | 32 | library | hidden | `std::__1::__alternate<char>::__exec_split(bool, std::__1::__state<char>&) const` |
+| `0x100ab0eb8` | 76 | library | file-local | `void std::__1::__throw_regex_error<(std::__1::regex_constants::error_type)15>()` |
+| `0x100ab0f04` | 136 | library | hidden | `char const* std::__1::basic_regex<char, std::__1::regex_traits<char>>::__parse_simple_RE<char const*>(char const*, char const*)` |
+| `0x100ab0f8c` | 276 | library | hidden | `char const* std::__1::basic_regex<char, std::__1::regex_traits<char>>::__parse_nondupl_RE<char const*>(char const*, char const*)` |
+| `0x100ab10a0` | 444 | library | hidden | `char const* std::__1::basic_regex<char, std::__1::regex_traits<char>>::__parse_RE_dupl_symbol<char const*>(char const*, char const*, std::__1::__owns_one_state<char>*, unsigned int, unsigned int)` |
+| `0x100ab125c` | 184 | library | hidden | `char const* std::__1::basic_regex<char, std::__1::regex_traits<char>>::__parse_one_char_or_coll_elem_RE<char const*>(char const*, char const*)` |
+| `0x100ab1314` | 120 | library | hidden | `char const* std::__1::basic_regex<char, std::__1::regex_traits<char>>::__parse_QUOTED_CHAR<char const*>(char const*, char const*)` |
+| `0x100ab138c` | 64 | library | hidden | `std::__1::__match_any<char>::__exec(std::__1::__state<char>&) const` |
+| `0x100ab13cc` | 92 | library | hidden | `std::__1::basic_regex<char, std::__1::regex_traits<char>>::__test_back_ref(char)` |
+| `0x100ab1428` | 92 | library | hidden | `char const* std::__1::basic_regex<char, std::__1::regex_traits<char>>::__parse_ERE_branch<char const*>(char const*, char const*)` |
+| `0x100ab1484` | 368 | library | hidden | `char const* std::__1::basic_regex<char, std::__1::regex_traits<char>>::__parse_ERE_expression<char const*>(char const*, char const*)` |
+| `0x100ab15f4` | 184 | library | hidden | `char const* std::__1::basic_regex<char, std::__1::regex_traits<char>>::__parse_one_char_or_coll_elem_ERE<char const*>(char const*, char const*)` |
+| `0x100ab16ac` | 192 | library | hidden | `char const* std::__1::basic_regex<char, std::__1::regex_traits<char>>::__parse_QUOTED_CHAR_ERE<char const*>(char const*, char const*)` |
+| `0x100ab176c` | 168 | library | hidden | `std::__1::regex_token_iterator<std::__1::__wrap_iter<char const*>, char, std::__1::regex_traits<char>>::regex_token_iterator(std::__1::__wrap_iter<char const*>, std::__1::__wrap_iter<char const*>, std::__1::basic_regex<char, std::__1::regex_traits<char>> const&, int, std::__1::regex_constants::match_flag_type)` |
+| `0x100ab1814` | 272 | library | hidden | `std::__1::regex_token_iterator<std::__1::__wrap_iter<char const*>, char, std::__1::regex_traits<char>>::__init(std::__1::__wrap_iter<char const*>, std::__1::__wrap_iter<char const*>)` |
+| `0x100ab1924` | 140 | library | hidden | `std::__1::regex_iterator<std::__1::__wrap_iter<char const*>, char, std::__1::regex_traits<char>>::regex_iterator(std::__1::__wrap_iter<char const*>, std::__1::__wrap_iter<char const*>, std::__1::basic_regex<char, std::__1::regex_traits<char>> const&, std::__1::regex_constants::match_flag_type)` |
+| `0x100ab19b0` | 532 | library | file-local | `bool std::__1::regex_search<char const*, std::__1::allocator<std::__1::sub_match<std::__1::__wrap_iter<char const*>>>, char, std::__1::regex_traits<char>>(std::__1::__wrap_iter<char const*>, std::__1::__wrap_iter<char const*>, std::__1::match_results<std::__1::__wrap_iter<char const*>, std::__1::allocator<std::__1::sub_match<std::__1::__wrap_iter<char const*>>>>&, std::__1::basic_regex<char, std::__1::regex_traits<char>> const&, std::__1::regex_constants::match_flag_type)` |
+| `0x100ab1bc4` | 384 | library | hidden | `bool std::__1::basic_regex<char, std::__1::regex_traits<char>>::__search<std::__1::allocator<std::__1::sub_match<char const*>>>(char const*, char const*, std::__1::match_results<char const*, std::__1::allocator<std::__1::sub_match<char const*>>>&, std::__1::regex_constants::match_flag_type) const` |
+| `0x100ab1d44` | 32 | library | hidden | `bool std::__1::basic_regex<char, std::__1::regex_traits<char>>::__match_at_start<std::__1::allocator<std::__1::sub_match<char const*>>>(char const*, char const*, std::__1::match_results<char const*, std::__1::allocator<std::__1::sub_match<char const*>>>&, std::__1::regex_constants::match_flag_type, bool) const` |
+| `0x100ab1d64` | 1,084 | library | hidden | `bool std::__1::basic_regex<char, std::__1::regex_traits<char>>::__match_at_start_posix_nosubs<std::__1::allocator<std::__1::sub_match<char const*>>>(char const*, char const*, std::__1::match_results<char const*, std::__1::allocator<std::__1::sub_match<char const*>>>&, std::__1::regex_constants::match_flag_type, bool) const` |
+| `0x100ab21a0` | 1,160 | library | hidden | `bool std::__1::basic_regex<char, std::__1::regex_traits<char>>::__match_at_start_posix_subs<std::__1::allocator<std::__1::sub_match<char const*>>>(char const*, char const*, std::__1::match_results<char const*, std::__1::allocator<std::__1::sub_match<char const*>>>&, std::__1::regex_constants::match_flag_type, bool) const` |
+| `0x100ab2628` | 260 | library | hidden | `std::__1::deque<std::__1::__state<char>, std::__1::allocator<std::__1::__state<char>>>::push_back(std::__1::__state<char>&&)` |
+| `0x100ab272c` | 168 | library | hidden | `std::__1::deque<std::__1::__state<char>, std::__1::allocator<std::__1::__state<char>>>::pop_back()` |
+| `0x100ab27d4` | 240 | library | hidden | `std::__1::deque<std::__1::__state<char>, std::__1::allocator<std::__1::__state<char>>>::push_front(std::__1::__state<char>&&)` |
+| `0x100ab28c4` | 808 | library | hidden | `std::__1::deque<std::__1::__state<char>, std::__1::allocator<std::__1::__state<char>>>::__add_back_capacity()` |
+| `0x100ab2bec` | 292 | library | hidden | `std::__1::__split_buffer<std::__1::__state<char>*, std::__1::allocator<std::__1::__state<char>*>&>::push_back(std::__1::__state<char>*&&)`<br>also `std::__1::__split_buffer<std::__1::__state<char>*, std::__1::allocator<std::__1::__state<char>*>>::push_back(std::__1::__state<char>*&&)` |
+| `0x100ab2d10` | 296 | library | hidden | `std::__1::__split_buffer<std::__1::__state<char>*, std::__1::allocator<std::__1::__state<char>*>&>::push_front(std::__1::__state<char>* const&)`<br>also `std::__1::__split_buffer<std::__1::__state<char>*, std::__1::allocator<std::__1::__state<char>*>>::push_front(std::__1::__state<char>* const&)`<br>also `std::__1::__split_buffer<std::__1::__state<char>*, std::__1::allocator<std::__1::__state<char>*>>::push_front(std::__1::__state<char>*&&)` |
+| `0x100ab2e38` | 296 | library | hidden | `std::__1::__deque_base<std::__1::__state<char>, std::__1::allocator<std::__1::__state<char>>>::clear()` |
+| `0x100ab2f60` | 824 | library | hidden | `std::__1::deque<std::__1::__state<char>, std::__1::allocator<std::__1::__state<char>>>::__add_front_capacity()` |
+| `0x100ab3298` | 72 | library | hidden | `std::__1::__deque_base<std::__1::__state<char>, std::__1::allocator<std::__1::__state<char>>>::~__deque_base()` |
+| `0x100ab32e0` | 380 | library | hidden | `std::__1::enable_if<__is_cpp17_forward_iterator<std::__1::sub_match<char const*>*>::value && is_constructible<std::__1::sub_match<char const*>, std::__1::iterator_traits<std::__1::sub_match<char const*>*>::reference>::value, void>::type std::__1::vector<std::__1::sub_match<char const*>, std::__1::allocator<std::__1::sub_match<char const*>>>::assign<std::__1::sub_match<char const*>*>(std::__1::sub_match<char const*>*, std::__1::sub_match<char const*>*)` |
+| `0x100ab345c` | 296 | library | hidden | `std::__1::enable_if<__is_cpp17_forward_iterator<std::__1::pair<unsigned long, char const*>*>::value && is_constructible<std::__1::pair<unsigned long, char const*>, std::__1::iterator_traits<std::__1::pair<unsigned long, char const*>*>::reference>::value, void>::type std::__1::vector<std::__1::pair<unsigned long, char const*>, std::__1::allocator<std::__1::pair<unsigned long, char const*>>>::assign<std::__1::pair<unsigned long, char const*>*>(std::__1::pair<unsigned long, char const*>*, std::__1::pair<unsigned long, char const*>*)` |
+| `0x100ab3584` | 60 | library | hidden | `std::__1::vector<std::__1::sub_match<std::__1::__wrap_iter<char const*>>, std::__1::allocator<std::__1::sub_match<std::__1::__wrap_iter<char const*>>>>::resize(unsigned long)` |
+| `0x100ab35c0` | 388 | library | hidden | `std::__1::vector<std::__1::sub_match<std::__1::__wrap_iter<char const*>>, std::__1::allocator<std::__1::sub_match<std::__1::__wrap_iter<char const*>>>>::__append(unsigned long)` |
+| `0x100ab3744` | 128 | library | hidden | `std::__1::vector<int, std::__1::allocator<int>>::vector(unsigned long, int const&)` |
+| `0x100ab37c4` | 124 | library | hidden | `std::__1::regex_iterator<std::__1::__wrap_iter<char const*>, char, std::__1::regex_traits<char>>::operator==(std::__1::regex_iterator<std::__1::__wrap_iter<char const*>, char, std::__1::regex_traits<char>> const&) const` |
+| `0x100ab3840` | 256 | library | file-local | `bool std::__1::operator==<std::__1::__wrap_iter<char const*>>(std::__1::sub_match<std::__1::__wrap_iter<char const*>> const&, std::__1::sub_match<std::__1::__wrap_iter<char const*>> const&)` |
+| `0x100ab3940` | 164 | library | file-local | `std::__1::sub_match<std::__1::__wrap_iter<char const*>>::str() const` |
+| `0x100ab39e4` | 516 | library | hidden | `std::__1::regex_token_iterator<std::__1::__wrap_iter<char const*>, char, std::__1::regex_traits<char>>::operator++()` |
+| `0x100ab3be8` | 244 | library | hidden | `std::__1::regex_token_iterator<std::__1::__wrap_iter<char const*>, char, std::__1::regex_traits<char>>::operator==(std::__1::regex_token_iterator<std::__1::__wrap_iter<char const*>, char, std::__1::regex_traits<char>> const&) const` |
+| `0x100ab3cdc` | 188 | library | hidden | `std::__1::vector<FinString, std::__1::allocator<FinString>>::__swap_out_circular_buffer(std::__1::__split_buffer<FinString, std::__1::allocator<FinString>&>&)` |
+| `0x100ab3d98` | 316 | library | hidden | `std::__1::regex_iterator<std::__1::__wrap_iter<char const*>, char, std::__1::regex_traits<char>>::operator++()` |
+| `0x100ab3ed4` | 172 | library | hidden | `std::__1::vector<std::__1::sub_match<std::__1::__wrap_iter<char const*>>, std::__1::allocator<std::__1::sub_match<std::__1::__wrap_iter<char const*>>>>::vector(std::__1::vector<std::__1::sub_match<std::__1::__wrap_iter<char const*>>, std::__1::allocator<std::__1::sub_match<std::__1::__wrap_iter<char const*>>>> const&)` |
+| `0x100ab3f80` | 144 | library | hidden | `std::__1::vector<FinUString, std::__1::allocator<FinUString>>::__swap_out_circular_buffer(std::__1::__split_buffer<FinUString, std::__1::allocator<FinUString>&>&)` |
+| `0x100ab4010` | 160 | library | hidden | `std::__1::basic_string<char32_t, std::__1::char_traits<char32_t>, std::__1::allocator<char32_t>>::push_back(char32_t)` |
+| `0x100ab40b0` | 316 | library | hidden | `std::__1::basic_string<char32_t, std::__1::char_traits<char32_t>, std::__1::allocator<char32_t>>::__grow_by(unsigned long, unsigned long, unsigned long, unsigned long, unsigned long, unsigned long)` |
+| `0x100ab41ec` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` |
+| `0x100ab4288` | 8 | method | hidden | `fcdlg::RecipientEmailPropertyPageLayout::OnInitDialog()` |
+| `0x100ab4290` | 260 | method | hidden | `fcdlg::RecipientEmailPropertyPageLayout::OnNextClicked()` |
+| `0x100ab4394` | 184 | method | hidden | `fcdlg::RecipientEmailPropertyPageLayout::ParseEmails()` |
+| `0x100ab444c` | 532 | method | hidden | `fcdlg::RecipientEmailPropertyPageLayout::ValidateEmail(FinUString const&)` |
+| `0x100ab4660` | 48 | method | hidden | `fcdlg::RecipientEmailPropertyPageLayout::OnWM_COMMAND(int, int, long, long)` |
+| `0x100ab4690` | 52 | library | file-local | `std::__1::__throw_bad_function_call()` |
+| `0x100ab46c4` | 416 | library | hidden | `std::__1::enable_if<__is_cpp17_forward_iterator<FinUString*>::value && is_constructible<FinUString, std::__1::iterator_traits<FinUString*>::reference>::value, void>::type std::__1::vector<FinUString, std::__1::allocator<FinUString>>::assign<FinUString*>(FinUString*, FinUString*)` |
+| `0x100ab4864` | 108 | library | hidden | `std::__1::vector<FinUString, std::__1::allocator<FinUString>>::__vdeallocate()` |
+| `0x100ab48d0` | 76 | library | file-local | `void std::__1::__throw_regex_error<(std::__1::regex_constants::error_type)17>()` |
+| `0x100ab491c` | 576 | library | hidden | `bool std::__1::regex_match<std::__1::__wrap_iter<char const*>, std::__1::allocator<std::__1::sub_match<std::__1::__wrap_iter<char const*>>>, char, std::__1::regex_traits<char>>(std::__1::__wrap_iter<char const*>, std::__1::__wrap_iter<char const*>, std::__1::match_results<std::__1::__wrap_iter<char const*>, std::__1::allocator<std::__1::sub_match<std::__1::__wrap_iter<char const*>>>>&, std::__1::basic_regex<char, std::__1::regex_traits<char>> const&, std::__1::regex_constants::match_flag_type)` |
+| `0x100ab4b5c` | 148 | global variable initializer | file-local | `___cxx_global_var_init.20` |
+| `0x100ab4bf0` | 232 | namespace function | hidden | `edlg::MeasExprAssignDialog(EWND, short, short, MeasExprAssign&, bool)` |
+| `0x100ab4cd8` | 2,064 | namespace function | file-local | `edlg::MeasExprAsgnBoxProc(EDLG, unsigned int, long, long, void*)` |
+| `0x100ab54e8` | 32 | method | hidden | `edlg::MeasureExpressionAssignmentStuff::SetPlayLayerPopupValue()` |
+| `0x100ab5508` | 184 | method | hidden | `edlg::MeasureExpressionAssignmentStuff::GetPlayLayerPopupValue()` |
+| `0x100ab55c0` | 104 | method | hidden | `edlg::MeasureExpressionAssignmentStuff::GetScorePartsPopupValue()` |
+| `0x100ab5628` | 156 | method | hidden | `edlg::MeasureExpressionAssignmentStuff::GetHorzEDUs() const` |
+| `0x100ab56c4` | 144 | method | hidden | `edlg::MeasureExpressionAssignmentStuff::SetHorzEDUValue(int) const` |
+| `0x100ab5754` | 88 | constructor | hidden | `fcdlg::RehearsalMarkSetDialog::RehearsalMarkSetDialog(unsigned short, unsigned short, EWND)` |
+| `0x100ab57ac` | 4 | method | hidden | `fcdlg::RehearsalMarkSetDialog::DoDataExchange(void*)` |
+| `0x100ab57b0` | 60 | method | hidden | `fcdlg::RehearsalMarkSetDialog::OnWM_COMMAND(int, int, long, long)` |
+| `0x100ab57ec` | 224 | method | hidden | `fcdlg::RehearsalMarkSetDialog::OnChangeStartMark()` |
+| `0x100ab58cc` | 108 | method | hidden | `fcdlg::RehearsalMarkSetDialog::OnClickRB()` |
+| `0x100ab5938` | 348 | method | hidden | `fcdlg::RehearsalMarkSetDialog::OnMSG(unsigned int, long, long)` |
+| `0x100ab5a94` | 184 | method | hidden | `fcdlg::RehearsalMarkSetDialog::OnInitDialog()` |
+| `0x100ab5b4c` | 248 | method | hidden | `fcdlg::RehearsalMarkSetDialog::OnOK()` |
+| `0x100ab5c44` | 596 | static initializer | file-local | `__GLOBAL__sub_I_DYEXPASG.CPP` |
+
+## Cold parts at the end of the code
+
+The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
+
+| Address | Size | Type | Linkage | Symbol |
+| --- | ---: | --- | --- | --- |
+| `0x100b24ed8` | 64 | cold clone | file-local | `FinString::SplitRex(FinString const&) const (.cold.1)`<br>part of `0x100aa44fc` |
+| `0x100b24f18` | 56 | cold clone | file-local | `FinUString_to_SymbolEncodedFinUString(FinUString const&) (.cold.1)`<br>part of `0x100aaa080` |
+| `0x100b24f50` | 64 | cold clone | file-local | `fcdlg::RecipientEmailPropertyPageLayout::ValidateEmail(FinUString const&) (.cold.1)`<br>part of `0x100ab444c` |

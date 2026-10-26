@@ -1,0 +1,125 @@
+# UMUSICVIEW.CPP
+
+[Index](../SOURCE-FILES.md) · range 49 of 635 · previous: [FinaleAppDelegate.mm](048-FinaleAppDelegate.mm.md) · next: [SSDRVRSYS.CPP](050-SSDRVRSYS.CPP.md)
+
+| Property | Value |
+| --- | --- |
+| Start | `0x1000d6264` |
+| End (exclusive) | `0x1000dbd80` |
+| Bytes | 23,324 |
+| Functions | 81 (81 names) |
+| Static initializer | `__GLOBAL__sub_I_UMUSICVIEW.CPP` at `0x1000dbb18`, 616 bytes |
+| Types | static initializer 1, constructor 2, destructor 2, method 60, C++ function 5, C function 10, library 1 |
+| Linkage | hidden 69, file-local 12 |
+| Main owners | `MusicViewProperties` 61, (unqualified) 16, `ftool::FinaleTool` 3, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1 |
+| Cold parts at the end of the code | 15 (680 bytes) |
+
+This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
+
+## Functions in binary order
+
+| Address | Size | Type | Linkage | Symbol |
+| --- | ---: | --- | --- | --- |
+| `0x1000d6264` | 268 | constructor | hidden | `MusicViewProperties::MusicViewProperties()` |
+| `0x1000d6370` | 4 | constructor | hidden | `MusicViewProperties::MusicViewProperties()` |
+| `0x1000d6374` | 156 | destructor | hidden | `MusicViewProperties::~MusicViewProperties()` |
+| `0x1000d6410` | 4 | destructor | hidden | `MusicViewProperties::~MusicViewProperties()` |
+| `0x1000d6414` | 1,508 | method | hidden | `MusicViewProperties::SetViewScale(short, bool)` |
+| `0x1000d69f8` | 12 | method | hidden | `MusicViewProperties::GetViewStyle() const` |
+| `0x1000d6a04` | 28 | method | hidden | `MusicViewProperties::GetViewPercent() const` |
+| `0x1000d6a20` | 84 | method | hidden | `ftool::FinaleTool::DoViewPercChangeDone(short)` |
+| `0x1000d6a74` | 164 | method | hidden | `MusicViewProperties::SetViewPercent(short)` |
+| `0x1000d6b18` | 72 | method | hidden | `MusicViewProperties::GetVerticalOffset() const` |
+| `0x1000d6b60` | 72 | method | hidden | `MusicViewProperties::GetHorizontalPageOffset() const` |
+| `0x1000d6ba8` | 8 | method | hidden | `MusicViewProperties::GetPreviousViewPercent() const` |
+| `0x1000d6bb0` | 824 | method | hidden | `MusicViewProperties::ScaleScrollers()` |
+| `0x1000d6ee8` | 476 | method | hidden | `MusicViewProperties::Reset()` |
+| `0x1000d70c4` | 1,996 | method | hidden | `MusicViewProperties::Zoom(short, EHPOINT)` |
+| `0x1000d7890` | 128 | method | hidden | `MusicViewProperties::SetCurrentMeasureAndUpdate(short)` |
+| `0x1000d7910` | 3,172 | method | hidden | `MusicViewProperties::DoBookmark(BOOKMARK const&)` |
+| `0x1000d8574` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` |
+| `0x1000d8610` | 168 | method | hidden | `MusicViewProperties::ToScrollViewStyle(short)` |
+| `0x1000d86b8` | 404 | method | hidden | `MusicViewProperties::ToPageViewStyle(short)` |
+| `0x1000d884c` | 696 | method | hidden | `MusicViewProperties::SetViewStyle(ViewStyle::Style)` |
+| `0x1000d8b04` | 208 | method | hidden | `MusicViewProperties::DoSetCurrentMeasureAndUpdate(short)` |
+| `0x1000d8bd4` | 232 | method | hidden | `MusicViewProperties::DoSetCurrentPage(short, bool, bool)` |
+| `0x1000d8cbc` | 60 | method | hidden | `MusicViewProperties::SyncMusicOrigin() const` |
+| `0x1000d8cf8` | 196 | method | hidden | `MusicViewProperties::SynchRulersAndMeasNumBar()` |
+| `0x1000d8dbc` | 424 | method | hidden | `MusicViewProperties::Home(bool, bool, bool, bool)` |
+| `0x1000d8f64` | 528 | method | hidden | `MusicViewProperties::GetStackBottom() const` |
+| `0x1000d9174` | 64 | method | hidden | `MusicViewProperties::SetVerticalOffset(int)` |
+| `0x1000d91b4` | 8 | method | hidden | `MusicViewProperties::GetCurrentPage() const` |
+| `0x1000d91bc` | 264 | method | hidden | `MusicViewProperties::GetPageViewStyleSize(short, HPOINT&, HPOINT*) const` |
+| `0x1000d92c4` | 116 | method | hidden | `MusicViewProperties::SetHorizontalPageOffset(int)` |
+| `0x1000d9338` | 8 | method | hidden | `MusicViewProperties::GetCurrentMeasure() const` |
+| `0x1000d9340` | 188 | method | hidden | `MusicViewProperties::PagePrevNext(bool)` |
+| `0x1000d93fc` | 260 | method | hidden | `MusicViewProperties::SetCurrentPage(short, bool, bool, bool)` |
+| `0x1000d9500` | 208 | method | hidden | `MusicViewProperties::GetMeasNumberScreenLeft(short) const` |
+| `0x1000d95d0` | 236 | method | hidden | `MusicViewProperties::GetMeasNumberScreenRight(short) const` |
+| `0x1000d96bc` | 164 | method | hidden | `MusicViewProperties::ScrollLineUpOrDown(bool)` |
+| `0x1000d9760` | 200 | method | hidden | `MusicViewProperties::ScrollPageUpOrDown(bool)` |
+| `0x1000d9828` | 164 | method | hidden | `MusicViewProperties::ScrollLineLeftOrRight(bool)` |
+| `0x1000d98cc` | 200 | method | hidden | `MusicViewProperties::ScrollPageLeftOrRight(bool)` |
+| `0x1000d9994` | 212 | method | hidden | `MusicViewProperties::ScrollToPage(short)` |
+| `0x1000d9a68` | 56 | method | hidden | `MusicViewProperties::SetCurrentMeasureAndUpdateIfDifferent(short)` |
+| `0x1000d9aa0` | 220 | method | hidden | `MusicViewProperties::UpdateForCurrentMeasure()` |
+| `0x1000d9b7c` | 372 | method | hidden | `MusicViewProperties::DoSetVerticalOffset(int, bool)` |
+| `0x1000d9cf0` | 172 | method | hidden | `MusicViewProperties::SetMaxMeasure(short)` |
+| `0x1000d9d9c` | 64 | method | hidden | `MusicViewProperties::SetMaxPage(short, bool)` |
+| `0x1000d9ddc` | 640 | method | hidden | `MusicViewProperties::ScalePagePixelScrollers(HPOINT*) const` |
+| `0x1000da05c` | 196 | method | hidden | `MusicViewProperties::CalcCurrentMeasure() const` |
+| `0x1000da120` | 140 | method | hidden | `MusicViewProperties::SetupScrollingType(ViewStyle::Style)` |
+| `0x1000da1ac` | 728 | method | hidden | `MusicViewProperties::DoViewStyleSetup(ViewStyle::Style)` |
+| `0x1000da484` | 84 | method | hidden | `ftool::FinaleTool::DoChangeViewStyle(ViewStyle::Style)` |
+| `0x1000da4d8` | 228 | method | hidden | `MusicViewProperties::SetCurrentEnigmaPart(short, short, short)` |
+| `0x1000da5bc` | 1,300 | method | hidden | `MusicViewProperties::RefreshForPartIDChange(short, short)` |
+| `0x1000daad0` | 176 | method | hidden | `MusicViewProperties::SetCurrentEnigmaPartToLastViewed()` |
+| `0x1000dab80` | 692 | method | hidden | `MusicViewProperties::ScaleVerticalScrollMax()` |
+| `0x1000dae34` | 412 | method | hidden | `MusicViewProperties::CalcMusicOrigin(HPOINT*) const` |
+| `0x1000dafd0` | 36 | method | hidden | `MusicViewProperties::SetMusicOrigin(HPOINT)` |
+| `0x1000daff4` | 40 | method | hidden | `MusicViewProperties::GetMusicOrigin(HPOINT*)` |
+| `0x1000db01c` | 608 | method | hidden | `MusicViewProperties::MouseDown(TM_MOUSECLICK_DATA const&)` |
+| `0x1000db27c` | 84 | method | hidden | `ftool::FinaleTool::DoMouseClick(TM_MOUSECLICK_DATA const&)` |
+| `0x1000db2d0` | 136 | method | hidden | `MusicViewProperties::MouseDown(OpaqueCocoaEvent*, OpaqueCocoaView*)` |
+| `0x1000db358` | 136 | method | hidden | `MusicViewProperties::CheckCursorOverride(bool, bool, bool, bool)` |
+| `0x1000db3e0` | 1,312 | method | hidden | `MusicViewProperties::KeyDownForNonEditText(OpaqueCocoaEvent*, Document*)` |
+| `0x1000db900` | 12 | C++ function | hidden | `SetCurrentCharCount(int)` |
+| `0x1000db90c` | 12 | C++ function | hidden | `SetCurrentCharIndex(int)` |
+| `0x1000db918` | 264 | method | hidden | `MusicViewProperties::ConvertToolShortcutKey(unsigned short, bool)` |
+| `0x1000dba20` | 12 | C++ function | hidden | `GetKeydownMessageTime()` |
+| `0x1000dba2c` | 92 | method | hidden | `MusicViewProperties::CocoaCleanupBeforeDelete()` |
+| `0x1000dba88` | 12 | C++ function | hidden | `GetCurrentCharCount()` |
+| `0x1000dba94` | 12 | C++ function | hidden | `GetCurrentCharIndex()` |
+| `0x1000dbaa0` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
+| `0x1000dbab0` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
+| `0x1000dbac0` | 24 | C function | file-local | `_OUTLINED_FUNCTION_2` |
+| `0x1000dbad8` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
+| `0x1000dbae0` | 8 | C function | file-local | `_OUTLINED_FUNCTION_4` |
+| `0x1000dbae8` | 12 | C function | file-local | `_OUTLINED_FUNCTION_5` |
+| `0x1000dbaf4` | 8 | C function | file-local | `_OUTLINED_FUNCTION_6` |
+| `0x1000dbafc` | 8 | C function | file-local | `_OUTLINED_FUNCTION_7` |
+| `0x1000dbb04` | 8 | C function | file-local | `_OUTLINED_FUNCTION_8` |
+| `0x1000dbb0c` | 12 | C function | file-local | `_OUTLINED_FUNCTION_9` |
+| `0x1000dbb18` | 616 | static initializer | file-local | `__GLOBAL__sub_I_UMUSICVIEW.CPP` |
+
+## Cold parts at the end of the code
+
+The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
+
+| Address | Size | Type | Linkage | Symbol |
+| --- | ---: | --- | --- | --- |
+| `0x100b08408` | 36 | cold clone | file-local | `MusicViewProperties::ScaleScrollers() (.cold.1)`<br>part of `0x1000d6bb0` |
+| `0x100b0842c` | 64 | cold clone | file-local | `MusicViewProperties::DoBookmark(BOOKMARK const&) (.cold.1)`<br>part of `0x1000d7910` |
+| `0x100b0846c` | 36 | cold clone | file-local | `MusicViewProperties::DoBookmark(BOOKMARK const&) (.cold.2)`<br>part of `0x1000d7910` |
+| `0x100b08490` | 64 | cold clone | file-local | `MusicViewProperties::DoBookmark(BOOKMARK const&) (.cold.3)`<br>part of `0x1000d7910` |
+| `0x100b084d0` | 36 | cold clone | file-local | `MusicViewProperties::DoBookmark(BOOKMARK const&) (.cold.4)`<br>part of `0x1000d7910` |
+| `0x100b084f4` | 36 | cold clone | file-local | `MusicViewProperties::DoBookmark(BOOKMARK const&) (.cold.5)`<br>part of `0x1000d7910` |
+| `0x100b08518` | 64 | cold clone | file-local | `MusicViewProperties::SetViewStyle(ViewStyle::Style) (.cold.1)`<br>part of `0x1000d884c` |
+| `0x100b08558` | 36 | cold clone | file-local | `MusicViewProperties::SetViewStyle(ViewStyle::Style) (.cold.2)`<br>part of `0x1000d884c` |
+| `0x100b0857c` | 64 | cold clone | file-local | `MusicViewProperties::SetViewStyle(ViewStyle::Style) (.cold.3)`<br>part of `0x1000d884c` |
+| `0x100b085bc` | 36 | cold clone | file-local | `MusicViewProperties::SetViewStyle(ViewStyle::Style) (.cold.4)`<br>part of `0x1000d884c` |
+| `0x100b085e0` | 64 | cold clone | file-local | `MusicViewProperties::SetViewStyle(ViewStyle::Style) (.cold.5)`<br>part of `0x1000d884c` |
+| `0x100b08620` | 36 | cold clone | file-local | `MusicViewProperties::SetViewStyle(ViewStyle::Style) (.cold.6)`<br>part of `0x1000d884c` |
+| `0x100b08644` | 36 | cold clone | file-local | `MusicViewProperties::GetStackBottom() const (.cold.1)`<br>part of `0x1000d8f64` |
+| `0x100b08668` | 36 | cold clone | file-local | `MusicViewProperties::RefreshForPartIDChange(short, short) (.cold.1)`<br>part of `0x1000da5bc` |
+| `0x100b0868c` | 36 | cold clone | file-local | `MusicViewProperties::ScaleVerticalScrollMax() (.cold.1)`<br>part of `0x1000dab80` |

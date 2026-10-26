@@ -1,0 +1,135 @@
+# CAMusicViewLayer.mm
+
+[Index](../SOURCE-FILES.md) · range 64 of 635 · previous: [MusicDocument.mm](063-MusicDocument.mm.md) · next: [TIPDLG.CPP](065-TIPDLG.CPP.md)
+
+| Property | Value |
+| --- | --- |
+| Start | `0x10010db64` |
+| End (exclusive) | `0x1001121e4` |
+| Bytes | 18,048 |
+| Functions | 97 (97 names) |
+| Static initializer | `__GLOBAL__sub_I_CAMusicViewLayer.mm` at `0x100111f98`, 588 bytes |
+| Types | static initializer 1, constructor 1, C++ function 2, C function 4, Objective-C method 85, library 4 |
+| Linkage | hidden 6, file-local 91 |
+| Main owners | `FCPageFormatDlgController` 70, `CAMusicViewLayer` 9, (unqualified) 7, `FCPageFormatForScore` 3, `FCPageFormatForParts` 3 |
+| Cold parts at the end of the code | 9 (420 bytes) |
+
+This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
+
+## Functions in binary order
+
+| Address | Size | Type | Linkage | Symbol |
+| --- | ---: | --- | --- | --- |
+| `0x10010db64` | 200 | Objective-C method | file-local | `-[FCPageFormatDlgController initWithWindow:]` |
+| `0x10010dc2c` | 200 | Objective-C method | file-local | `-[FCPageFormatDlgController initWithWindowNibName:]` |
+| `0x10010dcf4` | 112 | Objective-C method | file-local | `-[FCPageFormatDlgController windowDidLoad]` |
+| `0x10010dd64` | 1,120 | Objective-C method | file-local | `-[FCPageFormatDlgController dealloc]` |
+| `0x10010e1c4` | 732 | Objective-C method | file-local | `-[FCPageFormatDlgController onInitDialog]` |
+| `0x10010e4a0` | 1,256 | Objective-C method | file-local | `-[FCPageFormatDlgController initPopup]` |
+| `0x10010e988` | 652 | Objective-C method | file-local | `-[FCPageFormatDlgController gatherDlgUserItems:]` |
+| `0x10010ec14` | 1,472 | Objective-C method | file-local | `-[FCPageFormatDlgController setDlgUserItems:]` |
+| `0x10010f1d4` | 184 | Objective-C method | file-local | `-[FCPageFormatDlgController findPageSizeForHeight:width:]` |
+| `0x10010f28c` | 216 | Objective-C method | file-local | `-[FCPageFormatDlgController onChangePageSizeEdit]` |
+| `0x10010f364` | 336 | Objective-C method | file-local | `-[FCPageFormatDlgController setResultingStaffSize]` |
+| `0x10010f4b4` | 16 | Objective-C method | file-local | `-[FCPageFormatDlgController onCancel:]` |
+| `0x10010f4c4` | 1,088 | Objective-C method | file-local | `-[FCPageFormatDlgController onOK:]` |
+| `0x10010f904` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` |
+| `0x10010f9a0` | 4 | Objective-C method | file-local | `-[FCPageFormatDlgController onHelp:]` |
+| `0x10010f9a4` | 168 | Objective-C method | file-local | `-[FCPageFormatDlgController onFacingPages:]` |
+| `0x10010fa4c` | 80 | Objective-C method | file-local | `-[FCPageFormatDlgController onFirstPage:]` |
+| `0x10010fa9c` | 144 | Objective-C method | file-local | `-[FCPageFormatDlgController onFirstSys:]` |
+| `0x10010fb2c` | 188 | Objective-C method | file-local | `-[FCPageFormatDlgController onSelChangeUnitsPopup:]` |
+| `0x10010fbe8` | 252 | Objective-C method | file-local | `-[FCPageFormatDlgController onSelChangeSizePopup:]` |
+| `0x10010fce4` | 224 | Objective-C method | file-local | `-[FCPageFormatDlgController onChangeOrientation:]` |
+| `0x10010fdc4` | 2,272 | Objective-C method | file-local | `-[FCPageFormatDlgController controlTextDidChange:]` |
+| `0x1001106a4` | 352 | Objective-C method | file-local | `-[FCPageFormatDlgController isValidDimension:]` |
+| `0x100110804` | 288 | Objective-C method | file-local | `-[FCPageFormatDlgController isValidScale:]` |
+| `0x100110924` | 472 | Objective-C method | file-local | `-[FCPageFormatDlgController isValidMargin:]` |
+| `0x100110afc` | 16 | Objective-C method | file-local | `-[FCPageFormatDlgController lastValidPageWidth]` |
+| `0x100110b0c` | 12 | Objective-C method | file-local | `-[FCPageFormatDlgController setLastValidPageWidth:]` |
+| `0x100110b18` | 16 | Objective-C method | file-local | `-[FCPageFormatDlgController lastValidPageHeight]` |
+| `0x100110b28` | 12 | Objective-C method | file-local | `-[FCPageFormatDlgController setLastValidPageHeight:]` |
+| `0x100110b34` | 16 | Objective-C method | file-local | `-[FCPageFormatDlgController lastValidStaffHeight]` |
+| `0x100110b44` | 12 | Objective-C method | file-local | `-[FCPageFormatDlgController setLastValidStaffHeight:]` |
+| `0x100110b50` | 16 | Objective-C method | file-local | `-[FCPageFormatDlgController lastValidPageScale]` |
+| `0x100110b60` | 12 | Objective-C method | file-local | `-[FCPageFormatDlgController setLastValidPageScale:]` |
+| `0x100110b6c` | 16 | Objective-C method | file-local | `-[FCPageFormatDlgController lastValidSystemScale]` |
+| `0x100110b7c` | 12 | Objective-C method | file-local | `-[FCPageFormatDlgController setLastValidSystemScale:]` |
+| `0x100110b88` | 16 | Objective-C method | file-local | `-[FCPageFormatDlgController lastValidSystemTopMargin]` |
+| `0x100110b98` | 12 | Objective-C method | file-local | `-[FCPageFormatDlgController setLastValidSystemTopMargin:]` |
+| `0x100110ba4` | 16 | Objective-C method | file-local | `-[FCPageFormatDlgController lastValidSystemLeftMargin]` |
+| `0x100110bb4` | 12 | Objective-C method | file-local | `-[FCPageFormatDlgController setLastValidSystemLeftMargin:]` |
+| `0x100110bc0` | 16 | Objective-C method | file-local | `-[FCPageFormatDlgController lastValidSystemRightMargin]` |
+| `0x100110bd0` | 12 | Objective-C method | file-local | `-[FCPageFormatDlgController setLastValidSystemRightMargin:]` |
+| `0x100110bdc` | 16 | Objective-C method | file-local | `-[FCPageFormatDlgController lastValidSystemBottomMargin]` |
+| `0x100110bec` | 12 | Objective-C method | file-local | `-[FCPageFormatDlgController setLastValidSystemBottomMargin:]` |
+| `0x100110bf8` | 16 | Objective-C method | file-local | `-[FCPageFormatDlgController lastValidSystemDistance]` |
+| `0x100110c08` | 12 | Objective-C method | file-local | `-[FCPageFormatDlgController setLastValidSystemDistance:]` |
+| `0x100110c14` | 16 | Objective-C method | file-local | `-[FCPageFormatDlgController lastValidFirstStaffTopMargin]` |
+| `0x100110c24` | 12 | Objective-C method | file-local | `-[FCPageFormatDlgController setLastValidFirstStaffTopMargin:]` |
+| `0x100110c30` | 16 | Objective-C method | file-local | `-[FCPageFormatDlgController lastValidFirstStaffLeftMargin]` |
+| `0x100110c40` | 12 | Objective-C method | file-local | `-[FCPageFormatDlgController setLastValidFirstStaffLeftMargin:]` |
+| `0x100110c4c` | 16 | Objective-C method | file-local | `-[FCPageFormatDlgController lastValidFirstStaffTopDistance]` |
+| `0x100110c5c` | 12 | Objective-C method | file-local | `-[FCPageFormatDlgController setLastValidFirstStaffTopDistance:]` |
+| `0x100110c68` | 16 | Objective-C method | file-local | `-[FCPageFormatDlgController lastValidLeftPageTopMargin]` |
+| `0x100110c78` | 12 | Objective-C method | file-local | `-[FCPageFormatDlgController setLastValidLeftPageTopMargin:]` |
+| `0x100110c84` | 16 | Objective-C method | file-local | `-[FCPageFormatDlgController lastValidLeftPageLeftMargin]` |
+| `0x100110c94` | 12 | Objective-C method | file-local | `-[FCPageFormatDlgController setLastValidLeftPageLeftMargin:]` |
+| `0x100110ca0` | 16 | Objective-C method | file-local | `-[FCPageFormatDlgController lastValidLeftPageRightMargin]` |
+| `0x100110cb0` | 12 | Objective-C method | file-local | `-[FCPageFormatDlgController setLastValidLeftPageRightMargin:]` |
+| `0x100110cbc` | 16 | Objective-C method | file-local | `-[FCPageFormatDlgController lastValidLeftPageBottomMargin]` |
+| `0x100110ccc` | 12 | Objective-C method | file-local | `-[FCPageFormatDlgController setLastValidLeftPageBottomMargin:]` |
+| `0x100110cd8` | 16 | Objective-C method | file-local | `-[FCPageFormatDlgController lastValidRightPageTopMargin]` |
+| `0x100110ce8` | 12 | Objective-C method | file-local | `-[FCPageFormatDlgController setLastValidRightPageTopMargin:]` |
+| `0x100110cf4` | 16 | Objective-C method | file-local | `-[FCPageFormatDlgController lastValidRightPageLeftMargin]` |
+| `0x100110d04` | 12 | Objective-C method | file-local | `-[FCPageFormatDlgController setLastValidRightPageLeftMargin:]` |
+| `0x100110d10` | 16 | Objective-C method | file-local | `-[FCPageFormatDlgController lastValidRightPageRightMargin]` |
+| `0x100110d20` | 12 | Objective-C method | file-local | `-[FCPageFormatDlgController setLastValidRightPageRightMargin:]` |
+| `0x100110d2c` | 16 | Objective-C method | file-local | `-[FCPageFormatDlgController lastValidRightPageBottomMargin]` |
+| `0x100110d3c` | 12 | Objective-C method | file-local | `-[FCPageFormatDlgController setLastValidRightPageBottomMargin:]` |
+| `0x100110d48` | 16 | Objective-C method | file-local | `-[FCPageFormatDlgController lastValidFirstPageTopMargin]` |
+| `0x100110d58` | 12 | Objective-C method | file-local | `-[FCPageFormatDlgController setLastValidFirstPageTopMargin:]` |
+| `0x100110d64` | 4 | Objective-C method | file-local | `-[FCPageFormatDlgController .cxx_destruct]` |
+| `0x100110d68` | 48 | Objective-C method | file-local | `-[FCPageFormatDlgController .cxx_construct]` |
+| `0x100110d98` | 288 | Objective-C method | file-local | `-[FCPageFormatForScore initWithWindow:]` |
+| `0x100110eb8` | 288 | Objective-C method | file-local | `-[FCPageFormatForScore initWithWindowNibName:]` |
+| `0x100110fd8` | 12 | Objective-C method | file-local | `-[FCPageFormatForScore onHelp:]` |
+| `0x100110fe4` | 288 | Objective-C method | file-local | `-[FCPageFormatForParts initWithWindow:]` |
+| `0x100111104` | 288 | Objective-C method | file-local | `-[FCPageFormatForParts initWithWindowNibName:]` |
+| `0x100111224` | 12 | Objective-C method | file-local | `-[FCPageFormatForParts onHelp:]` |
+| `0x100111230` | 68 | constructor | hidden | `PAGEFORMAT::PAGEFORMAT()` |
+| `0x100111274` | 72 | library | hidden | `std::__1::__deque_base<std::__1::pair<FinUString, FinUString>, std::__1::allocator<std::__1::pair<FinUString, FinUString>>>::~__deque_base()` |
+| `0x1001112bc` | 288 | library | hidden | `std::__1::__deque_base<std::__1::pair<FinUString, FinUString>, std::__1::allocator<std::__1::pair<FinUString, FinUString>>>::clear()` |
+| `0x1001113dc` | 76 | library | hidden | `std::__1::__split_buffer<std::__1::pair<FinUString, FinUString>*, std::__1::allocator<std::__1::pair<FinUString, FinUString>*>>::~__split_buffer()` |
+| `0x100111428` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
+| `0x100111438` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
+| `0x100111448` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` |
+| `0x100111450` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
+| `0x100111458` | 800 | C++ function | hidden | `TileDocumentWindows()` |
+| `0x100111778` | 740 | C++ function | hidden | `CascadeDocumentWindows()` |
+| `0x100111a5c` | 52 | Objective-C method | file-local | `-[CAMusicViewLayer setContentsScale:]` |
+| `0x100111a90` | 572 | Objective-C method | file-local | `-[CAMusicViewLayer drawInContext:]` |
+| `0x100111ccc` | 620 | Objective-C method | file-local | `-[CAMusicViewLayer drawOnePageOfMusicWithScale:whichPage:pageLeft:pageTop:pageHeight:]` |
+| `0x100111f38` | 16 | Objective-C method | file-local | `-[CAMusicViewLayer controller]` |
+| `0x100111f48` | 16 | Objective-C method | file-local | `-[CAMusicViewLayer setController:]` |
+| `0x100111f58` | 16 | Objective-C method | file-local | `-[CAMusicViewLayer musicDocument]` |
+| `0x100111f68` | 16 | Objective-C method | file-local | `-[CAMusicViewLayer setMusicDocument:]` |
+| `0x100111f78` | 16 | Objective-C method | file-local | `-[CAMusicViewLayer pageThisLayerWillDisplay]` |
+| `0x100111f88` | 16 | Objective-C method | file-local | `-[CAMusicViewLayer setPageThisLayerWillDisplay:]` |
+| `0x100111f98` | 588 | static initializer | file-local | `__GLOBAL__sub_I_CAMusicViewLayer.mm` |
+
+## Cold parts at the end of the code
+
+The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
+
+| Address | Size | Type | Linkage | Symbol |
+| --- | ---: | --- | --- | --- |
+| `0x100b08fb8` | 104 | cold clone | file-local | `-[FCPageFormatDlgController onOK:].cold.1`<br>part of `0x10010f4c4` |
+| `0x100b09020` | 36 | cold clone | file-local | `-[FCPageFormatDlgController onOK:].cold.2`<br>part of `0x10010f4c4` |
+| `0x100b09044` | 36 | cold clone | file-local | `-[FCPageFormatDlgController onOK:].cold.3`<br>part of `0x10010f4c4` |
+| `0x100b09068` | 36 | cold clone | file-local | `-[FCPageFormatDlgController onOK:].cold.4`<br>part of `0x10010f4c4` |
+| `0x100b0908c` | 36 | cold clone | file-local | `-[FCPageFormatForScore initWithWindow:].cold.1`<br>part of `0x100110d98` |
+| `0x100b090b0` | 36 | cold clone | file-local | `-[FCPageFormatForScore initWithWindowNibName:].cold.1`<br>part of `0x100110eb8` |
+| `0x100b090d4` | 36 | cold clone | file-local | `-[FCPageFormatForParts initWithWindow:].cold.1`<br>part of `0x100110fe4` |
+| `0x100b090f8` | 36 | cold clone | file-local | `-[FCPageFormatForParts initWithWindowNibName:].cold.1`<br>part of `0x100111104` |
+| `0x100b0911c` | 64 | cold clone | file-local | `-[CAMusicViewLayer drawInContext:].cold.1`<br>part of `0x100111a90` |

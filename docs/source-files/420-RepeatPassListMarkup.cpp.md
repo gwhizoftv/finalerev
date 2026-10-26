@@ -1,0 +1,33 @@
+# RepeatPassListMarkup.cpp
+
+[Index](../SOURCE-FILES.md) · range 420 of 635 · previous: [HYDLGS.CPP](419-HYDLGS.CPP.md) · next: [DYNROTS.CPP](421-DYNROTS.CPP.md)
+
+| Property | Value |
+| --- | --- |
+| Start | `0x1007053ac` |
+| End (exclusive) | `0x100705a68` |
+| Bytes | 1,724 |
+| Functions | 11 (11 names) |
+| Static initializer | `__GLOBAL__sub_I_RepeatPassListMarkup.cpp` at `0x10070597c`, 236 bytes |
+| Types | static initializer 1, method 7, qualified function 1, library 2 |
+| Linkage | hidden 8, file-local 3 |
+| Main owners | `RepeatPassList` 7, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1, `RepeatPassListTags` 1, `std::__1` 1, (unqualified) 1 |
+| Cold parts at the end of the code | 0 (0 bytes) |
+
+This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
+
+## Functions in binary order
+
+| Address | Size | Type | Linkage | Symbol |
+| --- | ---: | --- | --- | --- |
+| `0x1007053ac` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` |
+| `0x100705448` | 88 | qualified function | hidden | `RepeatPassListTags::GetInstance()` |
+| `0x1007054a0` | 68 | method | hidden | `RepeatPassList::GetRepeatPassListSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` |
+| `0x1007054e4` | 180 | method | hidden | `RepeatPassList::CreateMarkupMap()` |
+| `0x100705598` | 40 | library | file-local | `std::__1::map<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(short*, MarkupElement const&), std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, void (*)(short*, MarkupElement const&)>>>::~map()` |
+| `0x1007055c0` | 72 | method | hidden | `RepeatPassList::SetAct(short*, MarkupElement const&)` |
+| `0x100705608` | 228 | method | hidden | `RepeatPassList::SaveActuatorsFromMarkup(MarkupElement const&, short, short)` |
+| `0x1007056ec` | 148 | method | hidden | `RepeatPassList::CreateRepeatPassList(MarkupElement const&, void*)` |
+| `0x100705780` | 204 | method | hidden | `RepeatPassList::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` |
+| `0x10070584c` | 304 | method | hidden | `RepeatPassList::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short, short const*, int)` |
+| `0x10070597c` | 236 | static initializer | file-local | `__GLOBAL__sub_I_RepeatPassListMarkup.cpp` |
