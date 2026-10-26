@@ -13,6 +13,9 @@
 | Linkage | hidden 141, file-local 39 |
 | Main owners | (unqualified) 48, `EnigmaCachedFile<LIBFILE>` 14, `FinVector<SmartShapeEntryMarkLib>` 6, `FinVector<FIRSTCLEFCLIP>` 6, `FinVector<SRCSTAFFINFO>` 5 |
 | Cold parts at the end of the code | 8 (288 bytes) |
+| Data placed here | 85 objects: file-local static 29, function-local static 6, global 1, guard variable 6, typeinfo 15, typeinfo name 13, vtable 15 |
+| Data bytes | 1,345 exact, plus at most 1,732 more |
+| Exception tables | 46 (5,164 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -205,7 +208,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b0f420` | 36 | cold clone | file-local | `ClipMeasures(LIBFILE&, int, FINREGION const&, bool, unsigned int, unsigned short) (.cold.1)`<br>part of `0x1003d48e8` |
 | `0x100b0f444` | 36 | cold clone | file-local | `PasteMeasures(LIBFILE&, FINREGION&, bool, bool&, MMMem const&, bool&) (.cold.1)`<br>part of `0x1003d7890` |
@@ -215,3 +218,307 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b0f4d4` | 36 | cold clone | file-local | `FinaleRecalcDestRegionForPasteTest::run(TestResult&) (.cold.1)`<br>part of `0x1003dd6bc` |
 | `0x100b0f4f8` | 36 | cold clone | file-local | `FinaleRecalcDestRegionForPasteTest::run(TestResult&) (.cold.2)`<br>part of `0x1003dd6bc` |
 | `0x100b0f51c` | 36 | cold clone | file-local | `ReadAndPasteEntriesForStack(LIBFILE&, unsigned short, short, short, short, short, GFHOLD const&, bool, bool, bool&, MMMem const&) (.cold.1)`<br>part of `0x1003e1260` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102864326` | 28 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<SSCLIPLOGELEM>` | most functions of `FinVector<SSCLIPLOGELEM>` are here |  | `9FinVectorI13SSCLIPLOGELEME` |
+| `0x102864342` | 29 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<SSPASTELOGELEM>` | most functions of `FinVector<SSPASTELOGELEM>` are here |  | `9FinVectorI14SSPASTELOGELEME` |
+| `0x102864362` | 22 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<LIBRUSED>` | most functions of `FinVector<LIBRUSED>` are here |  | `9FinVectorI8LIBRUSEDE` |
+| `0x102864378` | 27 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<FCStringData>` | lies between data placed in this file (other evidence, “most functions of `FinVector<FCStringData>` are here”, pointed to range 530) |  | `9FinVectorI12FCStringDataE` |
+| `0x102864393` | 33 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<PercussionNoteInfo>` | lies between data placed in this file (other evidence, “most functions of `FinVector<PercussionNoteInfo>` are here”, pointed to range 222) |  | `9FinVectorI18PercussionNoteInfoE` |
+| `0x1028643b4` | 34 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<StaffStyleAssignRec>` | most functions of `FinVector<StaffStyleAssignRec>` are here |  | `9FinVectorI19StaffStyleAssignRecE` |
+| `0x1028643d8` | ≤ 20 | `__TEXT,__const` | file-local static | file-local | `AllSSLineStyleText` | used only by code in this file | 2 functions (`ClipSmartShapeLineStyle`, `PasteSmartShapeLineStyle`) |  |
+| `0x1028643ec` | 35 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<StaffStyleAssignList>` | most functions of `FinVector<StaffStyleAssignList>` are here |  | `9FinVectorI20StaffStyleAssignListE` |
+| `0x10286440f` | 23 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for StaffStyleAssignList` | lies between data placed in this file (other evidence, “most functions of `StaffStyleAssignList` are here”, pointed to range 499) |  | `20StaffStyleAssignList` |
+| `0x102864426` | 28 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<FIRSTCLEFCLIP>` | most functions of `FinVector<FIRSTCLEFCLIP>` are here |  | `9FinVectorI13FIRSTCLEFCLIPE` |
+| `0x102864442` | 25 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<ClefChange>` | most functions of `FinVector<ClefChange>` are here |  | `9FinVectorI10ClefChangeE` |
+| `0x10286445c` | 27 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<SRCSTAFFINFO>` | most functions of `FinVector<SRCSTAFFINFO>` are here |  | `9FinVectorI12SRCSTAFFINFOE` |
+| `0x102864477` | 37 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<SmartShapeEntryMarkLib>` | most functions of `FinVector<SmartShapeEntryMarkLib>` are here |  | `9FinVectorI22SmartShapeEntryMarkLibE` |
+| `0x10286449c` | 29 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for EnigmaCachedFile<LIBFILE>` | most functions of `EnigmaCachedFile<LIBFILE>` are here |  | `16EnigmaCachedFileI7LIBFILEE` |
+| `0x1028e7ad0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleRecalcDestRegionForPasteTest` | used by code in this file only | 1 function (`FinaleRecalcDestRegionForPasteTest::FinaleRecalcDestRegionForPasteTest`) | 1 group, 3 slots; see Classes |
+| `0x1028e7af8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleRecalcDestRegionForPasteTest` | lies between data placed in this file (other evidence, “most functions of `FinaleRecalcDestRegionForPasteTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x1028e7b10` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<SSCLIPLOGELEM>` | used by code in this file only | 4 functions (`SSCLIPLOG::~SSCLIPLOG`, `FinVector<SSCLIPLOGELEM>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028e7b38` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<SSCLIPLOGELEM>` | most functions of `FinVector<SSCLIPLOGELEM>` are here |  | no base |
+| `0x1028e7b48` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<SSPASTELOGELEM>` | used by code in this file only | 4 functions (`SSPASTELOG::~SSPASTELOG`, `FinVector<SSPASTELOGELEM>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028e7b70` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<SSPASTELOGELEM>` | most functions of `FinVector<SSPASTELOGELEM>` are here |  | no base |
+| `0x1028e7b80` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for LibrUsedList` | most functions of `LibrUsedList` are here | 7 functions (`MakeFinaleLibrary`, `LIBFILE::LIBFILE`, …) | 1 group, 3 slots; see Classes |
+| `0x1028e7ba8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<LIBRUSED>` | most functions of `FinVector<LIBRUSED>` are here |  | no base |
+| `0x1028e7bb8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for LibrUsedList` | most functions of `LibrUsedList` are here |  | single base: `FinVector<LIBRUSED>` (public) |
+| `0x1028e7bd0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<LIBRUSED>` | virtual functions of `FinVector<LIBRUSED>` are in this file | 4 functions (`LIBFILE::LIBFILE`, `LIBFILE::operator=`, …) | 1 group, 3 slots; see Classes |
+| `0x1028e7bf8` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<PercussionNoteInfo>` | virtual functions of `FinVector<PercussionNoteInfo>` are in this file | 10 functions (`DRUMLIB::DRUMLIB`, `DRUMLIB::DRUMLIB`, …) | 1 group, 3 slots; see Classes |
+| `0x1028e7c20` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<PercussionNoteInfo>` | lies between data placed in this file (other evidence, “most functions of `FinVector<PercussionNoteInfo>` are here”, pointed to range 222) |  | no base |
+| `0x1028e7c30` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<StaffStyleAssignList>` | used by code in this file only | 3 functions (`PasteMeasures`, `FinVector<StaffStyleAssignList>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028e7c58` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<StaffStyleAssignList>` | most functions of `FinVector<StaffStyleAssignList>` are here |  | no base |
+| `0x1028e7c68` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for StaffStyleAssignList` | lies between data placed in this file (other evidence, “most functions of `StaffStyleAssignList` are here”, pointed to range 499) | 6 functions (`std::__1::vector<StaffStyleAssignList, std::__1::allocator<StaffStyleAssignList>>::__swap_out_circular_buffer`, `StaffStyleAssignList::StaffStyleAssignList`, …) | 1 group, 3 slots; see Classes |
+| `0x1028e7c90` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for StaffStyleAssignList` | lies between data placed in this file (other evidence, “most functions of `StaffStyleAssignList` are here”, pointed to range 499) |  | single base: `FinVector<StaffStyleAssignRec>` (public) |
+| `0x1028e7ca8` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<FIRSTCLEFCLIP>` | used by code in this file only | 3 functions (`PasteMeasures`, `FinVector<FIRSTCLEFCLIP>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028e7cd0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<FIRSTCLEFCLIP>` | most functions of `FinVector<FIRSTCLEFCLIP>` are here |  | no base |
+| `0x1028e7ce0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<ClefChange>` | used by code in this file only | 3 functions (`PasteMeasures`, `FinVector<ClefChange>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028e7d08` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<ClefChange>` | most functions of `FinVector<ClefChange>` are here |  | no base |
+| `0x1028e7d18` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<FCFretBarre>` | virtual functions of `FinVector<FCFretBarre>` are in this file | 5 functions (`FCFretboard::~FCFretboard`, `FinVector<FCFretBarre>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028e7d40` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<FCFretBarre>` | most functions of `FinVector<FCFretBarre>` are here |  | no base |
+| `0x1028e7d50` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<FCFretCell>` | virtual functions of `FinVector<FCFretCell>` are in this file | 5 functions (`FCFretboard::~FCFretboard`, `FinVector<FCFretCell>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028e7d78` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<FCFretCell>` | most functions of `FinVector<FCFretCell>` are here |  | no base |
+| `0x1028e7d88` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<SRCSTAFFINFO>` | used by code in this file only | 3 functions (`FinVector<SRCSTAFFINFO>::~FinVector`, `FinVector<SRCSTAFFINFO>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028e7db0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<SRCSTAFFINFO>` | most functions of `FinVector<SRCSTAFFINFO>` are here |  | no base |
+| `0x1028e7dc0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<SmartShapeEntryMarkLib>` | used by code in this file only | 3 functions (`FinVector<SmartShapeEntryMarkLib>::~FinVector`, `FinVector<SmartShapeEntryMarkLib>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028e7de8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<SmartShapeEntryMarkLib>` | most functions of `FinVector<SmartShapeEntryMarkLib>` are here |  | no base |
+| `0x1028e7df8` | 136 | `__DATA_CONST,__const` | vtable | hidden | `vtable for EnigmaCachedFile<LIBFILE>` | used by code in this file only | 4 functions (`InsertMergeMusic`, `EnigmaCachedFile<LIBFILE>::~EnigmaCachedFile`, …) | 1 group, 15 slots; see Classes |
+| `0x1028e7e80` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for EnigmaCachedFile<LIBFILE>` | most functions of `EnigmaCachedFile<LIBFILE>` are here |  | single base: `LIBFILE` (public) |
+| `0x102957a80` | ≤ 448 | `__DATA,__data` | function-local static | hidden | `FinVector<SRCSTAFFINFO>::operator[](int)::dummy` | static in `FinVector<SRCSTAFFINFO>::operator[](int)` | 1 function (`FinVector<SRCSTAFFINFO>::operator[]`) |  |
+| `0x102957c40` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<SRCSTAFFINFO>::operator[](int)::dummy` | static in `FinVector<SRCSTAFFINFO>::operator[](int)` | 1 function (`FinVector<SRCSTAFFINFO>::operator[]`) |  |
+| `0x102957c48` | ≤ 32 | `__DATA,__data` | function-local static | hidden | `FinVector<SmartShapeEntryMarkLib>::operator[](int)::dummy` | static in `FinVector<SmartShapeEntryMarkLib>::operator[](int)` | 1 function (`FinVector<SmartShapeEntryMarkLib>::operator[]`): write 8 at +0x0; write 2 at +0x8; write 4 at +0xc; write 8 at +0x10; write 8 at +0x16 |  |
+| `0x102957c68` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<SmartShapeEntryMarkLib>::operator[](int)::dummy` | static in `FinVector<SmartShapeEntryMarkLib>::operator[](int)` | 1 function (`FinVector<SmartShapeEntryMarkLib>::operator[]`) |  |
+| `0x102957c70` | ≤ 16 | `__DATA,__data` | function-local static | hidden | `FinVector<ClefChange>::operator[](int)::dummy` | static in `FinVector<ClefChange>::operator[](int)` | 1 function (`FinVector<ClefChange>::operator[]`): write 16 at +0x0 |  |
+| `0x102957c80` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<ClefChange>::operator[](int)::dummy` | static in `FinVector<ClefChange>::operator[](int)` | 1 function (`FinVector<ClefChange>::operator[]`) |  |
+| `0x102957c88` | ≤ 32 | `__DATA,__data` | function-local static | hidden | `FinVector<FIRSTCLEFCLIP>::operator[](int) const::dummy` | static in `FinVector<FIRSTCLEFCLIP>::operator[](int) const` | 1 function (`FinVector<FIRSTCLEFCLIP>::operator[]`): write 8 at +0x0; write 2 at +0x8; write 4 at +0xc; write 8 at +0x10; write 4 at +0x18 |  |
+| `0x102957ca8` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<FIRSTCLEFCLIP>::operator[](int) const::dummy` | static in `FinVector<FIRSTCLEFCLIP>::operator[](int) const` | 1 function (`FinVector<FIRSTCLEFCLIP>::operator[]`) |  |
+| `0x102957cb0` | ≤ 32 | `__DATA,__data` | function-local static | hidden | `FinVector<FIRSTCLEFCLIP>::operator[](int)::dummy` | static in `FinVector<FIRSTCLEFCLIP>::operator[](int)` | 1 function (`FinVector<FIRSTCLEFCLIP>::operator[]`): write 8 at +0x0; write 2 at +0x8; write 4 at +0xc; write 8 at +0x10; write 4 at +0x18 |  |
+| `0x102957cd0` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<FIRSTCLEFCLIP>::operator[](int)::dummy` | static in `FinVector<FIRSTCLEFCLIP>::operator[](int)` | 1 function (`FinVector<FIRSTCLEFCLIP>::operator[]`) |  |
+| `0x102957cd8` | ≤ 32 | `__DATA,__data` | function-local static | hidden | `FinVector<StaffStyleAssignList>::operator[](int)::dummy` | static in `FinVector<StaffStyleAssignList>::operator[](int)` | 1 function (`FinVector<StaffStyleAssignList>::operator[]`) |  |
+| `0x102957cf8` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<StaffStyleAssignList>::operator[](int)::dummy` | static in `FinVector<StaffStyleAssignList>::operator[](int)` | 1 function (`FinVector<StaffStyleAssignList>::operator[]`) |  |
+| `0x102b711a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CCPIROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b711b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CCPIROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b711c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CCPIROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b711d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CCPIROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b711e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CCPIROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b711f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CCPIROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71208` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CCPIROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71218` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CCPIROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71228` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CCPIROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71238` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CCPIROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71248` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CCPIROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71258` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CCPIROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71268` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CCPIROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71278` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CCPIROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71288` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CCPIROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71298` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CCPIROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b712a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CCPIROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b712b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CCPIROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b712c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CCPIROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b712d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CCPIROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b712e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CCPIROTS.CPP`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b712f8` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CCPIROTS.CPP`) | zero-filled |
+| `0x102b71310` | ≤ 272 | `__DATA,__bss` | file-local static | file-local | `FinaleClipBoardFile` | used only by code in this file | 8 functions (`CopyCutMusic`, `InsertMergeMusic`, …) | zero-filled |
+| `0x102b71420` | ≤ 272 | `__DATA,__bss` | file-local static | file-local | `FinaleDragClipFile` | used only by code in this file | 7 functions (`CopyCutMusic`, `InsertMergeMusic`, …) | zero-filled |
+| `0x102b71530` | ≤ 32 | `__DATA,__bss` | file-local static | file-local | `StaffInfoList` | used only by code in this file | 4 functions (`PasteMeasures`, `PasteSmartShapeEntryDetails`, …): read 8 at +0x0; write 16 at +0x0; write 16 at +0x10 | zero-filled |
+| `0x102b71550` | ≤ 40 | `__DATA,__bss` | file-local static | file-local | `SSClipLog` | used only by code in this file | 2 functions (`ClipMeasures`, `__GLOBAL__sub_I_CCPIROTS.CPP`): read 2 at +0x0; write 2 at +0x0; read 8 at +0x8; write 16 at +0x8; read 16 at +0x10; write 16 at +0x18 | zero-filled |
+| `0x102b71578` | ≤ 32 | `__DATA,__bss` | file-local static | file-local | `gEntMarkList` | used only by code in this file | 3 functions (`PasteMeasures`, `PasteEntrySmartShape`, …): read 8 at +0x0; write 16 at +0x0; read 16 at +0x8; write 16 at +0x10 | zero-filled |
+| `0x102b71598` | ≤ 40 | `__DATA,__bss` | file-local static | file-local | `SSPasteLog` | used only by code in this file | 4 functions (`PasteMeasures`, `FindSmartShapePasteLogElem`, …): read 2 at +0x0; write 2 at +0x0; read 8 at +0x8; write 16 at +0x8; read 16 at +0x10; write 16 at +0x18 | zero-filled |
+| `0x102bbfeb0` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleRecalcDestRegionForPasteInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_CCPIROTS.CPP`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `FinaleRecalcDestRegionForPasteTest`
+
+Vtable `0x1028e7ad0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleRecalcDestRegionForPasteTest::run(TestResult&)` | [224](224-CCPIROTS.CPP.md) |
+
+</details>
+### `FinVector<SSCLIPLOGELEM>`
+
+Vtable `0x1028e7b10`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<SSCLIPLOGELEM>::~FinVector()` | [224](224-CCPIROTS.CPP.md) |
+| 0 (0) | 1 | function `FinVector<SSCLIPLOGELEM>::~FinVector()` | [224](224-CCPIROTS.CPP.md) |
+| 0 (0) | 2 | function `FinVector<SSCLIPLOGELEM>::SetSize(int)` | [224](224-CCPIROTS.CPP.md) |
+
+</details>
+### `FinVector<SSPASTELOGELEM>`
+
+Vtable `0x1028e7b48`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<SSPASTELOGELEM>::~FinVector()` | [224](224-CCPIROTS.CPP.md) |
+| 0 (0) | 1 | function `FinVector<SSPASTELOGELEM>::~FinVector()` | [224](224-CCPIROTS.CPP.md) |
+| 0 (0) | 2 | function `FinVector<SSPASTELOGELEM>::SetSize(int)` | [224](224-CCPIROTS.CPP.md) |
+
+</details>
+### `LibrUsedList`
+
+Vtable `0x1028e7b80`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `FinVector<LIBRUSED>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<LIBRUSED>::~FinVector()` | [224](224-CCPIROTS.CPP.md) |
+| 0 (0) | 1 | function `FinVector<LIBRUSED>::~FinVector()` | [224](224-CCPIROTS.CPP.md) |
+| 0 (0) | 2 | function `FinVector<LIBRUSED>::SetSize(int)` | [224](224-CCPIROTS.CPP.md) |
+
+</details>
+### `FinVector<LIBRUSED>`
+
+Vtable `0x1028e7bd0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<LIBRUSED>::~FinVector()` | [224](224-CCPIROTS.CPP.md) |
+| 0 (0) | 1 | function `FinVector<LIBRUSED>::~FinVector()` | [224](224-CCPIROTS.CPP.md) |
+| 0 (0) | 2 | function `FinVector<LIBRUSED>::SetSize(int)` | [224](224-CCPIROTS.CPP.md) |
+
+</details>
+### `FinVector<PercussionNoteInfo>`
+
+Vtable `0x1028e7bf8`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<PercussionNoteInfo>::~FinVector()` | [224](224-CCPIROTS.CPP.md) |
+| 0 (0) | 1 | function `FinVector<PercussionNoteInfo>::~FinVector()` | [224](224-CCPIROTS.CPP.md) |
+| 0 (0) | 2 | function `FinVector<PercussionNoteInfo>::SetSize(int)` | [224](224-CCPIROTS.CPP.md) |
+
+</details>
+### `FinVector<StaffStyleAssignList>`
+
+Vtable `0x1028e7c30`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<StaffStyleAssignList>::~FinVector()` | [224](224-CCPIROTS.CPP.md) |
+| 0 (0) | 1 | function `FinVector<StaffStyleAssignList>::~FinVector()` | [224](224-CCPIROTS.CPP.md) |
+| 0 (0) | 2 | function `FinVector<StaffStyleAssignList>::SetSize(int)` | [224](224-CCPIROTS.CPP.md) |
+
+</details>
+### `StaffStyleAssignList`
+
+Vtable `0x1028e7c68`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `FinVector<StaffStyleAssignRec>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<StaffStyleAssignRec>::~FinVector()` | [224](224-CCPIROTS.CPP.md) |
+| 0 (0) | 1 | function `FinVector<StaffStyleAssignRec>::~FinVector()` | [224](224-CCPIROTS.CPP.md) |
+| 0 (0) | 2 | function `FinVector<StaffStyleAssignRec>::SetSize(int)` | [530](530-EXDATA.CPP.md) |
+
+</details>
+### `FinVector<FIRSTCLEFCLIP>`
+
+Vtable `0x1028e7ca8`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<FIRSTCLEFCLIP>::~FinVector()` | [224](224-CCPIROTS.CPP.md) |
+| 0 (0) | 1 | function `FinVector<FIRSTCLEFCLIP>::~FinVector()` | [224](224-CCPIROTS.CPP.md) |
+| 0 (0) | 2 | function `FinVector<FIRSTCLEFCLIP>::SetSize(int)` | [224](224-CCPIROTS.CPP.md) |
+
+</details>
+### `FinVector<ClefChange>`
+
+Vtable `0x1028e7ce0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<ClefChange>::~FinVector()` | [224](224-CCPIROTS.CPP.md) |
+| 0 (0) | 1 | function `FinVector<ClefChange>::~FinVector()` | [224](224-CCPIROTS.CPP.md) |
+| 0 (0) | 2 | function `FinVector<ClefChange>::SetSize(int)` | [224](224-CCPIROTS.CPP.md) |
+
+</details>
+### `FinVector<FCFretBarre>`
+
+Vtable `0x1028e7d18`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<FCFretBarre>::~FinVector()` | [224](224-CCPIROTS.CPP.md) |
+| 0 (0) | 1 | function `FinVector<FCFretBarre>::~FinVector()` | [224](224-CCPIROTS.CPP.md) |
+| 0 (0) | 2 | function `FinVector<FCFretBarre>::SetSize(int)` | [224](224-CCPIROTS.CPP.md) |
+
+</details>
+### `FinVector<FCFretCell>`
+
+Vtable `0x1028e7d50`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<FCFretCell>::~FinVector()` | [224](224-CCPIROTS.CPP.md) |
+| 0 (0) | 1 | function `FinVector<FCFretCell>::~FinVector()` | [224](224-CCPIROTS.CPP.md) |
+| 0 (0) | 2 | function `FinVector<FCFretBarre>::SetSize(int)` | [224](224-CCPIROTS.CPP.md) |
+
+</details>
+### `FinVector<SRCSTAFFINFO>`
+
+Vtable `0x1028e7d88`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<SRCSTAFFINFO>::~FinVector()` | [224](224-CCPIROTS.CPP.md) |
+| 0 (0) | 1 | function `FinVector<SRCSTAFFINFO>::~FinVector()` | [224](224-CCPIROTS.CPP.md) |
+| 0 (0) | 2 | function `FinVector<SRCSTAFFINFO>::SetSize(int)` | [224](224-CCPIROTS.CPP.md) |
+
+</details>
+### `FinVector<SmartShapeEntryMarkLib>`
+
+Vtable `0x1028e7dc0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<SmartShapeEntryMarkLib>::~FinVector()` | [224](224-CCPIROTS.CPP.md) |
+| 0 (0) | 1 | function `FinVector<SmartShapeEntryMarkLib>::~FinVector()` | [224](224-CCPIROTS.CPP.md) |
+| 0 (0) | 2 | function `FinVector<SmartShapeEntryMarkLib>::SetSize(int)` | [224](224-CCPIROTS.CPP.md) |
+
+</details>
+### `EnigmaCachedFile<LIBFILE>`
+
+Vtable `0x1028e7df8`, 136 bytes, 1 group(s), 15 slot(s). Typeinfo: single base: `LIBFILE` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `EnigmaCachedFile<LIBFILE>::~EnigmaCachedFile()` | [224](224-CCPIROTS.CPP.md) |
+| 0 (0) | 1 | function `EnigmaCachedFile<LIBFILE>::~EnigmaCachedFile()` | [224](224-CCPIROTS.CPP.md) |
+| 0 (0) | 2 | function `EnigmaCachedFile<LIBFILE>::OpenEnigmaFile(EFILE_MODE)` | [224](224-CCPIROTS.CPP.md) |
+| 0 (0) | 3 | function `EnigmaCachedFile<LIBFILE>::CreateEnigmaFile(bool)` | [224](224-CCPIROTS.CPP.md) |
+| 0 (0) | 4 | function `ENIGMAFILE::CloseEnigmaFile()` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 5 | function `ENIGMAFILE::DeleteEnigmaFile()` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 6 | function `ENIGMAFILE::DeleteEnigmaFolder()` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 7 | function `EnigmaCachedFile<LIBFILE>::GetEnigmaFilePos(int&)` | [224](224-CCPIROTS.CPP.md) |
+| 0 (0) | 8 | function `EnigmaCachedFile<LIBFILE>::GetEnigmaFilePos()` | [224](224-CCPIROTS.CPP.md) |
+| 0 (0) | 9 | function `EnigmaCachedFile<LIBFILE>::SetEnigmaFilePos(int)` | [224](224-CCPIROTS.CPP.md) |
+| 0 (0) | 10 | function `ENIGMAFILE::WriteEnigmaFileBuf(void const*, int)` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 11 | function `EnigmaCachedFile<LIBFILE>::ReadEnigmaFileBuf(void*, int, int*)` | [224](224-CCPIROTS.CPP.md) |
+| 0 (0) | 12 | function `ENIGMAFILE::GetEnigmaFileLen(int&)` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 13 | function `EnigmaCachedFile<LIBFILE>::SeekEnigmaFileEOF()` | [224](224-CCPIROTS.CPP.md) |
+| 0 (0) | 14 | function `ENIGMAFILE::EnigmaFileExists() const` | [35](035-FCBaselineView.mm.md) |
+
+</details>

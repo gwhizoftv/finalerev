@@ -13,6 +13,9 @@
 | Linkage | hidden 24, file-local 9 |
 | Main owners | `PartOptions` 20, (unqualified) 5, `std::__1` 4, `PartOptionsTags` 2, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1 |
 | Cold parts at the end of the code | 4 (144 bytes) |
+| Data placed here | 4 objects: qualified variable 3, static member 1 |
+| Data bytes | 0 exact, plus at most 105 more |
+| Exception tables | 10 (324 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -58,9 +61,20 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b0f970` | 36 | cold clone | file-local | `PartOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&) (.cold.1)`<br>part of `0x10040371c` |
 | `0x100b0f994` | 36 | cold clone | file-local | `PartOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&) (.cold.1)`<br>part of `0x100403814` |
 | `0x100b0f9b8` | 36 | cold clone | file-local | `PartOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&) (.cold.2)`<br>part of `0x100403814` |
 | `0x100b0f9dc` | 36 | cold clone | file-local | `PartOptions::CreatePartOptions(MarkupElement const&, void*) (.cold.1)`<br>part of `0x100403d0c` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102864630` | ≤ 1 | `__TEXT,__const` | qualified variable | file-local | `std::__1::piecewise_construct` | used only by code in this file | 1 function (`PartOptions::CreateMarkupMap`) |  |
+| `0x102bc0288` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `PartOptionsTags::instance` | used by code in this file only | 1 function (`PartOptionsTags::GetInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bc0290` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `PartOptions::markupReader` | most functions of `PartOptions` are here | 3 functions (`PartOptions::CreatePartOptions`, `__GLOBAL__sub_I_PartOptions.cpp`, …) | zero-filled |
+| `0x102bc02d8` | ≤ 24 | `__DATA,__common` | static member | hidden | `PartOptions::m_markupMap` | used by code in this file only | 2 functions (`PartOptions::GetPartOptionsSetterFromTag`, `__GLOBAL__sub_I_PartOptions.cpp`) | zero-filled |

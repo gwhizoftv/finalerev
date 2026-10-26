@@ -13,6 +13,9 @@
 | Linkage | hidden 44, file-local 3 |
 | Main owners | (unqualified) 16, `AudioClipEduAttacher` 10, `VirtInstPluginFileInfo` 9, `RECTLIST` 6, `AudioClip` 4 |
 | Cold parts at the end of the code | 2 (168 bytes) |
+| Data placed here | 8 objects: file-local static 1, qualified variable 1, typeinfo 2, typeinfo name 2, vtable 2 |
+| Data bytes | 147 exact, plus at most 32 more |
+| Exception tables | 5 (176 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -72,7 +75,52 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b0c9bc` | 104 | cold clone | file-local | `telerikLogAudioTrackAdded() (.cold.1)`<br>part of `0x1002ee564` |
 | `0x100b0ca24` | 64 | cold clone | file-local | `telerikLogAudioTrackAdded() (.cold.2)`<br>part of `0x1002ee564` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10285e495` | 10 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for RECTLIST` | most functions of `RECTLIST` are here |  | `8RECTLIST` |
+| `0x10285e49f` | 25 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for VirtInstPluginFileInfo` | most functions of `VirtInstPluginFileInfo` are here |  | `22VirtInstPluginFileInfo` |
+| `0x1028e06f0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for RECTLIST` | used by code in this file only | 1 function (`RECTLIST::RECTLIST`) | 1 group, 3 slots; see Classes |
+| `0x1028e0718` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for RECTLIST` | most functions of `RECTLIST` are here |  | single base: `FinVector<ERECT>` (public) |
+| `0x1028e0730` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for VirtInstPluginFileInfo` | used by code in this file only | 3 functions (`VirtInstPluginFileInfo::VirtInstPluginFileInfo`, `VirtInstPluginFileInfo::~VirtInstPluginFileInfo`, …) | 1 group, 2 slots; see Classes |
+| `0x1028e0750` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for VirtInstPluginFileInfo` | most functions of `VirtInstPluginFileInfo` are here |  | no base |
+| `0x1029ec308` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_AudioClip.cpp`) | zero-filled |
+| `0x1029ec320` | ≤ 8 | `__DATA,__bss` | qualified variable | file-local | `juce::compileUnitMismatchSentinel` | used only by code in this file | 1 function (`__GLOBAL__sub_I_AudioClip.cpp`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `RECTLIST`
+
+Vtable `0x1028e06f0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `FinVector<ERECT>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `RECTLIST::~RECTLIST()` | [162](162-AudioClip.cpp.md) |
+| 0 (0) | 1 | function `RECTLIST::~RECTLIST()` | [162](162-AudioClip.cpp.md) |
+| 0 (0) | 2 | function `FinVector<ERECT>::SetSize(int)` | [235](235-StaffToolUtil.cpp.md) |
+
+</details>
+### `VirtInstPluginFileInfo`
+
+Vtable `0x1028e0730`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `VirtInstPluginFileInfo::~VirtInstPluginFileInfo()` | [162](162-AudioClip.cpp.md) |
+| 0 (0) | 1 | function `VirtInstPluginFileInfo::~VirtInstPluginFileInfo()` | [162](162-AudioClip.cpp.md) |
+
+</details>

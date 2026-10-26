@@ -13,6 +13,10 @@
 | Linkage | hidden 83, file-local 14 |
 | Main owners | (unqualified) 61, `ListUtility` 14, `TCFType` 6, `SimpleToolPaletteWindowController` 5, `SimpleToolRestPaletteWindowController` 5 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 42 objects: file-local static 29, global 9, qualified variable 1, typeinfo 1, typeinfo name 1, vtable 1 |
+| Data bytes | 97 exact, plus at most 2,112 more |
+| Exception tables | 6 (176 bytes) |
+| Objective-C metadata | `EDLGAutoLayoutCapableController` 4, `SimpleToolPaletteWindowController` 4, `SimpleToolRestPaletteWindowController` 4, `SimpleToolPaletteToolMatrix` 4 |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -117,3 +121,73 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x1000d32fc` | 64 | library | hidden | `std::__1::__tree<std::__1::__value_type<int, emidi::MIDIPACKET>, std::__1::__map_value_compare<int, std::__1::__value_type<int, emidi::MIDIPACKET>, std::__1::less<int>, true>, std::__1::allocator<std::__1::__value_type<int, emidi::MIDIPACKET>>>::destroy(std::__1::__tree_node<std::__1::__value_type<int, emidi::MIDIPACKET>, void*>*)` |
 | `0x1000d333c` | 64 | destructor | hidden | `emidi::MIDIQUEUE::~MIDIQUEUE()` |
 | `0x1000d337c` | 1,404 | static initializer | file-local | `__GLOBAL__sub_I_ENIGMAMIDI.CPP` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x100c2966f` | 9 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for TCFType` | most functions of `TCFType` are here |  | `7TCFType` |
+| `0x1028d14f8` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for TCFType` | used by code in this file only | 2 functions (`TCFType::TCFType`, `TCFType::~TCFType`) | 1 group, 6 slots; see Classes |
+| `0x1028d1538` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for TCFType` | most functions of `TCFType` are here |  | single base: `TBase` (public) |
+| `0x102954318` | ≤ 64 | `__DATA,__data` | global | hidden | `_mqarray` | used by code in this file only | 17 functions (`allocMIDI`, `ExitMIDI`, …): read 8 at +0x0; read 8 at +0x8; read 8 at +0x10; read 16 at +0x10; read 8 at +0x18; read 8 at +0x20; … | 8 pointers: +0x0 global `__RxQ`; +0x8 global `__IxQSys`; +0x10 global `__TxQ1`; … 5 more |
+| `0x1029611f8` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `LastAlertTime` | used only by code in this file | 1 function (`CheckTempVolumeSpace`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102961200` | ≤ 4 | `__DATA,__bss` | file-local static | file-local | `TempVolumeAlertStage` | used only by code in this file | 1 function (`CheckTempVolumeSpace`): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x102961204` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `simpleToolPaletteRect` | used only by code in this file | 3 functions (`GetSimpleToolPaletteRect`, `SetSimpleToolPaletteRect`, …): read 16 at +0x0; write 16 at +0x0 | zero-filled |
+| `0x102961214` | ≤ 20 | `__DATA,__bss` | file-local static | file-local | `simpleRestToolPaletteRect` | used only by code in this file | 3 functions (`GetSimpleRestToolPaletteRect`, `SetSimpleRestToolPaletteRect`, …): read 16 at +0x0; write 16 at +0x0 | zero-filled |
+| `0x102961228` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ENIGMAMIDI.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961238` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ENIGMAMIDI.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961248` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ENIGMAMIDI.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961258` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ENIGMAMIDI.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961268` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ENIGMAMIDI.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961278` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ENIGMAMIDI.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961288` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ENIGMAMIDI.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961298` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ENIGMAMIDI.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029612a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ENIGMAMIDI.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029612b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ENIGMAMIDI.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029612c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ENIGMAMIDI.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029612d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ENIGMAMIDI.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029612e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ENIGMAMIDI.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029612f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ENIGMAMIDI.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961308` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ENIGMAMIDI.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961318` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ENIGMAMIDI.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961328` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ENIGMAMIDI.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961338` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ENIGMAMIDI.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961348` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ENIGMAMIDI.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961358` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ENIGMAMIDI.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961368` | ≤ 26 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ENIGMAMIDI.CPP`) | zero-filled |
+| `0x102961382` | ≤ 6 | `__DATA,__bss` | qualified variable | file-local | `juce::compileUnitMismatchSentinel` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ENIGMAMIDI.CPP`) | zero-filled |
+| `0x102961388` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `gMIDISystem` | used only by code in this file | 29 functions (`GetMidiSystem`, `SetMIDISystem`, …): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102961390` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `pAioLib` | used only by code in this file | 2 functions (`InitMIDI`, `ExitMIDI`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102961398` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `lastKeyBuffer` | used only by code in this file | 2 functions (`QWERTYKeyboardReceive`, `__GLOBAL__sub_I_ENIGMAMIDI.CPP`) | zero-filled |
+| `0x1029613b0` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `mQueueSemaphoreID` | used only by code in this file | 3 functions (`EnQM`, `WaitForMQSemaphore`, …): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bbb9c8` | ≤ 200 | `__DATA,__common` | global | hidden | `__RxQ` | used by code in this file only | 1 function (`__GLOBAL__sub_I_ENIGMAMIDI.CPP`): write 4 at +0x0; write 16 at +0x8; write 16 at +0x18; write 8 at +0x28; write 16 at +0x30; write 4 at +0x40; … | zero-filled |
+| `0x102bbba90` | ≤ 200 | `__DATA,__common` | global | hidden | `__IxQSys` | used by code in this file only | 1 function (`__GLOBAL__sub_I_ENIGMAMIDI.CPP`): write 4 at +0x0; write 16 at +0x8; write 16 at +0x18; write 8 at +0x28; write 16 at +0x30; write 4 at +0x40; … | zero-filled |
+| `0x102bbbb58` | ≤ 200 | `__DATA,__common` | global | hidden | `__TxQ1` | used by code in this file only | 1 function (`__GLOBAL__sub_I_ENIGMAMIDI.CPP`): write 4 at +0x0; write 16 at +0x8; write 16 at +0x18; write 8 at +0x28; write 16 at +0x30; write 4 at +0x40; … | zero-filled |
+| `0x102bbbc20` | ≤ 200 | `__DATA,__common` | global | hidden | `__TxQ2` | used by code in this file only | 1 function (`__GLOBAL__sub_I_ENIGMAMIDI.CPP`): write 4 at +0x0; write 16 at +0x8; write 16 at +0x18; write 8 at +0x28; write 16 at +0x30; write 4 at +0x40; … | zero-filled |
+| `0x102bbbce8` | ≤ 200 | `__DATA,__common` | global | hidden | `__TxQMTC` | used by code in this file only | 1 function (`__GLOBAL__sub_I_ENIGMAMIDI.CPP`): write 4 at +0x0; write 16 at +0x8; write 16 at +0x18; write 8 at +0x28; write 16 at +0x30; write 4 at +0x40; … | zero-filled |
+| `0x102bbbdb0` | ≤ 200 | `__DATA,__common` | global | hidden | `__TxQMovie` | used by code in this file only | 1 function (`__GLOBAL__sub_I_ENIGMAMIDI.CPP`): write 4 at +0x0; write 16 at +0x8; write 16 at +0x18; write 8 at +0x28; write 16 at +0x30; write 4 at +0x40; … | zero-filled |
+| `0x102bbbe78` | ≤ 200 | `__DATA,__common` | global | hidden | `__RxEcho` | used by code in this file only | 1 function (`__GLOBAL__sub_I_ENIGMAMIDI.CPP`): write 4 at +0x0; write 16 at +0x8; write 16 at +0x18; write 8 at +0x28; write 16 at +0x30; write 4 at +0x40; … | zero-filled |
+| `0x102bbbf40` | ≤ 200 | `__DATA,__common` | global | hidden | `__IxQTap` | used by code in this file only | 1 function (`__GLOBAL__sub_I_ENIGMAMIDI.CPP`): write 4 at +0x0; write 16 at +0x8; write 16 at +0x18; write 8 at +0x28; write 16 at +0x30; write 4 at +0x40; … | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `TCFType`
+
+Vtable `0x1028d14f8`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `TBase` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `TCFType::CopyDescription() const` | [9](009-FINFOCUS.CPP.md) |
+| 0 (0) | 1 | function `TCFType::GetRetainCount() const` | [9](009-FINFOCUS.CPP.md) |
+| 0 (0) | 2 | function `TCFType::Release()` | [9](009-FINFOCUS.CPP.md) |
+| 0 (0) | 3 | function `TCFType::Retain()` | [46](046-ENIGMAMIDI.CPP.md) |
+| 0 (0) | 4 | function `TCFType::~TCFType()` | [46](046-ENIGMAMIDI.CPP.md) |
+| 0 (0) | 5 | function `TCFType::~TCFType()` | [46](046-ENIGMAMIDI.CPP.md) |
+
+</details>

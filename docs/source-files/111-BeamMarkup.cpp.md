@@ -13,6 +13,9 @@
 | Linkage | hidden 58, file-local 9 |
 | Main owners | `BeamExtend` 19, `BeamStub` 15, `SecBeamBreak` 15, `std::__1` 12, `BeamTags` 2 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 10 objects: function-local static 1, qualified variable 6, static member 3 |
+| Data bytes | 0 exact, plus at most 384 more |
+| Exception tables | 15 (1,236 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -87,3 +90,20 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x1001ed0e0` | 108 | library | hidden | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(SecBeamBreak&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(SecBeamBreak&, MarkupElement const&)>, void*>>>> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(SecBeamBreak&, MarkupElement const&)>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(SecBeamBreak&, MarkupElement const&)>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(SecBeamBreak&, MarkupElement const&)>>>::__construct_node<std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>, std::__1::tuple<>>(std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>&&, std::__1::tuple<>&&)` |
 | `0x1001ed14c` | 76 | library | file-local | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(SecBeamBreak&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(SecBeamBreak&, MarkupElement const&)>, void*>>>>::~unique_ptr()` |
 | `0x1001ed198` | 528 | static initializer | file-local | `__GLOBAL__sub_I_BeamMarkup.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1029549e0` | ≤ 8 | `__DATA,__data` | qualified variable | hidden | `BeamExtend::loadMask` | used by code in this file only | 2 functions (`BeamExtend::CreateBeamExtend`, `BeamExtend::GetMarkupText`): read 8 at +0x0 | 1 pointer: +0x0 function `BeamExtend::LoadMask(BeamExtend&, short, int, short)` |
+| `0x1029e7560` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `escrb::ehead(TENTRY*, int, int, escrb::EntryType, TIMESIG const&)::lastbeat` | used only by code in this file | 1 function (`escrb::entr`): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+| `0x102bbd6d0` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `BeamTags::instance` | used by code in this file only | 1 function (`BeamTags::GetInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bbd6d8` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `BeamExtend::markupReaderDownStem` | most functions of `BeamExtend` are here | 3 functions (`BeamExtend::CreateBeamExtend`, `__GLOBAL__sub_I_BeamMarkup.cpp`, …) | zero-filled |
+| `0x102bbd720` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `BeamExtend::markupReaderUpStem` | most functions of `BeamExtend` are here | 3 functions (`BeamExtend::CreateBeamExtend`, `__GLOBAL__sub_I_BeamMarkup.cpp`, …) | zero-filled |
+| `0x102bbd768` | ≤ 24 | `__DATA,__common` | static member | hidden | `BeamExtend::m_markupMap` | used by code in this file only | 2 functions (`BeamExtend::GetBeamExtendSetterFromTag`, `__GLOBAL__sub_I_BeamMarkup.cpp`) | zero-filled |
+| `0x102bbd780` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `BeamStub::markupReader` | most functions of `BeamStub` are here | 3 functions (`BeamStub::CreateBeamStub`, `__GLOBAL__sub_I_BeamMarkup.cpp`, …) | zero-filled |
+| `0x102bbd7c8` | ≤ 24 | `__DATA,__common` | static member | hidden | `BeamStub::m_markupMap` | used by code in this file only | 2 functions (`BeamStub::GetBeamStubSetterFromTag`, `__GLOBAL__sub_I_BeamMarkup.cpp`) | zero-filled |
+| `0x102bbd7e0` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `SecBeamBreak::markupReader` | most functions of `SecBeamBreak` are here | 3 functions (`SecBeamBreak::CreateSecBeamBrk`, `__GLOBAL__sub_I_BeamMarkup.cpp`, …) | zero-filled |
+| `0x102bbd828` | ≤ 24 | `__DATA,__common` | static member | hidden | `SecBeamBreak::m_markupMap` | used by code in this file only | 2 functions (`SecBeamBreak::GetSecBeamBrkSetterFromTag`, `__GLOBAL__sub_I_BeamMarkup.cpp`) | zero-filled |

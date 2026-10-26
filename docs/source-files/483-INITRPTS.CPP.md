@@ -13,6 +13,9 @@
 | Linkage | hidden 29, file-local 2 |
 | Main owners | `eplay::RepeatPlayRecord` 11, `eplay::RepeatPlayManagerClass` 6, `std::__1` 6, `std::__1::vector<eplay::RepeatPlayRecord, std::__1::allocator<eplay::RepeatPlayRecord>>` 4, `FinVector<eplay::RepeatPlayRecord>` 3 |
 | Cold parts at the end of the code | 1 (64 bytes) |
+| Data placed here | 22 objects: file-local static 22 |
+| Data bytes | 0 exact, plus at most 360 more |
+| Exception tables | 13 (516 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -56,6 +59,35 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b199e8` | 64 | cold clone | file-local | `eplay::RepeatPlayRecord::IncrementPassCount() (.cold.1)`<br>part of `0x1007f7c74` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102b91648` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_INITRPTS.CPP`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b91658` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_INITRPTS.CPP`) | zero-filled |
+| `0x102b91670` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_INITRPTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91680` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_INITRPTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91690` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_INITRPTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b916a0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_INITRPTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b916b0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_INITRPTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b916c0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_INITRPTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b916d0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_INITRPTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b916e0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_INITRPTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b916f0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_INITRPTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91700` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_INITRPTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91710` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_INITRPTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91720` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_INITRPTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91730` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_INITRPTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91740` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_INITRPTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91750` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_INITRPTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91760` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_INITRPTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91770` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_INITRPTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91780` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_INITRPTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91790` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_INITRPTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b917a0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_INITRPTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |

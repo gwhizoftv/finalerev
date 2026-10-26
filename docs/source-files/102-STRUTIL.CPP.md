@@ -13,6 +13,9 @@
 | Linkage | hidden 36, file-local 10 |
 | Main owners | (unqualified) 37, `FinaleUniCharTypesTestTest` 2, `FinaleTest_estrncpyTest` 2, `TIE_CALLBACK_DATA` 1, `std::__1` 1 |
 | Cold parts at the end of the code | 8 (288 bytes) |
+| Data placed here | 6 objects: file-local static 1, global 2, typeinfo 1, vtable 2 |
+| Data bytes | 104 exact, plus at most 56 more |
+| Exception tables | 19 (732 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -71,7 +74,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b0a0a8` | 36 | cold clone | file-local | `PrimaryBeamAngleCallBack(short, int, short, short, int, int, int, int, bool, int, short) (.cold.1)`<br>part of `0x1001c8148` |
 | `0x100b0a0cc` | 36 | cold clone | file-local | `SecondaryBeamAngleCallBack(short, int, short, short, int, int, int, int, bool, short, short, short) (.cold.1)`<br>part of `0x1001c86bc` |
@@ -81,3 +84,47 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b0a15c` | 36 | cold clone | file-local | `CustomStemCallBack(int, int, int, short, bool) (.cold.1)`<br>part of `0x1001c9104` |
 | `0x100b0a180` | 36 | cold clone | file-local | `StemCallBack(int, int, int, int, int, bool, bool) (.cold.1)`<br>part of `0x1001c9294` |
 | `0x100b0a1a4` | 36 | cold clone | file-local | `DotCallBack(TENTRY const*, ENOTE const*, int, int, int) (.cold.1)`<br>part of `0x1001c9798` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1028d8a70` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleUniCharTypesTestTest` | used by code in this file only | 1 function (`FinaleUniCharTypesTestTest::FinaleUniCharTypesTestTest`) | 1 group, 3 slots; see Classes |
+| `0x1028d8a98` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleUniCharTypesTestTest` | lies between data placed in this file (other evidence, “most functions of `FinaleUniCharTypesTestTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x1028d8ab0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleTest_estrncpyTest` | used by code in this file only | 1 function (`FinaleTest_estrncpyTest::FinaleTest_estrncpyTest`) | 1 group, 3 slots; see Classes |
+| `0x1029e6710` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `doseldSTAVE` | used only by code in this file | 1 function (`CreateNoteSelection`): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+| `0x102bbd340` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleUniCharTypesTestInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_STRUTIL.CPP`) | zero-filled |
+| `0x102bbd358` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleTest_estrncpyInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_STRUTIL.CPP`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `FinaleUniCharTypesTestTest`
+
+Vtable `0x1028d8a70`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleUniCharTypesTestTest::run(TestResult&)` | [102](102-STRUTIL.CPP.md) |
+
+</details>
+### `FinaleTest_estrncpyTest`
+
+Vtable `0x1028d8ab0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleTest_estrncpyTest::run(TestResult&)` | [102](102-STRUTIL.CPP.md) |
+
+</details>

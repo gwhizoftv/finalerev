@@ -13,6 +13,9 @@
 | Linkage | hidden 98, file-local 7 |
 | Main owners | `XFile` 56, `BeamAlt` 13, `XSubFile` 7, (unqualified) 5, `MAC_URLBOOKMARK_RECORD` 5 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 39 objects: file-local static 22, function-local static 4, qualified variable 7, static member 2, typeinfo name 2, vtable 2 |
+| Data bytes | 209 exact, plus at most 793 more |
+| Exception tables | 42 (1,644 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -125,3 +128,94 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x100335e40` | 108 | library | hidden | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(BeamAlt&, BeamAlt&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(BeamAlt&, BeamAlt&, MarkupElement const&)>, void*>>>> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(BeamAlt&, BeamAlt&, MarkupElement const&)>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(BeamAlt&, BeamAlt&, MarkupElement const&)>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(BeamAlt&, BeamAlt&, MarkupElement const&)>>>::__construct_node<std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>, std::__1::tuple<>>(std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>&&, std::__1::tuple<>&&)` |
 | `0x100335eac` | 76 | library | file-local | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(BeamAlt&, BeamAlt&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(BeamAlt&, BeamAlt&, MarkupElement const&)>, void*>>>>::~unique_ptr()` |
 | `0x100335ef8` | 1,188 | static initializer | file-local | `__GLOBAL__sub_I_BeamAltMarkup.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1028610eb` | 10 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for XSubFile` | most functions of `XSubFile` are here |  | `8XSubFile` |
+| `0x1028610f5` | 7 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for XFile` | most functions of `XFile` are here |  | `5XFile` |
+| `0x102861114` | ≤ 1 | `__TEXT,__const` | qualified variable | file-local | `std::__1::piecewise_construct` | used only by code in this file | 2 functions (`BeamAltTagMarkup::CreateMarkupMap`, `BeamAlt::CreateMarkupMap`) |  |
+| `0x1028e2698` | 96 | `__DATA_CONST,__const` | vtable | hidden | `vtable for XFile` | used by code in this file only | 8 functions (`XFile::XFile`, `XFile::XFile`, …) | 1 group, 10 slots; see Classes |
+| `0x1028e26f8` | 96 | `__DATA_CONST,__const` | vtable | hidden | `vtable for XSubFile` | used by code in this file only | 1 function (`XFile::CreateXSubFile`) | 1 group, 10 slots; see Classes |
+| `0x102956990` | ≤ 8 | `__DATA,__data` | file-local static | file-local | `EmbedGraphicByDefault` | used only by code in this file | 2 functions (`GetEmbedGraphicByDefault`, `SetEmbedGraphicByDefault`): read 1 at +0x0; write 1 at +0x0 |  |
+| `0x102956998` | ≤ 8 | `__DATA,__data` | qualified variable | hidden | `BeamAlt::loadMask` | used by code in this file only | 2 functions (`BeamAlt::CreateBeamAlt`, `BeamAlt::GetMarkupText`): read 8 at +0x0 | 1 pointer: +0x0 function `BeamAlt::LoadMask(BeamAlt&, short, int, short, short)` |
+| `0x1029edf38` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeamAltMarkup.cpp`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x1029edf48` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeamAltMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029edf58` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeamAltMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029edf68` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeamAltMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029edf78` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeamAltMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029edf88` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeamAltMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029edf98` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeamAltMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029edfa8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeamAltMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029edfb8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeamAltMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029edfc8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeamAltMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029edfd8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeamAltMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029edfe8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeamAltMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029edff8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeamAltMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ee008` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeamAltMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ee018` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeamAltMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ee028` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeamAltMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ee038` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeamAltMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ee048` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeamAltMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ee058` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeamAltMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ee068` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeamAltMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ee078` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeamAltMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ee088` | ≤ 24 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::BeamAltPrimDown` | used only by code in this file | 3 functions (`BeamAltTagMarkup::CreateMarkupMap`, `BeamAltTagMarkup::GetMarkupTextFromBeamAltTag`, …) | zero-filled |
+| `0x1029ee0a0` | ≤ 24 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::BeamAltPrimUp` | used only by code in this file | 3 functions (`BeamAltTagMarkup::CreateMarkupMap`, `BeamAltTagMarkup::GetMarkupTextFromBeamAltTag`, …) | zero-filled |
+| `0x1029ee0b8` | ≤ 24 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::BeamAltSecDown` | used only by code in this file | 3 functions (`BeamAltTagMarkup::CreateMarkupMap`, `BeamAltTagMarkup::GetMarkupTextFromBeamAltTag`, …) | zero-filled |
+| `0x1029ee0d0` | ≤ 24 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::BeamAltSecUp` | used only by code in this file | 3 functions (`BeamAltTagMarkup::CreateMarkupMap`, `BeamAltTagMarkup::GetMarkupTextFromBeamAltTag`, …) | zero-filled |
+| `0x102bbf298` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `BeamAltTags::instance` | used by code in this file only | 1 function (`BeamAltTags::GetInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bbf2a0` | ≤ 24 | `__DATA,__common` | static member | hidden | `BeamAltTagMarkup::m_markupMap` | used by code in this file only | 2 functions (`BeamAlt::CreateBeamAlt`, `__GLOBAL__sub_I_BeamAltMarkup.cpp`) | zero-filled |
+| `0x102bbf2b8` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `BeamAlt::markupReaderPrimDown` | lies between data placed in this file (other evidence, “most functions of `BeamAlt` are here”, pointed to range 309) | 2 functions (`__GLOBAL__sub_I_BeamAltMarkup.cpp`, `MarkupReaderForTagBase::PopulateMoveMapsForAllTags`) | zero-filled |
+| `0x102bbf300` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `BeamAlt::markupReaderPrimUp` | lies between data placed in this file (other evidence, “most functions of `BeamAlt` are here”, pointed to range 309) | 2 functions (`__GLOBAL__sub_I_BeamAltMarkup.cpp`, `MarkupReaderForTagBase::PopulateMoveMapsForAllTags`) | zero-filled |
+| `0x102bbf348` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `BeamAlt::markupReaderSecDown` | lies between data placed in this file (other evidence, “most functions of `BeamAlt` are here”, pointed to range 309) | 2 functions (`__GLOBAL__sub_I_BeamAltMarkup.cpp`, `MarkupReaderForTagBase::PopulateMoveMapsForAllTags`) | zero-filled |
+| `0x102bbf390` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `BeamAlt::markupReaderSecUp` | lies between data placed in this file (other evidence, “most functions of `BeamAlt` are here”, pointed to range 309) | 2 functions (`__GLOBAL__sub_I_BeamAltMarkup.cpp`, `MarkupReaderForTagBase::PopulateMoveMapsForAllTags`) | zero-filled |
+| `0x102bbf3d8` | ≤ 24 | `__DATA,__common` | static member | hidden | `BeamAlt::m_markupMap` | used by code in this file only | 2 functions (`BeamAlt::GetBeamAltSetterFromTag`, `__GLOBAL__sub_I_BeamAltMarkup.cpp`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `XFile`
+
+Vtable `0x1028e2698`, 96 bytes, 1 group(s), 10 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `XFile::OpenFile()` | [182](182-BeamAltMarkup.cpp.md) |
+| 0 (0) | 1 | function `XFile::CloseFile()` | [182](182-BeamAltMarkup.cpp.md) |
+| 0 (0) | 2 | function `XFile::ReadFile(int, void*)` | [182](182-BeamAltMarkup.cpp.md) |
+| 0 (0) | 3 | function `XFile::WriteFile(int, void const*)` | [182](182-BeamAltMarkup.cpp.md) |
+| 0 (0) | 4 | function `XFile::DeleteFile()` | [182](182-BeamAltMarkup.cpp.md) |
+| 0 (0) | 5 | function `XFile::SetFilePos(int)` | [182](182-BeamAltMarkup.cpp.md) |
+| 0 (0) | 6 | function `XFile::GetFilePos()` | [182](182-BeamAltMarkup.cpp.md) |
+| 0 (0) | 7 | function `XFile::~XFile()` | [182](182-BeamAltMarkup.cpp.md) |
+| 0 (0) | 8 | function `XFile::~XFile()` | [182](182-BeamAltMarkup.cpp.md) |
+| 0 (0) | 9 | function `XFile::GetEOF() const` | [182](182-BeamAltMarkup.cpp.md) |
+
+</details>
+### `XSubFile`
+
+Vtable `0x1028e26f8`, 96 bytes, 1 group(s), 10 slot(s). Typeinfo: single base: `XFile` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `XFile::OpenFile()` | [182](182-BeamAltMarkup.cpp.md) |
+| 0 (0) | 1 | function `XFile::CloseFile()` | [182](182-BeamAltMarkup.cpp.md) |
+| 0 (0) | 2 | function `XFile::ReadFile(int, void*)` | [182](182-BeamAltMarkup.cpp.md) |
+| 0 (0) | 3 | function `XSubFile::WriteFile(int, void const*)` | [182](182-BeamAltMarkup.cpp.md) |
+| 0 (0) | 4 | function `XSubFile::DeleteFile()` | [182](182-BeamAltMarkup.cpp.md) |
+| 0 (0) | 5 | function `XSubFile::SetFilePos(int)` | [182](182-BeamAltMarkup.cpp.md) |
+| 0 (0) | 6 | function `XSubFile::GetFilePos()` | [182](182-BeamAltMarkup.cpp.md) |
+| 0 (0) | 7 | function `XSubFile::~XSubFile()` | [182](182-BeamAltMarkup.cpp.md) |
+| 0 (0) | 8 | function `XSubFile::~XSubFile()` | [182](182-BeamAltMarkup.cpp.md) |
+| 0 (0) | 9 | function `XSubFile::GetEOF() const` | [182](182-BeamAltMarkup.cpp.md) |
+
+</details>

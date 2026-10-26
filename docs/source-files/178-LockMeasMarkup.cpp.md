@@ -13,6 +13,9 @@
 | Linkage | hidden 13, file-local 5 |
 | Main owners | `LOCKMEAS` 6, `std::__1` 4, `FCInstrumentFamily` 3, (unqualified) 2, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 4 objects: qualified variable 3, static member 1 |
+| Data bytes | 0 exact, plus at most 105 more |
+| Exception tables | 7 (168 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -38,3 +41,14 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x10032dedc` | 76 | library | file-local | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(LOCKMEAS&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(LOCKMEAS&, MarkupElement const&)>, void*>>>>::~unique_ptr()` |
 | `0x10032df28` | 128 | library | file-local | `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::operator()(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` |
 | `0x10032dfa8` | 184 | static initializer | file-local | `__GLOBAL__sub_I_LockMeasMarkup.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102860ea6` | ≤ 1 | `__TEXT,__const` | qualified variable | file-local | `std::__1::piecewise_construct` | used only by code in this file | 1 function (`LOCKMEAS::CreateMarkupMap`) |  |
+| `0x102bbf210` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `LOCKMEAS::markupReader` | most functions of `LOCKMEAS` are here | 3 functions (`LOCKMEAS::CreateLockMeas`, `__GLOBAL__sub_I_LockMeasMarkup.cpp`, …) | zero-filled |
+| `0x102bbf258` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `LockMeasTags::instance` | used by code in this file only | 1 function (`LockMeasTags::GetInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bbf260` | ≤ 24 | `__DATA,__common` | static member | hidden | `LOCKMEAS::m_markupMap` | used by code in this file only | 2 functions (`LOCKMEAS::GetLockMeasSetterFromTag`, `__GLOBAL__sub_I_LockMeasMarkup.cpp`) | zero-filled |

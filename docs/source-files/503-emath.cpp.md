@@ -13,6 +13,9 @@
 | Linkage | hidden 68, file-local 8 |
 | Main owners | `EROTATION` 32, (unqualified) 16, `ClefSelectionControl` 10, `edlg` 8, `ClefSelectionFrame` 7 |
 | Cold parts at the end of the code | 3 (108 bytes) |
+| Data placed here | 8 objects: function-local static 4, global 1, guard variable 2, vtable 1 |
+| Data bytes | 40 exact, plus at most 80 more |
+| Exception tables | 10 (396 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -101,8 +104,41 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b1a5e0` | 36 | cold clone | file-local | `ClefSelectionControl::InitClefSelFrames(EDLG, std::initializer_list<std::__1::tuple<short, short>>, bool) (.cold.1)`<br>part of `0x100844238` |
 | `0x100b1a604` | 36 | cold clone | file-local | `ClefSelectionControl::InitClefSelFramesForClefDesignerOnMac() (.cold.1)`<br>part of `0x100844568` |
 | `0x100b1a628` | 36 | cold clone | file-local | `ClefSelectionControl::InitClefSelFramesForClefDesignerOnMac() (.cold.2)`<br>part of `0x100844568` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1029033a8` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinalerandomNumberTest` | used by code in this file only | 1 function (`FinalerandomNumberTest::FinalerandomNumberTest`) | 1 group, 3 slots; see Classes |
+| `0x102b92b18` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `ClefSelectionFrame::ClefSelectionFrameProcHandler(ECNTL, unsigned int, long, long)::bCaptured` | static in `ClefSelectionFrame::ClefSelectionFrameProcHandler(ECNTL, unsigned int, long, long)` | 1 function (`ClefSelectionFrame::ClefSelectionFrameProcHandler`): read 1 at +0x0 | zero-filled |
+| `0x102b92b20` | ≤ 16 | `__DATA,__bss` | function-local static | file-local | `ClefSelectionFrame::ClefSelectionFrameProcHandler(ECNTL, unsigned int, long, long)::hPrevCapture` | static in `ClefSelectionFrame::ClefSelectionFrameProcHandler(ECNTL, unsigned int, long, long)` | 1 function (`ClefSelectionFrame::ClefSelectionFrameProcHandler`): read 16 at +0x0; write 16 at +0x0 | zero-filled |
+| `0x102b92b30` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for ClefSelectionFrame::ClefSelectionFrameProcHandler(ECNTL, unsigned int, long, long)::hPrevCapture` | static in `ClefSelectionFrame::ClefSelectionFrameProcHandler(ECNTL, unsigned int, long, long)` | 1 function (`ClefSelectionFrame::ClefSelectionFrameProcHandler`) | zero-filled |
+| `0x102b92b38` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `erandom()::seeded` | static in `erandom()` | 1 function (`erandom`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b92b40` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `erandom()::secs` | static in `erandom()` | 1 function (`erandom`): read 8 at +0x0 | zero-filled |
+| `0x102b92b48` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for erandom()::secs` | static in `erandom()` | 1 function (`erandom`) | zero-filled |
+| `0x102bc5500` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinalerandomNumberInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_emath.cpp`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `FinalerandomNumberTest`
+
+Vtable `0x1029033a8`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinalerandomNumberTest::run(TestResult&)` | [503](503-emath.cpp.md) |
+
+</details>

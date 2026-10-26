@@ -13,6 +13,9 @@
 | Linkage | hidden 61, file-local 1 |
 | Main owners | `ShapeExprDef` 32, `ShapeExpression` 19, `ShapeExprDescription` 4, `ShapeExprDef_Pre2K4a3` 3, `ShapeExprDescription_Pre2012b65` 3 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 8 objects: file-local static 2, typeinfo 2, typeinfo name 2, vtable 2 |
+| Data bytes | 193 exact, plus at most 40 more |
+| Exception tables | 13 (308 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -82,3 +85,54 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x1002dd1a4` | 64 | destructor | hidden | `ShapeExpression::~ShapeExpression()` |
 | `0x1002dd1e4` | 60 | method | hidden | `ShapeExpression::SetExprPlaySettings(ExprPlay const&)` |
 | `0x1002dd220` | 116 | static initializer | file-local | `__GLOBAL__sub_I_ShapeExpr.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10285e2c0` | 15 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ShapeExprDef` | most functions of `ShapeExprDef` are here |  | `12ShapeExprDef` |
+| `0x10285e2cf` | 18 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ShapeExpression` | most functions of `ShapeExpression` are here |  | `15ShapeExpression` |
+| `0x1028dff10` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ShapeExprDef` | virtual functions of `ShapeExprDef` are in this file | 10 functions (`ShapeExprDef::ShapeExprDef`, `ShapeExprDef::ShapeExprDef`, …) | 1 group, 5 slots; see Classes |
+| `0x1028dff48` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ShapeExpression` | virtual functions of `ShapeExpression` are in this file | 25 functions (`edlg::ExprSelectDialog::HandleCreateEdit`, `fcdlg::CategoryDesignerDlg::OnDeletePressed`, …) | 1 group, 6 slots; see Classes |
+| `0x1028dff88` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ShapeExprDef` | most functions of `ShapeExprDef` are here |  | no base |
+| `0x1028dff98` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ShapeExpression` | most functions of `ShapeExpression` are here |  | single base: `ShapeExprDef` (public) |
+| `0x1029ebe58` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ShapeExpr.cpp`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x1029ebe68` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ShapeExpr.cpp`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `ShapeExprDef`
+
+Vtable `0x1028dff10`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `ShapeExprDef::LoadShapeExpression(unsigned short)` | [155](155-ShapeExpr.cpp.md) |
+| 0 (0) | 3 | function `ShapeExprDef::SaveShapeExpression(unsigned short) const` | [155](155-ShapeExpr.cpp.md) |
+| 0 (0) | 4 | function `ShapeExprDef::SetExprPlaySettings(ExprPlay const&)` | [155](155-ShapeExpr.cpp.md) |
+
+</details>
+### `ShapeExpression`
+
+Vtable `0x1028dff48`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `ShapeExprDef` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `ShapeExpression::~ShapeExpression()` | [155](155-ShapeExpr.cpp.md) |
+| 0 (0) | 1 | function `ShapeExpression::~ShapeExpression()` | [155](155-ShapeExpr.cpp.md) |
+| 0 (0) | 2 | function `ShapeExpression::LoadShapeExpression(unsigned short)` | [155](155-ShapeExpr.cpp.md) |
+| 0 (0) | 3 | function `ShapeExpression::SaveShapeExpression(unsigned short) const` | [155](155-ShapeExpr.cpp.md) |
+| 0 (0) | 4 | function `ShapeExpression::SetExprPlaySettings(ExprPlay const&)` | [155](155-ShapeExpr.cpp.md) |
+| 0 (0) | 5 | function `ShapeExpression::SaveShapeExpressionThis() const` | [155](155-ShapeExpr.cpp.md) |
+
+</details>

@@ -13,6 +13,9 @@
 | Linkage | hidden 43, file-local 5 |
 | Main owners | `AcciAlterBase` 16, `eedit::AcciAlterEdit` 15, `WizardTimeSig` 12, (unqualified) 5 |
 | Cold parts at the end of the code | 4 (144 bytes) |
+| Data placed here | 2 objects: qualified variable 2 |
+| Data bytes | 0 exact, plus at most 40 more |
+| Exception tables | 6 (204 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -73,9 +76,18 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b18190` | 36 | cold clone | file-local | `WizardTimeSig::SetupTimeSigInDoc() (.cold.1)`<br>part of `0x100743298` |
 | `0x100b181b4` | 36 | cold clone | file-local | `WizardTimeSig::SetupTimeSigInDoc() (.cold.2)`<br>part of `0x100743298` |
 | `0x100b181d8` | 36 | cold clone | file-local | `WizardTimeSig::SetupTimeSigInDoc() (.cold.3)`<br>part of `0x100743298` |
 | `0x100b181fc` | 36 | cold clone | file-local | `WizardTimeSig::SetupTimeSigInDoc() (.cold.4)`<br>part of `0x100743298` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102bc4350` | ≤ 20 | `__DATA,__common` | qualified variable | hidden | `AcciAlterBase::LinkNoOpAllMask` | used by code in this file only | 1 function (`__GLOBAL__sub_I_AcciAlter.cpp`): write 16 at +0x0; write 4 at +0x10 | zero-filled |
+| `0x102bc4364` | ≤ 20 | `__DATA,__common` | qualified variable | hidden | `AcciAlterBase::LinkAllMask` | used by code in this file only | 1 function (`__GLOBAL__sub_I_AcciAlter.cpp`): write 16 at +0x0; write 4 at +0x10 | zero-filled |

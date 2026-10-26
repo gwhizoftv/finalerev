@@ -13,6 +13,9 @@
 | Linkage | hidden 34, file-local 1 |
 | Main owners | `ahLibFConv::CharString` 28, `ahLibFConv` 3, `ahLibFConv::DateStr` 3, (unqualified) 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 2 objects: qualified variable 2 |
+| Data bytes | 0 exact, plus at most 24 more |
+| Exception tables | 6 (92 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -55,3 +58,12 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x1006c23a4` | 88 | constructor | hidden | `ahLibFConv::DateStr::DateStr(int, int, int)` |
 | `0x1006c23fc` | 440 | method | hidden | `ahLibFConv::DateStr::SetDate(int, int, int)` |
 | `0x1006c25b4` | 72 | static initializer | file-local | `__GLOBAL__sub_I_ahString.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102bc3b30` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `ahLibFConv::CharString::emptyStringChar` | most functions of `ahLibFConv::CharString` are here | 21 functions (`FinaleTest_ahFileClassTest::run`, `GetNextPreviousTipOfDay`, …) | zero-filled |
+| `0x102bc3b38` | ≤ 16 | `__DATA,__common` | qualified variable | hidden | `ahLibFConv::DateStr::nullDate` | used by code in this file only | 1 function (`__GLOBAL__sub_I_ahString.cpp`) | zero-filled |

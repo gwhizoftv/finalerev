@@ -13,6 +13,9 @@
 | Linkage | exported 7, hidden 59, file-local 20 |
 | Main owners | `ftool::lyric_tool::ULyricWindow` 34, (unqualified) 15, `ftool::lyric_tool` 9, `HHOCKSPEC` 7, `edlg::LyricWindowController` 4 |
 | Cold parts at the end of the code | 5 (328 bytes) |
+| Data placed here | 21 objects: function-local static 5, guard variable 1, qualified variable 11, static member 1, typeinfo 1, typeinfo name 1, vtable 1 |
+| Data bytes | 219 exact, plus at most 246 more |
+| Exception tables | 26 (1,104 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -111,10 +114,71 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b19a28` | 64 | cold clone | file-local | `MeasNumbRegion::CalcMeasNumbPos(short, short, bool, MN_NUMBERS_SHOWING, bool, bool, bool, int, int, int, int, int, bool, int, int, double, double, double, int&, int&, bool&, bool&, edraw::EPageMgr const*) const (.cold.1)`<br>part of `0x1007f9f98` |
 | `0x100b19a68` | 80 | cold clone | file-local | `edlg::LyricWindowController::ShowWindow(EDLG) (.cold.1)`<br>part of `0x1007fb724` |
 | `0x100b19ab8` | 52 | cold clone | file-local | `edlg::LyricWindowController::ShowWindow(EDLG) (.cold.2)`<br>part of `0x1007fb724` |
 | `0x100b19aec` | 80 | cold clone | file-local | `ftool::lyric_tool::ULyricWindow::Show(bool) (.cold.1)`<br>part of `0x1007fb97c` |
 | `0x100b19b3c` | 52 | cold clone | file-local | `ftool::lyric_tool::ULyricWindow::Show(bool) (.cold.2)`<br>part of `0x1007fb97c` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1028713bc` | ≤ 12 | `__TEXT,__const` | qualified variable | file-local | `ftool::lyric_tool::lyricModeButtonIDs` | used only by code in this file | 2 functions (`ftool::lyric_tool::ULyricWindow::UpdateLyricModeButtons`, `ftool::lyric_tool::ULyricWindow::LyricWindowBoxProc`) |  |
+| `0x1028713c8` | ≤ 26 | `__TEXT,__const` | qualified variable | file-local | `ftool::lyric_tool::lyricModeMenuIDs` | used only by code in this file | 1 function (`ftool::lyric_tool::ULyricWindow::LyricWindowBoxProc`) |  |
+| `0x1028713e2` | 35 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ftool::lyric_tool::ULyricWindow` | most functions of `ftool::lyric_tool::ULyricWindow` are here |  | `N5ftool10lyric_tool12ULyricWindowE` |
+| `0x102901af8` | 160 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ftool::lyric_tool::ULyricWindow` | used by code in this file only | 2 functions (`ftool::lyric_tool::ULyricWindow::ULyricWindow`, `ftool::lyric_tool::ULyricWindow::~ULyricWindow`) | 1 group, 18 slots; see Classes |
+| `0x102901b98` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ftool::lyric_tool::ULyricWindow` | most functions of `ftool::lyric_tool::ULyricWindow` are here |  | single base: `UPortableFloatingWindow` (public) |
+| `0x102959858` | ≤ 1 | `__DATA,__data` | qualified variable | file-local | `ftool::lyric_tool::AutoOpenLyricWindow` | used only by code in this file | 5 functions (`ftool::lyric_tool::ULyricWindow::SetLyricWindowAutoOpen`, `ftool::lyric_tool::ULyricWindow::GetLyricWindowAutoOpen`, …): read 1 at +0x0; write 1 at +0x0 |  |
+| `0x102959859` | ≤ 7 | `__DATA,__data` | qualified variable | file-local | `ftool::lyric_tool::ShiftLyricsOnInsert` | used only by code in this file | 4 functions (`ftool::lyric_tool::SetShiftLyricsOnInsert`, `ftool::lyric_tool::GetShiftLyricsOnInsert`, …): read 1 at +0x0; write 1 at +0x0 |  |
+| `0x102b917b0` | ≤ 8 | `__DATA,__bss` | qualified variable | file-local | `ftool::lyric_tool::ShiftLyricsOnDelete` | used only by code in this file | 4 functions (`ftool::lyric_tool::SetShiftLyricsOnDelete`, `ftool::lyric_tool::GetShiftLyricsOnDelete`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b917b8` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `ftool::lyric_tool::ULyricWindow::DoTimer()::prevTime` | static in `ftool::lyric_tool::ULyricWindow::DoTimer()` | 1 function (`ftool::lyric_tool::ULyricWindow::DoTimer`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102b917c0` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `ftool::lyric_tool::AdjustLyricAssignments(bool)::prevNumSyllables` | static in `ftool::lyric_tool::AdjustLyricAssignments(bool)` | 1 function (`ftool::lyric_tool::AdjustLyricAssignments`): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+| `0x102b917c8` | ≤ 24 | `__DATA,__bss` | function-local static | file-local | `ftool::lyric_tool::AdjustLyricAssignments(bool)::prevText` | static in `ftool::lyric_tool::AdjustLyricAssignments(bool)` | 1 function (`ftool::lyric_tool::AdjustLyricAssignments`) | zero-filled |
+| `0x102b917e0` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for ftool::lyric_tool::AdjustLyricAssignments(bool)::prevText` | static in `ftool::lyric_tool::AdjustLyricAssignments(bool)` | 1 function (`ftool::lyric_tool::AdjustLyricAssignments`) | zero-filled |
+| `0x102b917e8` | ≤ 1 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::FoundEnt` | used only by code in this file | 2 functions (`HHOCKSPEC::SetEnt`, `HHOCKSPEC::CreateHhockSpec`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b917e9` | ≤ 7 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::FoundNoteID` | used only by code in this file | 2 functions (`HHOCKSPEC::SetNoteID`, `HHOCKSPEC::CreateHhockSpec`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102bc5148` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `ftool::lyric_tool::ULyricWindow::gLyricFloatingWindow` | most functions of `ftool::lyric_tool::ULyricWindow` are here | 23 functions (`IsFloatingWindow`, `GetMacFloatingWindow`, …): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bc5150` | ≤ 4 | `__DATA,__common` | qualified variable | hidden | `ftool::lyric_tool::ULyricWindow::prefConfigInited` | used by code in this file only | 2 functions (`ftool::lyric_tool::ULyricWindow::InitPrefConfig`, `ftool::lyric_tool::ULyricWindow::GetPrefConfigInited`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102bc5154` | ≤ 4 | `__DATA,__common` | qualified variable | hidden | `ftool::lyric_tool::ULyricWindow::prefConfigTopLeft` | used by code in this file only | 2 functions (`ftool::lyric_tool::ULyricWindow::InitPrefConfig`, `ftool::lyric_tool::ULyricWindow::GetPrefConfigTopLeft`): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x102bc5158` | ≤ 16 | `__DATA,__common` | qualified variable | hidden | `ftool::lyric_tool::ULyricWindow::lyricWindowRect` | used by code in this file only | 4 functions (`ftool::lyric_tool::ULyricWindow::GetLyricWindowRect`, `ftool::lyric_tool::ULyricWindow::SetLyricWindowRect`, …): read 4 at +0x0; read 8 at +0x0; read 16 at +0x0; write 8 at +0x0; write 16 at +0x0; read 4 at +0x4; … | zero-filled |
+| `0x102bc5168` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `HhockSpecTags::instance` | used by code in this file only | 1 function (`HhockSpecTags::GetInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bc5170` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `HHOCKSPEC::markupReader` | most functions of `HHOCKSPEC` are here | 3 functions (`MarkupReaderForTagBase::PopulateMoveMapsForAllTags`, `HHOCKSPEC::CreateHhockSpec`, …) | zero-filled |
+| `0x102bc51b8` | ≤ 24 | `__DATA,__common` | static member | hidden | `HHOCKSPEC::m_markupMap` | used by code in this file only | 2 functions (`HHOCKSPEC::GetHhockSpecSetterFromTag`, `__GLOBAL__sub_I_HhockSpecMarkup.cpp`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `ftool::lyric_tool::ULyricWindow`
+
+Vtable `0x102901af8`, 160 bytes, 1 group(s), 18 slot(s). Typeinfo: single base: `UPortableFloatingWindow` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `ftool::lyric_tool::ULyricWindow::~ULyricWindow()` | [484](484-HhockSpecMarkup.cpp.md) |
+| 0 (0) | 1 | function `ftool::lyric_tool::ULyricWindow::~ULyricWindow()` | [484](484-HhockSpecMarkup.cpp.md) |
+| 0 (0) | 2 | function `ftool::lyric_tool::ULyricWindow::GetFinaleCallBack()` | [484](484-HhockSpecMarkup.cpp.md) |
+| 0 (0) | 3 | function `UMacFloatingWindow::Close()` | [71](071-UFloatingWindow.cpp.md) |
+| 0 (0) | 4 | function `UMacFloatingWindow::AdjustContent()` | [71](071-UFloatingWindow.cpp.md) |
+| 0 (0) | 5 | function `ftool::lyric_tool::ULyricWindow::Show(bool)` | [484](484-HhockSpecMarkup.cpp.md) |
+| 0 (0) | 6 | function `UMacFloatingWindow::PrepareToShow()` | [71](071-UFloatingWindow.cpp.md) |
+| 0 (0) | 7 | function `UMacFloatingWindow::PrepareToHide()` | [71](071-UFloatingWindow.cpp.md) |
+| 0 (0) | 8 | function `UMacFloatingWindow::BoundsChanging(EHRECT*)` | [71](071-UFloatingWindow.cpp.md) |
+| 0 (0) | 9 | function `UMacFloatingWindow::BoundsChanged(unsigned int, Rect const&, Rect const&)` | [71](071-UFloatingWindow.cpp.md) |
+| 0 (0) | 10 | function `UMacFloatingWindow::GetMinimumSize()` | [71](071-UFloatingWindow.cpp.md) |
+| 0 (0) | 11 | function `UMacFloatingWindow::GetMaximumSize()` | [71](071-UFloatingWindow.cpp.md) |
+| 0 (0) | 12 | function `UMacFloatingWindow::ResizeContent()` | [71](071-UFloatingWindow.cpp.md) |
+| 0 (0) | 13 | function `UPortableFloatingWindow::DoContentClick(short)` | [71](071-UFloatingWindow.cpp.md) |
+| 0 (0) | 14 | function `UPortableFloatingWindow::DoKeyDownEvent(OpaqueCocoaEvent*)` | [71](071-UFloatingWindow.cpp.md) |
+| 0 (0) | 15 | function `UMacFloatingWindow::SyncWithCurrentDocument()` | [71](071-UFloatingWindow.cpp.md) |
+| 0 (0) | 16 | function `ftool::lyric_tool::ULyricWindow::GetPrefConfigInited() const` | [484](484-HhockSpecMarkup.cpp.md) |
+| 0 (0) | 17 | function `ftool::lyric_tool::ULyricWindow::GetPrefConfigTopLeft() const` | [484](484-HhockSpecMarkup.cpp.md) |
+
+</details>

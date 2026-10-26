@@ -13,6 +13,9 @@
 | Linkage | hidden 14, file-local 5 |
 | Main owners | `StemDef` 10, `std::__1` 4, `StemDefTags` 2, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1, `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>` 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 5 objects: qualified variable 4, static member 1 |
+| Data bytes | 0 exact, plus at most 177 more |
+| Exception tables | 8 (256 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -39,3 +42,15 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x1004302fc` | 108 | library | hidden | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(StemDef&, StemDef&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(StemDef&, StemDef&, MarkupElement const&)>, void*>>>> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(StemDef&, StemDef&, MarkupElement const&)>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(StemDef&, StemDef&, MarkupElement const&)>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(StemDef&, StemDef&, MarkupElement const&)>>>::__construct_node<std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>, std::__1::tuple<>>(std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>&&, std::__1::tuple<>&&)` |
 | `0x100430368` | 76 | library | file-local | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(StemDef&, StemDef&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(StemDef&, StemDef&, MarkupElement const&)>, void*>>>>::~unique_ptr()` |
 | `0x1004303b4` | 272 | static initializer | file-local | `__GLOBAL__sub_I_StemDefMarkup.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102864f1a` | ≤ 1 | `__TEXT,__const` | qualified variable | file-local | `std::__1::piecewise_construct` | used only by code in this file | 1 function (`StemDef::CreateMarkupMap`) |  |
+| `0x102bc0890` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `StemDefTags::instance` | used by code in this file only | 1 function (`StemDefTags::GetInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bc0898` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `StemDef::markupReaderDown` | lies between data placed in this file (other evidence, “most functions of `StemDef` are here”, pointed to range 225) | 3 functions (`StemDef::CreateStemDef`, `__GLOBAL__sub_I_StemDefMarkup.cpp`, …) | zero-filled |
+| `0x102bc08e0` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `StemDef::markupReaderUp` | lies between data placed in this file (other evidence, “most functions of `StemDef` are here”, pointed to range 225) | 3 functions (`StemDef::CreateStemDef`, `__GLOBAL__sub_I_StemDefMarkup.cpp`, …) | zero-filled |
+| `0x102bc0928` | ≤ 24 | `__DATA,__common` | static member | hidden | `StemDef::m_markupMap` | used by code in this file only | 2 functions (`StemDef::GetStemDefSetterFromTag`, `__GLOBAL__sub_I_StemDefMarkup.cpp`) | zero-filled |

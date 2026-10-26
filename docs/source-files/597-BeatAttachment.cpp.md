@@ -13,6 +13,9 @@
 | Linkage | hidden 80, file-local 9 |
 | Main owners | (unqualified) 29, `AttachmentLine` 7, `FinVector<DURATIONS>` 6, `ftool::SmartShapeAttachmentLine` 6, `ftool::lyric_tool::LyricAttachmentLine` 5 |
 | Cold parts at the end of the code | 8 (288 bytes) |
+| Data placed here | 62 objects: file-local static 23, function-local static 5, global 3, guard variable 5, typeinfo 10, typeinfo name 7, vtable 9 |
+| Data bytes | 873 exact, plus at most 1,168 more |
+| Exception tables | 25 (1,652 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -114,7 +117,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b24094` | 36 | cold clone | file-local | `ApplyBeatSpacing(FINREGION const&, LAYOUT_OPTIONS const&) (.cold.1)`<br>part of `0x100a27f18` |
 | `0x100b240b8` | 36 | cold clone | file-local | `ApplyBeatSpacing(FINREGION const&, LAYOUT_OPTIONS const&) (.cold.2)`<br>part of `0x100a27f18` |
@@ -124,3 +127,202 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b24148` | 36 | cold clone | file-local | `ApplyNoteSpacing(FINREGION const&, bool, LAYOUT_OPTIONS const&) (.cold.2)`<br>part of `0x100a29364` |
 | `0x100b2416c` | 36 | cold clone | file-local | `STGRAF::SetGraphicState(short, short, short, unsigned short, MSPEC const&, EKeySig const&, TIMESIG const&, short, bool, short, bool) (.cold.1)`<br>part of `0x100a2a720` |
 | `0x100b24190` | 36 | cold clone | file-local | `STGRAF::SetGraphicState(short, short, short, unsigned short, MSPEC const&, EKeySig const&, TIMESIG const&, short, bool, short, bool) (.cold.2)`<br>part of `0x100a2a720` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1028796a4` | 23 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<DURATIONS>` | most functions of `FinVector<DURATIONS>` are here |  | `9FinVectorI9DURATIONSE` |
+| `0x1028796bb` | 42 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ftool::chord_tool::ChordAttachmentLine` | most functions of `ftool::chord_tool::ChordAttachmentLine` are here |  | `N5ftool10chord_tool19ChordAttachmentLineE` |
+| `0x1028796e5` | 21 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for BeatAttachmentLine` | most functions of `BeatAttachmentLine` are here |  | `18BeatAttachmentLine` |
+| `0x1028796fa` | 17 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for AttachmentLine` | most functions of `AttachmentLine` are here |  | `14AttachmentLine` |
+| `0x10287970b` | 45 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ftool::expr_tool::ExpressionAttachmentLine` | most functions of `ftool::expr_tool::ExpressionAttachmentLine` are here |  | `N5ftool9expr_tool24ExpressionAttachmentLineE` |
+| `0x102879738` | 35 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ftool::SmartShapeAttachmentLine` | most functions of `ftool::SmartShapeAttachmentLine` are here |  | `N5ftool24SmartShapeAttachmentLineE` |
+| `0x10287975b` | 42 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ftool::lyric_tool::LyricAttachmentLine` | most functions of `ftool::lyric_tool::LyricAttachmentLine` are here |  | `N5ftool10lyric_tool19LyricAttachmentLineE` |
+| `0x10290f268` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<DURATIONS>` | used by code in this file only | 3 functions (`ApplyNoteSpacing`, `FinVector<DURATIONS>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x10290f290` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<DURATIONS>` | most functions of `FinVector<DURATIONS>` are here |  | no base |
+| `0x10290f2a0` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ftool::chord_tool::ChordAttachmentLine` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 578) | 1 function (`ftool::chord_tool::GetChordAttachmentLine`) | 1 group, 5 slots; see Classes |
+| `0x10290f2d8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for AttachmentLine` | most functions of `AttachmentLine` are here |  | no base |
+| `0x10290f2e8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for BeatAttachmentLine` | most functions of `BeatAttachmentLine` are here |  | single base: `AttachmentLine` (public) |
+| `0x10290f300` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ftool::chord_tool::ChordAttachmentLine` | most functions of `ftool::chord_tool::ChordAttachmentLine` are here |  | single base: `BeatAttachmentLine` (public) |
+| `0x10290f318` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ftool::expr_tool::ExpressionAttachmentLine` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 446) | 1 function (`ftool::expr_tool::GetExpressionAttachmentLine`) | 1 group, 5 slots; see Classes |
+| `0x10290f350` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ftool::expr_tool::ExpressionAttachmentLine` | most functions of `ftool::expr_tool::ExpressionAttachmentLine` are here |  | single base: `BeatAttachmentLine` (public) |
+| `0x10290f368` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ftool::SmartShapeAttachmentLine` | most functions of `ftool::SmartShapeAttachmentLine` are here | 3 functions (`GetSmartShapeAttachmentLine`, `ftool::SmartShapeAttachmentLine::~SmartShapeAttachmentLine`, …) | 1 group, 5 slots; see Classes |
+| `0x10290f3a0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ftool::SmartShapeAttachmentLine` | most functions of `ftool::SmartShapeAttachmentLine` are here |  | single base: `BeatAttachmentLine` (public) |
+| `0x10290f3b8` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ftool::lyric_tool::LyricAttachmentLine` | virtual functions of `ftool::lyric_tool::LyricAttachmentLine` are in this file | 2 functions (`ftool::lyric_tool::GetLyricAttachmentLine`, `edraw::Lyric_Object::DrawAttachmentLine`) | 1 group, 4 slots; see Classes |
+| `0x10290f3e8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ftool::lyric_tool::LyricAttachmentLine` | most functions of `ftool::lyric_tool::LyricAttachmentLine` are here |  | single base: `AttachmentLine` (public) |
+| `0x10290f400` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleCheckHorzBoundsTest` | used by code in this file only | 1 function (`FinaleCheckHorzBoundsTest::FinaleCheckHorzBoundsTest`) | 1 group, 3 slots; see Classes |
+| `0x10290f428` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleCheckHorzBoundsTest` | lies between data placed in this file (other evidence, “most functions of `FinaleCheckHorzBoundsTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x10290f440` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleGetBeatChartOffsetTest` | used by code in this file only | 1 function (`FinaleGetBeatChartOffsetTest::FinaleGetBeatChartOffsetTest`) | 1 group, 3 slots; see Classes |
+| `0x10290f468` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleGetBeatChartOffsetTest` | lies between data placed in this file (other evidence, “most functions of `FinaleGetBeatChartOffsetTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x10290f480` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleMoveExpressionSelectionWithBeatChartOffsetTest` | used by code in this file only | 1 function (`FinaleMoveExpressionSelectionWithBeatChartOffsetTest::FinaleMoveExpressionSelectionWithBeatChartOffsetTest`) | 1 group, 3 slots; see Classes |
+| `0x10290f4a8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleMoveExpressionSelectionWithBeatChartOffsetTest` | lies between data placed in this file (other evidence, “most functions of `FinaleMoveExpressionSelectionWithBeatChartOffsetTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x10290f4c0` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for OverlayAttachmentLines` | used by code in this file only | 1 function (`OverlayAttachmentLines::GetInstance`) | 1 group, 4 slots; see Classes |
+| `0x10295ac50` | ≤ 416 | `__DATA,__data` | function-local static | hidden | `FinVector<edraw::ENTREPORT>::operator[](int) const::dummy` | static in `FinVector<edraw::ENTREPORT>::operator[](int) const` | 1 function (`FinVector<edraw::ENTREPORT>::operator[]`) |  |
+| `0x10295adf0` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<edraw::ENTREPORT>::operator[](int) const::dummy` | static in `FinVector<edraw::ENTREPORT>::operator[](int) const` | 1 function (`FinVector<edraw::ENTREPORT>::operator[]`) |  |
+| `0x10295adf8` | ≤ 32 | `__DATA,__data` | function-local static | hidden | `OverlayAttachmentLines::GetInstance()::oal` | static in `OverlayAttachmentLines::GetInstance()` | 1 function (`OverlayAttachmentLines::GetInstance`): write 16 at +0x0; write 1 at +0x10; write 8 at +0x18 |  |
+| `0x10295ae18` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for OverlayAttachmentLines::GetInstance()::oal` | static in `OverlayAttachmentLines::GetInstance()` | 1 function (`OverlayAttachmentLines::GetInstance`) |  |
+| `0x10295ae20` | ≤ 112 | `__DATA,__data` | function-local static | hidden | `FinVector<edraw::Chord_Object>::operator[](int) const::dummy` | static in `FinVector<edraw::Chord_Object>::operator[](int) const` | 1 function (`FinVector<edraw::Chord_Object>::operator[]`): write 32 at +0x40; write 16 at +0x60 |  |
+| `0x10295ae90` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<edraw::Chord_Object>::operator[](int) const::dummy` | static in `FinVector<edraw::Chord_Object>::operator[](int) const` | 1 function (`FinVector<edraw::Chord_Object>::operator[]`) |  |
+| `0x10295ae98` | ≤ 120 | `__DATA,__data` | function-local static | hidden | `FinVector<edraw::Meas_Att_Smartshape_Object>::operator[](int) const::dummy` | static in `FinVector<edraw::Meas_Att_Smartshape_Object>::operator[](int) const` | 1 function (`FinVector<edraw::Meas_Att_Smartshape_Object>::operator[]`): write 8 at +0x0; write 16 at +0x8; write 16 at +0x18; write 8 at +0x28; write 16 at +0x30; write 1 at +0x40; … |  |
+| `0x10295af10` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<edraw::Meas_Att_Smartshape_Object>::operator[](int) const::dummy` | static in `FinVector<edraw::Meas_Att_Smartshape_Object>::operator[](int) const` | 1 function (`FinVector<edraw::Meas_Att_Smartshape_Object>::operator[]`) |  |
+| `0x102b9b660` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `FetchAllotment(int, bool)::log2` | static in `FetchAllotment(int, bool)` | 1 function (`FetchAllotment`): read 8 at +0x0 | zero-filled |
+| `0x102b9b668` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for FetchAllotment(int, bool)::log2` | static in `FetchAllotment(int, bool)` | 1 function (`FetchAllotment`) | zero-filled |
+| `0x102b9b670` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeatAttachment.cpp`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b9b680` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeatAttachment.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9b690` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeatAttachment.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9b6a0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeatAttachment.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9b6b0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeatAttachment.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9b6c0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeatAttachment.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9b6d0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeatAttachment.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9b6e0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeatAttachment.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9b6f0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeatAttachment.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9b700` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeatAttachment.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9b710` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeatAttachment.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9b720` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeatAttachment.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9b730` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeatAttachment.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9b740` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeatAttachment.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9b750` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeatAttachment.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9b760` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeatAttachment.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9b770` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeatAttachment.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9b780` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeatAttachment.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9b790` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeatAttachment.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9b7a0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeatAttachment.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9b7b0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeatAttachment.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9b7c0` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeatAttachment.cpp`) | zero-filled |
+| `0x102b9b7d8` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `ReattachmentOverrideDown` | used only by code in this file | 2 functions (`AllowReattachment`, `ResetReattachmentOverride`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102bc76c0` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleCheckHorzBoundsInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_BeatAttachment.cpp`) | zero-filled |
+| `0x102bc76d8` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleGetBeatChartOffsetInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_BeatAttachment.cpp`) | zero-filled |
+| `0x102bc76f0` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleMoveExpressionSelectionWithBeatChartOffsetInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_BeatAttachment.cpp`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `FinVector<DURATIONS>`
+
+Vtable `0x10290f268`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<DURATIONS>::~FinVector()` | [597](597-BeatAttachment.cpp.md) |
+| 0 (0) | 1 | function `FinVector<DURATIONS>::~FinVector()` | [597](597-BeatAttachment.cpp.md) |
+| 0 (0) | 2 | function `FinVector<DURATIONS>::SetSize(int)` | [597](597-BeatAttachment.cpp.md) |
+
+</details>
+### `ftool::chord_tool::ChordAttachmentLine`
+
+Vtable `0x10290f2a0`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `BeatAttachmentLine` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `ftool::chord_tool::ChordAttachmentLine::DrawSpecificAttachmentLines(UpdateRectList*, bool)` | [597](597-BeatAttachment.cpp.md) |
+| 0 (0) | 3 | function `ftool::chord_tool::ChordAttachmentLine::HaveSelection()` | [597](597-BeatAttachment.cpp.md) |
+| 0 (0) | 4 | function `ftool::chord_tool::ChordAttachmentLine::DrawSpecificAttachmentLine(int, short, short, short, UpdateRectList*, bool, int)` | [597](597-BeatAttachment.cpp.md) |
+
+</details>
+### `ftool::expr_tool::ExpressionAttachmentLine`
+
+Vtable `0x10290f318`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `BeatAttachmentLine` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `ftool::expr_tool::ExpressionAttachmentLine::DrawSpecificAttachmentLines(UpdateRectList*, bool)` | [597](597-BeatAttachment.cpp.md) |
+| 0 (0) | 3 | function `ftool::expr_tool::ExpressionAttachmentLine::HaveSelection()` | [597](597-BeatAttachment.cpp.md) |
+| 0 (0) | 4 | function `ftool::expr_tool::ExpressionAttachmentLine::DrawSpecificAttachmentLine(int, short, short, short, UpdateRectList*, bool, int)` | [597](597-BeatAttachment.cpp.md) |
+
+</details>
+### `ftool::SmartShapeAttachmentLine`
+
+Vtable `0x10290f368`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `BeatAttachmentLine` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `ftool::SmartShapeAttachmentLine::~SmartShapeAttachmentLine()` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 1 | function `ftool::SmartShapeAttachmentLine::~SmartShapeAttachmentLine()` | [597](597-BeatAttachment.cpp.md) |
+| 0 (0) | 2 | function `ftool::SmartShapeAttachmentLine::DrawSpecificAttachmentLines(UpdateRectList*, bool)` | [597](597-BeatAttachment.cpp.md) |
+| 0 (0) | 3 | function `ftool::SmartShapeAttachmentLine::HaveSelection()` | [597](597-BeatAttachment.cpp.md) |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `ftool::lyric_tool::LyricAttachmentLine`
+
+Vtable `0x10290f3b8`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `AttachmentLine` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `ftool::lyric_tool::LyricAttachmentLine::DrawSpecificAttachmentLines(UpdateRectList*, bool)` | [597](597-BeatAttachment.cpp.md) |
+| 0 (0) | 3 | function `ftool::lyric_tool::LyricAttachmentLine::HaveSelection()` | [597](597-BeatAttachment.cpp.md) |
+
+</details>
+### `FinaleCheckHorzBoundsTest`
+
+Vtable `0x10290f400`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleCheckHorzBoundsTest::run(TestResult&)` | [597](597-BeatAttachment.cpp.md) |
+
+</details>
+### `FinaleGetBeatChartOffsetTest`
+
+Vtable `0x10290f440`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleGetBeatChartOffsetTest::run(TestResult&)` | [597](597-BeatAttachment.cpp.md) |
+
+</details>
+### `FinaleMoveExpressionSelectionWithBeatChartOffsetTest`
+
+Vtable `0x10290f480`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleMoveExpressionSelectionWithBeatChartOffsetTest::run(TestResult&)` | [597](597-BeatAttachment.cpp.md) |
+
+</details>
+### `OverlayAttachmentLines`
+
+Vtable `0x10290f4c0`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `OverlayDrawing` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `OverlayAttachmentLines::DrawOverlayObject(MusView*)` | [597](597-BeatAttachment.cpp.md) |
+| 0 (0) | 3 | function `OverlayDrawing::CurrentDocOnly() const` | [32](032-UDOCUMENT.CPP.md) |
+
+</details>

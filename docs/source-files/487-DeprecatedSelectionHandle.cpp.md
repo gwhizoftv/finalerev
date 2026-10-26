@@ -13,6 +13,9 @@
 | Linkage | hidden 31, file-local 2 |
 | Main owners | `DeprecatedSelectionHandle` 23, (unqualified) 8, `std::__1::map<unsigned long, CQuartzImage*, std::__1::less<unsigned long>, std::__1::allocator<std::__1::pair<unsigned long const, CQuartzImage*>>>` 1, `std::__1::__tree<std::__1::__value_type<unsigned long, CQuartzImage*>, std::__1::__map_value_compare<unsigned long, std::__1::__value_type<unsigned long, CQuartzImage*>, std::__1::less<unsigned long>, true>, std::__1::allocator<std::__1::__value_type<unsigned long, CQuartzImage*>>>` 1 |
 | Cold parts at the end of the code | 1 (64 bytes) |
+| Data placed here | 4 objects: file-local static 3, global 1 |
+| Data bytes | 0 exact, plus at most 36 more |
+| Exception tables | 4 (220 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -58,6 +61,17 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b19cb4` | 64 | cold clone | file-local | `DeprecatedSelectionHandle::IsInMusicWindow() const (.cold.1)`<br>part of `0x100808dc8` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102959874` | ≤ 4 | `__DATA,__data` | file-local static | file-local | `xinsSELRECT` | used only by code in this file | 4 functions (`DeprecatedSelectionHandle::sel_hdlrect`, `GetSelectionHandleWidth`, …): read 4 at +0x0; write 4 at +0x0 |  |
+| `0x102959878` | ≤ 4 | `__DATA,__data` | file-local static | file-local | `yinsSELRECT` | used only by code in this file | 4 functions (`DeprecatedSelectionHandle::sel_hdlrect`, `GetSelectionHandleHeight`, …): read 4 at +0x0; write 4 at +0x0 |  |
+| `0x10295987c` | ≤ 4 | `__DATA,__data` | file-local static | file-local | `UseTransparentHandles` | used only by code in this file | 3 functions (`DeprecatedSelectionHandle::doDrawSelectHandle`, `GetUseTransparentHandles`, …): read 1 at +0x0; write 1 at +0x0 |  |
+| `0x102bc52e0` | ≤ 24 | `__DATA,__common` | global | hidden | `_HandleImages` | used by code in this file only | 2 functions (`DeprecatedSelectionHandle::doDrawSelectHandle`, `__GLOBAL__sub_I_DeprecatedSelectionHandle.cpp`): write 8 at +0x0; read 8 at +0x10; write 8 at +0x10 | zero-filled |

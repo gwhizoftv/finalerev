@@ -13,6 +13,9 @@
 | Linkage | hidden 121, file-local 12 |
 | Main owners | `FCPartDefinition` 35, (unqualified) 25, `FCPartVoicing` 21, `FCPartSpec` 10, `FCPartNode` 4 |
 | Cold parts at the end of the code | 12 (432 bytes) |
+| Data placed here | 58 objects: file-local static 24, function-local static 3, global 10, guard variable 2, typeinfo 9, vtable 10 |
+| Data bytes | 616 exact, plus at most 776 more |
+| Exception tables | 61 (3,568 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -158,7 +161,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b17f74` | 36 | cold clone | file-local | `FCPartNode::AddStavesToIUList(IULIST&, short&, short&, short&) (.cold.1)`<br>part of `0x100733f78` |
 | `0x100b17f98` | 36 | cold clone | file-local | `FCPartNode::AddStavesToIUList(IULIST&, short&, short&, short&) (.cold.2)`<br>part of `0x100733f78` |
@@ -172,3 +175,203 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b180b8` | 36 | cold clone | file-local | `FinaleCreatePartFromGroupTest::run(TestResult&) (.cold.1)`<br>part of `0x100737ef8` |
 | `0x100b180dc` | 36 | cold clone | file-local | `FinaleCreatePartFromGroupTest::run(TestResult&) (.cold.2)`<br>part of `0x100737ef8` |
 | `0x100b18100` | 36 | cold clone | file-local | `ApplyStaffStylesAndSpacing(FCPartDefinition&, PROGRESSDATA&, bool) (.cold.1)`<br>part of `0x100738cd8` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1028fc350` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleGetPartNameTest` | used by code in this file only | 1 function (`FinaleGetPartNameTest::FinaleGetPartNameTest`) | 1 group, 3 slots; see Classes |
+| `0x1028fc378` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleGetPartNameTest` | lies between data placed in this file (other evidence, “most functions of `FinaleGetPartNameTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x1028fc390` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleDeleteAllTest` | used by code in this file only | 1 function (`FinaleDeleteAllTest::FinaleDeleteAllTest`) | 1 group, 3 slots; see Classes |
+| `0x1028fc3b8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleDeleteAllTest` | lies between data placed in this file (other evidence, “most functions of `FinaleDeleteAllTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x1028fc3d0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleRecalcPartTest` | used by code in this file only | 1 function (`FinaleRecalcPartTest::FinaleRecalcPartTest`) | 1 group, 3 slots; see Classes |
+| `0x1028fc3f8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleRecalcPartTest` | lies between data placed in this file (other evidence, “most functions of `FinaleRecalcPartTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x1028fc410` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleAddStavesToIUListTest` | used by code in this file only | 1 function (`FinaleAddStavesToIUListTest::FinaleAddStavesToIUListTest`) | 1 group, 3 slots; see Classes |
+| `0x1028fc438` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleAddStavesToIUListTest` | lies between data placed in this file (other evidence, “most functions of `FinaleAddStavesToIUListTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x1028fc450` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleLoadPartSpecsForCreationTest` | used by code in this file only | 1 function (`FinaleLoadPartSpecsForCreationTest::FinaleLoadPartSpecsForCreationTest`) | 1 group, 3 slots; see Classes |
+| `0x1028fc478` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleLoadPartSpecsForCreationTest` | lies between data placed in this file (other evidence, “most functions of `FinaleLoadPartSpecsForCreationTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x1028fc490` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleGetSingleStaffNameTest` | used by code in this file only | 1 function (`FinaleGetSingleStaffNameTest::FinaleGetSingleStaffNameTest`) | 1 group, 3 slots; see Classes |
+| `0x1028fc4b8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleGetSingleStaffNameTest` | lies between data placed in this file (other evidence, “most functions of `FinaleGetSingleStaffNameTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x1028fc4d0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleFindGroupForPartTest` | used by code in this file only | 1 function (`FinaleFindGroupForPartTest::FinaleFindGroupForPartTest`) | 1 group, 3 slots; see Classes |
+| `0x1028fc4f8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleFindGroupForPartTest` | lies between data placed in this file (other evidence, “most functions of `FinaleFindGroupForPartTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x1028fc510` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleCreatePartFromGroupTest` | used by code in this file only | 1 function (`FinaleCreatePartFromGroupTest::FinaleCreatePartFromGroupTest`) | 1 group, 3 slots; see Classes |
+| `0x1028fc538` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleCreatePartFromGroupTest` | lies between data placed in this file (other evidence, “most functions of `FinaleCreatePartFromGroupTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x1028fc550` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleSaveLinkedPartDefinitionsTest` | used by code in this file only | 1 function (`FinaleSaveLinkedPartDefinitionsTest::FinaleSaveLinkedPartDefinitionsTest`) | 1 group, 3 slots; see Classes |
+| `0x1028fc578` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleSaveLinkedPartDefinitionsTest` | lies between data placed in this file (other evidence, “most functions of `FinaleSaveLinkedPartDefinitionsTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x1028fc590` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleApplyStaffStylesAndSpacingTest` | used by code in this file only | 1 function (`FinaleApplyStaffStylesAndSpacingTest::FinaleApplyStaffStylesAndSpacingTest`) | 1 group, 3 slots; see Classes |
+| `0x1029594b0` | ≤ 8 | `__DATA,__data` | file-local static | file-local | `gEnablePartNameInsertExpansion` | used only by code in this file | 2 functions (`FCPartDefinition::GetEnablePartNameInsertExpansion`, `FCPartDefinition::SetEnablePartNameInsertExpansion`): read 1 at +0x0; write 1 at +0x0 |  |
+| `0x1029594b8` | ≤ 8 | `__DATA,__data` | function-local static | hidden | `FinVector<int>::operator[](int) const::dummy` | lies between data placed in this file | 2 functions (`FCPartNodeGroup::SetInstAndFamilyIDs`, `DoSetupWizard`): write 4 at +0x0 |  |
+| `0x1029594c0` | ≤ 72 | `__DATA,__data` | function-local static | hidden | `FinVector<FCPartNode>::operator[](int) const::dummy` | static in `FinVector<FCPartNode>::operator[](int) const` | 1 function (`FinVector<FCPartNode>::operator[]`): write 16 at +0x0; write 16 at +0x10; write 16 at +0x20; write 16 at +0x30; write 1 at +0x40 |  |
+| `0x102959508` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<FCPartNode>::operator[](int) const::dummy` | static in `FinVector<FCPartNode>::operator[](int) const` | 1 function (`FinVector<FCPartNode>::operator[]`) |  |
+| `0x102959510` | ≤ 64 | `__DATA,__data` | function-local static | hidden | `FinVector<FCPartNodeGroup>::operator[](int) const::dummy` | static in `FinVector<FCPartNodeGroup>::operator[](int) const` | 1 function (`FinVector<FCPartNodeGroup>::operator[]`): write 2 at +0x28; write 8 at +0x2c; write 8 at +0x32 |  |
+| `0x102959550` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<FCPartNodeGroup>::operator[](int) const::dummy` | static in `FinVector<FCPartNodeGroup>::operator[](int) const` | 1 function (`FinVector<FCPartNodeGroup>::operator[]`) |  |
+| `0x102b8ccf8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCPartDefinition.cpp`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b8cd08` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCPartDefinition.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8cd18` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCPartDefinition.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8cd28` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCPartDefinition.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8cd38` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCPartDefinition.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8cd48` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCPartDefinition.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8cd58` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCPartDefinition.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8cd68` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCPartDefinition.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8cd78` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCPartDefinition.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8cd88` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCPartDefinition.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8cd98` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCPartDefinition.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8cda8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCPartDefinition.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8cdb8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCPartDefinition.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8cdc8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCPartDefinition.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8cdd8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCPartDefinition.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8cde8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCPartDefinition.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8cdf8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCPartDefinition.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8ce08` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCPartDefinition.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8ce18` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCPartDefinition.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8ce28` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCPartDefinition.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8ce38` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCPartDefinition.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8ce48` | ≤ 26 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCPartDefinition.cpp`) | zero-filled |
+| `0x102b8ce62` | ≤ 6 | `__DATA,__bss` | file-local static | file-local | `gPartVoicingIsActive` | used only by code in this file | 2 functions (`SetPartVoicingIsActive`, `GetPartVoicingIsActive`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102bc4260` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleGetPartNameInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_FCPartDefinition.cpp`) | zero-filled |
+| `0x102bc4278` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleDeleteAllInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_FCPartDefinition.cpp`) | zero-filled |
+| `0x102bc4290` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleRecalcPartInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_FCPartDefinition.cpp`) | zero-filled |
+| `0x102bc42a8` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleAddStavesToIUListInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_FCPartDefinition.cpp`) | zero-filled |
+| `0x102bc42c0` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleLoadPartSpecsForCreationInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_FCPartDefinition.cpp`) | zero-filled |
+| `0x102bc42d8` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleGetSingleStaffNameInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_FCPartDefinition.cpp`) | zero-filled |
+| `0x102bc42f0` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleFindGroupForPartInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_FCPartDefinition.cpp`) | zero-filled |
+| `0x102bc4308` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleCreatePartFromGroupInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_FCPartDefinition.cpp`) | zero-filled |
+| `0x102bc4320` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleSaveLinkedPartDefinitionsInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_FCPartDefinition.cpp`) | zero-filled |
+| `0x102bc4338` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleApplyStaffStylesAndSpacingInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_FCPartDefinition.cpp`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `FinaleGetPartNameTest`
+
+Vtable `0x1028fc350`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleGetPartNameTest::run(TestResult&)` | [431](431-FCPartDefinition.cpp.md) |
+
+</details>
+### `FinaleDeleteAllTest`
+
+Vtable `0x1028fc390`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleDeleteAllTest::run(TestResult&)` | [431](431-FCPartDefinition.cpp.md) |
+
+</details>
+### `FinaleRecalcPartTest`
+
+Vtable `0x1028fc3d0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleRecalcPartTest::run(TestResult&)` | [431](431-FCPartDefinition.cpp.md) |
+
+</details>
+### `FinaleAddStavesToIUListTest`
+
+Vtable `0x1028fc410`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleAddStavesToIUListTest::run(TestResult&)` | [431](431-FCPartDefinition.cpp.md) |
+
+</details>
+### `FinaleLoadPartSpecsForCreationTest`
+
+Vtable `0x1028fc450`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleLoadPartSpecsForCreationTest::run(TestResult&)` | [431](431-FCPartDefinition.cpp.md) |
+
+</details>
+### `FinaleGetSingleStaffNameTest`
+
+Vtable `0x1028fc490`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleGetSingleStaffNameTest::run(TestResult&)` | [431](431-FCPartDefinition.cpp.md) |
+
+</details>
+### `FinaleFindGroupForPartTest`
+
+Vtable `0x1028fc4d0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleFindGroupForPartTest::run(TestResult&)` | [431](431-FCPartDefinition.cpp.md) |
+
+</details>
+### `FinaleCreatePartFromGroupTest`
+
+Vtable `0x1028fc510`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleCreatePartFromGroupTest::run(TestResult&)` | [431](431-FCPartDefinition.cpp.md) |
+
+</details>
+### `FinaleSaveLinkedPartDefinitionsTest`
+
+Vtable `0x1028fc550`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleSaveLinkedPartDefinitionsTest::run(TestResult&)` | [431](431-FCPartDefinition.cpp.md) |
+
+</details>
+### `FinaleApplyStaffStylesAndSpacingTest`
+
+Vtable `0x1028fc590`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleApplyStaffStylesAndSpacingTest::run(TestResult&)` | [431](431-FCPartDefinition.cpp.md) |
+
+</details>

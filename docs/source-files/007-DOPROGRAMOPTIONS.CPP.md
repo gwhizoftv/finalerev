@@ -13,6 +13,9 @@
 | Linkage | hidden 4, file-local 2 |
 | Main owners | `edlg` 4, (unqualified) 2 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 24 objects: file-local static 24 |
+| Data bytes | 0 exact, plus at most 392 more |
+| Exception tables | 3 (176 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -26,3 +29,34 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x100019964` | 60 | namespace function | hidden | `edlg::SetEDLGItemFullPath(EDLG, short, FSRef const&, HFSUniStr255 const&)` |
 | `0x1000199a0` | 504 | namespace function | file-local | `edlg::SetEDLGItemFullPath(EDLG, short, FSRef const*, HFSUniStr255 const*)` |
 | `0x100019b98` | 616 | static initializer | file-local | `__GLOBAL__sub_I_DOPROGRAMOPTIONS.CPP` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10295bf30` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DOPROGRAMOPTIONS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295bf40` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DOPROGRAMOPTIONS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295bf50` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DOPROGRAMOPTIONS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295bf60` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DOPROGRAMOPTIONS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295bf70` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DOPROGRAMOPTIONS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295bf80` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DOPROGRAMOPTIONS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295bf90` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DOPROGRAMOPTIONS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295bfa0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DOPROGRAMOPTIONS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295bfb0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DOPROGRAMOPTIONS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295bfc0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DOPROGRAMOPTIONS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295bfd0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DOPROGRAMOPTIONS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295bfe0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DOPROGRAMOPTIONS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295bff0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DOPROGRAMOPTIONS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c000` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DOPROGRAMOPTIONS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c010` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DOPROGRAMOPTIONS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c020` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DOPROGRAMOPTIONS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c030` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DOPROGRAMOPTIONS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c040` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DOPROGRAMOPTIONS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c050` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DOPROGRAMOPTIONS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c060` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DOPROGRAMOPTIONS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c070` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `DefWinBackgroundColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DOPROGRAMOPTIONS.CPP`): write 8 at +0x0 | zero-filled |
+| `0x10295c078` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `DefPaperBackgroundColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DOPROGRAMOPTIONS.CPP`): write 8 at +0x0 | zero-filled |
+| `0x10295c080` | ≤ 32 | `__DATA,__bss` | file-local static | file-local | `NULLDynString` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DOPROGRAMOPTIONS.CPP`) | zero-filled |
+| `0x10295c0a0` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DOPROGRAMOPTIONS.CPP`) | zero-filled |

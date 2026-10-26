@@ -13,6 +13,9 @@
 | Linkage | hidden 8, file-local 6 |
 | Main owners | (unqualified) 7, `STGRAF` 2, `LTGRAF` 2, `TENTRY` 1, `ENOTE` 1 |
 | Cold parts at the end of the code | 8 (288 bytes) |
+| Data placed here | 23 objects: file-local static 23 |
+| Data bytes | 0 exact, plus at most 368 more |
+| Exception tables | 7 (868 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -39,7 +42,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b0f5a8` | 36 | cold clone | file-local | `STGRAF::SimpleEntryWorker(short, short, short, short, SIMPLE_ENTRY_DATA const&, EKeySig const&, TIMESIG const&, GFHOLD&) (.cold.1)`<br>part of `0x1003f1c5c` |
 | `0x100b0f5cc` | 36 | cold clone | file-local | `TENTRY::PlayNotesOnEntry(short, short, short, EKeySig const&, StaffSpec const&) const (.cold.1)`<br>part of `0x1003f4218` |
@@ -49,3 +52,33 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b0f65c` | 36 | cold clone | file-local | `LTGRAF::CheckSimpleDuration(int, TIMESIG const&, short, bool) const (.cold.1)`<br>part of `0x1003f46a0` |
 | `0x100b0f680` | 36 | cold clone | file-local | `TGRAF::SimpleTuplet(short, short, short, bool, TIMESIG const&, bool) (.cold.1)`<br>part of `0x1003f4ac8` |
 | `0x100b0f6a4` | 36 | cold clone | file-local | `LTGRAF::GetEntryFontScaling(short) const (.cold.1)`<br>part of `0x1003f5780` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102b718f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SEDOER.CPP`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b71908` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SEDOER.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71918` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SEDOER.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71928` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SEDOER.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71938` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SEDOER.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71948` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SEDOER.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71958` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SEDOER.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71968` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SEDOER.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71978` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SEDOER.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71988` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SEDOER.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71998` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SEDOER.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b719a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SEDOER.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b719b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SEDOER.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b719c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SEDOER.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b719d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SEDOER.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b719e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SEDOER.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b719f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SEDOER.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71a08` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SEDOER.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71a18` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SEDOER.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71a28` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SEDOER.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71a38` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SEDOER.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71a48` | ≤ 26 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SEDOER.CPP`) | zero-filled |
+| `0x102b71a62` | ≤ 6 | `__DATA,__bss` | file-local static | file-local | `pauseMIDIPlayer` | used only by code in this file | 1 function (`MidiPlayer_MessageHandler`): read 1 at +0x0; write 1 at +0x0 | zero-filled |

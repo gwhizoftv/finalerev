@@ -13,6 +13,9 @@
 | Linkage | hidden 12, file-local 1 |
 | Main owners | `TestResult` 12, (unqualified) 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 4 objects: file-local static 1, typeinfo 1, typeinfo name 1, vtable 1 |
+| Data bytes | 117 exact, plus at most 16 more |
+| Exception tables | 5 (316 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -33,3 +36,38 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x10032e868` | 8 | method | hidden | `TestResult::GetFailureCount()` |
 | `0x10032e870` | 16 | method | hidden | `TestResult::incrementTestCount()` |
 | `0x10032e880` | 68 | static initializer | file-local | `__GLOBAL__sub_I_TestResult.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102860ea7` | 13 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for TestResult` | most functions of `TestResult` are here |  | `10TestResult` |
+| `0x1028e2318` | 88 | `__DATA_CONST,__const` | vtable | hidden | `vtable for TestResult` | virtual functions of `TestResult` are in this file | 4 functions (`TestResult::TestResult`, `TestResult::~TestResult`, …) | 1 group, 9 slots; see Classes |
+| `0x1028e2370` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for TestResult` | most functions of `TestResult` are here |  | no base |
+| `0x1029edb00` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `Section` | used only by code in this file | 4 functions (`TestResult::testsStarted`, `TestResult::recordResult`, …) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `TestResult`
+
+Vtable `0x1028e2318`, 88 bytes, 1 group(s), 9 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `TestResult::~TestResult()` | [179](179-TestResult.cpp.md) |
+| 0 (0) | 1 | function `TestResult::~TestResult()` | [179](179-TestResult.cpp.md) |
+| 0 (0) | 2 | function `TestResult::testsStarted()` | [179](179-TestResult.cpp.md) |
+| 0 (0) | 3 | function `TestResult::addFailure(Failure const&)` | [179](179-TestResult.cpp.md) |
+| 0 (0) | 4 | function `TestResult::recordSuccess(ahLibFConv::CharString const&)` | [179](179-TestResult.cpp.md) |
+| 0 (0) | 5 | function `TestResult::recordResult(ahLibFConv::CharString const&)` | [179](179-TestResult.cpp.md) |
+| 0 (0) | 6 | function `TestResult::GetFailureCount()` | [179](179-TestResult.cpp.md) |
+| 0 (0) | 7 | function `TestResult::incrementTestCount()` | [179](179-TestResult.cpp.md) |
+| 0 (0) | 8 | function `TestResult::testsEnded()` | [179](179-TestResult.cpp.md) |
+
+</details>

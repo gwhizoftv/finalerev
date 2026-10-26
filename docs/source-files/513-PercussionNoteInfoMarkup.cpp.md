@@ -13,6 +13,9 @@
 | Linkage | hidden 15, file-local 5 |
 | Main owners | `PercussionNoteInfo` 11, `std::__1` 4, `PercussionNoteInfoTags` 2, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1, `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>` 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 4 objects: function-local static 1, qualified variable 2, static member 1 |
+| Data bytes | 0 exact, plus at most 111 more |
+| Exception tables | 7 (304 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -40,3 +43,14 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x10085dc98` | 76 | library | file-local | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(PercussionNoteInfo&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(PercussionNoteInfo&, MarkupElement const&)>, void*>>>>::~unique_ptr()` |
 | `0x10085dce4` | 128 | library | file-local | `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::operator()(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` |
 | `0x10085dd64` | 184 | static initializer | file-local | `__GLOBAL__sub_I_PercussionNoteInfoMarkup.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102b93e19` | ≤ 7 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::FoundPercNoteType` | used only by code in this file | 2 functions (`PercussionNoteInfo::SetPercNoteType`, `PercussionNoteInfo::CreatePercussionNoteInfo`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102bc59c8` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `PercussionNoteInfoTags::instance` | used by code in this file only | 1 function (`PercussionNoteInfoTags::GetInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bc59d0` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `PercussionNoteInfo::markupReader` | lies between data placed in this file (other evidence, “most functions of `PercussionNoteInfo` are here”, pointed to range 222) | 3 functions (`MarkupReaderForTagBase::PopulateMoveMapsForAllTags`, `PercussionNoteInfo::CreatePercussionNoteInfo`, …) | zero-filled |
+| `0x102bc5a18` | ≤ 24 | `__DATA,__common` | static member | hidden | `PercussionNoteInfo::m_markupMap` | used by code in this file only | 2 functions (`PercussionNoteInfo::GetPercussionNoteInfoSetterFromTag`, `__GLOBAL__sub_I_PercussionNoteInfoMarkup.cpp`) | zero-filled |

@@ -13,6 +13,9 @@
 | Linkage | hidden 24, file-local 12 |
 | Main owners | `StaffStyleAssign` 10, `eedit` 8, (unqualified) 7, `std::__1` 5, `StaffStyleAssignTags` 2 |
 | Cold parts at the end of the code | 4 (144 bytes) |
+| Data placed here | 9 objects: function-local static 4, guard variable 1, qualified variable 3, static member 1 |
+| Data bytes | 0 exact, plus at most 537 more |
+| Exception tables | 14 (744 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -61,9 +64,25 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b0dd60` | 36 | cold clone | file-local | `eedit::emove_layers(FINMUSICPOINT const&, FINMUSICPOINT const&, EntryMoverOperation) (.cold.1)`<br>part of `0x100361da8` |
 | `0x100b0dd84` | 36 | cold clone | file-local | `eedit::emove_layers(FINMUSICPOINT const&, FINMUSICPOINT const&, EntryMoverOperation) (.cold.2)`<br>part of `0x100361da8` |
 | `0x100b0dda8` | 36 | cold clone | file-local | `eedit::ncross_layers(FINMUSICPOINT const&, FINMUSICPOINT const&) (.cold.1)`<br>part of `0x100363648` |
 | `0x100b0ddcc` | 36 | cold clone | file-local | `eedit::ncross_layers(FINMUSICPOINT const&, FINMUSICPOINT const&) (.cold.2)`<br>part of `0x100363648` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102861840` | ≤ 1 | `__TEXT,__const` | qualified variable | file-local | `std::__1::piecewise_construct` | used only by code in this file | 1 function (`StaffStyleAssign::CreateMarkupMap`) |  |
+| `0x102956ba0` | ≤ 416 | `__DATA,__data` | function-local static | hidden | `FinVector<edraw::ENTREPORT>::operator[](int)::dummy` | static in `FinVector<edraw::ENTREPORT>::operator[](int)` | 1 function (`FinVector<edraw::ENTREPORT>::operator[]`) |  |
+| `0x102956d40` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<edraw::ENTREPORT>::operator[](int)::dummy` | static in `FinVector<edraw::ENTREPORT>::operator[](int)` | 1 function (`FinVector<edraw::ENTREPORT>::operator[]`) |  |
+| `0x1029ef408` | ≤ 1 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::FoundStyleID` | used only by code in this file | 2 functions (`StaffStyleAssign::SetStyle`, `StaffStyleAssign::CreateStaffStyleAssign`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x1029ef409` | ≤ 1 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::FoundStartMeas` | used only by code in this file | 2 functions (`StaffStyleAssign::SetStartMeas`, `StaffStyleAssign::CreateStaffStyleAssign`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x1029ef40a` | ≤ 6 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::FoundEndEdu` | used only by code in this file | 2 functions (`StaffStyleAssign::SetEndEdu`, `StaffStyleAssign::CreateStaffStyleAssign`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102bbf940` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `StaffStyleAssignTags::instance` | used by code in this file only | 1 function (`StaffStyleAssignTags::GetInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bbf948` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `StaffStyleAssign::markupReader` | lies between data placed in this file (other evidence, “most functions of `StaffStyleAssign` are here”, pointed to range 499) | 3 functions (`StaffStyleAssign::CreateStaffStyleAssign`, `__GLOBAL__sub_I_StaffStyleAssignMarkup.cpp`, …) | zero-filled |
+| `0x102bbf990` | ≤ 24 | `__DATA,__common` | static member | hidden | `StaffStyleAssign::m_markupMap` | used by code in this file only | 2 functions (`StaffStyleAssign::GetStaffStyleAssignSetterFromTag`, `__GLOBAL__sub_I_StaffStyleAssignMarkup.cpp`) | zero-filled |

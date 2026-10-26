@@ -13,6 +13,9 @@
 | Linkage | hidden 125, file-local 24 |
 | Main owners | (unqualified) 31, `egraf::DISPLIST_MOCK` 13, `edraw::EPageMgr_Mock` 6, `edraw::Entry_Att_Smartshape_Object` 5, `eEntryInfo` 4 |
 | Cold parts at the end of the code | 12 (508 bytes) |
+| Data placed here | 107 objects: file-local static 21, function-local static 1, global 22, guard variable 1, qualified variable 1, typeinfo 30, typeinfo name 3, vtable 28 |
+| Data bytes | 1,987 exact, plus at most 1,033 more |
+| Exception tables | 79 (13,380 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -174,7 +177,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b1d5a0` | 36 | cold clone | file-local | `ExecuteSimpleEditTask(SE_TASK_DATA const&, short, short, short, eEntryInfo*, int, EHPOINT const*, bool) (.cold.1)`<br>part of `0x10095cddc` |
 | `0x100b1d5c4` | 36 | cold clone | file-local | `ExecuteSimpleEditTask(SE_TASK_DATA const&, short, short, short, eEntryInfo*, int, EHPOINT const*, bool) (.cold.2)`<br>part of `0x10095cddc` |
@@ -188,3 +191,493 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b1d6e4` | 112 | cold clone | file-local | `FinaleTestDuplicateDisplayListItemsAreHandledGracefullyTest::run(TestResult&) (.cold.1)`<br>part of `0x10096f9ec` |
 | `0x100b1d754` | 36 | cold clone | file-local | `edraw::EPageMgr::GetMusicView() const (.cold.1)`<br>part of `0x100974658` |
 | `0x100b1d778` | 36 | cold clone | file-local | `StSaveTieOptionControlPointStyles::~StSaveTieOptionControlPointStyles() (.cold.1)`<br>part of `0x100974a34` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102878027` | 24 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edraw::EPageMgr_Mock` | most functions of `edraw::EPageMgr_Mock` are here |  | `N5edraw13EPageMgr_MockE` |
+| `0x10287803f` | ≤ 1 | `__TEXT,__const` | qualified variable | file-local | `std::__1::piecewise_construct` | used only by code in this file | 2 functions (`edraw::EPageMgr_Mock::DrawPage`, `egraf::DISPLIST_MOCK::ShouldProcessMarker`) |  |
+| `0x102878040` | 75 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<egraf::DISPLIST_MOCK, std::__1::allocator<egraf::DISPLIST_MOCK>>` | most functions of `std::__1::__shared_ptr_emplace<egraf::DISPLIST_MOCK, std::__1::allocator<egraf::DISPLIST_MOCK>>` are here |  | `NSt3__120__shared_ptr_emplaceIN5egraf13DISPLIST_MOCKENS_9all` |
+| `0x10287808b` | 24 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for egraf::DISPLIST_MOCK` | most functions of `egraf::DISPLIST_MOCK` are here |  | `N5egraf13DISPLIST_MOCKE` |
+| `0x10290b958` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleTestUpdateFunctionsForOneStaffOneMeasureSlurTest` | used by code in this file only | 1 function (`FinaleTestUpdateFunctionsForOneStaffOneMeasureSlurTest::FinaleTestUpdateFunctionsForOneStaffOneMeasureSlurTest`) | 1 group, 3 slots; see Classes |
+| `0x10290b980` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleTestUpdateFunctionsForOneStaffOneMeasureSlurTest` | lies between data placed in this file (other evidence, “most functions of `FinaleTestUpdateFunctionsForOneStaffOneMeasureSlurTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x10290b998` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleTestUpdateFunctionsForOneStaffTwoMeasureSlurTest` | used by code in this file only | 1 function (`FinaleTestUpdateFunctionsForOneStaffTwoMeasureSlurTest::FinaleTestUpdateFunctionsForOneStaffTwoMeasureSlurTest`) | 1 group, 3 slots; see Classes |
+| `0x10290b9c0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleTestUpdateFunctionsForOneStaffTwoMeasureSlurTest` | lies between data placed in this file (other evidence, “most functions of `FinaleTestUpdateFunctionsForOneStaffTwoMeasureSlurTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x10290b9d8` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleTestUpdateFunctionsForTwoStaffTwoMeasureSlurTest` | used by code in this file only | 1 function (`FinaleTestUpdateFunctionsForTwoStaffTwoMeasureSlurTest::FinaleTestUpdateFunctionsForTwoStaffTwoMeasureSlurTest`) | 1 group, 3 slots; see Classes |
+| `0x10290ba00` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleTestUpdateFunctionsForTwoStaffTwoMeasureSlurTest` | lies between data placed in this file (other evidence, “most functions of `FinaleTestUpdateFunctionsForTwoStaffTwoMeasureSlurTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x10290ba18` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleTestUpdateFunctionsForOneStaffThreeMeasureSlurTest` | used by code in this file only | 1 function (`FinaleTestUpdateFunctionsForOneStaffThreeMeasureSlurTest::FinaleTestUpdateFunctionsForOneStaffThreeMeasureSlurTest`) | 1 group, 3 slots; see Classes |
+| `0x10290ba40` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleTestUpdateFunctionsForOneStaffThreeMeasureSlurTest` | lies between data placed in this file (other evidence, “most functions of `FinaleTestUpdateFunctionsForOneStaffThreeMeasureSlurTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x10290ba58` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleTestUpdateFunctionsForTwoSlursInAMeasureTest` | used by code in this file only | 1 function (`FinaleTestUpdateFunctionsForTwoSlursInAMeasureTest::FinaleTestUpdateFunctionsForTwoSlursInAMeasureTest`) | 1 group, 3 slots; see Classes |
+| `0x10290ba80` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleTestUpdateFunctionsForTwoSlursInAMeasureTest` | lies between data placed in this file (other evidence, “most functions of `FinaleTestUpdateFunctionsForTwoSlursInAMeasureTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x10290ba98` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleTestEntryReportsGetCreatedWithCorrectCachedDataTest` | used by code in this file only | 1 function (`FinaleTestEntryReportsGetCreatedWithCorrectCachedDataTest::FinaleTestEntryReportsGetCreatedWithCorrectCachedDataTest`) | 1 group, 3 slots; see Classes |
+| `0x10290bac0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleTestEntryReportsGetCreatedWithCorrectCachedDataTest` | lies between data placed in this file (other evidence, “most functions of `FinaleTestEntryReportsGetCreatedWithCorrectCachedDataTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x10290bad8` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleTestUpdateFunctionsFulfillDrawMessagesTest` | used by code in this file only | 1 function (`FinaleTestUpdateFunctionsFulfillDrawMessagesTest::FinaleTestUpdateFunctionsFulfillDrawMessagesTest`) | 1 group, 3 slots; see Classes |
+| `0x10290bb00` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleTestUpdateFunctionsFulfillDrawMessagesTest` | lies between data placed in this file (other evidence, “most functions of `FinaleTestUpdateFunctionsFulfillDrawMessagesTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x10290bb18` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleTestUpdateFunctionsOnlyRendersAffectedPageTest` | used by code in this file only | 1 function (`FinaleTestUpdateFunctionsOnlyRendersAffectedPageTest::FinaleTestUpdateFunctionsOnlyRendersAffectedPageTest`) | 1 group, 3 slots; see Classes |
+| `0x10290bb40` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleTestUpdateFunctionsOnlyRendersAffectedPageTest` | lies between data placed in this file (other evidence, “most functions of `FinaleTestUpdateFunctionsOnlyRendersAffectedPageTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x10290bb58` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleTestUpdateMusicTrackerTest` | used by code in this file only | 1 function (`FinaleTestUpdateMusicTrackerTest::FinaleTestUpdateMusicTrackerTest`) | 1 group, 3 slots; see Classes |
+| `0x10290bb80` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleTestUpdateMusicTrackerTest` | lies between data placed in this file (other evidence, “most functions of `FinaleTestUpdateMusicTrackerTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x10290bb98` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleTestDisplayListMarkerBoundsPropagationTest` | used by code in this file only | 1 function (`FinaleTestDisplayListMarkerBoundsPropagationTest::FinaleTestDisplayListMarkerBoundsPropagationTest`) | 1 group, 3 slots; see Classes |
+| `0x10290bbc0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleTestDisplayListMarkerBoundsPropagationTest` | lies between data placed in this file (other evidence, “most functions of `FinaleTestDisplayListMarkerBoundsPropagationTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x10290bbd8` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleTestDisplayListStaffSystemBoundsContainsTieBoundsTest` | used by code in this file only | 1 function (`FinaleTestDisplayListStaffSystemBoundsContainsTieBoundsTest::FinaleTestDisplayListStaffSystemBoundsContainsTieBoundsTest`) | 1 group, 3 slots; see Classes |
+| `0x10290bc00` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleTestDisplayListStaffSystemBoundsContainsTieBoundsTest` | lies between data placed in this file (other evidence, “most functions of `FinaleTestDisplayListStaffSystemBoundsContainsTieBoundsTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x10290bc18` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleTestDisplayListPageBoundsContainsPageLayoutIconBoundsTest` | used by code in this file only | 1 function (`FinaleTestDisplayListPageBoundsContainsPageLayoutIconBoundsTest::FinaleTestDisplayListPageBoundsContainsPageLayoutIconBoundsTest`) | 1 group, 3 slots; see Classes |
+| `0x10290bc40` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleTestDisplayListPageBoundsContainsPageLayoutIconBoundsTest` | lies between data placed in this file (other evidence, “most functions of `FinaleTestDisplayListPageBoundsContainsPageLayoutIconBoundsTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x10290bc58` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleTestDisplayListDeleteFromIndexesWorksTest` | used by code in this file only | 1 function (`FinaleTestDisplayListDeleteFromIndexesWorksTest::FinaleTestDisplayListDeleteFromIndexesWorksTest`) | 1 group, 3 slots; see Classes |
+| `0x10290bc80` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleTestDisplayListDeleteFromIndexesWorksTest` | lies between data placed in this file (other evidence, “most functions of `FinaleTestDisplayListDeleteFromIndexesWorksTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x10290bc98` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleTestDuplicateDisplayListItemsAreHandledGracefullyTest` | used by code in this file only | 1 function (`FinaleTestDuplicateDisplayListItemsAreHandledGracefullyTest::FinaleTestDuplicateDisplayListItemsAreHandledGracefullyTest`) | 1 group, 3 slots; see Classes |
+| `0x10290bcc0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleTestDuplicateDisplayListItemsAreHandledGracefullyTest` | lies between data placed in this file (other evidence, “most functions of `FinaleTestDuplicateDisplayListItemsAreHandledGracefullyTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x10290bcd8` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleTestDisplayListMarkerBoundsFoundCorrectlyTest` | used by code in this file only | 1 function (`FinaleTestDisplayListMarkerBoundsFoundCorrectlyTest::FinaleTestDisplayListMarkerBoundsFoundCorrectlyTest`) | 1 group, 3 slots; see Classes |
+| `0x10290bd00` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleTestDisplayListMarkerBoundsFoundCorrectlyTest` | lies between data placed in this file (other evidence, “most functions of `FinaleTestDisplayListMarkerBoundsFoundCorrectlyTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x10290bd18` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleTestDisplayListMarkerBoundsPropagateFromStaffMeasToStaffSystemTest` | used by code in this file only | 1 function (`FinaleTestDisplayListMarkerBoundsPropagateFromStaffMeasToStaffSystemTest::FinaleTestDisplayListMarkerBoundsPropagateFromStaffMeasToStaffSystemTest`) | 1 group, 3 slots; see Classes |
+| `0x10290bd40` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleTestDisplayListMarkerBoundsPropagateFromStaffMeasToStaffSystemTest` | lies between data placed in this file (other evidence, “most functions of `FinaleTestDisplayListMarkerBoundsPropagateFromStaffMeasToStaffSystemTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x10290bd58` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleTestDisplayListMarkerBoundsPropagateFromMeasToStaffSystemTest` | used by code in this file only | 1 function (`FinaleTestDisplayListMarkerBoundsPropagateFromMeasToStaffSystemTest::FinaleTestDisplayListMarkerBoundsPropagateFromMeasToStaffSystemTest`) | 1 group, 3 slots; see Classes |
+| `0x10290bd80` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleTestDisplayListMarkerBoundsPropagateFromMeasToStaffSystemTest` | lies between data placed in this file (other evidence, “most functions of `FinaleTestDisplayListMarkerBoundsPropagateFromMeasToStaffSystemTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x10290bd98` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleTestPageViewDrawsOnlyOnceViaEnigmaWithTiledDrawingTest` | used by code in this file only | 1 function (`FinaleTestPageViewDrawsOnlyOnceViaEnigmaWithTiledDrawingTest::FinaleTestPageViewDrawsOnlyOnceViaEnigmaWithTiledDrawingTest`) | 1 group, 3 slots; see Classes |
+| `0x10290bdc0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleTestPageViewDrawsOnlyOnceViaEnigmaWithTiledDrawingTest` | lies between data placed in this file (other evidence, “most functions of `FinaleTestPageViewDrawsOnlyOnceViaEnigmaWithTiledDrawingTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x10290bdd8` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleTestScrollViewDrawsOnlyOnceViaEnigmaWithTiledDrawingTest` | used by code in this file only | 1 function (`FinaleTestScrollViewDrawsOnlyOnceViaEnigmaWithTiledDrawingTest::FinaleTestScrollViewDrawsOnlyOnceViaEnigmaWithTiledDrawingTest`) | 1 group, 3 slots; see Classes |
+| `0x10290be00` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleTestScrollViewDrawsOnlyOnceViaEnigmaWithTiledDrawingTest` | lies between data placed in this file (other evidence, “most functions of `FinaleTestScrollViewDrawsOnlyOnceViaEnigmaWithTiledDrawingTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x10290be18` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleTestNumberOfTileDrawsAreExpectedInPageViewTest` | used by code in this file only | 1 function (`FinaleTestNumberOfTileDrawsAreExpectedInPageViewTest::FinaleTestNumberOfTileDrawsAreExpectedInPageViewTest`) | 1 group, 3 slots; see Classes |
+| `0x10290be40` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleTestNumberOfTileDrawsAreExpectedInPageViewTest` | lies between data placed in this file (other evidence, “most functions of `FinaleTestNumberOfTileDrawsAreExpectedInPageViewTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x10290be58` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleTestNumberOfTileDrawsAreExpectedInScrollViewTest` | used by code in this file only | 1 function (`FinaleTestNumberOfTileDrawsAreExpectedInScrollViewTest::FinaleTestNumberOfTileDrawsAreExpectedInScrollViewTest`) | 1 group, 3 slots; see Classes |
+| `0x10290be80` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleTestNumberOfTileDrawsAreExpectedInScrollViewTest` | lies between data placed in this file (other evidence, “most functions of `FinaleTestNumberOfTileDrawsAreExpectedInScrollViewTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x10290be98` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleTestDrawEnigmaInvalidateFollowedByDrawDisplistInvalidateResultsInDrawEnigmaTest` | used by code in this file only | 1 function (`FinaleTestDrawEnigmaInvalidateFollowedByDrawDisplistInvalidateResultsInDrawEnigmaTest::FinaleTestDrawEnigmaInvalidateFollowedByDrawDisplistInvalidateResultsInDrawEnigmaTest`) | 1 group, 3 slots; see Classes |
+| `0x10290bec0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleTestDrawEnigmaInvalidateFollowedByDrawDisplistInvalidateResultsInDrawEnigmaTest` | lies between data placed in this file (other evidence, “most functions of `FinaleTestDrawEnigmaInvalidateFollowedByDrawDisplistInvalidateResultsInDrawEnigmaTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x10290bed8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for egraf::DLDATA` | lies between data placed in this file (other evidence, “most functions of `egraf::DLDATA` are here”, pointed to range 460) | 9 functions (`egraf::DISPLIST::PlayObjectAtOffset`, `egraf::DISPLIST::ShouldProcessMarker`, …) | no base |
+| `0x10290bee8` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edraw::Smartshape_Object` | virtual functions of `edraw::Smartshape_Object` are in this file | 24 functions (`GetSmartShapeSegObjectID`, `SMART_TOOL_VARS::BuildSysSmartShapeSel`, …) | 1 group, 2 slots; see Classes |
+| `0x10290bf08` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edraw::Smartshape_Object` | most functions of `edraw::Smartshape_Object` are here | 3 functions (`SmartShape_SelectItemTask`, `ftool::lyric_tool::LY_SelectItemTask`, …) | no base |
+| `0x10290bf18` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<EPOINT>` | virtual functions of `FinVector<EPOINT>` are in this file | 39 functions (`FinaleTestArticAvoidsSlurTest::run`, `GetSmartShapeDoubleBoundRectAndHandlePointList`, …): read 2 at +0x0 | 1 group, 3 slots; see Classes |
+| `0x10290bf40` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<EPOINT>` | most functions of `FinVector<EPOINT>` are here |  | no base |
+| `0x10290bf50` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for CppUnitIterateEntryReports` | virtual functions of `CppUnitIterateEntryReports` are in this file | 10 functions (`FinaleTestArticAvoidsSlurTest::run`, `FinaleTestArticAvoidsStaffTest::run`, …): write 2 at +0x9; write 2 at +0x11; write 2 at +0x19 | 1 group, 4 slots; see Classes |
+| `0x10290bf80` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for IterateEntryRptFunctor` | lies between data placed in this file |  | no base |
+| `0x10290bf90` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for CppUnitIterateEntryReports` | lies between data placed in this file (other evidence, “most functions of `CppUnitIterateEntryReports` are here”, pointed to range 72) |  | single base: `IterateEntryRptFunctor` (public) |
+| `0x10290bfa8` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edraw::EPageMgr_Mock` | virtual functions of `edraw::EPageMgr_Mock` are in this file | 16 functions (`SMART_TOOL_VARS::BuildSysSmartShapeSel`, `FinaleTestUpdateFunctionsOnlyRendersAffectedPageTest::run`, …): read 2 at +0x2d | 1 group, 6 slots; see Classes |
+| `0x10290bfe8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edraw::EPageMgr_Mock` | most functions of `edraw::EPageMgr_Mock` are here |  | single base: `edraw::EPageMgr` (public) |
+| `0x10290c000` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<egraf::DISPLIST_MOCK, std::__1::allocator<egraf::DISPLIST_MOCK>>` | used by code in this file only | 3 functions (`std::__1::make_shared<egraf::DISPLIST_MOCK, void>`, `std::__1::__shared_ptr_emplace<egraf::DISPLIST_MOCK, std::__1::allocator<egraf::DISPLIST_MOCK>>::~__shared_ptr_emplace`, …) | 1 group, 5 slots; see Classes |
+| `0x10290c038` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<egraf::DISPLIST_MOCK, std::__1::allocator<egraf::DISPLIST_MOCK>>` | most functions of `std::__1::__shared_ptr_emplace<egraf::DISPLIST_MOCK, std::__1::allocator<egraf::DISPLIST_MOCK>>` are here |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x10290c050` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for egraf::DISPLIST_MOCK` | used by code in this file only | 2 functions (`std::__1::make_shared<egraf::DISPLIST_MOCK, void>`, `egraf::DISPLIST_MOCK::~DISPLIST_MOCK`) | 1 group, 5 slots; see Classes |
+| `0x10290c088` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for egraf::DISPLIST_MOCK` | used by code in this file only | 9 functions (`FinaleTestUpdateFunctionsOnlyRendersAffectedPageTest::run`, `FinaleTestUpdateMusicTrackerTest::run`, …) | single base: `egraf::DISPLIST` (public) |
+| `0x102959d58` | ≤ 160 | `__DATA,__data` | function-local static | hidden | `FinVector<edraw::Entry_Att_Smartshape_Object>::operator[](int) const::dummy` | static in `FinVector<edraw::Entry_Att_Smartshape_Object>::operator[](int) const` | 1 function (`FinVector<edraw::Entry_Att_Smartshape_Object>::operator[]`) |  |
+| `0x102959df8` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<edraw::Entry_Att_Smartshape_Object>::operator[](int) const::dummy` | static in `FinVector<edraw::Entry_Att_Smartshape_Object>::operator[](int) const` | 1 function (`FinVector<edraw::Entry_Att_Smartshape_Object>::operator[]`) |  |
+| `0x102b98ee8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EESEARCH.CPP`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b98ef8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EESEARCH.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b98f08` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EESEARCH.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b98f18` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EESEARCH.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b98f28` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EESEARCH.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b98f38` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EESEARCH.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b98f48` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EESEARCH.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b98f58` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EESEARCH.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b98f68` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EESEARCH.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b98f78` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EESEARCH.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b98f88` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EESEARCH.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b98f98` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EESEARCH.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b98fa8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EESEARCH.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b98fb8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EESEARCH.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b98fc8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EESEARCH.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b98fd8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EESEARCH.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b98fe8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EESEARCH.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b98ff8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EESEARCH.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b99008` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EESEARCH.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b99018` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EESEARCH.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b99028` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EESEARCH.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102bc6d48` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleTestUpdateFunctionsForOneStaffOneMeasureSlurInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_EESEARCH.CPP`) | zero-filled |
+| `0x102bc6d60` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleTestUpdateFunctionsForOneStaffTwoMeasureSlurInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_EESEARCH.CPP`) | zero-filled |
+| `0x102bc6d78` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleTestUpdateFunctionsForTwoStaffTwoMeasureSlurInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_EESEARCH.CPP`) | zero-filled |
+| `0x102bc6d90` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleTestUpdateFunctionsForOneStaffThreeMeasureSlurInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_EESEARCH.CPP`) | zero-filled |
+| `0x102bc6da8` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleTestUpdateFunctionsForTwoSlursInAMeasureInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_EESEARCH.CPP`) | zero-filled |
+| `0x102bc6dc0` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleTestEntryReportsGetCreatedWithCorrectCachedDataInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_EESEARCH.CPP`) | zero-filled |
+| `0x102bc6dd8` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleTestUpdateFunctionsFulfillDrawMessagesInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_EESEARCH.CPP`) | zero-filled |
+| `0x102bc6df0` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleTestUpdateFunctionsOnlyRendersAffectedPageInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_EESEARCH.CPP`) | zero-filled |
+| `0x102bc6e08` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleTestUpdateMusicTrackerInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_EESEARCH.CPP`) | zero-filled |
+| `0x102bc6e20` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleTestDisplayListMarkerBoundsPropagationInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_EESEARCH.CPP`) | zero-filled |
+| `0x102bc6e38` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleTestDisplayListStaffSystemBoundsContainsTieBoundsInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_EESEARCH.CPP`) | zero-filled |
+| `0x102bc6e50` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleTestDisplayListPageBoundsContainsPageLayoutIconBoundsInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_EESEARCH.CPP`) | zero-filled |
+| `0x102bc6e68` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleTestDisplayListDeleteFromIndexesWorksInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_EESEARCH.CPP`) | zero-filled |
+| `0x102bc6e80` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleTestDuplicateDisplayListItemsAreHandledGracefullyInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_EESEARCH.CPP`) | zero-filled |
+| `0x102bc6e98` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleTestDisplayListMarkerBoundsFoundCorrectlyInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_EESEARCH.CPP`) | zero-filled |
+| `0x102bc6eb0` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleTestDisplayListMarkerBoundsPropagateFromStaffMeasToStaffSystemInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_EESEARCH.CPP`) | zero-filled |
+| `0x102bc6ec8` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleTestDisplayListMarkerBoundsPropagateFromMeasToStaffSystemInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_EESEARCH.CPP`) | zero-filled |
+| `0x102bc6ee0` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleTestPageViewDrawsOnlyOnceViaEnigmaWithTiledDrawingInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_EESEARCH.CPP`) | zero-filled |
+| `0x102bc6ef8` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleTestScrollViewDrawsOnlyOnceViaEnigmaWithTiledDrawingInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_EESEARCH.CPP`) | zero-filled |
+| `0x102bc6f10` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleTestNumberOfTileDrawsAreExpectedInPageViewInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_EESEARCH.CPP`) | zero-filled |
+| `0x102bc6f28` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleTestNumberOfTileDrawsAreExpectedInScrollViewInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_EESEARCH.CPP`) | zero-filled |
+| `0x102bc6f40` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleTestDrawEnigmaInvalidateFollowedByDrawDisplistInvalidateResultsInDrawEnigmaInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_EESEARCH.CPP`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `FinaleTestUpdateFunctionsForOneStaffOneMeasureSlurTest`
+
+Vtable `0x10290b958`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleTestUpdateFunctionsForOneStaffOneMeasureSlurTest::run(TestResult&)` | [563](563-EESEARCH.CPP.md) |
+
+</details>
+### `FinaleTestUpdateFunctionsForOneStaffTwoMeasureSlurTest`
+
+Vtable `0x10290b998`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleTestUpdateFunctionsForOneStaffTwoMeasureSlurTest::run(TestResult&)` | [563](563-EESEARCH.CPP.md) |
+
+</details>
+### `FinaleTestUpdateFunctionsForTwoStaffTwoMeasureSlurTest`
+
+Vtable `0x10290b9d8`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleTestUpdateFunctionsForTwoStaffTwoMeasureSlurTest::run(TestResult&)` | [563](563-EESEARCH.CPP.md) |
+
+</details>
+### `FinaleTestUpdateFunctionsForOneStaffThreeMeasureSlurTest`
+
+Vtable `0x10290ba18`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleTestUpdateFunctionsForOneStaffThreeMeasureSlurTest::run(TestResult&)` | [563](563-EESEARCH.CPP.md) |
+
+</details>
+### `FinaleTestUpdateFunctionsForTwoSlursInAMeasureTest`
+
+Vtable `0x10290ba58`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleTestUpdateFunctionsForTwoSlursInAMeasureTest::run(TestResult&)` | [563](563-EESEARCH.CPP.md) |
+
+</details>
+### `FinaleTestEntryReportsGetCreatedWithCorrectCachedDataTest`
+
+Vtable `0x10290ba98`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleTestEntryReportsGetCreatedWithCorrectCachedDataTest::run(TestResult&)` | [563](563-EESEARCH.CPP.md) |
+
+</details>
+### `FinaleTestUpdateFunctionsFulfillDrawMessagesTest`
+
+Vtable `0x10290bad8`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleTestUpdateFunctionsFulfillDrawMessagesTest::run(TestResult&)` | [563](563-EESEARCH.CPP.md) |
+
+</details>
+### `FinaleTestUpdateFunctionsOnlyRendersAffectedPageTest`
+
+Vtable `0x10290bb18`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleTestUpdateFunctionsOnlyRendersAffectedPageTest::run(TestResult&)` | [563](563-EESEARCH.CPP.md) |
+
+</details>
+### `FinaleTestUpdateMusicTrackerTest`
+
+Vtable `0x10290bb58`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleTestUpdateMusicTrackerTest::run(TestResult&)` | [563](563-EESEARCH.CPP.md) |
+
+</details>
+### `FinaleTestDisplayListMarkerBoundsPropagationTest`
+
+Vtable `0x10290bb98`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleTestDisplayListMarkerBoundsPropagationTest::run(TestResult&)` | [563](563-EESEARCH.CPP.md) |
+
+</details>
+### `FinaleTestDisplayListStaffSystemBoundsContainsTieBoundsTest`
+
+Vtable `0x10290bbd8`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleTestDisplayListStaffSystemBoundsContainsTieBoundsTest::run(TestResult&)` | [563](563-EESEARCH.CPP.md) |
+
+</details>
+### `FinaleTestDisplayListPageBoundsContainsPageLayoutIconBoundsTest`
+
+Vtable `0x10290bc18`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleTestDisplayListPageBoundsContainsPageLayoutIconBoundsTest::run(TestResult&)` | [563](563-EESEARCH.CPP.md) |
+
+</details>
+### `FinaleTestDisplayListDeleteFromIndexesWorksTest`
+
+Vtable `0x10290bc58`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleTestDisplayListDeleteFromIndexesWorksTest::run(TestResult&)` | [563](563-EESEARCH.CPP.md) |
+
+</details>
+### `FinaleTestDuplicateDisplayListItemsAreHandledGracefullyTest`
+
+Vtable `0x10290bc98`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleTestDuplicateDisplayListItemsAreHandledGracefullyTest::run(TestResult&)` | [563](563-EESEARCH.CPP.md) |
+
+</details>
+### `FinaleTestDisplayListMarkerBoundsFoundCorrectlyTest`
+
+Vtable `0x10290bcd8`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleTestDisplayListMarkerBoundsFoundCorrectlyTest::run(TestResult&)` | [563](563-EESEARCH.CPP.md) |
+
+</details>
+### `FinaleTestDisplayListMarkerBoundsPropagateFromStaffMeasToStaffSystemTest`
+
+Vtable `0x10290bd18`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleTestDisplayListMarkerBoundsPropagateFromStaffMeasToStaffSystemTest::run(TestResult&)` | [563](563-EESEARCH.CPP.md) |
+
+</details>
+### `FinaleTestDisplayListMarkerBoundsPropagateFromMeasToStaffSystemTest`
+
+Vtable `0x10290bd58`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleTestDisplayListMarkerBoundsPropagateFromMeasToStaffSystemTest::run(TestResult&)` | [563](563-EESEARCH.CPP.md) |
+
+</details>
+### `FinaleTestPageViewDrawsOnlyOnceViaEnigmaWithTiledDrawingTest`
+
+Vtable `0x10290bd98`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleTestPageViewDrawsOnlyOnceViaEnigmaWithTiledDrawingTest::run(TestResult&)` | [563](563-EESEARCH.CPP.md) |
+
+</details>
+### `FinaleTestScrollViewDrawsOnlyOnceViaEnigmaWithTiledDrawingTest`
+
+Vtable `0x10290bdd8`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleTestScrollViewDrawsOnlyOnceViaEnigmaWithTiledDrawingTest::run(TestResult&)` | [563](563-EESEARCH.CPP.md) |
+
+</details>
+### `FinaleTestNumberOfTileDrawsAreExpectedInPageViewTest`
+
+Vtable `0x10290be18`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleTestNumberOfTileDrawsAreExpectedInPageViewTest::run(TestResult&)` | [563](563-EESEARCH.CPP.md) |
+
+</details>
+### `FinaleTestNumberOfTileDrawsAreExpectedInScrollViewTest`
+
+Vtable `0x10290be58`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleTestNumberOfTileDrawsAreExpectedInScrollViewTest::run(TestResult&)` | [563](563-EESEARCH.CPP.md) |
+
+</details>
+### `FinaleTestDrawEnigmaInvalidateFollowedByDrawDisplistInvalidateResultsInDrawEnigmaTest`
+
+Vtable `0x10290be98`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleTestDrawEnigmaInvalidateFollowedByDrawDisplistInvalidateResultsInDrawEnigmaTest::run(TestResult&)` | [563](563-EESEARCH.CPP.md) |
+
+</details>
+### `edraw::Smartshape_Object`
+
+Vtable `0x10290bee8`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `edraw::Smartshape_Object::~Smartshape_Object()` | [563](563-EESEARCH.CPP.md) |
+| 0 (0) | 1 | function `edraw::Smartshape_Object::~Smartshape_Object()` | [563](563-EESEARCH.CPP.md) |
+
+</details>
+### `FinVector<EPOINT>`
+
+Vtable `0x10290bf18`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<EPOINT>::~FinVector()` | [563](563-EESEARCH.CPP.md) |
+| 0 (0) | 1 | function `FinVector<EPOINT>::~FinVector()` | [563](563-EESEARCH.CPP.md) |
+| 0 (0) | 2 | function `FinVector<EPOINT>::SetSize(int)` | [563](563-EESEARCH.CPP.md) |
+
+</details>
+### `CppUnitIterateEntryReports`
+
+Vtable `0x10290bf50`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `IterateEntryRptFunctor` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `CppUnitIterateEntryReports::operator()(edraw::ENTREPORT&, edraw::IMTREPORT&, short, short, bool)` | [563](563-EESEARCH.CPP.md) |
+| 0 (0) | 3 | function `CppUnitIterateEntryReports::operator()(edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)` | [563](563-EESEARCH.CPP.md) |
+
+</details>
+### `edraw::EPageMgr_Mock`
+
+Vtable `0x10290bfa8`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `edraw::EPageMgr` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `edraw::EPageMgr_Mock::~EPageMgr_Mock()` | [563](563-EESEARCH.CPP.md) |
+| 0 (0) | 1 | function `edraw::EPageMgr_Mock::~EPageMgr_Mock()` | [563](563-EESEARCH.CPP.md) |
+| 0 (0) | 2 | function `edraw::EPageMgr::DrawPage(short, PartExtractMode, ERECT const*, bool, RECALC_MODE, EPAGERANGE const*, bool)` | [296](296-DRAWPAGE.CPP.md) |
+| 0 (0) | 3 | function `edraw::EPageMgr_Mock::DrawPage(short, PartExtractMode, ERECT const*, EHRECT const&, bool, RECALC_MODE, EPAGERANGE const*, bool)` | [563](563-EESEARCH.CPP.md) |
+| 0 (0) | 4 | function `edraw::EPageMgr_Mock::DrawScrollViewStyle(short, ERECT const*, bool, unsigned short, short)` | [563](563-EESEARCH.CPP.md) |
+| 0 (0) | 5 | function `edraw::EPageMgr::GetMusicView() const` | [563](563-EESEARCH.CPP.md) |
+
+</details>
+### `std::__1::__shared_ptr_emplace<egraf::DISPLIST_MOCK, std::__1::allocator<egraf::DISPLIST_MOCK>>`
+
+Vtable `0x10290c000`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<egraf::DISPLIST_MOCK, std::__1::allocator<egraf::DISPLIST_MOCK>>::~__shared_ptr_emplace()` | [563](563-EESEARCH.CPP.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<egraf::DISPLIST_MOCK, std::__1::allocator<egraf::DISPLIST_MOCK>>::~__shared_ptr_emplace()` | [563](563-EESEARCH.CPP.md) |
+| 0 (0) | 2 | function `std::__1::__shared_ptr_emplace<CharGlyphInfo, std::__1::allocator<CharGlyphInfo>>::__on_zero_shared()` | [89](089-ArticulationChar.cpp.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `egraf::DISPLIST_MOCK`
+
+Vtable `0x10290c050`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `egraf::DISPLIST` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `egraf::DISPLIST_MOCK::~DISPLIST_MOCK()` | [563](563-EESEARCH.CPP.md) |
+| 0 (0) | 1 | function `egraf::DISPLIST_MOCK::~DISPLIST_MOCK()` | [563](563-EESEARCH.CPP.md) |
+| 0 (0) | 2 | function `egraf::DISPLIST::onNotifyAddItem(egraf::DLDATA const&)` | [563](563-EESEARCH.CPP.md) |
+| 0 (0) | 3 | function `egraf::DISPLIST::onNotifyReplaceItem(egraf::DLDATA const&, EOBJID)` | [563](563-EESEARCH.CPP.md) |
+| 0 (0) | 4 | function `egraf::DISPLIST_MOCK::ShouldProcessMarker(PlayDisplayListContext const&, egraf::DLDATA const*, egraf::DLDATAPTR const*, int) const` | [563](563-EESEARCH.CPP.md) |
+
+</details>

@@ -13,6 +13,9 @@
 | Linkage | hidden 47, file-local 11 |
 | Main owners | `EnclosureSpec` 9, `TextExpressionEnclosure` 8, `TextRepeatEnclosure` 8, `SHAPEDEF` 8, (unqualified) 5 |
 | Cold parts at the end of the code | 3 (108 bytes) |
+| Data placed here | 19 objects: function-local static 10, global 1, qualified variable 5, static member 3 |
+| Data bytes | 0 exact, plus at most 665 more |
+| Exception tables | 15 (460 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -83,8 +86,34 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b0c950` | 36 | cold clone | file-local | `EnclosureSpec::ResetEnclosure() (.cold.1)`<br>part of `0x1002eb6a4` |
 | `0x100b0c974` | 36 | cold clone | file-local | `EnclosureSpec::ResetEnclosure() (.cold.2)`<br>part of `0x1002eb6a4` |
 | `0x100b0c998` | 36 | cold clone | file-local | `EnclosureSpec::ResetEnclosure() (.cold.3)`<br>part of `0x1002eb6a4` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10285e494` | ≤ 1 | `__TEXT,__const` | qualified variable | file-local | `std::__1::piecewise_construct` | used only by code in this file | 2 functions (`ShapeTypeMarkup::CreateMarkupMap`, `SHAPEDEF::CreateMarkupMap`) |  |
+| `0x1029ec1c8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::ShapeTypeOther` | used only by code in this file | 3 functions (`ShapeTypeMarkup::CreateMarkupMap`, `ShapeTypeMarkup::GetMarkupTextFromShapeType`, …) | zero-filled |
+| `0x1029ec1e8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::ShapeTypeArticulation` | used only by code in this file | 3 functions (`ShapeTypeMarkup::CreateMarkupMap`, `ShapeTypeMarkup::GetMarkupTextFromShapeType`, …) | zero-filled |
+| `0x1029ec208` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::ShapeTypeBarline` | used only by code in this file | 3 functions (`ShapeTypeMarkup::CreateMarkupMap`, `ShapeTypeMarkup::GetMarkupTextFromShapeType`, …) | zero-filled |
+| `0x1029ec228` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::ShapeTypeExecutable` | used only by code in this file | 3 functions (`ShapeTypeMarkup::CreateMarkupMap`, `ShapeTypeMarkup::GetMarkupTextFromShapeType`, …) | zero-filled |
+| `0x1029ec248` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::ShapeTypeExpression` | used only by code in this file | 3 functions (`ShapeTypeMarkup::CreateMarkupMap`, `ShapeTypeMarkup::GetMarkupTextFromShapeType`, …) | zero-filled |
+| `0x1029ec268` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::ShapeTypeNote` | used only by code in this file | 3 functions (`ShapeTypeMarkup::CreateMarkupMap`, `ShapeTypeMarkup::GetMarkupTextFromShapeType`, …) | zero-filled |
+| `0x1029ec288` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::ShapeTypeFrame` | used only by code in this file | 3 functions (`ShapeTypeMarkup::CreateMarkupMap`, `ShapeTypeMarkup::GetMarkupTextFromShapeType`, …) | zero-filled |
+| `0x1029ec2a8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::ShapeTypeArrowhead` | used only by code in this file | 3 functions (`ShapeTypeMarkup::CreateMarkupMap`, `ShapeTypeMarkup::GetMarkupTextFromShapeType`, …) | zero-filled |
+| `0x1029ec2c8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::ShapeTypeFretboard` | used only by code in this file | 3 functions (`ShapeTypeMarkup::CreateMarkupMap`, `ShapeTypeMarkup::GetMarkupTextFromShapeType`, …) | zero-filled |
+| `0x1029ec2e8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::ShapeTypeClef` | used only by code in this file | 3 functions (`ShapeTypeMarkup::CreateMarkupMap`, `ShapeTypeMarkup::GetMarkupTextFromShapeType`, …) | zero-filled |
+| `0x102bbe748` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `TextExpressionEnclosure::markupReaderTextExpression` | most functions of `TextExpressionEnclosure` are here | 3 functions (`TextExpressionEnclosure::CreateTextExpressionEnclosure`, `__GLOBAL__sub_I_EnclosureSpecMarkup.cpp`, …) | zero-filled |
+| `0x102bbe790` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `TextRepeatEnclosure::markupReaderTextRepeat` | most functions of `TextRepeatEnclosure` are here | 3 functions (`TextRepeatEnclosure::CreateTextRepeatEnclosure`, `__GLOBAL__sub_I_EnclosureSpecMarkup.cpp`, …) | zero-filled |
+| `0x102bbe7d8` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleDecodeCaretInstance` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 158) | 1 function (`__GLOBAL__sub_I_DCDCARAT.CPP`) | zero-filled |
+| `0x102bbe7f0` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `ShapeDefTags::instance` | used by code in this file only | 1 function (`ShapeDefTags::GetInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bbe7f8` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `SHAPEDEF::markupReader` | lies between data placed in this file (other evidence, “most functions of `SHAPEDEF` are here”, pointed to range 209) | 3 functions (`SHAPEDEF::CreateShapeDef`, `__GLOBAL__sub_I_ShapeDefMarkup.cpp`, …) | zero-filled |
+| `0x102bbe840` | ≤ 24 | `__DATA,__common` | static member | hidden | `ShapeTypeMarkup::m_markupMap` | used by code in this file only | 2 functions (`SHAPEDEF::SetShapeType`, `__GLOBAL__sub_I_ShapeDefMarkup.cpp`) | zero-filled |
+| `0x102bbe858` | ≤ 48 | `__DATA,__common` | static member | hidden | `ShapeTypeMarkup::m_markupEnumReader` | most functions of `ShapeTypeMarkup` are here | 3 functions (`SHAPEDEF::SetShapeType`, `__GLOBAL__sub_I_ShapeDefMarkup.cpp`, …) | zero-filled |
+| `0x102bbe888` | ≤ 24 | `__DATA,__common` | static member | hidden | `SHAPEDEF::m_markupMap` | used by code in this file only | 2 functions (`SHAPEDEF::GetShapeDefSetterFromTag`, `__GLOBAL__sub_I_ShapeDefMarkup.cpp`) | zero-filled |

@@ -13,6 +13,9 @@
 | Linkage | hidden 234, file-local 5 |
 | Main owners | `StaffStyle` 126, `StaffStyleAssignList` 45, `StaffStyle_Pre2010b23` 15, `std::__1` 13, `StaffStyleAssign` 12 |
 | Cold parts at the end of the code | 1 (64 bytes) |
+| Data placed here | 34 objects: file-local static 23, function-local static 2, guard variable 2, qualified variable 1, typeinfo 2, typeinfo name 2, vtable 2 |
+| Data bytes | 166 exact, plus at most 432 more |
+| Exception tables | 45 (1,640 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -264,6 +267,78 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b1a440` | 64 | cold clone | file-local | `StaffStyle::ExtractInstrumentAttributes(short) (.cold.1)`<br>part of `0x10082fba0` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102872d26` | 31 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<StaffStyleAssign>` | most functions of `FinVector<StaffStyleAssign>` are here |  | `9FinVectorI16StaffStyleAssignE` |
+| `0x102872d45` | 23 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<MeasPoint>` | most functions of `FinVector<MeasPoint>` are here |  | `9FinVectorI9MeasPointE` |
+| `0x102902fe0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<StaffStyleAssign>` | used by code in this file only | 3 functions (`StaffStyleAssign::DuplicateStyleAssignments`, `FinVector<StaffStyleAssign>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x102903008` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<StaffStyleAssign>` | most functions of `FinVector<StaffStyleAssign>` are here |  | no base |
+| `0x102903018` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<MeasPoint>` | used by code in this file only | 3 functions (`StaffStyleAssignList::GetMeasureRangeList`, `FinVector<MeasPoint>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x102903040` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<MeasPoint>` | most functions of `FinVector<MeasPoint>` are here |  | no base |
+| `0x1029598d8` | ≤ 8 | `__DATA,__data` | file-local static | file-local | `gAllowInstChangeDeletions` | used only by code in this file | 2 functions (`StaffStyle::SetAllowInstrumentChangeDeletions`, `StaffStyle::DeleteOrphanedInstrumentChanges`): read 1 at +0x0; write 1 at +0x0 |  |
+| `0x1029598e0` | ≤ 8 | `__DATA,__data` | qualified variable | hidden | `StaffStyle::getOtherRecClassicMgr` | used by code in this file only | 3 functions (`StaffStyle::ApplyStyle`, `StaffStyle::DoStylesConflict`, …): read 8 at +0x0 | 1 pointer: +0x0 function `edb::GetOtherRecClassicMgr(short, edb::UndoTransactionList*&)` |
+| `0x1029598e8` | ≤ 8 | `__DATA,__data` | function-local static | hidden | `FinVector<MeasPoint>::operator[](int)::dummy` | static in `FinVector<MeasPoint>::operator[](int)` | 1 function (`FinVector<MeasPoint>::operator[]`): write 2 at +0x0; write 4 at +0x2 |  |
+| `0x1029598f0` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<MeasPoint>::operator[](int)::dummy` | static in `FinVector<MeasPoint>::operator[](int)` | 1 function (`FinVector<MeasPoint>::operator[]`) |  |
+| `0x1029598f8` | ≤ 32 | `__DATA,__data` | function-local static | hidden | `FinVector<StaffStyleAssignRec>::operator[](int)::dummy` | static in `FinVector<StaffStyleAssignRec>::operator[](int)` | 1 function (`FinVector<StaffStyleAssignRec>::operator[]`): write 8 at +0x0; write 4 at +0x8; write 2 at +0xc; write 4 at +0xe; write 2 at +0x12; write 4 at +0x14; … |  |
+| `0x102959918` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<StaffStyleAssignRec>::operator[](int)::dummy` | static in `FinVector<StaffStyleAssignRec>::operator[](int)` | 1 function (`FinVector<StaffStyleAssignRec>::operator[]`) |  |
+| `0x102b926d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STFSTYLE.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b926e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STFSTYLE.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b926f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STFSTYLE.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b92708` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STFSTYLE.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b92718` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STFSTYLE.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b92728` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STFSTYLE.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b92738` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STFSTYLE.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b92748` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STFSTYLE.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b92758` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STFSTYLE.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b92768` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STFSTYLE.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b92778` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STFSTYLE.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b92788` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STFSTYLE.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b92798` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STFSTYLE.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b927a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STFSTYLE.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b927b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STFSTYLE.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b927c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STFSTYLE.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b927d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STFSTYLE.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b927e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STFSTYLE.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b927f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STFSTYLE.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b92808` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STFSTYLE.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b92818` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STFSTYLE.CPP`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b92828` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STFSTYLE.CPP`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `FinVector<StaffStyleAssign>`
+
+Vtable `0x102902fe0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<StaffStyleAssign>::~FinVector()` | [499](499-STFSTYLE.CPP.md) |
+| 0 (0) | 1 | function `FinVector<StaffStyleAssign>::~FinVector()` | [499](499-STFSTYLE.CPP.md) |
+| 0 (0) | 2 | function `FinVector<StaffStyleAssign>::SetSize(int)` | [499](499-STFSTYLE.CPP.md) |
+
+</details>
+### `FinVector<MeasPoint>`
+
+Vtable `0x102903018`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<MeasPoint>::~FinVector()` | [499](499-STFSTYLE.CPP.md) |
+| 0 (0) | 1 | function `FinVector<MeasPoint>::~FinVector()` | [499](499-STFSTYLE.CPP.md) |
+| 0 (0) | 2 | function `FinVector<MeasPoint>::SetSize(int)` | [499](499-STFSTYLE.CPP.md) |
+
+</details>

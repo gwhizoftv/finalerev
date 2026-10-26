@@ -13,6 +13,9 @@
 | Linkage | hidden 336, file-local 7 |
 | Main owners | `egraf::DISPLIST` 46, `FINLIST<egraf::ObjectIdx>` 12, `fcdlg::PartsCheckControllerBase` 12, `eplay` 11, `emidi::MTCFrame` 10 |
 | Cold parts at the end of the code | 5 (312 bytes) |
+| Data placed here | 186 objects: file-local static 22, function-local static 8, guard variable 6, qualified variable 6, typeinfo 48, typeinfo name 48, vtable 48 |
+| Data bytes | 5,592 exact, plus at most 536 more |
+| Exception tables | 62 (1,924 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -368,10 +371,966 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b18b6c` | 64 | cold clone | file-local | `egraf::DumpDisplayListLog(char const*) (.cold.1)`<br>part of `0x10079dd48` |
 | `0x100b18bac` | 72 | cold clone | file-local | `fcdlg::UploadPartsCheckController::DoUploadAction(std::__1::shared_ptr<MusicSharing>, MSSessionData&) (.cold.1)`<br>part of `0x1007a12c0` |
 | `0x100b18bf4` | 56 | cold clone | file-local | `eplay::PLAY_CURSOR_VARS::CreatePlayCursorTGF(EHPOINT const&) (.cold.1)`<br>part of `0x1007a25a0` |
 | `0x100b18c2c` | 56 | cold clone | file-local | `eplay::PLAY_CURSOR_VARS::CreatePlayCursorTGF(EHPOINT const&) (.cold.2)`<br>part of `0x1007a25a0` |
 | `0x100b18c64` | 64 | cold clone | file-local | `eplay::PLAY_CURSOR_VARS::CreatePlayCursorTGF(EHPOINT const&) (.cold.3)`<br>part of `0x1007a25a0` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10286ffb4` | 29 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for egraf::DLDATA_SETHARDISPS` | most functions of `egraf::DLDATA_SETHARDISPS` are here |  | `N5egraf18DLDATA_SETHARDISPSE` |
+| `0x10286ffd1` | 32 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for egraf::DLDATA_DRAWSINGLECHAR` | most functions of `egraf::DLDATA_DRAWSINGLECHAR` are here |  | `N5egraf21DLDATA_DRAWSINGLECHARE` |
+| `0x10286fff1` | 26 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for egraf::DLDATA_DRAWCHAR` | most functions of `egraf::DLDATA_DRAWCHAR` are here |  | `N5egraf15DLDATA_DRAWCHARE` |
+| `0x10287000b` | 22 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for egraf::DLDATA_BEAM` | most functions of `egraf::DLDATA_BEAM` are here |  | `N5egraf11DLDATA_BEAME` |
+| `0x102870021` | 29 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for egraf::DLDATA_DRAWUSTRING` | most functions of `egraf::DLDATA_DRAWUSTRING` are here |  | `N5egraf18DLDATA_DRAWUSTRINGE` |
+| `0x10287003e` | 25 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for egraf::DLDATA_ELLIPSE` | most functions of `egraf::DLDATA_ELLIPSE` are here |  | `N5egraf14DLDATA_ELLIPSEE` |
+| `0x102870057` | 27 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for egraf::DLDATA_RECTANGLE` | most functions of `egraf::DLDATA_RECTANGLE` are here |  | `N5egraf16DLDATA_RECTANGLEE` |
+| `0x102870072` | 26 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for egraf::DLDATA_SCALE_XY` | most functions of `egraf::DLDATA_SCALE_XY` are here |  | `N5egraf15DLDATA_SCALE_XYE` |
+| `0x10287008c` | 30 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for egraf::DLDATA_FONT_SCALING` | most functions of `egraf::DLDATA_FONT_SCALING` are here |  | `N5egraf19DLDATA_FONT_SCALINGE` |
+| `0x1028700aa` | 26 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for egraf::DLDATA_XGRAPHIC` | most functions of `egraf::DLDATA_XGRAPHIC` are here |  | `N5egraf15DLDATA_XGRAPHICE` |
+| `0x1028700c4` | 22 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for egraf::DLDATA_ICON` | most functions of `egraf::DLDATA_ICON` are here |  | `N5egraf11DLDATA_ICONE` |
+| `0x1028700da` | 23 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for egraf::DLDATA_COLOR` | most functions of `egraf::DLDATA_COLOR` are here |  | `N5egraf12DLDATA_COLORE` |
+| `0x1028700f1` | 25 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for egraf::DLDATA_CURVETO` | most functions of `egraf::DLDATA_CURVETO` are here |  | `N5egraf14DLDATA_CURVETOE` |
+| `0x10287010a` | 24 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for egraf::DLDATA_BEZIER` | most functions of `egraf::DLDATA_BEZIER` are here |  | `N5egraf13DLDATA_BEZIERE` |
+| `0x102870122` | 22 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for egraf::DLDATA_SLUR` | most functions of `egraf::DLDATA_SLUR` are here |  | `N5egraf11DLDATA_SLURE` |
+| `0x102870138` | 26 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for egraf::DLDATA_CLIP_SET` | most functions of `egraf::DLDATA_CLIP_SET` are here |  | `N5egraf15DLDATA_CLIP_SETE` |
+| `0x102870152` | 30 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for egraf::DLDATA_CLIP_RESTORE` | most functions of `egraf::DLDATA_CLIP_RESTORE` are here |  | `N5egraf19DLDATA_CLIP_RESTOREE` |
+| `0x102870170` | 26 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for egraf::DLDATA_POLYLINE` | most functions of `egraf::DLDATA_POLYLINE` are here |  | `N5egraf15DLDATA_POLYLINEE` |
+| `0x10287018a` | 25 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for egraf::DLDATA_POLYGON` | most functions of `egraf::DLDATA_POLYGON` are here |  | `N5egraf14DLDATA_POLYGONE` |
+| `0x1028701a3` | 27 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for egraf::DLDATA_POLYCURVE` | most functions of `egraf::DLDATA_POLYCURVE` are here |  | `N5egraf16DLDATA_POLYCURVEE` |
+| `0x1028701be` | 22 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for egraf::DLDATA_LINE` | most functions of `egraf::DLDATA_LINE` are here |  | `N5egraf11DLDATA_LINEE` |
+| `0x1028701d4` | 27 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for egraf::DLDATA_DRAWPAPER` | most functions of `egraf::DLDATA_DRAWPAPER` are here |  | `N5egraf16DLDATA_DRAWPAPERE` |
+| `0x1028701ef` | 29 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for egraf::DLDATA_MARKER_PAGE` | most functions of `egraf::DLDATA_MARKER_PAGE` are here |  | `N5egraf18DLDATA_MARKER_PAGEE` |
+| `0x10287020c` | 37 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for egraf::DLDATA_MARKER_STAFF_SYSTEM` | most functions of `egraf::DLDATA_MARKER_STAFF_SYSTEM` are here |  | `N5egraf26DLDATA_MARKER_STAFF_SYSTEME` |
+| `0x102870231` | 29 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for egraf::DLDATA_MARKER_MEAS` | most functions of `egraf::DLDATA_MARKER_MEAS` are here |  | `N5egraf18DLDATA_MARKER_MEASE` |
+| `0x10287024e` | 34 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for egraf::DLDATA_MARKER_INST_MEAS` | most functions of `egraf::DLDATA_MARKER_INST_MEAS` are here |  | `N5egraf23DLDATA_MARKER_INST_MEASE` |
+| `0x102870270` | 40 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for egraf::DLDATA_MARKER_INST_MEAS_LAYER` | lies between data placed in this file (other evidence, “most functions of `egraf::DLDATA_MARKER_INST_MEAS_LAYER` are here”, pointed to range 72) |  | `N5egraf29DLDATA_MARKER_INST_MEAS_LAYERE` |
+| `0x102870298` | 30 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for egraf::DLDATA_MARKER_GUIDE` | lies between data placed in this file (other evidence, “most functions of `egraf::DLDATA_MARKER_GUIDE` are here”, pointed to range 72) |  | `N5egraf19DLDATA_MARKER_GUIDEE` |
+| `0x1028702b6` | 33 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for egraf::DLDATA_PAGE_MARKER_END` | most functions of `egraf::DLDATA_PAGE_MARKER_END` are here |  | `N5egraf22DLDATA_PAGE_MARKER_ENDE` |
+| `0x1028702d7` | 41 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for egraf::DLDATA_STAFF_SYSTEM_MARKER_END` | most functions of `egraf::DLDATA_STAFF_SYSTEM_MARKER_END` are here |  | `N5egraf30DLDATA_STAFF_SYSTEM_MARKER_ENDE` |
+| `0x102870300` | 33 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for egraf::DLDATA_MEAS_MARKER_END` | most functions of `egraf::DLDATA_MEAS_MARKER_END` are here |  | `N5egraf22DLDATA_MEAS_MARKER_ENDE` |
+| `0x102870321` | 38 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for egraf::DLDATA_INST_MEAS_MARKER_END` | most functions of `egraf::DLDATA_INST_MEAS_MARKER_END` are here |  | `N5egraf27DLDATA_INST_MEAS_MARKER_ENDE` |
+| `0x102870347` | 18 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for egraf::DISPLIST` | most functions of `egraf::DISPLIST` are here |  | `N5egraf8DISPLISTE` |
+| `0x102870359` | 25 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for IDrawOperationListener` | lies between data placed in this file (other evidence, “most functions of `IDrawOperationListener` are here”, pointed to range 635) |  | `22IDrawOperationListener` |
+| `0x102870372` | 35 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<ePolyCurve::DRAW_OP>` | lies between data placed in this file (other evidence, “most functions of `FinVector<ePolyCurve::DRAW_OP>` are here”, pointed to range 66) |  | `9FinVectorIN10ePolyCurve7DRAW_OPEE` |
+| `0x102870398` | 20 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<DPOINT>` | lies between data placed in this file (other evidence, “most functions of `FinVector<DPOINT>` are here”, pointed to range 66) |  | `9FinVectorI6DPOINTE` |
+| `0x1028703ac` | 29 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FINLIST<egraf::DLDATAPTR>` | most functions of `FINLIST<egraf::DLDATAPTR>` are here |  | `7FINLISTIN5egraf9DLDATAPTREE` |
+| `0x1028703c9` | 27 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FINLIST<egraf::ObjInfo>` | most functions of `FINLIST<egraf::ObjInfo>` are here |  | `7FINLISTIN5egraf7ObjInfoEE` |
+| `0x1028703e4` | 34 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FINLIST<egraf::MeasMarkerIdx>` | most functions of `FINLIST<egraf::MeasMarkerIdx>` are here |  | `7FINLISTIN5egraf13MeasMarkerIdxEE` |
+| `0x102870406` | 39 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FINLIST<egraf::StaffMeasMarkerIdx>` | most functions of `FINLIST<egraf::StaffMeasMarkerIdx>` are here |  | `7FINLISTIN5egraf18StaffMeasMarkerIdxEE` |
+| `0x10287042d` | 44 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FINLIST<egraf::StaffMeasLayerMarkerIdx>` | most functions of `FINLIST<egraf::StaffMeasLayerMarkerIdx>` are here |  | `7FINLISTIN5egraf23StaffMeasLayerMarkerIdxEE` |
+| `0x102870459` | 41 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FINLIST<egraf::StaffSystemMarkerIdx>` | most functions of `FINLIST<egraf::StaffSystemMarkerIdx>` are here |  | `7FINLISTIN5egraf20StaffSystemMarkerIdxEE` |
+| `0x102870482` | 34 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FINLIST<egraf::PageMarkerIdx>` | most functions of `FINLIST<egraf::PageMarkerIdx>` are here |  | `7FINLISTIN5egraf13PageMarkerIdxEE` |
+| `0x1028704a4` | 29 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FINLIST<egraf::ObjectIdx>` | most functions of `FINLIST<egraf::ObjectIdx>` are here |  | `7FINLISTIN5egraf9ObjectIdxEE` |
+| `0x1028704f0` | 37 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for fcdlg::UploadPartsCheckController` | most functions of `fcdlg::UploadPartsCheckController` are here |  | `N5fcdlg26UploadPartsCheckControllerE` |
+| `0x102870515` | 36 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for fcdlg::SharePartsCheckController` | most functions of `fcdlg::SharePartsCheckController` are here |  | `N5fcdlg25SharePartsCheckControllerE` |
+| `0x102870539` | 47 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for fcdlg::UpdateDocPartsCheckNoShareController` | most functions of `fcdlg::UpdateDocPartsCheckNoShareController` are here |  | `N5fcdlg36UpdateDocPartsCheckNoShareControllerE` |
+| `0x102870568` | 46 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for fcdlg::UpdateDocPartsCheckSharedController` | most functions of `fcdlg::UpdateDocPartsCheckSharedController` are here |  | `N5fcdlg35UpdateDocPartsCheckSharedControllerE` |
+| `0x1028feba0` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for egraf::DISPLIST` | used by code in this file only | 2 functions (`egraf::DISPLIST::DISPLIST`, `egraf::DISPLIST::~DISPLIST`) | 1 group, 5 slots; see Classes |
+| `0x1028febd8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for egraf::DLDATA_MARKER_OBJECT` | used by code in this file only | 2 functions (`egraf::DISPLIST::PlayObjectAtOffset`, `egraf::DISPLIST::ShouldProcessMarker`) | single base: `egraf::DLDATA` (public) |
+| `0x1028febf0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for egraf::DLDATA_MARKER_END` | lies between data placed in this file (other evidence, “most functions of `egraf::DLDATA_MARKER_END` are here”, pointed to range 72) | 6 functions (`egraf::DISPLIST::IsMarkerObjectBoundsInClip`, `egraf::DISPLIST::PropagateBoundsToParents`, …) | single base: `egraf::DLDATA` (public) |
+| `0x1028fec08` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for egraf::DLDATA_DRAWUSTRING` | virtual functions of `egraf::DLDATA_DRAWUSTRING` are in this file | 5 functions (`egraf::EGraphicsContextHard::EGCHHelper_SubStringWide`, `egraf::DLDATA_DRAWUSTRING::DLDATA_DRAWUSTRING`, …) | 1 group, 6 slots; see Classes |
+| `0x1028fec48` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for egraf::DLDATA_POLYLINE` | virtual functions of `egraf::DLDATA_POLYLINE` are in this file | 5 functions (`egraf::EGraphicsContextHard::EGCH_PolyLine`, `egraf::DLDATA_POLYLINE::DLDATA_POLYLINE`, …) | 1 group, 6 slots; see Classes |
+| `0x1028fec88` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for egraf::DLDATA_POLYGON` | virtual functions of `egraf::DLDATA_POLYGON` are in this file | 6 functions (`egraf::EGraphicsContextHard::EGCH_Polygon`, `egraf::EGraphicsContextHard::EGCH_RoundedPolygon`, …) | 1 group, 6 slots; see Classes |
+| `0x1028fecc8` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for egraf::DLDATA_POLYCURVE` | virtual functions of `egraf::DLDATA_POLYCURVE` are in this file | 5 functions (`egraf::EGraphicsContextHard::EGCH_PolyCurve`, `egraf::DLDATA_POLYCURVE::DLDATA_POLYCURVE`, …) | 1 group, 6 slots; see Classes |
+| `0x1028fed08` | 72 | `__DATA_CONST,__const` | vtable | hidden | `vtable for egraf::DLDATA_MARKER_OBJECT` | used by code in this file only | 3 functions (`egraf::DLDATA_MARKER_OBJECT::DLDATA_MARKER_OBJECT`, `egraf::OBJECT_MARKER_ADDER::OBJECT_MARKER_ADDER`, …) | 1 group, 7 slots; see Classes |
+| `0x1028fed50` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for egraf::DLDATA_SETHARDISPS` | virtual functions of `egraf::DLDATA_SETHARDISPS` are in this file | 2 functions (`DrawFinViewGuts`, `egraf::DLDATA_SETHARDISPS::Clone`) | 1 group, 6 slots; see Classes |
+| `0x1028fed90` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for egraf::DLDATA_SETHARDISPS` | most functions of `egraf::DLDATA_SETHARDISPS` are here |  | single base: `egraf::DLDATA` (public) |
+| `0x1028feda8` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for egraf::DLDATA_DRAWSINGLECHAR` | virtual functions of `egraf::DLDATA_DRAWSINGLECHAR` are in this file | 5 functions (`egraf::EGraphicsContextHardCG::EGCH_SingleChar`, `egraf::DLDATA_DRAWSINGLECHAR::DLDATA_DRAWSINGLECHAR`, …) | 1 group, 6 slots; see Classes |
+| `0x1028fede8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for egraf::DLDATA_DRAWSINGLECHAR` | most functions of `egraf::DLDATA_DRAWSINGLECHAR` are here |  | single base: `egraf::DLDATA` (public) |
+| `0x1028fee00` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for egraf::DLDATA_DRAWCHAR` | virtual functions of `egraf::DLDATA_DRAWCHAR` are in this file | 6 functions (`egraf::EGraphicsContextHard::EGCH_Char`, `egraf::EGraphicsContextHard::EGCH_CharRotated`, …) | 1 group, 6 slots; see Classes |
+| `0x1028fee40` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for egraf::DLDATA_DRAWCHAR` | most functions of `egraf::DLDATA_DRAWCHAR` are here |  | single base: `egraf::DLDATA` (public) |
+| `0x1028fee58` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for egraf::DLDATA_BEAM` | virtual functions of `egraf::DLDATA_BEAM` are in this file | 2 functions (`egraf::EGraphicsContextHard::EGCH_Beam`, `egraf::DLDATA_BEAM::DLDATA_BEAM`) | 1 group, 6 slots; see Classes |
+| `0x1028fee98` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for egraf::DLDATA_BEAM` | most functions of `egraf::DLDATA_BEAM` are here |  | single base: `egraf::DLDATA` (public) |
+| `0x1028feeb0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for egraf::DLDATA_DRAWUSTRING` | most functions of `egraf::DLDATA_DRAWUSTRING` are here |  | single base: `egraf::DLDATA` (public) |
+| `0x1028feec8` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for egraf::DLDATA_ELLIPSE` | virtual functions of `egraf::DLDATA_ELLIPSE` are in this file | 2 functions (`egraf::EGraphicsContextHard::EGCH_Ellipse`, `egraf::DLDATA_ELLIPSE::DLDATA_ELLIPSE`) | 1 group, 6 slots; see Classes |
+| `0x1028fef08` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for egraf::DLDATA_ELLIPSE` | most functions of `egraf::DLDATA_ELLIPSE` are here |  | single base: `egraf::DLDATA` (public) |
+| `0x1028fef20` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for egraf::DLDATA_RECTANGLE` | virtual functions of `egraf::DLDATA_RECTANGLE` are in this file | 2 functions (`egraf::EGraphicsContextHard::EGCH_Rectangle`, `egraf::DLDATA_RECTANGLE::DLDATA_RECTANGLE`) | 1 group, 6 slots; see Classes |
+| `0x1028fef60` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for egraf::DLDATA_RECTANGLE` | most functions of `egraf::DLDATA_RECTANGLE` are here |  | single base: `egraf::DLDATA` (public) |
+| `0x1028fef78` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for egraf::DLDATA_SCALE_XY` | virtual functions of `egraf::DLDATA_SCALE_XY` are in this file | 2 functions (`egraf::GScaling::SetEnigmaScalingXY_Double`, `egraf::DLDATA_SCALE_XY::Clone`) | 1 group, 6 slots; see Classes |
+| `0x1028fefb8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for egraf::DLDATA_SCALE_XY` | most functions of `egraf::DLDATA_SCALE_XY` are here |  | single base: `egraf::DLDATA` (public) |
+| `0x1028fefd0` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for egraf::DLDATA_FONT_SCALING` | virtual functions of `egraf::DLDATA_FONT_SCALING` are in this file | 2 functions (`egraf::GScaling::SetFontScaling_Double`, `egraf::DLDATA_FONT_SCALING::Clone`) | 1 group, 6 slots; see Classes |
+| `0x1028ff010` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for egraf::DLDATA_FONT_SCALING` | most functions of `egraf::DLDATA_FONT_SCALING` are here |  | single base: `egraf::DLDATA` (public) |
+| `0x1028ff028` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for egraf::DLDATA_XGRAPHIC` | virtual functions of `egraf::DLDATA_XGRAPHIC` are in this file | 2 functions (`egraf::DLDATA_XGRAPHIC::DLDATA_XGRAPHIC`, `XGraphic::Draw`) | 1 group, 6 slots; see Classes |
+| `0x1028ff068` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for egraf::DLDATA_XGRAPHIC` | most functions of `egraf::DLDATA_XGRAPHIC` are here |  | single base: `egraf::DLDATA` (public) |
+| `0x1028ff080` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for egraf::DLDATA_ICON` | virtual functions of `egraf::DLDATA_ICON` are in this file | 2 functions (`egraf::EGraphicsContextHard::EGCH_DrawIcon`, `egraf::DLDATA_ICON::Clone`) | 1 group, 6 slots; see Classes |
+| `0x1028ff0c0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for egraf::DLDATA_ICON` | most functions of `egraf::DLDATA_ICON` are here |  | single base: `egraf::DLDATA` (public) |
+| `0x1028ff0d8` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for egraf::DLDATA_COLOR` | virtual functions of `egraf::DLDATA_COLOR` are in this file | 2 functions (`egraf::EGraphicsContextHard::EGCH_SetColor`, `egraf::DLDATA_COLOR::Clone`) | 1 group, 6 slots; see Classes |
+| `0x1028ff118` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for egraf::DLDATA_COLOR` | most functions of `egraf::DLDATA_COLOR` are here |  | single base: `egraf::DLDATA` (public) |
+| `0x1028ff130` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for egraf::DLDATA_CURVETO` | virtual functions of `egraf::DLDATA_CURVETO` are in this file | 3 functions (`egraf::EGraphicsContextHardNull::EGCH_CurveTo`, `egraf::EGraphicsContextHardCG::EGCH_CurveTo`, …) | 1 group, 6 slots; see Classes |
+| `0x1028ff170` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for egraf::DLDATA_CURVETO` | most functions of `egraf::DLDATA_CURVETO` are here |  | single base: `egraf::DLDATA` (public) |
+| `0x1028ff188` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for egraf::DLDATA_BEZIER` | virtual functions of `egraf::DLDATA_BEZIER` are in this file | 3 functions (`egraf::EGraphicsContextHardNull::EGCH_Bezier`, `egraf::EGraphicsContextHardCG::EGCH_Bezier`, …) | 1 group, 6 slots; see Classes |
+| `0x1028ff1c8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for egraf::DLDATA_BEZIER` | most functions of `egraf::DLDATA_BEZIER` are here |  | single base: `egraf::DLDATA` (public) |
+| `0x1028ff1e0` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for egraf::DLDATA_SLUR` | virtual functions of `egraf::DLDATA_SLUR` are in this file | 2 functions (`egraf::DLDATA_SLUR::DLDATA_SLUR`, `egraf::DLDATA_SLUR::DLDATA_SLUR`) | 1 group, 6 slots; see Classes |
+| `0x1028ff220` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for egraf::DLDATA_SLUR` | most functions of `egraf::DLDATA_SLUR` are here |  | single base: `egraf::DLDATA` (public) |
+| `0x1028ff238` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for egraf::DLDATA_CLIP_SET` | virtual functions of `egraf::DLDATA_CLIP_SET` are in this file | 2 functions (`egraf::EGraphicsContextHardCG::EGCH_SetClip`, `egraf::DLDATA_CLIP_SET::Clone`) | 1 group, 6 slots; see Classes |
+| `0x1028ff278` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for egraf::DLDATA_CLIP_SET` | most functions of `egraf::DLDATA_CLIP_SET` are here |  | single base: `egraf::DLDATA` (public) |
+| `0x1028ff290` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for egraf::DLDATA_CLIP_RESTORE` | virtual functions of `egraf::DLDATA_CLIP_RESTORE` are in this file | 2 functions (`egraf::EGraphicsContextHardCG::EGCH_RestoreClip`, `egraf::DLDATA_CLIP_RESTORE::Clone`) | 1 group, 6 slots; see Classes |
+| `0x1028ff2d0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for egraf::DLDATA_CLIP_RESTORE` | most functions of `egraf::DLDATA_CLIP_RESTORE` are here |  | single base: `egraf::DLDATA` (public) |
+| `0x1028ff2e8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for egraf::DLDATA_POLYLINE` | most functions of `egraf::DLDATA_POLYLINE` are here |  | single base: `egraf::DLDATA` (public) |
+| `0x1028ff300` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for egraf::DLDATA_POLYGON` | most functions of `egraf::DLDATA_POLYGON` are here |  | single base: `egraf::DLDATA` (public) |
+| `0x1028ff318` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for egraf::DLDATA_POLYCURVE` | most functions of `egraf::DLDATA_POLYCURVE` are here |  | single base: `egraf::DLDATA` (public) |
+| `0x1028ff330` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for egraf::DLDATA_LINE` | virtual functions of `egraf::DLDATA_LINE` are in this file | 3 functions (`egraf::EGraphicsContextHard::EGCH_Line`, `egraf::EGraphicsContextHard::EGCH_VerticalLine`, …) | 1 group, 6 slots; see Classes |
+| `0x1028ff370` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for egraf::DLDATA_LINE` | most functions of `egraf::DLDATA_LINE` are here |  | single base: `egraf::DLDATA` (public) |
+| `0x1028ff388` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for egraf::DLDATA_DRAWPAPER` | virtual functions of `egraf::DLDATA_DRAWPAPER` are in this file | 2 functions (`egraf::EGraphicsContextHard::EGCH_DrawPaper`, `egraf::DLDATA_DRAWPAPER::Clone`) | 1 group, 6 slots; see Classes |
+| `0x1028ff3c8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for egraf::DLDATA_DRAWPAPER` | most functions of `egraf::DLDATA_DRAWPAPER` are here |  | single base: `egraf::DLDATA` (public) |
+| `0x1028ff3e0` | 72 | `__DATA_CONST,__const` | vtable | hidden | `vtable for egraf::DLDATA_MARKER_PAGE` | used by code in this file only | 2 functions (`egraf::PAGE_MARKER_ADDER::PAGE_MARKER_ADDER`, `egraf::DLDATA_MARKER_PAGE::Clone`) | 1 group, 7 slots; see Classes |
+| `0x1028ff428` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for egraf::DLDATA_MARKER_PAGE` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 563) | 1 function (`egraf::DISPLIST_MOCK::ShouldProcessMarker`) | single base: `egraf::DLDATA_MARKER_OBJECT` (public) |
+| `0x1028ff440` | 72 | `__DATA_CONST,__const` | vtable | hidden | `vtable for egraf::DLDATA_MARKER_STAFF_SYSTEM` | used by code in this file only | 2 functions (`egraf::STAFF_SYSTEM_MARKER_ADDER::STAFF_SYSTEM_MARKER_ADDER`, `egraf::DLDATA_MARKER_STAFF_SYSTEM::Clone`) | 1 group, 7 slots; see Classes |
+| `0x1028ff488` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for egraf::DLDATA_MARKER_STAFF_SYSTEM` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 563) | 1 function (`egraf::DISPLIST_MOCK::ShouldProcessMarker`) | single base: `egraf::DLDATA_MARKER_OBJECT` (public) |
+| `0x1028ff4a0` | 72 | `__DATA_CONST,__const` | vtable | hidden | `vtable for egraf::DLDATA_MARKER_MEAS` | used by code in this file only | 2 functions (`egraf::MEAS_MARKER_ADDER::MEAS_MARKER_ADDER`, `egraf::DLDATA_MARKER_MEAS::Clone`) | 1 group, 7 slots; see Classes |
+| `0x1028ff4e8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for egraf::DLDATA_MARKER_MEAS` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 563) | 1 function (`egraf::DISPLIST_MOCK::ShouldProcessMarker`) | single base: `egraf::DLDATA_MARKER_OBJECT` (public) |
+| `0x1028ff500` | 72 | `__DATA_CONST,__const` | vtable | hidden | `vtable for egraf::DLDATA_MARKER_INST_MEAS` | used by code in this file only | 2 functions (`egraf::INST_MEAS_MARKER_ADDER::INST_MEAS_MARKER_ADDER`, `egraf::DLDATA_MARKER_INST_MEAS::Clone`) | 1 group, 7 slots; see Classes |
+| `0x1028ff548` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for egraf::DLDATA_MARKER_INST_MEAS` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 563) | 1 function (`egraf::DISPLIST_MOCK::ShouldProcessMarker`) | single base: `egraf::DLDATA_MARKER_OBJECT` (public) |
+| `0x1028ff560` | 72 | `__DATA_CONST,__const` | vtable | hidden | `vtable for egraf::DLDATA_MARKER_INST_MEAS_LAYER` | used by code in this file only | 2 functions (`egraf::INST_MEAS_LAYER_MARKER_ADDER::INST_MEAS_LAYER_MARKER_ADDER`, `egraf::DLDATA_MARKER_INST_MEAS_LAYER::Clone`) | 1 group, 7 slots; see Classes |
+| `0x1028ff5a8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for egraf::DLDATA_MARKER_INST_MEAS_LAYER` | lies between data placed in this file (other evidence, “most functions of `egraf::DLDATA_MARKER_INST_MEAS_LAYER` are here”, pointed to range 72) |  | single base: `egraf::DLDATA_MARKER_OBJECT` (public) |
+| `0x1028ff5c0` | 72 | `__DATA_CONST,__const` | vtable | hidden | `vtable for egraf::DLDATA_MARKER_GUIDE` | used by code in this file only | 2 functions (`egraf::GUIDE_MARKER_ADDER::GUIDE_MARKER_ADDER`, `egraf::DLDATA_MARKER_GUIDE::Clone`) | 1 group, 7 slots; see Classes |
+| `0x1028ff608` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for egraf::DLDATA_MARKER_GUIDE` | lies between data placed in this file (other evidence, “most functions of `egraf::DLDATA_MARKER_GUIDE` are here”, pointed to range 72) |  | single base: `egraf::DLDATA_MARKER_OBJECT` (public) |
+| `0x1028ff620` | 80 | `__DATA_CONST,__const` | vtable | hidden | `vtable for egraf::DLDATA_MARKER_END` | virtual functions of `egraf::DLDATA_MARKER_END` are in this file | 4 functions (`egraf::GUIDE_MARKER_ADDER::~GUIDE_MARKER_ADDER`, `egraf::DLDATA_MARKER_END::Clone`, …) | 1 group, 8 slots; see Classes |
+| `0x1028ff670` | 80 | `__DATA_CONST,__const` | vtable | hidden | `vtable for egraf::DLDATA_PAGE_MARKER_END` | virtual functions of `egraf::DLDATA_PAGE_MARKER_END` are in this file | 2 functions (`egraf::DLDATA_PAGE_MARKER_END::Clone`, `egraf::PAGE_MARKER_ADDER::~PAGE_MARKER_ADDER`) | 1 group, 8 slots; see Classes |
+| `0x1028ff6c0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for egraf::DLDATA_PAGE_MARKER_END` | most functions of `egraf::DLDATA_PAGE_MARKER_END` are here |  | single base: `egraf::DLDATA_MARKER_END` (public) |
+| `0x1028ff6d8` | 80 | `__DATA_CONST,__const` | vtable | hidden | `vtable for egraf::DLDATA_STAFF_SYSTEM_MARKER_END` | virtual functions of `egraf::DLDATA_STAFF_SYSTEM_MARKER_END` are in this file | 2 functions (`egraf::DLDATA_STAFF_SYSTEM_MARKER_END::Clone`, `egraf::STAFF_SYSTEM_MARKER_ADDER::~STAFF_SYSTEM_MARKER_ADDER`) | 1 group, 8 slots; see Classes |
+| `0x1028ff728` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for egraf::DLDATA_STAFF_SYSTEM_MARKER_END` | most functions of `egraf::DLDATA_STAFF_SYSTEM_MARKER_END` are here |  | single base: `egraf::DLDATA_MARKER_END` (public) |
+| `0x1028ff740` | 80 | `__DATA_CONST,__const` | vtable | hidden | `vtable for egraf::DLDATA_MEAS_MARKER_END` | virtual functions of `egraf::DLDATA_MEAS_MARKER_END` are in this file | 2 functions (`egraf::DLDATA_MEAS_MARKER_END::Clone`, `egraf::MEAS_MARKER_ADDER::~MEAS_MARKER_ADDER`) | 1 group, 8 slots; see Classes |
+| `0x1028ff790` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for egraf::DLDATA_MEAS_MARKER_END` | most functions of `egraf::DLDATA_MEAS_MARKER_END` are here |  | single base: `egraf::DLDATA_MARKER_END` (public) |
+| `0x1028ff7a8` | 80 | `__DATA_CONST,__const` | vtable | hidden | `vtable for egraf::DLDATA_INST_MEAS_MARKER_END` | virtual functions of `egraf::DLDATA_INST_MEAS_MARKER_END` are in this file | 2 functions (`egraf::DLDATA_INST_MEAS_MARKER_END::Clone`, `egraf::INST_MEAS_MARKER_ADDER::~INST_MEAS_MARKER_ADDER`) | 1 group, 8 slots; see Classes |
+| `0x1028ff7f8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for egraf::DLDATA_INST_MEAS_MARKER_END` | most functions of `egraf::DLDATA_INST_MEAS_MARKER_END` are here |  | single base: `egraf::DLDATA_MARKER_END` (public) |
+| `0x1028ff810` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for IDrawOperationListener` | lies between data placed in this file (other evidence, “most functions of `IDrawOperationListener` are here”, pointed to range 635) |  | no base |
+| `0x1028ff820` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for egraf::DISPLIST` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 563) | 9 functions (`FinaleTestUpdateFunctionsOnlyRendersAffectedPageTest::run`, `FinaleTestUpdateMusicTrackerTest::run`, …) | single base: `IDrawOperationListener` (public) |
+| `0x1028ff838` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for IDrawOperationListener` | used by code in this file only | 1 function (`egraf::DISPLIST::~DISPLIST`) | 1 group, 4 slots; see Classes |
+| `0x1028ff868` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FINLIST<egraf::DLDATAPTR>` | used by code in this file only | 2 functions (`egraf::DISPLIST::DISPLIST`, `FINLIST<egraf::DLDATAPTR>::~FINLIST`) | 1 group, 4 slots; see Classes |
+| `0x1028ff898` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FINLIST<egraf::DLDATAPTR>` | most functions of `FINLIST<egraf::DLDATAPTR>` are here |  | single base: `FINLIST_BASE` (public) |
+| `0x1028ff8b0` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FINLIST<egraf::ObjInfo>` | used by code in this file only | 2 functions (`egraf::DISPLIST::DISPLIST`, `FINLIST<egraf::ObjInfo>::~FINLIST`) | 1 group, 4 slots; see Classes |
+| `0x1028ff8e0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FINLIST<egraf::ObjInfo>` | most functions of `FINLIST<egraf::ObjInfo>` are here |  | single base: `FINLIST_BASE` (public) |
+| `0x1028ff8f8` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FINLIST<egraf::MeasMarkerIdx>` | used by code in this file only | 2 functions (`egraf::DISPLIST::DISPLIST`, `FINLIST<egraf::MeasMarkerIdx>::~FINLIST`) | 1 group, 4 slots; see Classes |
+| `0x1028ff928` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FINLIST<egraf::MeasMarkerIdx>` | most functions of `FINLIST<egraf::MeasMarkerIdx>` are here |  | single base: `FINLIST_BASE` (public) |
+| `0x1028ff940` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FINLIST<egraf::StaffMeasMarkerIdx>` | used by code in this file only | 2 functions (`egraf::DISPLIST::DISPLIST`, `FINLIST<egraf::StaffMeasMarkerIdx>::~FINLIST`) | 1 group, 4 slots; see Classes |
+| `0x1028ff970` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FINLIST<egraf::StaffMeasMarkerIdx>` | most functions of `FINLIST<egraf::StaffMeasMarkerIdx>` are here |  | single base: `FINLIST_BASE` (public) |
+| `0x1028ff988` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FINLIST<egraf::StaffMeasLayerMarkerIdx>` | used by code in this file only | 2 functions (`egraf::DISPLIST::DISPLIST`, `FINLIST<egraf::StaffMeasLayerMarkerIdx>::~FINLIST`) | 1 group, 4 slots; see Classes |
+| `0x1028ff9b8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FINLIST<egraf::StaffMeasLayerMarkerIdx>` | most functions of `FINLIST<egraf::StaffMeasLayerMarkerIdx>` are here |  | single base: `FINLIST_BASE` (public) |
+| `0x1028ff9d0` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FINLIST<egraf::StaffSystemMarkerIdx>` | used by code in this file only | 2 functions (`egraf::DISPLIST::DISPLIST`, `FINLIST<egraf::StaffSystemMarkerIdx>::~FINLIST`) | 1 group, 4 slots; see Classes |
+| `0x1028ffa00` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FINLIST<egraf::StaffSystemMarkerIdx>` | most functions of `FINLIST<egraf::StaffSystemMarkerIdx>` are here |  | single base: `FINLIST_BASE` (public) |
+| `0x1028ffa18` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FINLIST<egraf::PageMarkerIdx>` | used by code in this file only | 2 functions (`egraf::DISPLIST::DISPLIST`, `FINLIST<egraf::PageMarkerIdx>::~FINLIST`) | 1 group, 4 slots; see Classes |
+| `0x1028ffa48` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FINLIST<egraf::PageMarkerIdx>` | most functions of `FINLIST<egraf::PageMarkerIdx>` are here |  | single base: `FINLIST_BASE` (public) |
+| `0x1028ffa60` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FINLIST<egraf::ObjectIdx>` | used by code in this file only | 2 functions (`egraf::DISPLIST::DISPLIST`, `FINLIST<egraf::ObjectIdx>::~FINLIST`) | 1 group, 4 slots; see Classes |
+| `0x1028ffa90` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FINLIST<egraf::ObjectIdx>` | most functions of `FINLIST<egraf::ObjectIdx>` are here |  | single base: `FINLIST_BASE` (public) |
+| `0x1028ffbb8` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for fcdlg::UploadPartsCheckController` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 312) | 1 function (`fcdlg::MusicSharingDialog::CreateControllerForPage`) | 1 group, 4 slots; see Classes |
+| `0x1028ffbe8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for fcdlg::UploadPartsCheckController` | most functions of `fcdlg::UploadPartsCheckController` are here |  | single base: `fcdlg::PartsCheckControllerBase` (public) |
+| `0x1028ffc00` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for fcdlg::SharePartsCheckController` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 312) | 1 function (`fcdlg::MusicSharingDialog::CreateControllerForPage`) | 1 group, 4 slots; see Classes |
+| `0x1028ffc30` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for fcdlg::SharePartsCheckController` | most functions of `fcdlg::SharePartsCheckController` are here |  | single base: `fcdlg::PartsCheckControllerBase` (public) |
+| `0x1028ffc48` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for fcdlg::UpdateDocPartsCheckNoShareController` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 312) | 1 function (`fcdlg::MusicSharingDialog::CreateControllerForPage`) | 1 group, 4 slots; see Classes |
+| `0x1028ffc78` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for fcdlg::UpdateDocPartsCheckNoShareController` | most functions of `fcdlg::UpdateDocPartsCheckNoShareController` are here |  | single base: `fcdlg::PartsCheckControllerBase` (public) |
+| `0x1028ffc90` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for fcdlg::UpdateDocPartsCheckSharedController` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 312) | 1 function (`fcdlg::MusicSharingDialog::CreateControllerForPage`) | 1 group, 4 slots; see Classes |
+| `0x1028ffcc0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for fcdlg::UpdateDocPartsCheckSharedController` | most functions of `fcdlg::UpdateDocPartsCheckSharedController` are here |  | single base: `fcdlg::PartsCheckControllerBase` (public) |
+| `0x102959708` | ≤ 16 | `__DATA,__data` | function-local static | hidden | `egraf::DLDATA_MARKER_END::GetBounds() const::emptyBounds` | static in `egraf::DLDATA_MARKER_END::GetBounds() const` | 1 function (`egraf::DLDATA_MARKER_END::GetBounds`): write 16 at +0x0 |  |
+| `0x102959718` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for egraf::DLDATA_MARKER_END::GetBounds() const::emptyBounds` | static in `egraf::DLDATA_MARKER_END::GetBounds() const` | 1 function (`egraf::DLDATA_MARKER_END::GetBounds`) |  |
+| `0x102959720` | ≤ 8 | `__DATA,__data` | function-local static | hidden | `FINLIST<egraf::MeasMarkerIdx>::operator[](int) const::dummy` | static in `FINLIST<egraf::MeasMarkerIdx>::operator[](int) const` | 1 function (`FINLIST<egraf::MeasMarkerIdx>::operator[]`): write 2 at +0x0; write 8 at +0x0; write 4 at +0x4 |  |
+| `0x102959728` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FINLIST<egraf::MeasMarkerIdx>::operator[](int) const::dummy` | static in `FINLIST<egraf::MeasMarkerIdx>::operator[](int) const` | 1 function (`FINLIST<egraf::MeasMarkerIdx>::operator[]`) |  |
+| `0x102959730` | ≤ 8 | `__DATA,__data` | function-local static | hidden | `FINLIST<egraf::StaffMeasMarkerIdx>::operator[](int) const::dummy` | static in `FINLIST<egraf::StaffMeasMarkerIdx>::operator[](int) const` | 1 function (`FINLIST<egraf::StaffMeasMarkerIdx>::operator[]`): write 8 at +0x0 |  |
+| `0x102959738` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FINLIST<egraf::StaffMeasMarkerIdx>::operator[](int) const::dummy` | static in `FINLIST<egraf::StaffMeasMarkerIdx>::operator[](int) const` | 1 function (`FINLIST<egraf::StaffMeasMarkerIdx>::operator[]`) |  |
+| `0x102959740` | ≤ 8 | `__DATA,__data` | function-local static | hidden | `FINLIST<egraf::StaffSystemMarkerIdx>::operator[](int) const::dummy` | static in `FINLIST<egraf::StaffSystemMarkerIdx>::operator[](int) const` | 1 function (`FINLIST<egraf::StaffSystemMarkerIdx>::operator[]`): write 2 at +0x0; write 8 at +0x0; write 4 at +0x4 |  |
+| `0x102959748` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FINLIST<egraf::StaffSystemMarkerIdx>::operator[](int) const::dummy` | static in `FINLIST<egraf::StaffSystemMarkerIdx>::operator[](int) const` | 1 function (`FINLIST<egraf::StaffSystemMarkerIdx>::operator[]`) |  |
+| `0x102959750` | ≤ 8 | `__DATA,__data` | function-local static | hidden | `FINLIST<egraf::PageMarkerIdx>::operator[](int) const::dummy` | static in `FINLIST<egraf::PageMarkerIdx>::operator[](int) const` | 1 function (`FINLIST<egraf::PageMarkerIdx>::operator[]`): write 2 at +0x0; write 8 at +0x0; write 4 at +0x4 |  |
+| `0x102959758` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FINLIST<egraf::PageMarkerIdx>::operator[](int) const::dummy` | static in `FINLIST<egraf::PageMarkerIdx>::operator[](int) const` | 1 function (`FINLIST<egraf::PageMarkerIdx>::operator[]`) |  |
+| `0x102959760` | ≤ 8 | `__DATA,__data` | function-local static | hidden | `FINLIST<unsigned short>::operator[](int) const::dummy` | used by code in this file only | 1 function (`egraf::DLDATA_DRAWUSTRING::LogDispListInfo`): write 2 at +0x0 |  |
+| `0x102b8e830` | ≤ 4 | `__DATA,__bss` | qualified variable | file-local | `egraf::LogIndentDepth` | used only by code in this file | 13 functions (`egraf::DLDATA::LogHeader`, `egraf::DLDATA_MARKER_OBJECT::LogDispListInfo`, …): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x102b8e834` | ≤ 1 | `__DATA,__bss` | qualified variable | file-local | `egraf::g_logDisplayList` | used only by code in this file | 4 functions (`egraf::DISPLIST::PlayDisplayList`, `egraf::GetLogDisplayList`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b8e835` | ≤ 3 | `__DATA,__bss` | qualified variable | file-local | `egraf::g_displayListDebugDrawMode` | used only by code in this file | 3 functions (`egraf::DISPLIST::PlayDisplayList`, `egraf::GetDisplayListDebugDrawMode`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b8e838` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `egraf::GetDisplayListDebugDrawModeColor()::callCount` | used only by code in this file | 1 function (`egraf::DISPLIST::PlayDisplayList`): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x102b8e840` | ≤ 16 | `__DATA,__bss` | function-local static | file-local | `egraf::GetDisplayListDebugDrawModeColor()::fadedColors` | used only by code in this file | 1 function (`egraf::DISPLIST::PlayDisplayList`): write 16 at +0x0 | zero-filled |
+| `0x102b8e850` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for egraf::GetDisplayListDebugDrawModeColor()::fadedColors` | used only by code in this file | 1 function (`egraf::DISPLIST::PlayDisplayList`) | zero-filled |
+| `0x102b8e858` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e868` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e878` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e888` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e898` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e8a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e8b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e8c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e8d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e8e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e8f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e908` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e918` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e928` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e938` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e948` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e958` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e968` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e978` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e988` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e998` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLROTS.CPP`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b8e9a8` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLROTS.CPP`) | zero-filled |
+| `0x102b8e9c0` | ≤ 24 | `__DATA,__bss` | qualified variable | file-local | `eplay::PlayCursor` | used only by code in this file | 6 functions (`eplay::EnablePlayCursor`, `eplay::DisablePlayCursor`, …): write 2 at +0x0; write 1 at +0x1; read 8 at +0x8; write 8 at +0x8; read 2 at +0x10; write 8 at +0x10 | zero-filled |
+| `0x102bc4980` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `egraf::DISPLIST::pCurrentRecordingList` | used by code in this file only | 3 functions (`egraf::DISPLIST::StartRecording`, `egraf::DISPLIST::StopRecording`, …): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bc4988` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `egraf::DisplayListBreaker` | used by code in this file only | 4 functions (`egraf::DISPLIST::StartRecording`, `egraf::DISPLIST::ResumeRecording`, …): read 1 at +0x0 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `egraf::DISPLIST`
+
+Vtable `0x1028feba0`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `IDrawOperationListener` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `egraf::DISPLIST::~DISPLIST()` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 1 | function `egraf::DISPLIST::~DISPLIST()` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 2 | function `egraf::DISPLIST::onNotifyAddItem(egraf::DLDATA const&)` | [563](563-EESEARCH.CPP.md) |
+| 0 (0) | 3 | function `egraf::DISPLIST::onNotifyReplaceItem(egraf::DLDATA const&, EOBJID)` | [563](563-EESEARCH.CPP.md) |
+| 0 (0) | 4 | function `egraf::DISPLIST::ShouldProcessMarker(PlayDisplayListContext const&, egraf::DLDATA const*, egraf::DLDATAPTR const*, int) const` | [460](460-PLROTS.CPP.md) |
+
+</details>
+### `egraf::DLDATA_DRAWUSTRING`
+
+Vtable `0x1028fec08`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `egraf::DLDATA` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `egraf::DLDATA_DRAWUSTRING::~DLDATA_DRAWUSTRING()` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 1 | function `egraf::DLDATA_DRAWUSTRING::~DLDATA_DRAWUSTRING()` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 2 | function `egraf::DLDATA_DRAWUSTRING::Clone() const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 3 | function `egraf::DLDATA_DRAWUSTRING::PlayObject(egraf::EGraphicsContextHard&) const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 4 | function `egraf::DLDATA_DRAWUSTRING::OffsetObject(double, double)` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 5 | function `egraf::DLDATA_DRAWUSTRING::LogDispListInfo(int) const` | [460](460-PLROTS.CPP.md) |
+
+</details>
+### `egraf::DLDATA_POLYLINE`
+
+Vtable `0x1028fec48`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `egraf::DLDATA` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `egraf::DLDATA_POLYLINE::~DLDATA_POLYLINE()` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 1 | function `egraf::DLDATA_POLYLINE::~DLDATA_POLYLINE()` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 2 | function `egraf::DLDATA_POLYLINE::Clone() const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 3 | function `egraf::DLDATA_POLYLINE::PlayObject(egraf::EGraphicsContextHard&) const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 4 | function `egraf::DLDATA_POLYLINE::OffsetObject(double, double)` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 5 | function `egraf::DLDATA_POLYLINE::LogDispListInfo(int) const` | [460](460-PLROTS.CPP.md) |
+
+</details>
+### `egraf::DLDATA_POLYGON`
+
+Vtable `0x1028fec88`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `egraf::DLDATA` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `egraf::DLDATA_POLYGON::~DLDATA_POLYGON()` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 1 | function `egraf::DLDATA_POLYGON::~DLDATA_POLYGON()` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 2 | function `egraf::DLDATA_POLYGON::Clone() const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 3 | function `egraf::DLDATA_POLYGON::PlayObject(egraf::EGraphicsContextHard&) const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 4 | function `egraf::DLDATA_POLYGON::OffsetObject(double, double)` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 5 | function `egraf::DLDATA_POLYGON::LogDispListInfo(int) const` | [460](460-PLROTS.CPP.md) |
+
+</details>
+### `egraf::DLDATA_POLYCURVE`
+
+Vtable `0x1028fecc8`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `egraf::DLDATA` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `egraf::DLDATA_POLYCURVE::~DLDATA_POLYCURVE()` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 1 | function `egraf::DLDATA_POLYCURVE::~DLDATA_POLYCURVE()` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 2 | function `egraf::DLDATA_POLYCURVE::Clone() const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 3 | function `egraf::DLDATA_POLYCURVE::PlayObject(egraf::EGraphicsContextHard&) const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 4 | function `egraf::DLDATA_POLYCURVE::OffsetObject(double, double)` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 5 | function `egraf::DLDATA_POLYCURVE::LogDispListInfo(int) const` | [460](460-PLROTS.CPP.md) |
+
+</details>
+### `egraf::DLDATA_MARKER_OBJECT`
+
+Vtable `0x1028fed08`, 72 bytes, 1 group(s), 7 slot(s). Typeinfo: single base: `egraf::DLDATA` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `egraf::DLDATA_MARKER_OBJECT::Clone() const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 3 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 5 | function `egraf::DLDATA_MARKER_OBJECT::LogDispListInfo(int) const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 6 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+
+</details>
+### `egraf::DLDATA_SETHARDISPS`
+
+Vtable `0x1028fed50`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `egraf::DLDATA` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `egraf::DLDATA_SETHARDISPS::Clone() const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 3 | function `egraf::DLDATA_SETHARDISPS::PlayObject(egraf::EGraphicsContextHard&) const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 4 | function `egraf::DLDATA_SETHARDISPS::OffsetObject(double, double)` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 5 | function `egraf::DLDATA_SETHARDISPS::LogDispListInfo(int) const` | [460](460-PLROTS.CPP.md) |
+
+</details>
+### `egraf::DLDATA_DRAWSINGLECHAR`
+
+Vtable `0x1028feda8`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `egraf::DLDATA` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `egraf::DLDATA_DRAWSINGLECHAR::~DLDATA_DRAWSINGLECHAR()` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 1 | function `egraf::DLDATA_DRAWSINGLECHAR::~DLDATA_DRAWSINGLECHAR()` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 2 | function `egraf::DLDATA_DRAWSINGLECHAR::Clone() const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 3 | function `egraf::DLDATA_DRAWSINGLECHAR::PlayObject(egraf::EGraphicsContextHard&) const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 4 | function `egraf::DLDATA_DRAWSINGLECHAR::OffsetObject(double, double)` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 5 | function `egraf::DLDATA_DRAWSINGLECHAR::LogDispListInfo(int) const` | [460](460-PLROTS.CPP.md) |
+
+</details>
+### `egraf::DLDATA_DRAWCHAR`
+
+Vtable `0x1028fee00`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `egraf::DLDATA` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `egraf::DLDATA_DRAWCHAR::~DLDATA_DRAWCHAR()` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 1 | function `egraf::DLDATA_DRAWCHAR::~DLDATA_DRAWCHAR()` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 2 | function `egraf::DLDATA_DRAWCHAR::Clone() const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 3 | function `egraf::DLDATA_DRAWCHAR::PlayObject(egraf::EGraphicsContextHard&) const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 4 | function `egraf::DLDATA_DRAWCHAR::OffsetObject(double, double)` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 5 | function `egraf::DLDATA_DRAWCHAR::LogDispListInfo(int) const` | [460](460-PLROTS.CPP.md) |
+
+</details>
+### `egraf::DLDATA_BEAM`
+
+Vtable `0x1028fee58`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `egraf::DLDATA` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `egraf::DLDATA_BEAM::Clone() const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 3 | function `egraf::DLDATA_BEAM::PlayObject(egraf::EGraphicsContextHard&) const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 4 | function `egraf::DLDATA_BEAM::OffsetObject(double, double)` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 5 | function `egraf::DLDATA_BEAM::LogDispListInfo(int) const` | [460](460-PLROTS.CPP.md) |
+
+</details>
+### `egraf::DLDATA_ELLIPSE`
+
+Vtable `0x1028feec8`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `egraf::DLDATA` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `egraf::DLDATA_ELLIPSE::Clone() const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 3 | function `egraf::DLDATA_ELLIPSE::PlayObject(egraf::EGraphicsContextHard&) const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 4 | function `egraf::DLDATA_ELLIPSE::OffsetObject(double, double)` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 5 | function `egraf::DLDATA_ELLIPSE::LogDispListInfo(int) const` | [460](460-PLROTS.CPP.md) |
+
+</details>
+### `egraf::DLDATA_RECTANGLE`
+
+Vtable `0x1028fef20`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `egraf::DLDATA` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `egraf::DLDATA_RECTANGLE::Clone() const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 3 | function `egraf::DLDATA_RECTANGLE::PlayObject(egraf::EGraphicsContextHard&) const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 4 | function `egraf::DLDATA_RECTANGLE::OffsetObject(double, double)` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 5 | function `egraf::DLDATA_RECTANGLE::LogDispListInfo(int) const` | [460](460-PLROTS.CPP.md) |
+
+</details>
+### `egraf::DLDATA_SCALE_XY`
+
+Vtable `0x1028fef78`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `egraf::DLDATA` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `egraf::DLDATA_SCALE_XY::Clone() const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 3 | function `egraf::DLDATA_SCALE_XY::PlayObject(egraf::EGraphicsContextHard&) const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 4 | function `egraf::DLDATA_SCALE_XY::OffsetObject(double, double)` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 5 | function `egraf::DLDATA_SCALE_XY::LogDispListInfo(int) const` | [460](460-PLROTS.CPP.md) |
+
+</details>
+### `egraf::DLDATA_FONT_SCALING`
+
+Vtable `0x1028fefd0`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `egraf::DLDATA` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `egraf::DLDATA_FONT_SCALING::Clone() const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 3 | function `egraf::DLDATA_FONT_SCALING::PlayObject(egraf::EGraphicsContextHard&) const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 4 | function `egraf::DLDATA_FONT_SCALING::OffsetObject(double, double)` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 5 | function `egraf::DLDATA_FONT_SCALING::LogDispListInfo(int) const` | [460](460-PLROTS.CPP.md) |
+
+</details>
+### `egraf::DLDATA_XGRAPHIC`
+
+Vtable `0x1028ff028`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `egraf::DLDATA` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `egraf::DLDATA_XGRAPHIC::Clone() const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 3 | function `egraf::DLDATA_XGRAPHIC::PlayObject(egraf::EGraphicsContextHard&) const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 4 | function `egraf::DLDATA_XGRAPHIC::OffsetObject(double, double)` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 5 | function `egraf::DLDATA_XGRAPHIC::LogDispListInfo(int) const` | [460](460-PLROTS.CPP.md) |
+
+</details>
+### `egraf::DLDATA_ICON`
+
+Vtable `0x1028ff080`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `egraf::DLDATA` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `egraf::DLDATA_ICON::Clone() const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 3 | function `egraf::DLDATA_ICON::PlayObject(egraf::EGraphicsContextHard&) const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 4 | function `egraf::DLDATA_ICON::OffsetObject(double, double)` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 5 | function `egraf::DLDATA_ICON::LogDispListInfo(int) const` | [460](460-PLROTS.CPP.md) |
+
+</details>
+### `egraf::DLDATA_COLOR`
+
+Vtable `0x1028ff0d8`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `egraf::DLDATA` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `egraf::DLDATA_COLOR::Clone() const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 3 | function `egraf::DLDATA_COLOR::PlayObject(egraf::EGraphicsContextHard&) const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 4 | function `egraf::DLDATA_COLOR::OffsetObject(double, double)` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 5 | function `egraf::DLDATA_COLOR::LogDispListInfo(int) const` | [460](460-PLROTS.CPP.md) |
+
+</details>
+### `egraf::DLDATA_CURVETO`
+
+Vtable `0x1028ff130`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `egraf::DLDATA` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `egraf::DLDATA_CURVETO::Clone() const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 3 | function `egraf::DLDATA_CURVETO::PlayObject(egraf::EGraphicsContextHard&) const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 4 | function `egraf::DLDATA_CURVETO::OffsetObject(double, double)` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 5 | function `egraf::DLDATA_CURVETO::LogDispListInfo(int) const` | [460](460-PLROTS.CPP.md) |
+
+</details>
+### `egraf::DLDATA_BEZIER`
+
+Vtable `0x1028ff188`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `egraf::DLDATA` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `egraf::DLDATA_BEZIER::Clone() const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 3 | function `egraf::DLDATA_BEZIER::PlayObject(egraf::EGraphicsContextHard&) const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 4 | function `egraf::DLDATA_BEZIER::OffsetObject(double, double)` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 5 | function `egraf::DLDATA_BEZIER::LogDispListInfo(int) const` | [460](460-PLROTS.CPP.md) |
+
+</details>
+### `egraf::DLDATA_SLUR`
+
+Vtable `0x1028ff1e0`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `egraf::DLDATA` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `egraf::DLDATA_SLUR::Clone() const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 3 | function `egraf::DLDATA_SLUR::PlayObject(egraf::EGraphicsContextHard&) const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 4 | function `egraf::DLDATA_SLUR::OffsetObject(double, double)` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 5 | function `egraf::DLDATA_SLUR::LogDispListInfo(int) const` | [460](460-PLROTS.CPP.md) |
+
+</details>
+### `egraf::DLDATA_CLIP_SET`
+
+Vtable `0x1028ff238`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `egraf::DLDATA` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `egraf::DLDATA_CLIP_SET::Clone() const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 3 | function `egraf::DLDATA_CLIP_SET::PlayObject(egraf::EGraphicsContextHard&) const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 4 | function `egraf::DLDATA_CLIP_SET::OffsetObject(double, double)` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 5 | function `egraf::DLDATA_CLIP_SET::LogDispListInfo(int) const` | [460](460-PLROTS.CPP.md) |
+
+</details>
+### `egraf::DLDATA_CLIP_RESTORE`
+
+Vtable `0x1028ff290`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `egraf::DLDATA` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `egraf::DLDATA_CLIP_RESTORE::Clone() const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 3 | function `egraf::DLDATA_CLIP_RESTORE::PlayObject(egraf::EGraphicsContextHard&) const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 4 | function `egraf::DLDATA_CLIP_RESTORE::OffsetObject(double, double)` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 5 | function `egraf::DLDATA_CLIP_RESTORE::LogDispListInfo(int) const` | [460](460-PLROTS.CPP.md) |
+
+</details>
+### `egraf::DLDATA_LINE`
+
+Vtable `0x1028ff330`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `egraf::DLDATA` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `egraf::DLDATA_LINE::Clone() const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 3 | function `egraf::DLDATA_LINE::PlayObject(egraf::EGraphicsContextHard&) const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 4 | function `egraf::DLDATA_LINE::OffsetObject(double, double)` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 5 | function `egraf::DLDATA_LINE::LogDispListInfo(int) const` | [460](460-PLROTS.CPP.md) |
+
+</details>
+### `egraf::DLDATA_DRAWPAPER`
+
+Vtable `0x1028ff388`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `egraf::DLDATA` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `egraf::DLDATA_DRAWPAPER::Clone() const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 3 | function `egraf::DLDATA_DRAWPAPER::PlayObject(egraf::EGraphicsContextHard&) const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 4 | function `egraf::DLDATA_DRAWPAPER::OffsetObject(double, double)` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 5 | function `egraf::DLDATA_DRAWPAPER::LogDispListInfo(int) const` | [460](460-PLROTS.CPP.md) |
+
+</details>
+### `egraf::DLDATA_MARKER_PAGE`
+
+Vtable `0x1028ff3e0`, 72 bytes, 1 group(s), 7 slot(s). Typeinfo: single base: `egraf::DLDATA_MARKER_OBJECT` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `egraf::DLDATA_MARKER_PAGE::Clone() const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 3 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 5 | function `egraf::DLDATA_MARKER_PAGE::LogDispListInfo(int) const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 6 | function `egraf::DLDATA_MARKER_PAGE::FindMarkerObjectInfo(egraf::DISPLIST const&, int) const` | [460](460-PLROTS.CPP.md) |
+
+</details>
+### `egraf::DLDATA_MARKER_STAFF_SYSTEM`
+
+Vtable `0x1028ff440`, 72 bytes, 1 group(s), 7 slot(s). Typeinfo: single base: `egraf::DLDATA_MARKER_OBJECT` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `egraf::DLDATA_MARKER_STAFF_SYSTEM::Clone() const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 3 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 5 | function `egraf::DLDATA_MARKER_STAFF_SYSTEM::LogDispListInfo(int) const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 6 | function `egraf::DLDATA_MARKER_STAFF_SYSTEM::FindMarkerObjectInfo(egraf::DISPLIST const&, int) const` | [460](460-PLROTS.CPP.md) |
+
+</details>
+### `egraf::DLDATA_MARKER_MEAS`
+
+Vtable `0x1028ff4a0`, 72 bytes, 1 group(s), 7 slot(s). Typeinfo: single base: `egraf::DLDATA_MARKER_OBJECT` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `egraf::DLDATA_MARKER_MEAS::Clone() const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 3 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 5 | function `egraf::DLDATA_MARKER_MEAS::LogDispListInfo(int) const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 6 | function `egraf::DLDATA_MARKER_MEAS::FindMarkerObjectInfo(egraf::DISPLIST const&, int) const` | [460](460-PLROTS.CPP.md) |
+
+</details>
+### `egraf::DLDATA_MARKER_INST_MEAS`
+
+Vtable `0x1028ff500`, 72 bytes, 1 group(s), 7 slot(s). Typeinfo: single base: `egraf::DLDATA_MARKER_OBJECT` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `egraf::DLDATA_MARKER_INST_MEAS::Clone() const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 3 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 5 | function `egraf::DLDATA_MARKER_INST_MEAS::LogDispListInfo(int) const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 6 | function `egraf::DLDATA_MARKER_INST_MEAS::FindMarkerObjectInfo(egraf::DISPLIST const&, int) const` | [460](460-PLROTS.CPP.md) |
+
+</details>
+### `egraf::DLDATA_MARKER_INST_MEAS_LAYER`
+
+Vtable `0x1028ff560`, 72 bytes, 1 group(s), 7 slot(s). Typeinfo: single base: `egraf::DLDATA_MARKER_OBJECT` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `egraf::DLDATA_MARKER_INST_MEAS_LAYER::Clone() const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 3 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 5 | function `egraf::DLDATA_MARKER_INST_MEAS_LAYER::LogDispListInfo(int) const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 6 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+
+</details>
+### `egraf::DLDATA_MARKER_GUIDE`
+
+Vtable `0x1028ff5c0`, 72 bytes, 1 group(s), 7 slot(s). Typeinfo: single base: `egraf::DLDATA_MARKER_OBJECT` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `egraf::DLDATA_MARKER_GUIDE::Clone() const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 3 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 5 | function `egraf::DLDATA_MARKER_GUIDE::LogDispListInfo(int) const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 6 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+
+</details>
+### `egraf::DLDATA_MARKER_END`
+
+Vtable `0x1028ff620`, 80 bytes, 1 group(s), 8 slot(s). Typeinfo: single base: `egraf::DLDATA` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `egraf::DLDATA_MARKER_END::Clone() const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 3 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 5 | function `egraf::DLDATA_MARKER_END::LogDispListInfo(int) const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 6 | function `egraf::DLDATA_MARKER_END::GetBounds() const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 7 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `egraf::DLDATA_PAGE_MARKER_END`
+
+Vtable `0x1028ff670`, 80 bytes, 1 group(s), 8 slot(s). Typeinfo: single base: `egraf::DLDATA_MARKER_END` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `egraf::DLDATA_PAGE_MARKER_END::Clone() const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 3 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 5 | function `egraf::DLDATA_PAGE_MARKER_END::LogDispListInfo(int) const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 6 | function `egraf::DLDATA_INST_MEAS_MARKER_END::GetBounds() const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 7 | function `egraf::DLDATA_INST_MEAS_MARKER_END::SetBounds(Efix32BoundRect const&)` | [460](460-PLROTS.CPP.md) |
+
+</details>
+### `egraf::DLDATA_STAFF_SYSTEM_MARKER_END`
+
+Vtable `0x1028ff6d8`, 80 bytes, 1 group(s), 8 slot(s). Typeinfo: single base: `egraf::DLDATA_MARKER_END` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `egraf::DLDATA_STAFF_SYSTEM_MARKER_END::Clone() const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 3 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 5 | function `egraf::DLDATA_STAFF_SYSTEM_MARKER_END::LogDispListInfo(int) const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 6 | function `egraf::DLDATA_INST_MEAS_MARKER_END::GetBounds() const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 7 | function `egraf::DLDATA_INST_MEAS_MARKER_END::SetBounds(Efix32BoundRect const&)` | [460](460-PLROTS.CPP.md) |
+
+</details>
+### `egraf::DLDATA_MEAS_MARKER_END`
+
+Vtable `0x1028ff740`, 80 bytes, 1 group(s), 8 slot(s). Typeinfo: single base: `egraf::DLDATA_MARKER_END` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `egraf::DLDATA_MEAS_MARKER_END::Clone() const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 3 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 5 | function `egraf::DLDATA_MEAS_MARKER_END::LogDispListInfo(int) const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 6 | function `egraf::DLDATA_INST_MEAS_MARKER_END::GetBounds() const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 7 | function `egraf::DLDATA_INST_MEAS_MARKER_END::SetBounds(Efix32BoundRect const&)` | [460](460-PLROTS.CPP.md) |
+
+</details>
+### `egraf::DLDATA_INST_MEAS_MARKER_END`
+
+Vtable `0x1028ff7a8`, 80 bytes, 1 group(s), 8 slot(s). Typeinfo: single base: `egraf::DLDATA_MARKER_END` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `egraf::DLDATA_INST_MEAS_MARKER_END::Clone() const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 3 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 5 | function `egraf::DLDATA_INST_MEAS_MARKER_END::LogDispListInfo(int) const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 6 | function `egraf::DLDATA_INST_MEAS_MARKER_END::GetBounds() const` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 7 | function `egraf::DLDATA_INST_MEAS_MARKER_END::SetBounds(Efix32BoundRect const&)` | [460](460-PLROTS.CPP.md) |
+
+</details>
+### `IDrawOperationListener`
+
+Vtable `0x1028ff838`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `CommandOptionInterface<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::~CommandOptionInterface()` | [635](635-after-last-initializer.md) |
+| 0 (0) | 1 | function `CommandOptionInterface<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::~CommandOptionInterface()` | [635](635-after-last-initializer.md) |
+| 0 (0) | 2 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 3 | external `___cxa_pure_virtual` |  |
+
+</details>
+### `FINLIST<egraf::DLDATAPTR>`
+
+Vtable `0x1028ff868`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `FINLIST_BASE` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FINLIST<egraf::DLDATAPTR>::~FINLIST()` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 1 | function `FINLIST<egraf::DLDATAPTR>::~FINLIST()` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 2 | function `FINLIST<egraf::DLDATAPTR>::SetSize(int, bool)` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 3 | function `FINLIST<egraf::DLDATAPTR>::SetSizeRaw(int)` | [460](460-PLROTS.CPP.md) |
+
+</details>
+### `FINLIST<egraf::ObjInfo>`
+
+Vtable `0x1028ff8b0`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `FINLIST_BASE` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FINLIST<egraf::ObjInfo>::~FINLIST()` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 1 | function `FINLIST<egraf::ObjInfo>::~FINLIST()` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 2 | function `FINLIST<egraf::ObjInfo>::SetSize(int, bool)` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 3 | function `FINLIST<egraf::ObjInfo>::SetSizeRaw(int)` | [460](460-PLROTS.CPP.md) |
+
+</details>
+### `FINLIST<egraf::MeasMarkerIdx>`
+
+Vtable `0x1028ff8f8`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `FINLIST_BASE` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FINLIST<egraf::MeasMarkerIdx>::~FINLIST()` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 1 | function `FINLIST<egraf::MeasMarkerIdx>::~FINLIST()` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 2 | function `FINLIST<egraf::MeasMarkerIdx>::SetSize(int, bool)` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 3 | function `FINLIST<egraf::DLDATAPTR>::SetSizeRaw(int)` | [460](460-PLROTS.CPP.md) |
+
+</details>
+### `FINLIST<egraf::StaffMeasMarkerIdx>`
+
+Vtable `0x1028ff940`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `FINLIST_BASE` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FINLIST<egraf::StaffMeasMarkerIdx>::~FINLIST()` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 1 | function `FINLIST<egraf::StaffMeasMarkerIdx>::~FINLIST()` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 2 | function `FINLIST<egraf::StaffMeasMarkerIdx>::SetSize(int, bool)` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 3 | function `FINLIST<egraf::DLDATAPTR>::SetSizeRaw(int)` | [460](460-PLROTS.CPP.md) |
+
+</details>
+### `FINLIST<egraf::StaffMeasLayerMarkerIdx>`
+
+Vtable `0x1028ff988`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `FINLIST_BASE` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FINLIST<egraf::StaffMeasLayerMarkerIdx>::~FINLIST()` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 1 | function `FINLIST<egraf::StaffMeasLayerMarkerIdx>::~FINLIST()` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 2 | function `FINLIST<egraf::StaffMeasLayerMarkerIdx>::SetSize(int, bool)` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 3 | function `FINLIST<egraf::ObjectIdx>::SetSizeRaw(int)` | [460](460-PLROTS.CPP.md) |
+
+</details>
+### `FINLIST<egraf::StaffSystemMarkerIdx>`
+
+Vtable `0x1028ff9d0`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `FINLIST_BASE` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FINLIST<egraf::StaffSystemMarkerIdx>::~FINLIST()` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 1 | function `FINLIST<egraf::StaffSystemMarkerIdx>::~FINLIST()` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 2 | function `FINLIST<egraf::MeasMarkerIdx>::SetSize(int, bool)` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 3 | function `FINLIST<egraf::DLDATAPTR>::SetSizeRaw(int)` | [460](460-PLROTS.CPP.md) |
+
+</details>
+### `FINLIST<egraf::PageMarkerIdx>`
+
+Vtable `0x1028ffa18`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `FINLIST_BASE` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FINLIST<egraf::PageMarkerIdx>::~FINLIST()` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 1 | function `FINLIST<egraf::PageMarkerIdx>::~FINLIST()` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 2 | function `FINLIST<egraf::MeasMarkerIdx>::SetSize(int, bool)` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 3 | function `FINLIST<egraf::DLDATAPTR>::SetSizeRaw(int)` | [460](460-PLROTS.CPP.md) |
+
+</details>
+### `FINLIST<egraf::ObjectIdx>`
+
+Vtable `0x1028ffa60`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `FINLIST_BASE` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FINLIST<egraf::ObjectIdx>::~FINLIST()` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 1 | function `FINLIST<egraf::ObjectIdx>::~FINLIST()` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 2 | function `FINLIST<egraf::ObjectIdx>::SetSize(int, bool)` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 3 | function `FINLIST<egraf::ObjectIdx>::SetSizeRaw(int)` | [460](460-PLROTS.CPP.md) |
+
+</details>
+### `fcdlg::UploadPartsCheckController`
+
+Vtable `0x1028ffbb8`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `fcdlg::PartsCheckControllerBase` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `fcdlg::SharePartsCheckController::~SharePartsCheckController()` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 1 | function `fcdlg::SharePartsCheckController::~SharePartsCheckController()` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 2 | function `fcdlg::UploadPartsCheckController::SetupLayout(fcdlg::MusicSharingPropertyPageLayout&)` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 3 | function `fcdlg::UploadPartsCheckController::DoUploadAction(std::__1::shared_ptr<MusicSharing>, MSSessionData&)` | [460](460-PLROTS.CPP.md) |
+
+</details>
+### `fcdlg::SharePartsCheckController`
+
+Vtable `0x1028ffc00`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `fcdlg::PartsCheckControllerBase` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `fcdlg::SharePartsCheckController::~SharePartsCheckController()` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 1 | function `fcdlg::SharePartsCheckController::~SharePartsCheckController()` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 2 | function `fcdlg::SharePartsCheckController::SetupLayout(fcdlg::MusicSharingPropertyPageLayout&)` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 3 | function `fcdlg::SharePartsCheckController::DoUploadAction(std::__1::shared_ptr<MusicSharing>, MSSessionData&)` | [460](460-PLROTS.CPP.md) |
+
+</details>
+### `fcdlg::UpdateDocPartsCheckNoShareController`
+
+Vtable `0x1028ffc48`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `fcdlg::PartsCheckControllerBase` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `fcdlg::SharePartsCheckController::~SharePartsCheckController()` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 1 | function `fcdlg::SharePartsCheckController::~SharePartsCheckController()` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 2 | function `fcdlg::UpdateDocPartsCheckNoShareController::SetupLayout(fcdlg::MusicSharingPropertyPageLayout&)` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 3 | function `fcdlg::UpdateDocPartsCheckNoShareController::DoUploadAction(std::__1::shared_ptr<MusicSharing>, MSSessionData&)` | [460](460-PLROTS.CPP.md) |
+
+</details>
+### `fcdlg::UpdateDocPartsCheckSharedController`
+
+Vtable `0x1028ffc90`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `fcdlg::PartsCheckControllerBase` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `fcdlg::SharePartsCheckController::~SharePartsCheckController()` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 1 | function `fcdlg::SharePartsCheckController::~SharePartsCheckController()` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 2 | function `fcdlg::UpdateDocPartsCheckSharedController::SetupLayout(fcdlg::MusicSharingPropertyPageLayout&)` | [460](460-PLROTS.CPP.md) |
+| 0 (0) | 3 | function `fcdlg::UpdateDocPartsCheckSharedController::DoUploadAction(std::__1::shared_ptr<MusicSharing>, MSSessionData&)` | [460](460-PLROTS.CPP.md) |
+
+</details>

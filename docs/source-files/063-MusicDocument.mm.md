@@ -13,6 +13,10 @@
 | Linkage | hidden 60, file-local 148 |
 | Main owners | `MusicDocument` 82, (unqualified) 29, `FCExplodeMusicDlgController` 26, `FCMenuItemNumPadView` 21, `CAMIDIEndpoints` 10 |
 | Cold parts at the end of the code | 6 (304 bytes) |
+| Data placed here | 39 objects: block data 1, file-local static 23, function-local static 1, guard variable 1, qualified variable 1, typeinfo 4, typeinfo name 4, vtable 4 |
+| Data bytes | 429 exact, plus at most 608 more |
+| Exception tables | 22 (932 bytes) |
+| Objective-C metadata | `FCExplodeMusicDlgController` 21, `MusicDocument` 17, `FCMenuItemNumPadView` 6, `FCCocoaFileSaver` 5 |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -233,7 +237,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b08e88` | 80 | cold clone | file-local | `-[FCExplodeMusicDlgController windowDidLoad].cold.1`<br>part of `0x100104f50` |
 | `0x100b08ed8` | 36 | cold clone | file-local | `-[FCExplodeMusicDlgController windowDidLoad].cold.2`<br>part of `0x100104f50` |
@@ -241,3 +245,107 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b08f20` | 36 | cold clone | file-local | `-[FCExplodeMusicDlgController populateValues].cold.2`<br>part of `0x1001052f4` |
 | `0x100b08f44` | 80 | cold clone | file-local | `-[FCExplodeMusicDlgController onOK:].cold.1`<br>part of `0x100105a84` |
 | `0x100b08f94` | 36 | cold clone | file-local | `-[FCExplodeMusicDlgController onOK:].cold.2`<br>part of `0x100105a84` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x100c29e0c` | 18 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for CAMIDIEndpoints` | most functions of `CAMIDIEndpoints` are here |  | `15CAMIDIEndpoints` |
+| `0x100c29e24` | 25 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for TM_MENU_GET_STATE_DATA` | most functions of `TM_MENU_GET_STATE_DATA` are here |  | `22TM_MENU_GET_STATE_DATA` |
+| `0x100c29e3d` | 69 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<AudioFileSchema, std::__1::allocator<AudioFileSchema>>` | most functions of `std::__1::__shared_ptr_emplace<AudioFileSchema, std::__1::allocator<AudioFileSchema>>` are here |  | `NSt3__120__shared_ptr_emplaceI15AudioFileSchemaNS_9allocator` |
+| `0x100c29e82` | 69 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<std::__1::shared_ptr<AudioFileSchema::AudioFileClip>>` | most functions of `FinVector<std::__1::shared_ptr<AudioFileSchema::AudioFileClip>>` are here |  | `9FinVectorINSt3__110shared_ptrIN15AudioFileSchema13AudioFile` |
+| `0x1028d22f8` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for CAMIDIEndpoints` | used by code in this file only | 2 functions (`CAMIDIEndpoints::CAMIDIEndpoints`, `CAMIDIEndpoints::~CAMIDIEndpoints`) | 1 group, 2 slots; see Classes |
+| `0x1028d2318` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for CAMIDIEndpoints` | most functions of `CAMIDIEndpoints` are here |  | no base |
+| `0x1028d2328` | ≤ 48 | `__DATA_CONST,__const` | block data | hidden | `___block_descriptor_44_e8_32o_e24_v24?0"NSMenuItem"8^B16l` | used by code in this file only | 1 function (`-[MusicDocument genericFCToolMenuAction:]`) | 3 pointers: +0x10 function `___copy_helper_block_e8_32o`; +0x18 function `___destroy_helper_block_e8_32o`; +0x20 string `v24@?0@"NSMenuItem"8^B16` |
+| `0x1028d2358` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for TM_MENU_GET_STATE_DATA` | used by code in this file only | 2 functions (`-[MusicDocument validateUserInterfaceItem:]`, `TM_MENU_GET_STATE_DATA::Clone`) | 1 group, 3 slots; see Classes |
+| `0x1028d2380` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for TM_MENU_GET_STATE_DATA` | most functions of `TM_MENU_GET_STATE_DATA` are here |  | single base: `TM_DATA` (public) |
+| `0x1028d2398` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<AudioFileSchema, std::__1::allocator<AudioFileSchema>>` | used by code in this file only | 3 functions (`-[MusicDocument readFromURL:ofType:error:]`, `std::__1::__shared_ptr_emplace<AudioFileSchema, std::__1::allocator<AudioFileSchema>>::~__shared_ptr_emplace`, …) | 1 group, 5 slots; see Classes |
+| `0x1028d23d0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<AudioFileSchema, std::__1::allocator<AudioFileSchema>>` | most functions of `std::__1::__shared_ptr_emplace<AudioFileSchema, std::__1::allocator<AudioFileSchema>>` are here |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x1028d23e8` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<std::__1::shared_ptr<AudioFileSchema::AudioFileClip>>` | virtual functions of `FinVector<std::__1::shared_ptr<AudioFileSchema::AudioFileClip>>` are in this file | 8 functions (`-[MusicDocument readFromURL:ofType:error:]`, `FinVector<std::__1::shared_ptr<AudioFileSchema::AudioFileClip>>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028d2410` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<std::__1::shared_ptr<AudioFileSchema::AudioFileClip>>` | most functions of `FinVector<std::__1::shared_ptr<AudioFileSchema::AudioFileClip>>` are here |  | no base |
+| `0x1029626e8` | ≤ 104 | `__DATA,__bss` | file-local static | file-local | `spinCursorVars` | used only by code in this file | 1 function (`SetUpSpinCursor`): write 1 at +0x0; write 1 at +0x50 | zero-filled |
+| `0x102962750` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusicDocument.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102962760` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusicDocument.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102962770` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusicDocument.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102962780` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusicDocument.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102962790` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusicDocument.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029627a0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusicDocument.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029627b0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusicDocument.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029627c0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusicDocument.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029627d0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusicDocument.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029627e0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusicDocument.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029627f0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusicDocument.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102962800` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusicDocument.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102962810` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusicDocument.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102962820` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusicDocument.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102962830` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusicDocument.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102962840` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusicDocument.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102962850` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusicDocument.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102962860` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusicDocument.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102962870` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusicDocument.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102962880` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusicDocument.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102962890` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusicDocument.mm`) | zero-filled |
+| `0x1029628a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusicDocument.mm`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x1029628b8` | ≤ 8 | `__DATA,__bss` | qualified variable | file-local | `juce::compileUnitMismatchSentinel` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusicDocument.mm`) | zero-filled |
+| `0x1029628c0` | ≤ 80 | `__DATA,__bss` | function-local static | file-local | `GetCurrentMusicViewProperties()::musicViewProperties` | static in `GetCurrentMusicViewProperties()` | 1 function (`GetCurrentMusicViewProperties`): write 32 at +0x0; write 8 at +0x28; write 8 at +0x2d; write 16 at +0x38; read 8 at +0x40; write 4 at +0x48 | zero-filled |
+| `0x102962910` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for GetCurrentMusicViewProperties()::musicViewProperties` | static in `GetCurrentMusicViewProperties()` | 1 function (`GetCurrentMusicViewProperties`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `CAMIDIEndpoints`
+
+Vtable `0x1028d22f8`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `CAMIDIEndpoints::~CAMIDIEndpoints()` | [63](063-MusicDocument.mm.md) |
+| 0 (0) | 1 | function `CAMIDIEndpoints::~CAMIDIEndpoints()` | [63](063-MusicDocument.mm.md) |
+
+</details>
+### `TM_MENU_GET_STATE_DATA`
+
+Vtable `0x1028d2358`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `TM_DATA` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `TM_MENU_GET_STATE_DATA::~TM_MENU_GET_STATE_DATA()` | [63](063-MusicDocument.mm.md) |
+| 0 (0) | 1 | function `TM_MENU_GET_STATE_DATA::~TM_MENU_GET_STATE_DATA()` | [63](063-MusicDocument.mm.md) |
+| 0 (0) | 2 | function `TM_MENU_GET_STATE_DATA::Clone() const` | [63](063-MusicDocument.mm.md) |
+
+</details>
+### `std::__1::__shared_ptr_emplace<AudioFileSchema, std::__1::allocator<AudioFileSchema>>`
+
+Vtable `0x1028d2398`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<AudioFileSchema, std::__1::allocator<AudioFileSchema>>::~__shared_ptr_emplace()` | [63](063-MusicDocument.mm.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<AudioFileSchema, std::__1::allocator<AudioFileSchema>>::~__shared_ptr_emplace()` | [63](063-MusicDocument.mm.md) |
+| 0 (0) | 2 | function `std::__1::__shared_ptr_emplace<AudioFileSchema, std::__1::allocator<AudioFileSchema>>::__on_zero_shared()` | [63](063-MusicDocument.mm.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `std::__1::__shared_ptr_emplace<AudioFileSchema, std::__1::allocator<AudioFileSchema>>::__on_zero_shared_weak()` | [63](063-MusicDocument.mm.md) |
+
+</details>
+### `FinVector<std::__1::shared_ptr<AudioFileSchema::AudioFileClip>>`
+
+Vtable `0x1028d23e8`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<std::__1::shared_ptr<AudioFileSchema::AudioFileClip>>::~FinVector()` | [63](063-MusicDocument.mm.md) |
+| 0 (0) | 1 | function `FinVector<std::__1::shared_ptr<AudioFileSchema::AudioFileClip>>::~FinVector()` | [63](063-MusicDocument.mm.md) |
+| 0 (0) | 2 | function `FinVector<std::__1::shared_ptr<AudioFileSchema::AudioFileClip>>::SetSize(int)` | [63](063-MusicDocument.mm.md) |
+
+</details>

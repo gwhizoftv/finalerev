@@ -13,6 +13,9 @@
 | Linkage | hidden 24, file-local 6 |
 | Main owners | `eplay` 9, `TENTRY` 5, `eplay::PLAYBACK_STUFF` 5, (unqualified) 3, `std::__1::deque<emidi::MIDIPACKET, std::__1::allocator<emidi::MIDIPACKET>>` 2 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 30 objects: file-local static 22, function-local static 5, guard variable 2, qualified variable 1 |
+| Data bytes | 0 exact, plus at most 408 more |
+| Exception tables | 3 (228 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -50,3 +53,40 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x100227cf4` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` |
 | `0x100227d3c` | 44 | library | file-local | `std::length_error::length_error(char const*)` |
 | `0x100227d68` | 604 | static initializer | file-local | `__GLOBAL__sub_I_PINTPROC.CPP` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1029e9598` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PINTPROC.CPP`) | zero-filled |
+| `0x1029e95b0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PINTPROC.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e95c0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PINTPROC.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e95d0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PINTPROC.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e95e0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PINTPROC.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e95f0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PINTPROC.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9600` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PINTPROC.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9610` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PINTPROC.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9620` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PINTPROC.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9630` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PINTPROC.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9640` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PINTPROC.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9650` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PINTPROC.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9660` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PINTPROC.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9670` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PINTPROC.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9680` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PINTPROC.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9690` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PINTPROC.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e96a0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PINTPROC.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e96b0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PINTPROC.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e96c0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PINTPROC.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e96d0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PINTPROC.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e96e0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PINTPROC.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e96f0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PINTPROC.CPP`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x1029e9700` | ≤ 2 | `__DATA,__bss` | qualified variable | file-local | `juce::compileUnitMismatchSentinel` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PINTPROC.CPP`) | zero-filled |
+| `0x1029e9702` | ≤ 6 | `__DATA,__bss` | function-local static | file-local | `eplay::FinalePlayback::plintproc(eplay::PlayTargetData const&, eplay::PlaybackState&, eplay::PLAYBACK_STUFF&)::lastMeasPoint` | static in `eplay::FinalePlayback::plintproc(eplay::PlayTargetData const&, eplay::PlaybackState&, eplay::PLAYBACK_STUFF&)` | 1 function (`eplay::FinalePlayback::plintproc`): write 2 at +0x0; write 4 at +0x2 | zero-filled |
+| `0x1029e9708` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for eplay::FinalePlayback::plintproc(eplay::PlayTargetData const&, eplay::PlaybackState&, eplay::PLAYBACK_STUFF&)::lastMeasPoint` | static in `eplay::FinalePlayback::plintproc(eplay::PlayTargetData const&, eplay::PlaybackState&, eplay::PLAYBACK_STUFF&)` | 1 function (`eplay::FinalePlayback::plintproc`) | zero-filled |
+| `0x1029e9710` | ≤ 4 | `__DATA,__bss` | function-local static | file-local | `eplay::FinalePlayback::plintproc(eplay::PlayTargetData const&, eplay::PlaybackState&, eplay::PLAYBACK_STUFF&)::lastPass` | static in `eplay::FinalePlayback::plintproc(eplay::PlayTargetData const&, eplay::PlaybackState&, eplay::PLAYBACK_STUFF&)` | 1 function (`eplay::FinalePlayback::plintproc`): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x1029e9714` | ≤ 12 | `__DATA,__bss` | function-local static | file-local | `GenerateMTCPackets(int)::mtcFrame` | used only by code in this file | 1 function (`FMCB_PlacePacketsOnMIDIQueue`): read 1 at +0x0; write 4 at +0x0; read 1 at +0x1; read 1 at +0x2; read 1 at +0x3; write 1 at +0x4; … | zero-filled |
+| `0x1029e9720` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for GenerateMTCPackets(int)::mtcFrame` | used only by code in this file | 1 function (`FMCB_PlacePacketsOnMIDIQueue`) | zero-filled |
+| `0x1029e9728` | ≤ 4 | `__DATA,__bss` | function-local static | file-local | `GenerateMTCPackets(int)::hitsHere` | used only by code in this file | 1 function (`FMCB_PlacePacketsOnMIDIQueue`): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x1029e972c` | ≤ 4 | `__DATA,__bss` | function-local static | file-local | `eplay::XmitPlayPacket(bool, int, int, eplay::PLAYPACKET const&, eplay::PlaybackState&, bool)::bad` | static in `eplay::XmitPlayPacket(bool, int, int, eplay::PLAYPACKET const&, eplay::PlaybackState&, bool)` | 1 function (`eplay::XmitPlayPacket`): read 4 at +0x0; write 4 at +0x0 | zero-filled |

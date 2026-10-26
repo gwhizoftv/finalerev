@@ -13,6 +13,9 @@
 | Linkage | hidden 91, file-local 10 |
 | Main owners | `TimeSignatureOptions` 56, `ftool::lyric_tool` 30, (unqualified) 6, `std::__1` 5, `TimeSignatureOptionsTags` 2 |
 | Cold parts at the end of the code | 7 (280 bytes) |
+| Data placed here | 35 objects: file-local static 21, qualified variable 12, static member 2 |
+| Data bytes | 0 exact, plus at most 494 more |
+| Exception tables | 14 (744 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -126,7 +129,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b14a50` | 64 | cold clone | file-local | `ftool::lyric_tool::FixLyricCollisions(short, short, bool, bool, UpdateMusicTracker*) (.cold.1)`<br>part of `0x1005f5ddc` |
 | `0x100b14a90` | 36 | cold clone | file-local | `TimeSignatureOptions::CreateTimeSignatureOptions(MarkupElement const&, void*) (.cold.1)`<br>part of `0x1005f6e7c` |
@@ -135,3 +138,45 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b14afc` | 36 | cold clone | file-local | `TimeSignatureOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&) (.cold.1)`<br>part of `0x1005f78fc` |
 | `0x100b14b20` | 36 | cold clone | file-local | `TimeSignatureOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&) (.cold.1)`<br>part of `0x1005f7a10` |
 | `0x100b14b44` | 36 | cold clone | file-local | `TimeSignatureOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&) (.cold.2)`<br>part of `0x1005f7a10` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10286b562` | ≤ 2 | `__TEXT,__const` | qualified variable | file-local | `std::__1::piecewise_construct` | used only by code in this file | 1 function (`TimeSignatureOptions::CreateMarkupMap`) |  |
+| `0x102958e18` | ≤ 4 | `__DATA,__data` | qualified variable | file-local | `ftool::lyric_tool::LyMode` | used only by code in this file | 2 functions (`ftool::lyric_tool::GetLyricMode`, `ftool::lyric_tool::SetLyricMode`): read 4 at +0x0; write 4 at +0x0 |  |
+| `0x102958e1c` | ≤ 4 | `__DATA,__data` | qualified variable | file-local | `ftool::lyric_tool::AutoUpdateSmartLyricShapes` | used only by code in this file | 2 functions (`ftool::lyric_tool::SetLyricAutoUpdateShapes`, `ftool::lyric_tool::GetLyricAutoUpdateShapes`): read 1 at +0x0; write 1 at +0x0 |  |
+| `0x102b799fc` | ≤ 2 | `__DATA,__bss` | qualified variable | file-local | `ftool::lyric_tool::CurrShapeNum` | used only by code in this file | 2 functions (`ftool::lyric_tool::SetLyricShapeNum`, `ftool::lyric_tool::GetLyricShapeNum`): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+| `0x102b799fe` | ≤ 2 | `__DATA,__bss` | qualified variable | file-local | `ftool::lyric_tool::LyricInst` | used only by code in this file | 3 functions (`ftool::lyric_tool::GetLyricInst`, `ftool::lyric_tool::SetLyricInst`, …): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+| `0x102b79a00` | ≤ 4 | `__DATA,__bss` | qualified variable | file-local | `ftool::lyric_tool::LyricMeas` | used only by code in this file | 3 functions (`ftool::lyric_tool::GetLyricMeas`, `ftool::lyric_tool::SetLyricMeas`, …): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+| `0x102b79a04` | ≤ 4 | `__DATA,__bss` | qualified variable | file-local | `ftool::lyric_tool::LyEnt` | used only by code in this file | 2 functions (`ftool::lyric_tool::GetLyricEntry`, `ftool::lyric_tool::SetLyricEntry`): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x102b79a08` | ≤ 1 | `__DATA,__bss` | qualified variable | file-local | `ftool::lyric_tool::DragInProgress` | used only by code in this file | 2 functions (`ftool::lyric_tool::GetLyricDragInProgress`, `ftool::lyric_tool::SetLyricDragInProgress`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b79a09` | ≤ 1 | `__DATA,__bss` | qualified variable | file-local | `ftool::lyric_tool::bNewSyll` | used only by code in this file | 2 functions (`ftool::lyric_tool::GetLyricIsNewSyll`, `ftool::lyric_tool::SetLyricIsNewSyll`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b79a0a` | ≤ 6 | `__DATA,__bss` | qualified variable | file-local | `ftool::lyric_tool::ToolIsHidden` | used only by code in this file | 2 functions (`ftool::lyric_tool::GetLyricToolIsHidden`, `ftool::lyric_tool::SetLyricToolIsHidden`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b79a10` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TimeSignatureOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b79a20` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TimeSignatureOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b79a30` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TimeSignatureOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b79a40` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TimeSignatureOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b79a50` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TimeSignatureOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b79a60` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TimeSignatureOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b79a70` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TimeSignatureOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b79a80` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TimeSignatureOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b79a90` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TimeSignatureOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b79aa0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TimeSignatureOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b79ab0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TimeSignatureOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b79ac0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TimeSignatureOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b79ad0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TimeSignatureOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b79ae0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TimeSignatureOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b79af0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TimeSignatureOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b79b00` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TimeSignatureOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b79b10` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TimeSignatureOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b79b20` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TimeSignatureOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b79b30` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TimeSignatureOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b79b40` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TimeSignatureOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b79b50` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TimeSignatureOptions.cpp`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102bc2888` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `TimeSignatureOptionsTags::instance` | used by code in this file only | 1 function (`TimeSignatureOptionsTags::GetInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bc2890` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `TimeSignatureOptions::markupReader` | most functions of `TimeSignatureOptions` are here | 3 functions (`TimeSignatureOptions::CreateTimeSignatureOptions`, `__GLOBAL__sub_I_TimeSignatureOptions.cpp`, …) | zero-filled |
+| `0x102bc28d8` | ≤ 24 | `__DATA,__common` | static member | hidden | `TimeSignatureOptions::m_markupMap` | used by code in this file only | 2 functions (`TimeSignatureOptions::GetTimeSignatureOptionsSetterFromTag`, `__GLOBAL__sub_I_TimeSignatureOptions.cpp`) | zero-filled |
+| `0x102bc28f0` | ≤ 24 | `__DATA,__common` | static member | hidden | `TimeSignatureOptions::s_libIOItems` | used by code in this file only | 4 functions (`TimeSignatureOptions::InitializeLibIOList`, `TimeSignatureOptions::ReadLibRecord`, …): write 16 at +0x0; read 8 at +0x10; write 8 at +0x10 | zero-filled |

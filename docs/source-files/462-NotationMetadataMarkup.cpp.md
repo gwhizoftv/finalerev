@@ -13,6 +13,9 @@
 | Linkage | hidden 40, file-local 2 |
 | Main owners | `VirtualInstrumentPresetManager` 26, `PresetException` 5, (unqualified) 4, `NotationMetadataMarkup` 4, `NotationMetadataTags` 2 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 63 objects: file-local static 59, qualified variable 1, typeinfo 1, typeinfo name 1, vtable 1 |
+| Data bytes | 82 exact, plus at most 1,248 more |
+| Exception tables | 16 (804 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -62,3 +65,91 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x1007a74b0` | 692 | method | hidden | `NotationMetadataMarkup::StreamTempoDurationMetadata(std::__1::basic_ofstream<char, std::__1::char_traits<char>>&)` |
 | `0x1007a7764` | 348 | method | hidden | `NotationMetadataMarkup::StreamContentCreatorString(std::__1::basic_ofstream<char, std::__1::char_traits<char>>&)` |
 | `0x1007a78c0` | 2,084 | static initializer | file-local | `__GLOBAL__sub_I_NotationMetadataMarkup.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102870648` | 18 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for PresetException` | most functions of `PresetException` are here |  | `15PresetException` |
+| `0x1028ffd08` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for PresetException` | used by code in this file only | 1 function (`VirtualInstrumentPresetManager::FillPresetRecordFromGlob`) | single base: `std::runtime_error` (external) (public) |
+| `0x1028ffd20` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for PresetException` | used by code in this file only | 3 functions (`PresetException::~PresetException`, `PresetException::PresetException`, …) | 1 group, 3 slots; see Classes |
+| `0x102b8ec78` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `gVIPresetManager` | used only by code in this file | 3 functions (`GetVirtualInstrumentPresetManagerInstancePtr`, `WriteSetupStateToDatabase`, …) | zero-filled |
+| `0x102b8ec80` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `FinaleTagName` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NotationMetadataMarkup.cpp`) | zero-filled |
+| `0x102b8ec98` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `MappingsTagName` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NotationMetadataMarkup.cpp`) | zero-filled |
+| `0x102b8ecb0` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `HeaderTagName` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NotationMetadataMarkup.cpp`) | zero-filled |
+| `0x102b8ecc8` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `OptionsTagName` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NotationMetadataMarkup.cpp`) | zero-filled |
+| `0x102b8ece0` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `OthersTagName` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NotationMetadataMarkup.cpp`) | zero-filled |
+| `0x102b8ecf8` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `DetailsTagName` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NotationMetadataMarkup.cpp`) | zero-filled |
+| `0x102b8ed10` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `EntriesTagName` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NotationMetadataMarkup.cpp`) | zero-filled |
+| `0x102b8ed28` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `TextsTagName` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NotationMetadataMarkup.cpp`) | zero-filled |
+| `0x102b8ed40` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `ContainerTagName` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NotationMetadataMarkup.cpp`) | zero-filled |
+| `0x102b8ed58` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `RootfilesTagName` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NotationMetadataMarkup.cpp`) | zero-filled |
+| `0x102b8ed70` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `RootfileTagName` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NotationMetadataMarkup.cpp`) | zero-filled |
+| `0x102b8ed88` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `MediaTypeAttribute` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NotationMetadataMarkup.cpp`) | zero-filled |
+| `0x102b8eda0` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `MediaTypeValue` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NotationMetadataMarkup.cpp`) | zero-filled |
+| `0x102b8edb8` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `FullPathAttribute` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NotationMetadataMarkup.cpp`) | zero-filled |
+| `0x102b8edd0` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `MidiMediaTypeValue` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NotationMetadataMarkup.cpp`) | zero-filled |
+| `0x102b8ede8` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `SmartMusicAudioMediaTypeValue` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NotationMetadataMarkup.cpp`) | zero-filled |
+| `0x102b8ee00` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `VersionAttribute` | used only by code in this file | 2 functions (`NotationMetadataMarkup::WriteMetadata`, `__GLOBAL__sub_I_NotationMetadataMarkup.cpp`) | zero-filled |
+| `0x102b8ee18` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `MetaInfFolderName` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NotationMetadataMarkup.cpp`) | zero-filled |
+| `0x102b8ee30` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `GraphicsFolderName` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NotationMetadataMarkup.cpp`) | zero-filled |
+| `0x102b8ee48` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `PresetsFolderName` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NotationMetadataMarkup.cpp`) | zero-filled |
+| `0x102b8ee60` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `ZipCryptFileName` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NotationMetadataMarkup.cpp`) | zero-filled |
+| `0x102b8ee78` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `MidiFileName` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NotationMetadataMarkup.cpp`) | zero-filled |
+| `0x102b8ee90` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `SmartMusicAudioFileName` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NotationMetadataMarkup.cpp`) | zero-filled |
+| `0x102b8eea8` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `NotationMetadataFileName` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NotationMetadataMarkup.cpp`) | zero-filled |
+| `0x102b8eec0` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `MimetypeFileName` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NotationMetadataMarkup.cpp`) | zero-filled |
+| `0x102b8eed8` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `XmlDeclText` | used only by code in this file | 2 functions (`NotationMetadataMarkup::WriteMetadata`, `__GLOBAL__sub_I_NotationMetadataMarkup.cpp`): read 16 at +0x0; read 1 at +0x17 | zero-filled |
+| `0x102b8eef0` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `SmpMetadataFileName` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NotationMetadataMarkup.cpp`) | zero-filled |
+| `0x102b8ef08` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `ZipFileName` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NotationMetadataMarkup.cpp`) | zero-filled |
+| `0x102b8ef20` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `XmlFileName` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NotationMetadataMarkup.cpp`) | zero-filled |
+| `0x102b8ef38` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `RawSMAudioFileName` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NotationMetadataMarkup.cpp`) | zero-filled |
+| `0x102b8ef50` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `XmlNamespaceName` | used only by code in this file | 2 functions (`NotationMetadataMarkup::WriteMetadata`, `__GLOBAL__sub_I_NotationMetadataMarkup.cpp`) | zero-filled |
+| `0x102b8ef68` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `XmlNamespaceContainerValue` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NotationMetadataMarkup.cpp`) | zero-filled |
+| `0x102b8ef80` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `XmlNamespaceDataValue` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NotationMetadataMarkup.cpp`) | zero-filled |
+| `0x102b8ef98` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `XmlNamespaceNotationMetadataValue` | used only by code in this file | 2 functions (`NotationMetadataMarkup::WriteMetadata`, `__GLOBAL__sub_I_NotationMetadataMarkup.cpp`): read 8 at +0x0; read 1 at +0x17 | zero-filled |
+| `0x102b8efb0` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `PresetExt` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NotationMetadataMarkup.cpp`) | zero-filled |
+| `0x102b8efc8` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `MimetypeValue` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NotationMetadataMarkup.cpp`) | zero-filled |
+| `0x102b8efe0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NotationMetadataMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8eff0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NotationMetadataMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f000` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NotationMetadataMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f010` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NotationMetadataMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f020` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NotationMetadataMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f030` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NotationMetadataMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f040` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NotationMetadataMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f050` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NotationMetadataMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f060` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NotationMetadataMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f070` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NotationMetadataMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f080` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NotationMetadataMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f090` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NotationMetadataMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f0a0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NotationMetadataMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f0b0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NotationMetadataMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f0c0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NotationMetadataMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f0d0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NotationMetadataMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f0e0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NotationMetadataMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f0f0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NotationMetadataMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f100` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NotationMetadataMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f110` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NotationMetadataMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f120` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NotationMetadataMarkup.cpp`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b8f130` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NotationMetadataMarkup.cpp`) | zero-filled |
+| `0x102bc4a40` | ≤ 16 | `__DATA,__common` | qualified variable | hidden | `NotationMetadataTags::instance` | used by code in this file only | 1 function (`NotationMetadataTags::GetInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `PresetException`
+
+Vtable `0x1028ffd20`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `std::runtime_error` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `PresetException::~PresetException()` | [462](462-NotationMetadataMarkup.cpp.md) |
+| 0 (0) | 1 | function `PresetException::~PresetException()` | [462](462-NotationMetadataMarkup.cpp.md) |
+| 0 (0) | 2 | function `PresetException::what() const` | [462](462-NotationMetadataMarkup.cpp.md) |
+
+</details>

@@ -13,6 +13,9 @@
 | Linkage | hidden 110, file-local 13 |
 | Main owners | (unqualified) 48, `PercMapRef` 11, `std::__1::vector<PercNoteTypeData, std::__1::allocator<PercNoteTypeData>>` 9, `FinVector<PercNoteTypeData>` 6, `FinVector<PercGroupData>` 6 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 54 objects: file-local static 34, function-local static 4, guard variable 3, qualified variable 1, typeinfo 4, typeinfo name 4, vtable 4 |
+| Data bytes | 318 exact, plus at most 841 more |
+| Exception tables | 45 (1,692 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -143,3 +146,120 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x100922754` | 156 | library | hidden | `std::__1::vector<PercussionMIDIMapItem, std::__1::allocator<PercussionMIDIMapItem>>::__swap_out_circular_buffer(std::__1::__split_buffer<PercussionMIDIMapItem, std::__1::allocator<PercussionMIDIMapItem>&>&)` |
 | `0x1009227f0` | 176 | library | hidden | `std::__1::vector<PercussionMIDIMap, std::__1::allocator<PercussionMIDIMap>>::vector(std::__1::vector<PercussionMIDIMap, std::__1::allocator<PercussionMIDIMap>> const&)` |
 | `0x1009228a0` | 952 | static initializer | file-local | `__GLOBAL__sub_I_PercNotation.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102876391` | ≤ 7 | `__TEXT,__const` | file-local static | file-local | `kGroup` | used only by code in this file | 1 function (`InitializePercNoteTypes`) |  |
+| `0x102876398` | 15 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for CRCGenerator` | lies between data placed in this file (other evidence, “most functions of `CRCGenerator` are here”, pointed to range 72) |  | `12CRCGenerator` |
+| `0x1028763a7` | 31 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<PercNoteTypeData>` | most functions of `FinVector<PercNoteTypeData>` are here |  | `9FinVectorI16PercNoteTypeDataE` |
+| `0x1028763c6` | 28 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<PercGroupData>` | most functions of `FinVector<PercGroupData>` are here |  | `9FinVectorI13PercGroupDataE` |
+| `0x1028763e2` | 28 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<PercGroupNode>` | most functions of `FinVector<PercGroupNode>` are here |  | `9FinVectorI13PercGroupNodeE` |
+| `0x1028763fe` | ≤ 18 | `__TEXT,__const` | qualified variable | file-local | `std::__1::piecewise_construct` | used only by code in this file | 4 functions (`InitializePercMIDIMaps`, `UpdatePercMapRefFromPMMIndex`, …) |  |
+| `0x102908660` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for CRCGenerator` | used by code in this file only | 1 function (`InitializePercNoteTypes`) | 1 group, 2 slots; see Classes |
+| `0x102908680` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for CRCGenerator` | lies between data placed in this file (other evidence, “most functions of `CRCGenerator` are here”, pointed to range 72) |  | no base |
+| `0x102908690` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<PercNoteTypeData>` | used by code in this file only | 3 functions (`FinVector<PercNoteTypeData>::~FinVector`, `FinVector<PercNoteTypeData>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1029086b8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<PercNoteTypeData>` | most functions of `FinVector<PercNoteTypeData>` are here |  | no base |
+| `0x1029086c8` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<PercGroupData>` | used by code in this file only | 3 functions (`FinVector<PercGroupData>::~FinVector`, `FinVector<PercGroupData>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1029086f0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<PercGroupData>` | most functions of `FinVector<PercGroupData>` are here |  | no base |
+| `0x102908700` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<PercGroupNode>` | virtual functions of `FinVector<PercGroupNode>` are in this file | 5 functions (`GetPercNoteTypesMenu`, `FinVector<PercGroupNode>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x102908728` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<PercGroupNode>` | most functions of `FinVector<PercGroupNode>` are here |  | no base |
+| `0x102959c70` | ≤ 4 | `__DATA,__data` | file-local static | file-local | `PercToPitchCopyMode` | used only by code in this file | 2 functions (`GetPercToPitchCopyMode`, `SetPercToPitchCopyMode`): read 4 at +0x0; write 4 at +0x0 |  |
+| `0x102959c74` | ≤ 4 | `__DATA,__data` | file-local static | file-local | `PitchToPercCopyMode` | used only by code in this file | 2 functions (`GetPitchToPercCopyMode`, `SetPitchToPercCopyMode`): read 4 at +0x0; write 4 at +0x0 |  |
+| `0x102959c78` | ≤ 8 | `__DATA,__data` | function-local static | hidden | `FinUString::operator[](int) const::dummy` | lies between data placed in this file | 15 functions (`FCFondInfo::GetFondPSFontFileName`, `egraf::EGraphicsContextHard::DoString`, …) |  |
+| `0x102959c80` | ≤ 40 | `__DATA,__data` | function-local static | hidden | `FinVector<PercNoteTypeData>::operator[](int)::dummy` | static in `FinVector<PercNoteTypeData>::operator[](int)` | 1 function (`FinVector<PercNoteTypeData>::operator[]`): write 1 at +0x20; write 2 at +0x22 |  |
+| `0x102959ca8` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<PercNoteTypeData>::operator[](int)::dummy` | static in `FinVector<PercNoteTypeData>::operator[](int)` | 1 function (`FinVector<PercNoteTypeData>::operator[]`) |  |
+| `0x102959cb0` | ≤ 72 | `__DATA,__data` | function-local static | hidden | `FinVector<PercGroupNode>::operator[](int)::dummy` | static in `FinVector<PercGroupNode>::operator[](int)` | 1 function (`FinVector<PercGroupNode>::operator[]`) |  |
+| `0x102959cf8` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<PercGroupNode>::operator[](int)::dummy` | static in `FinVector<PercGroupNode>::operator[](int)` | 1 function (`FinVector<PercGroupNode>::operator[]`) |  |
+| `0x102959d00` | ≤ 32 | `__DATA,__data` | function-local static | hidden | `FinVector<PercGroupData>::operator[](int)::dummy` | static in `FinVector<PercGroupData>::operator[](int)` | 1 function (`FinVector<PercGroupData>::operator[]`): write 2 at +0x0 |  |
+| `0x102959d20` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<PercGroupData>::operator[](int)::dummy` | static in `FinVector<PercGroupData>::operator[](int)` | 1 function (`FinVector<PercGroupData>::operator[]`) |  |
+| `0x102b98480` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PercNotation.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b98490` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PercNotation.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b984a0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PercNotation.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b984b0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PercNotation.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b984c0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PercNotation.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b984d0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PercNotation.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b984e0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PercNotation.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b984f0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PercNotation.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b98500` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PercNotation.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b98510` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PercNotation.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b98520` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PercNotation.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b98530` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PercNotation.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b98540` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PercNotation.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b98550` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PercNotation.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b98560` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PercNotation.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b98570` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PercNotation.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b98580` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PercNotation.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b98590` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PercNotation.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b985a0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PercNotation.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b985b0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PercNotation.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b985c0` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PercNotation.cpp`) | zero-filled |
+| `0x102b985d8` | ≤ 32 | `__DATA,__bss` | file-local static | file-local | `gPercNoteTypeData` | used only by code in this file | 6 functions (`InitializePercNoteTypes`, `GetPercNoteTypeName`, …): read 8 at +0x0; write 16 at +0x0; read 16 at +0x8; write 16 at +0x10 | zero-filled |
+| `0x102b985f8` | ≤ 32 | `__DATA,__bss` | file-local static | file-local | `gPercGroups` | used only by code in this file | 3 functions (`InitializePercNoteTypes`, `GetPercGroupName`, …): read 8 at +0x0; write 16 at +0x0; read 16 at +0x8; write 16 at +0x10 | zero-filled |
+| `0x102b98618` | ≤ 32 | `__DATA,__bss` | file-local static | file-local | `gPercGroupNodes` | used only by code in this file | 5 functions (`InitializePercNoteTypes`, `GetPercGroupNodes`, …): read 8 at +0x0; write 16 at +0x0; read 16 at +0x8; write 16 at +0x10 | zero-filled |
+| `0x102b98638` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kInstDupNumWildCard` | used only by code in this file | 2 functions (`GetPercNoteTypeName`, `__GLOBAL__sub_I_PercNotation.cpp`) | zero-filled |
+| `0x102b98650` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kGroupDupNumWildCard` | used only by code in this file | 3 functions (`GetPercNoteTypeName`, `GetPercGroupName`, …) | zero-filled |
+| `0x102b98668` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `gPercussionMIDIMaps` | used only by code in this file | 23 functions (`GetPercNoteTypeName`, `FindPMMIndex`, …): read 8 at +0x0; read 16 at +0x0; write 8 at +0x0; write 16 at +0x8 | zero-filled |
+| `0x102b98680` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `gPercMapRefToPMMIndex` | used only by code in this file | 11 functions (`InitializePercMIDIMaps`, `RemapPercMapRefsToMIDIMaps`, …): write 8 at +0x0; read 8 at +0x8; write 8 at +0x10 | zero-filled |
+| `0x102b98698` | ≤ 32 | `__DATA,__bss` | file-local static | file-local | `gInputPortToPMMIndex` | used only by code in this file | 7 functions (`SetInputPortPMMIndex`, `GetInputPortPMMIndex`, …) | zero-filled |
+| `0x102b986b8` | ≤ 32 | `__DATA,__bss` | file-local static | file-local | `PercNoteTypesFileNameNoExt` | used only by code in this file | 2 functions (`CopyPercNoteTypesCFURL`, `__GLOBAL__sub_I_PercNotation.cpp`) | zero-filled |
+| `0x102b986d8` | ≤ 32 | `__DATA,__bss` | file-local static | file-local | `PercNoteTypesFileNameExt` | used only by code in this file | 2 functions (`CopyPercNoteTypesCFURL`, `__GLOBAL__sub_I_PercNotation.cpp`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `CRCGenerator`
+
+Vtable `0x102908660`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `FinVector<PercNoteTypeData>`
+
+Vtable `0x102908690`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<PercNoteTypeData>::~FinVector()` | [556](556-PercNotation.cpp.md) |
+| 0 (0) | 1 | function `FinVector<PercNoteTypeData>::~FinVector()` | [556](556-PercNotation.cpp.md) |
+| 0 (0) | 2 | function `FinVector<PercNoteTypeData>::SetSize(int)` | [556](556-PercNotation.cpp.md) |
+
+</details>
+### `FinVector<PercGroupData>`
+
+Vtable `0x1029086c8`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<PercGroupData>::~FinVector()` | [556](556-PercNotation.cpp.md) |
+| 0 (0) | 1 | function `FinVector<PercGroupData>::~FinVector()` | [556](556-PercNotation.cpp.md) |
+| 0 (0) | 2 | function `FinVector<PercGroupData>::SetSize(int)` | [556](556-PercNotation.cpp.md) |
+
+</details>
+### `FinVector<PercGroupNode>`
+
+Vtable `0x102908700`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<PercGroupNode>::~FinVector()` | [556](556-PercNotation.cpp.md) |
+| 0 (0) | 1 | function `FinVector<PercGroupNode>::~FinVector()` | [556](556-PercNotation.cpp.md) |
+| 0 (0) | 2 | function `FinVector<PercGroupNode>::SetSize(int)` | [556](556-PercNotation.cpp.md) |
+
+</details>

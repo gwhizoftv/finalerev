@@ -13,6 +13,9 @@
 | Linkage | hidden 545, file-local 20 |
 | Main owners | `edraw` 23, `edraw::IMT_Attached_Table` 20, `edraw::MultiPoint_Attached_Table` 19, `edraw::Report_Object` 15, `std::__1` 15 |
 | Cold parts at the end of the code | 25 (736 bytes) |
+| Data placed here | 200 objects: file-local static 22, qualified variable 1, typeinfo 59, typeinfo name 63, vtable 55 |
+| Data bytes | 10,107 exact, plus at most 368 more |
+| Exception tables | 112 (2,488 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -590,7 +593,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b1cdb8` | 64 | cold clone | file-local | `CloneLyrics(FINREGION const&, FINMUSICPOINT const&, short, short) (.cold.1)`<br>part of `0x100929048` |
 | `0x100b1cdf8` | 28 | cold clone | file-local | `edraw::IMT_Attached_Table::HitTest(ERECT const&, unsigned int, int, edraw::IMTRACKER const&, FinVector<edraw::HitList_Item>&, bool) const (.cold.1)`<br>part of `0x10092c7bc` |
@@ -617,3 +620,1471 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b1d044` | 28 | cold clone | file-local | `bool edraw::HitTestFinList<edraw::Page_Att_Text_Object>(FinVector<edraw::Page_Att_Text_Object> const&, int, edraw::Page_Att_Text_Object const&, void*) (.cold.1)`<br>part of `0x10093758c` |
 | `0x100b1d060` | 28 | cold clone | file-local | `bool edraw::HitTestFinList<edraw::Page_Att_Ossia_Object>(FinVector<edraw::Page_Att_Ossia_Object> const&, int, edraw::Page_Att_Ossia_Object const&, void*) (.cold.1)`<br>part of `0x100937834` |
 | `0x100b1d07c` | 28 | cold clone | file-local | `bool edraw::HitTestFinList<edraw::Page_Object>(FinVector<edraw::Page_Object> const&, int, edraw::Page_Object const&, void*) (.cold.1)`<br>part of `0x1009388d4` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1028764b8` | 24 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edraw::Report_Object` | most functions of `edraw::Report_Object` are here |  | `N5edraw13Report_ObjectE` |
+| `0x1028764d0` | 27 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edraw::SlurSlice_Object` | most functions of `edraw::SlurSlice_Object` are here |  | `N5edraw16SlurSlice_ObjectE` |
+| `0x1028764eb` | 36 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edraw::Entry_Attached_Report_Obj` | lies between data placed in this file (other evidence, “most functions of `edraw::Entry_Attached_Report_Obj` are here”, pointed to range 371) |  | `N5edraw25Entry_Attached_Report_ObjE` |
+| `0x10287650f` | 34 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edraw::IMT_Attached_Report_Obj` | lies between data placed in this file (other evidence, “most functions of `edraw::IMT_Attached_Report_Obj` are here”, pointed to range 72) |  | `N5edraw23IMT_Attached_Report_ObjE` |
+| `0x102876538` | ≤ 8 | `__TEXT,__const` | qualified variable | hidden | `edraw::SlurSlice_Object::kScalingForVertCalculations` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 588) | 1 function (`edraw::ArticDefDraw::CalcVertForSlurAvoidance`): read 8 at +0x0 |  |
+| `0x102876540` | 22 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edraw::Clef_Object` | most functions of `edraw::Clef_Object` are here |  | `N5edraw11Clef_ObjectE` |
+| `0x102876556` | 25 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edraw::Key_Sig_Object` | most functions of `edraw::Key_Sig_Object` are here |  | `N5edraw14Key_Sig_ObjectE` |
+| `0x10287656f` | 26 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edraw::Time_Sig_Object` | most functions of `edraw::Time_Sig_Object` are here |  | `N5edraw15Time_Sig_ObjectE` |
+| `0x102876589` | 24 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edraw::Repeat_Object` | most functions of `edraw::Repeat_Object` are here |  | `N5edraw13Repeat_ObjectE` |
+| `0x1028765a1` | 31 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edraw::Meas_Att_Text_Object` | most functions of `edraw::Meas_Att_Text_Object` are here |  | `N5edraw20Meas_Att_Text_ObjectE` |
+| `0x1028765c0` | 32 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edraw::Meas_Att_Ossia_Object` | most functions of `edraw::Meas_Att_Ossia_Object` are here |  | `N5edraw21Meas_Att_Ossia_ObjectE` |
+| `0x1028765e0` | 28 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edraw::Expression_Object` | most functions of `edraw::Expression_Object` are here |  | `N5edraw17Expression_ObjectE` |
+| `0x1028765fc` | 31 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edraw::Beat_Attached_Object` | most functions of `edraw::Beat_Attached_Object` are here |  | `N5edraw20Beat_Attached_ObjectE` |
+| `0x10287661b` | 29 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edraw::Meas_Number_Object` | most functions of `edraw::Meas_Number_Object` are here |  | `N5edraw18Meas_Number_ObjectE` |
+| `0x102876638` | 27 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edraw::AudioClip_Object` | most functions of `edraw::AudioClip_Object` are here |  | `N5edraw16AudioClip_ObjectE` |
+| `0x102876653` | 23 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edraw::Chord_Object` | most functions of `edraw::Chord_Object` are here |  | `N5edraw12Chord_ObjectE` |
+| `0x10287666a` | 27 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edraw::Fretboard_Object` | most functions of `edraw::Fretboard_Object` are here |  | `N5edraw16Fretboard_ObjectE` |
+| `0x102876685` | 32 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edraw::MultiPoint_Report_Obj` | lies between data placed in this file |  | `N5edraw21MultiPoint_Report_ObjE` |
+| `0x1028766a5` | 40 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edraw::Multi_IMT_Attached_Report_Obj` | most functions of `edraw::Multi_IMT_Attached_Report_Obj` are here |  | `N5edraw29Multi_IMT_Attached_Report_ObjE` |
+| `0x1028766cd` | 42 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edraw::Multi_Entry_Attached_Report_Obj` | most functions of `edraw::Multi_Entry_Attached_Report_Obj` are here |  | `N5edraw31Multi_Entry_Attached_Report_ObjE` |
+| `0x1028766f7` | 41 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edraw::Multi_Inst_Attached_Report_Obj` | most functions of `edraw::Multi_Inst_Attached_Report_Obj` are here |  | `N5edraw30Multi_Inst_Attached_Report_ObjE` |
+| `0x102876720` | 41 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edraw::Multi_Note_Attached_Report_Obj` | most functions of `edraw::Multi_Note_Attached_Report_Obj` are here |  | `N5edraw30Multi_Note_Attached_Report_ObjE` |
+| `0x102876749` | 42 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edraw::Multi_Lyric_Attached_Report_Obj` | most functions of `edraw::Multi_Lyric_Attached_Report_Obj` are here |  | `N5edraw31Multi_Lyric_Attached_Report_ObjE` |
+| `0x102876773` | 37 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edraw::Meas_Att_Smartshape_Object` | most functions of `edraw::Meas_Att_Smartshape_Object` are here |  | `N5edraw26Meas_Att_Smartshape_ObjectE` |
+| `0x102876798` | 28 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edraw::Smartshape_Object` | lies between data placed in this file (other evidence, “most functions of `edraw::Smartshape_Object` are here”, pointed to range 563) |  | `N5edraw17Smartshape_ObjectE` |
+| `0x1028767b4` | 38 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edraw::Entry_Att_Smartshape_Object` | most functions of `edraw::Entry_Att_Smartshape_Object` are here |  | `N5edraw27Entry_Att_Smartshape_ObjectE` |
+| `0x1028767da` | 24 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edraw::Tuplet_Object` | most functions of `edraw::Tuplet_Object` are here |  | `N5edraw13Tuplet_ObjectE` |
+| `0x1028767f2` | 21 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edraw::Tie_Object` | most functions of `edraw::Tie_Object` are here |  | `N5edraw10Tie_ObjectE` |
+| `0x102876807` | 37 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edraw::Note_Att_Smartshape_Object` | most functions of `edraw::Note_Att_Smartshape_Object` are here |  | `N5edraw26Note_Att_Smartshape_ObjectE` |
+| `0x10287682c` | 38 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edraw::Lyric_Att_Smartshape_Object` | most functions of `edraw::Lyric_Att_Smartshape_Object` are here |  | `N5edraw27Lyric_Att_Smartshape_ObjectE` |
+| `0x102876852` | 30 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edraw::Group_Repeat_Object` | most functions of `edraw::Group_Repeat_Object` are here |  | `N5edraw19Group_Repeat_ObjectE` |
+| `0x102876870` | 28 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edraw::Group_Name_Object` | most functions of `edraw::Group_Name_Object` are here |  | `N5edraw17Group_Name_ObjectE` |
+| `0x10287688c` | 31 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edraw::Group_Bracket_Object` | most functions of `edraw::Group_Bracket_Object` are here |  | `N5edraw20Group_Bracket_ObjectE` |
+| `0x1028768ab` | 35 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edraw::Page_Attached_Report_Obj` | most functions of `edraw::Page_Attached_Report_Obj` are here |  | `N5edraw24Page_Attached_Report_ObjE` |
+| `0x1028768ce` | 31 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edraw::Page_Att_Text_Object` | most functions of `edraw::Page_Att_Text_Object` are here |  | `N5edraw20Page_Att_Text_ObjectE` |
+| `0x1028768ed` | 32 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edraw::Page_Att_Ossia_Object` | most functions of `edraw::Page_Att_Ossia_Object` are here |  | `N5edraw21Page_Att_Ossia_ObjectE` |
+| `0x10287690d` | 30 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edraw::Articulation_Object` | most functions of `edraw::Articulation_Object` are here |  | `N5edraw19Articulation_ObjectE` |
+| `0x10287692b` | 23 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edraw::Lyric_Object` | most functions of `edraw::Lyric_Object` are here |  | `N5edraw12Lyric_ObjectE` |
+| `0x102876942` | 22 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edraw::Page_Object` | most functions of `edraw::Page_Object` are here |  | `N5edraw11Page_ObjectE` |
+| `0x102876958` | 27 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edraw::StaffName_Object` | most functions of `edraw::StaffName_Object` are here |  | `N5edraw16StaffName_ObjectE` |
+| `0x102876976` | 20 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<EPOINT>` | lies between data placed in this file (other evidence, “most functions of `FinVector<EPOINT>` are here”, pointed to range 563) |  | `9FinVectorI6EPOINTE` |
+| `0x10287698a` | 33 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<edraw::Tie_Object>` | most functions of `FinVector<edraw::Tie_Object>` are here |  | `9FinVectorIN5edraw10Tie_ObjectEE` |
+| `0x1028769ab` | 43 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<edraw::Group_Bracket_Object>` | most functions of `FinVector<edraw::Group_Bracket_Object>` are here |  | `9FinVectorIN5edraw20Group_Bracket_ObjectEE` |
+| `0x1028769d6` | 36 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<edraw::Tuplet_Object>` | most functions of `FinVector<edraw::Tuplet_Object>` are here |  | `9FinVectorIN5edraw13Tuplet_ObjectEE` |
+| `0x1028769fa` | 49 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<edraw::Meas_Att_Smartshape_Object>` | most functions of `FinVector<edraw::Meas_Att_Smartshape_Object>` are here |  | `9FinVectorIN5edraw26Meas_Att_Smartshape_ObjectEE` |
+| `0x102876a2f` | 34 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<edraw::Clef_Object>` | most functions of `FinVector<edraw::Clef_Object>` are here |  | `9FinVectorIN5edraw11Clef_ObjectEE` |
+| `0x102876a51` | 37 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<edraw::Key_Sig_Object>` | most functions of `FinVector<edraw::Key_Sig_Object>` are here |  | `9FinVectorIN5edraw14Key_Sig_ObjectEE` |
+| `0x102876a76` | 38 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<edraw::Time_Sig_Object>` | most functions of `FinVector<edraw::Time_Sig_Object>` are here |  | `9FinVectorIN5edraw15Time_Sig_ObjectEE` |
+| `0x102876a9c` | 36 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<edraw::Repeat_Object>` | most functions of `FinVector<edraw::Repeat_Object>` are here |  | `9FinVectorIN5edraw13Repeat_ObjectEE` |
+| `0x102876ac0` | 43 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<edraw::Meas_Att_Text_Object>` | most functions of `FinVector<edraw::Meas_Att_Text_Object>` are here |  | `9FinVectorIN5edraw20Meas_Att_Text_ObjectEE` |
+| `0x102876aeb` | 44 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<edraw::Meas_Att_Ossia_Object>` | most functions of `FinVector<edraw::Meas_Att_Ossia_Object>` are here |  | `9FinVectorIN5edraw21Meas_Att_Ossia_ObjectEE` |
+| `0x102876b17` | 40 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<edraw::Expression_Object>` | most functions of `FinVector<edraw::Expression_Object>` are here |  | `9FinVectorIN5edraw17Expression_ObjectEE` |
+| `0x102876b3f` | 41 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<edraw::Meas_Number_Object>` | most functions of `FinVector<edraw::Meas_Number_Object>` are here |  | `9FinVectorIN5edraw18Meas_Number_ObjectEE` |
+| `0x102876b68` | 39 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<edraw::AudioClip_Object>` | most functions of `FinVector<edraw::AudioClip_Object>` are here |  | `9FinVectorIN5edraw16AudioClip_ObjectEE` |
+| `0x102876b8f` | 35 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<edraw::Chord_Object>` | most functions of `FinVector<edraw::Chord_Object>` are here |  | `9FinVectorIN5edraw12Chord_ObjectEE` |
+| `0x102876bb2` | 50 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<edraw::Entry_Att_Smartshape_Object>` | most functions of `FinVector<edraw::Entry_Att_Smartshape_Object>` are here |  | `9FinVectorIN5edraw27Entry_Att_Smartshape_ObjectEE` |
+| `0x102876be4` | 49 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<edraw::Note_Att_Smartshape_Object>` | most functions of `FinVector<edraw::Note_Att_Smartshape_Object>` are here |  | `9FinVectorIN5edraw26Note_Att_Smartshape_ObjectEE` |
+| `0x102876c15` | 42 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<edraw::Group_Repeat_Object>` | most functions of `FinVector<edraw::Group_Repeat_Object>` are here |  | `9FinVectorIN5edraw19Group_Repeat_ObjectEE` |
+| `0x102876c3f` | 40 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<edraw::Group_Name_Object>` | most functions of `FinVector<edraw::Group_Name_Object>` are here |  | `9FinVectorIN5edraw17Group_Name_ObjectEE` |
+| `0x102876c67` | 43 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<edraw::Page_Att_Text_Object>` | most functions of `FinVector<edraw::Page_Att_Text_Object>` are here |  | `9FinVectorIN5edraw20Page_Att_Text_ObjectEE` |
+| `0x102876c92` | 34 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<edraw::Page_Object>` | lies between data placed in this file (other evidence, “most functions of `FinVector<edraw::Page_Object>` are here”, pointed to range 131) |  | `9FinVectorIN5edraw11Page_ObjectEE` |
+| `0x102876cb4` | 39 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<edraw::Fretboard_Object>` | most functions of `FinVector<edraw::Fretboard_Object>` are here |  | `9FinVectorIN5edraw16Fretboard_ObjectEE` |
+| `0x102876cdb` | 50 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<edraw::Lyric_Att_Smartshape_Object>` | most functions of `FinVector<edraw::Lyric_Att_Smartshape_Object>` are here |  | `9FinVectorIN5edraw27Lyric_Att_Smartshape_ObjectEE` |
+| `0x102876d0d` | 44 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<edraw::Page_Att_Ossia_Object>` | most functions of `FinVector<edraw::Page_Att_Ossia_Object>` are here |  | `9FinVectorIN5edraw21Page_Att_Ossia_ObjectEE` |
+| `0x1029087e0` | 160 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edraw::Report_Object` | used by code in this file only | 1 function (`edraw::Report_Object::Report_Object`) | 1 group, 18 slots; see Classes |
+| `0x102908880` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edraw::Report_Object` | most functions of `edraw::Report_Object` are here | 66 functions (`ftool::ArticSelectItemTask`, `LTGRAF::HitTestTGF`, …) | no base |
+| `0x102908890` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edraw::IMT_Attached_Report_Obj` | lies between data placed in this file (other evidence, “most functions of `edraw::IMT_Attached_Report_Obj` are here”, pointed to range 72) | 4 functions (`edraw::EPageMgr::FindReportObject`, `edraw::EPageMgr::FindIMTReportObject`, …) | single base: `edraw::Report_Object` (public) |
+| `0x1029088a8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edraw::Entry_Attached_Report_Obj` | lies between data placed in this file (other evidence, “most functions of `edraw::Entry_Attached_Report_Obj` are here”, pointed to range 371) | 13 functions (`ftool::ArticSelection::PositionSelHandle`, `ftool::UpdateArticulationStackForEntry`, …) | single base: `edraw::IMT_Attached_Report_Obj` (public) |
+| `0x1029088c0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edraw::SlurSlice_Object` | most functions of `edraw::SlurSlice_Object` are here | 4 functions (`edraw::Entry_Attached_Table::FindReportObjectConst`, `edraw::Entry_Attached_Table::DeleteReportObject`, …) | single base: `edraw::Entry_Attached_Report_Obj` (public) |
+| `0x1029088d8` | 192 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edraw::Expression_Object` | virtual functions of `edraw::Expression_Object` are in this file | 16 functions (`BuildBeatObjectList`, `DeleteExprAssigns`, …) | 1 group, 22 slots; see Classes |
+| `0x102908998` | 176 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edraw::Meas_Number_Object` | virtual functions of `edraw::Meas_Number_Object` are in this file | 8 functions (`BuildMeasNumbSelHandles`, `FinVector<edraw::Meas_Number_Object>::FindItem`, …) | 1 group, 20 slots; see Classes |
+| `0x102908a48` | 176 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edraw::AudioClip_Object` | virtual functions of `edraw::AudioClip_Object` are in this file | 7 functions (`edraw::DrawOneAudioClip`, `FinVector<edraw::AudioClip_Object>::FindItem`, …) | 1 group, 20 slots; see Classes |
+| `0x102908af8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edraw::Clef_Object` | most functions of `edraw::Clef_Object` are here | 4 functions (`CL_SelectItemTask`, `GetClefObjectID`, …) | single base: `edraw::IMT_Attached_Report_Obj` (public) |
+| `0x102908b10` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edraw::Key_Sig_Object` | most functions of `edraw::Key_Sig_Object` are here | 4 functions (`edraw::IMT_Attached_Table::FindReportObject`, `edraw::IMT_Attached_Table::DeleteReportObject`, …) | single base: `edraw::IMT_Attached_Report_Obj` (public) |
+| `0x102908b28` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edraw::Time_Sig_Object` | most functions of `edraw::Time_Sig_Object` are here | 4 functions (`ftool::TimeSignatureTool::DoSelectItemHandler`, `ftool::TimeSignatureTool::DoItemContextMenuCommandHandler`, …) | single base: `edraw::IMT_Attached_Report_Obj` (public) |
+| `0x102908b40` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edraw::Repeat_Object` | most functions of `edraw::Repeat_Object` are here | 5 functions (`edraw::IMT_Attached_Table::FindReportObject`, `edraw::IMT_Attached_Table::DeleteReportObject`, …) | single base: `edraw::IMT_Attached_Report_Obj` (public) |
+| `0x102908b58` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edraw::Meas_Att_Text_Object` | most functions of `edraw::Meas_Att_Text_Object` are here | 4 functions (`edraw::IMT_Attached_Table::FindReportObject`, `edraw::IMT_Attached_Table::DeleteReportObject`, …) | single base: `edraw::IMT_Attached_Report_Obj` (public) |
+| `0x102908b70` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edraw::Meas_Att_Ossia_Object` | most functions of `edraw::Meas_Att_Ossia_Object` are here | 5 functions (`ftool::AM_SelectItemTask`, `ftool::OssiaTool::DoDragItemPrepareHandler`, …) | single base: `edraw::IMT_Attached_Report_Obj` (public) |
+| `0x102908b88` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edraw::Expression_Object` | most functions of `edraw::Expression_Object` are here | 5 functions (`BeatObjectListElement::BeatObjectListElementMeasInstInciCmpProc`, `ftool::expr_tool::ExprSelectItemTask`, …) | single base: `edraw::Beat_Attached_Object` (public) |
+| `0x102908ba0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edraw::Meas_Number_Object` | most functions of `edraw::Meas_Number_Object` are here | 7 functions (`MS_SelectItemTask`, `ftool::MeasureTool::DoItemContextMenuDisplayHandler`, …) | single base: `edraw::IMT_Attached_Report_Obj` (public) |
+| `0x102908bb8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edraw::AudioClip_Object` | most functions of `edraw::AudioClip_Object` are here | 8 functions (`edraw::IMT_Attached_Table::FindReportObject`, `edraw::IMT_Attached_Table::DeleteReportObject`, …) | single base: `edraw::IMT_Attached_Report_Obj` (public) |
+| `0x102908bd0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edraw::Chord_Object` | most functions of `edraw::Chord_Object` are here | 3 functions (`edraw::IMT_Attached_Table::FindReportObject`, `edraw::IMT_Attached_Table::DeleteReportObject`, …) | single base: `edraw::Beat_Attached_Object` (public) |
+| `0x102908be8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edraw::Fretboard_Object` | most functions of `edraw::Fretboard_Object` are here | 3 functions (`edraw::IMT_Attached_Table::FindReportObject`, `edraw::IMT_Attached_Table::DeleteReportObject`, …) | single base: `edraw::Beat_Attached_Object` (public) |
+| `0x102908c00` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edraw::MultiPoint_Report_Obj` | lies between data placed in this file | 3 functions (`edraw::EPageMgr::FindReportObject`, `edraw::MultiPoint_Attached_Table::FindReportObject`, …) | single base: `edraw::Report_Object` (public) |
+| `0x102908c18` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edraw::Multi_IMT_Attached_Report_Obj` | used by code in this file only | 4 functions (`edraw::MultiPoint_Attached_Table::FindReportObject`, `edraw::Multi_IMT_Attached_Table::FindReportObject`, …) | single base: `edraw::MultiPoint_Report_Obj` (public) |
+| `0x102908c30` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edraw::Multi_Entry_Attached_Report_Obj` | used by code in this file only | 4 functions (`edraw::MultiPoint_Attached_Table::FindReportObject`, `edraw::Multi_Entry_Attached_Table::FindReportObject`, …) | single base: `edraw::MultiPoint_Report_Obj` (public) |
+| `0x102908c48` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edraw::Multi_Inst_Attached_Report_Obj` | used by code in this file only | 4 functions (`edraw::MultiPoint_Attached_Table::FindReportObject`, `edraw::Multi_Inst_Attached_Table::FindReportObject`, …) | single base: `edraw::MultiPoint_Report_Obj` (public) |
+| `0x102908c60` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edraw::Multi_Note_Attached_Report_Obj` | used by code in this file only | 4 functions (`edraw::MultiPoint_Attached_Table::FindReportObject`, `edraw::Multi_Note_Attached_Table::FindReportObject`, …) | single base: `edraw::MultiPoint_Report_Obj` (public) |
+| `0x102908c78` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edraw::Multi_Lyric_Attached_Report_Obj` | used by code in this file only | 4 functions (`edraw::MultiPoint_Attached_Table::FindReportObject`, `edraw::Multi_Lyric_Attached_Table::FindReportObject`, …) | single base: `edraw::MultiPoint_Report_Obj` (public) |
+| `0x102908c90` | 56 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edraw::Meas_Att_Smartshape_Object` | used by code in this file only | 2 functions (`edraw::Multi_IMT_Attached_Table::FindReportObject`, `edraw::Multi_IMT_Attached_Table::DeleteReportObject`) | multiple or virtual bases (2): `edraw::Multi_IMT_Attached_Report_Obj` (public, offset 0), `edraw::Smartshape_Object` (public, offset 56) |
+| `0x102908cc8` | 56 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edraw::Entry_Att_Smartshape_Object` | used by code in this file only | 2 functions (`edraw::Multi_Entry_Attached_Table::FindReportObject`, `edraw::Multi_Entry_Attached_Table::DeleteReportObject`) | multiple or virtual bases (2): `edraw::Multi_Entry_Attached_Report_Obj` (public, offset 0), `edraw::Smartshape_Object` (public, offset 64) |
+| `0x102908d00` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edraw::Tuplet_Object` | most functions of `edraw::Tuplet_Object` are here | 5 functions (`STGRAF::SimpleEntryWorker`, `ftool::TP_SelectItemTask`, …) | single base: `edraw::Multi_Entry_Attached_Report_Obj` (public) |
+| `0x102908d18` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edraw::Tie_Object` | most functions of `edraw::Tie_Object` are here | 3 functions (`STGRAF::SimpleEntryWorker`, `edraw::Multi_Note_Attached_Table::FindReportObject`, …) | single base: `edraw::Multi_Note_Attached_Report_Obj` (public) |
+| `0x102908d30` | 56 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edraw::Note_Att_Smartshape_Object` | used by code in this file only | 2 functions (`edraw::Multi_Note_Attached_Table::FindReportObject`, `edraw::Multi_Note_Attached_Table::DeleteReportObject`) | multiple or virtual bases (2): `edraw::Multi_Note_Attached_Report_Obj` (public, offset 0), `edraw::Smartshape_Object` (public, offset 72) |
+| `0x102908d68` | 56 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edraw::Lyric_Att_Smartshape_Object` | used by code in this file only | 2 functions (`edraw::Multi_Lyric_Attached_Table::FindReportObject`, `edraw::Multi_Lyric_Attached_Table::DeleteReportObject`) | multiple or virtual bases (2): `edraw::Multi_Lyric_Attached_Report_Obj` (public, offset 0), `edraw::Smartshape_Object` (public, offset 72) |
+| `0x102908da0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edraw::Group_Repeat_Object` | most functions of `edraw::Group_Repeat_Object` are here | 3 functions (`edraw::Multi_Inst_Attached_Table::FindReportObject`, `edraw::Multi_Inst_Attached_Table::DeleteReportObject`, …) | single base: `edraw::Multi_Inst_Attached_Report_Obj` (public) |
+| `0x102908db8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edraw::Group_Name_Object` | most functions of `edraw::Group_Name_Object` are here | 6 functions (`IU_SelectItemTask`, `edraw::Multi_Inst_Attached_Table::FindReportObject`, …) | single base: `edraw::Multi_Inst_Attached_Report_Obj` (public) |
+| `0x102908dd0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edraw::Group_Bracket_Object` | most functions of `edraw::Group_Bracket_Object` are here | 7 functions (`IU_SelectItemTask`, `edraw::Multi_Inst_Attached_Table::FindReportObject`, …) | single base: `edraw::Multi_Inst_Attached_Report_Obj` (public) |
+| `0x102908de8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edraw::Page_Attached_Report_Obj` | most functions of `edraw::Page_Attached_Report_Obj` are here | 3 functions (`edraw::EPageMgr::FindReportObject`, `edraw::Page_Attached_Table::FindReportObject`, …) | single base: `edraw::Report_Object` (public) |
+| `0x102908e00` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edraw::Page_Att_Text_Object` | most functions of `edraw::Page_Att_Text_Object` are here | 4 functions (`edraw::Page_Attached_Table::FindReportObject`, `edraw::Page_Attached_Table::DeleteReportObject`, …) | single base: `edraw::Page_Attached_Report_Obj` (public) |
+| `0x102908e18` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edraw::Page_Att_Ossia_Object` | most functions of `edraw::Page_Att_Ossia_Object` are here | 5 functions (`ftool::AM_BuildHandles`, `ftool::AM_SelectItemTask`, …) | single base: `edraw::Page_Attached_Report_Obj` (public) |
+| `0x102908e30` | 160 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edraw::Multi_IMT_Attached_Report_Obj` | virtual functions of `edraw::Multi_IMT_Attached_Report_Obj` are in this file | 2 functions (`SmartShape::DrawSmartShapeSegment`, `edraw::Meas_Att_Smartshape_Object::Meas_Att_Smartshape_Object`) | 1 group, 18 slots; see Classes |
+| `0x102908ed0` | 160 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edraw::Multi_Entry_Attached_Report_Obj` | virtual functions of `edraw::Multi_Entry_Attached_Report_Obj` are in this file | 2 functions (`SmartShape::DrawSmartShapeSegment`, `edraw::Entry_Att_Smartshape_Object::Entry_Att_Smartshape_Object`) | 1 group, 18 slots; see Classes |
+| `0x102908f70` | 160 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edraw::Multi_Note_Attached_Report_Obj` | virtual functions of `edraw::Multi_Note_Attached_Report_Obj` are in this file | 2 functions (`SmartShape::DrawSmartShapeSegment`, `edraw::Multi_Note_Attached_Report_Obj::Multi_Note_Attached_Report_Obj`) | 1 group, 18 slots; see Classes |
+| `0x102909010` | 160 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edraw::Multi_Lyric_Attached_Report_Obj` | virtual functions of `edraw::Multi_Lyric_Attached_Report_Obj` are in this file | 2 functions (`SmartShape::DrawSmartShapeSegment`, `edraw::Multi_Lyric_Attached_Report_Obj::Multi_Lyric_Attached_Report_Obj`) | 1 group, 18 slots; see Classes |
+| `0x1029090b0` | 176 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edraw::Articulation_Object` | virtual functions of `edraw::Articulation_Object` are in this file | 14 functions (`ftool::ArticSelection::PositionSelHandle`, `ftool::AlterSelectedArticulations`, …) | 1 group, 20 slots; see Classes |
+| `0x102909160` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edraw::Articulation_Object` | most functions of `edraw::Articulation_Object` are here | 10 functions (`ftool::ArticSelection::PositionSelHandle`, `ftool::ArticSelectItemTask`, …) | single base: `edraw::Entry_Attached_Report_Obj` (public) |
+| `0x102909178` | 176 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edraw::Lyric_Object` | virtual functions of `edraw::Lyric_Object` are in this file | 14 functions (`std::__1::vector<edraw::Lyric_Object, std::__1::allocator<edraw::Lyric_Object>>::__construct_at_end`, `std::__1::__split_buffer<edraw::Lyric_Object, std::__1::allocator<edraw::Lyric_Object>&>::__construct_at_end`, …) | 1 group, 20 slots; see Classes |
+| `0x102909228` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edraw::Lyric_Object` | most functions of `edraw::Lyric_Object` are here | 6 functions (`ftool::lyric_tool::LY_SelectItemTask`, `ftool::lyric_tool::DrawSelectedLyrics`, …) | single base: `edraw::Entry_Attached_Report_Obj` (public) |
+| `0x102909240` | 176 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edraw::SlurSlice_Object` | virtual functions of `edraw::SlurSlice_Object` are in this file | 19 functions (`std::__1::vector<edraw::SlurSlice_Object, std::__1::allocator<edraw::SlurSlice_Object>>::__append`, `std::__1::vector<edraw::SlurSlice_Object, std::__1::allocator<edraw::SlurSlice_Object>>::__swap_out_circular_buffer`, …): read 2 at +0x30; read 2 at +0x32; read 8 at +0x34; read 4 at +0x3c | 1 group, 20 slots; see Classes |
+| `0x1029092f0` | 176 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edraw::Meas_Att_Ossia_Object` | virtual functions of `edraw::Meas_Att_Ossia_Object` are in this file | 10 functions (`ftool::AM_Delete`, `ftool::DrawSelectedMeasOssias`, …) | 1 group, 20 slots; see Classes |
+| `0x1029093a0` | 176 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edraw::Clef_Object` | virtual functions of `edraw::Clef_Object` are in this file | 9 functions (`ClefSelection::DeleteClef`, `GetClefObjectID`, …) | 1 group, 20 slots; see Classes |
+| `0x102909450` | 176 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edraw::Key_Sig_Object` | virtual functions of `edraw::Key_Sig_Object` are in this file | 9 functions (`ftool::MeasureTool::DoMS_ContextMenuSelectionCommand`, `ftool::MeasureTool::DoMS_ContextMenuRegionCommand`, …) | 1 group, 20 slots; see Classes |
+| `0x102909500` | 176 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edraw::Time_Sig_Object` | virtual functions of `edraw::Time_Sig_Object` are in this file | 9 functions (`ftool::MeasureTool::DoMS_ContextMenuSelectionCommand`, `ftool::MeasureTool::DoMS_ContextMenuRegionCommand`, …) | 1 group, 20 slots; see Classes |
+| `0x1029095b0` | 176 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edraw::Repeat_Object` | virtual functions of `edraw::Repeat_Object` are in this file | 9 functions (`edraw::DrawFrontEndingBracket`, `edraw::DrawBackEndingBracket`, …) | 1 group, 20 slots; see Classes |
+| `0x102909660` | 176 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edraw::Meas_Att_Text_Object` | virtual functions of `edraw::Meas_Att_Text_Object` are in this file | 12 functions (`edraw::StaffSystemInfo::sEupdate_seq_music`, `FinVector<edraw::Meas_Att_Text_Object>::FindItem`, …) | 1 group, 20 slots; see Classes |
+| `0x102909710` | 192 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edraw::Chord_Object` | virtual functions of `edraw::Chord_Object` are in this file | 15 functions (`BuildBeatObjectList`, `ftool::chord_tool::EDIT_CHORD_INFO::OpenEditText`, …) | 1 group, 22 slots; see Classes |
+| `0x1029097d0` | 192 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edraw::Fretboard_Object` | virtual functions of `edraw::Fretboard_Object` are in this file | 11 functions (`edraw::Fretboard_Object::HiliteRect`, `FinVector<edraw::Fretboard_Object>::FindItem`, …) | 1 group, 22 slots; see Classes |
+| `0x102909890` | 192 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edraw::Meas_Att_Smartshape_Object` | virtual functions of `edraw::Meas_Att_Smartshape_Object` are in this file | 8 functions (`GetSmartShapeSegObjectID`, `SMART_TOOL_VARS::BuildSysSmartShapeSel`, …) | 2 groups, 20 slots; see Classes |
+| `0x102909950` | 192 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edraw::Entry_Att_Smartshape_Object` | most functions of `edraw::Entry_Att_Smartshape_Object` are here | 9 functions (`GetSmartShapeDoubleBoundRectAndHandlePointList`, `GetSmartShapeSegObjectID`, …) | 2 groups, 20 slots; see Classes |
+| `0x102909a10` | 192 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edraw::Note_Att_Smartshape_Object` | virtual functions of `edraw::Note_Att_Smartshape_Object` are in this file | 8 functions (`GetSmartShapeSegObjectID`, `SMART_TOOL_VARS::BuildSysSmartShapeSel`, …) | 2 groups, 20 slots; see Classes |
+| `0x102909ad0` | 192 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edraw::Lyric_Att_Smartshape_Object` | virtual functions of `edraw::Lyric_Att_Smartshape_Object` are in this file | 8 functions (`GetSmartShapeSegObjectID`, `SMART_TOOL_VARS::BuildSysSmartShapeSel`, …) | 2 groups, 20 slots; see Classes |
+| `0x102909b90` | 160 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edraw::Tuplet_Object` | virtual functions of `edraw::Tuplet_Object` are in this file | 8 functions (`ftool::TP_SelectItemTask`, `FinVector<edraw::Tuplet_Object>::FindItem`, …) | 1 group, 18 slots; see Classes |
+| `0x102909c30` | 160 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edraw::Tie_Object` | virtual functions of `edraw::Tie_Object` are in this file | 7 functions (`AddTieReport`, `flip_tie`, …) | 1 group, 18 slots; see Classes |
+| `0x102909cd0` | 160 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edraw::Group_Repeat_Object` | virtual functions of `edraw::Group_Repeat_Object` are in this file | 6 functions (`edraw::DrawGroupRepeats`, `FinVector<edraw::Group_Repeat_Object>::FindItem`, …) | 1 group, 18 slots; see Classes |
+| `0x102909d70` | 160 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edraw::Group_Name_Object` | virtual functions of `edraw::Group_Name_Object` are in this file | 7 functions (`BuildGroupHandles`, `StaffSystemGroup::DrawGroupName`, …) | 1 group, 18 slots; see Classes |
+| `0x102909e10` | 160 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edraw::Group_Bracket_Object` | virtual functions of `edraw::Group_Bracket_Object` are in this file | 7 functions (`BuildGroupHandles`, `StaffSystemGroup::DrawGroupBracket`, …) | 1 group, 18 slots; see Classes |
+| `0x102909eb0` | 160 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edraw::Page_Object` | virtual functions of `edraw::Page_Object` are in this file | 10 functions (`edraw::Page_Table::InitPageTable`, `std::__1::vector<edraw::Page_Object, std::__1::allocator<edraw::Page_Object>>::__append`, …) | 1 group, 18 slots; see Classes |
+| `0x102909f50` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edraw::Page_Object` | most functions of `edraw::Page_Object` are here | 2 functions (`edraw::EPageMgr::HitTestEPage`, `CountPagesHit`) | single base: `edraw::Report_Object` (public) |
+| `0x102909f68` | 160 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edraw::Page_Att_Text_Object` | virtual functions of `edraw::Page_Att_Text_Object` are in this file | 13 functions (`PageTextAssign::ProcessPageBasedTextBlock`, `FinVector<edraw::Page_Att_Text_Object>::FindItem`, …) | 1 group, 18 slots; see Classes |
+| `0x10290a008` | 160 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edraw::Page_Att_Ossia_Object` | virtual functions of `edraw::Page_Att_Ossia_Object` are in this file | 9 functions (`ftool::AM_BuildHandles`, `ftool::AM_Delete`, …) | 1 group, 18 slots; see Classes |
+| `0x10290a0a8` | 160 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edraw::StaffName_Object` | virtual functions of `edraw::StaffName_Object` are in this file | 6 functions (`edraw::IMTStaffInfo::IMTStaffInfo`, `edraw::IMTStaffInfo::IMTStaffInfo`, …) | 1 group, 18 slots; see Classes |
+| `0x10290a148` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edraw::StaffName_Object` | most functions of `edraw::StaffName_Object` are here | 5 functions (`IU_SelectItemTask`, `edraw::EPageMgr::FindReportObject`, …) | single base: `edraw::Report_Object` (public) |
+| `0x10290a160` | 192 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edraw::Beat_Attached_Object` | used by code in this file only | 1 function (`edraw::Beat_Attached_Object::Beat_Attached_Object`) | 1 group, 22 slots; see Classes |
+| `0x10290a220` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<edraw::Tie_Object>` | virtual functions of `FinVector<edraw::Tie_Object>` are in this file | 4 functions (`edraw::MultiPoint_Attached_Table::~MultiPoint_Attached_Table`, `edraw::MultiPoint_Attached_Table::MultiPoint_Attached_Table`, …) | 1 group, 3 slots; see Classes |
+| `0x10290a248` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<edraw::Tie_Object>` | most functions of `FinVector<edraw::Tie_Object>` are here |  | no base |
+| `0x10290a258` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<edraw::Group_Bracket_Object>` | used by code in this file only | 4 functions (`edraw::MultiPoint_Attached_Table::MultiPoint_Attached_Table`, `edraw::Multi_Inst_Attached_Table::~Multi_Inst_Attached_Table`, …) | 1 group, 3 slots; see Classes |
+| `0x10290a280` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<edraw::Group_Bracket_Object>` | most functions of `FinVector<edraw::Group_Bracket_Object>` are here |  | no base |
+| `0x10290a290` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<edraw::Tuplet_Object>` | virtual functions of `FinVector<edraw::Tuplet_Object>` are in this file | 4 functions (`edraw::MultiPoint_Attached_Table::~MultiPoint_Attached_Table`, `edraw::MultiPoint_Attached_Table::MultiPoint_Attached_Table`, …) | 1 group, 3 slots; see Classes |
+| `0x10290a2b8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<edraw::Tuplet_Object>` | most functions of `FinVector<edraw::Tuplet_Object>` are here |  | no base |
+| `0x10290a2c8` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<edraw::Meas_Att_Smartshape_Object>` | virtual functions of `FinVector<edraw::Meas_Att_Smartshape_Object>` are in this file | 4 functions (`edraw::MultiPoint_Attached_Table::~MultiPoint_Attached_Table`, `edraw::MultiPoint_Attached_Table::MultiPoint_Attached_Table`, …) | 1 group, 3 slots; see Classes |
+| `0x10290a2f0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<edraw::Meas_Att_Smartshape_Object>` | most functions of `FinVector<edraw::Meas_Att_Smartshape_Object>` are here |  | no base |
+| `0x10290a300` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<edraw::Clef_Object>` | virtual functions of `FinVector<edraw::Clef_Object>` are in this file | 5 functions (`edraw::IMT_Attached_Table::~IMT_Attached_Table`, `edraw::IMT_Attached_Table::IMT_Attached_Table`, …) | 1 group, 3 slots; see Classes |
+| `0x10290a328` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<edraw::Clef_Object>` | most functions of `FinVector<edraw::Clef_Object>` are here |  | no base |
+| `0x10290a338` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<edraw::Key_Sig_Object>` | virtual functions of `FinVector<edraw::Key_Sig_Object>` are in this file | 5 functions (`edraw::IMT_Attached_Table::~IMT_Attached_Table`, `edraw::IMT_Attached_Table::IMT_Attached_Table`, …) | 1 group, 3 slots; see Classes |
+| `0x10290a360` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<edraw::Key_Sig_Object>` | most functions of `FinVector<edraw::Key_Sig_Object>` are here |  | no base |
+| `0x10290a370` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<edraw::Time_Sig_Object>` | virtual functions of `FinVector<edraw::Time_Sig_Object>` are in this file | 5 functions (`edraw::IMT_Attached_Table::~IMT_Attached_Table`, `edraw::IMT_Attached_Table::IMT_Attached_Table`, …) | 1 group, 3 slots; see Classes |
+| `0x10290a398` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<edraw::Time_Sig_Object>` | most functions of `FinVector<edraw::Time_Sig_Object>` are here |  | no base |
+| `0x10290a3a8` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<edraw::Repeat_Object>` | virtual functions of `FinVector<edraw::Repeat_Object>` are in this file | 5 functions (`edraw::IMT_Attached_Table::~IMT_Attached_Table`, `edraw::IMT_Attached_Table::IMT_Attached_Table`, …) | 1 group, 3 slots; see Classes |
+| `0x10290a3d0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<edraw::Repeat_Object>` | most functions of `FinVector<edraw::Repeat_Object>` are here |  | no base |
+| `0x10290a3e0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<edraw::Meas_Att_Text_Object>` | virtual functions of `FinVector<edraw::Meas_Att_Text_Object>` are in this file | 5 functions (`edraw::IMT_Attached_Table::~IMT_Attached_Table`, `edraw::IMT_Attached_Table::IMT_Attached_Table`, …) | 1 group, 3 slots; see Classes |
+| `0x10290a408` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<edraw::Meas_Att_Text_Object>` | most functions of `FinVector<edraw::Meas_Att_Text_Object>` are here |  | no base |
+| `0x10290a418` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<edraw::Meas_Att_Ossia_Object>` | virtual functions of `FinVector<edraw::Meas_Att_Ossia_Object>` are in this file | 5 functions (`edraw::IMT_Attached_Table::~IMT_Attached_Table`, `edraw::IMT_Attached_Table::IMT_Attached_Table`, …) | 1 group, 3 slots; see Classes |
+| `0x10290a440` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<edraw::Meas_Att_Ossia_Object>` | most functions of `FinVector<edraw::Meas_Att_Ossia_Object>` are here |  | no base |
+| `0x10290a450` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<edraw::Expression_Object>` | virtual functions of `FinVector<edraw::Expression_Object>` are in this file | 5 functions (`edraw::IMT_Attached_Table::~IMT_Attached_Table`, `edraw::IMT_Attached_Table::IMT_Attached_Table`, …) | 1 group, 3 slots; see Classes |
+| `0x10290a478` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<edraw::Expression_Object>` | most functions of `FinVector<edraw::Expression_Object>` are here |  | no base |
+| `0x10290a488` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<edraw::Meas_Number_Object>` | virtual functions of `FinVector<edraw::Meas_Number_Object>` are in this file | 5 functions (`edraw::IMT_Attached_Table::~IMT_Attached_Table`, `edraw::IMT_Attached_Table::IMT_Attached_Table`, …) | 1 group, 3 slots; see Classes |
+| `0x10290a4b0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<edraw::Meas_Number_Object>` | most functions of `FinVector<edraw::Meas_Number_Object>` are here |  | no base |
+| `0x10290a4c0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<edraw::AudioClip_Object>` | virtual functions of `FinVector<edraw::AudioClip_Object>` are in this file | 5 functions (`edraw::IMT_Attached_Table::~IMT_Attached_Table`, `edraw::IMT_Attached_Table::IMT_Attached_Table`, …) | 1 group, 3 slots; see Classes |
+| `0x10290a4e8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<edraw::AudioClip_Object>` | most functions of `FinVector<edraw::AudioClip_Object>` are here |  | no base |
+| `0x10290a4f8` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<edraw::Chord_Object>` | virtual functions of `FinVector<edraw::Chord_Object>` are in this file | 5 functions (`edraw::IMT_Attached_Table::~IMT_Attached_Table`, `edraw::IMT_Attached_Table::IMT_Attached_Table`, …) | 1 group, 3 slots; see Classes |
+| `0x10290a520` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<edraw::Chord_Object>` | most functions of `FinVector<edraw::Chord_Object>` are here |  | no base |
+| `0x10290a530` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<edraw::Entry_Att_Smartshape_Object>` | virtual functions of `FinVector<edraw::Entry_Att_Smartshape_Object>` are in this file | 4 functions (`edraw::MultiPoint_Attached_Table::~MultiPoint_Attached_Table`, `edraw::MultiPoint_Attached_Table::MultiPoint_Attached_Table`, …) | 1 group, 3 slots; see Classes |
+| `0x10290a558` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<edraw::Entry_Att_Smartshape_Object>` | most functions of `FinVector<edraw::Entry_Att_Smartshape_Object>` are here |  | no base |
+| `0x10290a568` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<edraw::Note_Att_Smartshape_Object>` | virtual functions of `FinVector<edraw::Note_Att_Smartshape_Object>` are in this file | 4 functions (`edraw::MultiPoint_Attached_Table::~MultiPoint_Attached_Table`, `edraw::MultiPoint_Attached_Table::MultiPoint_Attached_Table`, …) | 1 group, 3 slots; see Classes |
+| `0x10290a590` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<edraw::Note_Att_Smartshape_Object>` | most functions of `FinVector<edraw::Note_Att_Smartshape_Object>` are here |  | no base |
+| `0x10290a5a0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<edraw::Group_Repeat_Object>` | used by code in this file only | 4 functions (`edraw::MultiPoint_Attached_Table::MultiPoint_Attached_Table`, `FinVector<edraw::Group_Repeat_Object>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x10290a5c8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<edraw::Group_Repeat_Object>` | most functions of `FinVector<edraw::Group_Repeat_Object>` are here |  | no base |
+| `0x10290a5d8` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<edraw::Group_Name_Object>` | used by code in this file only | 4 functions (`edraw::MultiPoint_Attached_Table::MultiPoint_Attached_Table`, `FinVector<edraw::Group_Name_Object>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x10290a600` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<edraw::Group_Name_Object>` | most functions of `FinVector<edraw::Group_Name_Object>` are here |  | no base |
+| `0x10290a610` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<edraw::Page_Att_Text_Object>` | virtual functions of `FinVector<edraw::Page_Att_Text_Object>` are in this file | 5 functions (`edraw::EPageMgr::EPageMgr`, `edraw::EPageMgr::~EPageMgr`, …) | 1 group, 3 slots; see Classes |
+| `0x10290a638` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<edraw::Page_Att_Text_Object>` | most functions of `FinVector<edraw::Page_Att_Text_Object>` are here |  | no base |
+| `0x10290a648` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<edraw::Fretboard_Object>` | virtual functions of `FinVector<edraw::Fretboard_Object>` are in this file | 5 functions (`edraw::IMT_Attached_Table::~IMT_Attached_Table`, `edraw::IMT_Attached_Table::IMT_Attached_Table`, …) | 1 group, 3 slots; see Classes |
+| `0x10290a670` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<edraw::Fretboard_Object>` | most functions of `FinVector<edraw::Fretboard_Object>` are here |  | no base |
+| `0x10290a680` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<edraw::Lyric_Att_Smartshape_Object>` | virtual functions of `FinVector<edraw::Lyric_Att_Smartshape_Object>` are in this file | 4 functions (`edraw::MultiPoint_Attached_Table::~MultiPoint_Attached_Table`, `edraw::MultiPoint_Attached_Table::MultiPoint_Attached_Table`, …) | 1 group, 3 slots; see Classes |
+| `0x10290a6a8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<edraw::Lyric_Att_Smartshape_Object>` | most functions of `FinVector<edraw::Lyric_Att_Smartshape_Object>` are here |  | no base |
+| `0x10290a6b8` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<edraw::Page_Att_Ossia_Object>` | virtual functions of `FinVector<edraw::Page_Att_Ossia_Object>` are in this file | 5 functions (`edraw::EPageMgr::EPageMgr`, `edraw::EPageMgr::~EPageMgr`, …) | 1 group, 3 slots; see Classes |
+| `0x10290a6e0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<edraw::Page_Att_Ossia_Object>` | most functions of `FinVector<edraw::Page_Att_Ossia_Object>` are here |  | no base |
+| `0x102b98898` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_REPORTS.CPP`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b988a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_REPORTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b988b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_REPORTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b988c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_REPORTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b988d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_REPORTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b988e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_REPORTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b988f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_REPORTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b98908` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_REPORTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b98918` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_REPORTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b98928` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_REPORTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b98938` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_REPORTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b98948` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_REPORTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b98958` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_REPORTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b98968` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_REPORTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b98978` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_REPORTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b98988` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_REPORTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b98998` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_REPORTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b989a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_REPORTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b989b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_REPORTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b989c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_REPORTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b989d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_REPORTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b989e8` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_REPORTS.CPP`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `edraw::Report_Object`
+
+Vtable `0x1029087e0`, 160 bytes, 1 group(s), 18 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `CommandOptionInterface<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::~CommandOptionInterface()` | [635](635-after-last-initializer.md) |
+| 0 (0) | 1 | function `CommandOptionInterface<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::~CommandOptionInterface()` | [635](635-after-last-initializer.md) |
+| 0 (0) | 2 | function `edraw::Report_Object::ReportObjEquivalent(edraw::Report_Object const*) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 3 | function `edraw::Report_Object::GetBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 4 | function `edraw::Report_Object::GetBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 5 | function `edraw::Report_Object::GetDoubleBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 6 | function `edraw::Report_Object::GetDoubleBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 7 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 8 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 9 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 10 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 11 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 12 | function `edraw::Report_Object::Hilite(HILITE_TYPE) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 13 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 14 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 15 | function `edraw::Report_Object::Clear()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 16 | function `edraw::Report_Object::HitTest(EPOINT const&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 17 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `edraw::Expression_Object`
+
+Vtable `0x1029088d8`, 192 bytes, 1 group(s), 22 slot(s). Typeinfo: single base: `edraw::Beat_Attached_Object` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `edraw::Expression_Object::ReportObjEquivalent(edraw::Report_Object const*) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 3 | function `edraw::Report_Object::GetBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 4 | function `edraw::Report_Object::GetBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 5 | function `edraw::Report_Object::GetDoubleBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 6 | function `edraw::Report_Object::GetDoubleBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 7 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 8 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 9 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 10 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 11 | function `edraw::Expression_Object::IsTypeInLineage(ReportObjectType) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 12 | function `edraw::IMT_Attached_Report_Obj::Hilite(HILITE_TYPE) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 13 | function `edraw::Expression_Object::GetObjectTool() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 14 | function `edraw::Expression_Object::Clone() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 15 | function `edraw::Report_Object::Clear()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 16 | function `edraw::Report_Object::HitTest(EPOINT const&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 17 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 18 | function `edraw::Expression_Object::HiliteRect(HILITE_TYPE, Efix32BoundRect const&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 19 | function `edraw::Expression_Object::DrawAttachmentLine(bool, UpdateRectList*, short) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 20 | function `edraw::Expression_Object::UpdateObjectPositionAndAttachment(short, int) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 21 | function `edraw::Expression_Object::DeleteActualObjectAndUpdateMeasFlag()` | [559](559-REPORTS.CPP.md) |
+
+</details>
+### `edraw::Meas_Number_Object`
+
+Vtable `0x102908998`, 176 bytes, 1 group(s), 20 slot(s). Typeinfo: single base: `edraw::IMT_Attached_Report_Obj` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `edraw::Meas_Number_Object::ReportObjEquivalent(edraw::Report_Object const*) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 3 | function `edraw::Report_Object::GetBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 4 | function `edraw::Report_Object::GetBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 5 | function `edraw::Report_Object::GetDoubleBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 6 | function `edraw::Report_Object::GetDoubleBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 7 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 8 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 9 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 10 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 11 | function `edraw::Meas_Number_Object::IsTypeInLineage(ReportObjectType) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 12 | function `edraw::IMT_Attached_Report_Obj::Hilite(HILITE_TYPE) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 13 | function `ahLibFConv::ahAudioFileFormat_AIFF::GetFormatType() const` | [277](277-MIDIEDIT.CPP.md) |
+| 0 (0) | 14 | function `edraw::Meas_Number_Object::Clone() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 15 | function `edraw::Report_Object::Clear()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 16 | function `edraw::Report_Object::HitTest(EPOINT const&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 17 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 18 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 19 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `edraw::AudioClip_Object`
+
+Vtable `0x102908a48`, 176 bytes, 1 group(s), 20 slot(s). Typeinfo: single base: `edraw::IMT_Attached_Report_Obj` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `edraw::AudioClip_Object::ReportObjEquivalent(edraw::Report_Object const*) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 3 | function `edraw::Report_Object::GetBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 4 | function `edraw::Report_Object::GetBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 5 | function `edraw::Report_Object::GetDoubleBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 6 | function `edraw::Report_Object::GetDoubleBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 7 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 8 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 9 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 10 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 11 | function `edraw::AudioClip_Object::IsTypeInLineage(ReportObjectType) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 12 | function `edraw::AudioClip_Object::Hilite(HILITE_TYPE) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 13 | function `edraw::AudioClip_Object::GetObjectTool() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 14 | function `edraw::AudioClip_Object::Clone() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 15 | function `edraw::Report_Object::Clear()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 16 | function `edraw::AudioClip_Object::HitTest(EPOINT const&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 17 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 18 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 19 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `edraw::Multi_IMT_Attached_Report_Obj`
+
+Vtable `0x102908e30`, 160 bytes, 1 group(s), 18 slot(s). Typeinfo: single base: `edraw::MultiPoint_Report_Obj` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `CommandOptionInterface<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::~CommandOptionInterface()` | [635](635-after-last-initializer.md) |
+| 0 (0) | 1 | function `CommandOptionInterface<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::~CommandOptionInterface()` | [635](635-after-last-initializer.md) |
+| 0 (0) | 2 | function `edraw::Multi_IMT_Attached_Report_Obj::ReportObjEquivalent(edraw::Report_Object const*) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 3 | function `edraw::Report_Object::GetBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 4 | function `edraw::Report_Object::GetBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 5 | function `edraw::Report_Object::GetDoubleBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 6 | function `edraw::Report_Object::GetDoubleBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 7 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 8 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 9 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 10 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 11 | function `edraw::Multi_IMT_Attached_Report_Obj::IsTypeInLineage(ReportObjectType) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 12 | function `edraw::Report_Object::Hilite(HILITE_TYPE) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 13 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 14 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 15 | function `edraw::Report_Object::Clear()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 16 | function `edraw::Report_Object::HitTest(EPOINT const&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 17 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `edraw::Multi_Entry_Attached_Report_Obj`
+
+Vtable `0x102908ed0`, 160 bytes, 1 group(s), 18 slot(s). Typeinfo: single base: `edraw::MultiPoint_Report_Obj` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `CommandOptionInterface<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::~CommandOptionInterface()` | [635](635-after-last-initializer.md) |
+| 0 (0) | 1 | function `CommandOptionInterface<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::~CommandOptionInterface()` | [635](635-after-last-initializer.md) |
+| 0 (0) | 2 | function `edraw::Multi_Entry_Attached_Report_Obj::ReportObjEquivalent(edraw::Report_Object const*) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 3 | function `edraw::Report_Object::GetBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 4 | function `edraw::Report_Object::GetBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 5 | function `edraw::Report_Object::GetDoubleBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 6 | function `edraw::Report_Object::GetDoubleBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 7 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 8 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 9 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 10 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 11 | function `edraw::Multi_Entry_Attached_Report_Obj::IsTypeInLineage(ReportObjectType) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 12 | function `edraw::Report_Object::Hilite(HILITE_TYPE) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 13 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 14 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 15 | function `edraw::Report_Object::Clear()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 16 | function `edraw::Report_Object::HitTest(EPOINT const&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 17 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `edraw::Multi_Note_Attached_Report_Obj`
+
+Vtable `0x102908f70`, 160 bytes, 1 group(s), 18 slot(s). Typeinfo: single base: `edraw::MultiPoint_Report_Obj` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `CommandOptionInterface<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::~CommandOptionInterface()` | [635](635-after-last-initializer.md) |
+| 0 (0) | 1 | function `CommandOptionInterface<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::~CommandOptionInterface()` | [635](635-after-last-initializer.md) |
+| 0 (0) | 2 | function `edraw::Multi_Note_Attached_Report_Obj::ReportObjEquivalent(edraw::Report_Object const*) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 3 | function `edraw::Report_Object::GetBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 4 | function `edraw::Report_Object::GetBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 5 | function `edraw::Report_Object::GetDoubleBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 6 | function `edraw::Report_Object::GetDoubleBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 7 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 8 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 9 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 10 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 11 | function `edraw::Multi_Note_Attached_Report_Obj::IsTypeInLineage(ReportObjectType) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 12 | function `edraw::Report_Object::Hilite(HILITE_TYPE) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 13 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 14 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 15 | function `edraw::Report_Object::Clear()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 16 | function `edraw::Report_Object::HitTest(EPOINT const&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 17 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `edraw::Multi_Lyric_Attached_Report_Obj`
+
+Vtable `0x102909010`, 160 bytes, 1 group(s), 18 slot(s). Typeinfo: single base: `edraw::MultiPoint_Report_Obj` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `CommandOptionInterface<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::~CommandOptionInterface()` | [635](635-after-last-initializer.md) |
+| 0 (0) | 1 | function `CommandOptionInterface<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::~CommandOptionInterface()` | [635](635-after-last-initializer.md) |
+| 0 (0) | 2 | function `edraw::Multi_Lyric_Attached_Report_Obj::ReportObjEquivalent(edraw::Report_Object const*) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 3 | function `edraw::Report_Object::GetBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 4 | function `edraw::Report_Object::GetBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 5 | function `edraw::Report_Object::GetDoubleBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 6 | function `edraw::Report_Object::GetDoubleBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 7 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 8 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 9 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 10 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 11 | function `edraw::Multi_Lyric_Attached_Report_Obj::IsTypeInLineage(ReportObjectType) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 12 | function `edraw::Report_Object::Hilite(HILITE_TYPE) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 13 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 14 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 15 | function `edraw::Report_Object::Clear()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 16 | function `edraw::Report_Object::HitTest(EPOINT const&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 17 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `edraw::Articulation_Object`
+
+Vtable `0x1029090b0`, 176 bytes, 1 group(s), 20 slot(s). Typeinfo: single base: `edraw::Entry_Attached_Report_Obj` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `edraw::Articulation_Object::ReportObjEquivalent(edraw::Report_Object const*) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 3 | function `edraw::Report_Object::GetBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 4 | function `edraw::Report_Object::GetBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 5 | function `edraw::Report_Object::GetDoubleBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 6 | function `edraw::Report_Object::GetDoubleBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 7 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 8 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 9 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 10 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 11 | function `edraw::Articulation_Object::IsTypeInLineage(ReportObjectType) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 12 | function `edraw::IMT_Attached_Report_Obj::Hilite(HILITE_TYPE) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 13 | function `edraw::Articulation_Object::GetObjectTool() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 14 | function `edraw::Articulation_Object::Clone() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 15 | function `edraw::Report_Object::Clear()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 16 | function `edraw::Report_Object::HitTest(EPOINT const&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 17 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 18 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 19 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `edraw::Lyric_Object`
+
+Vtable `0x102909178`, 176 bytes, 1 group(s), 20 slot(s). Typeinfo: single base: `edraw::Entry_Attached_Report_Obj` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `edraw::Lyric_Object::ReportObjEquivalent(edraw::Report_Object const*) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 3 | function `edraw::Report_Object::GetBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 4 | function `edraw::Report_Object::GetBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 5 | function `edraw::Report_Object::GetDoubleBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 6 | function `edraw::Report_Object::GetDoubleBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 7 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 8 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 9 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 10 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 11 | function `edraw::Lyric_Object::IsTypeInLineage(ReportObjectType) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 12 | function `edraw::IMT_Attached_Report_Obj::Hilite(HILITE_TYPE) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 13 | function `edraw::Lyric_Object::GetObjectTool() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 14 | function `edraw::Lyric_Object::Clone() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 15 | function `edraw::Report_Object::Clear()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 16 | function `edraw::Report_Object::HitTest(EPOINT const&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 17 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 18 | function `edraw::Lyric_Object::HiliteRect(HILITE_TYPE, Efix32BoundRect const&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 19 | function `edraw::Lyric_Object::DrawAttachmentLine(bool, UpdateRectList*, short) const` | [559](559-REPORTS.CPP.md) |
+
+</details>
+### `edraw::SlurSlice_Object`
+
+Vtable `0x102909240`, 176 bytes, 1 group(s), 20 slot(s). Typeinfo: single base: `edraw::Entry_Attached_Report_Obj` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `edraw::SlurSlice_Object::ReportObjEquivalent(edraw::Report_Object const*) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 3 | function `edraw::Report_Object::GetBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 4 | function `edraw::Report_Object::GetBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 5 | function `edraw::Report_Object::GetDoubleBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 6 | function `edraw::Report_Object::GetDoubleBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 7 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 8 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 9 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 10 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 11 | function `edraw::SlurSlice_Object::IsTypeInLineage(ReportObjectType) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 12 | function `edraw::IMT_Attached_Report_Obj::Hilite(HILITE_TYPE) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 13 | function `EnigmaCachedFile<LIBFILE>::CreateEnigmaFile(bool)` | [224](224-CCPIROTS.CPP.md) |
+| 0 (0) | 14 | function `edraw::SlurSlice_Object::Clone() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 15 | function `edraw::Report_Object::Clear()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 16 | function `edraw::Report_Object::HitTest(EPOINT const&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 17 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 18 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 19 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `edraw::Meas_Att_Ossia_Object`
+
+Vtable `0x1029092f0`, 176 bytes, 1 group(s), 20 slot(s). Typeinfo: single base: `edraw::IMT_Attached_Report_Obj` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `edraw::Meas_Att_Ossia_Object::ReportObjEquivalent(edraw::Report_Object const*) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 3 | function `edraw::Report_Object::GetBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 4 | function `edraw::Report_Object::GetBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 5 | function `edraw::Report_Object::GetDoubleBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 6 | function `edraw::Report_Object::GetDoubleBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 7 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 8 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 9 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 10 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 11 | function `edraw::Meas_Att_Ossia_Object::IsTypeInLineage(ReportObjectType) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 12 | function `edraw::IMT_Attached_Report_Obj::Hilite(HILITE_TYPE) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 13 | function `edraw::Meas_Att_Ossia_Object::GetObjectTool() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 14 | function `edraw::Meas_Att_Ossia_Object::Clone() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 15 | function `edraw::Report_Object::Clear()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 16 | function `edraw::Report_Object::HitTest(EPOINT const&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 17 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 18 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 19 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `edraw::Clef_Object`
+
+Vtable `0x1029093a0`, 176 bytes, 1 group(s), 20 slot(s). Typeinfo: single base: `edraw::IMT_Attached_Report_Obj` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `edraw::Clef_Object::ReportObjEquivalent(edraw::Report_Object const*) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 3 | function `edraw::Report_Object::GetBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 4 | function `edraw::Report_Object::GetBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 5 | function `edraw::Report_Object::GetDoubleBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 6 | function `edraw::Report_Object::GetDoubleBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 7 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 8 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 9 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 10 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 11 | function `edraw::Clef_Object::IsTypeInLineage(ReportObjectType) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 12 | function `edraw::IMT_Attached_Report_Obj::Hilite(HILITE_TYPE) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 13 | function `edraw::Clef_Object::GetObjectTool() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 14 | function `edraw::Clef_Object::Clone() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 15 | function `edraw::Report_Object::Clear()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 16 | function `edraw::Report_Object::HitTest(EPOINT const&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 17 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 18 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 19 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `edraw::Key_Sig_Object`
+
+Vtable `0x102909450`, 176 bytes, 1 group(s), 20 slot(s). Typeinfo: single base: `edraw::IMT_Attached_Report_Obj` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `edraw::Key_Sig_Object::ReportObjEquivalent(edraw::Report_Object const*) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 3 | function `edraw::Report_Object::GetBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 4 | function `edraw::Report_Object::GetBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 5 | function `edraw::Report_Object::GetDoubleBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 6 | function `edraw::Report_Object::GetDoubleBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 7 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 8 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 9 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 10 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 11 | function `edraw::Key_Sig_Object::IsTypeInLineage(ReportObjectType) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 12 | function `edraw::IMT_Attached_Report_Obj::Hilite(HILITE_TYPE) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 13 | function `edlg::STYLE_PAIR_BENDCURVE::GetType() const` | [277](277-MIDIEDIT.CPP.md) |
+| 0 (0) | 14 | function `edraw::Key_Sig_Object::Clone() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 15 | function `edraw::Report_Object::Clear()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 16 | function `edraw::Report_Object::HitTest(EPOINT const&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 17 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 18 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 19 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `edraw::Time_Sig_Object`
+
+Vtable `0x102909500`, 176 bytes, 1 group(s), 20 slot(s). Typeinfo: single base: `edraw::IMT_Attached_Report_Obj` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `edraw::Time_Sig_Object::ReportObjEquivalent(edraw::Report_Object const*) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 3 | function `edraw::Report_Object::GetBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 4 | function `edraw::Report_Object::GetBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 5 | function `edraw::Report_Object::GetDoubleBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 6 | function `edraw::Report_Object::GetDoubleBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 7 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 8 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 9 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 10 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 11 | function `edraw::Time_Sig_Object::IsTypeInLineage(ReportObjectType) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 12 | function `edraw::IMT_Attached_Report_Obj::Hilite(HILITE_TYPE) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 13 | function `edraw::Time_Sig_Object::GetObjectTool() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 14 | function `edraw::Time_Sig_Object::Clone() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 15 | function `edraw::Report_Object::Clear()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 16 | function `edraw::Report_Object::HitTest(EPOINT const&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 17 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 18 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 19 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `edraw::Repeat_Object`
+
+Vtable `0x1029095b0`, 176 bytes, 1 group(s), 20 slot(s). Typeinfo: single base: `edraw::IMT_Attached_Report_Obj` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `edraw::Repeat_Object::ReportObjEquivalent(edraw::Report_Object const*) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 3 | function `edraw::Report_Object::GetBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 4 | function `edraw::Report_Object::GetBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 5 | function `edraw::Report_Object::GetDoubleBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 6 | function `edraw::Report_Object::GetDoubleBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 7 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 8 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 9 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 10 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 11 | function `edraw::Repeat_Object::IsTypeInLineage(ReportObjectType) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 12 | function `edraw::IMT_Attached_Report_Obj::Hilite(HILITE_TYPE) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 13 | function `edraw::Group_Repeat_Object::GetObjectTool() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 14 | function `edraw::Repeat_Object::Clone() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 15 | function `edraw::Report_Object::Clear()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 16 | function `edraw::Report_Object::HitTest(EPOINT const&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 17 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 18 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 19 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `edraw::Meas_Att_Text_Object`
+
+Vtable `0x102909660`, 176 bytes, 1 group(s), 20 slot(s). Typeinfo: single base: `edraw::IMT_Attached_Report_Obj` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `edraw::Meas_Att_Text_Object::ReportObjEquivalent(edraw::Report_Object const*) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 3 | function `edraw::Report_Object::GetBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 4 | function `edraw::Report_Object::GetBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 5 | function `edraw::Report_Object::GetDoubleBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 6 | function `edraw::Report_Object::GetDoubleBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 7 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 8 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 9 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 10 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 11 | function `edraw::Meas_Att_Text_Object::IsTypeInLineage(ReportObjectType) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 12 | function `edraw::IMT_Attached_Report_Obj::Hilite(HILITE_TYPE) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 13 | function `edraw::Meas_Att_Text_Object::GetObjectTool() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 14 | function `edraw::Meas_Att_Text_Object::Clone() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 15 | function `edraw::Report_Object::Clear()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 16 | function `edraw::Report_Object::HitTest(EPOINT const&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 17 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 18 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 19 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `edraw::Chord_Object`
+
+Vtable `0x102909710`, 192 bytes, 1 group(s), 22 slot(s). Typeinfo: single base: `edraw::Beat_Attached_Object` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `edraw::Chord_Object::ReportObjEquivalent(edraw::Report_Object const*) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 3 | function `edraw::Report_Object::GetBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 4 | function `edraw::Report_Object::GetBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 5 | function `edraw::Report_Object::GetDoubleBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 6 | function `edraw::Report_Object::GetDoubleBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 7 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 8 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 9 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 10 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 11 | function `edraw::Chord_Object::IsTypeInLineage(ReportObjectType) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 12 | function `edraw::IMT_Attached_Report_Obj::Hilite(HILITE_TYPE) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 13 | function `edraw::Chord_Object::GetObjectTool() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 14 | function `edraw::Chord_Object::Clone() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 15 | function `edraw::Report_Object::Clear()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 16 | function `edraw::Report_Object::HitTest(EPOINT const&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 17 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 18 | function `edraw::Chord_Object::HiliteRect(HILITE_TYPE, Efix32BoundRect const&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 19 | function `edraw::Chord_Object::DrawAttachmentLine(bool, UpdateRectList*, short) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 20 | function `edraw::Chord_Object::UpdateObjectPositionAndAttachment(short, int) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 21 | function `edraw::Chord_Object::DeleteActualObjectAndUpdateMeasFlag()` | [559](559-REPORTS.CPP.md) |
+
+</details>
+### `edraw::Fretboard_Object`
+
+Vtable `0x1029097d0`, 192 bytes, 1 group(s), 22 slot(s). Typeinfo: single base: `edraw::Beat_Attached_Object` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `edraw::Fretboard_Object::ReportObjEquivalent(edraw::Report_Object const*) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 3 | function `edraw::Report_Object::GetBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 4 | function `edraw::Report_Object::GetBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 5 | function `edraw::Report_Object::GetDoubleBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 6 | function `edraw::Report_Object::GetDoubleBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 7 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 8 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 9 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 10 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 11 | function `edraw::Fretboard_Object::IsTypeInLineage(ReportObjectType) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 12 | function `edraw::IMT_Attached_Report_Obj::Hilite(HILITE_TYPE) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 13 | function `edraw::Chord_Object::GetObjectTool() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 14 | function `edraw::Fretboard_Object::Clone() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 15 | function `edraw::Report_Object::Clear()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 16 | function `edraw::Report_Object::HitTest(EPOINT const&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 17 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 18 | function `edraw::Fretboard_Object::HiliteRect(HILITE_TYPE, Efix32BoundRect const&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 19 | function `edraw::Fretboard_Object::DrawAttachmentLine(bool, UpdateRectList*, short) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 20 | function `edraw::Fretboard_Object::UpdateObjectPositionAndAttachment(short, int) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 21 | function `edraw::Fretboard_Object::DeleteActualObjectAndUpdateMeasFlag()` | [559](559-REPORTS.CPP.md) |
+
+</details>
+### `edraw::Meas_Att_Smartshape_Object`
+
+Vtable `0x102909890`, 192 bytes, 2 group(s), 20 slot(s). Typeinfo: multiple or virtual bases (2): `edraw::Multi_IMT_Attached_Report_Obj` (public, offset 0), `edraw::Smartshape_Object` (public, offset 56).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `edraw::Meas_Att_Smartshape_Object::~Meas_Att_Smartshape_Object()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 1 | function `edraw::Meas_Att_Smartshape_Object::~Meas_Att_Smartshape_Object()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 2 | function `edraw::Meas_Att_Smartshape_Object::ReportObjEquivalent(edraw::Report_Object const*) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 3 | function `edraw::Report_Object::GetBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 4 | function `edraw::Report_Object::GetBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 5 | function `edraw::Report_Object::GetDoubleBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 6 | function `edraw::Report_Object::GetDoubleBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 7 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 8 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 9 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 10 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 11 | function `edraw::Meas_Att_Smartshape_Object::IsTypeInLineage(ReportObjectType) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 12 | function `edraw::Meas_Att_Smartshape_Object::Hilite(HILITE_TYPE) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 13 | function `edraw::Meas_Att_Smartshape_Object::GetObjectTool() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 14 | function `edraw::Meas_Att_Smartshape_Object::Clone() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 15 | function `edraw::Report_Object::Clear()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 16 | function `edraw::Report_Object::HitTest(EPOINT const&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 17 | function `edraw::Meas_Att_Smartshape_Object::DrawAttachmentLines(UpdateRectList*, bool) const` | [559](559-REPORTS.CPP.md) |
+| 1 (56) | 0 | function `non-virtual thunk to edraw::Lyric_Att_Smartshape_Object::~Lyric_Att_Smartshape_Object()` | [559](559-REPORTS.CPP.md) |
+| 1 (56) | 1 | function `non-virtual thunk to edraw::Meas_Att_Smartshape_Object::~Meas_Att_Smartshape_Object()` | [559](559-REPORTS.CPP.md) |
+
+</details>
+### `edraw::Entry_Att_Smartshape_Object`
+
+Vtable `0x102909950`, 192 bytes, 2 group(s), 20 slot(s). Typeinfo: multiple or virtual bases (2): `edraw::Multi_Entry_Attached_Report_Obj` (public, offset 0), `edraw::Smartshape_Object` (public, offset 64).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `edraw::Entry_Att_Smartshape_Object::~Entry_Att_Smartshape_Object()` | [563](563-EESEARCH.CPP.md) |
+| 0 (0) | 1 | function `edraw::Entry_Att_Smartshape_Object::~Entry_Att_Smartshape_Object()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 2 | function `edraw::Entry_Att_Smartshape_Object::ReportObjEquivalent(edraw::Report_Object const*) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 3 | function `edraw::Report_Object::GetBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 4 | function `edraw::Report_Object::GetBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 5 | function `edraw::Report_Object::GetDoubleBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 6 | function `edraw::Report_Object::GetDoubleBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 7 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 8 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 9 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 10 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 11 | function `edraw::Entry_Att_Smartshape_Object::IsTypeInLineage(ReportObjectType) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 12 | function `edraw::Report_Object::Hilite(HILITE_TYPE) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 13 | function `edraw::Entry_Att_Smartshape_Object::GetObjectTool() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 14 | function `edraw::Entry_Att_Smartshape_Object::Clone() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 15 | function `edraw::Report_Object::Clear()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 16 | function `edraw::Report_Object::HitTest(EPOINT const&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 17 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 1 (64) | 0 | function `non-virtual thunk to edraw::Entry_Att_Smartshape_Object::~Entry_Att_Smartshape_Object()` | [559](559-REPORTS.CPP.md) |
+| 1 (64) | 1 | function `non-virtual thunk to edraw::Entry_Att_Smartshape_Object::~Entry_Att_Smartshape_Object()` | [559](559-REPORTS.CPP.md) |
+
+</details>
+### `edraw::Note_Att_Smartshape_Object`
+
+Vtable `0x102909a10`, 192 bytes, 2 group(s), 20 slot(s). Typeinfo: multiple or virtual bases (2): `edraw::Multi_Note_Attached_Report_Obj` (public, offset 0), `edraw::Smartshape_Object` (public, offset 72).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `edraw::Lyric_Att_Smartshape_Object::~Lyric_Att_Smartshape_Object()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 1 | function `edraw::Lyric_Att_Smartshape_Object::~Lyric_Att_Smartshape_Object()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 2 | function `edraw::Note_Att_Smartshape_Object::ReportObjEquivalent(edraw::Report_Object const*) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 3 | function `edraw::Report_Object::GetBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 4 | function `edraw::Report_Object::GetBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 5 | function `edraw::Report_Object::GetDoubleBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 6 | function `edraw::Report_Object::GetDoubleBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 7 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 8 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 9 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 10 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 11 | function `edraw::Note_Att_Smartshape_Object::IsTypeInLineage(ReportObjectType) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 12 | function `edraw::Report_Object::Hilite(HILITE_TYPE) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 13 | function `edraw::Lyric_Att_Smartshape_Object::GetObjectTool() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 14 | function `edraw::Note_Att_Smartshape_Object::Clone() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 15 | function `edraw::Report_Object::Clear()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 16 | function `edraw::Report_Object::HitTest(EPOINT const&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 17 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 1 (72) | 0 | function `non-virtual thunk to edraw::Lyric_Att_Smartshape_Object::~Lyric_Att_Smartshape_Object()` | [559](559-REPORTS.CPP.md) |
+| 1 (72) | 1 | function `non-virtual thunk to edraw::Lyric_Att_Smartshape_Object::~Lyric_Att_Smartshape_Object()` | [559](559-REPORTS.CPP.md) |
+
+</details>
+### `edraw::Lyric_Att_Smartshape_Object`
+
+Vtable `0x102909ad0`, 192 bytes, 2 group(s), 20 slot(s). Typeinfo: multiple or virtual bases (2): `edraw::Multi_Lyric_Attached_Report_Obj` (public, offset 0), `edraw::Smartshape_Object` (public, offset 72).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `edraw::Lyric_Att_Smartshape_Object::~Lyric_Att_Smartshape_Object()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 1 | function `edraw::Lyric_Att_Smartshape_Object::~Lyric_Att_Smartshape_Object()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 2 | function `edraw::Lyric_Att_Smartshape_Object::ReportObjEquivalent(edraw::Report_Object const*) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 3 | function `edraw::Report_Object::GetBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 4 | function `edraw::Report_Object::GetBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 5 | function `edraw::Report_Object::GetDoubleBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 6 | function `edraw::Report_Object::GetDoubleBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 7 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 8 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 9 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 10 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 11 | function `edraw::Lyric_Att_Smartshape_Object::IsTypeInLineage(ReportObjectType) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 12 | function `edraw::Report_Object::Hilite(HILITE_TYPE) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 13 | function `edraw::Lyric_Att_Smartshape_Object::GetObjectTool() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 14 | function `edraw::Lyric_Att_Smartshape_Object::Clone() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 15 | function `edraw::Report_Object::Clear()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 16 | function `edraw::Report_Object::HitTest(EPOINT const&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 17 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 1 (72) | 0 | function `non-virtual thunk to edraw::Lyric_Att_Smartshape_Object::~Lyric_Att_Smartshape_Object()` | [559](559-REPORTS.CPP.md) |
+| 1 (72) | 1 | function `non-virtual thunk to edraw::Lyric_Att_Smartshape_Object::~Lyric_Att_Smartshape_Object()` | [559](559-REPORTS.CPP.md) |
+
+</details>
+### `edraw::Tuplet_Object`
+
+Vtable `0x102909b90`, 160 bytes, 1 group(s), 18 slot(s). Typeinfo: single base: `edraw::Multi_Entry_Attached_Report_Obj` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `edraw::Tuplet_Object::ReportObjEquivalent(edraw::Report_Object const*) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 3 | function `edraw::Report_Object::GetBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 4 | function `edraw::Report_Object::GetBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 5 | function `edraw::Report_Object::GetDoubleBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 6 | function `edraw::Report_Object::GetDoubleBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 7 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 8 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 9 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 10 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 11 | function `edraw::Tuplet_Object::IsTypeInLineage(ReportObjectType) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 12 | function `edraw::Report_Object::Hilite(HILITE_TYPE) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 13 | function `edraw::Tuplet_Object::GetObjectTool() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 14 | function `edraw::Tuplet_Object::Clone() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 15 | function `edraw::Report_Object::Clear()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 16 | function `edraw::Report_Object::HitTest(EPOINT const&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 17 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `edraw::Tie_Object`
+
+Vtable `0x102909c30`, 160 bytes, 1 group(s), 18 slot(s). Typeinfo: single base: `edraw::Multi_Note_Attached_Report_Obj` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `edraw::Tie_Object::ReportObjEquivalent(edraw::Report_Object const*) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 3 | function `edraw::Report_Object::GetBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 4 | function `edraw::Report_Object::GetBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 5 | function `edraw::Report_Object::GetDoubleBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 6 | function `edraw::Report_Object::GetDoubleBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 7 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 8 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 9 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 10 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 11 | function `edraw::Tie_Object::IsTypeInLineage(ReportObjectType) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 12 | function `edraw::Report_Object::Hilite(HILITE_TYPE) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 13 | function `edraw::Tie_Object::GetObjectTool() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 14 | function `edraw::Tie_Object::Clone() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 15 | function `edraw::Report_Object::Clear()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 16 | function `edraw::Report_Object::HitTest(EPOINT const&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 17 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `edraw::Group_Repeat_Object`
+
+Vtable `0x102909cd0`, 160 bytes, 1 group(s), 18 slot(s). Typeinfo: single base: `edraw::Multi_Inst_Attached_Report_Obj` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `edraw::Group_Repeat_Object::ReportObjEquivalent(edraw::Report_Object const*) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 3 | function `edraw::Report_Object::GetBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 4 | function `edraw::Report_Object::GetBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 5 | function `edraw::Report_Object::GetDoubleBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 6 | function `edraw::Report_Object::GetDoubleBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 7 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 8 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 9 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 10 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 11 | function `edraw::Group_Repeat_Object::IsTypeInLineage(ReportObjectType) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 12 | function `edraw::Report_Object::Hilite(HILITE_TYPE) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 13 | function `edraw::Group_Repeat_Object::GetObjectTool() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 14 | function `edraw::Group_Repeat_Object::Clone() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 15 | function `edraw::Report_Object::Clear()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 16 | function `edraw::Report_Object::HitTest(EPOINT const&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 17 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `edraw::Group_Name_Object`
+
+Vtable `0x102909d70`, 160 bytes, 1 group(s), 18 slot(s). Typeinfo: single base: `edraw::Multi_Inst_Attached_Report_Obj` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `edraw::Group_Name_Object::ReportObjEquivalent(edraw::Report_Object const*) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 3 | function `edraw::Report_Object::GetBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 4 | function `edraw::Report_Object::GetBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 5 | function `edraw::Report_Object::GetDoubleBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 6 | function `edraw::Report_Object::GetDoubleBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 7 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 8 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 9 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 10 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 11 | function `edraw::Group_Name_Object::IsTypeInLineage(ReportObjectType) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 12 | function `edraw::Report_Object::Hilite(HILITE_TYPE) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 13 | function `Attacher::OnPage(short, short) const` | [84](084-AudioInputSignalProcessor.cpp.md) |
+| 0 (0) | 14 | function `edraw::Group_Name_Object::Clone() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 15 | function `edraw::Report_Object::Clear()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 16 | function `edraw::Report_Object::HitTest(EPOINT const&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 17 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `edraw::Group_Bracket_Object`
+
+Vtable `0x102909e10`, 160 bytes, 1 group(s), 18 slot(s). Typeinfo: single base: `edraw::Multi_Inst_Attached_Report_Obj` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `edraw::Group_Bracket_Object::ReportObjEquivalent(edraw::Report_Object const*) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 3 | function `edraw::Report_Object::GetBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 4 | function `edraw::Report_Object::GetBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 5 | function `edraw::Report_Object::GetDoubleBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 6 | function `edraw::Report_Object::GetDoubleBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 7 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 8 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 9 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 10 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 11 | function `edraw::Group_Bracket_Object::IsTypeInLineage(ReportObjectType) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 12 | function `edraw::Report_Object::Hilite(HILITE_TYPE) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 13 | function `Attacher::OnPage(short, short) const` | [84](084-AudioInputSignalProcessor.cpp.md) |
+| 0 (0) | 14 | function `edraw::Group_Bracket_Object::Clone() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 15 | function `edraw::Report_Object::Clear()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 16 | function `edraw::Report_Object::HitTest(EPOINT const&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 17 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `edraw::Page_Object`
+
+Vtable `0x102909eb0`, 160 bytes, 1 group(s), 18 slot(s). Typeinfo: single base: `edraw::Report_Object` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `edraw::Page_Object::ReportObjEquivalent(edraw::Report_Object const*) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 3 | function `edraw::Report_Object::GetBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 4 | function `edraw::Report_Object::GetBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 5 | function `edraw::Report_Object::GetDoubleBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 6 | function `edraw::Report_Object::GetDoubleBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 7 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 8 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 9 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 10 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 11 | function `edraw::Page_Object::IsTypeInLineage(ReportObjectType) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 12 | function `edraw::Report_Object::Hilite(HILITE_TYPE) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 13 | function `edraw::Page_Object::GetObjectTool() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 14 | function `edraw::Page_Object::Clone() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 15 | function `edraw::Report_Object::Clear()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 16 | function `edraw::Report_Object::HitTest(EPOINT const&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 17 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `edraw::Page_Att_Text_Object`
+
+Vtable `0x102909f68`, 160 bytes, 1 group(s), 18 slot(s). Typeinfo: single base: `edraw::Page_Attached_Report_Obj` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `edraw::Page_Att_Text_Object::ReportObjEquivalent(edraw::Report_Object const*) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 3 | function `edraw::Report_Object::GetBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 4 | function `edraw::Report_Object::GetBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 5 | function `edraw::Report_Object::GetDoubleBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 6 | function `edraw::Report_Object::GetDoubleBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 7 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 8 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 9 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 10 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 11 | function `edraw::Page_Att_Text_Object::IsTypeInLineage(ReportObjectType) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 12 | function `edraw::Report_Object::Hilite(HILITE_TYPE) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 13 | function `edraw::Meas_Att_Text_Object::GetObjectTool() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 14 | function `edraw::Page_Att_Text_Object::Clone() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 15 | function `edraw::Report_Object::Clear()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 16 | function `edraw::Report_Object::HitTest(EPOINT const&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 17 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `edraw::Page_Att_Ossia_Object`
+
+Vtable `0x10290a008`, 160 bytes, 1 group(s), 18 slot(s). Typeinfo: single base: `edraw::Page_Attached_Report_Obj` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `edraw::Page_Att_Ossia_Object::ReportObjEquivalent(edraw::Report_Object const*) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 3 | function `edraw::Report_Object::GetBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 4 | function `edraw::Report_Object::GetBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 5 | function `edraw::Report_Object::GetDoubleBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 6 | function `edraw::Report_Object::GetDoubleBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 7 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 8 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 9 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 10 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 11 | function `edraw::Page_Att_Ossia_Object::IsTypeInLineage(ReportObjectType) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 12 | function `edraw::Report_Object::Hilite(HILITE_TYPE) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 13 | function `edraw::Meas_Att_Ossia_Object::GetObjectTool() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 14 | function `edraw::Page_Att_Ossia_Object::Clone() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 15 | function `edraw::Report_Object::Clear()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 16 | function `edraw::Report_Object::HitTest(EPOINT const&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 17 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `edraw::StaffName_Object`
+
+Vtable `0x10290a0a8`, 160 bytes, 1 group(s), 18 slot(s). Typeinfo: single base: `edraw::Report_Object` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `edraw::StaffName_Object::ReportObjEquivalent(edraw::Report_Object const*) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 3 | function `edraw::Report_Object::GetBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 4 | function `edraw::Report_Object::GetBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 5 | function `edraw::Report_Object::GetDoubleBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 6 | function `edraw::Report_Object::GetDoubleBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 7 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 8 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 9 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 10 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 11 | function `edraw::StaffName_Object::IsTypeInLineage(ReportObjectType) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 12 | function `edraw::Report_Object::Hilite(HILITE_TYPE) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 13 | function `Attacher::OnPage(short, short) const` | [84](084-AudioInputSignalProcessor.cpp.md) |
+| 0 (0) | 14 | function `edraw::StaffName_Object::Clone() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 15 | function `edraw::Report_Object::Clear()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 16 | function `edraw::Report_Object::HitTest(EPOINT const&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 17 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `edraw::Beat_Attached_Object`
+
+Vtable `0x10290a160`, 192 bytes, 1 group(s), 22 slot(s). Typeinfo: single base: `edraw::IMT_Attached_Report_Obj` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `CommandOptionInterface<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::~CommandOptionInterface()` | [635](635-after-last-initializer.md) |
+| 0 (0) | 1 | function `CommandOptionInterface<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::~CommandOptionInterface()` | [635](635-after-last-initializer.md) |
+| 0 (0) | 2 | function `edraw::IMT_Attached_Report_Obj::ReportObjEquivalent(edraw::Report_Object const*) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 3 | function `edraw::Report_Object::GetBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 4 | function `edraw::Report_Object::GetBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 5 | function `edraw::Report_Object::GetDoubleBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 6 | function `edraw::Report_Object::GetDoubleBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 7 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 8 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 9 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 10 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 11 | function `edraw::Beat_Attached_Object::IsTypeInLineage(ReportObjectType) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 12 | function `edraw::IMT_Attached_Report_Obj::Hilite(HILITE_TYPE) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 13 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 14 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 15 | function `edraw::Report_Object::Clear()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 16 | function `edraw::Report_Object::HitTest(EPOINT const&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 17 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 18 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 19 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 20 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 21 | external `___cxa_pure_virtual` |  |
+
+</details>
+### `FinVector<edraw::Tie_Object>`
+
+Vtable `0x10290a220`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<edraw::Tie_Object>::~FinVector()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 1 | function `FinVector<edraw::Tie_Object>::~FinVector()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 2 | function `FinVector<edraw::Tie_Object>::SetSize(int)` | [559](559-REPORTS.CPP.md) |
+
+</details>
+### `FinVector<edraw::Group_Bracket_Object>`
+
+Vtable `0x10290a258`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<edraw::Group_Bracket_Object>::~FinVector()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 1 | function `FinVector<edraw::Group_Bracket_Object>::~FinVector()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 2 | function `FinVector<edraw::Group_Bracket_Object>::SetSize(int)` | [559](559-REPORTS.CPP.md) |
+
+</details>
+### `FinVector<edraw::Tuplet_Object>`
+
+Vtable `0x10290a290`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<edraw::Tuplet_Object>::~FinVector()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 1 | function `FinVector<edraw::Tuplet_Object>::~FinVector()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 2 | function `FinVector<edraw::Tuplet_Object>::SetSize(int)` | [559](559-REPORTS.CPP.md) |
+
+</details>
+### `FinVector<edraw::Meas_Att_Smartshape_Object>`
+
+Vtable `0x10290a2c8`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<edraw::Meas_Att_Smartshape_Object>::~FinVector()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 1 | function `FinVector<edraw::Meas_Att_Smartshape_Object>::~FinVector()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 2 | function `FinVector<edraw::Meas_Att_Smartshape_Object>::SetSize(int)` | [559](559-REPORTS.CPP.md) |
+
+</details>
+### `FinVector<edraw::Clef_Object>`
+
+Vtable `0x10290a300`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<edraw::Clef_Object>::~FinVector()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 1 | function `FinVector<edraw::Clef_Object>::~FinVector()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 2 | function `FinVector<edraw::Clef_Object>::SetSize(int)` | [559](559-REPORTS.CPP.md) |
+
+</details>
+### `FinVector<edraw::Key_Sig_Object>`
+
+Vtable `0x10290a338`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<edraw::Key_Sig_Object>::~FinVector()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 1 | function `FinVector<edraw::Key_Sig_Object>::~FinVector()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 2 | function `FinVector<edraw::Key_Sig_Object>::SetSize(int)` | [559](559-REPORTS.CPP.md) |
+
+</details>
+### `FinVector<edraw::Time_Sig_Object>`
+
+Vtable `0x10290a370`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<edraw::Time_Sig_Object>::~FinVector()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 1 | function `FinVector<edraw::Time_Sig_Object>::~FinVector()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 2 | function `FinVector<edraw::Time_Sig_Object>::SetSize(int)` | [559](559-REPORTS.CPP.md) |
+
+</details>
+### `FinVector<edraw::Repeat_Object>`
+
+Vtable `0x10290a3a8`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<edraw::Repeat_Object>::~FinVector()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 1 | function `FinVector<edraw::Repeat_Object>::~FinVector()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 2 | function `FinVector<edraw::Repeat_Object>::SetSize(int)` | [559](559-REPORTS.CPP.md) |
+
+</details>
+### `FinVector<edraw::Meas_Att_Text_Object>`
+
+Vtable `0x10290a3e0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<edraw::Meas_Att_Text_Object>::~FinVector()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 1 | function `FinVector<edraw::Meas_Att_Text_Object>::~FinVector()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 2 | function `FinVector<edraw::Meas_Att_Text_Object>::SetSize(int)` | [559](559-REPORTS.CPP.md) |
+
+</details>
+### `FinVector<edraw::Meas_Att_Ossia_Object>`
+
+Vtable `0x10290a418`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<edraw::Meas_Att_Ossia_Object>::~FinVector()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 1 | function `FinVector<edraw::Meas_Att_Ossia_Object>::~FinVector()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 2 | function `FinVector<edraw::Meas_Att_Ossia_Object>::SetSize(int)` | [559](559-REPORTS.CPP.md) |
+
+</details>
+### `FinVector<edraw::Expression_Object>`
+
+Vtable `0x10290a450`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<edraw::Expression_Object>::~FinVector()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 1 | function `FinVector<edraw::Expression_Object>::~FinVector()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 2 | function `FinVector<edraw::Expression_Object>::SetSize(int)` | [559](559-REPORTS.CPP.md) |
+
+</details>
+### `FinVector<edraw::Meas_Number_Object>`
+
+Vtable `0x10290a488`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<edraw::Meas_Number_Object>::~FinVector()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 1 | function `FinVector<edraw::Meas_Number_Object>::~FinVector()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 2 | function `FinVector<edraw::Meas_Number_Object>::SetSize(int)` | [559](559-REPORTS.CPP.md) |
+
+</details>
+### `FinVector<edraw::AudioClip_Object>`
+
+Vtable `0x10290a4c0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<edraw::AudioClip_Object>::~FinVector()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 1 | function `FinVector<edraw::AudioClip_Object>::~FinVector()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 2 | function `FinVector<edraw::AudioClip_Object>::SetSize(int)` | [559](559-REPORTS.CPP.md) |
+
+</details>
+### `FinVector<edraw::Chord_Object>`
+
+Vtable `0x10290a4f8`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<edraw::Chord_Object>::~FinVector()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 1 | function `FinVector<edraw::Chord_Object>::~FinVector()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 2 | function `FinVector<edraw::Chord_Object>::SetSize(int)` | [559](559-REPORTS.CPP.md) |
+
+</details>
+### `FinVector<edraw::Entry_Att_Smartshape_Object>`
+
+Vtable `0x10290a530`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<edraw::Entry_Att_Smartshape_Object>::~FinVector()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 1 | function `FinVector<edraw::Entry_Att_Smartshape_Object>::~FinVector()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 2 | function `FinVector<edraw::Entry_Att_Smartshape_Object>::SetSize(int)` | [559](559-REPORTS.CPP.md) |
+
+</details>
+### `FinVector<edraw::Note_Att_Smartshape_Object>`
+
+Vtable `0x10290a568`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<edraw::Note_Att_Smartshape_Object>::~FinVector()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 1 | function `FinVector<edraw::Note_Att_Smartshape_Object>::~FinVector()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 2 | function `FinVector<edraw::Note_Att_Smartshape_Object>::SetSize(int)` | [559](559-REPORTS.CPP.md) |
+
+</details>
+### `FinVector<edraw::Group_Repeat_Object>`
+
+Vtable `0x10290a5a0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<edraw::Group_Repeat_Object>::~FinVector()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 1 | function `FinVector<edraw::Group_Repeat_Object>::~FinVector()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 2 | function `FinVector<edraw::Group_Repeat_Object>::SetSize(int)` | [559](559-REPORTS.CPP.md) |
+
+</details>
+### `FinVector<edraw::Group_Name_Object>`
+
+Vtable `0x10290a5d8`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<edraw::Group_Name_Object>::~FinVector()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 1 | function `FinVector<edraw::Group_Name_Object>::~FinVector()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 2 | function `FinVector<edraw::Group_Name_Object>::SetSize(int)` | [559](559-REPORTS.CPP.md) |
+
+</details>
+### `FinVector<edraw::Page_Att_Text_Object>`
+
+Vtable `0x10290a610`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<edraw::Page_Att_Text_Object>::~FinVector()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 1 | function `FinVector<edraw::Page_Att_Text_Object>::~FinVector()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 2 | function `FinVector<edraw::Page_Att_Text_Object>::SetSize(int)` | [559](559-REPORTS.CPP.md) |
+
+</details>
+### `FinVector<edraw::Fretboard_Object>`
+
+Vtable `0x10290a648`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<edraw::Fretboard_Object>::~FinVector()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 1 | function `FinVector<edraw::Fretboard_Object>::~FinVector()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 2 | function `FinVector<edraw::Fretboard_Object>::SetSize(int)` | [559](559-REPORTS.CPP.md) |
+
+</details>
+### `FinVector<edraw::Lyric_Att_Smartshape_Object>`
+
+Vtable `0x10290a680`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<edraw::Lyric_Att_Smartshape_Object>::~FinVector()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 1 | function `FinVector<edraw::Lyric_Att_Smartshape_Object>::~FinVector()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 2 | function `FinVector<edraw::Lyric_Att_Smartshape_Object>::SetSize(int)` | [559](559-REPORTS.CPP.md) |
+
+</details>
+### `FinVector<edraw::Page_Att_Ossia_Object>`
+
+Vtable `0x10290a6b8`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<edraw::Page_Att_Ossia_Object>::~FinVector()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 1 | function `FinVector<edraw::Page_Att_Ossia_Object>::~FinVector()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 2 | function `FinVector<edraw::Page_Att_Ossia_Object>::SetSize(int)` | [559](559-REPORTS.CPP.md) |
+
+</details>

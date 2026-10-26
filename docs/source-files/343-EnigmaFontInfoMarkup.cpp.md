@@ -13,6 +13,9 @@
 | Linkage | hidden 43, file-local 9 |
 | Main owners | `ENIGMAFONT` 24, `std::__1` 12, `EFONTINFO` 11, `EnigmaFontInfoTags` 2, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 14 objects: function-local static 5, qualified variable 6, static member 3 |
+| Data bytes | 0 exact, plus at most 408 more |
+| Exception tables | 22 (892 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -72,3 +75,24 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x1005fb8b0` | 108 | library | hidden | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(EFONTINFO&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(EFONTINFO&, MarkupElement const&)>, void*>>>> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(EFONTINFO&, MarkupElement const&)>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(EFONTINFO&, MarkupElement const&)>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(EFONTINFO&, MarkupElement const&)>>>::__construct_node<std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>, std::__1::tuple<>>(std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>&&, std::__1::tuple<>&&)` |
 | `0x1005fb91c` | 76 | library | file-local | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(EFONTINFO&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(EFONTINFO&, MarkupElement const&)>, void*>>>>::~unique_ptr()` |
 | `0x1005fb968` | 580 | static initializer | file-local | `__GLOBAL__sub_I_EnigmaFontInfoMarkup.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102958e20` | ≤ 8 | `__DATA,__data` | qualified variable | hidden | `EFONTINFO::getEnigmaFontName` | used by code in this file only | 2 functions (`EFONTINFO::CreateEnigmaFontInfo`, `EFONTINFO::GetFontName`): read 8 at +0x0 | 1 pointer: +0x0 function `EFONTINFO::GetEnigmaFontName(short, FinUString&, edb::OtherRecClassicMgr const*)` |
+| `0x102958e28` | ≤ 8 | `__DATA,__data` | qualified variable | hidden | `EFONTINFO::setEnigmaFontName` | used by code in this file only | 1 function (`EFONTINFO::CreateEnigmaFontInfo`): read 8 at +0x0 | 1 pointer: +0x0 function `EFONTINFO::SetEnigmaFontName(short, FinUString const&)` |
+| `0x102b79cd0` | ≤ 24 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::FontNameContent` | used only by code in this file | 3 functions (`EFONTINFO::SetName`, `EFONTINFO::CreateEnigmaFontInfo`, …) | zero-filled |
+| `0x102b79ce8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::CharsetBankWin` | used only by code in this file | 2 functions (`EFONTINFO::GetMarkupText`, `__GLOBAL__sub_I_EnigmaFontInfoMarkup.cpp`) | zero-filled |
+| `0x102b79d08` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::CharsetBankMac` | used only by code in this file | 3 functions (`EFONTINFO::SetCharsetBank`, `EFONTINFO::GetMarkupText`, …) | zero-filled |
+| `0x102b79d28` | ≤ 1 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::FoundCharsetBank` | used only by code in this file | 2 functions (`EFONTINFO::SetCharsetBank`, `EFONTINFO::CreateEnigmaFontInfo`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b79d29` | ≤ 7 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::FoundName` | used only by code in this file | 2 functions (`EFONTINFO::SetName`, `EFONTINFO::CreateEnigmaFontInfo`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102bc2908` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `EnigmaFontInfoTags::instance` | used by code in this file only | 1 function (`EnigmaFontInfoTags::GetInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bc2910` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `ENIGMAFONT::markupReader` | most functions of `ENIGMAFONT` are here | 4 functions (`ENIGMAFONT::CreateFromMarkup`, `ENIGMAFONT::PopulateFromMarkup`, …) | zero-filled |
+| `0x102bc2958` | ≤ 24 | `__DATA,__common` | static member | hidden | `ENIGMAFONT::m_markupMap` | used by code in this file only | 2 functions (`ENIGMAFONT::GetEnigmaFontSetterFromTag`, `__GLOBAL__sub_I_EnigmaFontInfoMarkup.cpp`) | zero-filled |
+| `0x102bc2970` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `ENIGMAFONT::markupReaderForEfx` | most functions of `ENIGMAFONT` are here | 4 functions (`ENIGMAFONT::SetEfx`, `ENIGMAFONT::EfxFromMarkup`, …) | zero-filled |
+| `0x102bc29b8` | ≤ 24 | `__DATA,__common` | static member | hidden | `ENIGMAFONT::m_efxMap` | used by code in this file only | 2 functions (`ENIGMAFONT::GetEfxSetterFromTag`, `__GLOBAL__sub_I_EnigmaFontInfoMarkup.cpp`) | zero-filled |
+| `0x102bc29d0` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `EFONTINFO::markupReader` | lies between data placed in this file (other evidence, “most functions of `EFONTINFO` are here”, pointed to range 146) | 3 functions (`EFONTINFO::CreateEnigmaFontInfo`, `__GLOBAL__sub_I_EnigmaFontInfoMarkup.cpp`, …) | zero-filled |
+| `0x102bc2a18` | ≤ 24 | `__DATA,__common` | static member | hidden | `EFONTINFO::m_markupMap` | used by code in this file only | 2 functions (`EFONTINFO::GetEnigmaFontInfoSetterFromTag`, `__GLOBAL__sub_I_EnigmaFontInfoMarkup.cpp`) | zero-filled |

@@ -13,6 +13,10 @@
 | Linkage | hidden 32, file-local 8 |
 | Main owners | `CSfntCmapFmtFourSubtable` 9, `TEXT_STYLE_MASK` 9, `FRAMESPEC` 8, `std::__1` 5, (unqualified) 2 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 11 objects: function-local static 3, qualified variable 4, static member 1, typeinfo 1, typeinfo name 1, vtable 1 |
+| Data bytes | 131 exact, plus at most 150 more |
+| Exception tables | 14 (428 bytes) |
+| Source files in this range | at least 2: 2 copies of the file-local `std::__1::piecewise_construct` are placed here |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -60,3 +64,44 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x1004f16ac` | 76 | library | file-local | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(FRAMESPEC&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(FRAMESPEC&, MarkupElement const&)>, void*>>>>::~unique_ptr()` |
 | `0x1004f16f8` | 128 | library | file-local | `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::operator()(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` |
 | `0x1004f1778` | 184 | static initializer | file-local | `__GLOBAL__sub_I_FrameSpecMarkup.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1028671da` | 27 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for CSfntCmapFmtFourSubtable` | most functions of `CSfntCmapFmtFourSubtable` are here |  | `24CSfntCmapFmtFourSubtable` |
+| `0x1028671f5` | ≤ 37 | `__TEXT,__const` | qualified variable | file-local | `std::__1::piecewise_construct` | used only by code in this file | 3 functions (`CSfntCmapFmtFourSubtable::ReadFromStream`, `TEXT_STYLE_MASK::CopyStyle`, …) |  |
+| `0x10286721a` | ≤ 1 | `__TEXT,__const` | qualified variable | file-local | `std::__1::piecewise_construct` | used only by code in this file | 1 function (`FRAMESPEC::CreateMarkupMap`) |  |
+| `0x1028edd30` | 80 | `__DATA_CONST,__const` | vtable | hidden | `vtable for CSfntCmapFmtFourSubtable` | used by code in this file only | 3 functions (`CSfntCmapFmtFourSubtable::CSfntCmapFmtFourSubtable`, `CSfntCmapFmtFourSubtable::~CSfntCmapFmtFourSubtable`, …) | 1 group, 8 slots; see Classes |
+| `0x1028edd80` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for CSfntCmapFmtFourSubtable` | most functions of `CSfntCmapFmtFourSubtable` are here |  | single base: `CSfntCmapSubtable` (public) |
+| `0x102b758b0` | ≤ 1 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::FoundEndEntry` | used only by code in this file | 2 functions (`FRAMESPEC::SetEndEntry`, `FRAMESPEC::CreateFrameSpec`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b758b1` | ≤ 1 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::FoundStartEntry` | used only by code in this file | 2 functions (`FRAMESPEC::SetStartEntry`, `FRAMESPEC::CreateFrameSpec`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b758b2` | ≤ 6 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::FoundStartTime` | used only by code in this file | 2 functions (`FRAMESPEC::SetStartTime`, `FRAMESPEC::CreateFrameSpec`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102bc1a98` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `FrameSpecTags::instance` | used by code in this file only | 1 function (`FrameSpecTags::GetInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bc1aa0` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `FRAMESPEC::markupReader` | most functions of `FRAMESPEC` are here | 3 functions (`FRAMESPEC::CreateFrameSpec`, `__GLOBAL__sub_I_FrameSpecMarkup.cpp`, …) | zero-filled |
+| `0x102bc1ae8` | ≤ 24 | `__DATA,__common` | static member | hidden | `FRAMESPEC::m_markupMap` | used by code in this file only | 2 functions (`FRAMESPEC::GetFrameSpecSetterFromTag`, `__GLOBAL__sub_I_FrameSpecMarkup.cpp`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `CSfntCmapFmtFourSubtable`
+
+Vtable `0x1028edd30`, 80 bytes, 1 group(s), 8 slot(s). Typeinfo: single base: `CSfntCmapSubtable` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `CSfntCmapFmtFourSubtable::~CSfntCmapFmtFourSubtable()` | [292](292-FrameSpecMarkup.cpp.md) |
+| 0 (0) | 1 | function `CSfntCmapFmtFourSubtable::~CSfntCmapFmtFourSubtable()` | [292](292-FrameSpecMarkup.cpp.md) |
+| 0 (0) | 2 | function `CSfntCmapFmtFourSubtable::FindMappedGlyphIndex(unsigned short, unsigned short, unsigned short, unsigned short&, unsigned short) const` | [292](292-FrameSpecMarkup.cpp.md) |
+| 0 (0) | 3 | function `CSfntCmapFmtFourSubtable::MapCharsToGlyphs(std::__1::vector<unsigned char, std::__1::allocator<unsigned char>> const&, std::__1::vector<unsigned short, std::__1::allocator<unsigned short>>&) const` | [292](292-FrameSpecMarkup.cpp.md) |
+| 0 (0) | 4 | function `CSfntCmapFmtFourSubtable::MapCharsToGlyphs(std::__1::vector<unsigned short, std::__1::allocator<unsigned short>> const&, std::__1::vector<unsigned short, std::__1::allocator<unsigned short>>&) const` | [292](292-FrameSpecMarkup.cpp.md) |
+| 0 (0) | 5 | function `CSfntCmapFmtFourSubtable::MapCharsToGlyphs(std::__1::set<unsigned short, std::__1::less<unsigned short>, std::__1::allocator<unsigned short>> const&, std::__1::set<unsigned short, std::__1::less<unsigned short>, std::__1::allocator<unsigned short>>&) const` | [292](292-FrameSpecMarkup.cpp.md) |
+| 0 (0) | 6 | function `CSfntCmapFmtFourSubtable::DumpTable()` | [292](292-FrameSpecMarkup.cpp.md) |
+| 0 (0) | 7 | function `CSfntCmapFmtFourSubtable::ReadFromStream(CStream*)` | [292](292-FrameSpecMarkup.cpp.md) |
+
+</details>

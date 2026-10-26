@@ -13,6 +13,9 @@
 | Linkage | hidden 97, file-local 14 |
 | Main owners | (unqualified) 32, `EMASKTAGS` 7, `SmartShapeEntryTransferLog` 5, `CopyNoteAccidentalAlterations` 5, `CopyNoteCrossStaff` 5 |
 | Cold parts at the end of the code | 4 (144 bytes) |
+| Data placed here | 69 objects: file-local static 24, typeinfo 15, typeinfo name 15, vtable 15 |
+| Data bytes | 1,650 exact, plus at most 408 more |
+| Exception tables | 13 (1,160 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -136,9 +139,328 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b19cf4` | 36 | cold clone | file-local | `edit_eEnts(FINREGION const&, ENTACTION const&, short) (.cold.1)`<br>part of `0x10080bc48` |
 | `0x100b19d18` | 36 | cold clone | file-local | `edit_eEnts(FINREGION const&, ENTACTION const&, short) (.cold.2)`<br>part of `0x10080bc48` |
 | `0x100b19d3c` | 36 | cold clone | file-local | `DeleteGFHOLD(FINREGION const&, bool, bool, bool) (.cold.1)`<br>part of `0x10080ced4` |
 | `0x100b19d60` | 36 | cold clone | file-local | `DeleteGFHOLD(FINREGION const&, bool, bool, bool) (.cold.2)`<br>part of `0x10080ced4` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1028715a6` | 40 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<SmartShapeEntryLogElement>` | most functions of `FinVector<SmartShapeEntryLogElement>` are here |  | `9FinVectorI25SmartShapeEntryLogElementE` |
+| `0x1028715ce` | 19 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for CopyNotePerfData` | most functions of `CopyNotePerfData` are here |  | `16CopyNotePerfData` |
+| `0x1028715e1` | 18 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for CopyNoteDetails` | most functions of `CopyNoteDetails` are here |  | `15CopyNoteDetails` |
+| `0x1028715f3` | 19 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for EntnumNoteIDPair` | lies between data placed in this file (other evidence, “most functions of `EntnumNoteIDPair` are here”, pointed to range 72) |  | `16EntnumNoteIDPair` |
+| `0x102871606` | 22 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for CopyNoteAlterations` | most functions of `CopyNoteAlterations` are here |  | `19CopyNoteAlterations` |
+| `0x10287161c` | 32 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for CopyNoteAccidentalAlterations` | most functions of `CopyNoteAccidentalAlterations` are here |  | `29CopyNoteAccidentalAlterations` |
+| `0x10287163c` | 25 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for CopyNoteTabAlterations` | most functions of `CopyNoteTabAlterations` are here |  | `22CopyNoteTabAlterations` |
+| `0x102871656` | 21 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for CopyNoteCrossStaff` | most functions of `CopyNoteCrossStaff` are here |  | `18CopyNoteCrossStaff` |
+| `0x10287166b` | 25 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for CopyNoteTieAlterations` | most functions of `CopyNoteTieAlterations` are here |  | `22CopyNoteTieAlterations` |
+| `0x102871684` | 20 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for CopyNoteDotOffset` | most functions of `CopyNoteDotOffset` are here |  | `17CopyNoteDotOffset` |
+| `0x102871698` | 25 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for CopyPercussionNoteCode` | most functions of `CopyPercussionNoteCode` are here |  | `22CopyPercussionNoteCode` |
+| `0x1028716b1` | 29 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for PercussionTransposeResults` | most functions of `PercussionTransposeResults` are here |  | `26PercussionTransposeResults` |
+| `0x1028716ce` | 31 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<MeasMarkListItem>` | most functions of `FinVector<MeasMarkListItem>` are here |  | `9FinVectorI16MeasMarkListItemE` |
+| `0x1028716ed` | 37 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<MassEditSmartShapeInfo>` | most functions of `FinVector<MassEditSmartShapeInfo>` are here |  | `9FinVectorI22MassEditSmartShapeInfoE` |
+| `0x102871712` | 39 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<MassEditInstMeasExprInfo>` | most functions of `FinVector<MassEditInstMeasExprInfo>` are here |  | `9FinVectorI24MassEditInstMeasExprInfoE` |
+| `0x102901d70` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<SmartShapeEntryLogElement>` | used by code in this file only | 4 functions (`SmartShapeEntryTransferLog::~SmartShapeEntryTransferLog`, `FinVector<SmartShapeEntryLogElement>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x102901d98` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<SmartShapeEntryLogElement>` | most functions of `FinVector<SmartShapeEntryLogElement>` are here |  | no base |
+| `0x102901da8` | 80 | `__DATA_CONST,__const` | vtable | hidden | `vtable for CopyNotePerfData` | used by code in this file only | 1 function (`CopyTGFDetails`) | 1 group, 8 slots; see Classes |
+| `0x102901df8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for CopyNoteDetails` | most functions of `CopyNoteDetails` are here |  | no base |
+| `0x102901e08` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for CopyNotePerfData` | most functions of `CopyNotePerfData` are here |  | single base: `CopyNoteDetails` (public) |
+| `0x102901e20` | 80 | `__DATA_CONST,__const` | vtable | hidden | `vtable for CopyNoteDetails` | used by code in this file only | 1 function (`CopyNoteAccidentalAlterations::~CopyNoteAccidentalAlterations`) | 1 group, 8 slots; see Classes |
+| `0x102901e70` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for EntnumNoteIDPair` | lies between data placed in this file (other evidence, “most functions of `EntnumNoteIDPair` are here”, pointed to range 72) | 3 functions (`LTGRAF::remasktgf`, `std::__1::__tree<std::__1::__value_type<EntnumNoteIDPair, EntnumNoteIDPair>, std::__1::__map_value_compare<EntnumNoteIDPair, std::__1::__value_type<EntnumNoteIDPair, EntnumNoteIDPair>, std::__1::less<EntnumNoteIDPair>, true>, std::__1::allocator<std::__1::__value_type<EntnumNoteIDPair, EntnumNoteIDPair>>>::__emplace_unique_key_args<EntnumNoteIDPair, std::__1::pair<EntnumNoteIDPair, EntnumNoteIDPair>>`, …) | 1 group, 2 slots; see Classes |
+| `0x102901e90` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for EntnumNoteIDPair` | lies between data placed in this file (other evidence, “most functions of `EntnumNoteIDPair` are here”, pointed to range 72) |  | no base |
+| `0x102901ea0` | 80 | `__DATA_CONST,__const` | vtable | hidden | `vtable for CopyNoteAlterations` | used by code in this file only | 2 functions (`CopyTGFDetails`, `NoteAlterMgr::CopyTGFDetails`) | 1 group, 8 slots; see Classes |
+| `0x102901ef0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for CopyNoteAlterations` | most functions of `CopyNoteAlterations` are here |  | single base: `CopyNoteDetails` (public) |
+| `0x102901f08` | 80 | `__DATA_CONST,__const` | vtable | hidden | `vtable for CopyNoteAccidentalAlterations` | used by code in this file only | 1 function (`CopyTGFDetails`) | 1 group, 8 slots; see Classes |
+| `0x102901f58` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for CopyNoteAccidentalAlterations` | most functions of `CopyNoteAccidentalAlterations` are here |  | single base: `CopyNoteDetails` (public) |
+| `0x102901f70` | 80 | `__DATA_CONST,__const` | vtable | hidden | `vtable for CopyNoteTabAlterations` | used by code in this file only | 1 function (`CopyTGFDetails`) | 1 group, 8 slots; see Classes |
+| `0x102901fc0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for CopyNoteTabAlterations` | most functions of `CopyNoteTabAlterations` are here |  | single base: `CopyNoteDetails` (public) |
+| `0x102901fd8` | 80 | `__DATA_CONST,__const` | vtable | hidden | `vtable for CopyNoteCrossStaff` | used by code in this file only | 1 function (`CopyTGFDetails`) | 1 group, 8 slots; see Classes |
+| `0x102902028` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for CopyNoteCrossStaff` | most functions of `CopyNoteCrossStaff` are here |  | single base: `CopyNoteDetails` (public) |
+| `0x102902040` | 80 | `__DATA_CONST,__const` | vtable | hidden | `vtable for CopyNoteTieAlterations` | used by code in this file only | 1 function (`CopyTGFDetails`) | 1 group, 8 slots; see Classes |
+| `0x102902090` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for CopyNoteTieAlterations` | most functions of `CopyNoteTieAlterations` are here |  | single base: `CopyNoteDetails` (public) |
+| `0x1029020a8` | 80 | `__DATA_CONST,__const` | vtable | hidden | `vtable for CopyNoteDotOffset` | used by code in this file only | 1 function (`CopyTGFDetails`) | 1 group, 8 slots; see Classes |
+| `0x1029020f8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for CopyNoteDotOffset` | most functions of `CopyNoteDotOffset` are here |  | single base: `CopyNoteDetails` (public) |
+| `0x102902110` | 80 | `__DATA_CONST,__const` | vtable | hidden | `vtable for CopyPercussionNoteCode` | used by code in this file only | 1 function (`PercussionNoteCodeMgr::CopyTGFDetails`) | 1 group, 8 slots; see Classes |
+| `0x102902160` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for CopyPercussionNoteCode` | most functions of `CopyPercussionNoteCode` are here |  | single base: `CopyNoteDetails` (public) |
+| `0x102902178` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for PercussionTransposeResults` | used by code in this file only | 3 functions (`edit_eEnts`, `PercussionTransposeResults::~PercussionTransposeResults`, …) | 1 group, 2 slots; see Classes |
+| `0x102902198` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for PercussionTransposeResults` | most functions of `PercussionTransposeResults` are here |  | no base |
+| `0x1029021a8` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<MeasMarkListItem>` | used by code in this file only | 3 functions (`MoveInstMeasDetails`, `FinVector<MeasMarkListItem>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1029021d0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<MeasMarkListItem>` | most functions of `FinVector<MeasMarkListItem>` are here |  | no base |
+| `0x1029021e0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<MassEditSmartShapeInfo>` | used by code in this file only | 3 functions (`CopySelectedInstMeasDetails`, `FinVector<MassEditSmartShapeInfo>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x102902208` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<MassEditSmartShapeInfo>` | most functions of `FinVector<MassEditSmartShapeInfo>` are here |  | no base |
+| `0x102902218` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<MassEditInstMeasExprInfo>` | used by code in this file only | 3 functions (`CopySelectedInstMeasDetails`, `FinVector<MassEditInstMeasExprInfo>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x102902240` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<MassEditInstMeasExprInfo>` | most functions of `FinVector<MassEditInstMeasExprInfo>` are here |  | no base |
+| `0x102b91a48` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MASSEDIT.CPP`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b91a58` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MASSEDIT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91a68` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MASSEDIT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91a78` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MASSEDIT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91a88` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MASSEDIT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91a98` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MASSEDIT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91aa8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MASSEDIT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91ab8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MASSEDIT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91ac8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MASSEDIT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91ad8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MASSEDIT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91ae8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MASSEDIT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91af8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MASSEDIT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91b08` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MASSEDIT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91b18` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MASSEDIT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91b28` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MASSEDIT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91b38` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MASSEDIT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91b48` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MASSEDIT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91b58` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MASSEDIT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91b68` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MASSEDIT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91b78` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MASSEDIT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91b88` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MASSEDIT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91b98` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MASSEDIT.CPP`) | zero-filled |
+| `0x102b91bb0` | ≤ 40 | `__DATA,__bss` | file-local static | file-local | `s_smartShapeEntryLog` | used only by code in this file | 4 functions (`CopyTGFDetails`, `BeginSSEntryTransfer`, …): read 2 at +0x0; write 2 at +0x0; write 16 at +0x8; write 16 at +0x18 | zero-filled |
+| `0x102b91bd8` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `pTheEntnumNoteIDPairMap` | used only by code in this file | 2 functions (`CopyTGFDetails`, `CopyNoteDetails::Copy`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `FinVector<SmartShapeEntryLogElement>`
+
+Vtable `0x102901d70`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<SmartShapeEntryLogElement>::~FinVector()` | [489](489-MASSEDIT.CPP.md) |
+| 0 (0) | 1 | function `FinVector<SmartShapeEntryLogElement>::~FinVector()` | [489](489-MASSEDIT.CPP.md) |
+| 0 (0) | 2 | function `FinVector<SmartShapeEntryLogElement>::SetSize(int)` | [489](489-MASSEDIT.CPP.md) |
+
+</details>
+### `CopyNotePerfData`
+
+Vtable `0x102901da8`, 80 bytes, 1 group(s), 8 slot(s). Typeinfo: single base: `CopyNoteDetails` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `CopyNoteAccidentalAlterations::~CopyNoteAccidentalAlterations()` | [489](489-MASSEDIT.CPP.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `CopyNoteDetails::DeleteDest() const` | [489](489-MASSEDIT.CPP.md) |
+| 0 (0) | 3 | function `CopyNotePerfData::LoadSource(int, short)` | [489](489-MASSEDIT.CPP.md) |
+| 0 (0) | 4 | function `CopyNotePerfData::CreateDest(int, short)` | [489](489-MASSEDIT.CPP.md) |
+| 0 (0) | 5 | function `CopyNotePerfData::SaveDest(int, short)` | [489](489-MASSEDIT.CPP.md) |
+| 0 (0) | 6 | function `CopyNotePerfData::MarkDestEntry()` | [489](489-MASSEDIT.CPP.md) |
+| 0 (0) | 7 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+
+</details>
+### `CopyNoteDetails`
+
+Vtable `0x102901e20`, 80 bytes, 1 group(s), 8 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `CommandOptionInterface<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::~CommandOptionInterface()` | [635](635-after-last-initializer.md) |
+| 0 (0) | 1 | function `CommandOptionInterface<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::~CommandOptionInterface()` | [635](635-after-last-initializer.md) |
+| 0 (0) | 2 | function `CopyNoteDetails::DeleteDest() const` | [489](489-MASSEDIT.CPP.md) |
+| 0 (0) | 3 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 4 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 5 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 6 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 7 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+
+</details>
+### `EntnumNoteIDPair`
+
+Vtable `0x102901e70`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `CopyNoteAlterations`
+
+Vtable `0x102901ea0`, 80 bytes, 1 group(s), 8 slot(s). Typeinfo: single base: `CopyNoteDetails` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `CopyNoteAccidentalAlterations::~CopyNoteAccidentalAlterations()` | [489](489-MASSEDIT.CPP.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `CopyNoteDetails::DeleteDest() const` | [489](489-MASSEDIT.CPP.md) |
+| 0 (0) | 3 | function `CopyNoteAlterations::LoadSource(int, short)` | [489](489-MASSEDIT.CPP.md) |
+| 0 (0) | 4 | function `CopyNoteAlterations::CreateDest(int, short)` | [489](489-MASSEDIT.CPP.md) |
+| 0 (0) | 5 | function `CopyNoteAlterations::SaveDest(int, short)` | [489](489-MASSEDIT.CPP.md) |
+| 0 (0) | 6 | function `CopyNoteAccidentalAlterations::MarkDestEntry()` | [489](489-MASSEDIT.CPP.md) |
+| 0 (0) | 7 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+
+</details>
+### `CopyNoteAccidentalAlterations`
+
+Vtable `0x102901f08`, 80 bytes, 1 group(s), 8 slot(s). Typeinfo: single base: `CopyNoteDetails` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `CopyNoteAccidentalAlterations::~CopyNoteAccidentalAlterations()` | [489](489-MASSEDIT.CPP.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `CopyNoteDetails::DeleteDest() const` | [489](489-MASSEDIT.CPP.md) |
+| 0 (0) | 3 | function `CopyNoteAccidentalAlterations::LoadSource(int, short)` | [489](489-MASSEDIT.CPP.md) |
+| 0 (0) | 4 | function `CopyNoteAccidentalAlterations::CreateDest(int, short)` | [489](489-MASSEDIT.CPP.md) |
+| 0 (0) | 5 | function `CopyNoteAccidentalAlterations::SaveDest(int, short)` | [489](489-MASSEDIT.CPP.md) |
+| 0 (0) | 6 | function `CopyNoteAccidentalAlterations::MarkDestEntry()` | [489](489-MASSEDIT.CPP.md) |
+| 0 (0) | 7 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+
+</details>
+### `CopyNoteTabAlterations`
+
+Vtable `0x102901f70`, 80 bytes, 1 group(s), 8 slot(s). Typeinfo: single base: `CopyNoteDetails` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `CopyNoteAccidentalAlterations::~CopyNoteAccidentalAlterations()` | [489](489-MASSEDIT.CPP.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `CopyNoteDetails::DeleteDest() const` | [489](489-MASSEDIT.CPP.md) |
+| 0 (0) | 3 | function `CopyNoteTabAlterations::LoadSource(int, short)` | [489](489-MASSEDIT.CPP.md) |
+| 0 (0) | 4 | function `CopyNoteTabAlterations::CreateDest(int, short)` | [489](489-MASSEDIT.CPP.md) |
+| 0 (0) | 5 | function `CopyNoteTabAlterations::SaveDest(int, short)` | [489](489-MASSEDIT.CPP.md) |
+| 0 (0) | 6 | function `CopyNoteAccidentalAlterations::MarkDestEntry()` | [489](489-MASSEDIT.CPP.md) |
+| 0 (0) | 7 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+
+</details>
+### `CopyNoteCrossStaff`
+
+Vtable `0x102901fd8`, 80 bytes, 1 group(s), 8 slot(s). Typeinfo: single base: `CopyNoteDetails` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `CopyNoteAccidentalAlterations::~CopyNoteAccidentalAlterations()` | [489](489-MASSEDIT.CPP.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `CopyNoteDetails::DeleteDest() const` | [489](489-MASSEDIT.CPP.md) |
+| 0 (0) | 3 | function `CopyNoteCrossStaff::LoadSource(int, short)` | [489](489-MASSEDIT.CPP.md) |
+| 0 (0) | 4 | function `CopyNoteCrossStaff::CreateDest(int, short)` | [489](489-MASSEDIT.CPP.md) |
+| 0 (0) | 5 | function `CopyNoteCrossStaff::SaveDest(int, short)` | [489](489-MASSEDIT.CPP.md) |
+| 0 (0) | 6 | function `CopyNoteCrossStaff::MarkDestEntry()` | [489](489-MASSEDIT.CPP.md) |
+| 0 (0) | 7 | function `CopyNoteCrossStaff::MarkDestNote(ENOTE&, bool) const` | [489](489-MASSEDIT.CPP.md) |
+
+</details>
+### `CopyNoteTieAlterations`
+
+Vtable `0x102902040`, 80 bytes, 1 group(s), 8 slot(s). Typeinfo: single base: `CopyNoteDetails` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `CopyNoteAccidentalAlterations::~CopyNoteAccidentalAlterations()` | [489](489-MASSEDIT.CPP.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `CopyNoteDetails::DeleteDest() const` | [489](489-MASSEDIT.CPP.md) |
+| 0 (0) | 3 | function `CopyNoteTieAlterations::LoadSource(int, short)` | [489](489-MASSEDIT.CPP.md) |
+| 0 (0) | 4 | function `CopyNoteTieAlterations::CreateDest(int, short)` | [489](489-MASSEDIT.CPP.md) |
+| 0 (0) | 5 | function `CopyNoteTieAlterations::SaveDest(int, short)` | [489](489-MASSEDIT.CPP.md) |
+| 0 (0) | 6 | function `CopyNoteDotOffset::MarkDestEntry()` | [489](489-MASSEDIT.CPP.md) |
+| 0 (0) | 7 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+
+</details>
+### `CopyNoteDotOffset`
+
+Vtable `0x1029020a8`, 80 bytes, 1 group(s), 8 slot(s). Typeinfo: single base: `CopyNoteDetails` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `CopyNoteAccidentalAlterations::~CopyNoteAccidentalAlterations()` | [489](489-MASSEDIT.CPP.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `CopyNoteDetails::DeleteDest() const` | [489](489-MASSEDIT.CPP.md) |
+| 0 (0) | 3 | function `CopyNoteDotOffset::LoadSource(int, short)` | [489](489-MASSEDIT.CPP.md) |
+| 0 (0) | 4 | function `CopyNoteDotOffset::CreateDest(int, short)` | [489](489-MASSEDIT.CPP.md) |
+| 0 (0) | 5 | function `CopyNoteDotOffset::SaveDest(int, short)` | [489](489-MASSEDIT.CPP.md) |
+| 0 (0) | 6 | function `CopyNoteDotOffset::MarkDestEntry()` | [489](489-MASSEDIT.CPP.md) |
+| 0 (0) | 7 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+
+</details>
+### `CopyPercussionNoteCode`
+
+Vtable `0x102902110`, 80 bytes, 1 group(s), 8 slot(s). Typeinfo: single base: `CopyNoteDetails` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `CopyNoteAccidentalAlterations::~CopyNoteAccidentalAlterations()` | [489](489-MASSEDIT.CPP.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `CopyNoteDetails::DeleteDest() const` | [489](489-MASSEDIT.CPP.md) |
+| 0 (0) | 3 | function `CopyPercussionNoteCode::LoadSource(int, short)` | [489](489-MASSEDIT.CPP.md) |
+| 0 (0) | 4 | function `CopyPercussionNoteCode::CreateDest(int, short)` | [489](489-MASSEDIT.CPP.md) |
+| 0 (0) | 5 | function `CopyPercussionNoteCode::SaveDest(int, short)` | [489](489-MASSEDIT.CPP.md) |
+| 0 (0) | 6 | function `CopyNoteAccidentalAlterations::MarkDestEntry()` | [489](489-MASSEDIT.CPP.md) |
+| 0 (0) | 7 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+
+</details>
+### `PercussionTransposeResults`
+
+Vtable `0x102902178`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `PercussionTransposeResults::~PercussionTransposeResults()` | [489](489-MASSEDIT.CPP.md) |
+| 0 (0) | 1 | function `PercussionTransposeResults::~PercussionTransposeResults()` | [489](489-MASSEDIT.CPP.md) |
+
+</details>
+### `FinVector<MeasMarkListItem>`
+
+Vtable `0x1029021a8`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<MeasMarkListItem>::~FinVector()` | [489](489-MASSEDIT.CPP.md) |
+| 0 (0) | 1 | function `FinVector<MeasMarkListItem>::~FinVector()` | [489](489-MASSEDIT.CPP.md) |
+| 0 (0) | 2 | function `FinVector<MeasMarkListItem>::SetSize(int)` | [489](489-MASSEDIT.CPP.md) |
+
+</details>
+### `FinVector<MassEditSmartShapeInfo>`
+
+Vtable `0x1029021e0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<MassEditSmartShapeInfo>::~FinVector()` | [489](489-MASSEDIT.CPP.md) |
+| 0 (0) | 1 | function `FinVector<MassEditSmartShapeInfo>::~FinVector()` | [489](489-MASSEDIT.CPP.md) |
+| 0 (0) | 2 | function `FinVector<MassEditInstMeasExprInfo>::SetSize(int)` | [489](489-MASSEDIT.CPP.md) |
+
+</details>
+### `FinVector<MassEditInstMeasExprInfo>`
+
+Vtable `0x102902218`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<MassEditInstMeasExprInfo>::~FinVector()` | [489](489-MASSEDIT.CPP.md) |
+| 0 (0) | 1 | function `FinVector<MassEditInstMeasExprInfo>::~FinVector()` | [489](489-MASSEDIT.CPP.md) |
+| 0 (0) | 2 | function `FinVector<MassEditInstMeasExprInfo>::SetSize(int)` | [489](489-MASSEDIT.CPP.md) |
+
+</details>

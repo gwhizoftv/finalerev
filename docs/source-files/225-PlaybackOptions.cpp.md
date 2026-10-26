@@ -13,6 +13,9 @@
 | Linkage | hidden 132, file-local 19 |
 | Main owners | `PlaybackOptions` 76, `StemDef` 13, `std::__1` 13, (unqualified) 6, `MarkupReaderForEnum` 5 |
 | Cold parts at the end of the code | 2 (104 bytes) |
+| Data placed here | 57 objects: file-local static 23, function-local static 16, qualified variable 5, static member 13 |
+| Data bytes | 0 exact, plus at most 1,438 more |
+| Exception tables | 41 (2,088 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -176,7 +179,71 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b0f540` | 52 | cold clone | file-local | `PlaybackOptions::CreatePlaybackOptions(MarkupElement const&, void*) (.cold.1)`<br>part of `0x1003ec954` |
 | `0x100b0f574` | 52 | cold clone | file-local | `PlaybackOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) (.cold.1)`<br>part of `0x1003ed6a4` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1028644d2` | ≤ 2 | `__TEXT,__const` | static member | hidden | `PlaybackOptions::s_kDefaultBaseVelocity` | most functions of `PlaybackOptions` are here | 2 functions (`PlaybackControls::IPlaybackControls`, `NumericGlobalHandler::SetDataFromGlobal36Inci0`): read 2 at +0x0 |  |
+| `0x102957d00` | ≤ 4 | `__DATA,__data` | file-local static | file-local | `RangeLevel` | used only by code in this file | 2 functions (`GetNoteRangeSkillLevel`, `SetNoteRangeSkillLevel`): read 4 at +0x0; write 4 at +0x0 |  |
+| `0x102b715c0` | ≤ 8 | `__DATA,__bss` | qualified variable | file-local | `juce::compileUnitMismatchSentinel` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaybackOptions.cpp`) | zero-filled |
+| `0x102b715c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaybackOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b715d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaybackOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b715e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaybackOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b715f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaybackOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71608` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaybackOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71618` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaybackOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71628` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaybackOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71638` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaybackOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71648` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaybackOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71658` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaybackOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71668` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaybackOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71678` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaybackOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71688` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaybackOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71698` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaybackOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b716a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaybackOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b716b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaybackOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b716c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaybackOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b716d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaybackOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b716e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaybackOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b716f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaybackOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71708` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaybackOptions.cpp`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b71718` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaybackOptions.cpp`) | zero-filled |
+| `0x102b71730` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::PlaybackStartModeAlwaysAt` | used only by code in this file | 3 functions (`PlaybackStartModeMarkup::CreateMarkupMap`, `PlaybackStartModeMarkup::GetMarkupTextFromPlaybackStartMode`, …) | zero-filled |
+| `0x102b71750` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::PlaybackStartModeLeftMost` | used only by code in this file | 3 functions (`PlaybackStartModeMarkup::CreateMarkupMap`, `PlaybackStartModeMarkup::GetMarkupTextFromPlaybackStartMode`, …) | zero-filled |
+| `0x102b71770` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::PlaybackStartModeUseCounter` | used only by code in this file | 3 functions (`PlaybackStartModeMarkup::CreateMarkupMap`, `PlaybackStartModeMarkup::GetMarkupTextFromPlaybackStartMode`, …) | zero-filled |
+| `0x102b71790` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HyperclickTypeMidiNote` | used only by code in this file | 3 functions (`HyperclickTypeMarkup::CreateMarkupMap`, `HyperclickTypeMarkup::GetMarkupTextFromHyperclickType`, …) | zero-filled |
+| `0x102b717b0` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HyperclickTypeMidiData` | used only by code in this file | 3 functions (`HyperclickTypeMarkup::CreateMarkupMap`, `HyperclickTypeMarkup::GetMarkupTextFromHyperclickType`, …) | zero-filled |
+| `0x102b717d0` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::ClickSourceMidi` | used only by code in this file | 3 functions (`ClickSourceMarkup::CreateMarkupMap`, `ClickSourceMarkup::GetMarkupTextFromClickSource`, …) | zero-filled |
+| `0x102b717f0` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::ClickSourceInternal` | used only by code in this file | 3 functions (`ClickSourceMarkup::CreateMarkupMap`, `ClickSourceMarkup::GetMarkupTextFromClickSource`, …) | zero-filled |
+| `0x102b71810` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::SmpteTimeType24` | used only by code in this file | 3 functions (`SmpteTimeTypeMarkup::CreateMarkupMap`, `SmpteTimeTypeMarkup::GetMarkupTextFromSmpteTimeType`, …) | zero-filled |
+| `0x102b71830` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::SmpteTimeType25` | used only by code in this file | 3 functions (`SmpteTimeTypeMarkup::CreateMarkupMap`, `SmpteTimeTypeMarkup::GetMarkupTextFromSmpteTimeType`, …) | zero-filled |
+| `0x102b71850` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::SmpteTimeType30Drop` | used only by code in this file | 3 functions (`SmpteTimeTypeMarkup::CreateMarkupMap`, `SmpteTimeTypeMarkup::GetMarkupTextFromSmpteTimeType`, …) | zero-filled |
+| `0x102b71870` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::SmpteTimeType30` | used only by code in this file | 3 functions (`SmpteTimeTypeMarkup::CreateMarkupMap`, `SmpteTimeTypeMarkup::GetMarkupTextFromSmpteTimeType`, …) | zero-filled |
+| `0x102b71890` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::SmpteTimeType2997` | used only by code in this file | 3 functions (`SmpteTimeTypeMarkup::CreateMarkupMap`, `SmpteTimeTypeMarkup::GetMarkupTextFromSmpteTimeType`, …) | zero-filled |
+| `0x102b718b0` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::SmpteTimeType2997Drop` | used only by code in this file | 3 functions (`SmpteTimeTypeMarkup::CreateMarkupMap`, `SmpteTimeTypeMarkup::GetMarkupTextFromSmpteTimeType`, …) | zero-filled |
+| `0x102b718d0` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::SmpteTimeTypeUnknown` | used only by code in this file | 3 functions (`SmpteTimeTypeMarkup::CreateMarkupMap`, `SmpteTimeTypeMarkup::GetMarkupTextFromSmpteTimeType`, …) | zero-filled |
+| `0x102b718f0` | ≤ 1 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::FoundEnMeas` | used only by code in this file | 2 functions (`PlaybackOptions::SetEndMeas`, `PlaybackOptions::CreatePlaybackOptions`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b718f1` | ≤ 7 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::IncludeStatus` | used only by code in this file | 5 functions (`PlaybackOptions::SetHyperclickBeatData`, `PlaybackOptions::SetHyperclickBarData`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102bbfec8` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `PlaybackOptionsTags::instance` | used by code in this file only | 1 function (`PlaybackOptionsTags::GetInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bbfed0` | ≤ 24 | `__DATA,__common` | static member | hidden | `PlaybackStartModeMarkup::m_markupMap` | used by code in this file only | 2 functions (`PlaybackOptions::SetStartMode`, `__GLOBAL__sub_I_PlaybackOptions.cpp`) | zero-filled |
+| `0x102bbfee8` | ≤ 48 | `__DATA,__common` | static member | hidden | `PlaybackStartModeMarkup::m_markupEnumReader` | most functions of `PlaybackStartModeMarkup` are here | 3 functions (`MarkupReaderForEnum::PopulateMapsForAllEnumerations`, `PlaybackOptions::SetStartMode`, …) | zero-filled |
+| `0x102bbff18` | ≤ 24 | `__DATA,__common` | static member | hidden | `HyperclickTypeMarkup::m_markupMap` | used by code in this file only | 2 functions (`PlaybackOptions::SetHyperclickDataType`, `__GLOBAL__sub_I_PlaybackOptions.cpp`) | zero-filled |
+| `0x102bbff30` | ≤ 48 | `__DATA,__common` | static member | hidden | `HyperclickTypeMarkup::m_markupEnumReader` | most functions of `HyperclickTypeMarkup` are here | 3 functions (`MarkupReaderForEnum::PopulateMapsForAllEnumerations`, `PlaybackOptions::SetHyperclickDataType`, …) | zero-filled |
+| `0x102bbff60` | ≤ 24 | `__DATA,__common` | static member | hidden | `ClickSourceMarkup::m_markupMap` | used by code in this file only | 2 functions (`PlaybackOptions::SetClickSourceType`, `__GLOBAL__sub_I_PlaybackOptions.cpp`) | zero-filled |
+| `0x102bbff78` | ≤ 48 | `__DATA,__common` | static member | hidden | `ClickSourceMarkup::m_markupEnumReader` | most functions of `ClickSourceMarkup` are here | 3 functions (`MarkupReaderForEnum::PopulateMapsForAllEnumerations`, `PlaybackOptions::SetClickSourceType`, …) | zero-filled |
+| `0x102bbffa8` | ≤ 24 | `__DATA,__common` | static member | hidden | `SmpteTimeTypeMarkup::m_markupMap` | used by code in this file only | 3 functions (`SmpteTimeTypeMarkup::GetSmpteTimeTypeFromMarkupText`, `PlaybackOptions::SetSmpteTimeType`, …) | zero-filled |
+| `0x102bbffc0` | ≤ 48 | `__DATA,__common` | static member | hidden | `SmpteTimeTypeMarkup::m_markupEnumReader` | most functions of `SmpteTimeTypeMarkup` are here | 4 functions (`MarkupReaderForEnum::PopulateMapsForAllEnumerations`, `SmpteTimeTypeMarkup::GetSmpteTimeTypeFromMarkupText`, …) | zero-filled |
+| `0x102bbfff0` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `PlaybackOptions::markupReader` | most functions of `PlaybackOptions` are here | 3 functions (`PlaybackOptions::CreatePlaybackOptions`, `__GLOBAL__sub_I_PlaybackOptions.cpp`, …) | zero-filled |
+| `0x102bc0038` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `PlaybackOptions::markupReaderMIDIMessage` | most functions of `PlaybackOptions` are here | 4 functions (`PlaybackOptions::SetHyperClickOn`, `PlaybackOptions::SetHyperClickOff`, …) | zero-filled |
+| `0x102bc0080` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `PlaybackOptions::markupReaderHyperClick` | most functions of `PlaybackOptions` are here | 6 functions (`PlaybackOptions::SetHyperclickBeatData`, `PlaybackOptions::SetHyperclickBarData`, …) | zero-filled |
+| `0x102bc00c8` | ≤ 24 | `__DATA,__common` | static member | hidden | `PlaybackOptions::m_markupMap` | used by code in this file only | 2 functions (`PlaybackOptions::GetPlaybackOptionsSetterFromTag`, `__GLOBAL__sub_I_PlaybackOptions.cpp`) | zero-filled |
+| `0x102bc00e0` | ≤ 24 | `__DATA,__common` | static member | hidden | `PlaybackOptions::m_MIDIMessageMarkupMap` | used by code in this file only | 2 functions (`PlaybackOptions::GetMIDIMessageSetterFromTag`, `__GLOBAL__sub_I_PlaybackOptions.cpp`) | zero-filled |
+| `0x102bc00f8` | ≤ 24 | `__DATA,__common` | static member | hidden | `PlaybackOptions::m_HyperClickMarkupMap` | used by code in this file only | 2 functions (`PlaybackOptions::GetHyperClickSetterFromTag`, `__GLOBAL__sub_I_PlaybackOptions.cpp`) | zero-filled |
+| `0x102bc0110` | ≤ 24 | `__DATA,__common` | static member | hidden | `PlaybackOptions::s_libIOItems` | used by code in this file only | 4 functions (`PlaybackOptions::InitializeLibIOList`, `PlaybackOptions::ReadLibRecord`, …): write 16 at +0x0; read 8 at +0x8; read 8 at +0x10; write 8 at +0x10 | zero-filled |

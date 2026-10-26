@@ -13,6 +13,9 @@
 | Linkage | hidden 20, file-local 6 |
 | Main owners | (unqualified) 25, `STGRAF` 1 |
 | Cold parts at the end of the code | 12 (432 bytes) |
+| Data placed here | 32 objects: file-local static 27, function-local static 4, guard variable 1 |
+| Data bytes | 0 exact, plus at most 404 more |
+| Exception tables | 7 (484 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -51,7 +54,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b12088` | 36 | cold clone | file-local | `ConvertPre2KLibPacket(FinVersion const&, OLD_LIBPACKET*) (.cold.1)`<br>part of `0x1004d72f0` |
 | `0x100b120ac` | 36 | cold clone | file-local | `ConvertPre2KLibPacket(FinVersion const&, OLD_LIBPACKET*) (.cold.2)`<br>part of `0x1004d72f0` |
@@ -65,3 +68,42 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b121cc` | 36 | cold clone | file-local | `ConvertOldLibFontGlobal(OLD_LIBPACKET*) (.cold.2)`<br>part of `0x1004d80c0` |
 | `0x100b121f0` | 36 | cold clone | file-local | `ConvertOldLibFontGlobal(OLD_LIBPACKET*) (.cold.3)`<br>part of `0x1004d80c0` |
 | `0x100b12214` | 36 | cold clone | file-local | `CheckForDotOffsets_27_4(bool) (.cold.1)`<br>part of `0x1004d9220` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1029583f0` | ≤ 4 | `__DATA,__data` | file-local static | file-local | `g_ProgressVersionStart` | used only by code in this file | 2 functions (`GetFileConversionProgressVersionStart`, `SetFileConversionProgressVersionStart`): read 4 at +0x0; write 4 at +0x0 |  |
+| `0x1029583f4` | ≤ 4 | `__DATA,__data` | file-local static | file-local | `g_ProgressVersionEnd` | used only by code in this file | 2 functions (`GetFileConversionProgressVersionEnd`, `SetFileConversionProgressVersionEnd`): read 4 at +0x0; write 4 at +0x0 |  |
+| `0x1029583f8` | ≤ 2 | `__DATA,__data` | function-local static | file-local | `ConvertPre2KLibPacket(FinVersion const&, OLD_LIBPACKET*)::lastCmper_DT` | static in `ConvertPre2KLibPacket(FinVersion const&, OLD_LIBPACKET*)` | 1 function (`ConvertPre2KLibPacket`): read 2 at +0x0; write 2 at +0x0 |  |
+| `0x1029583fa` | ≤ 2 | `__DATA,__data` | function-local static | file-local | `ConvertPre2KLibPacket(FinVersion const&, OLD_LIBPACKET*)::lastCmper_IX` | static in `ConvertPre2KLibPacket(FinVersion const&, OLD_LIBPACKET*)` | 1 function (`ConvertPre2KLibPacket`): read 2 at +0x0; write 2 at +0x0 |  |
+| `0x1029583fc` | ≤ 4 | `__DATA,__data` | file-local static | file-local | `gOpenOlderDocAsUntitled` | used only by code in this file | 2 functions (`GetOpenOlderDocAsUntitled`, `SetOpenOlderDocAsUntitled`): read 1 at +0x0; write 1 at +0x0 |  |
+| `0x102958400` | ≤ 4 | `__DATA,__data` | file-local static | file-local | `F2K1WarningStyle` | used only by code in this file | 2 functions (`GetF2K1WarningStyle`, `SetF2K1WarningStyle`): read 4 at +0x0; write 4 at +0x0 |  |
+| `0x102b75048` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CONVERT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b75058` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CONVERT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b75068` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CONVERT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b75078` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CONVERT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b75088` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CONVERT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b75098` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CONVERT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b750a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CONVERT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b750b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CONVERT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b750c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CONVERT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b750d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CONVERT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b750e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CONVERT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b750f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CONVERT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b75108` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CONVERT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b75118` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CONVERT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b75128` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CONVERT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b75138` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CONVERT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b75148` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CONVERT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b75158` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CONVERT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b75168` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CONVERT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b75178` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CONVERT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b75188` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CONVERT.CPP`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b75198` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CONVERT.CPP`) | zero-filled |
+| `0x102b751b0` | ≤ 2 | `__DATA,__bss` | file-local static | file-local | `g_bConvertingFile` | used only by code in this file | 1 function (`GetFileConversionInProgress`): read 1 at +0x0 | zero-filled |
+| `0x102b751b2` | ≤ 6 | `__DATA,__bss` | function-local static | file-local | `ConvertPre2KLibPacket(FinVersion const&, OLD_LIBPACKET*)::OC_count` | static in `ConvertPre2KLibPacket(FinVersion const&, OLD_LIBPACKET*)` | 1 function (`ConvertPre2KLibPacket`): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+| `0x102b751b8` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for ConvertPre2KLibPacket(FinVersion const&, OLD_LIBPACKET*)::beamSettings` | static in `ConvertPre2KLibPacket(FinVersion const&, OLD_LIBPACKET*)` | 1 function (`ConvertPre2KLibPacket`) | zero-filled |
+| `0x102b751c0` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `ConvertOldLibFontGlobal(OLD_LIBPACKET*)::clefFontID` | static in `ConvertOldLibFontGlobal(OLD_LIBPACKET*)` | 1 function (`ConvertOldLibFontGlobal`): read 2 at +0x0; write 2 at +0x0 | zero-filled |

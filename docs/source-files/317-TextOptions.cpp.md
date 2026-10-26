@@ -13,6 +13,9 @@
 | Linkage | hidden 47, file-local 14 |
 | Main owners | `TextOptions` 31, `std::__1` 6, (unqualified) 5, `std::__1::__tree<std::__1::__value_type<FinString, EDATEFORM>, std::__1::__map_value_compare<FinString, std::__1::__value_type<FinString, EDATEFORM>, std::__1::less<FinString>, true>, std::__1::allocator<std::__1::__value_type<FinString, EDATEFORM>>>` 4, `TextOptionsTags` 2 |
 | Cold parts at the end of the code | 5 (180 bytes) |
+| Data placed here | 30 objects: file-local static 21, qualified variable 4, static member 5 |
+| Data bytes | 0 exact, plus at most 569 more |
+| Exception tables | 22 (1,128 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -86,10 +89,47 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b133d4` | 36 | cold clone | file-local | `TextOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&) (.cold.1)`<br>part of `0x10058b474` |
 | `0x100b133f8` | 36 | cold clone | file-local | `TextOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&) (.cold.1)`<br>part of `0x10058b608` |
 | `0x100b1341c` | 36 | cold clone | file-local | `TextOptions::CreateTextOptions(MarkupElement const&, void*) (.cold.1)`<br>part of `0x10058c134` |
 | `0x100b13440` | 36 | cold clone | file-local | `TextOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) (.cold.1)`<br>part of `0x10058c35c` |
 | `0x100b13464` | 36 | cold clone | file-local | `TextOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) (.cold.2)`<br>part of `0x10058c35c` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10286aa07` | ≤ 1 | `__TEXT,__const` | qualified variable | file-local | `std::__1::piecewise_construct` | used only by code in this file | 3 functions (`DateFormatMarkup::CreateMarkupMap`, `InsertSymTypeMarkup::CreateMarkupMap`, …) |  |
+| `0x102b77ef0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b77f00` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b77f10` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b77f20` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b77f30` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b77f40` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b77f50` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b77f60` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b77f70` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b77f80` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b77f90` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b77fa0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b77fb0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b77fc0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b77fd0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b77fe0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b77ff0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b78000` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b78010` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b78020` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b78030` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextOptions.cpp`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102bc2390` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `TextOptionsTags::instance` | used by code in this file only | 1 function (`TextOptionsTags::GetInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bc2398` | ≤ 24 | `__DATA,__common` | static member | hidden | `DateFormatMarkup::m_markupMap` | used by code in this file only | 2 functions (`TextOptions::SetDateFormat`, `__GLOBAL__sub_I_TextOptions.cpp`) | zero-filled |
+| `0x102bc23b0` | ≤ 48 | `__DATA,__common` | static member | hidden | `DateFormatMarkup::m_markupEnumReader` | most functions of `DateFormatMarkup` are here | 3 functions (`MarkupReaderForEnum::PopulateMapsForAllEnumerations`, `TextOptions::SetDateFormat`, …) | zero-filled |
+| `0x102bc23e0` | ≤ 24 | `__DATA,__common` | static member | hidden | `InsertSymTypeMarkup::m_markupMap` | used by code in this file only | 2 functions (`TextOptions::SetInsertSymbolInfo`, `__GLOBAL__sub_I_TextOptions.cpp`) | zero-filled |
+| `0x102bc23f8` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `TextOptions::FoundTextLineSpacing` | used by code in this file only | 3 functions (`TextOptions::SetTextLineSpacingEvpu`, `TextOptions::SetTextLineSpacingPercent`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102bc2400` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `TextOptions::markupReader` | most functions of `TextOptions` are here | 3 functions (`TextOptions::CreateTextOptions`, `__GLOBAL__sub_I_TextOptions.cpp`, …) | zero-filled |
+| `0x102bc2448` | ≤ 24 | `__DATA,__common` | static member | hidden | `TextOptions::s_libIOItems` | used by code in this file only | 4 functions (`TextOptions::InitializeLibIOList`, `TextOptions::ReadLibRecord`, …): write 16 at +0x0; read 8 at +0x8; read 8 at +0x10; write 8 at +0x10 | zero-filled |
+| `0x102bc2460` | ≤ 24 | `__DATA,__common` | static member | hidden | `TextOptions::m_markupMap` | used by code in this file only | 2 functions (`TextOptions::GetTextOptionsSetterFromTag`, `__GLOBAL__sub_I_TextOptions.cpp`) | zero-filled |

@@ -13,6 +13,9 @@
 | Linkage | hidden 61, file-local 8 |
 | Main owners | `MeasExprAssign` 39, (unqualified) 11, `MarkingsList` 9, `FinaleShowOnCurrentLayerTest` 2, `FinaleGetNextGroupNumberTest` 2 |
 | Cold parts at the end of the code | 5 (180 bytes) |
+| Data placed here | 38 objects: file-local static 25, function-local static 1, global 2, guard variable 1, qualified variable 6, typeinfo 1, vtable 2 |
+| Data bytes | 104 exact, plus at most 4,797 more |
+| Exception tables | 13 (776 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -94,10 +97,86 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b1a4ec` | 36 | cold clone | file-local | `MeasExprAssign::ShowOnCurrentLayer(short) const (.cold.1)`<br>part of `0x10083eff4` |
 | `0x100b1a510` | 36 | cold clone | file-local | `MeasExprAssign::ShowOnCurrentLayer(short) const (.cold.2)`<br>part of `0x10083eff4` |
 | `0x100b1a534` | 36 | cold clone | file-local | `FinaleShowOnCurrentLayerTest::run(TestResult&) (.cold.1)`<br>part of `0x1008413b8` |
 | `0x100b1a558` | 36 | cold clone | file-local | `FinaleShowOnCurrentLayerTest::run(TestResult&) (.cold.2)`<br>part of `0x1008413b8` |
 | `0x100b1a57c` | 36 | cold clone | file-local | `FinaleShowOnCurrentLayerTest::run(TestResult&) (.cold.3)`<br>part of `0x1008413b8` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102872d7c` | ≤ 4,096 | `__TEXT,__const` | file-local static | file-local | `_ORIG_S` | used only by code in this file | 1 function (`_Blowfish_Init`) |  |
+| `0x102873d7c` | ≤ 100 | `__TEXT,__const` | file-local static | file-local | `_ORIG_P` | used only by code in this file | 2 functions (`_Blowfish_Init`, `MeasExprAssign::GetLinkState`): read 16 at +0x54 |  |
+| `0x102873de0` | ≤ 1 | `__TEXT,__const` | file-local static | file-local | `NO` | used only by code in this file | 1 function (`MarkingsList::LoadMarkingsList`) |  |
+| `0x102903328` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleShowOnCurrentLayerTest` | used by code in this file only | 1 function (`FinaleShowOnCurrentLayerTest::FinaleShowOnCurrentLayerTest`) | 1 group, 3 slots; see Classes |
+| `0x102903350` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleShowOnCurrentLayerTest` | lies between data placed in this file (other evidence, “most functions of `FinaleShowOnCurrentLayerTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x102903368` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleGetNextGroupNumberTest` | used by code in this file only | 1 function (`FinaleGetNextGroupNumberTest::FinaleGetNextGroupNumberTest`) | 1 group, 3 slots; see Classes |
+| `0x102959930` | ≤ 8 | `__DATA,__data` | qualified variable | hidden | `MeasExprAssign::playbackTimeChanged` | used by code in this file only | 8 functions (`MeasExprAssign::CreateExprAssign`, `MeasExprAssign::SetExprDefID`, …): read 8 at +0x0 | 1 pointer: +0x0 function `eplay::PlaybackTimeChanged()` |
+| `0x102959938` | ≤ 8 | `__DATA,__data` | qualified variable | hidden | `MeasExprAssign::countInstruments` | used by code in this file only | 1 function (`MeasExprAssign::GetSingleStaffWithIUList`): read 8 at +0x0 | 1 pointer: +0x0 function `CountInstruments(unsigned short, IU_TRACK_TYPE)` |
+| `0x102959940` | ≤ 8 | `__DATA,__data` | qualified variable | hidden | `MeasExprAssign::getInstFromIUSlot` | used by code in this file only | 1 function (`MeasExprAssign::GetSingleStaffWithIUList`): read 8 at +0x0 | 1 pointer: +0x0 function `GetInstFromIUSlot(unsigned short, short, IU_TRACK_TYPE, INSTUSED*)` |
+| `0x102959948` | ≤ 8 | `__DATA,__data` | qualified variable | hidden | `MeasExprAssign::getTopSlot` | used by code in this file only | 1 function (`MeasExprAssign::GetSingleStaffWithIUList`): read 8 at +0x0 | 1 pointer: +0x0 function `GetTopSlot(unsigned short)` |
+| `0x102959950` | ≤ 8 | `__DATA,__data` | qualified variable | hidden | `MeasExprAssign::isBeatAlignmentMode` | used by code in this file only | 1 function (`MeasExprAssign::AllowHorzOffsetEDU`): read 8 at +0x0 | 1 pointer: +0x0 function `IsBeatAlignmentMode(HORZ_MEAS_EXPR_ALIGN)` |
+| `0x102959958` | ≤ 8 | `__DATA,__data` | qualified variable | hidden | `MeasExprAssign::isTextExprPlaybackTypeForTimeChanged` | holds a pointer to file-local `IsTextExprPlaybackTypeForTimeChanged(unsigned short)` | 1 function (`MeasExprAssign::IsPlaybackTypeForTimeChanged`): read 8 at +0x0 | 1 pointer: +0x0 function `IsTextExprPlaybackTypeForTimeChanged(unsigned short)` |
+| `0x102959960` | ≤ 136 | `__DATA,__data` | function-local static | hidden | `FinVector<StaffSpec>::operator[](int) const::dummy` | static in `FinVector<StaffSpec>::operator[](int) const` | 1 function (`FinVector<StaffSpec>::operator[]`): write 32 at +0x20; write 32 at +0x60; write 4 at +0x7f |  |
+| `0x1029599e8` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<StaffSpec>::operator[](int) const::dummy` | static in `FinVector<StaffSpec>::operator[](int) const` | 1 function (`FinVector<StaffSpec>::operator[]`) |  |
+| `0x102b92848` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ExprAssigns.cpp`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b92858` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ExprAssigns.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b92868` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ExprAssigns.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b92878` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ExprAssigns.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b92888` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ExprAssigns.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b92898` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ExprAssigns.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b928a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ExprAssigns.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b928b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ExprAssigns.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b928c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ExprAssigns.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b928d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ExprAssigns.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b928e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ExprAssigns.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b928f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ExprAssigns.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b92908` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ExprAssigns.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b92918` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ExprAssigns.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b92928` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ExprAssigns.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b92938` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ExprAssigns.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b92948` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ExprAssigns.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b92958` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ExprAssigns.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b92968` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ExprAssigns.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b92978` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ExprAssigns.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b92988` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ExprAssigns.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b92998` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ExprAssigns.cpp`) | zero-filled |
+| `0x102bc54d0` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleShowOnCurrentLayerInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_ExprAssigns.cpp`) | zero-filled |
+| `0x102bc54e8` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleGetNextGroupNumberInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_ExprAssigns.cpp`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `FinaleShowOnCurrentLayerTest`
+
+Vtable `0x102903328`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleShowOnCurrentLayerTest::run(TestResult&)` | [501](501-ExprAssigns.cpp.md) |
+
+</details>
+### `FinaleGetNextGroupNumberTest`
+
+Vtable `0x102903368`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleGetNextGroupNumberTest::run(TestResult&)` | [501](501-ExprAssigns.cpp.md) |
+
+</details>

@@ -13,6 +13,9 @@
 | Linkage | hidden 67, file-local 9 |
 | Main owners | (unqualified) 14, `SOFTSYNTH_MIDI_PREF` 14, `CFontMetrics` 12, `TNumber` 8, `std::__1::__tree<std::__1::__value_type<unsigned short, CFontMetrics::GlyphWidthCacheData>, std::__1::__map_value_compare<unsigned short, std::__1::__value_type<unsigned short, CFontMetrics::GlyphWidthCacheData>, std::__1::less<unsigned short>, true>, std::__1::allocator<std::__1::__value_type<unsigned short, CFontMetrics::GlyphWidthCacheData>>>` 5 |
 | Cold parts at the end of the code | 3 (108 bytes) |
+| Data placed here | 36 objects: file-local static 20, global 2, static member 2, typeinfo 4, typeinfo name 4, vtable 4 |
+| Data bytes | 506 exact, plus at most 816 more |
+| Exception tables | 20 (1,048 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -101,8 +104,118 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b08908` | 52 | cold clone | file-local | `DoViewAtOtherPercent() (.cold.1)`<br>part of `0x1000f23ac` |
 | `0x100b0893c` | 52 | cold clone | file-local | `ViewAtOtherPercentProc(EDLG, unsigned int, long, long, void*) (.cold.1)`<br>part of `0x1000f248c` |
 | `0x100b08970` | 4 | cold clone | file-local | `FinVector<MIDI_PREF_DEV_INFO>::AddItem(MIDI_PREF_DEV_INFO const&) (.cold.1)`<br>part of `0x1000f28b8` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x100c29ae1` | 9 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for TNumber` | most functions of `TNumber` are here |  | `7TNumber` |
+| `0x100c29aea` | 22 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for SOFTSYNTH_MIDI_PREF` | most functions of `SOFTSYNTH_MIDI_PREF` are here |  | `19SOFTSYNTH_MIDI_PREF` |
+| `0x100c29c50` | 78 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinaleTestThatTwoMeasurementsInCFontMetricsGetCharWidthGivesSameResultsTest` | most functions of `FinaleTestThatTwoMeasurementsInCFontMetricsGetCharWidthGivesSameResultsTest` are here |  | `75FinaleTestThatTwoMeasurementsInCFontMetricsGetCharWidthGiv` |
+| `0x100c29ca0` | 61 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinaleTestThatOldAndNewMacKerningReturnsExpectedValuesTest` | most functions of `FinaleTestThatOldAndNewMacKerningReturnsExpectedValuesTest` are here |  | `58FinaleTestThatOldAndNewMacKerningReturnsExpectedValuesTest` |
+| `0x1028d1930` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for TNumber` | used by code in this file only | 3 functions (`TNumber::TNumber`, `TNumber::TNumber`, …) | 1 group, 6 slots; see Classes |
+| `0x1028d1970` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for TNumber` | most functions of `TNumber` are here |  | single base: `TCFType` (public) |
+| `0x1028d1988` | 96 | `__DATA_CONST,__const` | vtable | hidden | `vtable for SOFTSYNTH_MIDI_PREF` | used by code in this file only | 2 functions (`SOFTSYNTH_MIDI_PREF::SOFTSYNTH_MIDI_PREF`, `SOFTSYNTH_MIDI_PREF::SOFTSYNTH_MIDI_PREF`) | 1 group, 10 slots; see Classes |
+| `0x1028d19e8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for SOFTSYNTH_MIDI_PREF` | most functions of `SOFTSYNTH_MIDI_PREF` are here |  | single base: `MIDI_PREF` (public) |
+| `0x1028d1a00` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleTestThatTwoMeasurementsInCFontMetricsGetCharWidthGivesSameResultsTest` | used by code in this file only | 1 function (`FinaleTestThatTwoMeasurementsInCFontMetricsGetCharWidthGivesSameResultsTest::FinaleTestThatTwoMeasurementsInCFontMetricsGetCharWidthGivesSameResultsTest`) | 1 group, 3 slots; see Classes |
+| `0x1028d1a28` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleTestThatTwoMeasurementsInCFontMetricsGetCharWidthGivesSameResultsTest` | most functions of `FinaleTestThatTwoMeasurementsInCFontMetricsGetCharWidthGivesSameResultsTest` are here |  | single base: `Test` (public) |
+| `0x1028d1a40` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleTestThatOldAndNewMacKerningReturnsExpectedValuesTest` | used by code in this file only | 1 function (`FinaleTestThatOldAndNewMacKerningReturnsExpectedValuesTest::FinaleTestThatOldAndNewMacKerningReturnsExpectedValuesTest`) | 1 group, 3 slots; see Classes |
+| `0x1028d1a68` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleTestThatOldAndNewMacKerningReturnsExpectedValuesTest` | most functions of `FinaleTestThatOldAndNewMacKerningReturnsExpectedValuesTest` are here |  | single base: `Test` (public) |
+| `0x1029622a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FOND_UTILS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029622b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FOND_UTILS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029622c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FOND_UTILS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029622d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FOND_UTILS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029622e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FOND_UTILS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029622f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FOND_UTILS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102962308` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FOND_UTILS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102962318` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FOND_UTILS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102962328` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FOND_UTILS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102962338` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FOND_UTILS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102962348` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FOND_UTILS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102962358` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FOND_UTILS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102962368` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FOND_UTILS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102962378` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FOND_UTILS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102962388` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FOND_UTILS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102962398` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FOND_UTILS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029623a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FOND_UTILS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029623b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FOND_UTILS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029623c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FOND_UTILS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029623d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FOND_UTILS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102bbc0c8` | ≤ 256 | `__DATA,__common` | static member | hidden | `CFontMetrics::s_currentMetrics` | most functions of `CFontMetrics` are here | 9 functions (`LoadFONDFile`, `HardCharWidthDevice`, …): read 4 at +0x24; read 4 at +0x28; read 1 at +0x68; read 8 at +0xb0; read 8 at +0xb8; read 8 at +0xc0; … | zero-filled |
+| `0x102bbc1c8` | ≤ 192 | `__DATA,__common` | static member | hidden | `CMetricsCache::s_metricsCache` | used by code in this file only | 4 functions (`CFontMetrics::Load`, `CFontMetrics::CFontMetrics`, …): write 32 at +0x0; write 32 at +0x20; write 32 at +0x40; write 32 at +0x60; write 32 at +0x80; write 32 at +0xa0 | zero-filled |
+| `0x102bbc288` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleTestThatTwoMeasurementsInCFontMetricsGetCharWidthGivesSameResultsInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_FOND_UTILS.CPP`) | zero-filled |
+| `0x102bbc2a0` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleTestThatOldAndNewMacKerningReturnsExpectedValuesInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_FOND_UTILS.CPP`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `TNumber`
+
+Vtable `0x1028d1930`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `TCFType` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `TCFType::CopyDescription() const` | [9](009-FINFOCUS.CPP.md) |
+| 0 (0) | 1 | function `TCFType::GetRetainCount() const` | [9](009-FINFOCUS.CPP.md) |
+| 0 (0) | 2 | function `TCFType::Release()` | [9](009-FINFOCUS.CPP.md) |
+| 0 (0) | 3 | function `TCFType::Retain()` | [46](046-ENIGMAMIDI.CPP.md) |
+| 0 (0) | 4 | function `TNumber::~TNumber()` | [59](059-FOND_UTILS.CPP.md) |
+| 0 (0) | 5 | function `TNumber::~TNumber()` | [59](059-FOND_UTILS.CPP.md) |
+
+</details>
+### `SOFTSYNTH_MIDI_PREF`
+
+Vtable `0x1028d1988`, 96 bytes, 1 group(s), 10 slot(s). Typeinfo: single base: `MIDI_PREF` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `SOFTSYNTH_MIDI_PREF::~SOFTSYNTH_MIDI_PREF()` | [59](059-FOND_UTILS.CPP.md) |
+| 0 (0) | 1 | function `SOFTSYNTH_MIDI_PREF::~SOFTSYNTH_MIDI_PREF()` | [59](059-FOND_UTILS.CPP.md) |
+| 0 (0) | 2 | function `FinVector<MIDI_PREF_DEV_INFO>::SetSize(int)` | [14](014-GeneralMessageBoxImpl.cpp.md) |
+| 0 (0) | 3 | function `SOFTSYNTH_MIDI_PREF::SetDefaultPref()` | [59](059-FOND_UTILS.CPP.md) |
+| 0 (0) | 4 | function `SOFTSYNTH_MIDI_PREF::UsePrefResource(MIDI_PREF_RES**)` | [59](059-FOND_UTILS.CPP.md) |
+| 0 (0) | 5 | function `SOFTSYNTH_MIDI_PREF::GetMIDISystemID() const` | [59](059-FOND_UTILS.CPP.md) |
+| 0 (0) | 6 | function `MIDI_PREF::SortDevicePrefs()` | [14](014-GeneralMessageBoxImpl.cpp.md) |
+| 0 (0) | 7 | function `SOFTSYNTH_MIDI_PREF::CopyPrefs(MIDI_PREF const&)` | [59](059-FOND_UTILS.CPP.md) |
+| 0 (0) | 8 | function `SOFTSYNTH_MIDI_PREF::MergeAvailableDevices()` | [59](059-FOND_UTILS.CPP.md) |
+| 0 (0) | 9 | function `SOFTSYNTH_MIDI_PREF::CanStripDevice(MIDI_PREF_DEV_INFO*)` | [59](059-FOND_UTILS.CPP.md) |
+
+</details>
+### `FinaleTestThatTwoMeasurementsInCFontMetricsGetCharWidthGivesSameResultsTest`
+
+Vtable `0x1028d1a00`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleTestThatTwoMeasurementsInCFontMetricsGetCharWidthGivesSameResultsTest::~FinaleTestThatTwoMeasurementsInCFontMetricsGetCharWidthGivesSameResultsTest()` | [59](059-FOND_UTILS.CPP.md) |
+| 0 (0) | 1 | function `FinaleTestThatTwoMeasurementsInCFontMetricsGetCharWidthGivesSameResultsTest::~FinaleTestThatTwoMeasurementsInCFontMetricsGetCharWidthGivesSameResultsTest()` | [59](059-FOND_UTILS.CPP.md) |
+| 0 (0) | 2 | function `FinaleTestThatTwoMeasurementsInCFontMetricsGetCharWidthGivesSameResultsTest::run(TestResult&)` | [59](059-FOND_UTILS.CPP.md) |
+
+</details>
+### `FinaleTestThatOldAndNewMacKerningReturnsExpectedValuesTest`
+
+Vtable `0x1028d1a40`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleTestThatOldAndNewMacKerningReturnsExpectedValuesTest::~FinaleTestThatOldAndNewMacKerningReturnsExpectedValuesTest()` | [59](059-FOND_UTILS.CPP.md) |
+| 0 (0) | 1 | function `FinaleTestThatOldAndNewMacKerningReturnsExpectedValuesTest::~FinaleTestThatOldAndNewMacKerningReturnsExpectedValuesTest()` | [59](059-FOND_UTILS.CPP.md) |
+| 0 (0) | 2 | function `FinaleTestThatOldAndNewMacKerningReturnsExpectedValuesTest::run(TestResult&)` | [59](059-FOND_UTILS.CPP.md) |
+
+</details>

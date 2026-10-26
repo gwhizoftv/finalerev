@@ -13,6 +13,9 @@
 | Linkage | hidden 70, file-local 10 |
 | Main owners | `TIMESIG` 36, (unqualified) 15, `StemConnectionList` 11, `STEMCONNECT` 6, `StemConnectListLib` 6 |
 | Cold parts at the end of the code | 12 (432 bytes) |
+| Data placed here | 10 objects: function-local static 1, global 2, guard variable 1, typeinfo 2, typeinfo name 1, vtable 3 |
+| Data bytes | 213 exact, plus at most 64 more |
+| Exception tables | 16 (628 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -105,7 +108,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b17a84` | 36 | cold clone | file-local | `StemConnectListLib::LoadStemConnectList() (.cold.1)`<br>part of `0x10070f6ac` |
 | `0x100b17aa8` | 36 | cold clone | file-local | `StemConnectListLib::SaveStemConnectList() const (.cold.1)`<br>part of `0x10070f7cc` |
@@ -119,3 +122,67 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b17bc8` | 36 | cold clone | file-local | `TIMESIG::SetAbbrv() (.cold.2)`<br>part of `0x100711600` |
 | `0x100b17bec` | 36 | cold clone | file-local | `TIMESIG::SetAbbrv() (.cold.3)`<br>part of `0x100711600` |
 | `0x100b17c10` | 36 | cold clone | file-local | `TIMESIG::SetAbbrv() (.cold.4)`<br>part of `0x100711600` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10286eb08` | 21 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for StemConnectListLib` | most functions of `StemConnectListLib` are here |  | `18StemConnectListLib` |
+| `0x1028fbbd8` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for StemConnectListLib` | virtual functions of `StemConnectListLib` are in this file | 3 functions (`MakeFinaleLibrary`, `StemConnectListLib::CloneLibPacket`, …) | 1 group, 6 slots; see Classes |
+| `0x1028fbc18` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for StemConnectListLib` | most functions of `StemConnectListLib` are here | 2 functions (`ReadLibData`, `ReadGlobalLibrary_Pre_26_2`) | single base: `LIBPACKET` (public) |
+| `0x1028fbc30` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleIsAriaPlayerCodeTest` | used by code in this file only | 1 function (`FinaleIsAriaPlayerCodeTest::FinaleIsAriaPlayerCodeTest`) | 1 group, 3 slots; see Classes |
+| `0x1028fbc58` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleIsAriaPlayerCodeTest` | lies between data placed in this file (other evidence, “most functions of `FinaleIsAriaPlayerCodeTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x1028fbc70` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleMakeFourCharCodeTest` | used by code in this file only | 1 function (`FinaleMakeFourCharCodeTest::FinaleMakeFourCharCodeTest`) | 1 group, 3 slots; see Classes |
+| `0x102b8bc80` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `GetDefaultTimeSig()::DefaultTimeSig` | static in `GetDefaultTimeSig()` | 1 function (`GetDefaultTimeSig`): read 4 at +0x0; write 4 at +0x0; read 2 at +0x4; write 2 at +0x4 | zero-filled |
+| `0x102b8bc88` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for GetDefaultTimeSig()::DefaultTimeSig` | static in `GetDefaultTimeSig()` | 1 function (`GetDefaultTimeSig`) | zero-filled |
+| `0x102bc41d0` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleIsAriaPlayerCodeInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_VirtualInstrumentCommon.cpp`) | zero-filled |
+| `0x102bc41e8` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleMakeFourCharCodeInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_VirtualInstrumentCommon.cpp`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `StemConnectListLib`
+
+Vtable `0x1028fbbd8`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `LIBPACKET` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `StemConnectListLib::ReadLibRecord(LIBFILE&)` | [424](424-VirtualInstrumentCommon.cpp.md) |
+| 0 (0) | 3 | function `StemConnectListLib::WriteLibRecord(LIBFILE&) const` | [424](424-VirtualInstrumentCommon.cpp.md) |
+| 0 (0) | 4 | function `StemConnectListLib::CloneLibPacket() const` | [424](424-VirtualInstrumentCommon.cpp.md) |
+| 0 (0) | 5 | function `StemConnectListLib::ReverseBytes()` | [424](424-VirtualInstrumentCommon.cpp.md) |
+
+</details>
+### `FinaleIsAriaPlayerCodeTest`
+
+Vtable `0x1028fbc30`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleIsAriaPlayerCodeTest::run(TestResult&)` | [424](424-VirtualInstrumentCommon.cpp.md) |
+
+</details>
+### `FinaleMakeFourCharCodeTest`
+
+Vtable `0x1028fbc70`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleMakeFourCharCodeTest::run(TestResult&)` | [424](424-VirtualInstrumentCommon.cpp.md) |
+
+</details>

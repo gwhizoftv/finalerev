@@ -13,6 +13,9 @@
 | Linkage | hidden 200, file-local 12 |
 | Main owners | `eedit::ArticDefEdit` 90, `ArticAssign` 52, `ArticDefBase` 13, `ArticDefLib` 9, (unqualified) 7 |
 | Cold parts at the end of the code | 2 (128 bytes) |
+| Data placed here | 44 objects: file-local static 23, global 6, qualified variable 2, static member 1, typeinfo 4, typeinfo name 4, vtable 4 |
+| Data bytes | 780 exact, plus at most 496 more |
+| Exception tables | 27 (804 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -237,7 +240,170 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b1e3d0` | 64 | cold clone | file-local | `__GLOBAL__sub_I_ARTIC.CPP.cold.1`<br>part of `0x1009b38a4` |
 | `0x100b1e410` | 64 | cold clone | file-local | `__GLOBAL__sub_I_ARTIC.CPP.cold.2`<br>part of `0x1009b38a4` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102878638` | 23 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for eedit::ArticDefEdit` | most functions of `eedit::ArticDefEdit` are here |  | `N5eedit12ArticDefEditE` |
+| `0x102878652` | 14 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ArticDefLib` | most functions of `ArticDefLib` are here |  | `11ArticDefLib` |
+| `0x102878660` | 23 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ArticDefLib_Pre2k7b5` | most functions of `ArticDefLib_Pre2k7b5` are here |  | `20ArticDefLib_Pre2k7b5` |
+| `0x102878677` | 32 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edraw::EntryDataForArticDraw` | most functions of `edraw::EntryDataForArticDraw` are here |  | `N5edraw21EntryDataForArticDrawE` |
+| `0x10290cb28` | 440 | `__DATA_CONST,__const` | vtable | hidden | `vtable for eedit::ArticDefEdit` | virtual functions of `eedit::ArticDefEdit` are in this file | 37 functions (`FinaleTestArticAvoidsSlurTest::run`, `FinaleTestArticAvoidsStaffTest::run`, …) | 1 group, 53 slots; see Classes |
+| `0x10290cce0` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edraw::EntryDataForArticDraw` | used by code in this file only | 5 functions (`ArticAssign::CalcDynamicCenteringOffset_25_6`, `ArticAssign::CalcDynamicCenteringOffset_26_1`, …) | 1 group, 2 slots; see Classes |
+| `0x10290cd00` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ArticDefLib` | used by code in this file only | 4 functions (`ArticDefLib::ArticDefLib`, `ArticDefLib::ArticDefLib`, …) | 1 group, 6 slots; see Classes |
+| `0x10290cd40` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ArticDefLib_Pre2k7b5` | used by code in this file only | 3 functions (`ArticDefLib_Pre2k7b5::ArticDefLib_Pre2k7b5`, `ArticDefLib_Pre2k7b5::ArticDefLib_Pre2k7b5`, …) | 1 group, 6 slots; see Classes |
+| `0x10290cd80` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for eedit::ArticDefEdit` | most functions of `eedit::ArticDefEdit` are here |  | single base: `ArticDefBase` (public) |
+| `0x10290cd98` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ArticDefLib` | most functions of `ArticDefLib` are here | 2 functions (`ReadLibData`, `PasteEntryDetails`) | single base: `LIBPACKET` (public) |
+| `0x10290cdb0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ArticDefLib_Pre2k7b5` | most functions of `ArticDefLib_Pre2k7b5` are here | 2 functions (`ReadLibData`, `PasteEntryDetails`) | single base: `LIBPACKET` (public) |
+| `0x10290cdc8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edraw::EntryDataForArticDraw` | most functions of `edraw::EntryDataForArticDraw` are here |  | no base |
+| `0x10295aa28` | ≤ 1 | `__DATA,__data` | file-local static | file-local | `gEnhanceArtics` | used only by code in this file | 2 functions (`GetEnhanceArtics`, `SetEnhanceArtics`): read 1 at +0x0; write 1 at +0x0 |  |
+| `0x10295aa29` | ≤ 1 | `__DATA,__data` | file-local static | file-local | `gShowEnhanceArticsPrompts` | used only by code in this file | 2 functions (`GetShowEnhanceArticsPrompt`, `SetShowEnhanceArticsPrompt`): read 1 at +0x0; write 1 at +0x0 |  |
+| `0x10295aa2a` | ≤ 6 | `__DATA,__data` | qualified variable | hidden | `ArticDefLib_Pre2k7b5::incident` | used by code in this file only | 2 functions (`ArticDefLib_Pre2k7b5::ReadLibRecord`, `ArticDefLib_Pre2k7b5::ReadLibDependencies`): read 2 at +0x0; write 2 at +0x0 |  |
+| `0x102b9a360` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ARTIC.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9a370` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ARTIC.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9a380` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ARTIC.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9a390` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ARTIC.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9a3a0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ARTIC.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9a3b0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ARTIC.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9a3c0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ARTIC.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9a3d0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ARTIC.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9a3e0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ARTIC.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9a3f0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ARTIC.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9a400` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ARTIC.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9a410` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ARTIC.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9a420` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ARTIC.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9a430` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ARTIC.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9a440` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ARTIC.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9a450` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ARTIC.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9a460` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ARTIC.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9a470` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ARTIC.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9a480` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ARTIC.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9a490` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ARTIC.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9a4a0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ARTIC.CPP`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102bc7468` | ≤ 24 | `__DATA,__common` | global | hidden | `_maestroTremAttribs` | used by code in this file only | 2 functions (`eedit::ArticDefEdit::EnhanceTremoloDef_25_6`, `__GLOBAL__sub_I_ARTIC.CPP`) | zero-filled |
+| `0x102bc7480` | ≤ 24 | `__DATA,__common` | global | hidden | `_jazzTremAttribs` | used by code in this file only | 1 function (`__GLOBAL__sub_I_ARTIC.CPP`) | zero-filled |
+| `0x102bc7498` | ≤ 24 | `__DATA,__common` | global | hidden | `_engraverTremAttribs` | used by code in this file only | 1 function (`__GLOBAL__sub_I_ARTIC.CPP`) | zero-filled |
+| `0x102bc74b0` | ≤ 24 | `__DATA,__common` | global | hidden | `_broadwayTremAttribs` | used by code in this file only | 1 function (`__GLOBAL__sub_I_ARTIC.CPP`) | zero-filled |
+| `0x102bc74c8` | ≤ 24 | `__DATA,__common` | global | hidden | `_charToTremType` | used by code in this file only | 2 functions (`eedit::ArticDefEdit::EnhanceTremoloDef_25_6`, `__GLOBAL__sub_I_ARTIC.CPP`): write 8 at +0x0; write 8 at +0x10 | zero-filled |
+| `0x102bc74e0` | ≤ 24 | `__DATA,__common` | global | hidden | `_fontNameToTremAttribs` | used by code in this file only | 2 functions (`eedit::ArticDefEdit::EnhanceTremoloDef_25_6`, `__GLOBAL__sub_I_ARTIC.CPP`): write 8 at +0x0; write 8 at +0x10 | zero-filled |
+| `0x102bc74f8` | ≤ 2 | `__DATA,__common` | static member | hidden | `ArticAssign::s_foundArticDef` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 269) | 3 functions (`ArticAssign::ResetFoundArticDefFlag`, `ArticAssign::SetArticDef`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102bc74fa` | ≤ 6 | `__DATA,__common` | qualified variable | hidden | `ArticDefLib_Pre2k7b5::oldArticID` | used by code in this file only | 2 functions (`ArticDefLib_Pre2k7b5::ReadLibRecord`, `ArticDefLib_Pre2k7b5::ReadLibDependencies`): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `eedit::ArticDefEdit`
+
+Vtable `0x10290cb28`, 440 bytes, 1 group(s), 53 slot(s). Typeinfo: single base: `ArticDefBase` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `eedit::ArticDefEdit::SetEnigmaFontMain(ENIGMAFONT const&)` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 3 | function `eedit::ArticDefEdit::SetEnigmaFontAlt(ENIGMAFONT const&)` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 4 | function `eedit::ArticDefEdit::SetCharMain(char)` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 5 | function `eedit::ArticDefEdit::SetCharAlt(char)` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 6 | function `eedit::ArticDefEdit::SetCharMain(unsigned int)` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 7 | function `eedit::ArticDefEdit::SetFontIDMain(short)` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 8 | function `eedit::ArticDefEdit::SetFontSizeMain(short)` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 9 | function `eedit::ArticDefEdit::SetFontEfxMain(unsigned short)` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 10 | function `eedit::ArticDefEdit::SetCharAlt(unsigned int)` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 11 | function `eedit::ArticDefEdit::SetFontIDAlt(short)` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 12 | function `eedit::ArticDefEdit::SetFontSizeAlt(short)` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 13 | function `eedit::ArticDefEdit::SetFontEfxAlt(unsigned short)` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 14 | function `eedit::ArticDefEdit::SetAutoVertPosMode(ArticVertPosMode)` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 15 | function `eedit::ArticDefEdit::SetCopyMode(ArticCopyMode)` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 16 | function `eedit::ArticDefEdit::SetSlurInteractionMode(ArticSlurInteractionMode)` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 17 | function `eedit::ArticDefEdit::SetUseTopNote(bool)` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 18 | function `eedit::ArticDefEdit::SetAutoHorzPos(bool)` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 19 | function `eedit::ArticDefEdit::SetAutoStack(bool)` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 20 | function `eedit::ArticDefEdit::SetCenterOnStemWhenStemSide(bool)` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 21 | function `eedit::ArticDefEdit::SetAutoVertPos(bool)` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 22 | function `eedit::ArticDefEdit::SetOutsideStaff(bool)` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 23 | function `eedit::ArticDefEdit::SetPrintingEnabled(bool)` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 24 | function `eedit::ArticDefEdit::SetUseAltCharAbove(bool)` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 25 | function `eedit::ArticDefEdit::SetUseAltCharBelow(bool)` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 26 | function `eedit::ArticDefEdit::SetDoPlayback(bool)` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 27 | function `eedit::ArticDefEdit::SetAmpIsPercent(bool)` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 28 | function `eedit::ArticDefEdit::SetStartIsPercent(bool)` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 29 | function `eedit::ArticDefEdit::SetDurationIsPercent(bool)` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 30 | function `eedit::ArticDefEdit::SetMainIsShape(bool)` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 31 | function `eedit::ArticDefEdit::SetAltIsShape(bool)` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 32 | function `eedit::ArticDefEdit::SetAvoidStaffLines(bool)` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 33 | function `eedit::ArticDefEdit::SetIsStemSideWhenMultipleLayers(bool)` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 34 | function `eedit::ArticDefEdit::SetDefVertPos(short)` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 35 | function `eedit::ArticDefEdit::SetX_Main(short)` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 36 | function `eedit::ArticDefEdit::SetY_Main(short)` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 37 | function `eedit::ArticDefEdit::SetShapeMain(short)` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 38 | function `eedit::ArticDefEdit::SetShapeAlt(short)` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 39 | function `eedit::ArticDefEdit::SetX_Alt(short)` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 40 | function `eedit::ArticDefEdit::SetY_Alt(short)` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 41 | function `eedit::ArticDefEdit::SetStartTopNote(short)` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 42 | function `eedit::ArticDefEdit::SetStartBottomNote(short)` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 43 | function `eedit::ArticDefEdit::SetDurationTopNote(short)` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 44 | function `eedit::ArticDefEdit::SetDurationBottomNote(short)` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 45 | function `eedit::ArticDefEdit::SetAmpTopNote(short)` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 46 | function `eedit::ArticDefEdit::SetAmpBottomNote(short)` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 47 | function `eedit::ArticDefEdit::SetDistanceFromStemEnd(short)` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 48 | function `eedit::ArticDefEdit::SetRawFlag1(unsigned short)` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 49 | function `eedit::ArticDefEdit::SetRawFlag2(unsigned short)` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 50 | function `eedit::ArticDefEdit::ReadLibRecord(LIBFILE&)` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 51 | function `eedit::ArticDefEdit::WriteLibRecord(LIBFILE&) const` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 52 | function `eedit::ArticDefEdit::ReverseBytes()` | [582](582-ARTIC.CPP.md) |
+
+</details>
+### `edraw::EntryDataForArticDraw`
+
+Vtable `0x10290cce0`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `edraw::EntryDataForArticDraw::~EntryDataForArticDraw()` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 1 | function `edraw::EntryDataForArticDraw::~EntryDataForArticDraw()` | [582](582-ARTIC.CPP.md) |
+
+</details>
+### `ArticDefLib`
+
+Vtable `0x10290cd00`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `LIBPACKET` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `ArticDefLib::~ArticDefLib()` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 1 | function `ArticDefLib::~ArticDefLib()` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 2 | function `ArticDefLib::ReadLibRecord(LIBFILE&)` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 3 | function `ArticDefLib::WriteLibRecord(LIBFILE&) const` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 4 | function `ArticDefLib::CloneLibPacket() const` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 5 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `ArticDefLib_Pre2k7b5`
+
+Vtable `0x10290cd40`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `LIBPACKET` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `ArticDefLib_Pre2k7b5::~ArticDefLib_Pre2k7b5()` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 1 | function `ArticDefLib_Pre2k7b5::~ArticDefLib_Pre2k7b5()` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 2 | function `ArticDefLib_Pre2k7b5::ReadLibRecord(LIBFILE&)` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 3 | function `LIBPACKET::WriteLibRecord(LIBFILE&) const` | [584](584-LibPacket.CPP.md) |
+| 0 (0) | 4 | function `ArticDefLib_Pre2k7b5::CloneLibPacket() const` | [582](582-ARTIC.CPP.md) |
+| 0 (0) | 5 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>

@@ -13,6 +13,9 @@
 | Linkage | hidden 31, file-local 8 |
 | Main owners | `BackgroundSettings` 9, (unqualified) 7, `edlg` 5, `FinVector<LearnedChordDef>` 5, `edlg::LEARNCHDATA` 4 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 28 objects: block data 1, file-local static 24, typeinfo 1, typeinfo name 1, vtable 1 |
+| Data bytes | 86 exact, plus at most 544 more |
+| Exception tables | 8 (252 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -59,3 +62,56 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x100746be4` | 12 | C++ function | hidden | `GetGlobalWindowBackgroundSettingsPtr()` |
 | `0x100746bf0` | 12 | C++ function | hidden | `GetGlobalPaperSettingsPtr()` |
 | `0x100746bfc` | 648 | static initializer | file-local | `__GLOBAL__sub_I_newlook.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10286f676` | 30 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<LearnedChordDef>` | most functions of `FinVector<LearnedChordDef>` are here |  | `9FinVectorI15LearnedChordDefE` |
+| `0x1028fca00` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<LearnedChordDef>` | used by code in this file only | 4 functions (`edlg::LEARNCHDATA::LEARNCHDATA`, `FinVector<LearnedChordDef>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028fca28` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<LearnedChordDef>` | most functions of `FinVector<LearnedChordDef>` are here |  | no base |
+| `0x1028fca38` | ≤ 48 | `__DATA_CONST,__const` | block data | hidden | `___block_descriptor_56_e8_32c16_ZTS10FinUString_e5_v8?0l` | used by code in this file only | 1 function (`BackgroundSettings::LoadBitmap`) | 4 pointers: +0x10 function `___copy_helper_block_e8_32c16_ZTS10FinUString`; +0x18 function `___destroy_helper_block_e8_32c16_ZTS10FinUString`; +0x20 string `v8@?0`; … 1 more |
+| `0x102b8d1b0` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `DefWinBackgroundColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_newlook.cpp`): write 8 at +0x0 | zero-filled |
+| `0x102b8d1b8` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `DefPaperBackgroundColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_newlook.cpp`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102b8d1c0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_newlook.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d1d0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_newlook.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d1e0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_newlook.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d1f0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_newlook.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d200` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_newlook.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d210` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_newlook.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d220` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_newlook.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d230` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_newlook.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d240` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_newlook.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d250` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_newlook.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d260` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_newlook.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d270` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_newlook.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d280` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_newlook.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d290` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_newlook.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d2a0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_newlook.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d2b0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_newlook.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d2c0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_newlook.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d2d0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_newlook.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d2e0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_newlook.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d2f0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_newlook.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d300` | ≤ 80 | `__DATA,__bss` | file-local static | file-local | `WinBackSettings` | used only by code in this file | 2 functions (`GetGlobalWindowBackgroundSettingsPtr`, `__GLOBAL__sub_I_newlook.cpp`) | zero-filled |
+| `0x102b8d350` | ≤ 80 | `__DATA,__bss` | file-local static | file-local | `PaperBackSettings` | used only by code in this file | 2 functions (`GetGlobalPaperSettingsPtr`, `__GLOBAL__sub_I_newlook.cpp`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `FinVector<LearnedChordDef>`
+
+Vtable `0x1028fca00`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<LearnedChordDef>::~FinVector()` | [435](435-newlook.cpp.md) |
+| 0 (0) | 1 | function `FinVector<LearnedChordDef>::~FinVector()` | [435](435-newlook.cpp.md) |
+| 0 (0) | 2 | function `FinVector<LearnedChordDef>::SetSize(int)` | [435](435-newlook.cpp.md) |
+
+</details>

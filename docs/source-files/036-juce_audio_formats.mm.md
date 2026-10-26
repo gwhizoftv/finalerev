@@ -13,6 +13,10 @@
 | Linkage | hidden 145, file-local 49 |
 | Main owners | `FCDurationPaletteView` 47, `juce::MemoryMappedAiffReader` 15, `juce::AiffAudioFormat` 12, `juce::AudioData::Pointer<juce::AudioData::Float32, juce::AudioData::NativeEndian, juce::AudioData::NonInterleaved, juce::AudioData::NonConst>` 10, `juce::AudioData::Pointer<juce::AudioData::Int32, juce::AudioData::NativeEndian, juce::AudioData::NonInterleaved, juce::AudioData::NonConst>` 8 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 31 objects: function-local static 1, qualified variable 1, typeinfo 10, typeinfo name 9, vtable 10 |
+| Data bytes | 1,147 exact, plus at most 88 more |
+| Exception tables | 21 (1,452 bytes) |
+| Objective-C metadata | `FCDurationPaletteView` 22 |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -214,3 +218,206 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x1000ad320` | 88 | library | hidden | `juce::ArrayAllocationBase<int, juce::DummyCriticalSection>::setAllocatedSize(int)` |
 | `0x1000ad378` | 60 | library | hidden | `juce::HeapBlock<int, false>::realloc(unsigned long, unsigned long)` |
 | `0x1000ad3b4` | 12 | static initializer | file-local | `__GLOBAL__sub_I_juce_audio_formats.mm` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x100c285ac` | 21 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for juce::AudioFormat` | most functions of `juce::AudioFormat` are here |  | `N4juce11AudioFormatE` |
+| `0x100c285c1` | 27 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for juce::AudioFormatReader` | most functions of `juce::AudioFormatReader` are here |  | `N4juce17AudioFormatReaderE` |
+| `0x100c285df` | 27 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for juce::AudioFormatWriter` | most functions of `juce::AudioFormatWriter` are here |  | `N4juce17AudioFormatWriterE` |
+| `0x100c285fa` | 25 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for juce::AiffAudioFormat` | most functions of `juce::AiffAudioFormat` are here |  | `N4juce15AiffAudioFormatE` |
+| `0x100c28614` | 39 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for juce::MemoryMappedAudioFormatReader` | lies between data placed in this file (other evidence, “most functions of `juce::MemoryMappedAudioFormatReader` are here”, pointed to range 635) |  | `N4juce29MemoryMappedAudioFormatReaderE` |
+| `0x100c2863b` | 50 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for juce::AudioFormatWriter::ThreadedWriter::Buffer` | most functions of `juce::AudioFormatWriter::ThreadedWriter::Buffer` are here |  | `N4juce17AudioFormatWriter14ThreadedWriter6BufferE` |
+| `0x100c2866d` | 31 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for juce::AiffAudioFormatReader` | most functions of `juce::AiffAudioFormatReader` are here |  | `N4juce21AiffAudioFormatReaderE` |
+| `0x100c2868c` | 32 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for juce::MemoryMappedAiffReader` | most functions of `juce::MemoryMappedAiffReader` are here |  | `N4juce22MemoryMappedAiffReaderE` |
+| `0x100c286ac` | 31 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for juce::AiffAudioFormatWriter` | most functions of `juce::AiffAudioFormatWriter` are here |  | `N4juce21AiffAudioFormatWriterE` |
+| `0x1028d02a0` | 112 | `__DATA_CONST,__const` | vtable | hidden | `vtable for juce::AudioFormat` | used by code in this file only | 3 functions (`juce::AudioFormat::AudioFormat`, `juce::AiffAudioFormat::~AiffAudioFormat`, …) | 1 group, 12 slots; see Classes |
+| `0x1028d0310` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for juce::AudioFormatReader` | used by code in this file only | 3 functions (`juce::AudioFormatReader::~AudioFormatReader`, `juce::MemoryMappedAudioFormatReader::MemoryMappedAudioFormatReader`, …) | 1 group, 5 slots; see Classes |
+| `0x1028d0348` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for juce::MemoryMappedAudioFormatReader` | used by code in this file only | 3 functions (`juce::MemoryMappedAudioFormatReader::MemoryMappedAudioFormatReader`, `juce::MemoryMappedAiffReader::~MemoryMappedAiffReader`, …) | 1 group, 6 slots; see Classes |
+| `0x1028d0388` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for juce::AudioFormatWriter` | used by code in this file only | 3 functions (`juce::AudioFormatWriter::~AudioFormatWriter`, `juce::AiffAudioFormatWriter::AiffAudioFormatWriter`, …) | 1 group, 4 slots; see Classes |
+| `0x1028d03b8` | 112 | `__DATA_CONST,__const` | vtable | hidden | `vtable for juce::AiffAudioFormat` | used by code in this file only | 1 function (`juce::AiffAudioFormat::AiffAudioFormat`) | 1 group, 12 slots; see Classes |
+| `0x1028d0428` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for juce::AudioFormat` | most functions of `juce::AudioFormat` are here |  | no base |
+| `0x1028d0438` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for juce::AudioFormatReader` | most functions of `juce::AudioFormatReader` are here |  | no base |
+| `0x1028d0448` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for juce::AudioFormatWriter` | most functions of `juce::AudioFormatWriter` are here |  | no base |
+| `0x1028d0458` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for juce::TimeSliceClient` | lies between data placed in this file (other evidence, “most functions of `juce::TimeSliceClient` are here”, pointed to range 635) |  | no base |
+| `0x1028d0468` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for juce::AiffAudioFormat` | most functions of `juce::AiffAudioFormat` are here |  | single base: `juce::AudioFormat` (public) |
+| `0x1028d0480` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for juce::MemoryMappedAudioFormatReader` | lies between data placed in this file (other evidence, “most functions of `juce::MemoryMappedAudioFormatReader` are here”, pointed to range 635) |  | single base: `juce::AudioFormatReader` (public) |
+| `0x1028d0498` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for juce::AudioFormatWriter::ThreadedWriter::Buffer` | used by code in this file only | 2 functions (`juce::AudioFormatWriter::ThreadedWriter::Buffer::Buffer`, `juce::AudioFormatWriter::ThreadedWriter::Buffer::~Buffer`) | 1 group, 3 slots; see Classes |
+| `0x1028d04c0` | 40 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for juce::AudioFormatWriter::ThreadedWriter::Buffer` | most functions of `juce::AudioFormatWriter::ThreadedWriter::Buffer` are here |  | multiple or virtual bases (1): `juce::TimeSliceClient` (non-public, offset 0) |
+| `0x1028d04e8` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for juce::TimeSliceClient` | used by code in this file only | 3 functions (`juce::TimeSliceClient::~TimeSliceClient`, `juce::AudioFormatWriter::ThreadedWriter::Buffer::Buffer`, …) | 1 group, 3 slots; see Classes |
+| `0x1028d0510` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for juce::AiffAudioFormatReader` | used by code in this file only | 1 function (`juce::AiffAudioFormatReader::AiffAudioFormatReader`) | 1 group, 5 slots; see Classes |
+| `0x1028d0548` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for juce::AiffAudioFormatReader` | most functions of `juce::AiffAudioFormatReader` are here |  | single base: `juce::AudioFormatReader` (public) |
+| `0x1028d0560` | ≤ 80 | `__DATA_CONST,__const` | function-local static | file-local | `juce::AiffFileHelpers::CATEChunk::isAppleGenre(juce::String const&)::appleGenres` | used only by code in this file | 1 function (`juce::AiffAudioFormatReader::AiffAudioFormatReader`) | 10 pointers: +0x0 string `Rock/Blues`; +0x8 string `Electronic/Dance`; +0x10 string `Jazz`; … 7 more |
+| `0x1028d05b0` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for juce::MemoryMappedAiffReader` | used by code in this file only | 1 function (`juce::AiffAudioFormat::createMemoryMappedReader`) | 1 group, 6 slots; see Classes |
+| `0x1028d05f0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for juce::MemoryMappedAiffReader` | most functions of `juce::MemoryMappedAiffReader` are here |  | single base: `juce::MemoryMappedAudioFormatReader` (public) |
+| `0x1028d0608` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for juce::AiffAudioFormatWriter` | used by code in this file only | 2 functions (`juce::AiffAudioFormatWriter::AiffAudioFormatWriter`, `juce::AiffAudioFormatWriter::~AiffAudioFormatWriter`) | 1 group, 4 slots; see Classes |
+| `0x1028d0638` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for juce::AiffAudioFormatWriter` | most functions of `juce::AiffAudioFormatWriter` are here |  | single base: `juce::AudioFormatWriter` (public) |
+| `0x102960468` | ≤ 8 | `__DATA,__bss` | qualified variable | file-local | `juce::compileUnitMismatchSentinel` | used only by code in this file | 1 function (`__GLOBAL__sub_I_juce_audio_formats.mm`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `juce::AudioFormat`
+
+Vtable `0x1028d02a0`, 112 bytes, 1 group(s), 12 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `juce::AudioFormat::~AudioFormat()` | [36](036-juce_audio_formats.mm.md) |
+| 0 (0) | 1 | function `juce::AudioFormat::~AudioFormat()` | [36](036-juce_audio_formats.mm.md) |
+| 0 (0) | 2 | function `juce::AudioFormat::canHandleFile(juce::File const&)` | [36](036-juce_audio_formats.mm.md) |
+| 0 (0) | 3 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 4 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 5 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 6 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 7 | function `juce::AudioFormat::isCompressed()` | [36](036-juce_audio_formats.mm.md) |
+| 0 (0) | 8 | function `juce::AudioFormat::getQualityOptions()` | [36](036-juce_audio_formats.mm.md) |
+| 0 (0) | 9 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 10 | function `juce::AudioFormat::createMemoryMappedReader(juce::File const&)` | [36](036-juce_audio_formats.mm.md) |
+| 0 (0) | 11 | external `___cxa_pure_virtual` |  |
+
+</details>
+### `juce::AudioFormatReader`
+
+Vtable `0x1028d0310`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `juce::AudioFormatReader::~AudioFormatReader()` | [36](036-juce_audio_formats.mm.md) |
+| 0 (0) | 1 | function `juce::AudioFormatReader::~AudioFormatReader()` | [36](036-juce_audio_formats.mm.md) |
+| 0 (0) | 2 | function `juce::AudioFormatReader::readMaxLevels(long long, long long, juce::Range<float>*, int)` | [36](036-juce_audio_formats.mm.md) |
+| 0 (0) | 3 | function `juce::AudioFormatReader::readMaxLevels(long long, long long, float&, float&, float&, float&)` | [36](036-juce_audio_formats.mm.md) |
+| 0 (0) | 4 | external `___cxa_pure_virtual` |  |
+
+</details>
+### `juce::MemoryMappedAudioFormatReader`
+
+Vtable `0x1028d0348`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `juce::AudioFormatReader` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `juce::MemoryMappedAudioFormatReader::~MemoryMappedAudioFormatReader()` | [635](635-after-last-initializer.md) |
+| 0 (0) | 1 | function `juce::MemoryMappedAudioFormatReader::~MemoryMappedAudioFormatReader()` | [635](635-after-last-initializer.md) |
+| 0 (0) | 2 | function `juce::AudioFormatReader::readMaxLevels(long long, long long, juce::Range<float>*, int)` | [36](036-juce_audio_formats.mm.md) |
+| 0 (0) | 3 | function `juce::AudioFormatReader::readMaxLevels(long long, long long, float&, float&, float&, float&)` | [36](036-juce_audio_formats.mm.md) |
+| 0 (0) | 4 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 5 | external `___cxa_pure_virtual` |  |
+
+</details>
+### `juce::AudioFormatWriter`
+
+Vtable `0x1028d0388`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `juce::AudioFormatWriter::~AudioFormatWriter()` | [36](036-juce_audio_formats.mm.md) |
+| 0 (0) | 1 | function `juce::AudioFormatWriter::~AudioFormatWriter()` | [36](036-juce_audio_formats.mm.md) |
+| 0 (0) | 2 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 3 | function `juce::AudioFormatWriter::flush()` | [36](036-juce_audio_formats.mm.md) |
+
+</details>
+### `juce::AiffAudioFormat`
+
+Vtable `0x1028d03b8`, 112 bytes, 1 group(s), 12 slot(s). Typeinfo: single base: `juce::AudioFormat` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `juce::AiffAudioFormat::~AiffAudioFormat()` | [36](036-juce_audio_formats.mm.md) |
+| 0 (0) | 1 | function `juce::AiffAudioFormat::~AiffAudioFormat()` | [36](036-juce_audio_formats.mm.md) |
+| 0 (0) | 2 | function `juce::AiffAudioFormat::canHandleFile(juce::File const&)` | [36](036-juce_audio_formats.mm.md) |
+| 0 (0) | 3 | function `juce::AiffAudioFormat::getPossibleSampleRates()` | [36](036-juce_audio_formats.mm.md) |
+| 0 (0) | 4 | function `juce::AiffAudioFormat::getPossibleBitDepths()` | [36](036-juce_audio_formats.mm.md) |
+| 0 (0) | 5 | function `juce::AiffAudioFormat::canDoStereo()` | [36](036-juce_audio_formats.mm.md) |
+| 0 (0) | 6 | function `juce::AiffAudioFormat::canDoMono()` | [36](036-juce_audio_formats.mm.md) |
+| 0 (0) | 7 | function `juce::AudioFormat::isCompressed()` | [36](036-juce_audio_formats.mm.md) |
+| 0 (0) | 8 | function `juce::AudioFormat::getQualityOptions()` | [36](036-juce_audio_formats.mm.md) |
+| 0 (0) | 9 | function `juce::AiffAudioFormat::createReaderFor(juce::InputStream*, bool)` | [36](036-juce_audio_formats.mm.md) |
+| 0 (0) | 10 | function `juce::AiffAudioFormat::createMemoryMappedReader(juce::File const&)` | [36](036-juce_audio_formats.mm.md) |
+| 0 (0) | 11 | function `juce::AiffAudioFormat::createWriterFor(juce::OutputStream*, double, unsigned int, int, juce::StringPairArray const&, int)` | [36](036-juce_audio_formats.mm.md) |
+
+</details>
+### `juce::AudioFormatWriter::ThreadedWriter::Buffer`
+
+Vtable `0x1028d0498`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: multiple or virtual bases (1): `juce::TimeSliceClient` (non-public, offset 0).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `juce::AudioFormatWriter::ThreadedWriter::Buffer::~Buffer()` | [36](036-juce_audio_formats.mm.md) |
+| 0 (0) | 1 | function `juce::AudioFormatWriter::ThreadedWriter::Buffer::~Buffer()` | [36](036-juce_audio_formats.mm.md) |
+| 0 (0) | 2 | function `juce::AudioFormatWriter::ThreadedWriter::Buffer::useTimeSlice()` | [36](036-juce_audio_formats.mm.md) |
+
+</details>
+### `juce::TimeSliceClient`
+
+Vtable `0x1028d04e8`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `juce::TimeSliceClient::~TimeSliceClient()` | [635](635-after-last-initializer.md) |
+| 0 (0) | 1 | function `juce::TimeSliceClient::~TimeSliceClient()` | [635](635-after-last-initializer.md) |
+| 0 (0) | 2 | external `___cxa_pure_virtual` |  |
+
+</details>
+### `juce::AiffAudioFormatReader`
+
+Vtable `0x1028d0510`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `juce::AudioFormatReader` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `juce::AiffAudioFormatReader::~AiffAudioFormatReader()` | [36](036-juce_audio_formats.mm.md) |
+| 0 (0) | 1 | function `juce::AiffAudioFormatReader::~AiffAudioFormatReader()` | [36](036-juce_audio_formats.mm.md) |
+| 0 (0) | 2 | function `juce::AudioFormatReader::readMaxLevels(long long, long long, juce::Range<float>*, int)` | [36](036-juce_audio_formats.mm.md) |
+| 0 (0) | 3 | function `juce::AudioFormatReader::readMaxLevels(long long, long long, float&, float&, float&, float&)` | [36](036-juce_audio_formats.mm.md) |
+| 0 (0) | 4 | function `juce::AiffAudioFormatReader::readSamples(int**, int, int, long long, int)` | [36](036-juce_audio_formats.mm.md) |
+
+</details>
+### `juce::MemoryMappedAiffReader`
+
+Vtable `0x1028d05b0`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `juce::MemoryMappedAudioFormatReader` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `juce::MemoryMappedAiffReader::~MemoryMappedAiffReader()` | [36](036-juce_audio_formats.mm.md) |
+| 0 (0) | 1 | function `juce::MemoryMappedAiffReader::~MemoryMappedAiffReader()` | [36](036-juce_audio_formats.mm.md) |
+| 0 (0) | 2 | function `juce::MemoryMappedAiffReader::readMaxLevels(long long, long long, juce::Range<float>*, int)` | [36](036-juce_audio_formats.mm.md) |
+| 0 (0) | 3 | function `juce::AudioFormatReader::readMaxLevels(long long, long long, float&, float&, float&, float&)` | [36](036-juce_audio_formats.mm.md) |
+| 0 (0) | 4 | function `juce::MemoryMappedAiffReader::readSamples(int**, int, int, long long, int)` | [36](036-juce_audio_formats.mm.md) |
+| 0 (0) | 5 | function `juce::MemoryMappedAiffReader::getSample(long long, float*) const` | [36](036-juce_audio_formats.mm.md) |
+
+</details>
+### `juce::AiffAudioFormatWriter`
+
+Vtable `0x1028d0608`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `juce::AudioFormatWriter` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `juce::AiffAudioFormatWriter::~AiffAudioFormatWriter()` | [36](036-juce_audio_formats.mm.md) |
+| 0 (0) | 1 | function `juce::AiffAudioFormatWriter::~AiffAudioFormatWriter()` | [36](036-juce_audio_formats.mm.md) |
+| 0 (0) | 2 | function `juce::AiffAudioFormatWriter::write(int const**, int)` | [36](036-juce_audio_formats.mm.md) |
+| 0 (0) | 3 | function `juce::AudioFormatWriter::flush()` | [36](036-juce_audio_formats.mm.md) |
+
+</details>

@@ -13,6 +13,10 @@
 | Linkage | hidden 41, file-local 96 |
 | Main owners | `FinCocoaPrintDataObject` 41, `FinCocoaPrintingPartSelectionController` 19, `FCPartSpecObject` 12, `CM_SYS` 10, `MMFinaleBaseModalDialogController` 9 |
 | Cold parts at the end of the code | 2 (96 bytes) |
+| Data placed here | 53 objects: block data 3, file-local static 23, function-local static 10, global 3, guard variable 2, typeinfo 4, typeinfo name 4, vtable 4 |
+| Data bytes | 397 exact, plus at most 1,560 more |
+| Exception tables | 15 (1,592 bytes) |
+| Objective-C metadata | `FinCocoaPrintDataObject` 21, `FCPartSpecObject` 10, `FinCocoaPrintingPartSelectionController` 9, `FinCocoaPartsSelectionTableView` 4, `MMFinaleBaseModalDialogController` 4 |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -162,7 +166,132 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b078bc` | 32 | cold clone | file-local | `FinVector<SPEEDYMIDIKEYTABLE>::AddItem(SPEEDYMIDIKEYTABLE const&) (.cold.1)`<br>part of `0x1000b0a78` |
 | `0x100b078dc` | 64 | cold clone | file-local | `-[FinCocoaPrintingPartSelectionController addPart:toListWithOffset:].cold.1`<br>part of `0x1000b222c` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x100c28cac` | 33 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<SPEEDYMIDIKEYTABLE>` | most functions of `FinVector<SPEEDYMIDIKEYTABLE>` are here |  | `9FinVectorI18SPEEDYMIDIKEYTABLEE` |
+| `0x100c28d18` | 16 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for MIDI_NONE_SYS` | most functions of `MIDI_NONE_SYS` are here |  | `13MIDI_NONE_SYS` |
+| `0x100c28d28` | 8 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for CM_SYS` | most functions of `CM_SYS` are here |  | `6CM_SYS` |
+| `0x100c28d30` | 28 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinaleTestParseMIDIInTest` | most functions of `FinaleTestParseMIDIInTest` are here |  | `25FinaleTestParseMIDIInTest` |
+| `0x1028d0930` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<SPEEDYMIDIKEYTABLE>` | virtual functions of `FinVector<SPEEDYMIDIKEYTABLE>` are in this file | 6 functions (`FinVector<SPEEDYMIDIKEYTABLE>::~FinVector`, `FinVector<SPEEDYMIDIKEYTABLE>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028d0958` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<SPEEDYMIDIKEYTABLE>` | most functions of `FinVector<SPEEDYMIDIKEYTABLE>` are here |  | no base |
+| `0x1028d0968` | ≤ 32 | `__DATA_CONST,__const` | block data | hidden | `___block_descriptor_32_e33_v32?0"FCPartSpecObject"8Q16^B24l` | lies between data placed in this file |  | 1 pointer: +0x10 string `v32@?0@"FCPartSpecObject"8Q16^B24` |
+| `0x1028d0988` | ≤ 32 | `__DATA_CONST,__const` | block data | file-local | `___block_literal_global` | used only by code in this file | 1 function (`-[FinCocoaPrintingPartSelectionController checkAll:]`) | 3 pointers: +0x0 external `__NSConcreteGlobalBlock`; +0x10 function `___52-[FinCocoaPrintingPartSelectionController checkAll:]_block_invoke`; +0x18 block data `___block_descriptor_32_e33_v32?0"FCPartSpecObject"8Q16^B24l` |
+| `0x1028d09a8` | ≤ 32 | `__DATA_CONST,__const` | block data | file-local | `___block_literal_global.77` | used only by code in this file | 1 function (`-[FinCocoaPrintingPartSelectionController checkNone:]`) | 3 pointers: +0x0 external `__NSConcreteGlobalBlock`; +0x10 function `___53-[FinCocoaPrintingPartSelectionController checkNone:]_block_invoke`; +0x18 block data `___block_descriptor_32_e33_v32?0"FCPartSpecObject"8Q16^B24l` |
+| `0x1028d09c8` | ≤ 8 | `__DATA_CONST,__const` | global | hidden | `_ModalDialogNibName` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 33) | 1 function (`+[MMClefObject displayClefDesigner]`): read 8 at +0x0 | 1 pointer: +0x0 CFString `MMFinaleBaseModalDialogController` |
+| `0x1028d09d0` | 72 | `__DATA_CONST,__const` | vtable | hidden | `vtable for CM_SYS` | used by code in this file only | 2 functions (`CM_SYS::CM_SYS`, `CM_SYS::~CM_SYS`) | 1 group, 7 slots; see Classes |
+| `0x1028d0a18` | 72 | `__DATA_CONST,__const` | vtable | hidden | `vtable for MIDI_NONE_SYS` | virtual functions of `MIDI_NONE_SYS` are in this file | 2 functions (`MIDI_NONE_SYS::~MIDI_NONE_SYS`, `SetMIDISystem`) | 1 group, 7 slots; see Classes |
+| `0x1028d0a60` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for MIDI_NONE_SYS` | most functions of `MIDI_NONE_SYS` are here |  | single base: `MIDI_SYS` (public) |
+| `0x1028d0a78` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for CM_SYS` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 70) | 1 function (`COREMIDI_IN_DEV::GetPacketParts`) | single base: `MIDI_SYS` (public) |
+| `0x1028d0a90` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleTestParseMIDIInTest` | used by code in this file only | 1 function (`FinaleTestParseMIDIInTest::FinaleTestParseMIDIInTest`) | 1 group, 3 slots; see Classes |
+| `0x1028d0ab8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleTestParseMIDIInTest` | most functions of `FinaleTestParseMIDIInTest` are here |  | single base: `Test` (public) |
+| `0x102953e28` | ≤ 432 | `__DATA,__data` | function-local static | hidden | `FinVector<SPEEDYMIDIKEYTABLE>::operator[](int)::dummy` | static in `FinVector<SPEEDYMIDIKEYTABLE>::operator[](int)` | 1 function (`FinVector<SPEEDYMIDIKEYTABLE>::operator[]`) |  |
+| `0x102953fd8` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<SPEEDYMIDIKEYTABLE>::operator[](int)::dummy` | static in `FinVector<SPEEDYMIDIKEYTABLE>::operator[](int)` | 1 function (`FinVector<SPEEDYMIDIKEYTABLE>::operator[]`) |  |
+| `0x102953fe0` | ≤ 8 | `__DATA,__data` | function-local static | hidden | `FinVector<short>::operator[](int)::dummy` | lies between data placed in this file | 23 functions (`-[FCMidiModifiersDlgController onOK:]`, `FinaleMatchingInstsAtBottomOfFamilyShouldHaveInstGroupInOrchGroupTest::run`, …): write 2 at +0x0 |  |
+| `0x102954048` | ≤ 8 | `__DATA,__data` | global | hidden | `_gCMPref` | lies between data placed in this file | 9 functions (`COREMIDI_SERVICE::InitVirtualSourcesAndDestinations`, `+[MCPreferences saveCoreMIDIPrefsToPlist:]`, …): read 8 at +0x0 | 1 pointer: +0x0 file-local static `cmPref` |
+| `0x102954050` | ≤ 536 | `__DATA,__data` | function-local static | hidden | `FinVector<MIDI_PREF_DEV_INFO>::operator[](int)::dummy` | static in `FinVector<MIDI_PREF_DEV_INFO>::operator[](int)` | 1 function (`FinVector<MIDI_PREF_DEV_INFO>::operator[]`) |  |
+| `0x102954268` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<MIDI_PREF_DEV_INFO>::operator[](int)::dummy` | static in `FinVector<MIDI_PREF_DEV_INFO>::operator[](int)` | 1 function (`FinVector<MIDI_PREF_DEV_INFO>::operator[]`) |  |
+| `0x1029605f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CMSYS.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960608` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CMSYS.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960618` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CMSYS.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960628` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CMSYS.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960638` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CMSYS.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960648` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CMSYS.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960658` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CMSYS.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960668` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CMSYS.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960678` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CMSYS.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960688` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CMSYS.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960698` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CMSYS.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029606a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CMSYS.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029606b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CMSYS.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029606c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CMSYS.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029606d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CMSYS.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029606e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CMSYS.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029606f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CMSYS.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960708` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CMSYS.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960718` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CMSYS.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960728` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CMSYS.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960738` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CMSYS.cpp`) | zero-filled |
+| `0x102960750` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CMSYS.cpp`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102960760` | ≤ 40 | `__DATA,__bss` | file-local static | file-local | `cmPref` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CMSYS.cpp`) | zero-filled |
+| `0x102960788` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `CM_SYS::CheckDeviceConnections(CHECKDEVICE_ALERT_TYPE)::lastAlertTime` | static in `CM_SYS::CheckDeviceConnections(CHECKDEVICE_ALERT_TYPE)` | 1 function (`CM_SYS::CheckDeviceConnections`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102960790` | ≤ 4 | `__DATA,__bss` | function-local static | file-local | `ParseMIDIIn(unsigned char, MIDIPacket&, unsigned char)::gCurrentMsgSz` | static in `ParseMIDIIn(unsigned char, MIDIPacket&, unsigned char)` | 1 function (`ParseMIDIIn`): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x102960794` | ≤ 4 | `__DATA,__bss` | function-local static | file-local | `ParseMIDIIn(unsigned char, MIDIPacket&, unsigned char)::gCurrentStatus` | static in `ParseMIDIIn(unsigned char, MIDIPacket&, unsigned char)` | 1 function (`ParseMIDIIn`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102960798` | ≤ 4 | `__DATA,__bss` | function-local static | file-local | `ParseMIDIIn(unsigned char, MIDIPacket&, unsigned char)::gCurrentMsgCt` | static in `ParseMIDIIn(unsigned char, MIDIPacket&, unsigned char)` | 1 function (`ParseMIDIIn`): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x10296079c` | ≤ 3 | `__DATA,__bss` | function-local static | file-local | `ParseMIDIIn(unsigned char, MIDIPacket&, unsigned char)::gCurrentData` | static in `ParseMIDIIn(unsigned char, MIDIPacket&, unsigned char)` | 1 function (`ParseMIDIIn`): read 1 at +0x0; write 2 at +0x0; read 1 at +0x1 | zero-filled |
+| `0x10296079f` | ≤ 1 | `__DATA,__bss` | function-local static | file-local | `ParseMIDIIn(unsigned char, MIDIPacket&, unsigned char)::gRunningStatus` | static in `ParseMIDIIn(unsigned char, MIDIPacket&, unsigned char)` | 1 function (`ParseMIDIIn`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x1029607a0` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `EnsureMIDIInputdevice()::reentrantflag` | used only by code in this file | 1 function (`CM_SYS::CheckDeviceConnections`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102bbb7b0` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleTestParseMIDIInInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_CMSYS.cpp`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `FinVector<SPEEDYMIDIKEYTABLE>`
+
+Vtable `0x1028d0930`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<SPEEDYMIDIKEYTABLE>::~FinVector()` | [38](038-CMSYS.cpp.md) |
+| 0 (0) | 1 | function `FinVector<SPEEDYMIDIKEYTABLE>::~FinVector()` | [38](038-CMSYS.cpp.md) |
+| 0 (0) | 2 | function `FinVector<SPEEDYMIDIKEYTABLE>::SetSize(int)` | [38](038-CMSYS.cpp.md) |
+
+</details>
+### `CM_SYS`
+
+Vtable `0x1028d09d0`, 72 bytes, 1 group(s), 7 slot(s). Typeinfo: single base: `MIDI_SYS` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `CM_SYS::~CM_SYS()` | [38](038-CMSYS.cpp.md) |
+| 0 (0) | 1 | function `CM_SYS::~CM_SYS()` | [38](038-CMSYS.cpp.md) |
+| 0 (0) | 2 | function `MIDI_SYS::ResetOutputState()` | [24](024-MDSYS.CPP.md) |
+| 0 (0) | 3 | function `MIDI_SYS::Engage()` | [24](024-MDSYS.CPP.md) |
+| 0 (0) | 4 | function `MIDI_SYS::Disengage()` | [24](024-MDSYS.CPP.md) |
+| 0 (0) | 5 | function `MIDI_SYS::OKToSend()` | [24](024-MDSYS.CPP.md) |
+| 0 (0) | 6 | function `CM_SYS::CheckDeviceConnections(CHECKDEVICE_ALERT_TYPE)` | [38](038-CMSYS.cpp.md) |
+
+</details>
+### `MIDI_NONE_SYS`
+
+Vtable `0x1028d0a18`, 72 bytes, 1 group(s), 7 slot(s). Typeinfo: single base: `MIDI_SYS` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `MIDI_NONE_SYS::~MIDI_NONE_SYS()` | [38](038-CMSYS.cpp.md) |
+| 0 (0) | 1 | function `MIDI_NONE_SYS::~MIDI_NONE_SYS()` | [38](038-CMSYS.cpp.md) |
+| 0 (0) | 2 | function `MIDI_SYS::ResetOutputState()` | [24](024-MDSYS.CPP.md) |
+| 0 (0) | 3 | function `MIDI_SYS::Engage()` | [24](024-MDSYS.CPP.md) |
+| 0 (0) | 4 | function `MIDI_SYS::Disengage()` | [24](024-MDSYS.CPP.md) |
+| 0 (0) | 5 | function `MIDI_SYS::OKToSend()` | [24](024-MDSYS.CPP.md) |
+| 0 (0) | 6 | function `MIDI_SYS::CheckDeviceConnections(CHECKDEVICE_ALERT_TYPE)` | [24](024-MDSYS.CPP.md) |
+
+</details>
+### `FinaleTestParseMIDIInTest`
+
+Vtable `0x1028d0a90`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleTestParseMIDIInTest::~FinaleTestParseMIDIInTest()` | [38](038-CMSYS.cpp.md) |
+| 0 (0) | 1 | function `FinaleTestParseMIDIInTest::~FinaleTestParseMIDIInTest()` | [38](038-CMSYS.cpp.md) |
+| 0 (0) | 2 | function `FinaleTestParseMIDIInTest::run(TestResult&)` | [38](038-CMSYS.cpp.md) |
+
+</details>

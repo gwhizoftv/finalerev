@@ -13,6 +13,9 @@
 | Linkage | hidden 21, file-local 2 |
 | Main owners | `humanplayback::HP_DataFetcher_Artic` 17, `std::__1::__shared_ptr_emplace<humanplayback::HP_DataFetcher_Fonts, std::__1::allocator<humanplayback::HP_DataFetcher_Fonts>>` 2, `std::__1::__shared_ptr_emplace<humanplayback::HP_DataFetcher_Shape, std::__1::allocator<humanplayback::HP_DataFetcher_Shape>>` 2, (unqualified) 2 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 16 objects: file-local static 3, function-local static 2, typeinfo 4, typeinfo name 4, vtable 3 |
+| Data bytes | 507 exact, plus at most 1,392 more |
+| Exception tables | 3 (188 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -43,3 +46,74 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x1006df6ac` | 36 | library | hidden | `std::__1::__shared_ptr_emplace<humanplayback::HP_DataFetcher_Shape, std::__1::allocator<humanplayback::HP_DataFetcher_Shape>>::~__shared_ptr_emplace()` |
 | `0x1006df6d0` | 56 | C function | file-local | `___cxx_global_array_dtor` |
 | `0x1006df708` | 1,308 | static initializer | file-local | `__GLOBAL__sub_I_HP_DataFetcher_Artic.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10286dfec` | ≤ 204 | `__TEXT,__const` | function-local static | file-local | `humanplayback::HP_DataFetcher_Artic::SetupArticulationForSMuFLFont(humanplayback::InfoNote&, short, unsigned int, short, short, bool, bool)::HP_JazzSpecificArticulation` | static in `humanplayback::HP_DataFetcher_Artic::SetupArticulationForSMuFLFont(humanplayback::InfoNote&, short, unsigned int, short, short, bool, bool)` | 1 function (`humanplayback::HP_DataFetcher_Artic::SetupArticulationForSMuFLFont`) |  |
+| `0x10286e0b8` | ≤ 444 | `__TEXT,__const` | function-local static | file-local | `humanplayback::HP_DataFetcher_Artic::SetupArticulationForJazzFont(humanplayback::InfoNote&, short, short)::HP_JazzSpecificArticulation` | static in `humanplayback::HP_DataFetcher_Artic::SetupArticulationForJazzFont(humanplayback::InfoNote&, short, short)` | 1 function (`humanplayback::HP_DataFetcher_Artic::SetupArticulationForJazzFont`): read 4 at +0x0 |  |
+| `0x10286e274` | 40 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for humanplayback::HP_DataFetcher_Artic` | most functions of `humanplayback::HP_DataFetcher_Artic` are here |  | `N13humanplayback20HP_DataFetcher_ArticE` |
+| `0x10286e29c` | 45 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for humanplayback::HP_DataFetcher_Artic_Base` | lies between data placed in this file |  | `N13humanplayback25HP_DataFetcher_Artic_BaseE` |
+| `0x10286e2c9` | 91 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<humanplayback::HP_DataFetcher_Fonts, std::__1::allocator<humanplayback::HP_DataFetcher_Fonts>>` | most functions of `std::__1::__shared_ptr_emplace<humanplayback::HP_DataFetcher_Fonts, std::__1::allocator<humanplayback::HP_DataFetcher_Fonts>>` are here |  | `NSt3__120__shared_ptr_emplaceIN13humanplayback20HP_DataFetch` |
+| `0x10286e324` | 91 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<humanplayback::HP_DataFetcher_Shape, std::__1::allocator<humanplayback::HP_DataFetcher_Shape>>` | most functions of `std::__1::__shared_ptr_emplace<humanplayback::HP_DataFetcher_Shape, std::__1::allocator<humanplayback::HP_DataFetcher_Shape>>` are here |  | `NSt3__120__shared_ptr_emplaceIN13humanplayback20HP_DataFetch` |
+| `0x1028fab68` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for humanplayback::HP_DataFetcher_Artic` | virtual functions of `humanplayback::HP_DataFetcher_Artic` are in this file | 4 functions (`humanplayback::HP_DataFetcher_Artic::HP_DataFetcher_Artic`, `humanplayback::HP_DataFetcher_Artic::~HP_DataFetcher_Artic`, …) | 1 group, 3 slots; see Classes |
+| `0x1028fab90` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for humanplayback::HP_DataFetcher_Artic_Base` | lies between data placed in this file |  | no base |
+| `0x1028faba0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for humanplayback::HP_DataFetcher_Artic` | most functions of `humanplayback::HP_DataFetcher_Artic` are here |  | single base: `humanplayback::HP_DataFetcher_Artic_Base` (public) |
+| `0x1028fabb8` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<humanplayback::HP_DataFetcher_Fonts, std::__1::allocator<humanplayback::HP_DataFetcher_Fonts>>` | virtual functions of `std::__1::__shared_ptr_emplace<humanplayback::HP_DataFetcher_Fonts, std::__1::allocator<humanplayback::HP_DataFetcher_Fonts>>` are in this file | 4 functions (`humanplayback::HP_DataFetcher_Shape::HP_DataFetcher_Shape`, `humanplayback::HP_DataFetcher_Artic::HP_DataFetcher_Artic`, …) | 1 group, 5 slots; see Classes |
+| `0x1028fabf0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<humanplayback::HP_DataFetcher_Fonts, std::__1::allocator<humanplayback::HP_DataFetcher_Fonts>>` | most functions of `std::__1::__shared_ptr_emplace<humanplayback::HP_DataFetcher_Fonts, std::__1::allocator<humanplayback::HP_DataFetcher_Fonts>>` are here |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x1028fac08` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<humanplayback::HP_DataFetcher_Shape, std::__1::allocator<humanplayback::HP_DataFetcher_Shape>>` | used by code in this file only | 3 functions (`humanplayback::HP_DataFetcher_Artic::HP_DataFetcher_Artic`, `std::__1::__shared_ptr_emplace<humanplayback::HP_DataFetcher_Shape, std::__1::allocator<humanplayback::HP_DataFetcher_Shape>>::~__shared_ptr_emplace`, …) | 1 group, 5 slots; see Classes |
+| `0x1028fac40` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<humanplayback::HP_DataFetcher_Shape, std::__1::allocator<humanplayback::HP_DataFetcher_Shape>>` | most functions of `std::__1::__shared_ptr_emplace<humanplayback::HP_DataFetcher_Shape, std::__1::allocator<humanplayback::HP_DataFetcher_Shape>>` are here |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x102b7f4e8` | ≤ 32 | `__DATA,__bss` | file-local static | file-local | `NULLDynString` | used only by code in this file | 1 function (`__GLOBAL__sub_I_HP_DataFetcher_Artic.cpp`) | zero-filled |
+| `0x102b7f508` | ≤ 688 | `__DATA,__bss` | file-local static | file-local | `_presets` | used only by code in this file | 2 functions (`___cxx_global_array_dtor`, `__GLOBAL__sub_I_HP_DataFetcher_Artic.cpp`) | zero-filled |
+| `0x102b7f7b8` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_HP_DataFetcher_Artic.cpp`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `humanplayback::HP_DataFetcher_Artic`
+
+Vtable `0x1028fab68`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `humanplayback::HP_DataFetcher_Artic_Base` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `humanplayback::HP_DataFetcher_Artic::~HP_DataFetcher_Artic()` | [408](408-HP_DataFetcher_Artic.cpp.md) |
+| 0 (0) | 1 | function `humanplayback::HP_DataFetcher_Artic::~HP_DataFetcher_Artic()` | [408](408-HP_DataFetcher_Artic.cpp.md) |
+| 0 (0) | 2 | function `humanplayback::HP_DataFetcher_Artic::FetchArticulation(humanplayback::InfoNote&)` | [408](408-HP_DataFetcher_Artic.cpp.md) |
+
+</details>
+### `std::__1::__shared_ptr_emplace<humanplayback::HP_DataFetcher_Fonts, std::__1::allocator<humanplayback::HP_DataFetcher_Fonts>>`
+
+Vtable `0x1028fabb8`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<humanplayback::HP_DataFetcher_Fonts, std::__1::allocator<humanplayback::HP_DataFetcher_Fonts>>::~__shared_ptr_emplace()` | [408](408-HP_DataFetcher_Artic.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<humanplayback::HP_DataFetcher_Fonts, std::__1::allocator<humanplayback::HP_DataFetcher_Fonts>>::~__shared_ptr_emplace()` | [408](408-HP_DataFetcher_Artic.cpp.md) |
+| 0 (0) | 2 | function `std::__1::__shared_ptr_emplace<CharGlyphInfo, std::__1::allocator<CharGlyphInfo>>::__on_zero_shared()` | [89](089-ArticulationChar.cpp.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `std::__1::__shared_ptr_emplace<humanplayback::HP_DataFetcher_Shape, std::__1::allocator<humanplayback::HP_DataFetcher_Shape>>`
+
+Vtable `0x1028fac08`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<humanplayback::HP_DataFetcher_Shape, std::__1::allocator<humanplayback::HP_DataFetcher_Shape>>::~__shared_ptr_emplace()` | [408](408-HP_DataFetcher_Artic.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<humanplayback::HP_DataFetcher_Shape, std::__1::allocator<humanplayback::HP_DataFetcher_Shape>>::~__shared_ptr_emplace()` | [408](408-HP_DataFetcher_Artic.cpp.md) |
+| 0 (0) | 2 | function `std::__1::__shared_ptr_emplace<CharGlyphInfo, std::__1::allocator<CharGlyphInfo>>::__on_zero_shared()` | [89](089-ArticulationChar.cpp.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>

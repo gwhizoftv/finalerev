@@ -13,6 +13,10 @@
 | Linkage | file-local 31 |
 | Main owners | `FCApplication` 17, `NSMenu(FCExtensions)` 9, `FCToolMenu` 3, (unqualified) 2 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 25 objects: block data 1, file-local static 24 |
+| Data bytes | 0 exact, plus at most 408 more |
+| Exception tables | 1 (20 bytes) |
+| Objective-C metadata | `FCApplication` 12, `FCToolMenu` 5 |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -51,3 +55,35 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x1000c00c0` | 20 | Objective-C method | file-local | `-[FCApplication isRunningUnitTestsGoogle]` |
 | `0x1000c00d4` | 16 | Objective-C method | file-local | `-[FCApplication setIsRunningUnitTestsGoogle:]` |
 | `0x1000c00e4` | 592 | static initializer | file-local | `__GLOBAL__sub_I_FCApplication.mm` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1028d0c30` | ≤ 32 | `__DATA_CONST,__const` | block data | file-local | `___block_literal_global` | used only by code in this file | 1 function (`+[FCApplication runningOnSierraOrLater]`) | 3 pointers: +0x0 external `__NSConcreteGlobalBlock`; +0x10 function `___39+[FCApplication runningOnSierraOrLater]_block_invoke`; +0x18 block data `___block_descriptor_32_e5_v8?0l` |
+| `0x102960d08` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCApplication.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960d18` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCApplication.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960d28` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCApplication.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960d38` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCApplication.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960d48` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCApplication.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960d58` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCApplication.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960d68` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCApplication.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960d78` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCApplication.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960d88` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCApplication.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960d98` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCApplication.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960da8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCApplication.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960db8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCApplication.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960dc8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 2 functions (`___39+[FCApplication runningOnSierraOrLater]_block_invoke`, `__GLOBAL__sub_I_FCApplication.mm`): read 4 at +0x0; write 8 at +0x0; read 4 at +0x4; read 4 at +0x8; write 4 at +0x8 | zero-filled |
+| `0x102960dd8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCApplication.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960de8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCApplication.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960df8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCApplication.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960e08` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCApplication.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960e18` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCApplication.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960e28` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCApplication.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960e38` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCApplication.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960e48` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCApplication.mm`) | zero-filled |
+| `0x102960e60` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCApplication.mm`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102960e70` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `__ZZ39+[FCApplication runningOnSierraOrLater]E22runningOnSierraOrLater` | used only by code in this file | 2 functions (`+[FCApplication runningOnSierraOrLater]`, `___39+[FCApplication runningOnSierraOrLater]_block_invoke`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102960e78` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `__ZZ39+[FCApplication runningOnSierraOrLater]E9onceToken` | used only by code in this file | 1 function (`+[FCApplication runningOnSierraOrLater]`): read 8 at +0x0 | zero-filled |

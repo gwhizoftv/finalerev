@@ -13,6 +13,9 @@
 | Linkage | hidden 56, file-local 19 |
 | Main owners | `UDurationPalette` 38, (unqualified) 8, `edlg` 4, `std::__1::__tree<std::__1::__value_type<UDurationPalette::PaletteButtonKey, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::__map_value_compare<UDurationPalette::PaletteButtonKey, std::__1::__value_type<UDurationPalette::PaletteButtonKey, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::less<UDurationPalette::PaletteButtonKey>, true>, std::__1::allocator<std::__1::__value_type<UDurationPalette::PaletteButtonKey, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>>>` 3, `FinaleGetSetPickupValueTest` 2 |
 | Cold parts at the end of the code | 18 (648 bytes) |
+| Data placed here | 33 objects: file-local static 22, global 1, qualified variable 1, static member 4, typeinfo 2, typeinfo name 1, vtable 2 |
+| Data bytes | 211 exact, plus at most 465 more |
+| Exception tables | 18 (964 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -100,7 +103,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b0f198` | 36 | cold clone | file-local | `GetMeasureStartEDU(short) (.cold.1)`<br>part of `0x1003cfd24` |
 | `0x100b0f1bc` | 36 | cold clone | file-local | `SetPickup(int) (.cold.1)`<br>part of `0x1003cffe8` |
@@ -120,3 +123,76 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b0f3b4` | 36 | cold clone | file-local | `edlg::SetPickupsBoxProc(EDLG, unsigned int, long, long, void*) (.cold.3)`<br>part of `0x1003d0ed0` |
 | `0x100b0f3d8` | 36 | cold clone | file-local | `edlg::SetDurationDialog(EWND, int) (.cold.1)`<br>part of `0x1003d1318` |
 | `0x100b0f3fc` | 36 | cold clone | file-local | `UDurationPalette::OnEditBoxWM_COMMAND(long, long) (.cold.1)`<br>part of `0x1003d2b0c` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102864244` | ≤ 1 | `__TEXT,__const` | qualified variable | file-local | `std::__1::piecewise_construct` | used only by code in this file | 1 function (`UDurationPalette::LoadButtonImages`) |  |
+| `0x102864245` | 67 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<EDLGAPIAccess, std::__1::allocator<EDLGAPIAccess>>` | most functions of `std::__1::__shared_ptr_emplace<EDLGAPIAccess, std::__1::allocator<EDLGAPIAccess>>` are here |  | `NSt3__120__shared_ptr_emplaceI13EDLGAPIAccessNS_9allocatorIS` |
+| `0x1028e78c8` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleGetSetPickupValueTest` | used by code in this file only | 1 function (`FinaleGetSetPickupValueTest::FinaleGetSetPickupValueTest`) | 1 group, 3 slots; see Classes |
+| `0x1028e78f0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleGetSetPickupValueTest` | lies between data placed in this file (other evidence, “most functions of `FinaleGetSetPickupValueTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x1028e7908` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<EDLGAPIAccess, std::__1::allocator<EDLGAPIAccess>>` | used by code in this file only | 4 functions (`UDurationPalette::Init`, `UDurationPalette::InitWithDotButton`, …) | 1 group, 5 slots; see Classes |
+| `0x1028e7940` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<EDLGAPIAccess, std::__1::allocator<EDLGAPIAccess>>` | most functions of `std::__1::__shared_ptr_emplace<EDLGAPIAccess, std::__1::allocator<EDLGAPIAccess>>` are here |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x102b71040` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DURATION.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71050` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DURATION.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71060` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DURATION.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71070` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DURATION.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71080` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DURATION.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71090` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DURATION.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b710a0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DURATION.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b710b0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DURATION.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b710c0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DURATION.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b710d0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DURATION.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b710e0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DURATION.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b710f0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DURATION.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71100` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DURATION.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71110` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DURATION.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71120` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DURATION.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71130` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DURATION.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71140` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DURATION.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71150` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DURATION.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71160` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DURATION.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71170` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DURATION.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71180` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DURATION.CPP`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b71190` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DURATION.CPP`) | zero-filled |
+| `0x102bbfe48` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleGetSetPickupValueInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_DURATION.CPP`) | zero-filled |
+| `0x102bbfe60` | ≤ 24 | `__DATA,__common` | static member | hidden | `UDurationPalette::s_buttonKeyToEDUMap` | used by code in this file only | 9 functions (`UDurationPalette::FindDurationButtonForEDU`, `UDurationPalette::FindClosestDurationButtonForEDU`, …): read 8 at +0x0; write 8 at +0x0; read 8 at +0x8; write 8 at +0x10 | zero-filled |
+| `0x102bbfe78` | ≤ 8 | `__DATA,__common` | static member | hidden | `UDurationPalette::s_picsInited` | used by code in this file only | 1 function (`UDurationPalette::LoadButtonImages`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102bbfe80` | ≤ 24 | `__DATA,__common` | static member | hidden | `UDurationPalette::s_pNoteImagesMap` | used by code in this file only | 3 functions (`UDurationPalette::LoadButtonImages`, `UDurationPalette::ConfigureNewButtonAppearance`, …): write 8 at +0x0; write 8 at +0x10 | zero-filled |
+| `0x102bbfe98` | ≤ 24 | `__DATA,__common` | static member | hidden | `UDurationPalette::s_pImageNamesMap` | used by code in this file only | 2 functions (`UDurationPalette::LoadButtonImages`, `__GLOBAL__sub_I_DURATION.CPP`): write 8 at +0x0; read 8 at +0x8; write 8 at +0x10 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `FinaleGetSetPickupValueTest`
+
+Vtable `0x1028e78c8`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleGetSetPickupValueTest::run(TestResult&)` | [223](223-DURATION.CPP.md) |
+
+</details>
+### `std::__1::__shared_ptr_emplace<EDLGAPIAccess, std::__1::allocator<EDLGAPIAccess>>`
+
+Vtable `0x1028e7908`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<EDLGAPIAccess, std::__1::allocator<EDLGAPIAccess>>::~__shared_ptr_emplace()` | [223](223-DURATION.CPP.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<EDLGAPIAccess, std::__1::allocator<EDLGAPIAccess>>::~__shared_ptr_emplace()` | [223](223-DURATION.CPP.md) |
+| 0 (0) | 2 | function `std::__1::__shared_ptr_emplace<CharGlyphInfo, std::__1::allocator<CharGlyphInfo>>::__on_zero_shared()` | [89](089-ArticulationChar.cpp.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>

@@ -13,6 +13,10 @@
 | Linkage | hidden 190, file-local 163 |
 | Main owners | `FCListBoxController` 88, `ENIGMAFILE` 76, `FinaleMusicView_LegacyMacImpl` 30, `FCBaselineView` 24, (unqualified) 22 |
 | Cold parts at the end of the code | 2 (96 bytes) |
+| Data placed here | 65 objects: block data 4, file-local static 27, function-local static 1, qualified variable 1, typeinfo 13, typeinfo name 12, vtable 7 |
+| Data bytes | 1,413 exact, plus at most 617 more |
+| Exception tables | 60 (1,936 bytes) |
+| Objective-C metadata | `FCListBoxController` 17, `FCBaselineView` 14, `FCSpeedyKeymapObject` 12, `FCViewBasedListBoxController` 6, `FCViewBasedNotationListBoxController` 6, `FCSpeedyKeymapCollection` 5 |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -378,7 +382,221 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b077fc` | 32 | cold clone | file-local | `ENIGMAFILE::NewAlias() const (.cold.1)`<br>part of `0x10009be40` |
 | `0x100b0781c` | 64 | cold clone | file-local | `FinaleMusicView_LegacyMacImpl::GetClipAndPageRects(EHRECT const&, egraf::GScaling&) const (.cold.1)`<br>part of `0x1000a3220` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x100c28319` | 54 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for EngineInterface::DialogResult (*)(EngineInterface::DialogData*)` | used by code in this file only | 1 function (`std::__1::__function::__func<EngineInterface::DialogResult`) | `PFN15EngineInterface12DialogResultEPNS_10DialogDataEE` |
+| `0x100c2834f` | 53 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for EngineInterface::DialogResult (EngineInterface::DialogData*)` | lies between data placed in this file |  | `FN15EngineInterface12DialogResultEPNS_10DialogDataEE` |
+| `0x100c28384` | 13 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ENIGMAFILE` | most functions of `ENIGMAFILE` are here |  | `10ENIGMAFILE` |
+| `0x100c283a6` | 14 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for TableColumn` | most functions of `TableColumn` are here |  | `11TableColumn` |
+| `0x100c283b4` | 21 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for TableCellNSImageID` | most functions of `TableCellNSImageID` are here |  | `18TableCellNSImageID` |
+| `0x100c283c9` | 20 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for TableCellUserData` | lies between data placed in this file |  | `17TableCellUserData` |
+| `0x100c283dd` | 22 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<TableRow>` | most functions of `FinVector<TableRow>` are here |  | `9FinVectorI8TableRowE` |
+| `0x100c283f3` | ≤ 1 | `__TEXT,__const` | qualified variable | file-local | `std::__1::piecewise_construct` | used only by code in this file | 1 function (`EngineCallbacks::AddCallback`) |  |
+| `0x100c283f4` | 32 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinaleMusicView_LegacyMacImpl` | most functions of `FinaleMusicView_LegacyMacImpl` are here |  | `29FinaleMusicView_LegacyMacImpl` |
+| `0x100c28414` | 18 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinaleMusicView` | most functions of `FinaleMusicView` are here |  | `15FinaleMusicView` |
+| `0x100c28426` | 53 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::enable_shared_from_this<FinaleMusicView>` | lies between data placed in this file |  | `NSt3__123enable_shared_from_thisI15FinaleMusicViewEE` |
+| `0x100c2845b` | 142 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_pointer<FinaleMusicView_LegacyMacImpl*, std::__1::shared_ptr<FinaleMusicView_LegacyMacImpl>::__shared_ptr_default_delete<FinaleMusicView_LegacyMacImpl, FinaleMusicView_LegacyMacImpl>, std::__1::allocator<FinaleMusicView_LegacyMacImpl>>` | most functions of `std::__1::__shared_ptr_pointer<FinaleMusicView_LegacyMacImpl*, std::__1::shared_ptr<FinaleMusicView_LegacyMacImpl>::__shared_ptr_default_delete<FinaleMusicView_LegacyMacImpl, FinaleMusicView_LegacyMacImpl>, std::__1::allocator<FinaleMusicView_LegacyMacImpl>>` are here |  | `NSt3__120__shared_ptr_pointerIP29FinaleMusicView_LegacyMacIm` |
+| `0x100c284e9` | 91 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::shared_ptr<FinaleMusicView_LegacyMacImpl>::__shared_ptr_default_delete<FinaleMusicView_LegacyMacImpl, FinaleMusicView_LegacyMacImpl>` | used by code in this file only | 1 function (`std::__1::__shared_ptr_pointer<FinaleMusicView_LegacyMacImpl*, std::__1::shared_ptr<FinaleMusicView_LegacyMacImpl>::__shared_ptr_default_delete<FinaleMusicView_LegacyMacImpl, FinaleMusicView_LegacyMacImpl>, std::__1::allocator<FinaleMusicView_LegacyMacImpl>>::__get_deleter`) | `NSt3__110shared_ptrI29FinaleMusicView_LegacyMacImplE27__shar` |
+| `0x1028cfe60` | 88 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__function::__func<EngineInterface::DialogResult (*)(EngineInterface::DialogData*), std::__1::allocator<EngineInterface::DialogResult (*)(EngineInterface::DialogData*)>, EngineInterface::DialogResult (EngineInterface::DialogData*)>` | used by code in this file only | 3 functions (`std::__1::function<EngineInterface::DialogResult`, `std::__1::__function::__func<EngineInterface::DialogResult`, …) | 1 group, 9 slots; see Classes |
+| `0x1028cfeb8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__function::__base<EngineInterface::DialogResult (EngineInterface::DialogData*)>` | lies between data placed in this file |  | no base |
+| `0x1028cfec8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__function::__func<EngineInterface::DialogResult (*)(EngineInterface::DialogData*), std::__1::allocator<EngineInterface::DialogResult (*)(EngineInterface::DialogData*)>, EngineInterface::DialogResult (EngineInterface::DialogData*)>` | lies between data placed in this file |  | single base: `std::__1::__function::__base<EngineInterface::DialogResult (EngineInterface::DialogData*)>` (public) |
+| `0x1028cfee0` | ≤ 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for EngineInterface::DialogResult (EngineInterface::DialogData*)` | lies between data placed in this file |  | function_type_info |
+| `0x1028cfef0` | ≤ 32 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for EngineInterface::DialogResult (*)(EngineInterface::DialogData*)` | used by code in this file only | 1 function (`std::__1::__function::__func<EngineInterface::DialogResult`) | pointer |
+| `0x1028cff10` | 136 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ENIGMAFILE` | virtual functions of `ENIGMAFILE` are in this file | 10 functions (`ENIGMAFILE::ENIGMAFILE`, `ENIGMAFILE::ENIGMAFILE`, …) | 1 group, 15 slots; see Classes |
+| `0x1028cff98` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ENIGMAFILE` | most functions of `ENIGMAFILE` are here |  | no base |
+| `0x1028cffa8` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for TableColumn` | used by code in this file only | 6 functions (`TableColumn::TableColumn`, `TableColumn::~TableColumn`, …) | 1 group, 2 slots; see Classes |
+| `0x1028cffc8` | ≤ 48 | `__DATA_CONST,__const` | block data | hidden | `___block_descriptor_40_e8_32o_e11_q24?0816l` | used by code in this file only | 1 function (`-[FCListBoxController tableView:didClickTableColumn:]`) | 3 pointers: +0x10 function `___copy_helper_block_e8_32o`; +0x18 function `___destroy_helper_block_e8_32o`; +0x20 string `q24@?0@8@16` |
+| `0x1028cfff8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for TableColumn` | most functions of `TableColumn` are here |  | no base |
+| `0x1028d0008` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for TableCellNSImageID` | used by code in this file only | 4 functions (`TableColumn::TableColumn`, `TableColumn::SetNSImageID`, …) | 1 group, 2 slots; see Classes |
+| `0x1028d0028` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for TableCellUserData` | lies between data placed in this file |  | no base |
+| `0x1028d0038` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for TableCellNSImageID` | most functions of `TableCellNSImageID` are here |  | single base: `TableCellUserData` (public) |
+| `0x1028d0050` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<TableRow>` | used by code in this file only | 4 functions (`-[FCListBoxController .cxx_destruct]`, `FinVector<TableRow>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028d0078` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<TableRow>` | most functions of `FinVector<TableRow>` are here |  | no base |
+| `0x1028d0088` | ≤ 32 | `__DATA_CONST,__const` | block data | file-local | `___block_literal_global` | used only by code in this file | 1 function (`+[FCSpeedyKeymapCollection standardKeymap]`) | 3 pointers: +0x0 external `__NSConcreteGlobalBlock`; +0x10 function `___42+[FCSpeedyKeymapCollection standardKeymap]_block_invoke`; +0x18 block data `___block_descriptor_32_e5_v8?0l` |
+| `0x1028d00a8` | ≤ 48 | `__DATA_CONST,__const` | block data | hidden | `___block_descriptor_40_e8_32o_e29_v32?0"NSDictionary"8Q16^B24l` | lies between data placed in this file | 2 functions (`+[FCSpeedyKeymapCollection keymapObjectCollectionForData:]`, `___61+[FCFileDialogTypesCollection sharedFileDialogTypeCollection]_block_invoke`) | 3 pointers: +0x10 function `___copy_helper_block_e8_32o`; +0x18 function `___destroy_helper_block_e8_32o`; +0x20 string `v32@?0@"NSDictionary"8Q16^B24` |
+| `0x1028d00d8` | ≤ 32 | `__DATA_CONST,__const` | block data | hidden | `___block_descriptor_40_e37_v32?0"FCSpeedyKeymapObject"8Q16^B24l` | used by code in this file only | 1 function (`-[FCSpeedyKeymapCollection populateSpeedyKeymap:]`) | 2 pointers: +0x10 string `v32@?0@"FCSpeedyKeymapObject"8Q16^B24`; +0x18 address `0x100c1b5ed` in __TEXT,__objc_classname |
+| `0x1028d00f8` | 264 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleMusicView_LegacyMacImpl` | used by code in this file only | 1 function (`FinaleMusicView_LegacyMacImpl::CreateFinaleMusicView`) | 1 group, 31 slots; see Classes |
+| `0x1028d0200` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::enable_shared_from_this<FinaleMusicView>` | lies between data placed in this file |  | no base |
+| `0x1028d0210` | 40 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleMusicView` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 131) | 3 functions (`GetDrawFinViewType`, `DrawFinView`, …) | multiple or virtual bases (1): `std::__1::enable_shared_from_this<FinaleMusicView>` (public, offset 8) |
+| `0x1028d0238` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleMusicView_LegacyMacImpl` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 131) | 3 functions (`GetDrawFinViewType`, `DrawFinView`, …) | single base: `FinaleMusicView` (public) |
+| `0x1028d0250` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_pointer<FinaleMusicView_LegacyMacImpl*, std::__1::shared_ptr<FinaleMusicView_LegacyMacImpl>::__shared_ptr_default_delete<FinaleMusicView_LegacyMacImpl, FinaleMusicView_LegacyMacImpl>, std::__1::allocator<FinaleMusicView_LegacyMacImpl>>` | used by code in this file only | 1 function (`std::__1::shared_ptr<FinaleMusicView_LegacyMacImpl>::shared_ptr<FinaleMusicView_LegacyMacImpl>`) | 1 group, 5 slots; see Classes |
+| `0x1028d0288` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_pointer<FinaleMusicView_LegacyMacImpl*, std::__1::shared_ptr<FinaleMusicView_LegacyMacImpl>::__shared_ptr_default_delete<FinaleMusicView_LegacyMacImpl, FinaleMusicView_LegacyMacImpl>, std::__1::allocator<FinaleMusicView_LegacyMacImpl>>` | most functions of `std::__1::__shared_ptr_pointer<FinaleMusicView_LegacyMacImpl*, std::__1::shared_ptr<FinaleMusicView_LegacyMacImpl>::__shared_ptr_default_delete<FinaleMusicView_LegacyMacImpl, FinaleMusicView_LegacyMacImpl>, std::__1::allocator<FinaleMusicView_LegacyMacImpl>>` are here |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x1029602d0` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `ENIGMAFILE::GetEnigmaTempFileName(FinUString, FinUString)::lastTick` | static in `ENIGMAFILE::GetEnigmaTempFileName(FinUString, FinUString)` | 1 function (`ENIGMAFILE::GetEnigmaTempFileName`): read 4 at +0x0; read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x1029602d8` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `__ZZ42+[FCSpeedyKeymapCollection standardKeymap]E30standardKeymapCollectionObject` | used only by code in this file | 2 functions (`+[FCSpeedyKeymapCollection standardKeymap]`, `___42+[FCSpeedyKeymapCollection standardKeymap]_block_invoke`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x1029602e0` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `__ZZ42+[FCSpeedyKeymapCollection standardKeymap]E9onceToken` | used only by code in this file | 1 function (`+[FCSpeedyKeymapCollection standardKeymap]`): read 8 at +0x0 | zero-filled |
+| `0x1029602e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCBaselineView.mm`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x1029602f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCBaselineView.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960308` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCBaselineView.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960318` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCBaselineView.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960328` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCBaselineView.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960338` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCBaselineView.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960348` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCBaselineView.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960358` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCBaselineView.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960368` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCBaselineView.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960378` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCBaselineView.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960388` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCBaselineView.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960398` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCBaselineView.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029603a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCBaselineView.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029603b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCBaselineView.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029603c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCBaselineView.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029603d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCBaselineView.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029603e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCBaselineView.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029603f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCBaselineView.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960408` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCBaselineView.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960418` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCBaselineView.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960428` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCBaselineView.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960438` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCBaselineView.mm`) | zero-filled |
+| `0x102960450` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `__ZGVZ41+[FCBaselineView getTriangleSize:height:]E13sTriangleSize` | used only by code in this file | 1 function (`+[FCBaselineView getTriangleSize:height:]`) | zero-filled |
+| `0x102960458` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `__ZZ41+[FCBaselineView getTriangleSize:height:]E13sTriangleSize.0` | used only by code in this file | 1 function (`+[FCBaselineView getTriangleSize:height:]`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102960460` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `__ZZ41+[FCBaselineView getTriangleSize:height:]E13sTriangleSize.1` | used only by code in this file | 1 function (`+[FCBaselineView getTriangleSize:height:]`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `std::__1::__function::__func<EngineInterface::DialogResult (*)(EngineInterface::DialogData*), std::__1::allocator<EngineInterface::DialogResult (*)(EngineInterface::DialogData*)>, EngineInterface::DialogResult (EngineInterface::DialogData*)>`
+
+Vtable `0x1028cfe60`, 88 bytes, 1 group(s), 9 slot(s). Typeinfo: single base: `std::__1::__function::__base<EngineInterface::DialogResult (EngineInterface::DialogData*)>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__function::__func<EngineInterface::DialogResult (*)(EngineInterface::DialogData*), std::__1::allocator<EngineInterface::DialogResult (*)(EngineInterface::DialogData*)>, EngineInterface::DialogResult (EngineInterface::DialogData*)>::~__func()` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 1 | function `std::__1::__function::__func<EngineInterface::DialogResult (*)(EngineInterface::DialogData*), std::__1::allocator<EngineInterface::DialogResult (*)(EngineInterface::DialogData*)>, EngineInterface::DialogResult (EngineInterface::DialogData*)>::~__func()` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 2 | function `std::__1::__function::__func<EngineInterface::DialogResult (*)(EngineInterface::DialogData*), std::__1::allocator<EngineInterface::DialogResult (*)(EngineInterface::DialogData*)>, EngineInterface::DialogResult (EngineInterface::DialogData*)>::__clone() const` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 3 | function `std::__1::__function::__func<EngineInterface::DialogResult (*)(EngineInterface::DialogData*), std::__1::allocator<EngineInterface::DialogResult (*)(EngineInterface::DialogData*)>, EngineInterface::DialogResult (EngineInterface::DialogData*)>::__clone(std::__1::__function::__base<EngineInterface::DialogResult (EngineInterface::DialogData*)>*) const` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 4 | function `std::__1::__function::__func<EngineInterface::DialogResult (*)(EngineInterface::DialogData*), std::__1::allocator<EngineInterface::DialogResult (*)(EngineInterface::DialogData*)>, EngineInterface::DialogResult (EngineInterface::DialogData*)>::destroy()` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 5 | function `std::__1::__function::__func<EngineInterface::DialogResult (*)(EngineInterface::DialogData*), std::__1::allocator<EngineInterface::DialogResult (*)(EngineInterface::DialogData*)>, EngineInterface::DialogResult (EngineInterface::DialogData*)>::destroy_deallocate()` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 6 | function `std::__1::__function::__func<EngineInterface::DialogResult (*)(EngineInterface::DialogData*), std::__1::allocator<EngineInterface::DialogResult (*)(EngineInterface::DialogData*)>, EngineInterface::DialogResult (EngineInterface::DialogData*)>::operator()(EngineInterface::DialogData*&&)` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 7 | function `std::__1::__function::__func<EngineInterface::DialogResult (*)(EngineInterface::DialogData*), std::__1::allocator<EngineInterface::DialogResult (*)(EngineInterface::DialogData*)>, EngineInterface::DialogResult (EngineInterface::DialogData*)>::target(std::type_info const&) const` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 8 | function `std::__1::__function::__func<EngineInterface::DialogResult (*)(EngineInterface::DialogData*), std::__1::allocator<EngineInterface::DialogResult (*)(EngineInterface::DialogData*)>, EngineInterface::DialogResult (EngineInterface::DialogData*)>::target_type() const` | [35](035-FCBaselineView.mm.md) |
+
+</details>
+### `ENIGMAFILE`
+
+Vtable `0x1028cff10`, 136 bytes, 1 group(s), 15 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `ENIGMAFILE::~ENIGMAFILE()` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 1 | function `ENIGMAFILE::~ENIGMAFILE()` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 2 | function `ENIGMAFILE::OpenEnigmaFile(EFILE_MODE)` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 3 | function `ENIGMAFILE::CreateEnigmaFile(bool)` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 4 | function `ENIGMAFILE::CloseEnigmaFile()` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 5 | function `ENIGMAFILE::DeleteEnigmaFile()` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 6 | function `ENIGMAFILE::DeleteEnigmaFolder()` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 7 | function `ENIGMAFILE::GetEnigmaFilePos(int&)` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 8 | function `ENIGMAFILE::GetEnigmaFilePos()` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 9 | function `ENIGMAFILE::SetEnigmaFilePos(int)` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 10 | function `ENIGMAFILE::WriteEnigmaFileBuf(void const*, int)` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 11 | function `ENIGMAFILE::ReadEnigmaFileBuf(void*, int, int*)` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 12 | function `ENIGMAFILE::GetEnigmaFileLen(int&)` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 13 | function `ENIGMAFILE::SeekEnigmaFileEOF()` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 14 | function `ENIGMAFILE::EnigmaFileExists() const` | [35](035-FCBaselineView.mm.md) |
+
+</details>
+### `TableColumn`
+
+Vtable `0x1028cffa8`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `TableColumn::~TableColumn()` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 1 | function `TableColumn::~TableColumn()` | [35](035-FCBaselineView.mm.md) |
+
+</details>
+### `TableCellNSImageID`
+
+Vtable `0x1028d0008`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: single base: `TableCellUserData` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `TableCellNSImageID::~TableCellNSImageID()` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 1 | function `TableCellNSImageID::~TableCellNSImageID()` | [35](035-FCBaselineView.mm.md) |
+
+</details>
+### `FinVector<TableRow>`
+
+Vtable `0x1028d0050`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<TableRow>::~FinVector()` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 1 | function `FinVector<TableRow>::~FinVector()` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 2 | function `FinVector<TableRow>::SetSize(int)` | [35](035-FCBaselineView.mm.md) |
+
+</details>
+### `FinaleMusicView_LegacyMacImpl`
+
+Vtable `0x1028d00f8`, 264 bytes, 1 group(s), 31 slot(s). Typeinfo: single base: `FinaleMusicView` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleMusicView_LegacyMacImpl::~FinaleMusicView_LegacyMacImpl()` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 1 | function `FinaleMusicView_LegacyMacImpl::~FinaleMusicView_LegacyMacImpl()` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 2 | function `FinaleMusicView_LegacyMacImpl::GetDocumentID() const` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 3 | function `FinaleMusicView_LegacyMacImpl::GetViewID() const` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 4 | function `FinaleMusicView_LegacyMacImpl::GetViewStyle() const` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 5 | function `FinaleMusicView_LegacyMacImpl::DrawBackgroundAndPaperIfNeeded(bool, bool, EHRECT const&, EPAGERANGE const*)` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 6 | function `FinaleMusicView_LegacyMacImpl::GetViewPercent() const` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 7 | function `FinaleMusicView_LegacyMacImpl::GetViewRect() const` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 8 | function `FinaleMusicView_LegacyMacImpl::GetRequestedDrawRect() const` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 9 | function `FinaleMusicView_LegacyMacImpl::GetDirtyRect() const` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 10 | function `FinaleMusicView_LegacyMacImpl::SetDirtyRect(EHRECT)` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 11 | function `FinaleMusicView_LegacyMacImpl::GetClipAndPageRects(EHRECT const&, egraf::GScaling&) const` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 12 | function `FinaleMusicView_LegacyMacImpl::GetCurrentPage() const` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 13 | function `FinaleMusicView_LegacyMacImpl::GetCurrentMeasure() const` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 14 | function `FinaleMusicView_LegacyMacImpl::GetLayer() const` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 15 | function `FinaleMusicView_LegacyMacImpl::GetRebuildCode() const` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 16 | function `FinaleMusicView_LegacyMacImpl::SetRebuildCode(unsigned short)` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 17 | function `FinaleMusicView_LegacyMacImpl::GetCurrentEnigmaPart() const` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 18 | function `FinaleMusicView_LegacyMacImpl::SetCurrentEnigmaPart(short)` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 19 | function `FinaleMusicView_LegacyMacImpl::CalcMusicOrigin() const` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 20 | function `FinaleMusicView_LegacyMacImpl::IsActiveView() const` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 21 | function `FinaleMusicView_LegacyMacImpl::VerifyIsActiveView() const` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 22 | function `FinaleMusicView_LegacyMacImpl::IsResponsiveScrolling() const` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 23 | function `FinaleMusicView_LegacyMacImpl::IsTiledDrawing() const` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 24 | function `FinaleMusicView_LegacyMacImpl::UseFullMarkerClipping() const` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 25 | function `FinaleMusicView_LegacyMacImpl::EraseToPage(short, EHRECT const&)` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 26 | function `FinaleMusicView_LegacyMacImpl::DrawMusicNotation(MusicViewParameters const*, EHRECT)` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 27 | function `FinaleMusicView_LegacyMacImpl::BeginDraw(bool)` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 28 | function `FinaleMusicView_LegacyMacImpl::EndDraw()` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 29 | function `FinaleMusicView::InitializeEPageMgr()` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 30 | function `FinaleMusicView::ForceEPageMgrLegacy()` | [35](035-FCBaselineView.mm.md) |
+
+</details>
+### `std::__1::__shared_ptr_pointer<FinaleMusicView_LegacyMacImpl*, std::__1::shared_ptr<FinaleMusicView_LegacyMacImpl>::__shared_ptr_default_delete<FinaleMusicView_LegacyMacImpl, FinaleMusicView_LegacyMacImpl>, std::__1::allocator<FinaleMusicView_LegacyMacImpl>>`
+
+Vtable `0x1028d0250`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_pointer<FinaleMusicView_LegacyMacImpl*, std::__1::shared_ptr<FinaleMusicView_LegacyMacImpl>::__shared_ptr_default_delete<FinaleMusicView_LegacyMacImpl, FinaleMusicView_LegacyMacImpl>, std::__1::allocator<FinaleMusicView_LegacyMacImpl>>::~__shared_ptr_pointer()` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_pointer<FinaleMusicView_LegacyMacImpl*, std::__1::shared_ptr<FinaleMusicView_LegacyMacImpl>::__shared_ptr_default_delete<FinaleMusicView_LegacyMacImpl, FinaleMusicView_LegacyMacImpl>, std::__1::allocator<FinaleMusicView_LegacyMacImpl>>::~__shared_ptr_pointer()` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 2 | function `std::__1::__shared_ptr_pointer<FinaleMusicView_LegacyMacImpl*, std::__1::shared_ptr<FinaleMusicView_LegacyMacImpl>::__shared_ptr_default_delete<FinaleMusicView_LegacyMacImpl, FinaleMusicView_LegacyMacImpl>, std::__1::allocator<FinaleMusicView_LegacyMacImpl>>::__on_zero_shared()` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 3 | function `std::__1::__shared_ptr_pointer<FinaleMusicView_LegacyMacImpl*, std::__1::shared_ptr<FinaleMusicView_LegacyMacImpl>::__shared_ptr_default_delete<FinaleMusicView_LegacyMacImpl, FinaleMusicView_LegacyMacImpl>, std::__1::allocator<FinaleMusicView_LegacyMacImpl>>::__get_deleter(std::type_info const&) const` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 4 | function `std::__1::__shared_ptr_pointer<FinaleMusicView_LegacyMacImpl*, std::__1::shared_ptr<FinaleMusicView_LegacyMacImpl>::__shared_ptr_default_delete<FinaleMusicView_LegacyMacImpl, FinaleMusicView_LegacyMacImpl>, std::__1::allocator<FinaleMusicView_LegacyMacImpl>>::__on_zero_shared_weak()` | [35](035-FCBaselineView.mm.md) |
+
+</details>

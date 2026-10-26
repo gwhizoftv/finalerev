@@ -13,6 +13,9 @@
 | Linkage | hidden 72, file-local 6 |
 | Main owners | `StaffStyle` 52, `TEXT_STYLE_LIST` 10, `std::__1::vector<TEXTSTYLE_LISTELEM, std::__1::allocator<TEXTSTYLE_LISTELEM>>` 4, `std::__1` 4, `FinVector<TEXTSTYLE_LISTELEM>` 2 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 9 objects: function-local static 1, qualified variable 3, static member 2, typeinfo 1, typeinfo name 1, vtable 1 |
+| Data bytes | 82 exact, plus at most 202 more |
+| Exception tables | 13 (1,636 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -98,3 +101,37 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x100263510` | 76 | library | file-local | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(StaffStyle&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(StaffStyle&, MarkupElement const&)>, void*>>>>::~unique_ptr()` |
 | `0x10026355c` | 128 | library | file-local | `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::operator()(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` |
 | `0x1002635dc` | 316 | static initializer | file-local | `__GLOBAL__sub_I_StaffStyleMarkup.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10285ba9c` | 18 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for TEXT_STYLE_LIST` | most functions of `TEXT_STYLE_LIST` are here |  | `15TEXT_STYLE_LIST` |
+| `0x1028db748` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for TEXT_STYLE_LIST` | virtual functions of `TEXT_STYLE_LIST` are in this file | 2 functions (`STYLED_TEXT_STREAM::STYLED_TEXT_STREAM`, `TEXT_STYLE_LIST::TEXT_STYLE_LIST`) | 1 group, 3 slots; see Classes |
+| `0x1028db770` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for TEXT_STYLE_LIST` | most functions of `TEXT_STYLE_LIST` are here |  | single base: `FinVector<TEXTSTYLE_LISTELEM>` (public) |
+| `0x1029ea236` | ≤ 2 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::FoundName` | used only by code in this file | 2 functions (`StaffStyle::SetStyleName`, `StaffStyle::CreateStaffStyle`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102bbddd0` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `StaffStyleTags::instance` | used by code in this file only | 1 function (`StaffStyleTags::GetInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bbddd8` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `StaffStyle::markupReader` | lies between data placed in this file (other evidence, “most functions of `StaffStyle` are here”, pointed to range 499) | 3 functions (`StaffStyle::CreateStaffStyle`, `__GLOBAL__sub_I_StaffStyleMarkup.cpp`, …) | zero-filled |
+| `0x102bbde20` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `StaffStyle::markupReaderForMasks` | lies between data placed in this file (other evidence, “most functions of `StaffStyle` are here”, pointed to range 499) | 3 functions (`StaffStyle::SetMask`, `__GLOBAL__sub_I_StaffStyleMarkup.cpp`, …) | zero-filled |
+| `0x102bbde68` | ≤ 24 | `__DATA,__common` | static member | hidden | `StaffStyle::m_markupMap` | used by code in this file only | 2 functions (`StaffStyle::GetStaffStyleSetterFromTag`, `__GLOBAL__sub_I_StaffStyleMarkup.cpp`) | zero-filled |
+| `0x102bbde80` | ≤ 24 | `__DATA,__common` | static member | hidden | `StaffStyle::m_markupMapForMasks` | used by code in this file only | 2 functions (`StaffStyle::GetStaffStyleSetterFromMaskTag`, `__GLOBAL__sub_I_StaffStyleMarkup.cpp`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `TEXT_STYLE_LIST`
+
+Vtable `0x1028db748`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `FinVector<TEXTSTYLE_LISTELEM>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `TEXT_STYLE_LIST::~TEXT_STYLE_LIST()` | [138](138-StaffStyleMarkup.cpp.md) |
+| 0 (0) | 1 | function `TEXT_STYLE_LIST::~TEXT_STYLE_LIST()` | [138](138-StaffStyleMarkup.cpp.md) |
+| 0 (0) | 2 | function `FinVector<TEXTSTYLE_LISTELEM>::SetSize(int)` | [90](090-STYTEXT.CPP.md) |
+
+</details>

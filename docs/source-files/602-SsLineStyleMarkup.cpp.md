@@ -13,6 +13,9 @@
 | Linkage | hidden 96, file-local 20 |
 | Main owners | `SSLINESTYLE` 41, `std::__1` 16, `edlg` 5, `UpdateMusicTracker` 5, `SSLINESTYLE_DASHED_PARAMS` 5 |
 | Cold parts at the end of the code | 3 (168 bytes) |
+| Data placed here | 23 objects: file-local static 1, function-local static 9, qualified variable 5, static member 8 |
+| Data bytes | 0 exact, plus at most 717 more |
+| Exception tables | 30 (2,296 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -141,8 +144,38 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b2450c` | 64 | cold clone | file-local | `LTGRAF::CheckEntryTies(int, int, short, short, int, unsigned short) (.cold.1)`<br>part of `0x100a40afc` |
 | `0x100b2454c` | 52 | cold clone | file-local | `edlg::TupletDialog(EWND, TupletDef&, bool*) (.cold.1)`<br>part of `0x100a41808` |
 | `0x100b24580` | 52 | cold clone | file-local | `edlg::ChangeTupletsDialog(EWND, TupletDef&, TupletDef&) (.cold.1)`<br>part of `0x100a42f40` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102879b1e` | ≤ 5 | `__TEXT,__const` | qualified variable | file-local | `std::__1::piecewise_construct` | used only by code in this file | 2 functions (`UpdateMusicTracker::AddUpdateMeasureStack`, `SSLineCapTypeMarkup::GetMarkupTextFromSSLineCapType`) |  |
+| `0x102b9bd10` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SsLineStyleMarkup.cpp`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b9bd20` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::SSLineStyleTypeSolid` | used only by code in this file | 3 functions (`SSLineStyleTypeMarkup::CreateMarkupMap`, `SSLineStyleTypeMarkup::GetMarkupTextFromSSLineStyleType`, …) | zero-filled |
+| `0x102b9bd40` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::SSLineStyleTypeDashed` | used only by code in this file | 3 functions (`SSLineStyleTypeMarkup::CreateMarkupMap`, `SSLineStyleTypeMarkup::GetMarkupTextFromSSLineStyleType`, …) | zero-filled |
+| `0x102b9bd60` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::SSLineStyleTypeChar` | used only by code in this file | 3 functions (`SSLineStyleTypeMarkup::CreateMarkupMap`, `SSLineStyleTypeMarkup::GetMarkupTextFromSSLineStyleType`, …) | zero-filled |
+| `0x102b9bd80` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::SSLineCapTypeNone` | used only by code in this file | 3 functions (`SSLineCapTypeMarkup::CreateMarkupMap`, `SSLineCapTypeMarkup::GetMarkupTextFromSSLineCapType`, …) | zero-filled |
+| `0x102b9bda0` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::SSLineCapTypeArrowPreset` | used only by code in this file | 3 functions (`SSLineCapTypeMarkup::CreateMarkupMap`, `SSLineCapTypeMarkup::GetMarkupTextFromSSLineCapType`, …) | zero-filled |
+| `0x102b9bdc0` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::SSLineCapTypeArrowCustom` | used only by code in this file | 3 functions (`SSLineCapTypeMarkup::CreateMarkupMap`, `SSLineCapTypeMarkup::GetMarkupTextFromSSLineCapType`, …) | zero-filled |
+| `0x102b9bde0` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::SSLineCapTypeHook` | used only by code in this file | 3 functions (`SSLineCapTypeMarkup::CreateMarkupMap`, `SSLineCapTypeMarkup::GetMarkupTextFromSSLineCapType`, …) | zero-filled |
+| `0x102b9be00` | ≤ 1 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::FoundChar` | used only by code in this file | 2 functions (`SSLINESTYLE_CHAR_PARAMS::SetChar`, `SSLINESTYLE::CreateSsLineStyle`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b9be01` | ≤ 7 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::FoundLineStyle` | used only by code in this file | 2 functions (`SSLINESTYLE::SetLineStyle`, `SSLINESTYLE::CreateSsLineStyle`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102bc7870` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `SsLineStyleTags::instance` | used by code in this file only | 1 function (`SsLineStyleTags::GetInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bc7878` | ≤ 24 | `__DATA,__common` | static member | hidden | `SSLineStyleTypeMarkup::m_markupMap` | used by code in this file only | 2 functions (`SSLINESTYLE::SetLineStyle`, `__GLOBAL__sub_I_SsLineStyleMarkup.cpp`) | zero-filled |
+| `0x102bc7890` | ≤ 48 | `__DATA,__common` | static member | hidden | `SSLineStyleTypeMarkup::m_markupEnumReader` | most functions of `SSLineStyleTypeMarkup` are here | 3 functions (`MarkupReaderForEnum::PopulateMapsForAllEnumerations`, `SSLINESTYLE::SetLineStyle`, …) | zero-filled |
+| `0x102bc78c0` | ≤ 24 | `__DATA,__common` | static member | hidden | `SSLineCapTypeMarkup::m_markupMap` | used by code in this file only | 3 functions (`SSLINESTYLE::SetLineCapStartType`, `SSLINESTYLE::SetLineCapEndType`, …) | zero-filled |
+| `0x102bc78d8` | ≤ 48 | `__DATA,__common` | static member | hidden | `SSLineCapTypeMarkup::m_markupEnumReader` | most functions of `SSLineCapTypeMarkup` are here | 4 functions (`MarkupReaderForEnum::PopulateMapsForAllEnumerations`, `SSLINESTYLE::SetLineCapStartType`, …) | zero-filled |
+| `0x102bc7908` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `SSLINESTYLE_DASHED_PARAMS::markupReader` | most functions of `SSLINESTYLE_DASHED_PARAMS` are here | 3 functions (`MarkupReaderForTagBase::PopulateMoveMapsForAllTags`, `SSLINESTYLE::SetDashedParams`, …) | zero-filled |
+| `0x102bc7950` | ≤ 24 | `__DATA,__common` | static member | hidden | `SSLINESTYLE_DASHED_PARAMS::m_markupMap` | used by code in this file only | 2 functions (`SSLINESTYLE_DASHED_PARAMS::GetDashedLineStyleSetterFromTag`, `__GLOBAL__sub_I_SsLineStyleMarkup.cpp`) | zero-filled |
+| `0x102bc7968` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `SSLINESTYLE_SOLID_PARAMS::markupReader` | most functions of `SSLINESTYLE_SOLID_PARAMS` are here | 3 functions (`MarkupReaderForTagBase::PopulateMoveMapsForAllTags`, `SSLINESTYLE::SetSolidParams`, …) | zero-filled |
+| `0x102bc79b0` | ≤ 24 | `__DATA,__common` | static member | hidden | `SSLINESTYLE_SOLID_PARAMS::m_markupMap` | used by code in this file only | 2 functions (`SSLINESTYLE_SOLID_PARAMS::GetSolidLineStyleSetterFromTag`, `__GLOBAL__sub_I_SsLineStyleMarkup.cpp`) | zero-filled |
+| `0x102bc79c8` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `SSLINESTYLE_CHAR_PARAMS::markupReader` | most functions of `SSLINESTYLE_CHAR_PARAMS` are here | 3 functions (`MarkupReaderForTagBase::PopulateMoveMapsForAllTags`, `SSLINESTYLE::SetCharParams`, …) | zero-filled |
+| `0x102bc7a10` | ≤ 24 | `__DATA,__common` | static member | hidden | `SSLINESTYLE_CHAR_PARAMS::m_markupMap` | used by code in this file only | 2 functions (`SSLINESTYLE_CHAR_PARAMS::GetCharLineStyleSetterFromTag`, `__GLOBAL__sub_I_SsLineStyleMarkup.cpp`) | zero-filled |
+| `0x102bc7a28` | ≤ 24 | `__DATA,__common` | static member | hidden | `SSLINESTYLE::m_markupMap` | used by code in this file only | 2 functions (`SSLINESTYLE::GetSsLineStyleSetterFromTag`, `__GLOBAL__sub_I_SsLineStyleMarkup.cpp`) | zero-filled |

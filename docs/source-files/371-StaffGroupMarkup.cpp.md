@@ -13,6 +13,9 @@
 | Linkage | hidden 169, file-local 13 |
 | Main owners | `edraw::ENTREPORT` 38, `StaffGroup` 33, `edraw::ENTRYRPTTABLE` 11, `edraw::Entry_Attached_Table` 9, `edraw::NOTEREPORT` 9 |
 | Cold parts at the end of the code | 1 (16 bytes) |
+| Data placed here | 35 objects: file-local static 1, function-local static 16, guard variable 1, qualified variable 3, static member 5, typeinfo 3, typeinfo name 3, vtable 3 |
+| Data bytes | 527 exact, plus at most 741 more |
+| Exception tables | 61 (2,284 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -207,6 +210,126 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b16224` | 16 | cold clone | file-local | `MarkupElement::MarkupElement(char const*, int) (.cold.1)`<br>part of `0x100659748` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10286c79b` | 19 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edraw::ENTREPORT` | most functions of `edraw::ENTREPORT` are here |  | `N5edraw9ENTREPORTE` |
+| `0x10286c7ae` | 21 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edraw::NOTEREPORT` | most functions of `edraw::NOTEREPORT` are here |  | `N5edraw10NOTEREPORTE` |
+| `0x10286c7c3` | 23 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edraw::NOTERPTTABLE` | most functions of `edraw::NOTERPTTABLE` are here |  | `N5edraw12NOTERPTTABLEE` |
+| `0x10286c7da` | ≤ 1 | `__TEXT,__const` | qualified variable | file-local | `std::__1::piecewise_construct` | used only by code in this file | 3 functions (`StaffGroupBarStyleMarkup::CreateMarkupMap`, `GroupOptModeMarkup::CreateMarkupMap`, …) |  |
+| `0x1028f6d50` | 176 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edraw::ENTREPORT` | most functions of `edraw::ENTREPORT` are here | 5 functions (`edraw::ENTREPORT::ENTREPORT`, `edraw::ENTREPORT::~ENTREPORT`, …) | 1 group, 20 slots; see Classes |
+| `0x1028f6e00` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edraw::ENTREPORT` | most functions of `edraw::ENTREPORT` are here | 10 functions (`LTGRAF::HitTestTGF`, `LOGSHAPE::AdjustTermEntry`, …) | single base: `edraw::IMT_Attached_Report_Obj` (public) |
+| `0x1028f6e18` | 176 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edraw::NOTEREPORT` | most functions of `edraw::NOTEREPORT` are here | 8 functions (`FinVector<edraw::NOTEREPORT>::operator[]`, `edraw::NOTEREPORT::~NOTEREPORT`, …) | 1 group, 20 slots; see Classes |
+| `0x1028f6ec8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edraw::NOTEREPORT` | most functions of `edraw::NOTEREPORT` are here | 5 functions (`LOGSHAPE::AdjustTermEntry`, `SMART_TOOL_VARS::LogEntryBasedShape`, …) | single base: `edraw::Entry_Attached_Report_Obj` (public) |
+| `0x1028f6ee0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edraw::NOTERPTTABLE` | used by code in this file only | 3 functions (`edraw::ENTREPORT::ENTREPORT`, `edraw::Entry_Attached_Table::Entry_Attached_Table`, …) | 1 group, 3 slots; see Classes |
+| `0x1028f6f08` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edraw::NOTERPTTABLE` | most functions of `edraw::NOTERPTTABLE` are here |  | single base: `FinVector<edraw::NOTEREPORT>` (public) |
+| `0x1029590c8` | ≤ 112 | `__DATA,__data` | function-local static | hidden | `FinVector<edraw::Articulation_Object>::operator[](int) const::dummy` | static in `FinVector<edraw::Articulation_Object>::operator[](int) const` | 1 function (`FinVector<edraw::Articulation_Object>::operator[]`): write 8 at +0x0; write 16 at +0x8; write 16 at +0x18; write 4 at +0x28; write 8 at +0x2c; write 2 at +0x34; … |  |
+| `0x102959138` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<edraw::Articulation_Object>::operator[](int) const::dummy` | static in `FinVector<edraw::Articulation_Object>::operator[](int) const` | 1 function (`FinVector<edraw::Articulation_Object>::operator[]`) |  |
+| `0x102b7d318` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_StaffGroupMarkup.cpp`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b7d328` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::StaffGroupBarStyleNormal` | used only by code in this file | 3 functions (`StaffGroupBarStyleMarkup::CreateMarkupMap`, `StaffGroupBarStyleMarkup::GetMarkupTextFromStaffGroupBarStyle`, …) | zero-filled |
+| `0x102b7d348` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::StaffGroupBarStyleGroup` | used only by code in this file | 3 functions (`StaffGroupBarStyleMarkup::CreateMarkupMap`, `StaffGroupBarStyleMarkup::GetMarkupTextFromStaffGroupBarStyle`, …) | zero-filled |
+| `0x102b7d368` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::StaffGroupBarStyleMensurstriche` | used only by code in this file | 3 functions (`StaffGroupBarStyleMarkup::CreateMarkupMap`, `StaffGroupBarStyleMarkup::GetMarkupTextFromStaffGroupBarStyle`, …) | zero-filled |
+| `0x102b7d388` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::GroupOptModeNormal` | used only by code in this file | 3 functions (`GroupOptModeMarkup::CreateMarkupMap`, `GroupOptModeMarkup::GetMarkupTextFromGroupOptMode`, …) | zero-filled |
+| `0x102b7d3a8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::GroupOptModeAsGroup` | used only by code in this file | 3 functions (`GroupOptModeMarkup::CreateMarkupMap`, `GroupOptModeMarkup::GetMarkupTextFromGroupOptMode`, …) | zero-filled |
+| `0x102b7d3c8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::GroupOptModeNone` | used only by code in this file | 3 functions (`GroupOptModeMarkup::CreateMarkupMap`, `GroupOptModeMarkup::GetMarkupTextFromGroupOptMode`, …) | zero-filled |
+| `0x102b7d3e8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::NormalValue` | used only by code in this file | 1 function (`__GLOBAL__sub_I_StaffGroupMarkup.cpp`) | zero-filled |
+| `0x102b7d408` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::GroupValue` | used only by code in this file | 1 function (`__GLOBAL__sub_I_StaffGroupMarkup.cpp`) | zero-filled |
+| `0x102b7d428` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::MensurstricheValue` | used only by code in this file | 1 function (`__GLOBAL__sub_I_StaffGroupMarkup.cpp`) | zero-filled |
+| `0x102b7d448` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::AsGroupValue` | used only by code in this file | 1 function (`__GLOBAL__sub_I_StaffGroupMarkup.cpp`) | zero-filled |
+| `0x102b7d468` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::NoneValue` | used only by code in this file | 1 function (`__GLOBAL__sub_I_StaffGroupMarkup.cpp`) | zero-filled |
+| `0x102b7d488` | ≤ 1 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::FoundStartInst` | used only by code in this file | 2 functions (`StaffGroup::SetStartInst`, `StaffGroup::CreateStaffGroup`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b7d489` | ≤ 1 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::FoundEndInst` | used only by code in this file | 2 functions (`StaffGroup::SetEndInst`, `StaffGroup::CreateStaffGroup`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b7d48a` | ≤ 1 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::FoundStartMeas` | used only by code in this file | 2 functions (`StaffGroup::SetStartMeas`, `StaffGroup::CreateStaffGroup`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b7d48b` | ≤ 1 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::FoundEndMeas` | used only by code in this file | 2 functions (`StaffGroup::SetEndMeas`, `StaffGroup::CreateStaffGroup`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102bc3270` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `StaffGroupTags::instance` | used by code in this file only | 1 function (`StaffGroupTags::GetInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bc3278` | ≤ 24 | `__DATA,__common` | static member | hidden | `StaffGroupBarStyleMarkup::m_markupMap` | used by code in this file only | 2 functions (`StaffGroup::SetGroupBarlineStyle`, `__GLOBAL__sub_I_StaffGroupMarkup.cpp`) | zero-filled |
+| `0x102bc3290` | ≤ 48 | `__DATA,__common` | static member | hidden | `StaffGroupBarStyleMarkup::m_markupEnumReader` | most functions of `StaffGroupBarStyleMarkup` are here | 3 functions (`MarkupReaderForEnum::PopulateMapsForAllEnumerations`, `StaffGroup::SetGroupBarlineStyle`, …) | zero-filled |
+| `0x102bc32c0` | ≤ 24 | `__DATA,__common` | static member | hidden | `GroupOptModeMarkup::m_markupMap` | used by code in this file only | 2 functions (`StaffGroup::SetOptimize`, `__GLOBAL__sub_I_StaffGroupMarkup.cpp`) | zero-filled |
+| `0x102bc32d8` | ≤ 48 | `__DATA,__common` | static member | hidden | `GroupOptModeMarkup::m_markupEnumReader` | most functions of `GroupOptModeMarkup` are here | 3 functions (`MarkupReaderForEnum::PopulateMapsForAllEnumerations`, `StaffGroup::SetOptimize`, …) | zero-filled |
+| `0x102bc3308` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `StaffGroup::markupReader` | lies between data placed in this file (other evidence, “most functions of `StaffGroup` are here”, pointed to range 474) | 3 functions (`MarkupReaderForTagBase::PopulateMoveMapsForAllTags`, `StaffGroup::CreateStaffGroup`, …) | zero-filled |
+| `0x102bc3350` | ≤ 24 | `__DATA,__common` | static member | hidden | `StaffGroup::m_markupMap` | used by code in this file only | 2 functions (`StaffGroup::GetStaffGroupSetterFromTag`, `__GLOBAL__sub_I_StaffGroupMarkup.cpp`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `edraw::ENTREPORT`
+
+Vtable `0x1028f6d50`, 176 bytes, 1 group(s), 20 slot(s). Typeinfo: single base: `edraw::IMT_Attached_Report_Obj` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `edraw::ENTREPORT::~ENTREPORT()` | [597](597-BeatAttachment.cpp.md) |
+| 0 (0) | 1 | function `edraw::ENTREPORT::~ENTREPORT()` | [371](371-StaffGroupMarkup.cpp.md) |
+| 0 (0) | 2 | function `edraw::IMT_Attached_Report_Obj::ReportObjEquivalent(edraw::Report_Object const*) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 3 | function `edraw::ENTREPORT::GetBoundRect() const` | [371](371-StaffGroupMarkup.cpp.md) |
+| 0 (0) | 4 | function `XGraphic::GetBoundRect(bool) const` | [371](371-StaffGroupMarkup.cpp.md) |
+| 0 (0) | 5 | function `edraw::Report_Object::GetDoubleBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 6 | function `edraw::Report_Object::GetDoubleBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 7 | function `edraw::ENTREPORT::GetBoundRect(Efix32BoundRect&) const` | [371](371-StaffGroupMarkup.cpp.md) |
+| 0 (0) | 8 | function `XGraphic::GetBoundRect(Efix32BoundRect&, bool) const` | [371](371-StaffGroupMarkup.cpp.md) |
+| 0 (0) | 9 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 10 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 11 | function `edraw::ENTREPORT::IsTypeInLineage(ReportObjectType) const` | [371](371-StaffGroupMarkup.cpp.md) |
+| 0 (0) | 12 | function `edraw::ENTREPORT::Hilite(HILITE_TYPE) const` | [371](371-StaffGroupMarkup.cpp.md) |
+| 0 (0) | 13 | function `edraw::ENTREPORT::GetObjectTool() const` | [371](371-StaffGroupMarkup.cpp.md) |
+| 0 (0) | 14 | function `edraw::ENTREPORT::Clone() const` | [371](371-StaffGroupMarkup.cpp.md) |
+| 0 (0) | 15 | function `edraw::Report_Object::Clear()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 16 | function `edraw::Report_Object::HitTest(EPOINT const&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 17 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 18 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 19 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `edraw::NOTEREPORT`
+
+Vtable `0x1028f6e18`, 176 bytes, 1 group(s), 20 slot(s). Typeinfo: single base: `edraw::Entry_Attached_Report_Obj` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `edraw::NOTEREPORT::~NOTEREPORT()` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 1 | function `edraw::NOTEREPORT::~NOTEREPORT()` | [371](371-StaffGroupMarkup.cpp.md) |
+| 0 (0) | 2 | function `edraw::NOTEREPORT::ReportObjEquivalent(edraw::Report_Object const*) const` | [371](371-StaffGroupMarkup.cpp.md) |
+| 0 (0) | 3 | function `edraw::Report_Object::GetBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 4 | function `edraw::Report_Object::GetBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 5 | function `edraw::Report_Object::GetDoubleBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 6 | function `edraw::Report_Object::GetDoubleBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 7 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 8 | function `edraw::Report_Object::GetBoundRect(Efix32BoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 9 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 10 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 11 | function `edraw::NOTEREPORT::IsTypeInLineage(ReportObjectType) const` | [371](371-StaffGroupMarkup.cpp.md) |
+| 0 (0) | 12 | function `edraw::IMT_Attached_Report_Obj::Hilite(HILITE_TYPE) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 13 | function `EnigmaCachedFile<LIBFILE>::CreateEnigmaFile(bool)` | [224](224-CCPIROTS.CPP.md) |
+| 0 (0) | 14 | function `edraw::NOTEREPORT::Clone() const` | [371](371-StaffGroupMarkup.cpp.md) |
+| 0 (0) | 15 | function `edraw::Report_Object::Clear()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 16 | function `edraw::Report_Object::HitTest(EPOINT const&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 17 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 18 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 19 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `edraw::NOTERPTTABLE`
+
+Vtable `0x1028f6ee0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `FinVector<edraw::NOTEREPORT>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<edraw::NOTEREPORT>::~FinVector()` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 1 | function `FinVector<edraw::NOTEREPORT>::~FinVector()` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 2 | function `FinVector<edraw::NOTEREPORT>::SetSize(int)` | [107](107-FINEXMAN.CPP.md) |
+
+</details>

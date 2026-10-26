@@ -13,6 +13,10 @@
 | Linkage | hidden 130, file-local 33 |
 | Main owners | `PlaybackControls` 71, (unqualified) 38, `fcdlg::FCTieContourDlg` 17, `StopPlaybackHelper` 7, `fcdlg::TieContourData` 5 |
 | Cold parts at the end of the code | 22 (1,048 bytes) |
+| Data placed here | 84 objects: block data 7, file-local static 31, function-local static 4, guard variable 2, qualified variable 2, typeinfo 13, typeinfo name 13, vtable 12 |
+| Data bytes | 2,065 exact, plus at most 1,468 more |
+| Exception tables | 32 (1,888 bytes) |
+| Objective-C metadata | `CallStopPlayWrapper` 4 |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -188,7 +192,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b19f50` | 52 | cold clone | file-local | `fcdlg::TieContourData::LoadFromTieOptions() (.cold.1)`<br>part of `0x10081ea3c` |
 | `0x100b19f84` | 52 | cold clone | file-local | `fcdlg::TieContourData::SaveToTieOptions() (.cold.1)`<br>part of `0x10081ebfc` |
@@ -212,3 +216,382 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b1a2fc` | 36 | cold clone | file-local | `PlaybackControls::UpdateSwing() (.cold.1)`<br>part of `0x1008239f4` |
 | `0x100b1a320` | 36 | cold clone | file-local | `PlaybackControls::UpdateStartEndPasses() (.cold.1)`<br>part of `0x100824208` |
 | `0x100b1a344` | 36 | cold clone | file-local | `PlaybackControls::UpdateStartEndMeasures() (.cold.1)`<br>part of `0x1008278a0` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1028728d2` | 26 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for fcdlg::FCTieContourDlg` | most functions of `fcdlg::FCTieContourDlg` are here |  | `N5fcdlg15FCTieContourDlgE` |
+| `0x10287298e` | 18 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for MeasureTextEdit` | most functions of `MeasureTextEdit` are here |  | `15MeasureTextEdit` |
+| `0x1028729a0` | 16 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for SwingTextEdit` | most functions of `SwingTextEdit` are here |  | `13SwingTextEdit` |
+| `0x1028729b0` | 19 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for PlaybackControls` | most functions of `PlaybackControls` are here |  | `16PlaybackControls` |
+| `0x1028729c5` | 24 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for emidi::MIDISysExList` | lies between data placed in this file (other evidence, “most functions of `emidi::MIDISysExList` are here”, pointed to range 147) |  | `N5emidi13MIDISysExListE` |
+| `0x1028729dd` | 14 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<unsigned char>` | lies between data placed in this file (other evidence, “most functions of `FinVector<unsigned char>` are here”, pointed to range 90) |  | `9FinVectorIhE` |
+| `0x1028729eb` | 27 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for TempoAndVelocityTextEdit` | most functions of `TempoAndVelocityTextEdit` are here |  | `24TempoAndVelocityTextEdit` |
+| `0x102872a06` | 25 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for CurrentMeasureTextEdit` | most functions of `CurrentMeasureTextEdit` are here |  | `22CurrentMeasureTextEdit` |
+| `0x102872a1f` | 22 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for CurrentPassTextEdit` | most functions of `CurrentPassTextEdit` are here |  | `19CurrentPassTextEdit` |
+| `0x102872a35` | 23 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for StartMeasureTextEdit` | most functions of `StartMeasureTextEdit` are here |  | `20StartMeasureTextEdit` |
+| `0x102872a4c` | 20 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for StartPassTextEdit` | most functions of `StartPassTextEdit` are here |  | `17StartPassTextEdit` |
+| `0x102872a60` | 21 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for EndMeasureTextEdit` | most functions of `EndMeasureTextEdit` are here |  | `18EndMeasureTextEdit` |
+| `0x102872a75` | 18 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for EndPassTextEdit` | most functions of `EndPassTextEdit` are here |  | `15EndPassTextEdit` |
+| `0x102902468` | 616 | `__DATA_CONST,__const` | vtable | hidden | `vtable for fcdlg::FCTieContourDlg` | virtual functions of `fcdlg::FCTieContourDlg` are in this file | 4 functions (`fcdlg::FCTieContourDlg::FCTieContourDlg`, `fcdlg::FCTieContourDlg::~FCTieContourDlg`, …) | 1 group, 75 slots; see Classes |
+| `0x1029026d0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for fcdlg::FCTieContourDlg` | most functions of `fcdlg::FCTieContourDlg` are here |  | single base: `fcdlg::FCFinaleDialog` (public) |
+| `0x1029026e8` | ≤ 32 | `__DATA_CONST,__const` | block data | hidden | `___block_descriptor_40_e5_v8?0l` | lies between data placed in this file | 7 functions (`PlogueEngineGoverness::StartAudioEngineAsLongAsPlogueItselfIsAlreadyInitialized`, `PlogueEngineGoverness::StartOffline`, …) | 1 pointer: +0x10 string `v8@?0` |
+| `0x102902708` | ≤ 32 | `__DATA_CONST,__const` | block data | file-local | `___block_literal_global` | used only by code in this file | 1 function (`QuitFinaleAfterPlaybackCallback`) | 3 pointers: +0x0 external `__NSConcreteGlobalBlock`; +0x10 function `invocation function for block in QuitFinaleAfterPlaybackCallback()`; +0x18 block data `___block_descriptor_32_e5_v8?0l` |
+| `0x102902728` | ≤ 32 | `__DATA_CONST,__const` | block data | file-local | `___block_literal_global.31` | used only by code in this file | 1 function (`CloseWindowAfterPlaybackCallback`) | 3 pointers: +0x0 external `__NSConcreteGlobalBlock`; +0x10 function `invocation function for block in CloseWindowAfterPlaybackCallback()`; +0x18 block data `___block_descriptor_32_e5_v8?0l` |
+| `0x102902748` | ≤ 32 | `__DATA_CONST,__const` | block data | file-local | `___block_literal_global.34` | used only by code in this file | 1 function (`CloseFileAfterPlaybackCallback`) | 3 pointers: +0x0 external `__NSConcreteGlobalBlock`; +0x10 function `invocation function for block in CloseFileAfterPlaybackCallback()`; +0x18 block data `___block_descriptor_32_e5_v8?0l` |
+| `0x102902768` | 224 | `__DATA_CONST,__const` | vtable | hidden | `vtable for PlaybackControls` | used by code in this file only | 2 functions (`PlaybackControls::PlaybackControls`, `PlaybackControls::~PlaybackControls`) | 1 group, 26 slots; see Classes |
+| `0x102902848` | ≤ 32 | `__DATA_CONST,__const` | block data | hidden | `___block_descriptor_44_e5_v8?0l` | used by code in this file only | 1 function (`PlaybackControls::OnWM_COMMAND`) | 2 pointers: +0x10 string `v8@?0`; +0x18 address `0x100c1b5ed` in __TEXT,__objc_classname |
+| `0x102902868` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for MeasureTextEdit` | used by code in this file only | 6 functions (`PlaybackControls::SetEndingMeasPoint`, `PlaybackControls::GetEndingMeasPoint`, …) | single base: `IntegerTextEdit` (public) |
+| `0x102902880` | ≤ 32 | `__DATA_CONST,__const` | block data | hidden | `___block_descriptor_45_e5_v8?0l` | used by code in this file only | 1 function (`PlaybackControls::SetPlayButton`) | 2 pointers: +0x10 string `v8@?0`; +0x18 address `0x100c1b5ed` in __TEXT,__objc_classname |
+| `0x1029028a0` | ≤ 32 | `__DATA_CONST,__const` | block data | hidden | `___block_descriptor_48_e5_v8?0l` | used by code in this file only | 1 function (`PlaybackControls::MagicStopPlay`) | 2 pointers: +0x10 string `v8@?0`; +0x18 address `0x100c1b5ed` in __TEXT,__objc_classname |
+| `0x1029028c0` | 72 | `__DATA_CONST,__const` | vtable | hidden | `vtable for SwingTextEdit` | used by code in this file only | 1 function (`PlaybackControls::IPlaybackControls`) | 1 group, 7 slots; see Classes |
+| `0x102902908` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for SwingTextEdit` | most functions of `SwingTextEdit` are here |  | single base: `RealTextEdit` (public) |
+| `0x102902920` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for PlaybackControls` | most functions of `PlaybackControls` are here |  | no base |
+| `0x102902930` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for emidi::MIDISysExList` | lies between data placed in this file (other evidence, “most functions of `emidi::MIDISysExList` are here”, pointed to range 147) | 2 functions (`MidiFileWriterClass::send_midiPacket`, `PlaybackControls::SetCurrentMeasPoint`) | 1 group, 3 slots; see Classes |
+| `0x102902958` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<unsigned char>` | lies between data placed in this file (other evidence, “most functions of `FinVector<unsigned char>` are here”, pointed to range 90) |  | no base |
+| `0x102902968` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for emidi::MIDISysExList` | lies between data placed in this file (other evidence, “most functions of `emidi::MIDISysExList` are here”, pointed to range 147) |  | single base: `FinVector<unsigned char>` (public) |
+| `0x102902980` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<unsigned char>` | lies between data placed in this file (other evidence, “virtual functions of `FinVector<unsigned char>` are in this file”, pointed to range 147) | 48 functions (`escrb::FCHyperCDRecordState::RemoveDupControllers`, `edb::OtherRecClassicMgr::ExtractOthersToPart`, …) | 1 group, 3 slots; see Classes |
+| `0x1029029a8` | 72 | `__DATA_CONST,__const` | vtable | hidden | `vtable for TempoAndVelocityTextEdit` | used by code in this file only | 1 function (`PlaybackControls::IPlaybackControls`) | 1 group, 7 slots; see Classes |
+| `0x1029029f0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for TempoAndVelocityTextEdit` | most functions of `TempoAndVelocityTextEdit` are here |  | single base: `IntegerTextEdit` (public) |
+| `0x102902a08` | 72 | `__DATA_CONST,__const` | vtable | hidden | `vtable for CurrentMeasureTextEdit` | used by code in this file only | 1 function (`CurrentMeasureTextEdit::CurrentMeasureTextEdit`) | 1 group, 7 slots; see Classes |
+| `0x102902a50` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for CurrentMeasureTextEdit` | most functions of `CurrentMeasureTextEdit` are here |  | single base: `MeasureTextEdit` (public) |
+| `0x102902a68` | 72 | `__DATA_CONST,__const` | vtable | hidden | `vtable for CurrentPassTextEdit` | used by code in this file only | 1 function (`PlaybackControls::IPlaybackControls`) | 1 group, 7 slots; see Classes |
+| `0x102902ab0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for CurrentPassTextEdit` | most functions of `CurrentPassTextEdit` are here |  | single base: `IntegerTextEdit` (public) |
+| `0x102902ac8` | 72 | `__DATA_CONST,__const` | vtable | hidden | `vtable for StartMeasureTextEdit` | used by code in this file only | 1 function (`PlaybackControls::IPlaybackControls`) | 1 group, 7 slots; see Classes |
+| `0x102902b10` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for StartMeasureTextEdit` | most functions of `StartMeasureTextEdit` are here |  | single base: `MeasureTextEdit` (public) |
+| `0x102902b28` | 72 | `__DATA_CONST,__const` | vtable | hidden | `vtable for StartPassTextEdit` | used by code in this file only | 1 function (`PlaybackControls::IPlaybackControls`) | 1 group, 7 slots; see Classes |
+| `0x102902b70` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for StartPassTextEdit` | most functions of `StartPassTextEdit` are here |  | single base: `IntegerTextEdit` (public) |
+| `0x102902b88` | 72 | `__DATA_CONST,__const` | vtable | hidden | `vtable for EndMeasureTextEdit` | used by code in this file only | 1 function (`PlaybackControls::IPlaybackControls`) | 1 group, 7 slots; see Classes |
+| `0x102902bd0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for EndMeasureTextEdit` | most functions of `EndMeasureTextEdit` are here |  | single base: `MeasureTextEdit` (public) |
+| `0x102902be8` | 72 | `__DATA_CONST,__const` | vtable | hidden | `vtable for EndPassTextEdit` | used by code in this file only | 1 function (`PlaybackControls::IPlaybackControls`) | 1 group, 7 slots; see Classes |
+| `0x102902c30` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for EndPassTextEdit` | most functions of `EndPassTextEdit` are here |  | single base: `IntegerTextEdit` (public) |
+| `0x102959880` | ≤ 12 | `__DATA,__data` | function-local static | file-local | `PlaybackControls::SetCurrentMeasPoint(MeasPoint const&, short, bool)::midiSysEx` | static in `PlaybackControls::SetCurrentMeasPoint(MeasPoint const&, short, bool)` | 1 function (`PlaybackControls::SetCurrentMeasPoint`) |  |
+| `0x10295988c` | ≤ 4 | `__DATA,__data` | function-local static | file-local | `PlaybackControls::SetCurrentTime(int, bool)::lastTimeRTU` | static in `PlaybackControls::SetCurrentTime(int, bool)` | 1 function (`PlaybackControls::SetCurrentTime`): read 4 at +0x0; write 4 at +0x0 |  |
+| `0x102959890` | ≤ 8 | `__DATA,__data` | file-local static | file-local | `AllowStopPlayback` | used only by code in this file | 2 functions (`PlaybackControls_PlayCallBack`, `eplay::PumpPlaybackFromEventLoopTimer`): read 1 at +0x0; write 1 at +0x0 |  |
+| `0x102b91edc` | ≤ 4 | `__DATA,__bss` | qualified variable | file-local | `fcdlg::SessionTieCtlStyle` | used only by code in this file | 3 functions (`fcdlg::FCTieContourDlg::OnReset`, `fcdlg::FCTieContourDlg::OnChangeStylePopup`, …): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x102b91ee0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PBCNTLS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91ef0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PBCNTLS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91f00` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PBCNTLS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91f10` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PBCNTLS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91f20` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PBCNTLS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91f30` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PBCNTLS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91f40` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PBCNTLS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91f50` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PBCNTLS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91f60` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PBCNTLS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91f70` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PBCNTLS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91f80` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PBCNTLS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91f90` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PBCNTLS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91fa0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PBCNTLS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91fb0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PBCNTLS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91fc0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PBCNTLS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91fd0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PBCNTLS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91fe0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PBCNTLS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91ff0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PBCNTLS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b92000` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PBCNTLS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b92010` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PBCNTLS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b92020` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PBCNTLS.CPP`) | zero-filled |
+| `0x102b92038` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PBCNTLS.CPP`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b92048` | ≤ 688 | `__DATA,__bss` | file-local static | file-local | `_presets` | used only by code in this file | 2 functions (`___cxx_global_array_dtor`, `__GLOBAL__sub_I_PBCNTLS.CPP`) | zero-filled |
+| `0x102b922f8` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `DefWinBackgroundColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PBCNTLS.CPP`): write 8 at +0x0 | zero-filled |
+| `0x102b92300` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `DefPaperBackgroundColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PBCNTLS.CPP`): write 8 at +0x0 | zero-filled |
+| `0x102b92308` | ≤ 32 | `__DATA,__bss` | file-local static | file-local | `NULLDynString` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PBCNTLS.CPP`) | zero-filled |
+| `0x102b92328` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `playbackStartStopSignal` | used only by code in this file | 3 functions (`GetPlaybackStartStopSignal`, `PlaybackControls::StartPlay`, …): read 8 at +0x8 | zero-filled |
+| `0x102b92340` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `g_bPlaybackIsActive` | used only by code in this file | 3 functions (`GetPlaybackIsActive`, `StopPlaybackHelper::ProcessTerminateTimer`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b92348` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `FFRewindNextSpinTime` | used only by code in this file | 2 functions (`PlaybackControls::ProcessFastforwardRewindMeasures`, `PlaybackControls::PlayLoop`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102b92350` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `FFRewindInterval` | used only by code in this file | 2 functions (`PlaybackControls::ProcessFastforwardRewindMeasures`, `PlaybackControls::PlayLoop`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102b92360` | ≤ 16 | `__DATA,__bss` | function-local static | file-local | `PlaybackControls::UpdateCurrentMeasPoint(bool)::limiter` | static in `PlaybackControls::UpdateCurrentMeasPoint(bool)` | 1 function (`PlaybackControls::UpdateCurrentMeasPoint`): write 16 at +0x0 | zero-filled |
+| `0x102b92370` | ≤ 16 | `__DATA,__bss` | guard variable | file-local | `guard variable for PlaybackControls::UpdateCurrentMeasPoint(bool)::limiter` | static in `PlaybackControls::UpdateCurrentMeasPoint(bool)` | 1 function (`PlaybackControls::UpdateCurrentMeasPoint`) | zero-filled |
+| `0x102b92380` | ≤ 16 | `__DATA,__bss` | function-local static | file-local | `PlaybackControls::EventLoop()::limiter` | static in `PlaybackControls::EventLoop()` | 1 function (`PlaybackControls::EventLoop`): write 16 at +0x0 | zero-filled |
+| `0x102b92390` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for PlaybackControls::EventLoop()::limiter` | static in `PlaybackControls::EventLoop()` | 1 function (`PlaybackControls::EventLoop`) | zero-filled |
+| `0x102bc5458` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `StopPlaybackHelper::_instance` | used by code in this file only | 2 functions (`StopPlaybackHelper::GetInstance`, `StopPlaybackHelper::Destroy`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `fcdlg::FCTieContourDlg`
+
+Vtable `0x102902468`, 616 bytes, 1 group(s), 75 slot(s). Typeinfo: single base: `fcdlg::FCFinaleDialog` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `fcdlg::FCTieContourDlg::~FCTieContourDlg()` | [494](494-PBCNTLS.CPP.md) |
+| 0 (0) | 1 | function `fcdlg::FCTieContourDlg::~FCTieContourDlg()` | [494](494-PBCNTLS.CPP.md) |
+| 0 (0) | 2 | function `fcdlg::FCMacDialog::DoModal()` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 3 | function `fcdlg::FCMacDialog::DoModeless(EWND)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 4 | function `fcdlg::FCMacDialog::EndModeless()` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 5 | function `fcdlg::FCFinaleDialog::OnCancel()` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 6 | function `fcdlg::FCTieContourDlg::OnOK()` | [494](494-PBCNTLS.CPP.md) |
+| 0 (0) | 7 | function `fcdlg::FCTieContourDlg::OnInitDialog()` | [494](494-PBCNTLS.CPP.md) |
+| 0 (0) | 8 | function `fcdlg::FCTieContourDlg::OnWM_COMMAND(int, int, long, long)` | [494](494-PBCNTLS.CPP.md) |
+| 0 (0) | 9 | function `fcdlg::FCMacDialog::OnMacPreDestroy(long)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 10 | function `fcdlg::FCMacDialog::OnMSG(unsigned int, long, long)` | [2](002-findata.cpp.md) |
+| 0 (0) | 11 | function `fcdlg::FCTieContourDlg::DoDataExchange(void*)` | [494](494-PBCNTLS.CPP.md) |
+| 0 (0) | 12 | function `fcdlg::FCMacDialog::IsCheckboxChecked(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 13 | function `fcdlg::FCMacDialog::IsRadioButtonChecked(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 14 | function `fcdlg::FCMacDialog::GetFCDlgButton3State(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 15 | function `fcdlg::FCMacDialog::CheckFCDlgRadioButton(short, short, short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 16 | function `fcdlg::FCMacDialog::CheckFCDlgButton(short, short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 17 | function `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, char const*)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 18 | function `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, char const*, int)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 19 | function `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, FinString const&)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 20 | function `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, FinUString const&)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 21 | function `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, int)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 22 | function `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, icu::UnicodeString const&)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 23 | function `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, __CFString const*)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 24 | function `fcdlg::FCFinaleDialog::GetFCDlgItem(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 25 | function `fcdlg::FCFinaleDialog::GetFCDlgItemText(short, char*, int) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 26 | function `fcdlg::FCFinaleDialog::GetFCDlgItemText(short, unsigned short*, int) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 27 | function `fcdlg::FCFinaleDialog::GetFCDlgItemText(short, FinString&, int) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 28 | function `fcdlg::FCFinaleDialog::GetFCDlgItemText(short, FinUString&, int) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 29 | function `fcdlg::FCFinaleDialog::GetFCDlgItemText(short, icu::UnicodeString&, int) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 30 | function `fcdlg::FCFinaleDialog::GetFCDlgItemChar(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 31 | function `fcdlg::FCFinaleDialog::GetFCDlgItemCharForFont(short, short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 32 | function `fcdlg::FCFinaleDialog::SetFCDlgItemChar(short, unsigned int)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 33 | function `fcdlg::FCFinaleDialog::SetFCDlgItemCharForFont(short, unsigned int, short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 34 | function `fcdlg::FCMacDialog::EnableFCDlgItem(short, bool)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 35 | function `fcdlg::FCFinaleDialog::SetFCDlgItemBlank(short, bool)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 36 | function `fcdlg::FCFinaleDialog::IsFCDlgItemBlank(short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 37 | function `fcdlg::FCFinaleDialog::WhichRadioIsChecked(short, short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 38 | function `fcdlg::FCFinaleDialog::SetFCDlgFocus(short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 39 | function `fcdlg::FCFinaleDialog::ResetFCDlgButton(short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 40 | function `fcdlg::FCFinaleDialog::SetFCDlgButton(short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 41 | function `fcdlg::FCFinaleDialog::GetFCDlgItemTwobyte(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 42 | function `fcdlg::FCFinaleDialog::SetFCDlgItemTwobyte(short, short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 43 | function `fcdlg::FCFinaleDialog::GetFCDlgItemUtwobyte(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 44 | function `fcdlg::FCFinaleDialog::SetFCDlgItemUtwobyte(short, unsigned short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 45 | function `fcdlg::FCFinaleDialog::GetFCDlgItemFourbyte(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 46 | function `fcdlg::FCFinaleDialog::SetFCDlgItemFourbyte(short, int)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 47 | function `fcdlg::FCFinaleDialog::GetFCDlgItemUfourbyte(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 48 | function `fcdlg::FCFinaleDialog::SetFCDlgItemUfourbyte(short, unsigned int)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 49 | function `fcdlg::FCFinaleDialog::GetFCDlgItemFloat(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 50 | function `fcdlg::FCFinaleDialog::SetFCDlgItemFloat(short, float, short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 51 | function `fcdlg::FCFinaleDialog::GetFCDlgItemDouble(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 52 | function `fcdlg::FCFinaleDialog::SetFCDlgItemDouble(short, double, short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 53 | function `fcdlg::FCFinaleDialog::GetFCDlgItemTextLength(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 54 | function `fcdlg::FCFinaleDialog::SetFCDlgItemTextLimit(short, short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 55 | function `fcdlg::FCFinaleDialog::GetFCDlgItemUser(short, EUNIT) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 56 | function `fcdlg::FCFinaleDialog::GetFCDlgItemUserEvpu32(short, EUNIT) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 57 | function `fcdlg::FCFinaleDialog::GetFCDlgItemUserEvpu16(short, EUNIT) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 58 | function `fcdlg::FCFinaleDialog::GetFCDlgItemUserEfix32(short, EUNIT) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 59 | function `fcdlg::FCFinaleDialog::GetFCDlgItemUserEfix16(short, EUNIT) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 60 | function `fcdlg::FCFinaleDialog::SetFCDlgItemUser(short, double, EUNIT)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 61 | function `fcdlg::FCFinaleDialog::SetFCDlgItemUserEvpu32(short, int, EUNIT)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 62 | function `fcdlg::FCFinaleDialog::SetFCDlgItemUserEvpu16(short, short, EUNIT)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 63 | function `fcdlg::FCFinaleDialog::SetFCDlgItemUserEfix32(short, int, EUNIT)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 64 | function `fcdlg::FCFinaleDialog::SetFCDlgItemUserEfix16(short, short, EUNIT)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 65 | function `fcdlg::FCFinaleDialog::GetControlRect(short, EHRECT&)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 66 | function `fcdlg::FCFinaleDialog::ShowFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 67 | function `fcdlg::FCFinaleDialog::HideFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 68 | function `fcdlg::FCFinaleDialog::ShowHideFCDlgControl(short, bool)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 69 | function `fcdlg::FCFinaleDialog::UpdateFCDlgControl(short, bool, bool)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 70 | function `fcdlg::FCFinaleDialog::DisableFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 71 | function `fcdlg::FCFinaleDialog::EnableFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 72 | function `fcdlg::FCFinaleDialog::SetFCDlgControlState(short, bool)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 73 | function `fcdlg::FCFinaleDialog::DestroyFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 74 | function `fcdlg::FCFinaleDialog::IsFCDlgItemEnabled(short)` | [32](032-UDOCUMENT.CPP.md) |
+
+</details>
+### `PlaybackControls`
+
+Vtable `0x102902768`, 224 bytes, 1 group(s), 26 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `PlaybackControls::~PlaybackControls()` | [494](494-PBCNTLS.CPP.md) |
+| 0 (0) | 1 | function `PlaybackControls::~PlaybackControls()` | [494](494-PBCNTLS.CPP.md) |
+| 0 (0) | 2 | function `PlaybackControls::GetCurrentMeasPoint(MeasPoint&, short&)` | [494](494-PBCNTLS.CPP.md) |
+| 0 (0) | 3 | function `PlaybackControls::SetCurrentMeasPoint(MeasPoint const&, short, bool)` | [494](494-PBCNTLS.CPP.md) |
+| 0 (0) | 4 | function `PlaybackControls::UpdateCurrentMeasPoint(bool)` | [494](494-PBCNTLS.CPP.md) |
+| 0 (0) | 5 | function `PlaybackControls::GetStartingMeasPoint(MeasPoint&)` | [494](494-PBCNTLS.CPP.md) |
+| 0 (0) | 6 | function `PlaybackControls::SetStartingMeasPoint(MeasPoint const&)` | [494](494-PBCNTLS.CPP.md) |
+| 0 (0) | 7 | function `PlaybackControls::CalcStartingMeasPoint(MeasPoint&, short&)` | [494](494-PBCNTLS.CPP.md) |
+| 0 (0) | 8 | function `PlaybackControls::SetCurrentTime(int, bool)` | [494](494-PBCNTLS.CPP.md) |
+| 0 (0) | 9 | function `PlaybackControls::GetEndingMeasPoint(MeasPoint&)` | [494](494-PBCNTLS.CPP.md) |
+| 0 (0) | 10 | function `PlaybackControls::SetEndingMeasPoint(MeasPoint const&)` | [494](494-PBCNTLS.CPP.md) |
+| 0 (0) | 11 | function `PlaybackControls::CalcEndingMeasPoint(MeasPoint&, short&)` | [494](494-PBCNTLS.CPP.md) |
+| 0 (0) | 12 | function `PlaybackControls::GetTempo()` | [494](494-PBCNTLS.CPP.md) |
+| 0 (0) | 13 | function `PlaybackControls::SetTempo(short)` | [494](494-PBCNTLS.CPP.md) |
+| 0 (0) | 14 | function `PlaybackControls::GetEDUsPerBeat()` | [494](494-PBCNTLS.CPP.md) |
+| 0 (0) | 15 | function `PlaybackControls::GetBaseKeyVelocity()` | [494](494-PBCNTLS.CPP.md) |
+| 0 (0) | 16 | function `PlaybackControls::GetSwing()` | [494](494-PBCNTLS.CPP.md) |
+| 0 (0) | 17 | function `PlaybackControls::SetSwing(short)` | [494](494-PBCNTLS.CPP.md) |
+| 0 (0) | 18 | function `PlaybackControls::GetPlaybackStartMode()` | [494](494-PBCNTLS.CPP.md) |
+| 0 (0) | 19 | function `PlaybackControls::IsEndWithLastMeasure()` | [494](494-PBCNTLS.CPP.md) |
+| 0 (0) | 20 | function `PlaybackControls::DoPlayButton()` | [494](494-PBCNTLS.CPP.md) |
+| 0 (0) | 21 | function `PlaybackControls::SetButtonStates(ENABLE_FLAGS, PlaySetting)` | [494](494-PBCNTLS.CPP.md) |
+| 0 (0) | 22 | function `PlaybackControls::SetPlayButton(PlaySetting, bool)` | [494](494-PBCNTLS.CPP.md) |
+| 0 (0) | 23 | function `PlaybackControls::GetPlayButtonState()` | [494](494-PBCNTLS.CPP.md) |
+| 0 (0) | 24 | function `PlaybackControls::SetPBCTimeFormat(EDLG, PBC_TIME_FORMAT)` | [494](494-PBCNTLS.CPP.md) |
+| 0 (0) | 25 | function `PlaybackControls::GetPBCTimeFormat(EDLG)` | [494](494-PBCNTLS.CPP.md) |
+
+</details>
+### `SwingTextEdit`
+
+Vtable `0x1029028c0`, 72 bytes, 1 group(s), 7 slot(s). Typeinfo: single base: `RealTextEdit` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `CurrentMeasureTextEdit::~CurrentMeasureTextEdit()` | [494](494-PBCNTLS.CPP.md) |
+| 0 (0) | 1 | function `CurrentMeasureTextEdit::~CurrentMeasureTextEdit()` | [494](494-PBCNTLS.CPP.md) |
+| 0 (0) | 2 | function `TextEdit::Activate(unsigned char, bool)` | [16](016-StudioView.mm.md) |
+| 0 (0) | 3 | function `SwingTextEdit::BecomeCurrentTarget(unsigned char)` | [494](494-PBCNTLS.CPP.md) |
+| 0 (0) | 4 | function `RealTextEdit::IsValid(bool)` | [16](016-StudioView.mm.md) |
+| 0 (0) | 5 | function `SwingTextEdit::RangeCheck()` | [494](494-PBCNTLS.CPP.md) |
+| 0 (0) | 6 | function `SwingTextEdit::InvalidAlert()` | [494](494-PBCNTLS.CPP.md) |
+
+</details>
+### `emidi::MIDISysExList`
+
+Vtable `0x102902930`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `FinVector<unsigned char>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<unsigned char>::~FinVector()` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 1 | function `FinVector<unsigned char>::~FinVector()` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 2 | function `FinVector<char>::SetSize(int)` | [90](090-STYTEXT.CPP.md) |
+
+</details>
+### `FinVector<unsigned char>`
+
+Vtable `0x102902980`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<unsigned char>::~FinVector()` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 1 | function `FinVector<unsigned char>::~FinVector()` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 2 | function `FinVector<char>::SetSize(int)` | [90](090-STYTEXT.CPP.md) |
+
+</details>
+### `TempoAndVelocityTextEdit`
+
+Vtable `0x1029029a8`, 72 bytes, 1 group(s), 7 slot(s). Typeinfo: single base: `IntegerTextEdit` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `CurrentMeasureTextEdit::~CurrentMeasureTextEdit()` | [494](494-PBCNTLS.CPP.md) |
+| 0 (0) | 1 | function `CurrentMeasureTextEdit::~CurrentMeasureTextEdit()` | [494](494-PBCNTLS.CPP.md) |
+| 0 (0) | 2 | function `TextEdit::Activate(unsigned char, bool)` | [16](016-StudioView.mm.md) |
+| 0 (0) | 3 | function `TempoAndVelocityTextEdit::BecomeCurrentTarget(unsigned char)` | [494](494-PBCNTLS.CPP.md) |
+| 0 (0) | 4 | function `IntegerTextEdit::IsValid(bool)` | [16](016-StudioView.mm.md) |
+| 0 (0) | 5 | function `IntegerTextEdit::RangeCheck()` | [16](016-StudioView.mm.md) |
+| 0 (0) | 6 | function `IntegerTextEdit::InvalidAlert()` | [16](016-StudioView.mm.md) |
+
+</details>
+### `CurrentMeasureTextEdit`
+
+Vtable `0x102902a08`, 72 bytes, 1 group(s), 7 slot(s). Typeinfo: single base: `MeasureTextEdit` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `CurrentMeasureTextEdit::~CurrentMeasureTextEdit()` | [494](494-PBCNTLS.CPP.md) |
+| 0 (0) | 1 | function `CurrentMeasureTextEdit::~CurrentMeasureTextEdit()` | [494](494-PBCNTLS.CPP.md) |
+| 0 (0) | 2 | function `TextEdit::Activate(unsigned char, bool)` | [16](016-StudioView.mm.md) |
+| 0 (0) | 3 | function `CurrentMeasureTextEdit::BecomeCurrentTarget(unsigned char)` | [494](494-PBCNTLS.CPP.md) |
+| 0 (0) | 4 | function `IntegerTextEdit::IsValid(bool)` | [16](016-StudioView.mm.md) |
+| 0 (0) | 5 | function `MeasureTextEdit::RangeCheck()` | [494](494-PBCNTLS.CPP.md) |
+| 0 (0) | 6 | function `IntegerTextEdit::InvalidAlert()` | [16](016-StudioView.mm.md) |
+
+</details>
+### `CurrentPassTextEdit`
+
+Vtable `0x102902a68`, 72 bytes, 1 group(s), 7 slot(s). Typeinfo: single base: `IntegerTextEdit` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `CurrentMeasureTextEdit::~CurrentMeasureTextEdit()` | [494](494-PBCNTLS.CPP.md) |
+| 0 (0) | 1 | function `CurrentMeasureTextEdit::~CurrentMeasureTextEdit()` | [494](494-PBCNTLS.CPP.md) |
+| 0 (0) | 2 | function `TextEdit::Activate(unsigned char, bool)` | [16](016-StudioView.mm.md) |
+| 0 (0) | 3 | function `CurrentPassTextEdit::BecomeCurrentTarget(unsigned char)` | [494](494-PBCNTLS.CPP.md) |
+| 0 (0) | 4 | function `IntegerTextEdit::IsValid(bool)` | [16](016-StudioView.mm.md) |
+| 0 (0) | 5 | function `IntegerTextEdit::RangeCheck()` | [16](016-StudioView.mm.md) |
+| 0 (0) | 6 | function `IntegerTextEdit::InvalidAlert()` | [16](016-StudioView.mm.md) |
+
+</details>
+### `StartMeasureTextEdit`
+
+Vtable `0x102902ac8`, 72 bytes, 1 group(s), 7 slot(s). Typeinfo: single base: `MeasureTextEdit` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `CurrentMeasureTextEdit::~CurrentMeasureTextEdit()` | [494](494-PBCNTLS.CPP.md) |
+| 0 (0) | 1 | function `CurrentMeasureTextEdit::~CurrentMeasureTextEdit()` | [494](494-PBCNTLS.CPP.md) |
+| 0 (0) | 2 | function `TextEdit::Activate(unsigned char, bool)` | [16](016-StudioView.mm.md) |
+| 0 (0) | 3 | function `EndMeasureTextEdit::BecomeCurrentTarget(unsigned char)` | [494](494-PBCNTLS.CPP.md) |
+| 0 (0) | 4 | function `IntegerTextEdit::IsValid(bool)` | [16](016-StudioView.mm.md) |
+| 0 (0) | 5 | function `MeasureTextEdit::RangeCheck()` | [494](494-PBCNTLS.CPP.md) |
+| 0 (0) | 6 | function `IntegerTextEdit::InvalidAlert()` | [16](016-StudioView.mm.md) |
+
+</details>
+### `StartPassTextEdit`
+
+Vtable `0x102902b28`, 72 bytes, 1 group(s), 7 slot(s). Typeinfo: single base: `IntegerTextEdit` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `CurrentMeasureTextEdit::~CurrentMeasureTextEdit()` | [494](494-PBCNTLS.CPP.md) |
+| 0 (0) | 1 | function `CurrentMeasureTextEdit::~CurrentMeasureTextEdit()` | [494](494-PBCNTLS.CPP.md) |
+| 0 (0) | 2 | function `TextEdit::Activate(unsigned char, bool)` | [16](016-StudioView.mm.md) |
+| 0 (0) | 3 | function `EndPassTextEdit::BecomeCurrentTarget(unsigned char)` | [494](494-PBCNTLS.CPP.md) |
+| 0 (0) | 4 | function `IntegerTextEdit::IsValid(bool)` | [16](016-StudioView.mm.md) |
+| 0 (0) | 5 | function `IntegerTextEdit::RangeCheck()` | [16](016-StudioView.mm.md) |
+| 0 (0) | 6 | function `IntegerTextEdit::InvalidAlert()` | [16](016-StudioView.mm.md) |
+
+</details>
+### `EndMeasureTextEdit`
+
+Vtable `0x102902b88`, 72 bytes, 1 group(s), 7 slot(s). Typeinfo: single base: `MeasureTextEdit` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `CurrentMeasureTextEdit::~CurrentMeasureTextEdit()` | [494](494-PBCNTLS.CPP.md) |
+| 0 (0) | 1 | function `CurrentMeasureTextEdit::~CurrentMeasureTextEdit()` | [494](494-PBCNTLS.CPP.md) |
+| 0 (0) | 2 | function `TextEdit::Activate(unsigned char, bool)` | [16](016-StudioView.mm.md) |
+| 0 (0) | 3 | function `EndMeasureTextEdit::BecomeCurrentTarget(unsigned char)` | [494](494-PBCNTLS.CPP.md) |
+| 0 (0) | 4 | function `IntegerTextEdit::IsValid(bool)` | [16](016-StudioView.mm.md) |
+| 0 (0) | 5 | function `MeasureTextEdit::RangeCheck()` | [494](494-PBCNTLS.CPP.md) |
+| 0 (0) | 6 | function `IntegerTextEdit::InvalidAlert()` | [16](016-StudioView.mm.md) |
+
+</details>
+### `EndPassTextEdit`
+
+Vtable `0x102902be8`, 72 bytes, 1 group(s), 7 slot(s). Typeinfo: single base: `IntegerTextEdit` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `CurrentMeasureTextEdit::~CurrentMeasureTextEdit()` | [494](494-PBCNTLS.CPP.md) |
+| 0 (0) | 1 | function `CurrentMeasureTextEdit::~CurrentMeasureTextEdit()` | [494](494-PBCNTLS.CPP.md) |
+| 0 (0) | 2 | function `TextEdit::Activate(unsigned char, bool)` | [16](016-StudioView.mm.md) |
+| 0 (0) | 3 | function `EndPassTextEdit::BecomeCurrentTarget(unsigned char)` | [494](494-PBCNTLS.CPP.md) |
+| 0 (0) | 4 | function `IntegerTextEdit::IsValid(bool)` | [16](016-StudioView.mm.md) |
+| 0 (0) | 5 | function `IntegerTextEdit::RangeCheck()` | [16](016-StudioView.mm.md) |
+| 0 (0) | 6 | function `IntegerTextEdit::InvalidAlert()` | [16](016-StudioView.mm.md) |
+
+</details>

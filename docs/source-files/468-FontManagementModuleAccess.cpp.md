@@ -13,6 +13,9 @@
 | Linkage | hidden 94, file-local 15 |
 | Main owners | `FinDragger` 24, (unqualified) 19, `FinEditor` 12, `FinDeleter` 9, `InterimDialogControllerDocumentImpl` 7 |
 | Cold parts at the end of the code | 14 (580 bytes) |
+| Data placed here | 40 objects: file-local static 4, function-local static 1, global 3, typeinfo 12, typeinfo name 11, vtable 9 |
+| Data bytes | 1,294 exact, plus at most 196 more |
+| Exception tables | 19 (512 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -134,7 +137,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b18f54` | 36 | cold clone | file-local | `FinDragger::FinDragger() (.cold.1)`<br>part of `0x1007be37c` |
 | `0x100b18f78` | 36 | cold clone | file-local | `FinDragger::InitDragger() (.cold.1)`<br>part of `0x1007be574` |
@@ -150,3 +153,208 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b190e0` | 36 | cold clone | file-local | `EGraphicsPath::AddBracketToPath(short, BracketType, int, int, int, PIANO_BRACE const&) (.cold.6)`<br>part of `0x1007bfe60` |
 | `0x100b19104` | 84 | cold clone | file-local | `createFontManagement() (.cold.1)`<br>part of `0x1007c104c` |
 | `0x100b19158` | 64 | cold clone | file-local | `createFontManagement() (.cold.2)`<br>part of `0x1007c104c` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102870a51` | 19 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinObjectDragger` | most functions of `FinObjectDragger` are here |  | `16FinObjectDragger` |
+| `0x102870a64` | 13 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinDragger` | most functions of `FinDragger` are here |  | `10FinDragger` |
+| `0x102870a71` | 13 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinDeleter` | most functions of `FinDeleter` are here |  | `10FinDeleter` |
+| `0x102870a7e` | 11 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinEditor` | most functions of `FinEditor` are here |  | `9FinEditor` |
+| `0x102870a9c` | 38 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for InterimDialogControllerDocumentImpl` | most functions of `InterimDialogControllerDocumentImpl` are here |  | `35InterimDialogControllerDocumentImpl` |
+| `0x102870ac2` | 28 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for IDialogControllerDocument` | lies between data placed in this file |  | `25IDialogControllerDocument` |
+| `0x102870ade` | 89 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<InterimDialogControllerDocumentImpl, std::__1::allocator<InterimDialogControllerDocumentImpl>>` | most functions of `std::__1::__shared_ptr_emplace<InterimDialogControllerDocumentImpl, std::__1::allocator<InterimDialogControllerDocumentImpl>>` are here |  | `NSt3__120__shared_ptr_emplaceI35InterimDialogControllerDocum` |
+| `0x102870b37` | 74 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<InstalledFontManager, std::__1::allocator<InstalledFontManager>>` | most functions of `std::__1::__shared_ptr_emplace<InstalledFontManager, std::__1::allocator<InstalledFontManager>>` are here |  | `NSt3__120__shared_ptr_emplaceI20InstalledFontManagerNS_9allo` |
+| `0x102870b81` | 82 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<RealizedInstalledFontManager, std::__1::allocator<RealizedInstalledFontManager>>` | most functions of `std::__1::__shared_ptr_emplace<RealizedInstalledFontManager, std::__1::allocator<RealizedInstalledFontManager>>` are here |  | `NSt3__120__shared_ptr_emplaceI28RealizedInstalledFontManager` |
+| `0x102870bd3` | 57 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__function::__func<void (*)(), std::__1::allocator<void (*)()>, void ()>` | lies between data placed in this file |  | `NSt3__110__function6__funcIPFvvENS_9allocatorIS3_EES2_EE` |
+| `0x102870c0c` | 6 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for void (*)()` | used by code in this file only | 1 function (`std::__1::__function::__func<void`) | `PFvvE` |
+| `0x1029003b0` | 120 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinDragger` | used by code in this file only | 3 functions (`FinDragger::FinDragger`, `FinDragger::FinDragger`, …) | 1 group, 13 slots; see Classes |
+| `0x102900428` | 120 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinObjectDragger` | virtual functions of `FinObjectDragger` are in this file | 5 functions (`FinObjectDragger::~FinObjectDragger`, `FinObjectDragger::FinObjectDragger`, …) | 1 group, 13 slots; see Classes |
+| `0x1029004a0` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinDeleter` | used by code in this file only | 3 functions (`FinDeleter::FinDeleter`, `FinDeleter::FinDeleter`, …) | 1 group, 2 slots; see Classes |
+| `0x1029004c0` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinEditor` | used by code in this file only | 5 functions (`FinEditor::FinEditor`, `FinEditor::FinEditor`, …) | 1 group, 2 slots; see Classes |
+| `0x1029004e0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinDragger` | most functions of `FinDragger` are here |  | single base: `FinTrackMouse` (public) |
+| `0x1029004f8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinObjectDragger` | most functions of `FinObjectDragger` are here |  | single base: `FinDragger` (public) |
+| `0x102900510` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinDeleter` | most functions of `FinDeleter` are here |  | no base |
+| `0x102900520` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinEditor` | most functions of `FinEditor` are here |  | no base |
+| `0x102900530` | 88 | `__DATA_CONST,__const` | vtable | hidden | `vtable for InterimDialogControllerDocumentImpl` | used by code in this file only | 1 function (`DialogControllerDocumentFactory`) | 1 group, 9 slots; see Classes |
+| `0x102900588` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for IDialogControllerDocument` | lies between data placed in this file |  | no base |
+| `0x102900598` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for InterimDialogControllerDocumentImpl` | most functions of `InterimDialogControllerDocumentImpl` are here |  | single base: `IDialogControllerDocument` (public) |
+| `0x1029005b0` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<InterimDialogControllerDocumentImpl, std::__1::allocator<InterimDialogControllerDocumentImpl>>` | used by code in this file only | 3 functions (`DialogControllerDocumentFactory`, `std::__1::__shared_ptr_emplace<InterimDialogControllerDocumentImpl, std::__1::allocator<InterimDialogControllerDocumentImpl>>::~__shared_ptr_emplace`, …) | 1 group, 5 slots; see Classes |
+| `0x1029005e8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<InterimDialogControllerDocumentImpl, std::__1::allocator<InterimDialogControllerDocumentImpl>>` | most functions of `std::__1::__shared_ptr_emplace<InterimDialogControllerDocumentImpl, std::__1::allocator<InterimDialogControllerDocumentImpl>>` are here |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x102900600` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<InstalledFontManager, std::__1::allocator<InstalledFontManager>>` | used by code in this file only | 3 functions (`createFontManagement`, `std::__1::__shared_ptr_emplace<InstalledFontManager, std::__1::allocator<InstalledFontManager>>::~__shared_ptr_emplace`, …) | 1 group, 5 slots; see Classes |
+| `0x102900638` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<InstalledFontManager, std::__1::allocator<InstalledFontManager>>` | most functions of `std::__1::__shared_ptr_emplace<InstalledFontManager, std::__1::allocator<InstalledFontManager>>` are here |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x102900650` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<RealizedInstalledFontManager, std::__1::allocator<RealizedInstalledFontManager>>` | used by code in this file only | 3 functions (`createFontManagement`, `std::__1::__shared_ptr_emplace<RealizedInstalledFontManager, std::__1::allocator<RealizedInstalledFontManager>>::~__shared_ptr_emplace`, …) | 1 group, 5 slots; see Classes |
+| `0x102900688` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<RealizedInstalledFontManager, std::__1::allocator<RealizedInstalledFontManager>>` | most functions of `std::__1::__shared_ptr_emplace<RealizedInstalledFontManager, std::__1::allocator<RealizedInstalledFontManager>>` are here |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x1029006a0` | 88 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__function::__func<void (*)(), std::__1::allocator<void (*)()>, void ()>` | used by code in this file only | 3 functions (`std::__1::__function::__func<void`, `std::__1::__function::__func<void`, …) | 1 group, 9 slots; see Classes |
+| `0x1029006f8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__function::__func<void (*)(), std::__1::allocator<void (*)()>, void ()>` | lies between data placed in this file |  | single base: `std::__1::__function::__base<void ()>` (public) |
+| `0x102900710` | ≤ 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for void ()` | lies between data placed in this file |  | function_type_info |
+| `0x102900720` | ≤ 32 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for void (*)()` | used by code in this file only | 1 function (`std::__1::__function::__func<void`) | pointer |
+| `0x10295976c` | ≤ 4 | `__DATA,__data` | file-local static | file-local | `spChromaticMode` | used only by code in this file | 2 functions (`GetChromaticSpellingMode`, `SetChromaticSpellingMode`): read 4 at +0x0; write 4 at +0x0 |  |
+| `0x102959770` | ≤ 40 | `__DATA,__data` | file-local static | file-local | `ChromTable` | used only by code in this file | 5 functions (`GetNoteSpellingFromTable`, `GetSpellingTables`, …): read 1 at +0x1; write 1 at +0x1; read 1 at +0x3; write 1 at +0x3; read 1 at +0x6; write 1 at +0x6; … |  |
+| `0x102b8f968` | ≤ 48 | `__DATA,__bss` | file-local static | file-local | `TrackSpellingTable` | used only by code in this file | 3 functions (`SetChromaticSpellingMode`, `GetTrackNoteSpelling`, …): write 32 at +0x0; write 16 at +0x20 | zero-filled |
+| `0x102b8f998` | ≤ 1 | `__DATA,__bss` | file-local static | file-local | `EnableTrackSpelling` | used only by code in this file | 2 functions (`GetTrackNoteSpelling`, `SetTrackNoteSpelling`): read 1 at +0x0 | zero-filled |
+| `0x102b8f999` | ≤ 7 | `__DATA,__bss` | function-local static | file-local | `FinDragger::Update()::inUpdateEndDrag` | static in `FinDragger::Update()` | 1 function (`FinDragger::Update`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102bc4dd0` | ≤ 8 | `__DATA,__common` | global | hidden | `_s_fontManagementModule` | used by code in this file only | 3 functions (`getFontManagementModuleInterface`, `createFontManagement`, …): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bc4dd8` | ≤ 8 | `__DATA,__common` | global | hidden | `_s_syncFlag` | used by code in this file only | 1 function (`getFontManagementModuleInterface`) | zero-filled |
+| `0x102bc4de0` | ≤ 32 | `__DATA,__common` | global | hidden | `_s_createFunction` | used by code in this file only | 2 functions (`getFontManagementModuleInterface`, `__GLOBAL__sub_I_FontManagementModuleAccess.cpp`): write 16 at +0x0; write 8 at +0x18 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `FinDragger`
+
+Vtable `0x1029003b0`, 120 bytes, 1 group(s), 13 slot(s). Typeinfo: single base: `FinTrackMouse` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinDragger::~FinDragger()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 1 | function `FinDragger::~FinDragger()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 2 | function `FinDragger::TrackMouse(EHPOINT const&, TConstrainCode, bool)` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 3 | function `FinDragger::StartDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 4 | function `FinDragger::EndDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 5 | function `FinDragger::TrackCallBack()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 6 | function `FinDragger::NeedsInitialBackgroundDrawn()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 7 | function `FinDragger::InitDragger()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 8 | function `FinDragger::DrawInitialBackground(EDC)` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 9 | function `FinDragger::DrawFinalBackground()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 10 | function `FinDragger::UpdateStartDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 11 | function `FinDragger::UpdateEndDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 12 | function `FinDragger::UpdateTrackMouseCallback()` | [468](468-FontManagementModuleAccess.cpp.md) |
+
+</details>
+### `FinObjectDragger`
+
+Vtable `0x102900428`, 120 bytes, 1 group(s), 13 slot(s). Typeinfo: single base: `FinDragger` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `BREAKTRACK::~BREAKTRACK()` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 1 | function `BREAKTRACK::~BREAKTRACK()` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 2 | function `FinDragger::TrackMouse(EHPOINT const&, TConstrainCode, bool)` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 3 | function `FinDragger::StartDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 4 | function `FinDragger::EndDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 5 | function `FinDragger::TrackCallBack()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 6 | function `FinDragger::NeedsInitialBackgroundDrawn()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 7 | function `FinObjectDragger::InitDragger()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 8 | function `FinObjectDragger::DrawInitialBackground(EDC)` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 9 | function `FinDragger::DrawFinalBackground()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 10 | function `FinDragger::UpdateStartDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 11 | function `FinDragger::UpdateEndDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 12 | function `FinDragger::UpdateTrackMouseCallback()` | [468](468-FontManagementModuleAccess.cpp.md) |
+
+</details>
+### `FinDeleter`
+
+Vtable `0x1029004a0`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinDeleter::~FinDeleter()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 1 | function `FinDeleter::~FinDeleter()` | [468](468-FontManagementModuleAccess.cpp.md) |
+
+</details>
+### `FinEditor`
+
+Vtable `0x1029004c0`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinEditor::~FinEditor()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 1 | function `FinEditor::~FinEditor()` | [468](468-FontManagementModuleAccess.cpp.md) |
+
+</details>
+### `InterimDialogControllerDocumentImpl`
+
+Vtable `0x102900530`, 88 bytes, 1 group(s), 9 slot(s). Typeinfo: single base: `IDialogControllerDocument` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `InterimDialogControllerDocumentImpl::LoadEntry(int, bool)` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 3 | function `InterimDialogControllerDocumentImpl::SaveEntry(HENTRY&)` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 4 | function `InterimDialogControllerDocumentImpl::LoadEntryDetail(short, int, short)` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 5 | function `InterimDialogControllerDocumentImpl::SaveEntryDetail(short, int, short, edb::ENTRY_DETAIL*)` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 6 | function `InterimDialogControllerDocumentImpl::CreateEntryDetail(short, int, edb::ENTRY_DETAIL*)` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 7 | function `InterimDialogControllerDocumentImpl::DeleteEntryDetailMultiple(short, int, short, short)` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 8 | function `InterimDialogControllerDocumentImpl::LoadAllTgrafs(short, short, bool, enum_ApplyEnharmonicSpelling)` | [468](468-FontManagementModuleAccess.cpp.md) |
+
+</details>
+### `std::__1::__shared_ptr_emplace<InterimDialogControllerDocumentImpl, std::__1::allocator<InterimDialogControllerDocumentImpl>>`
+
+Vtable `0x1029005b0`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<InterimDialogControllerDocumentImpl, std::__1::allocator<InterimDialogControllerDocumentImpl>>::~__shared_ptr_emplace()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<InterimDialogControllerDocumentImpl, std::__1::allocator<InterimDialogControllerDocumentImpl>>::~__shared_ptr_emplace()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 2 | function `std::__1::__shared_ptr_emplace<CharGlyphInfo, std::__1::allocator<CharGlyphInfo>>::__on_zero_shared()` | [89](089-ArticulationChar.cpp.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `std::__1::__shared_ptr_emplace<InstalledFontManager, std::__1::allocator<InstalledFontManager>>`
+
+Vtable `0x102900600`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<InstalledFontManager, std::__1::allocator<InstalledFontManager>>::~__shared_ptr_emplace()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<InstalledFontManager, std::__1::allocator<InstalledFontManager>>::~__shared_ptr_emplace()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 2 | function `std::__1::__shared_ptr_emplace<CharGlyphInfo, std::__1::allocator<CharGlyphInfo>>::__on_zero_shared()` | [89](089-ArticulationChar.cpp.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `std::__1::__shared_ptr_emplace<RealizedInstalledFontManager, std::__1::allocator<RealizedInstalledFontManager>>`
+
+Vtable `0x102900650`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<RealizedInstalledFontManager, std::__1::allocator<RealizedInstalledFontManager>>::~__shared_ptr_emplace()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<RealizedInstalledFontManager, std::__1::allocator<RealizedInstalledFontManager>>::~__shared_ptr_emplace()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 2 | function `std::__1::__shared_ptr_emplace<CharGlyphInfo, std::__1::allocator<CharGlyphInfo>>::__on_zero_shared()` | [89](089-ArticulationChar.cpp.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `std::__1::__function::__func<void (*)(), std::__1::allocator<void (*)()>, void ()>`
+
+Vtable `0x1029006a0`, 88 bytes, 1 group(s), 9 slot(s). Typeinfo: single base: `std::__1::__function::__base<void ()>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `std::__1::__function::__func<void (*)(), std::__1::allocator<void (*)()>, void ()>::__clone() const` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 3 | function `std::__1::__function::__func<void (*)(), std::__1::allocator<void (*)()>, void ()>::__clone(std::__1::__function::__base<void ()>*) const` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 5 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 6 | function `std::__1::__function::__func<short (*)(), std::__1::allocator<short (*)()>, short ()>::operator()()` | [398](398-TPrintSettings.cpp.md) |
+| 0 (0) | 7 | function `std::__1::__function::__func<void (*)(), std::__1::allocator<void (*)()>, void ()>::target(std::type_info const&) const` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 8 | function `std::__1::__function::__func<void (*)(), std::__1::allocator<void (*)()>, void ()>::target_type() const` | [468](468-FontManagementModuleAccess.cpp.md) |
+
+</details>

@@ -13,6 +13,9 @@
 | Linkage | exported 126, hidden 50, file-local 10 |
 | Main owners | (unqualified) 138, `ScoreManagerFileInfoController` 7, `InstalledFontManager` 5, `FinSmartPtr<LIBFILE>` 5, `FinVector<EXDocWindow25>` 4 |
 | Cold parts at the end of the code | 3 (176 bytes) |
+| Data placed here | 57 objects: file-local static 24, global 1, guard variable 2, qualified variable 4, typeinfo 9, typeinfo name 10, vtable 7 |
+| Data bytes | 851 exact, plus at most 512 more |
+| Exception tables | 71 (2,444 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -211,8 +214,165 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b1e974` | 72 | cold clone | file-local | `InstalledFontManager::getInstalledFont(std::__1::basic_string<char16_t, std::__1::char_traits<char16_t>, std::__1::allocator<char16_t>>, ENIGMAFONT const&) (.cold.1)`<br>part of `0x1009ebe64` |
 | `0x100b1e9bc` | 52 | cold clone | file-local | `_FX_RebarRegion.cold.1`<br>part of `0x1009ec940` |
 | `0x100b1e9f0` | 52 | cold clone | file-local | `_FX_UpdateLayout.cold.1`<br>part of `0x1009ecb04` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102878fff` | 23 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for InstalledFontManager` | most functions of `InstalledFontManager` are here |  | `20InstalledFontManager` |
+| `0x102879016` | 24 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for IInstalledFontManager` | lies between data placed in this file |  | `21IInstalledFontManager` |
+| `0x10287902e` | 58 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::enable_shared_from_this<InstalledFontManager>` | lies between data placed in this file |  | `NSt3__123enable_shared_from_thisI20InstalledFontManagerEE` |
+| `0x102879068` | 33 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ScoreManagerFileInfoController` | most functions of `ScoreManagerFileInfoController` are here |  | `30ScoreManagerFileInfoController` |
+| `0x102879089` | 84 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for MVCControllerBase<ScoreManagerFileInfoController, ScoreManagerFileInfoView, false>` | lies between data placed in this file |  | `17MVCControllerBaseI30ScoreManagerFileInfoController24ScoreM` |
+| `0x1028790ed` | 38 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinaleFX_MidiNoteToString_UTF16Test` | lies between data placed in this file (other evidence, “most functions of `FinaleFX_MidiNoteToString_UTF16Test` are here”, pointed to range 78) |  | `35FinaleFX_MidiNoteToString_UTF16Test` |
+| `0x102879113` | 15 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ClipFileList` | most functions of `ClipFileList` are here |  | `12ClipFileList` |
+| `0x102879122` | 36 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<FinSmartPtr<LIBFILE>>` | most functions of `FinVector<FinSmartPtr<LIBFILE>>` are here |  | `9FinVectorI11FinSmartPtrI7LIBFILEEE` |
+| `0x102879146` | 24 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinSmartPtr<LIBFILE>` | most functions of `FinSmartPtr<LIBFILE>` are here |  | `11FinSmartPtrI7LIBFILEE` |
+| `0x10287915e` | 28 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<EXDocWindow25>` | most functions of `FinVector<EXDocWindow25>` are here |  | `9FinVectorI13EXDocWindow25E` |
+| `0x10290ed00` | 56 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for InstalledFontManager` | most functions of `InstalledFontManager` are here |  | multiple or virtual bases (2): `IInstalledFontManager` (public, offset 0), `std::__1::enable_shared_from_this<InstalledFontManager>` (public, offset 8) |
+| `0x10290ed38` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ScoreManagerFileInfoController` | used by code in this file only | 1 function (`ScoreManagerFileInfoController::ScoreManagerFileInfoController`) | 1 group, 2 slots; see Classes |
+| `0x10290ed58` | 40 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for MVCControllerBase<ScoreManagerFileInfoController, ScoreManagerFileInfoView, false>` | lies between data placed in this file |  | multiple or virtual bases (1): `boost::noncopyable_::noncopyable` (non-public, offset 0) |
+| `0x10290ed80` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ScoreManagerFileInfoController` | most functions of `ScoreManagerFileInfoController` are here |  | single base: `MVCControllerBase<ScoreManagerFileInfoController, ScoreManagerFileInfoView, false>` (public) |
+| `0x10290ed98` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleFX_MidiNoteToString_UTF16Test` | used by code in this file only | 1 function (`FinaleFX_MidiNoteToString_UTF16Test::FinaleFX_MidiNoteToString_UTF16Test`) | 1 group, 3 slots; see Classes |
+| `0x10290edc0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleFX_MidiNoteToString_UTF16Test` | lies between data placed in this file (other evidence, “most functions of `FinaleFX_MidiNoteToString_UTF16Test` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x10290edd8` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edb::SpecialEditUndoRecord` | lies between data placed in this file (other evidence, “most functions of `edb::SpecialEditUndoRecord` are here”, pointed to range 72) | 100 functions (`MetatoolOptions::Reset`, `MetatoolOptions::Save`, …) | 1 group, 2 slots; see Classes |
+| `0x10290edf8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edb::SpecialEditUndoRecord` | lies between data placed in this file (other evidence, “most functions of `edb::SpecialEditUndoRecord` are here”, pointed to range 72) |  | no base |
+| `0x10290ee08` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ClipFileList` | used by code in this file only | 2 functions (`ClipFileList::~ClipFileList`, `__GLOBAL__sub_I_EXUTILS.CPP`) | 1 group, 3 slots; see Classes |
+| `0x10290ee30` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<FinSmartPtr<LIBFILE>>` | most functions of `FinVector<FinSmartPtr<LIBFILE>>` are here |  | no base |
+| `0x10290ee40` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ClipFileList` | most functions of `ClipFileList` are here |  | single base: `FinVector<FinSmartPtr<LIBFILE>>` (public) |
+| `0x10290ee58` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<FinSmartPtr<LIBFILE>>` | used by code in this file only | 3 functions (`FinVector<FinSmartPtr<LIBFILE>>::~FinVector`, `FinVector<FinSmartPtr<LIBFILE>>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x10290ee80` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinSmartPtr<LIBFILE>` | used by code in this file only | 8 functions (`_FX_CopyCutMusic`, `FinSmartPtr<LIBFILE>::~FinSmartPtr`, …) | 1 group, 2 slots; see Classes |
+| `0x10290eea0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinSmartPtr<LIBFILE>` | most functions of `FinSmartPtr<LIBFILE>` are here |  | no base |
+| `0x10290eeb0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<EXDocWindow25>` | used by code in this file only | 3 functions (`_FX_GetWindowInfoList`, `FinVector<EXDocWindow25>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x10290eed8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<EXDocWindow25>` | most functions of `FinVector<EXDocWindow25>` are here |  | no base |
+| `0x10295ac40` | ≤ 8 | `__DATA,__data` | qualified variable | file-local | `FX_NoteToMidi::lastKey` | used only by code in this file | 1 function (`_FX_NoteToMidi`): read 2 at +0x0; write 2 at +0x0 |  |
+| `0x102b9afd8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXUTILS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9afe8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXUTILS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9aff8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXUTILS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9b008` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXUTILS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9b018` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXUTILS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9b028` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXUTILS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9b038` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXUTILS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9b048` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXUTILS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9b058` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXUTILS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9b068` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXUTILS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9b078` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXUTILS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9b088` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXUTILS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9b098` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXUTILS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9b0a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXUTILS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9b0b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXUTILS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9b0c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXUTILS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9b0d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXUTILS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9b0e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXUTILS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9b0f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXUTILS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9b108` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXUTILS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9b118` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXUTILS.CPP`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b9b128` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXUTILS.CPP`) | zero-filled |
+| `0x102b9b140` | ≤ 8 | `__DATA,__bss` | qualified variable | file-local | `FX_NoteToMidi::pKeyInfo` | used only by code in this file | 1 function (`_FX_NoteToMidi`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102b9b148` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `gExSelTable` | used only by code in this file | 2 functions (`_FX_NoteMover`, `_FX_SelectNote`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102b9b150` | ≤ 32 | `__DATA,__bss` | qualified variable | file-local | `FX_GetPartName::partName` | used only by code in this file | 1 function (`_FX_GetPartName`): read 4 at +0x8; read 8 at +0x10 | zero-filled |
+| `0x102b9b170` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for FX_GetPartName::partName` | used only by code in this file | 1 function (`_FX_GetPartName`) | zero-filled |
+| `0x102b9b178` | ≤ 24 | `__DATA,__bss` | qualified variable | file-local | `FX_GetPartName_UTF16::uPartName` | used only by code in this file | 1 function (`_FX_GetPartName_UTF16`) | zero-filled |
+| `0x102b9b190` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for FX_GetPartName_UTF16::uPartName` | used only by code in this file | 1 function (`_FX_GetPartName_UTF16`) | zero-filled |
+| `0x102b9b198` | ≤ 32 | `__DATA,__bss` | file-local static | file-local | `FinClipFileList` | used only by code in this file | 4 functions (`_FX_CopyCutMusic`, `_FX_InsertMergeMusic`, …): write 16 at +0x0; read 16 at +0x8; write 16 at +0x10 | zero-filled |
+| `0x102bc7500` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleFX_MidiNoteToString_UTF16Instance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_EXUTILS.CPP`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `ScoreManagerFileInfoController`
+
+Vtable `0x10290ed38`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: single base: `MVCControllerBase<ScoreManagerFileInfoController, ScoreManagerFileInfoView, false>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `ScoreManagerFileInfoController::~ScoreManagerFileInfoController()` | [590](590-EXUTILS.CPP.md) |
+| 0 (0) | 1 | function `ScoreManagerFileInfoController::~ScoreManagerFileInfoController()` | [590](590-EXUTILS.CPP.md) |
+
+</details>
+### `FinaleFX_MidiNoteToString_UTF16Test`
+
+Vtable `0x10290ed98`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleFX_MidiNoteToString_UTF16Test::run(TestResult&)` | [590](590-EXUTILS.CPP.md) |
+
+</details>
+### `edb::SpecialEditUndoRecord`
+
+Vtable `0x10290edd8`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `ClipFileList`
+
+Vtable `0x10290ee08`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `FinVector<FinSmartPtr<LIBFILE>>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `ClipFileList::~ClipFileList()` | [590](590-EXUTILS.CPP.md) |
+| 0 (0) | 1 | function `ClipFileList::~ClipFileList()` | [590](590-EXUTILS.CPP.md) |
+| 0 (0) | 2 | function `FinVector<FinSmartPtr<LIBFILE>>::SetSize(int)` | [590](590-EXUTILS.CPP.md) |
+
+</details>
+### `FinVector<FinSmartPtr<LIBFILE>>`
+
+Vtable `0x10290ee58`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<FinSmartPtr<LIBFILE>>::~FinVector()` | [590](590-EXUTILS.CPP.md) |
+| 0 (0) | 1 | function `FinVector<FinSmartPtr<LIBFILE>>::~FinVector()` | [590](590-EXUTILS.CPP.md) |
+| 0 (0) | 2 | function `FinVector<FinSmartPtr<LIBFILE>>::SetSize(int)` | [590](590-EXUTILS.CPP.md) |
+
+</details>
+### `FinSmartPtr<LIBFILE>`
+
+Vtable `0x10290ee80`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinSmartPtr<LIBFILE>::~FinSmartPtr()` | [590](590-EXUTILS.CPP.md) |
+| 0 (0) | 1 | function `FinSmartPtr<LIBFILE>::~FinSmartPtr()` | [590](590-EXUTILS.CPP.md) |
+
+</details>
+### `FinVector<EXDocWindow25>`
+
+Vtable `0x10290eeb0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<EXDocWindow25>::~FinVector()` | [590](590-EXUTILS.CPP.md) |
+| 0 (0) | 1 | function `FinVector<EXDocWindow25>::~FinVector()` | [590](590-EXUTILS.CPP.md) |
+| 0 (0) | 2 | function `FinVector<EXDocWindow25>::SetSize(int)` | [590](590-EXUTILS.CPP.md) |
+
+</details>

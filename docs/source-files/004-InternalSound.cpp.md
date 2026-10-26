@@ -13,6 +13,10 @@
 | Linkage | hidden 44, file-local 42 |
 | Main owners | `MMClefSelectionCollectionViewController` 22, (unqualified) 20, `INTERNALSOUND_SOFTSYNTH_OUT_DEV` 15, `FCPlaybackCursorShapeLayer` 11, `INTERNALSOUND_OUT_DEV` 9 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 38 objects: block data 2, file-local static 28, typeinfo 3, typeinfo name 3, vtable 2 |
+| Data bytes | 548 exact, plus at most 512 more |
+| Exception tables | 4 (72 bytes) |
+| Objective-C metadata | `MMClefSelectionCollectionViewController` 13, `FCPlaybackCursorShapeLayer` 7, `MMClefCollectionView` 5 |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -106,3 +110,113 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x10001394c` | 8 | method | hidden | `INTERNALSOUND_OUT_DEV::IsSoftSynth()` |
 | `0x100013954` | 8 | method | hidden | `INTERNALSOUND_SOFTSYNTH_OUT_DEV::IsSoftSynth()` |
 | `0x10001395c` | 632 | static initializer | file-local | `__GLOBAL__sub_I_InternalSound.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x100c26968` | 24 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for INTERNALSOUND_OUT_DEV` | most functions of `INTERNALSOUND_OUT_DEV` are here |  | `21INTERNALSOUND_OUT_DEV` |
+| `0x100c26980` | 18 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for VIRTUAL_OUT_DEV` | lies between data placed in this file (other evidence, “most functions of `VIRTUAL_OUT_DEV` are here”, pointed to range 69) |  | `15VIRTUAL_OUT_DEV` |
+| `0x100c26992` | 34 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for INTERNALSOUND_SOFTSYNTH_OUT_DEV` | most functions of `INTERNALSOUND_SOFTSYNTH_OUT_DEV` are here |  | `31INTERNALSOUND_SOFTSYNTH_OUT_DEV` |
+| `0x1028cd0c8` | ≤ 32 | `__DATA_CONST,__const` | block data | file-local | `___block_literal_global` | used only by code in this file | 1 function (`PauseAutoBackup`) | 3 pointers: +0x0 external `__NSConcreteGlobalBlock`; +0x10 function `invocation function for block in PauseAutoBackup(bool)`; +0x18 block data `___block_descriptor_32_e17_v16?0"NSError"8l` |
+| `0x1028cd0e8` | ≤ 48 | `__DATA_CONST,__const` | block data | hidden | `___block_descriptor_40_e8_32r_e29_v32?0"MMClefObject"8Q16^B24l` | used by code in this file only | 1 function (`-[MMClefSelectionCollectionViewController observeValueForKeyPath:ofObject:change:context:]`) | 3 pointers: +0x10 function `___copy_helper_block_e8_32r`; +0x18 function `___destroy_helper_block_e8_32r`; +0x20 string `v32@?0@"MMClefObject"8Q16^B24` |
+| `0x1028cd118` | 168 | `__DATA_CONST,__const` | vtable | hidden | `vtable for INTERNALSOUND_OUT_DEV` | used by code in this file only | 1 function (`INTERNALSOUND_SOFTSYNTH_OUT_DEV::INTERNALSOUND_SOFTSYNTH_OUT_DEV`) | 1 group, 19 slots; see Classes |
+| `0x1028cd1c0` | 200 | `__DATA_CONST,__const` | vtable | hidden | `vtable for INTERNALSOUND_SOFTSYNTH_OUT_DEV` | used by code in this file only | 1 function (`INTERNALSOUND_SOFTSYNTH_OUT_DEV::INTERNALSOUND_SOFTSYNTH_OUT_DEV`) | 2 groups, 21 slots; see Classes |
+| `0x1028cd288` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for VIRTUAL_OUT_DEV` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 69) | 1 function (`VIRTUAL_OUT_DEV::TransmitPacket`) | single base: `MIDI_DEV` (public) |
+| `0x1028cd2a0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for INTERNALSOUND_OUT_DEV` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 69) | 1 function (`VIRTUAL_OUT_DEV::TransmitPacket`) | single base: `VIRTUAL_OUT_DEV` (public) |
+| `0x1028cd2b8` | 56 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for INTERNALSOUND_SOFTSYNTH_OUT_DEV` | most functions of `INTERNALSOUND_SOFTSYNTH_OUT_DEV` are here |  | multiple or virtual bases (2): `INTERNALSOUND_OUT_DEV` (public, offset 0), `SOFTSYNTH_DEV` (public, offset 16424) |
+| `0x102953430` | ≤ 8 | `__DATA,__data` | file-local static | file-local | `AutoSaveInterval` | used only by code in this file | 2 functions (`SetupAutoBackup`, `GetAutoSaveInterval`): read 4 at +0x0; write 4 at +0x0 |  |
+| `0x1029534f8` | ≤ 8 | `__DATA,__data` | file-local static | file-local | `gShareChannels` | used only by code in this file | 2 functions (`GetShareQuickTimeNoteChannels`, `SetShareQuickTimeNoteChannels`): read 1 at +0x0; write 1 at +0x0 |  |
+| `0x10295bbc0` | ≤ 4 | `__DATA,__bss` | file-local static | file-local | `PauseAutoSave` | used only by code in this file | 2 functions (`PauseAutoBackup`, `IsAutoSavePaused`): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x10295bbc4` | ≤ 4 | `__DATA,__bss` | file-local static | file-local | `DoAutoSave` | used only by code in this file | 4 functions (`PauseAutoBackup`, `SetupAutoBackup`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x10295bbc8` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_InternalSound.cpp`) | zero-filled |
+| `0x10295bbe0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_InternalSound.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295bbf0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_InternalSound.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295bc00` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_InternalSound.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295bc10` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_InternalSound.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295bc20` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_InternalSound.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295bc30` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_InternalSound.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295bc40` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_InternalSound.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295bc50` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_InternalSound.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295bc60` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_InternalSound.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295bc70` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_InternalSound.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295bc80` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_InternalSound.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295bc90` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_InternalSound.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295bca0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_InternalSound.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295bcb0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_InternalSound.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295bcc0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_InternalSound.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295bcd0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_InternalSound.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295bce0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_InternalSound.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295bcf0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_InternalSound.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295bd00` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_InternalSound.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295bd10` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_InternalSound.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295bd20` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_InternalSound.cpp`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x10295bd30` | ≤ 40 | `__DATA,__bss` | file-local static | file-local | `allocatingNoteChannelsDlg` | used only by code in this file | 1 function (`__GLOBAL__sub_I_InternalSound.cpp`): write 16 at +0x0; write 8 at +0x10; write 16 at +0x18 | zero-filled |
+| `0x10295bd58` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `gpInternalSound` | used only by code in this file | 8 functions (`MIDI_SYS::GetInternalSoundDevice`, `IsInternalSoundAllocated`, …): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `INTERNALSOUND_OUT_DEV`
+
+Vtable `0x1028cd118`, 168 bytes, 1 group(s), 19 slot(s). Typeinfo: single base: `VIRTUAL_OUT_DEV` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `INTERNALSOUND_OUT_DEV::~INTERNALSOUND_OUT_DEV()` | [4](004-InternalSound.cpp.md) |
+| 0 (0) | 1 | function `INTERNALSOUND_OUT_DEV::~INTERNALSOUND_OUT_DEV()` | [4](004-InternalSound.cpp.md) |
+| 0 (0) | 2 | function `MIDI_DEV::GetMIDISystemID() const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 3 | function `INTERNALSOUND_OUT_DEV::GetType()` | [4](004-InternalSound.cpp.md) |
+| 0 (0) | 4 | function `MIDI_DEV::CheckConnection()` | [4](004-InternalSound.cpp.md) |
+| 0 (0) | 5 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 6 | function `INTERNALSOUND_OUT_DEV::LogKeyEvent(emidi::MIDIPACKET const&)` | [4](004-InternalSound.cpp.md) |
+| 0 (0) | 7 | function `INTERNALSOUND_OUT_DEV::TurnOffAllNotes()` | [4](004-InternalSound.cpp.md) |
+| 0 (0) | 8 | function `INTERNALSOUND_OUT_DEV::TurnOffLoggedNotes()` | [4](004-InternalSound.cpp.md) |
+| 0 (0) | 9 | function `INTERNALSOUND_OUT_DEV::SendNoteOffChannelMsg(bool)` | [4](004-InternalSound.cpp.md) |
+| 0 (0) | 10 | function `INTERNALSOUND_OUT_DEV::IsSoftSynth()` | [4](004-InternalSound.cpp.md) |
+| 0 (0) | 11 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 12 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 13 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 14 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 15 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 16 | function `INTERNALSOUND_OUT_DEV::SetPatches(MIDICHANNELSTATE const*, bool const*)` | [4](004-InternalSound.cpp.md) |
+| 0 (0) | 17 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 18 | external `___cxa_pure_virtual` |  |
+
+</details>
+### `INTERNALSOUND_SOFTSYNTH_OUT_DEV`
+
+Vtable `0x1028cd1c0`, 200 bytes, 2 group(s), 21 slot(s). Typeinfo: multiple or virtual bases (2): `INTERNALSOUND_OUT_DEV` (public, offset 0), `SOFTSYNTH_DEV` (public, offset 16424).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `INTERNALSOUND_SOFTSYNTH_OUT_DEV::~INTERNALSOUND_SOFTSYNTH_OUT_DEV()` | [4](004-InternalSound.cpp.md) |
+| 0 (0) | 1 | function `INTERNALSOUND_SOFTSYNTH_OUT_DEV::~INTERNALSOUND_SOFTSYNTH_OUT_DEV()` | [4](004-InternalSound.cpp.md) |
+| 0 (0) | 2 | function `MIDI_DEV::GetMIDISystemID() const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 3 | function `INTERNALSOUND_OUT_DEV::GetType()` | [4](004-InternalSound.cpp.md) |
+| 0 (0) | 4 | function `MIDI_DEV::CheckConnection()` | [4](004-InternalSound.cpp.md) |
+| 0 (0) | 5 | function `INTERNALSOUND_SOFTSYNTH_OUT_DEV::TransmitPacketToOS(emidi::MIDIPACKET const&)` | [4](004-InternalSound.cpp.md) |
+| 0 (0) | 6 | function `INTERNALSOUND_OUT_DEV::LogKeyEvent(emidi::MIDIPACKET const&)` | [4](004-InternalSound.cpp.md) |
+| 0 (0) | 7 | function `INTERNALSOUND_OUT_DEV::TurnOffAllNotes()` | [4](004-InternalSound.cpp.md) |
+| 0 (0) | 8 | function `INTERNALSOUND_OUT_DEV::TurnOffLoggedNotes()` | [4](004-InternalSound.cpp.md) |
+| 0 (0) | 9 | function `INTERNALSOUND_OUT_DEV::SendNoteOffChannelMsg(bool)` | [4](004-InternalSound.cpp.md) |
+| 0 (0) | 10 | function `INTERNALSOUND_SOFTSYNTH_OUT_DEV::IsSoftSynth()` | [4](004-InternalSound.cpp.md) |
+| 0 (0) | 11 | function `INTERNALSOUND_SOFTSYNTH_OUT_DEV::Alloc()` | [4](004-InternalSound.cpp.md) |
+| 0 (0) | 12 | function `INTERNALSOUND_SOFTSYNTH_OUT_DEV::Free()` | [4](004-InternalSound.cpp.md) |
+| 0 (0) | 13 | function `INTERNALSOUND_SOFTSYNTH_OUT_DEV::Init()` | [4](004-InternalSound.cpp.md) |
+| 0 (0) | 14 | function `INTERNALSOUND_SOFTSYNTH_OUT_DEV::Exit()` | [4](004-InternalSound.cpp.md) |
+| 0 (0) | 15 | function `INTERNALSOUND_SOFTSYNTH_OUT_DEV::Reset()` | [4](004-InternalSound.cpp.md) |
+| 0 (0) | 16 | function `INTERNALSOUND_SOFTSYNTH_OUT_DEV::SetPatches(MIDICHANNELSTATE const*, bool const*)` | [4](004-InternalSound.cpp.md) |
+| 0 (0) | 17 | function `INTERNALSOUND_SOFTSYNTH_OUT_DEV::SetPatch(long, long, bool)` | [4](004-InternalSound.cpp.md) |
+| 0 (0) | 18 | function `INTERNALSOUND_SOFTSYNTH_OUT_DEV::SetPlaybackZeroTimestamp()` | [4](004-InternalSound.cpp.md) |
+| 1 (16424) | 0 | function `non-virtual thunk to INTERNALSOUND_SOFTSYNTH_OUT_DEV::~INTERNALSOUND_SOFTSYNTH_OUT_DEV()` | [4](004-InternalSound.cpp.md) |
+| 1 (16424) | 1 | function `non-virtual thunk to INTERNALSOUND_SOFTSYNTH_OUT_DEV::~INTERNALSOUND_SOFTSYNTH_OUT_DEV()` | [4](004-InternalSound.cpp.md) |
+
+</details>

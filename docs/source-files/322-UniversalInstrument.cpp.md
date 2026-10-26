@@ -13,6 +13,9 @@
 | Linkage | hidden 81, file-local 9 |
 | Main owners | `UniversalInstrumentProperty` 50, `InstrumentStack` 10, `FontManagement` 5, `edlg` 4, `std::__1::vector<UniversalInstrumentProperty, std::__1::allocator<UniversalInstrumentProperty>>` 3 |
 | Cold parts at the end of the code | 2 (128 bytes) |
+| Data placed here | 27 objects: file-local static 9, qualified variable 3, typeinfo 5, typeinfo name 6, vtable 4 |
+| Data bytes | 439 exact, plus at most 157 more |
+| Exception tables | 13 (680 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -115,7 +118,99 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b138d0` | 64 | cold clone | file-local | `FontManagement::createDocumentFontContext(short) (.cold.1)`<br>part of `0x1005a1604` |
 | `0x100b13910` | 64 | cold clone | file-local | `edlg::QuantSettingsDialog(EWND) (.cold.1)`<br>part of `0x1005a17d4` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10286abcf` | 17 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FontManagement` | most functions of `FontManagement` are here |  | `14FontManagement` |
+| `0x10286abe0` | 18 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for IFontManagement` | lies between data placed in this file |  | `15IFontManagement` |
+| `0x10286abf2` | 73 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<DocumentFontContext, std::__1::allocator<DocumentFontContext>>` | most functions of `std::__1::__shared_ptr_emplace<DocumentFontContext, std::__1::allocator<DocumentFontContext>>` are here |  | `NSt3__120__shared_ptr_emplaceI19DocumentFontContextNS_9alloc` |
+| `0x10286acec` | 19 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for UDurationPalette` | lies between data placed in this file (other evidence, “most functions of `UDurationPalette` are here”, pointed to range 223) |  | `16UDurationPalette` |
+| `0x10286acff` | ≤ 9 | `__TEXT,__const` | file-local static | file-local | `kDeviceName_Kontakt2` | used only by code in this file | 1 function (`UniversalInstrumentProperty::isDeviceKontakt2`) |  |
+| `0x10286ad08` | ≤ 9 | `__TEXT,__const` | file-local static | file-local | `kDeviceName_Kontakt3` | used only by code in this file | 1 function (`UniversalInstrumentProperty::isDeviceKontakt2`) |  |
+| `0x10286ad11` | ≤ 15 | `__TEXT,__const` | file-local static | file-local | `kDeviceName_KontaktPlayer2` | used only by code in this file | 1 function (`UniversalInstrumentProperty::isDeviceKontaktPlayer2`) |  |
+| `0x10286ad20` | ≤ 15 | `__TEXT,__const` | file-local static | file-local | `kDeviceName_KontaktPlayer3` | used only by code in this file | 1 function (`UniversalInstrumentProperty::isDeviceKontaktPlayer2`) |  |
+| `0x10286ad2f` | ≤ 10 | `__TEXT,__const` | file-local static | file-local | `kDeviceName_SoftSynth` | used only by code in this file | 1 function (`UniversalInstrumentProperty::isDeviceSoftSynth`) |  |
+| `0x10286ad39` | ≤ 9 | `__TEXT,__const` | file-local static | file-local | `kDeviceName_Garritan` | used only by code in this file | 1 function (`UniversalInstrumentProperty::isDeviceOrLibraryGarritan`) |  |
+| `0x10286ad42` | ≤ 14 | `__TEXT,__const` | file-local static | file-local | `kPatchName_StradivariViolin` | used only by code in this file | 1 function (`UniversalInstrumentProperty::isLibraryGarritanSoloStrings`) |  |
+| `0x10286ad50` | ≤ 10 | `__TEXT,__const` | file-local static | file-local | `kPatchName_GofrillerCello` | used only by code in this file | 1 function (`UniversalInstrumentProperty::isLibraryGarritanSoloStrings`) |  |
+| `0x10286ad5a` | 30 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for UniversalInstrumentProperty` | most functions of `UniversalInstrumentProperty` are here |  | `27UniversalInstrumentProperty` |
+| `0x10286ad78` | 18 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for InstrumentStack` | most functions of `InstrumentStack` are here |  | `15InstrumentStack` |
+| `0x10286ad8a` | ≤ 2 | `__TEXT,__const` | qualified variable | file-local | `std::__1::piecewise_construct` | used only by code in this file | 1 function (`UniversalInstrument::LoadFromXmlResource`) |  |
+| `0x1028f2728` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FontManagement` | used by code in this file only | 3 functions (`FontManagement::FontManagement`, `FontManagement::~FontManagement`, …) | 1 group, 4 slots; see Classes |
+| `0x1028f2758` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for IFontManagement` | lies between data placed in this file |  | no base |
+| `0x1028f2768` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FontManagement` | most functions of `FontManagement` are here |  | single base: `IFontManagement` (public) |
+| `0x1028f2780` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<DocumentFontContext, std::__1::allocator<DocumentFontContext>>` | used by code in this file only | 3 functions (`FontManagement::createDocumentFontContext`, `std::__1::__shared_ptr_emplace<DocumentFontContext, std::__1::allocator<DocumentFontContext>>::~__shared_ptr_emplace`, …) | 1 group, 5 slots; see Classes |
+| `0x1028f27b8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<DocumentFontContext, std::__1::allocator<DocumentFontContext>>` | most functions of `std::__1::__shared_ptr_emplace<DocumentFontContext, std::__1::allocator<DocumentFontContext>>` are here |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x1028f27d0` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for UniversalInstrumentProperty` | used by code in this file only | 4 functions (`UniversalInstrumentProperty::UniversalInstrumentProperty`, `UniversalInstrumentProperty::UniversalInstrumentProperty`, …) | 1 group, 2 slots; see Classes |
+| `0x1028f27f0` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for InstrumentStack` | used by code in this file only | 3 functions (`InstrumentStack::InstrumentStack`, `InstrumentStack::~InstrumentStack`, …) | 1 group, 2 slots; see Classes |
+| `0x1028f2810` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for UniversalInstrumentProperty` | most functions of `UniversalInstrumentProperty` are here |  | no base |
+| `0x1028f2820` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for InstrumentStack` | most functions of `InstrumentStack` are here |  | no base |
+| `0x102b78488` | ≤ 32 | `__DATA,__bss` | file-local static | file-local | `NULLDynString` | used only by code in this file | 1 function (`__GLOBAL__sub_I_UniversalInstrument.cpp`) | zero-filled |
+| `0x102bc2510` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `UniversalInstrument::mainAppId_` | used by code in this file only | 2 functions (`UniversalInstrument::SetBundleIdentifier`, `UniversalInstrument::LoadFromXmlResource`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bc2518` | ≤ 24 | `__DATA,__common` | qualified variable | hidden | `UniversalInstrument::instruments_` | used by code in this file only | 4 functions (`UniversalInstrumentProperty::setUniversalId`, `UniversalInstrument::SetBundleIdentifier`, …): write 8 at +0x0; read 8 at +0x10; write 8 at +0x10 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `FontManagement`
+
+Vtable `0x1028f2728`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `IFontManagement` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FontManagement::~FontManagement()` | [322](322-UniversalInstrument.cpp.md) |
+| 0 (0) | 1 | function `FontManagement::~FontManagement()` | [322](322-UniversalInstrument.cpp.md) |
+| 0 (0) | 2 | function `FontManagement::createDocumentFontContext(short)` | [322](322-UniversalInstrument.cpp.md) |
+| 0 (0) | 3 | function `FontManagement::getInstalledFontManager() const` | [322](322-UniversalInstrument.cpp.md) |
+
+</details>
+### `std::__1::__shared_ptr_emplace<DocumentFontContext, std::__1::allocator<DocumentFontContext>>`
+
+Vtable `0x1028f2780`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<DocumentFontContext, std::__1::allocator<DocumentFontContext>>::~__shared_ptr_emplace()` | [322](322-UniversalInstrument.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<DocumentFontContext, std::__1::allocator<DocumentFontContext>>::~__shared_ptr_emplace()` | [322](322-UniversalInstrument.cpp.md) |
+| 0 (0) | 2 | function `std::__1::__shared_ptr_emplace<CharGlyphInfo, std::__1::allocator<CharGlyphInfo>>::__on_zero_shared()` | [89](089-ArticulationChar.cpp.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `UniversalInstrumentProperty`
+
+Vtable `0x1028f27d0`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `UniversalInstrumentProperty::~UniversalInstrumentProperty()` | [322](322-UniversalInstrument.cpp.md) |
+| 0 (0) | 1 | function `UniversalInstrumentProperty::~UniversalInstrumentProperty()` | [322](322-UniversalInstrument.cpp.md) |
+
+</details>
+### `InstrumentStack`
+
+Vtable `0x1028f27f0`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `InstrumentStack::~InstrumentStack()` | [322](322-UniversalInstrument.cpp.md) |
+| 0 (0) | 1 | function `InstrumentStack::~InstrumentStack()` | [322](322-UniversalInstrument.cpp.md) |
+
+</details>

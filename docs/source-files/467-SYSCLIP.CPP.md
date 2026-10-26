@@ -13,6 +13,9 @@
 | Linkage | hidden 23, file-local 1 |
 | Main owners | `SYSTEM_CLIP_SERVICE` 15, (unqualified) 3, `FinaleCheckCopyAndPasteTextTest` 2, `FinaleCheckCopyAndPasteUTF8TextTest` 2, `FinaleCheckCopyAndPasteMIDITest` 2 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 32 objects: file-local static 24, global 3, typeinfo 2, vtable 3 |
+| Data bytes | 168 exact, plus at most 424 more |
+| Exception tables | 10 (732 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -44,3 +47,86 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x1007bcd90` | 108 | constructor | hidden | `FinaleCheckCopyAndPasteUTF8TextTest::FinaleCheckCopyAndPasteUTF8TextTest()` |
 | `0x1007bcdfc` | 108 | constructor | hidden | `FinaleCheckCopyAndPasteMIDITest::FinaleCheckCopyAndPasteMIDITest()` |
 | `0x1007bce68` | 692 | static initializer | file-local | `__GLOBAL__sub_I_SYSCLIP.CPP` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1029002f0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleCheckCopyAndPasteTextTest` | used by code in this file only | 1 function (`FinaleCheckCopyAndPasteTextTest::FinaleCheckCopyAndPasteTextTest`) | 1 group, 3 slots; see Classes |
+| `0x102900318` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleCheckCopyAndPasteTextTest` | lies between data placed in this file (other evidence, “most functions of `FinaleCheckCopyAndPasteTextTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x102900330` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleCheckCopyAndPasteUTF8TextTest` | used by code in this file only | 1 function (`FinaleCheckCopyAndPasteUTF8TextTest::FinaleCheckCopyAndPasteUTF8TextTest`) | 1 group, 3 slots; see Classes |
+| `0x102900358` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleCheckCopyAndPasteUTF8TextTest` | lies between data placed in this file (other evidence, “most functions of `FinaleCheckCopyAndPasteUTF8TextTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x102900370` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleCheckCopyAndPasteMIDITest` | used by code in this file only | 1 function (`FinaleCheckCopyAndPasteMIDITest::FinaleCheckCopyAndPasteMIDITest`) | 1 group, 3 slots; see Classes |
+| `0x102b8f808` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SYSCLIP.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f818` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SYSCLIP.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f828` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SYSCLIP.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f838` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SYSCLIP.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f848` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SYSCLIP.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f858` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SYSCLIP.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f868` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SYSCLIP.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f878` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SYSCLIP.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f888` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SYSCLIP.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f898` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SYSCLIP.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f8a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SYSCLIP.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f8b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SYSCLIP.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f8c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SYSCLIP.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f8d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SYSCLIP.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f8e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SYSCLIP.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f8f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SYSCLIP.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f908` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SYSCLIP.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f918` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SYSCLIP.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f928` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SYSCLIP.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f938` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SYSCLIP.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f948` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `SYSTEM_CLIP_TYPE_MAC_FILEURL` | used only by code in this file | 2 functions (`SetupSystemClipService`, `__GLOBAL__sub_I_SYSCLIP.CPP`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102b8f950` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `SYSTEM_CLIP_TYPE_UTF16` | used only by code in this file | 2 functions (`SetupSystemClipService`, `__GLOBAL__sub_I_SYSCLIP.CPP`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102b8f958` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `SYSTEM_CLIP_TYPE_UTF8` | used only by code in this file | 2 functions (`SetupSystemClipService`, `__GLOBAL__sub_I_SYSCLIP.CPP`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102b8f960` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `SYSTEM_CLIP_TYPE_RTF` | used only by code in this file | 2 functions (`SetupSystemClipService`, `__GLOBAL__sub_I_SYSCLIP.CPP`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bc4d88` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleCheckCopyAndPasteTextInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_SYSCLIP.CPP`) | zero-filled |
+| `0x102bc4da0` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleCheckCopyAndPasteUTF8TextInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_SYSCLIP.CPP`) | zero-filled |
+| `0x102bc4db8` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleCheckCopyAndPasteMIDIInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_SYSCLIP.CPP`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `FinaleCheckCopyAndPasteTextTest`
+
+Vtable `0x1029002f0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleCheckCopyAndPasteTextTest::run(TestResult&)` | [467](467-SYSCLIP.CPP.md) |
+
+</details>
+### `FinaleCheckCopyAndPasteUTF8TextTest`
+
+Vtable `0x102900330`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleCheckCopyAndPasteUTF8TextTest::run(TestResult&)` | [467](467-SYSCLIP.CPP.md) |
+
+</details>
+### `FinaleCheckCopyAndPasteMIDITest`
+
+Vtable `0x102900370`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleCheckCopyAndPasteMIDITest::run(TestResult&)` | [467](467-SYSCLIP.CPP.md) |
+
+</details>

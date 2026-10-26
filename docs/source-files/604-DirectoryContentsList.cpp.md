@@ -13,6 +13,9 @@
 | Linkage | hidden 50, file-local 9 |
 | Main owners | (unqualified) 21, `DirectoryContentsList` 10, `CSfntCmapSubtable` 6, `FileNode` 6, `OrderedList` 5 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 13 objects: global 1, typeinfo 4, typeinfo name 4, vtable 4 |
+| Data bytes | 370 exact, plus at most 24 more |
+| Exception tables | 18 (1,248 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -79,3 +82,84 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x100a537e0` | 44 | library | hidden | `std::__1::vector<FileNode*, std::__1::allocator<FileNode*>>::resize(unsigned long)` |
 | `0x100a5380c` | 272 | library | hidden | `std::__1::vector<FileNode*, std::__1::allocator<FileNode*>>::__append(unsigned long)` |
 | `0x100a5391c` | 60 | static initializer | file-local | `__GLOBAL__sub_I_DirectoryContentsList.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102879cf5` | 20 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for CSfntCmapSubtable` | most functions of `CSfntCmapSubtable` are here |  | `17CSfntCmapSubtable` |
+| `0x102879d09` | 24 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for DirectoryContentsList` | most functions of `DirectoryContentsList` are here |  | `21DirectoryContentsList` |
+| `0x102879d21` | 39 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinaleDirectoryContentsListModesTest` | lies between data placed in this file (other evidence, “most functions of `FinaleDirectoryContentsListModesTest` are here”, pointed to range 78) |  | `36FinaleDirectoryContentsListModesTest` |
+| `0x102879d48` | 23 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<FileNode*>` | most functions of `FinVector<FileNode*>` are here |  | `9FinVectorIP8FileNodeE` |
+| `0x10290fcf0` | 80 | `__DATA_CONST,__const` | vtable | hidden | `vtable for CSfntCmapSubtable` | used by code in this file only | 1 function (`CSfntCmapSubtable::CSfntCmapSubtable`) | 1 group, 8 slots; see Classes |
+| `0x10290fd40` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for CSfntCmapSubtable` | most functions of `CSfntCmapSubtable` are here |  | no base |
+| `0x10290fd50` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for DirectoryContentsList` | used by code in this file only | 3 functions (`DirectoryContentsList::DirectoryContentsList`, `DirectoryContentsList::DirectoryContentsList`, …) | 1 group, 2 slots; see Classes |
+| `0x10290fd70` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for DirectoryContentsList` | most functions of `DirectoryContentsList` are here |  | no base |
+| `0x10290fd80` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleDirectoryContentsListModesTest` | used by code in this file only | 1 function (`FinaleDirectoryContentsListModesTest::FinaleDirectoryContentsListModesTest`) | 1 group, 3 slots; see Classes |
+| `0x10290fda8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleDirectoryContentsListModesTest` | lies between data placed in this file (other evidence, “most functions of `FinaleDirectoryContentsListModesTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x10290fdc0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<FileNode*>` | used by code in this file only | 5 functions (`DirectoryContentsList::Init`, `DirectoryContentsList::DoStripEmptyDirs`, …) | 1 group, 3 slots; see Classes |
+| `0x10290fde8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<FileNode*>` | most functions of `FinVector<FileNode*>` are here |  | no base |
+| `0x102bc7b30` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleDirectoryContentsListModesInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_DirectoryContentsList.cpp`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `CSfntCmapSubtable`
+
+Vtable `0x10290fcf0`, 80 bytes, 1 group(s), 8 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `CSfntCmapSubtable::~CSfntCmapSubtable()` | [604](604-DirectoryContentsList.cpp.md) |
+| 0 (0) | 1 | function `CSfntCmapSubtable::~CSfntCmapSubtable()` | [604](604-DirectoryContentsList.cpp.md) |
+| 0 (0) | 2 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 3 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 4 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 5 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 6 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 7 | external `___cxa_pure_virtual` |  |
+
+</details>
+### `DirectoryContentsList`
+
+Vtable `0x10290fd50`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `DirectoryContentsList::~DirectoryContentsList()` | [604](604-DirectoryContentsList.cpp.md) |
+| 0 (0) | 1 | function `DirectoryContentsList::~DirectoryContentsList()` | [604](604-DirectoryContentsList.cpp.md) |
+
+</details>
+### `FinaleDirectoryContentsListModesTest`
+
+Vtable `0x10290fd80`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleDirectoryContentsListModesTest::run(TestResult&)` | [604](604-DirectoryContentsList.cpp.md) |
+
+</details>
+### `FinVector<FileNode*>`
+
+Vtable `0x10290fdc0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<FileNode*>::~FinVector()` | [604](604-DirectoryContentsList.cpp.md) |
+| 0 (0) | 1 | function `FinVector<FileNode*>::~FinVector()` | [604](604-DirectoryContentsList.cpp.md) |
+| 0 (0) | 2 | function `FinVector<FileNode*>::SetSize(int)` | [604](604-DirectoryContentsList.cpp.md) |
+
+</details>

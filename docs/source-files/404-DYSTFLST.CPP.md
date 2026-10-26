@@ -13,6 +13,9 @@
 | Linkage | hidden 28, file-local 7 |
 | Main owners | `edlg::StaffListStuff` 13, (unqualified) 7, `FinVector<INST_SETTING>` 5, `edlg` 3, `std::__1::vector<INST_SETTING, std::__1::allocator<INST_SETTING>>` 3 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 27 objects: file-local static 22, function-local static 1, guard variable 1, typeinfo 1, typeinfo name 1, vtable 1 |
+| Data bytes | 83 exact, plus at most 400 more |
+| Exception tables | 15 (412 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -55,3 +58,55 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x1006d4fcc` | 88 | library | hidden | `std::__1::vector<INST_SETTING, std::__1::allocator<INST_SETTING>>::__construct_at_end(unsigned long)` |
 | `0x1006d5024` | 148 | library | hidden | `std::__1::vector<FNNote, std::__1::allocator<FNNote>>::__swap_out_circular_buffer(std::__1::__split_buffer<FNNote, std::__1::allocator<FNNote>&>&)`<br>also `std::__1::vector<INST_SETTING, std::__1::allocator<INST_SETTING>>::__swap_out_circular_buffer(std::__1::__split_buffer<INST_SETTING, std::__1::allocator<INST_SETTING>&>&)` |
 | `0x1006d50b8` | 592 | static initializer | file-local | `__GLOBAL__sub_I_DYSTFLST.CPP` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10286ddc4` | 27 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<INST_SETTING>` | most functions of `FinVector<INST_SETTING>` are here |  | `9FinVectorI12INST_SETTINGE` |
+| `0x1028fa518` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<INST_SETTING>` | used by code in this file only | 5 functions (`CreateStaffList`, `FinVector<INST_SETTING>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028fa540` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<INST_SETTING>` | most functions of `FinVector<INST_SETTING>` are here |  | no base |
+| `0x1029591e0` | ≤ 32 | `__DATA,__data` | function-local static | hidden | `FinVector<INST_SETTING>::operator[](int) const::dummy` | static in `FinVector<INST_SETTING>::operator[](int) const` | 1 function (`FinVector<INST_SETTING>::operator[]`): write 4 at +0x0 |  |
+| `0x102959200` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<INST_SETTING>::operator[](int) const::dummy` | static in `FinVector<INST_SETTING>::operator[](int) const` | 1 function (`FinVector<INST_SETTING>::operator[]`) |  |
+| `0x102b7f200` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYSTFLST.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7f210` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYSTFLST.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7f220` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYSTFLST.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7f230` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYSTFLST.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7f240` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYSTFLST.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7f250` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYSTFLST.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7f260` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYSTFLST.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7f270` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYSTFLST.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7f280` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYSTFLST.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7f290` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYSTFLST.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7f2a0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYSTFLST.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7f2b0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYSTFLST.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7f2c0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYSTFLST.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7f2d0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYSTFLST.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7f2e0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYSTFLST.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7f2f0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYSTFLST.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7f300` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYSTFLST.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7f310` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYSTFLST.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7f320` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYSTFLST.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7f330` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYSTFLST.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7f340` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYSTFLST.CPP`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b7f350` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYSTFLST.CPP`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `FinVector<INST_SETTING>`
+
+Vtable `0x1028fa518`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<INST_SETTING>::~FinVector()` | [404](404-DYSTFLST.CPP.md) |
+| 0 (0) | 1 | function `FinVector<INST_SETTING>::~FinVector()` | [404](404-DYSTFLST.CPP.md) |
+| 0 (0) | 2 | function `FinVector<INST_SETTING>::SetSize(int)` | [404](404-DYSTFLST.CPP.md) |
+
+</details>

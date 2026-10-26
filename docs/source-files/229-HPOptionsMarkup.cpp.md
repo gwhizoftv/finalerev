@@ -13,6 +13,9 @@
 | Linkage | hidden 44, file-local 7 |
 | Main owners | `HP_OPTIONS` 36, `std::__1` 4, `HPOptionsTags` 2, `HPPresetMarkup` 2, (unqualified) 2 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 26 objects: file-local static 1, function-local static 20, qualified variable 2, static member 3 |
+| Data bytes | 0 exact, plus at most 1,480 more |
+| Exception tables | 12 (1,220 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -71,3 +74,36 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x100402ae8` | 76 | library | file-local | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(HP_OPTIONS&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(HP_OPTIONS&, MarkupElement const&)>, void*>>>>::~unique_ptr()` |
 | `0x100402b34` | 56 | C function | file-local | `___cxx_global_array_dtor` |
 | `0x100402b6c` | 2,332 | static initializer | file-local | `__GLOBAL__sub_I_HPOptionsMarkup.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102b71c68` | ≤ 688 | `__DATA,__bss` | file-local static | file-local | `_presets` | used only by code in this file | 2 functions (`___cxx_global_array_dtor`, `__GLOBAL__sub_I_HPOptionsMarkup.cpp`) | zero-filled |
+| `0x102b71f18` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HPPresetNone` | used only by code in this file | 3 functions (`HPPresetMarkup::CreateMarkupMap`, `HPPresetMarkup::GetMarkupTextFromHPPreset`, …) | zero-filled |
+| `0x102b71f38` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HPPresetClassical` | used only by code in this file | 3 functions (`HPPresetMarkup::CreateMarkupMap`, `HPPresetMarkup::GetMarkupTextFromHPPreset`, …) | zero-filled |
+| `0x102b71f58` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HPPresetRomantic` | used only by code in this file | 3 functions (`HPPresetMarkup::CreateMarkupMap`, `HPPresetMarkup::GetMarkupTextFromHPPreset`, …) | zero-filled |
+| `0x102b71f78` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HPPresetBaroque` | used only by code in this file | 3 functions (`HPPresetMarkup::CreateMarkupMap`, `HPPresetMarkup::GetMarkupTextFromHPPreset`, …) | zero-filled |
+| `0x102b71f98` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HPPresetJazz` | used only by code in this file | 3 functions (`HPPresetMarkup::CreateMarkupMap`, `HPPresetMarkup::GetMarkupTextFromHPPreset`, …) | zero-filled |
+| `0x102b71fb8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HPPresetRock` | used only by code in this file | 3 functions (`HPPresetMarkup::CreateMarkupMap`, `HPPresetMarkup::GetMarkupTextFromHPPreset`, …) | zero-filled |
+| `0x102b71fd8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HPPresetBlues` | used only by code in this file | 3 functions (`HPPresetMarkup::CreateMarkupMap`, `HPPresetMarkup::GetMarkupTextFromHPPreset`, …) | zero-filled |
+| `0x102b71ff8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HPPreset21stCentury` | used only by code in this file | 3 functions (`HPPresetMarkup::CreateMarkupMap`, `HPPresetMarkup::GetMarkupTextFromHPPreset`, …) | zero-filled |
+| `0x102b72018` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HPPresetCustom` | used only by code in this file | 3 functions (`HPPresetMarkup::CreateMarkupMap`, `HPPresetMarkup::GetMarkupTextFromHPPreset`, …) | zero-filled |
+| `0x102b72038` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HPPresetLightWaltz` | used only by code in this file | 3 functions (`HPPresetMarkup::CreateMarkupMap`, `HPPresetMarkup::GetMarkupTextFromHPPreset`, …) | zero-filled |
+| `0x102b72058` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HPPresetVienneseWaltz` | used only by code in this file | 3 functions (`HPPresetMarkup::CreateMarkupMap`, `HPPresetMarkup::GetMarkupTextFromHPPreset`, …) | zero-filled |
+| `0x102b72078` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HPPresetLatin` | used only by code in this file | 3 functions (`HPPresetMarkup::CreateMarkupMap`, `HPPresetMarkup::GetMarkupTextFromHPPreset`, …) | zero-filled |
+| `0x102b72098` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HPPresetSamba` | used only by code in this file | 3 functions (`HPPresetMarkup::CreateMarkupMap`, `HPPresetMarkup::GetMarkupTextFromHPPreset`, …) | zero-filled |
+| `0x102b720b8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HPPresetFunk` | used only by code in this file | 3 functions (`HPPresetMarkup::CreateMarkupMap`, `HPPresetMarkup::GetMarkupTextFromHPPreset`, …) | zero-filled |
+| `0x102b720d8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HPPresetBallad` | used only by code in this file | 3 functions (`HPPresetMarkup::CreateMarkupMap`, `HPPresetMarkup::GetMarkupTextFromHPPreset`, …) | zero-filled |
+| `0x102b720f8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HPPresetReggae` | used only by code in this file | 3 functions (`HPPresetMarkup::CreateMarkupMap`, `HPPresetMarkup::GetMarkupTextFromHPPreset`, …) | zero-filled |
+| `0x102b72118` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HPPresetPop` | used only by code in this file | 3 functions (`HPPresetMarkup::CreateMarkupMap`, `HPPresetMarkup::GetMarkupTextFromHPPreset`, …) | zero-filled |
+| `0x102b72138` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HPPresetStandard` | used only by code in this file | 3 functions (`HPPresetMarkup::CreateMarkupMap`, `HPPresetMarkup::GetMarkupTextFromHPPreset`, …) | zero-filled |
+| `0x102b72158` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HPPresetMarchingBand` | used only by code in this file | 3 functions (`HPPresetMarkup::CreateMarkupMap`, `HPPresetMarkup::GetMarkupTextFromHPPreset`, …) | zero-filled |
+| `0x102b72178` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::FoundSelectedPreset` | used only by code in this file | 2 functions (`HP_OPTIONS::SetSelectedPreset`, `HP_OPTIONS::CreateHPOptions`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102bc01d8` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `HPOptionsTags::instance` | used by code in this file only | 1 function (`HPOptionsTags::GetInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bc01e0` | ≤ 24 | `__DATA,__common` | static member | hidden | `HPPresetMarkup::m_markupMap` | used by code in this file only | 2 functions (`HP_OPTIONS::SetSelectedPreset`, `__GLOBAL__sub_I_HPOptionsMarkup.cpp`) | zero-filled |
+| `0x102bc01f8` | ≤ 48 | `__DATA,__common` | static member | hidden | `HPPresetMarkup::m_markupEnumReader` | most functions of `HPPresetMarkup` are here | 3 functions (`MarkupReaderForEnum::PopulateMapsForAllEnumerations`, `HP_OPTIONS::SetSelectedPreset`, …) | zero-filled |
+| `0x102bc0228` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `HP_OPTIONS::markupReader` | lies between data placed in this file (other evidence, “most functions of `HP_OPTIONS` are here”, pointed to range 113) | 3 functions (`HP_OPTIONS::CreateHPOptions`, `__GLOBAL__sub_I_HPOptionsMarkup.cpp`, …) | zero-filled |
+| `0x102bc0270` | ≤ 24 | `__DATA,__common` | static member | hidden | `HP_OPTIONS::m_markupMap` | used by code in this file only | 2 functions (`HP_OPTIONS::GetHPOptionsSetterFromTag`, `__GLOBAL__sub_I_HPOptionsMarkup.cpp`) | zero-filled |

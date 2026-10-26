@@ -13,6 +13,9 @@
 | Linkage | hidden 364, file-local 12 |
 | Main owners | `juce::String` 40, `juce::File` 20, `juce::OutputStream` 20, `juce::InputStream` 18, `juce::CharacterFunctions` 18 |
 | Cold parts at the end of the code | 4 (228 bytes) |
+| Data placed here | 107 objects: function-local static 7, guard variable 3, qualified variable 30, typeinfo 23, typeinfo name 23, vtable 21 |
+| Data bytes | 4,786 exact, plus at most 22,835 more |
+| Exception tables | 82 (2,288 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -401,9 +404,744 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b1ca68` | 48 | cold clone | file-local | `juce::FileInputStream::FileInputStream(juce::File const&) (.cold.1)`<br>part of `0x1009062a0` |
 | `0x100b1ca98` | 108 | cold clone | file-local | `juce::FileOutputStream::FileOutputStream(juce::File const&, unsigned long) (.cold.1)`<br>part of `0x100906520` |
 | `0x100b1cb04` | 24 | cold clone | file-local | `juce::Thread::threadEntryPoint() (.cold.1)`<br>part of `0x100909dcc` |
 | `0x100b1cb1c` | 48 | cold clone | file-local | `juce::DirectoryIterator::NativeIterator::Pimpl::Pimpl(juce::File const&, juce::String const&) (.cold.1)`<br>part of `0x10090d4a8` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x100bfb0d6` | ≤ 79 | `__TEXT,__cstring` | qualified variable | file-local | `juce::base64EncodingTable` | used only by code in this file | 2 functions (`juce::MemoryBlock::toBase64Encoding`, `juce::Result::fail`) |  |
+| `0x100bfb125` | ≤ 22,082 | `__TEXT,__cstring` | qualified variable | file-local | `juce::hexDigits` | most functions of `juce` are here | 291 functions (`FinaleTestArticAvoidsSlurTest::run`, `FinaleTestArticAvoidsStaffTest::run`, …) |  |
+| `0x102875e94` | ≤ 68 | `__TEXT,__const` | function-local static | file-local | `juce::CharacterFunctions::getUnicodeCharFromWindows1252Codepage(unsigned char)::lookup` | used only by code in this file | 1 function (`juce::String::createStringFromData`) |  |
+| `0x102875ed8` | ≤ 24 | `__TEXT,__const` | qualified variable | file-local | `juce::emptyString` | used only by code in this file | 90 functions (`juce::String::substring`, `juce::Identifier::~Identifier`, …): read 8 at +0x0; write 8 at +0x0 |  |
+| `0x102875ef0` | 15 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for juce::Thread` | most functions of `juce::Thread` are here |  | `N4juce6ThreadE` |
+| `0x102875f00` | 21 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for juce::InputStream` | most functions of `juce::InputStream` are here |  | `N4juce11InputStreamE` |
+| `0x102875f1a` | 25 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for juce::FileInputStream` | most functions of `juce::FileInputStream` are here |  | `N4juce15FileInputStreamE` |
+| `0x102875f33` | 26 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for juce::FileOutputStream` | most functions of `juce::FileOutputStream` are here |  | `N4juce16FileOutputStreamE` |
+| `0x102875f4d` | 22 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for juce::OutputStream` | most functions of `juce::OutputStream` are here |  | `N4juce12OutputStreamE` |
+| `0x102875f65` | 28 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for juce::MemoryOutputStream` | most functions of `juce::MemoryOutputStream` are here |  | `N4juce18MemoryOutputStreamE` |
+| `0x102875f81` | 25 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for juce::TimeSliceThread` | most functions of `juce::TimeSliceThread` are here |  | `N4juce15TimeSliceThreadE` |
+| `0x102875f9c` | 30 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for juce::var::VariantType_Void` | lies between data placed in this file (other evidence, “most functions of `juce::var::VariantType_Void` are here”, pointed to range 72) |  | `N4juce3var16VariantType_VoidE` |
+| `0x102875fba` | 25 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for juce::var::VariantType` | lies between data placed in this file (other evidence, “most functions of `juce::var::VariantType` are here”, pointed to range 82) |  | `N4juce3var11VariantTypeE` |
+| `0x102875fd3` | 35 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for juce::var::VariantType_Undefined` | most functions of `juce::var::VariantType_Undefined` are here |  | `N4juce3var21VariantType_UndefinedE` |
+| `0x102875ff6` | 29 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for juce::var::VariantType_Int` | most functions of `juce::var::VariantType_Int` are here |  | `N4juce3var15VariantType_IntE` |
+| `0x102876013` | 31 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for juce::var::VariantType_Int64` | most functions of `juce::var::VariantType_Int64` are here |  | `N4juce3var17VariantType_Int64E` |
+| `0x102876032` | 30 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for juce::var::VariantType_Bool` | most functions of `juce::var::VariantType_Bool` are here |  | `N4juce3var16VariantType_BoolE` |
+| `0x102876050` | 32 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for juce::var::VariantType_Double` | most functions of `juce::var::VariantType_Double` are here |  | `N4juce3var18VariantType_DoubleE` |
+| `0x102876070` | 32 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for juce::var::VariantType_String` | most functions of `juce::var::VariantType_String` are here |  | `N4juce3var18VariantType_StringE` |
+| `0x102876090` | 32 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for juce::var::VariantType_Object` | most functions of `juce::var::VariantType_Object` are here |  | `N4juce3var18VariantType_ObjectE` |
+| `0x1028760b0` | 31 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for juce::var::VariantType_Array` | most functions of `juce::var::VariantType_Array` are here |  | `N4juce3var17VariantType_ArrayE` |
+| `0x1028760cf` | 48 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for juce::var::VariantType_Array::RefCountedArray` | most functions of `juce::var::VariantType_Array::RefCountedArray` are here |  | `N4juce3var17VariantType_Array15RefCountedArrayE` |
+| `0x1028760ff` | 32 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for juce::var::VariantType_Binary` | most functions of `juce::var::VariantType_Binary` are here |  | `N4juce3var18VariantType_BinaryE` |
+| `0x10287611f` | 32 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for juce::var::VariantType_Method` | most functions of `juce::var::VariantType_Method` are here |  | `N4juce3var18VariantType_MethodE` |
+| `0x102876145` | 52 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for juce::NumberToStringConverters::StackArrayStream` | most functions of `juce::NumberToStringConverters::StackArrayStream` are here |  | `N4juce24NumberToStringConverters16StackArrayStreamE` |
+| `0x102876179` | 29 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for juce::CurrentThreadHolder` | lies between data placed in this file (other evidence, “most functions of `juce::CurrentThreadHolder` are here”, pointed to range 72) |  | `N4juce19CurrentThreadHolderE` |
+| `0x102876198` | 28 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::bad_function_call` | lies between data placed in this file (other evidence, “most functions of `std::__1::bad_function_call` are here”, pointed to range 2) |  | `NSt3__117bad_function_callE` |
+| `0x1028761b4` | ≤ 270 | `__TEXT,__const` | qualified variable | file-local | `juce::emptyChar` | most functions of `juce` are here | 15 functions (`juce::File::parseAbsolutePath`, `juce::NumberToStringConverters::createFromDouble`, …): read 16 at +0xc; read 8 at +0x1c; read 8 at +0x24; read 8 at +0x2c; read 8 at +0x34; read 8 at +0x3c; … |  |
+| `0x102907128` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for juce::ReferenceCountedObject` | used by code in this file only | 2 functions (`juce::var::getDynamicObject`, `juce::var::VariantType_Array::toArray`) | no base |
+| `0x102907138` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for juce::DynamicObject` | used by code in this file only | 1 function (`juce::var::getDynamicObject`) | single base: `juce::ReferenceCountedObject` (public) |
+| `0x102907150` | 216 | `__DATA_CONST,__const` | vtable | hidden | `vtable for juce::FileInputStream` | used by code in this file only | 2 functions (`juce::FileInputStream::FileInputStream`, `juce::FileInputStream::~FileInputStream`) | 1 group, 25 slots; see Classes |
+| `0x102907228` | 200 | `__DATA_CONST,__const` | vtable | hidden | `vtable for juce::FileOutputStream` | used by code in this file only | 2 functions (`juce::FileOutputStream::FileOutputStream`, `juce::FileOutputStream::~FileOutputStream`) | 1 group, 23 slots; see Classes |
+| `0x1029072f0` | 200 | `__DATA_CONST,__const` | vtable | hidden | `vtable for juce::MemoryOutputStream` | used by code in this file only | 4 functions (`juce::InputStream::readIntoMemoryBlock`, `juce::MemoryOutputStream::MemoryOutputStream`, …) | 1 group, 23 slots; see Classes |
+| `0x1029073c0` | 200 | `__DATA_CONST,__const` | vtable | hidden | `vtable for juce::OutputStream` | used by code in this file only | 8 functions (`juce::InputStream::readIntoMemoryBlock`, `juce::FileOutputStream::FileOutputStream`, …) | 1 group, 23 slots; see Classes |
+| `0x102907488` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for juce::Thread` | used by code in this file only | 2 functions (`juce::Thread::Thread`, `juce::Thread::~Thread`) | 1 group, 3 slots; see Classes |
+| `0x1029074b8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for juce::Thread` | most functions of `juce::Thread` are here |  | no base |
+| `0x1029074d0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for juce::TimeSliceThread` | used by code in this file only | 2 functions (`juce::TimeSliceThread::TimeSliceThread`, `juce::TimeSliceThread::~TimeSliceThread`) | 1 group, 3 slots; see Classes |
+| `0x1029074f8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for juce::InputStream` | most functions of `juce::InputStream` are here |  | no base |
+| `0x102907508` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for juce::FileInputStream` | most functions of `juce::FileInputStream` are here |  | single base: `juce::InputStream` (public) |
+| `0x102907520` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for juce::OutputStream` | most functions of `juce::OutputStream` are here |  | no base |
+| `0x102907530` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for juce::FileOutputStream` | most functions of `juce::FileOutputStream` are here |  | single base: `juce::OutputStream` (public) |
+| `0x102907550` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for juce::MemoryOutputStream` | most functions of `juce::MemoryOutputStream` are here |  | single base: `juce::OutputStream` (public) |
+| `0x102907570` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for juce::TimeSliceThread` | most functions of `juce::TimeSliceThread` are here |  | single base: `juce::Thread` (public) |
+| `0x102907588` | 224 | `__DATA_CONST,__const` | vtable | hidden | `vtable for juce::var::VariantType_Void` | used by code in this file only | 1 function (`__GLOBAL__sub_I_juce_core.mm`) | 1 group, 26 slots; see Classes |
+| `0x102907668` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for juce::var::VariantType` | lies between data placed in this file (other evidence, “most functions of `juce::var::VariantType` are here”, pointed to range 82) |  | no base |
+| `0x102907678` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for juce::var::VariantType_Void` | lies between data placed in this file (other evidence, “most functions of `juce::var::VariantType_Void` are here”, pointed to range 72) |  | single base: `juce::var::VariantType` (public) |
+| `0x102907690` | 224 | `__DATA_CONST,__const` | vtable | hidden | `vtable for juce::var::VariantType_Undefined` | used by code in this file only | 1 function (`__GLOBAL__sub_I_juce_core.mm`) | 1 group, 26 slots; see Classes |
+| `0x102907770` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for juce::var::VariantType_Undefined` | most functions of `juce::var::VariantType_Undefined` are here |  | single base: `juce::var::VariantType` (public) |
+| `0x102907788` | 224 | `__DATA_CONST,__const` | vtable | hidden | `vtable for juce::var::VariantType_Int` | used by code in this file only | 1 function (`__GLOBAL__sub_I_juce_core.mm`) | 1 group, 26 slots; see Classes |
+| `0x102907868` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for juce::var::VariantType_Int` | most functions of `juce::var::VariantType_Int` are here |  | single base: `juce::var::VariantType` (public) |
+| `0x102907880` | 224 | `__DATA_CONST,__const` | vtable | hidden | `vtable for juce::var::VariantType_Int64` | used by code in this file only | 1 function (`__GLOBAL__sub_I_juce_core.mm`) | 1 group, 26 slots; see Classes |
+| `0x102907960` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for juce::var::VariantType_Int64` | most functions of `juce::var::VariantType_Int64` are here |  | single base: `juce::var::VariantType` (public) |
+| `0x102907978` | 224 | `__DATA_CONST,__const` | vtable | hidden | `vtable for juce::var::VariantType_Bool` | used by code in this file only | 1 function (`__GLOBAL__sub_I_juce_core.mm`) | 1 group, 26 slots; see Classes |
+| `0x102907a58` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for juce::var::VariantType_Bool` | most functions of `juce::var::VariantType_Bool` are here |  | single base: `juce::var::VariantType` (public) |
+| `0x102907a70` | 224 | `__DATA_CONST,__const` | vtable | hidden | `vtable for juce::var::VariantType_Double` | used by code in this file only | 1 function (`__GLOBAL__sub_I_juce_core.mm`) | 1 group, 26 slots; see Classes |
+| `0x102907b50` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for juce::var::VariantType_Double` | most functions of `juce::var::VariantType_Double` are here |  | single base: `juce::var::VariantType` (public) |
+| `0x102907b68` | 224 | `__DATA_CONST,__const` | vtable | hidden | `vtable for juce::var::VariantType_String` | used by code in this file only | 1 function (`__GLOBAL__sub_I_juce_core.mm`) | 1 group, 26 slots; see Classes |
+| `0x102907c48` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for juce::var::VariantType_String` | most functions of `juce::var::VariantType_String` are here |  | single base: `juce::var::VariantType` (public) |
+| `0x102907c60` | 224 | `__DATA_CONST,__const` | vtable | hidden | `vtable for juce::var::VariantType_Object` | used by code in this file only | 1 function (`__GLOBAL__sub_I_juce_core.mm`) | 1 group, 26 slots; see Classes |
+| `0x102907d40` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for juce::var::VariantType_Object` | most functions of `juce::var::VariantType_Object` are here |  | single base: `juce::var::VariantType` (public) |
+| `0x102907d58` | 224 | `__DATA_CONST,__const` | vtable | hidden | `vtable for juce::var::VariantType_Array` | used by code in this file only | 1 function (`__GLOBAL__sub_I_juce_core.mm`) | 1 group, 26 slots; see Classes |
+| `0x102907e38` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for juce::var::VariantType_Array` | most functions of `juce::var::VariantType_Array` are here |  | single base: `juce::var::VariantType_Object` (public) |
+| `0x102907e50` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for juce::var::VariantType_Array::RefCountedArray` | used by code in this file only | 1 function (`juce::var::VariantType_Array::toArray`) | single base: `juce::ReferenceCountedObject` (public) |
+| `0x102907e68` | 224 | `__DATA_CONST,__const` | vtable | hidden | `vtable for juce::var::VariantType_Binary` | used by code in this file only | 1 function (`__GLOBAL__sub_I_juce_core.mm`) | 1 group, 26 slots; see Classes |
+| `0x102907f48` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for juce::var::VariantType_Binary` | most functions of `juce::var::VariantType_Binary` are here |  | single base: `juce::var::VariantType` (public) |
+| `0x102907f60` | 224 | `__DATA_CONST,__const` | vtable | hidden | `vtable for juce::var::VariantType_Method` | used by code in this file only | 1 function (`__GLOBAL__sub_I_juce_core.mm`) | 1 group, 26 slots; see Classes |
+| `0x102908040` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for juce::var::VariantType_Method` | most functions of `juce::var::VariantType_Method` are here |  | single base: `juce::var::VariantType` (public) |
+| `0x102908058` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for juce::var::VariantType_Array::RefCountedArray` | used by code in this file only | 3 functions (`juce::var::var`, `juce::var::VariantType_Array::RefCountedArray::~RefCountedArray`, …) | 1 group, 2 slots; see Classes |
+| `0x102908080` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for juce::ReferenceCountedObject` | used by code in this file only | 2 functions (`juce::var::VariantType_Array::RefCountedArray::~RefCountedArray`, `juce::CurrentThreadHolder::~CurrentThreadHolder`) | 1 group, 2 slots; see Classes |
+| `0x1029080a8` | 128 | `__DATA_CONST,__const` | vtable | hidden | `vtable for juce::NumberToStringConverters::StackArrayStream` | used by code in this file only | 1 function (`juce::NumberToStringConverters::StackArrayStream::StackArrayStream`) | 1 group, 14 slots; see Classes |
+| `0x102908128` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for juce::NumberToStringConverters::StackArrayStream` | most functions of `juce::NumberToStringConverters::StackArrayStream` are here |  | single base: `std::__1::basic_streambuf<char, std::__1::char_traits<char>>` (external) (public) |
+| `0x102908140` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for juce::CurrentThreadHolder` | used by code in this file only | 1 function (`juce::getCurrentThreadHolder`) | 1 group, 2 slots; see Classes |
+| `0x102959c28` | ≤ 8 | `__DATA,__data` | function-local static | hidden | `juce::NumberToStringConverters::StackArrayStream::StackArrayStream(char*)::classicLocale` | static in `juce::NumberToStringConverters::StackArrayStream::StackArrayStream(char*)` | 1 function (`juce::NumberToStringConverters::StackArrayStream::StackArrayStream`) |  |
+| `0x102959c30` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for juce::NumberToStringConverters::StackArrayStream::StackArrayStream(char*)::classicLocale` | static in `juce::NumberToStringConverters::StackArrayStream::StackArrayStream(char*)` | 1 function (`juce::NumberToStringConverters::StackArrayStream::StackArrayStream`) |  |
+| `0x102959c38` | ≤ 8 | `__DATA,__data` | qualified variable | file-local | `juce::hiResCounterDenominator` | used only by code in this file | 2 functions (`juce::HiResCounterInfo::millisecondsSinceStartup`, `juce::HiResCounterInfo::HiResCounterInfo`): read 8 at +0x0; write 8 at +0x0 |  |
+| `0x10295b858` | ≤ 24 | `__DATA,__thread_vars` | function-local static | hidden | `juce::ThreadLocalValue<juce::Thread*>::get() const::object` | used by code in this file only | 1 function (`juce::Thread::threadEntryPoint`): read 8 at +0x0 | 1 pointer: +0x0 external `__tlv_bootstrap` |
+| `0x102b97c88` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `juce::(anonymous namespace)::currentMappingsLock` | used only by code in this file | 1 function (`__GLOBAL__sub_I_juce_core.mm`): write 4 at +0x0 | zero-filled |
+| `0x102b97c90` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `juce::(anonymous namespace)::currentMappings` | used only by code in this file | 1 function (`__GLOBAL__sub_I_juce_core.mm`): write 8 at +0x0 | zero-filled |
+| `0x102b97c98` | ≤ 8 | `__DATA,__bss` | qualified variable | file-local | `juce::TimeHelpers::lastMSCounterValue` | used only by code in this file | 1 function (`juce::Thread::waitForThreadToExit`): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x102b97ca0` | ≤ 8 | `__DATA,__bss` | qualified variable | file-local | `juce::juce_xmltextContentAttributeName` | used only by code in this file | 1 function (`__GLOBAL__sub_I_juce_core.mm`) | zero-filled |
+| `0x102b97ca8` | ≤ 8 | `__DATA,__bss` | qualified variable | file-local | `juce::maxNumFileHandlesInitialiser` | used only by code in this file | 1 function (`__GLOBAL__sub_I_juce_core.mm`) | zero-filled |
+| `0x102b97cb0` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `juce::juce_getExecutableFile()::filename` | static in `juce::juce_getExecutableFile()` | 1 function (`juce::juce_getExecutableFile`): read 8 at +0x0 | zero-filled |
+| `0x102b97cb8` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for juce::juce_getExecutableFile()::filename` | static in `juce::juce_getExecutableFile()` | 1 function (`juce::juce_getExecutableFile`) | zero-filled |
+| `0x102b97cc0` | ≤ 16 | `__DATA,__bss` | qualified variable | file-local | `juce::hiResCounterInfo` | used only by code in this file | 2 functions (`juce::Thread::waitForThreadToExit`, `__GLOBAL__sub_I_juce_core.mm`) | zero-filled |
+| `0x102b97cd0` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `juce::getCurrentThreadHolder()::currentThreadHolder` | static in `juce::getCurrentThreadHolder()` | 1 function (`juce::getCurrentThreadHolder`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102b97cd8` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for juce::getCurrentThreadHolder()::currentThreadHolder` | static in `juce::getCurrentThreadHolder()` | 1 function (`juce::getCurrentThreadHolder`) | zero-filled |
+| `0x102b97ce0` | ≤ 8 | `__DATA,__bss` | qualified variable | file-local | `juce::currentThreadHolderLock` | used only by code in this file | 1 function (`juce::getCurrentThreadHolder`): read 4 at +0x0 | zero-filled |
+| `0x102b97ce8` | ≤ 8 | `__DATA,__bss` | qualified variable | file-local | `juce::hiResCounterNumerator` | used only by code in this file | 2 functions (`juce::HiResCounterInfo::millisecondsSinceStartup`, `juce::HiResCounterInfo::HiResCounterInfo`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bc68e8` | ≤ 16 | `__DATA,__common` | qualified variable | hidden | `juce::var::null` | used by code in this file only | 1 function (`__GLOBAL__sub_I_juce_core.mm`): write 8 at +0x0 | zero-filled |
+| `0x102bc68f8` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `juce::var::VariantType_Void::instance` | used by code in this file only | 3 functions (`juce::Array<juce::var, juce::DummyCriticalSection, 0>::add`, `juce::var::VariantType_Object::clone`, …): write 8 at +0x0 | zero-filled |
+| `0x102bc6900` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `juce::var::VariantType_Undefined::instance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_juce_core.mm`): write 8 at +0x0 | zero-filled |
+| `0x102bc6908` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `juce::var::VariantType_Int::instance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_juce_core.mm`): write 8 at +0x0 | zero-filled |
+| `0x102bc6910` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `juce::var::VariantType_Int64::instance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_juce_core.mm`): write 8 at +0x0 | zero-filled |
+| `0x102bc6918` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `juce::var::VariantType_Bool::instance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_juce_core.mm`): write 8 at +0x0 | zero-filled |
+| `0x102bc6920` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `juce::var::VariantType_Double::instance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_juce_core.mm`): write 8 at +0x0 | zero-filled |
+| `0x102bc6928` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `juce::var::VariantType_String::instance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_juce_core.mm`): write 8 at +0x0 | zero-filled |
+| `0x102bc6930` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `juce::var::VariantType_Object::instance` | used by code in this file only | 2 functions (`juce::var::VariantType_Object::clone`, `__GLOBAL__sub_I_juce_core.mm`): write 8 at +0x0 | zero-filled |
+| `0x102bc6938` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `juce::var::VariantType_Array::instance` | used by code in this file only | 2 functions (`juce::var::var`, `__GLOBAL__sub_I_juce_core.mm`): write 8 at +0x0 | zero-filled |
+| `0x102bc6940` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `juce::var::VariantType_Binary::instance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_juce_core.mm`): write 8 at +0x0 | zero-filled |
+| `0x102bc6948` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `juce::var::VariantType_Method::instance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_juce_core.mm`): write 8 at +0x0 | zero-filled |
+| `0x102bc6950` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `juce::File::nonexistent` | used by code in this file only | 1 function (`__GLOBAL__sub_I_juce_core.mm`): write 8 at +0x0 | zero-filled |
+| `0x102bc6958` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `juce::File::separatorString` | used by code in this file only | 4 functions (`juce::File::parseAbsolutePath`, `juce::File::createDirectory`, …): read 8 at +0x0 | zero-filled |
+| `0x102bc6960` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `juce::Logger::currentLogger` | used by code in this file only | 1 function (`juce::Thread::stopThread`): read 8 at +0x0 | zero-filled |
+| `0x102bc6968` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `juce::Identifier::null` | used by code in this file only | 1 function (`__GLOBAL__sub_I_juce_core.mm`): write 8 at +0x0 | zero-filled |
+| `0x102bc6970` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `juce::String::empty` | used by code in this file only | 5 functions (`juce::StringArray::operator[]`, `juce::DirectoryIterator::fileMatches`, …): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bc6978` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `juce::juce_argv` | used by code in this file only | 1 function (`juce::File::getSpecialLocation`): read 8 at +0x0 | zero-filled |
+| `0x102bc6980` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `juce::juce_argc` | used by code in this file only | 1 function (`juce::File::getSpecialLocation`): read 4 at +0x0 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `juce::FileInputStream`
+
+Vtable `0x102907150`, 216 bytes, 1 group(s), 25 slot(s). Typeinfo: single base: `juce::InputStream` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `juce::FileInputStream::~FileInputStream()` | [550](550-juce_core.mm.md) |
+| 0 (0) | 1 | function `juce::FileInputStream::~FileInputStream()` | [550](550-juce_core.mm.md) |
+| 0 (0) | 2 | function `juce::FileInputStream::getTotalLength()` | [550](550-juce_core.mm.md) |
+| 0 (0) | 3 | function `juce::FileInputStream::isExhausted()` | [550](550-juce_core.mm.md) |
+| 0 (0) | 4 | function `juce::FileInputStream::read(void*, int)` | [550](550-juce_core.mm.md) |
+| 0 (0) | 5 | function `juce::InputStream::readByte()` | [550](550-juce_core.mm.md) |
+| 0 (0) | 6 | function `juce::InputStream::readBool()` | [550](550-juce_core.mm.md) |
+| 0 (0) | 7 | function `juce::InputStream::readShort()` | [550](550-juce_core.mm.md) |
+| 0 (0) | 8 | function `juce::InputStream::readShortBigEndian()` | [550](550-juce_core.mm.md) |
+| 0 (0) | 9 | function `juce::InputStream::readInt()` | [550](550-juce_core.mm.md) |
+| 0 (0) | 10 | function `juce::InputStream::readIntBigEndian()` | [550](550-juce_core.mm.md) |
+| 0 (0) | 11 | function `juce::InputStream::readInt64()` | [550](550-juce_core.mm.md) |
+| 0 (0) | 12 | function `juce::InputStream::readInt64BigEndian()` | [550](550-juce_core.mm.md) |
+| 0 (0) | 13 | function `juce::InputStream::readFloat()` | [550](550-juce_core.mm.md) |
+| 0 (0) | 14 | function `juce::InputStream::readFloatBigEndian()` | [550](550-juce_core.mm.md) |
+| 0 (0) | 15 | function `juce::InputStream::readDouble()` | [550](550-juce_core.mm.md) |
+| 0 (0) | 16 | function `juce::InputStream::readDoubleBigEndian()` | [550](550-juce_core.mm.md) |
+| 0 (0) | 17 | function `juce::InputStream::readCompressedInt()` | [550](550-juce_core.mm.md) |
+| 0 (0) | 18 | function `juce::InputStream::readNextLine()` | [550](550-juce_core.mm.md) |
+| 0 (0) | 19 | function `juce::InputStream::readString()` | [550](550-juce_core.mm.md) |
+| 0 (0) | 20 | function `juce::InputStream::readEntireStreamAsString()` | [550](550-juce_core.mm.md) |
+| 0 (0) | 21 | function `juce::InputStream::readIntoMemoryBlock(juce::MemoryBlock&, long)` | [550](550-juce_core.mm.md) |
+| 0 (0) | 22 | function `juce::FileInputStream::getPosition()` | [550](550-juce_core.mm.md) |
+| 0 (0) | 23 | function `juce::FileInputStream::setPosition(long long)` | [550](550-juce_core.mm.md) |
+| 0 (0) | 24 | function `juce::InputStream::skipNextBytes(long long)` | [550](550-juce_core.mm.md) |
+
+</details>
+### `juce::FileOutputStream`
+
+Vtable `0x102907228`, 200 bytes, 1 group(s), 23 slot(s). Typeinfo: single base: `juce::OutputStream` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `juce::FileOutputStream::~FileOutputStream()` | [550](550-juce_core.mm.md) |
+| 0 (0) | 1 | function `juce::FileOutputStream::~FileOutputStream()` | [550](550-juce_core.mm.md) |
+| 0 (0) | 2 | function `juce::FileOutputStream::flush()` | [550](550-juce_core.mm.md) |
+| 0 (0) | 3 | function `juce::FileOutputStream::setPosition(long long)` | [550](550-juce_core.mm.md) |
+| 0 (0) | 4 | function `juce::FileOutputStream::getPosition()` | [550](550-juce_core.mm.md) |
+| 0 (0) | 5 | function `juce::FileOutputStream::write(void const*, unsigned long)` | [550](550-juce_core.mm.md) |
+| 0 (0) | 6 | function `juce::OutputStream::writeByte(char)` | [550](550-juce_core.mm.md) |
+| 0 (0) | 7 | function `juce::OutputStream::writeBool(bool)` | [550](550-juce_core.mm.md) |
+| 0 (0) | 8 | function `juce::OutputStream::writeShort(short)` | [550](550-juce_core.mm.md) |
+| 0 (0) | 9 | function `juce::OutputStream::writeShortBigEndian(short)` | [550](550-juce_core.mm.md) |
+| 0 (0) | 10 | function `juce::OutputStream::writeInt(int)` | [550](550-juce_core.mm.md) |
+| 0 (0) | 11 | function `juce::OutputStream::writeIntBigEndian(int)` | [550](550-juce_core.mm.md) |
+| 0 (0) | 12 | function `juce::OutputStream::writeInt64(long long)` | [550](550-juce_core.mm.md) |
+| 0 (0) | 13 | function `juce::OutputStream::writeInt64BigEndian(long long)` | [550](550-juce_core.mm.md) |
+| 0 (0) | 14 | function `juce::OutputStream::writeFloat(float)` | [550](550-juce_core.mm.md) |
+| 0 (0) | 15 | function `juce::OutputStream::writeFloatBigEndian(float)` | [550](550-juce_core.mm.md) |
+| 0 (0) | 16 | function `juce::OutputStream::writeDouble(double)` | [550](550-juce_core.mm.md) |
+| 0 (0) | 17 | function `juce::OutputStream::writeDoubleBigEndian(double)` | [550](550-juce_core.mm.md) |
+| 0 (0) | 18 | function `juce::FileOutputStream::writeRepeatedByte(unsigned char, unsigned long)` | [550](550-juce_core.mm.md) |
+| 0 (0) | 19 | function `juce::OutputStream::writeCompressedInt(int)` | [550](550-juce_core.mm.md) |
+| 0 (0) | 20 | function `juce::OutputStream::writeString(juce::String const&)` | [550](550-juce_core.mm.md) |
+| 0 (0) | 21 | function `juce::OutputStream::writeText(juce::String const&, bool, bool)` | [550](550-juce_core.mm.md) |
+| 0 (0) | 22 | function `juce::OutputStream::writeFromInputStream(juce::InputStream&, long long)` | [550](550-juce_core.mm.md) |
+
+</details>
+### `juce::MemoryOutputStream`
+
+Vtable `0x1029072f0`, 200 bytes, 1 group(s), 23 slot(s). Typeinfo: single base: `juce::OutputStream` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `juce::MemoryOutputStream::~MemoryOutputStream()` | [550](550-juce_core.mm.md) |
+| 0 (0) | 1 | function `juce::MemoryOutputStream::~MemoryOutputStream()` | [550](550-juce_core.mm.md) |
+| 0 (0) | 2 | function `juce::MemoryOutputStream::flush()` | [550](550-juce_core.mm.md) |
+| 0 (0) | 3 | function `juce::MemoryOutputStream::setPosition(long long)` | [550](550-juce_core.mm.md) |
+| 0 (0) | 4 | function `edb::DetailCmperMapPartialSharedMgr::GetSize() const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 5 | function `juce::MemoryOutputStream::write(void const*, unsigned long)` | [550](550-juce_core.mm.md) |
+| 0 (0) | 6 | function `juce::OutputStream::writeByte(char)` | [550](550-juce_core.mm.md) |
+| 0 (0) | 7 | function `juce::OutputStream::writeBool(bool)` | [550](550-juce_core.mm.md) |
+| 0 (0) | 8 | function `juce::OutputStream::writeShort(short)` | [550](550-juce_core.mm.md) |
+| 0 (0) | 9 | function `juce::OutputStream::writeShortBigEndian(short)` | [550](550-juce_core.mm.md) |
+| 0 (0) | 10 | function `juce::OutputStream::writeInt(int)` | [550](550-juce_core.mm.md) |
+| 0 (0) | 11 | function `juce::OutputStream::writeIntBigEndian(int)` | [550](550-juce_core.mm.md) |
+| 0 (0) | 12 | function `juce::OutputStream::writeInt64(long long)` | [550](550-juce_core.mm.md) |
+| 0 (0) | 13 | function `juce::OutputStream::writeInt64BigEndian(long long)` | [550](550-juce_core.mm.md) |
+| 0 (0) | 14 | function `juce::OutputStream::writeFloat(float)` | [550](550-juce_core.mm.md) |
+| 0 (0) | 15 | function `juce::OutputStream::writeFloatBigEndian(float)` | [550](550-juce_core.mm.md) |
+| 0 (0) | 16 | function `juce::OutputStream::writeDouble(double)` | [550](550-juce_core.mm.md) |
+| 0 (0) | 17 | function `juce::OutputStream::writeDoubleBigEndian(double)` | [550](550-juce_core.mm.md) |
+| 0 (0) | 18 | function `juce::MemoryOutputStream::writeRepeatedByte(unsigned char, unsigned long)` | [550](550-juce_core.mm.md) |
+| 0 (0) | 19 | function `juce::OutputStream::writeCompressedInt(int)` | [550](550-juce_core.mm.md) |
+| 0 (0) | 20 | function `juce::OutputStream::writeString(juce::String const&)` | [550](550-juce_core.mm.md) |
+| 0 (0) | 21 | function `juce::OutputStream::writeText(juce::String const&, bool, bool)` | [550](550-juce_core.mm.md) |
+| 0 (0) | 22 | function `juce::MemoryOutputStream::writeFromInputStream(juce::InputStream&, long long)` | [550](550-juce_core.mm.md) |
+
+</details>
+### `juce::OutputStream`
+
+Vtable `0x1029073c0`, 200 bytes, 1 group(s), 23 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `juce::OutputStream::~OutputStream()` | [550](550-juce_core.mm.md) |
+| 0 (0) | 1 | function `juce::OutputStream::~OutputStream()` | [550](550-juce_core.mm.md) |
+| 0 (0) | 2 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 3 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 4 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 5 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 6 | function `juce::OutputStream::writeByte(char)` | [550](550-juce_core.mm.md) |
+| 0 (0) | 7 | function `juce::OutputStream::writeBool(bool)` | [550](550-juce_core.mm.md) |
+| 0 (0) | 8 | function `juce::OutputStream::writeShort(short)` | [550](550-juce_core.mm.md) |
+| 0 (0) | 9 | function `juce::OutputStream::writeShortBigEndian(short)` | [550](550-juce_core.mm.md) |
+| 0 (0) | 10 | function `juce::OutputStream::writeInt(int)` | [550](550-juce_core.mm.md) |
+| 0 (0) | 11 | function `juce::OutputStream::writeIntBigEndian(int)` | [550](550-juce_core.mm.md) |
+| 0 (0) | 12 | function `juce::OutputStream::writeInt64(long long)` | [550](550-juce_core.mm.md) |
+| 0 (0) | 13 | function `juce::OutputStream::writeInt64BigEndian(long long)` | [550](550-juce_core.mm.md) |
+| 0 (0) | 14 | function `juce::OutputStream::writeFloat(float)` | [550](550-juce_core.mm.md) |
+| 0 (0) | 15 | function `juce::OutputStream::writeFloatBigEndian(float)` | [550](550-juce_core.mm.md) |
+| 0 (0) | 16 | function `juce::OutputStream::writeDouble(double)` | [550](550-juce_core.mm.md) |
+| 0 (0) | 17 | function `juce::OutputStream::writeDoubleBigEndian(double)` | [550](550-juce_core.mm.md) |
+| 0 (0) | 18 | function `juce::OutputStream::writeRepeatedByte(unsigned char, unsigned long)` | [550](550-juce_core.mm.md) |
+| 0 (0) | 19 | function `juce::OutputStream::writeCompressedInt(int)` | [550](550-juce_core.mm.md) |
+| 0 (0) | 20 | function `juce::OutputStream::writeString(juce::String const&)` | [550](550-juce_core.mm.md) |
+| 0 (0) | 21 | function `juce::OutputStream::writeText(juce::String const&, bool, bool)` | [550](550-juce_core.mm.md) |
+| 0 (0) | 22 | function `juce::OutputStream::writeFromInputStream(juce::InputStream&, long long)` | [550](550-juce_core.mm.md) |
+
+</details>
+### `juce::Thread`
+
+Vtable `0x102907488`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `juce::Thread::~Thread()` | [550](550-juce_core.mm.md) |
+| 0 (0) | 1 | function `juce::Thread::~Thread()` | [550](550-juce_core.mm.md) |
+| 0 (0) | 2 | external `___cxa_pure_virtual` |  |
+
+</details>
+### `juce::TimeSliceThread`
+
+Vtable `0x1029074d0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `juce::Thread` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `juce::TimeSliceThread::~TimeSliceThread()` | [550](550-juce_core.mm.md) |
+| 0 (0) | 1 | function `juce::TimeSliceThread::~TimeSliceThread()` | [550](550-juce_core.mm.md) |
+| 0 (0) | 2 | function `juce::TimeSliceThread::run()` | [550](550-juce_core.mm.md) |
+
+</details>
+### `juce::var::VariantType_Void`
+
+Vtable `0x102907588`, 224 bytes, 1 group(s), 26 slot(s). Typeinfo: single base: `juce::var::VariantType` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 3 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 4 | function `PlogueVirtualInstrumentHost::getInputSignalMagnitude()` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 5 | function `juce::var::VariantType::toString(juce::var::ValueUnion const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 6 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 7 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 8 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 9 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 10 | function `juce::var::VariantType::clone(juce::var const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 11 | function `Attacher::OnPage(short, short) const` | [84](084-AudioInputSignalProcessor.cpp.md) |
+| 0 (0) | 12 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 13 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 14 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 15 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 16 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 17 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 18 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 19 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 20 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 21 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 22 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 23 | function `juce::var::VariantType::createCopy(juce::var::ValueUnion&, juce::var::ValueUnion const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 24 | function `juce::var::VariantType_Undefined::equals(juce::var::ValueUnion const&, juce::var::ValueUnion const&, juce::var::VariantType const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 25 | function `juce::var::VariantType_Method::writeToStream(juce::var::ValueUnion const&, juce::OutputStream&) const` | [550](550-juce_core.mm.md) |
+
+</details>
+### `juce::var::VariantType_Undefined`
+
+Vtable `0x102907690`, 224 bytes, 1 group(s), 26 slot(s). Typeinfo: single base: `juce::var::VariantType` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 3 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 4 | function `PlogueVirtualInstrumentHost::getInputSignalMagnitude()` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 5 | function `juce::var::VariantType_Undefined::toString(juce::var::ValueUnion const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 6 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 7 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 8 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 9 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 10 | function `juce::var::VariantType::clone(juce::var const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 11 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 12 | function `Attacher::OnPage(short, short) const` | [84](084-AudioInputSignalProcessor.cpp.md) |
+| 0 (0) | 13 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 14 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 15 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 16 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 17 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 18 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 19 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 20 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 21 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 22 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 23 | function `juce::var::VariantType::createCopy(juce::var::ValueUnion&, juce::var::ValueUnion const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 24 | function `juce::var::VariantType_Undefined::equals(juce::var::ValueUnion const&, juce::var::ValueUnion const&, juce::var::VariantType const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 25 | function `juce::var::VariantType_Undefined::writeToStream(juce::var::ValueUnion const&, juce::OutputStream&) const` | [550](550-juce_core.mm.md) |
+
+</details>
+### `juce::var::VariantType_Int`
+
+Vtable `0x102907788`, 224 bytes, 1 group(s), 26 slot(s). Typeinfo: single base: `juce::var::VariantType` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `juce::var::VariantType_Int64::toInt(juce::var::ValueUnion const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 3 | function `juce::var::VariantType_Int::toInt64(juce::var::ValueUnion const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 4 | function `juce::var::VariantType_Int::toDouble(juce::var::ValueUnion const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 5 | function `juce::var::VariantType_Int::toString(juce::var::ValueUnion const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 6 | function `juce::var::VariantType_Int::toBool(juce::var::ValueUnion const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 7 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 8 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 9 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 10 | function `juce::var::VariantType::clone(juce::var const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 11 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 12 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 13 | function `Attacher::OnPage(short, short) const` | [84](084-AudioInputSignalProcessor.cpp.md) |
+| 0 (0) | 14 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 15 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 16 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 17 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 18 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 19 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 20 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 21 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 22 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 23 | function `juce::var::VariantType::createCopy(juce::var::ValueUnion&, juce::var::ValueUnion const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 24 | function `juce::var::VariantType_Int::equals(juce::var::ValueUnion const&, juce::var::ValueUnion const&, juce::var::VariantType const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 25 | function `juce::var::VariantType_Int::writeToStream(juce::var::ValueUnion const&, juce::OutputStream&) const` | [550](550-juce_core.mm.md) |
+
+</details>
+### `juce::var::VariantType_Int64`
+
+Vtable `0x102907880`, 224 bytes, 1 group(s), 26 slot(s). Typeinfo: single base: `juce::var::VariantType` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `juce::var::VariantType_Int64::toInt(juce::var::ValueUnion const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 3 | function `juce::var::VariantType_Binary::toBinary(juce::var::ValueUnion const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 4 | function `juce::var::VariantType_Int64::toDouble(juce::var::ValueUnion const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 5 | function `juce::var::VariantType_Int64::toString(juce::var::ValueUnion const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 6 | function `juce::var::VariantType_Int64::toBool(juce::var::ValueUnion const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 7 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 8 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 9 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 10 | function `juce::var::VariantType::clone(juce::var const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 11 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 12 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 13 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 14 | function `Attacher::OnPage(short, short) const` | [84](084-AudioInputSignalProcessor.cpp.md) |
+| 0 (0) | 15 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 16 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 17 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 18 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 19 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 20 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 21 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 22 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 23 | function `juce::var::VariantType::createCopy(juce::var::ValueUnion&, juce::var::ValueUnion const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 24 | function `juce::var::VariantType_Int64::equals(juce::var::ValueUnion const&, juce::var::ValueUnion const&, juce::var::VariantType const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 25 | function `juce::var::VariantType_Int64::writeToStream(juce::var::ValueUnion const&, juce::OutputStream&) const` | [550](550-juce_core.mm.md) |
+
+</details>
+### `juce::var::VariantType_Bool`
+
+Vtable `0x102907978`, 224 bytes, 1 group(s), 26 slot(s). Typeinfo: single base: `juce::var::VariantType` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `juce::var::VariantType_Bool::toBool(juce::var::ValueUnion const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 3 | function `juce::var::VariantType_Bool::toBool(juce::var::ValueUnion const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 4 | function `juce::var::VariantType_Bool::toDouble(juce::var::ValueUnion const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 5 | function `juce::var::VariantType_Bool::toString(juce::var::ValueUnion const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 6 | function `juce::var::VariantType_Bool::toBool(juce::var::ValueUnion const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 7 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 8 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 9 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 10 | function `juce::var::VariantType::clone(juce::var const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 11 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 12 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 13 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 14 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 15 | function `Attacher::OnPage(short, short) const` | [84](084-AudioInputSignalProcessor.cpp.md) |
+| 0 (0) | 16 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 17 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 18 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 19 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 20 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 21 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 22 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 23 | function `juce::var::VariantType::createCopy(juce::var::ValueUnion&, juce::var::ValueUnion const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 24 | function `juce::var::VariantType_Bool::equals(juce::var::ValueUnion const&, juce::var::ValueUnion const&, juce::var::VariantType const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 25 | function `juce::var::VariantType_Bool::writeToStream(juce::var::ValueUnion const&, juce::OutputStream&) const` | [550](550-juce_core.mm.md) |
+
+</details>
+### `juce::var::VariantType_Double`
+
+Vtable `0x102907a70`, 224 bytes, 1 group(s), 26 slot(s). Typeinfo: single base: `juce::var::VariantType` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `juce::var::VariantType_Double::toInt(juce::var::ValueUnion const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 3 | function `juce::var::VariantType_Double::toInt64(juce::var::ValueUnion const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 4 | function `juce::var::VariantType_Double::toDouble(juce::var::ValueUnion const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 5 | function `juce::var::VariantType_Double::toString(juce::var::ValueUnion const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 6 | function `juce::var::VariantType_Double::toBool(juce::var::ValueUnion const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 7 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 8 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 9 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 10 | function `juce::var::VariantType::clone(juce::var const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 11 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 12 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 13 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 14 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 15 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 16 | function `Attacher::OnPage(short, short) const` | [84](084-AudioInputSignalProcessor.cpp.md) |
+| 0 (0) | 17 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 18 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 19 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 20 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 21 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 22 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 23 | function `juce::var::VariantType::createCopy(juce::var::ValueUnion&, juce::var::ValueUnion const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 24 | function `juce::var::VariantType_Double::equals(juce::var::ValueUnion const&, juce::var::ValueUnion const&, juce::var::VariantType const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 25 | function `juce::var::VariantType_Double::writeToStream(juce::var::ValueUnion const&, juce::OutputStream&) const` | [550](550-juce_core.mm.md) |
+
+</details>
+### `juce::var::VariantType_String`
+
+Vtable `0x102907b68`, 224 bytes, 1 group(s), 26 slot(s). Typeinfo: single base: `juce::var::VariantType` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `juce::var::VariantType_String::toInt(juce::var::ValueUnion const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 3 | function `juce::var::VariantType_String::toInt64(juce::var::ValueUnion const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 4 | function `juce::var::VariantType_String::toDouble(juce::var::ValueUnion const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 5 | function `juce::var::VariantType_String::toString(juce::var::ValueUnion const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 6 | function `juce::var::VariantType_String::toBool(juce::var::ValueUnion const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 7 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 8 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 9 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 10 | function `juce::var::VariantType::clone(juce::var const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 11 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 12 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 13 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 14 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 15 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 16 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 17 | function `Attacher::OnPage(short, short) const` | [84](084-AudioInputSignalProcessor.cpp.md) |
+| 0 (0) | 18 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 19 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 20 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 21 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 22 | function `juce::var::VariantType_String::cleanUp(juce::var::ValueUnion&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 23 | function `juce::var::VariantType_String::createCopy(juce::var::ValueUnion&, juce::var::ValueUnion const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 24 | function `juce::var::VariantType_String::equals(juce::var::ValueUnion const&, juce::var::ValueUnion const&, juce::var::VariantType const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 25 | function `juce::var::VariantType_String::writeToStream(juce::var::ValueUnion const&, juce::OutputStream&) const` | [550](550-juce_core.mm.md) |
+
+</details>
+### `juce::var::VariantType_Object`
+
+Vtable `0x102907c60`, 224 bytes, 1 group(s), 26 slot(s). Typeinfo: single base: `juce::var::VariantType` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 3 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 4 | function `PlogueVirtualInstrumentHost::getInputSignalMagnitude()` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 5 | function `juce::var::VariantType_Object::toString(juce::var::ValueUnion const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 6 | function `juce::var::VariantType_Int64::toBool(juce::var::ValueUnion const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 7 | function `juce::var::VariantType_Binary::toBinary(juce::var::ValueUnion const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 8 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 9 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 10 | function `juce::var::VariantType_Object::clone(juce::var const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 11 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 12 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 13 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 14 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 15 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 16 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 17 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 18 | function `Attacher::OnPage(short, short) const` | [84](084-AudioInputSignalProcessor.cpp.md) |
+| 0 (0) | 19 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 20 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 21 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 22 | function `juce::var::VariantType_Object::cleanUp(juce::var::ValueUnion&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 23 | function `juce::var::VariantType_Object::createCopy(juce::var::ValueUnion&, juce::var::ValueUnion const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 24 | function `juce::var::VariantType_Object::equals(juce::var::ValueUnion const&, juce::var::ValueUnion const&, juce::var::VariantType const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 25 | function `juce::var::VariantType_Method::writeToStream(juce::var::ValueUnion const&, juce::OutputStream&) const` | [550](550-juce_core.mm.md) |
+
+</details>
+### `juce::var::VariantType_Array`
+
+Vtable `0x102907d58`, 224 bytes, 1 group(s), 26 slot(s). Typeinfo: single base: `juce::var::VariantType_Object` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 3 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 4 | function `PlogueVirtualInstrumentHost::getInputSignalMagnitude()` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 5 | function `juce::var::VariantType_Array::toString(juce::var::ValueUnion const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 6 | function `juce::var::VariantType_Int64::toBool(juce::var::ValueUnion const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 7 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 8 | function `juce::var::VariantType_Array::toArray(juce::var::ValueUnion const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 9 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 10 | function `juce::var::VariantType_Array::clone(juce::var const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 11 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 12 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 13 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 14 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 15 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 16 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 17 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 18 | function `Attacher::OnPage(short, short) const` | [84](084-AudioInputSignalProcessor.cpp.md) |
+| 0 (0) | 19 | function `Attacher::OnPage(short, short) const` | [84](084-AudioInputSignalProcessor.cpp.md) |
+| 0 (0) | 20 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 21 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 22 | function `juce::var::VariantType_Object::cleanUp(juce::var::ValueUnion&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 23 | function `juce::var::VariantType_Object::createCopy(juce::var::ValueUnion&, juce::var::ValueUnion const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 24 | function `juce::var::VariantType_Array::equals(juce::var::ValueUnion const&, juce::var::ValueUnion const&, juce::var::VariantType const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 25 | function `juce::var::VariantType_Array::writeToStream(juce::var::ValueUnion const&, juce::OutputStream&) const` | [550](550-juce_core.mm.md) |
+
+</details>
+### `juce::var::VariantType_Binary`
+
+Vtable `0x102907e68`, 224 bytes, 1 group(s), 26 slot(s). Typeinfo: single base: `juce::var::VariantType` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 3 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 4 | function `PlogueVirtualInstrumentHost::getInputSignalMagnitude()` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 5 | function `juce::var::VariantType_Binary::toString(juce::var::ValueUnion const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 6 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 7 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 8 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 9 | function `juce::var::VariantType_Binary::toBinary(juce::var::ValueUnion const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 10 | function `juce::var::VariantType::clone(juce::var const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 11 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 12 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 13 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 14 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 15 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 16 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 17 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 18 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 19 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 20 | function `Attacher::OnPage(short, short) const` | [84](084-AudioInputSignalProcessor.cpp.md) |
+| 0 (0) | 21 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 22 | function `juce::var::VariantType_Binary::cleanUp(juce::var::ValueUnion&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 23 | function `juce::var::VariantType_Binary::createCopy(juce::var::ValueUnion&, juce::var::ValueUnion const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 24 | function `juce::var::VariantType_Binary::equals(juce::var::ValueUnion const&, juce::var::ValueUnion const&, juce::var::VariantType const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 25 | function `juce::var::VariantType_Binary::writeToStream(juce::var::ValueUnion const&, juce::OutputStream&) const` | [550](550-juce_core.mm.md) |
+
+</details>
+### `juce::var::VariantType_Method`
+
+Vtable `0x102907f60`, 224 bytes, 1 group(s), 26 slot(s). Typeinfo: single base: `juce::var::VariantType` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 3 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 4 | function `PlogueVirtualInstrumentHost::getInputSignalMagnitude()` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 5 | function `juce::var::VariantType_Method::toString(juce::var::ValueUnion const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 6 | function `juce::var::VariantType_Int64::toBool(juce::var::ValueUnion const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 7 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 8 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 9 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 10 | function `juce::var::VariantType::clone(juce::var const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 11 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 12 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 13 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 14 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 15 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 16 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 17 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 18 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 19 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 20 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 21 | function `Attacher::OnPage(short, short) const` | [84](084-AudioInputSignalProcessor.cpp.md) |
+| 0 (0) | 22 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 23 | function `juce::var::VariantType::createCopy(juce::var::ValueUnion&, juce::var::ValueUnion const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 24 | function `juce::var::VariantType_Method::equals(juce::var::ValueUnion const&, juce::var::ValueUnion const&, juce::var::VariantType const&) const` | [550](550-juce_core.mm.md) |
+| 0 (0) | 25 | function `juce::var::VariantType_Method::writeToStream(juce::var::ValueUnion const&, juce::OutputStream&) const` | [550](550-juce_core.mm.md) |
+
+</details>
+### `juce::var::VariantType_Array::RefCountedArray`
+
+Vtable `0x102908058`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: single base: `juce::ReferenceCountedObject` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `juce::var::VariantType_Array::RefCountedArray::~RefCountedArray()` | [550](550-juce_core.mm.md) |
+| 0 (0) | 1 | function `juce::var::VariantType_Array::RefCountedArray::~RefCountedArray()` | [550](550-juce_core.mm.md) |
+
+</details>
+### `juce::ReferenceCountedObject`
+
+Vtable `0x102908080`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `juce::CurrentThreadHolder::~CurrentThreadHolder()` | [550](550-juce_core.mm.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `juce::NumberToStringConverters::StackArrayStream`
+
+Vtable `0x1029080a8`, 128 bytes, 1 group(s), 14 slot(s). Typeinfo: single base: `std::__1::basic_streambuf<char, std::__1::char_traits<char>>` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `juce::NumberToStringConverters::StackArrayStream::~StackArrayStream()` | [550](550-juce_core.mm.md) |
+| 0 (0) | 1 | function `juce::NumberToStringConverters::StackArrayStream::~StackArrayStream()` | [550](550-juce_core.mm.md) |
+| 0 (0) | 2 | external `__ZNSt3__115basic_streambufIcNS_11char_traitsIcEEE5imbueERKNS_6localeE` |  |
+| 0 (0) | 3 | external `__ZNSt3__115basic_streambufIcNS_11char_traitsIcEEE6setbufEPcl` |  |
+| 0 (0) | 4 | external `__ZNSt3__115basic_streambufIcNS_11char_traitsIcEEE7seekoffExNS_8ios_base7seekdirEj` |  |
+| 0 (0) | 5 | external `__ZNSt3__115basic_streambufIcNS_11char_traitsIcEEE7seekposENS_4fposI11__mbstate_tEEj` |  |
+| 0 (0) | 6 | external `__ZNSt3__115basic_streambufIcNS_11char_traitsIcEEE4syncEv` |  |
+| 0 (0) | 7 | external `__ZNSt3__115basic_streambufIcNS_11char_traitsIcEEE9showmanycEv` |  |
+| 0 (0) | 8 | external `__ZNSt3__115basic_streambufIcNS_11char_traitsIcEEE6xsgetnEPcl` |  |
+| 0 (0) | 9 | external `__ZNSt3__115basic_streambufIcNS_11char_traitsIcEEE9underflowEv` |  |
+| 0 (0) | 10 | external `__ZNSt3__115basic_streambufIcNS_11char_traitsIcEEE5uflowEv` |  |
+| 0 (0) | 11 | external `__ZNSt3__115basic_streambufIcNS_11char_traitsIcEEE9pbackfailEi` |  |
+| 0 (0) | 12 | external `__ZNSt3__115basic_streambufIcNS_11char_traitsIcEEE6xsputnEPKcl` |  |
+| 0 (0) | 13 | external `__ZNSt3__115basic_streambufIcNS_11char_traitsIcEEE8overflowEi` |  |
+
+</details>
+### `juce::CurrentThreadHolder`
+
+Vtable `0x102908140`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: single base: `juce::ReferenceCountedObject` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `juce::CurrentThreadHolder::~CurrentThreadHolder()` | [550](550-juce_core.mm.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>

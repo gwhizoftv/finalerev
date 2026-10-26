@@ -13,6 +13,9 @@
 | Linkage | hidden 98, file-local 27 |
 | Main owners | (unqualified) 30, `std::__1` 13, `edlg` 12, `DocumentFontContext` 11, `InstrumentDataDebugController` 10 |
 | Cold parts at the end of the code | 12 (484 bytes) |
+| Data placed here | 48 objects: file-local static 1, qualified variable 1, static member 1, typeinfo 19, typeinfo name 16, vtable 10 |
+| Data bytes | 2,007 exact, plus at most 81 more |
+| Exception tables | 29 (924 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -150,7 +153,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b10324` | 36 | cold clone | file-local | `RedefinePages(int, short, short, bool) (.cold.1)`<br>part of `0x10043af34` |
 | `0x100b10348` | 36 | cold clone | file-local | `DoCreateBlankPage(short) (.cold.1)`<br>part of `0x10043c58c` |
@@ -164,3 +167,206 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b104b0` | 28 | cold clone | file-local | `DocumentFontContext::TempFontContext::changeFont(EFontIndex) (.cold.1)`<br>part of `0x1004416c8` |
 | `0x100b104cc` | 28 | cold clone | file-local | `DocumentFontContext::TempFontContext::endTempFont() (.cold.1)`<br>part of `0x10044177c` |
 | `0x100b104e8` | 32 | cold clone | file-local | `__GLOBAL__sub_I_DocumentFontContext.cpp.cold.1`<br>part of `0x100441f10` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102864fc8` | 25 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<GroupTrack>` | most functions of `FinVector<GroupTrack>` are here |  | `9FinVectorI10GroupTrackE` |
+| `0x102864fe1` | 17 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for DeleteSlotList` | most functions of `DeleteSlotList` are here |  | `14DeleteSlotList` |
+| `0x102864ff2` | 25 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<DeleteSlot>` | most functions of `FinVector<DeleteSlot>` are here |  | `9FinVectorI10DeleteSlotE` |
+| `0x10286500b` | 32 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for InstrumentDataDebugController` | most functions of `InstrumentDataDebugController` are here |  | `29InstrumentDataDebugController` |
+| `0x10286502b` | 82 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for MVCControllerBase<InstrumentDataDebugController, InstrumentDataDebugView, false>` | lies between data placed in this file |  | `17MVCControllerBaseI29InstrumentDataDebugController23Instrum` |
+| `0x10286507d` | 22 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for DocumentFontContext` | most functions of `DocumentFontContext` are here |  | `19DocumentFontContext` |
+| `0x102865093` | 23 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for IDocumentFontContext` | lies between data placed in this file |  | `20IDocumentFontContext` |
+| `0x1028650aa` | 57 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::enable_shared_from_this<DocumentFontContext>` | lies between data placed in this file |  | `NSt3__123enable_shared_from_thisI19DocumentFontContextEE` |
+| `0x1028650e3` | 41 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for DocumentFontContext::TempFontContext` | most functions of `DocumentFontContext::TempFontContext` are here |  | `N19DocumentFontContext15TempFontContextE` |
+| `0x10286510c` | 43 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for IDocumentFontContext::ITempFontContext` | lies between data placed in this file |  | `N20IDocumentFontContext16ITempFontContextE` |
+| `0x102865137` | 218 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__function::__func<std::__1::shared_ptr<RestsDocumentFont> (*)(EFontIndex, std::__1::weak_ptr<DocumentFontContext> const&, std::__1::shared_ptr<RealizedInstalledFontManager> const&), std::__1::allocator<std::__1::shared_ptr<RestsDocumentFont> (*)(EFontIndex, std::__1::weak_ptr<DocumentFontContext> const&, std::__1::shared_ptr<RealizedInstalledFontManager> const&)>, std::__1::shared_ptr<RealizedDocumentFont> (EFontIndex, std::__1::weak_ptr<DocumentFontContext> const&, std::__1::shared_ptr<RealizedInstalledFontManager> const&)>` | lies between data placed in this file |  | `NSt3__110__function6__funcIPFNS_10shared_ptrI17RestsDocument` |
+| `0x102865211` | 161 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__function::__base<std::__1::shared_ptr<RealizedDocumentFont> (EFontIndex, std::__1::weak_ptr<DocumentFontContext> const&, std::__1::shared_ptr<RealizedInstalledFontManager> const&)>` | lies between data placed in this file |  | `NSt3__110__function6__baseIFNS_10shared_ptrI20RealizedDocume` |
+| `0x1028652b2` | ≤ 1 | `__TEXT,__const` | qualified variable | file-local | `std::__1::piecewise_construct` | used only by code in this file | 1 function (`DocumentFontContext::realizeFont`) |  |
+| `0x1028652b3` | 134 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::shared_ptr<RestsDocumentFont> (*)(EFontIndex, std::__1::weak_ptr<DocumentFontContext> const&, std::__1::shared_ptr<RealizedInstalledFontManager> const&)` | lies between data placed in this file |  | `PFNSt3__110shared_ptrI17RestsDocumentFontEE10EFontIndexRKNS_` |
+| `0x102865339` | 133 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::shared_ptr<RestsDocumentFont> (EFontIndex, std::__1::weak_ptr<DocumentFontContext> const&, std::__1::shared_ptr<RealizedInstalledFontManager> const&)` | lies between data placed in this file |  | `FNSt3__110shared_ptrI17RestsDocumentFontEE10EFontIndexRKNS_8` |
+| `0x1028653be` | 27 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinSignal<EFontIndex>` | most functions of `FinSignal<EFontIndex>` are here |  | `9FinSignalIJ10EFontIndexEE` |
+| `0x1028653d9` | 71 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<NullCharGlyphInfo, std::__1::allocator<NullCharGlyphInfo>>` | most functions of `std::__1::__shared_ptr_emplace<NullCharGlyphInfo, std::__1::allocator<NullCharGlyphInfo>>` are here |  | `NSt3__120__shared_ptr_emplaceI17NullCharGlyphInfoNS_9allocat` |
+| `0x1028e9a00` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<GroupTrack>` | used by code in this file only | 3 functions (`HideEmptyStaves`, `FinVector<GroupTrack>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028e9a28` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<GroupTrack>` | most functions of `FinVector<GroupTrack>` are here |  | no base |
+| `0x1028e9a38` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for DeleteSlotList` | used by code in this file only | 1 function (`HideEmptyStaves`) | 1 group, 3 slots; see Classes |
+| `0x1028e9a60` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<DeleteSlot>` | most functions of `FinVector<DeleteSlot>` are here |  | no base |
+| `0x1028e9a70` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for DeleteSlotList` | most functions of `DeleteSlotList` are here |  | single base: `FinVector<DeleteSlot>` (public) |
+| `0x1028e9a88` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<DeleteSlot>` | used by code in this file only | 3 functions (`HideEmptyStaves`, `DeleteSlotList::~DeleteSlotList`, …) | 1 group, 3 slots; see Classes |
+| `0x1028e9ab0` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for InstrumentDataDebugController` | used by code in this file only | 1 function (`DebugInstrumentData`) | 1 group, 2 slots; see Classes |
+| `0x1028e9ad0` | 40 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for MVCControllerBase<InstrumentDataDebugController, InstrumentDataDebugView, false>` | lies between data placed in this file |  | multiple or virtual bases (1): `boost::noncopyable_::noncopyable` (non-public, offset 0) |
+| `0x1028e9af8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for InstrumentDataDebugController` | most functions of `InstrumentDataDebugController` are here |  | single base: `MVCControllerBase<InstrumentDataDebugController, InstrumentDataDebugView, false>` (public) |
+| `0x1028e9b10` | 72 | `__DATA_CONST,__const` | vtable | hidden | `vtable for DocumentFontContext` | used by code in this file only | 2 functions (`DocumentFontContext::DocumentFontContext`, `DocumentFontContext::~DocumentFontContext`) | 1 group, 7 slots; see Classes |
+| `0x1028e9b58` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for DocumentFontContext::TempFontContext` | used by code in this file only | 2 functions (`DocumentFontContext::TempFontContext::TempFontContext`, `DocumentFontContext::TempFontContext::~TempFontContext`) | 1 group, 4 slots; see Classes |
+| `0x1028e9b88` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for IDocumentFontContext` | lies between data placed in this file |  | no base |
+| `0x1028e9b98` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::enable_shared_from_this<DocumentFontContext>` | lies between data placed in this file |  | no base |
+| `0x1028e9ba8` | 56 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for DocumentFontContext` | most functions of `DocumentFontContext` are here |  | multiple or virtual bases (2): `IDocumentFontContext` (public, offset 0), `std::__1::enable_shared_from_this<DocumentFontContext>` (public, offset 8) |
+| `0x1028e9be0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for IDocumentFontContext::ITempFontContext` | lies between data placed in this file |  | no base |
+| `0x1028e9bf0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for DocumentFontContext::TempFontContext` | most functions of `DocumentFontContext::TempFontContext` are here |  | single base: `IDocumentFontContext::ITempFontContext` (public) |
+| `0x1028e9c08` | 88 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__function::__func<std::__1::shared_ptr<RestsDocumentFont> (*)(EFontIndex, std::__1::weak_ptr<DocumentFontContext> const&, std::__1::shared_ptr<RealizedInstalledFontManager> const&), std::__1::allocator<std::__1::shared_ptr<RestsDocumentFont> (*)(EFontIndex, std::__1::weak_ptr<DocumentFontContext> const&, std::__1::shared_ptr<RealizedInstalledFontManager> const&)>, std::__1::shared_ptr<RealizedDocumentFont> (EFontIndex, std::__1::weak_ptr<DocumentFontContext> const&, std::__1::shared_ptr<RealizedInstalledFontManager> const&)>` | used by code in this file only | 3 functions (`std::__1::__function::__func<std::__1::shared_ptr<RestsDocumentFont>`, `std::__1::__function::__func<std::__1::shared_ptr<RestsDocumentFont>`, …) | 1 group, 9 slots; see Classes |
+| `0x1028e9c60` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__function::__base<std::__1::shared_ptr<RealizedDocumentFont> (EFontIndex, std::__1::weak_ptr<DocumentFontContext> const&, std::__1::shared_ptr<RealizedInstalledFontManager> const&)>` | lies between data placed in this file |  | no base |
+| `0x1028e9c70` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__function::__func<std::__1::shared_ptr<RestsDocumentFont> (*)(EFontIndex, std::__1::weak_ptr<DocumentFontContext> const&, std::__1::shared_ptr<RealizedInstalledFontManager> const&), std::__1::allocator<std::__1::shared_ptr<RestsDocumentFont> (*)(EFontIndex, std::__1::weak_ptr<DocumentFontContext> const&, std::__1::shared_ptr<RealizedInstalledFontManager> const&)>, std::__1::shared_ptr<RealizedDocumentFont> (EFontIndex, std::__1::weak_ptr<DocumentFontContext> const&, std::__1::shared_ptr<RealizedInstalledFontManager> const&)>` | lies between data placed in this file |  | single base: `std::__1::__function::__base<std::__1::shared_ptr<RealizedDocumentFont> (EFontIndex, std::__1::weak_ptr<DocumentFontContext> const&, std::__1::shared_ptr<RealizedInstalledFontManager> const&)>` (public) |
+| `0x1028e9c88` | ≤ 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::shared_ptr<RestsDocumentFont> (EFontIndex, std::__1::weak_ptr<DocumentFontContext> const&, std::__1::shared_ptr<RealizedInstalledFontManager> const&)` | lies between data placed in this file |  | function_type_info |
+| `0x1028e9c98` | ≤ 32 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::shared_ptr<RestsDocumentFont> (*)(EFontIndex, std::__1::weak_ptr<DocumentFontContext> const&, std::__1::shared_ptr<RealizedInstalledFontManager> const&)` | used by code in this file only | 2 functions (`std::__1::__function::__func<std::__1::shared_ptr<RestsDocumentFont>`, `std::__1::__function::__func<std::__1::shared_ptr<RestsDocumentFont>`) | pointer |
+| `0x1028e9cb8` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinSignal<EFontIndex>` | used by code in this file only | 4 functions (`DocumentFontContext::DocumentFontContext`, `DocumentFontContext::~DocumentFontContext`, …) | 1 group, 2 slots; see Classes |
+| `0x1028e9cd8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinSignal<EFontIndex>` | most functions of `FinSignal<EFontIndex>` are here |  | no base |
+| `0x1028e9ce8` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<NullCharGlyphInfo, std::__1::allocator<NullCharGlyphInfo>>` | virtual functions of `std::__1::__shared_ptr_emplace<NullCharGlyphInfo, std::__1::allocator<NullCharGlyphInfo>>` are in this file | 4 functions (`RealizedDocumentFont::createNewCharGlyphInfo`, `DocumentFontContext::getCharGlyphInfo`, …) | 1 group, 5 slots; see Classes |
+| `0x1028e9d20` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<NullCharGlyphInfo, std::__1::allocator<NullCharGlyphInfo>>` | most functions of `std::__1::__shared_ptr_emplace<NullCharGlyphInfo, std::__1::allocator<NullCharGlyphInfo>>` are here |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x1028e9d38` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_pointer<DocumentFontContext::TempFontContext*, std::__1::shared_ptr<IDocumentFontContext::ITempFontContext>::__shared_ptr_default_delete<IDocumentFontContext::ITempFontContext, DocumentFontContext::TempFontContext>, std::__1::allocator<DocumentFontContext::TempFontContext>>` | used by code in this file only | 1 function (`std::__1::shared_ptr<IDocumentFontContext::ITempFontContext>::shared_ptr<DocumentFontContext::TempFontContext>`) | 1 group, 5 slots; see Classes |
+| `0x1028e9d70` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_pointer<DocumentFontContext::TempFontContext*, std::__1::shared_ptr<IDocumentFontContext::ITempFontContext>::__shared_ptr_default_delete<IDocumentFontContext::ITempFontContext, DocumentFontContext::TempFontContext>, std::__1::allocator<DocumentFontContext::TempFontContext>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_pointer<DocumentFontContext::TempFontContext*, std::__1::shared_ptr<IDocumentFontContext::ITempFontContext>::__shared_ptr_default_delete<IDocumentFontContext::ITempFontContext, DocumentFontContext::TempFontContext>, std::__1::allocator<DocumentFontContext::TempFontContext>>` are here”, pointed to range 72) |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x1028e9d88` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::default_delete<DocumentFontContext::TempFontContext>` | lies between data placed in this file |  | no base |
+| `0x1028e9d98` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::shared_ptr<IDocumentFontContext::ITempFontContext>::__shared_ptr_default_delete<IDocumentFontContext::ITempFontContext, DocumentFontContext::TempFontContext>` | used by code in this file only | 1 function (`std::__1::__shared_ptr_pointer<DocumentFontContext::TempFontContext*, std::__1::shared_ptr<IDocumentFontContext::ITempFontContext>::__shared_ptr_default_delete<IDocumentFontContext::ITempFontContext, DocumentFontContext::TempFontContext>, std::__1::allocator<DocumentFontContext::TempFontContext>>::__get_deleter`) | single base: `std::__1::default_delete<DocumentFontContext::TempFontContext>` (public) |
+| `0x102957da8` | ≤ 8 | `__DATA,__data` | file-local static | file-local | `ShowRedefinePagesMessage` | used only by code in this file | 4 functions (`GetShowRedefinePagesMessage`, `SetShowRedefinePagesMessage`, …): read 1 at +0x0; write 1 at +0x0 |  |
+| `0x102bc0cf0` | ≤ 24 | `__DATA,__common` | static member | hidden | `DocumentFontContext::m_fontCreationRoutineMap` | used by code in this file only | 2 functions (`DocumentFontContext::createRealizedDocumentFont`, `__GLOBAL__sub_I_DocumentFontContext.cpp`): write 8 at +0x0; read 8 at +0x8; write 8 at +0x10 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `FinVector<GroupTrack>`
+
+Vtable `0x1028e9a00`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<GroupTrack>::~FinVector()` | [250](250-DocumentFontContext.cpp.md) |
+| 0 (0) | 1 | function `FinVector<GroupTrack>::~FinVector()` | [250](250-DocumentFontContext.cpp.md) |
+| 0 (0) | 2 | function `FinVector<GroupTrack>::SetSize(int)` | [250](250-DocumentFontContext.cpp.md) |
+
+</details>
+### `DeleteSlotList`
+
+Vtable `0x1028e9a38`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `FinVector<DeleteSlot>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `DeleteSlotList::~DeleteSlotList()` | [250](250-DocumentFontContext.cpp.md) |
+| 0 (0) | 1 | function `DeleteSlotList::~DeleteSlotList()` | [250](250-DocumentFontContext.cpp.md) |
+| 0 (0) | 2 | function `FinVector<DeleteSlot>::SetSize(int)` | [250](250-DocumentFontContext.cpp.md) |
+
+</details>
+### `FinVector<DeleteSlot>`
+
+Vtable `0x1028e9a88`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `DeleteSlotList::~DeleteSlotList()` | [250](250-DocumentFontContext.cpp.md) |
+| 0 (0) | 1 | function `DeleteSlotList::~DeleteSlotList()` | [250](250-DocumentFontContext.cpp.md) |
+| 0 (0) | 2 | function `FinVector<DeleteSlot>::SetSize(int)` | [250](250-DocumentFontContext.cpp.md) |
+
+</details>
+### `InstrumentDataDebugController`
+
+Vtable `0x1028e9ab0`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: single base: `MVCControllerBase<InstrumentDataDebugController, InstrumentDataDebugView, false>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `InstrumentDataDebugController::~InstrumentDataDebugController()` | [250](250-DocumentFontContext.cpp.md) |
+| 0 (0) | 1 | function `InstrumentDataDebugController::~InstrumentDataDebugController()` | [250](250-DocumentFontContext.cpp.md) |
+
+</details>
+### `DocumentFontContext`
+
+Vtable `0x1028e9b10`, 72 bytes, 1 group(s), 7 slot(s). Typeinfo: multiple or virtual bases (2): `IDocumentFontContext` (public, offset 0), `std::__1::enable_shared_from_this<DocumentFontContext>` (public, offset 8).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `DocumentFontContext::~DocumentFontContext()` | [250](250-DocumentFontContext.cpp.md) |
+| 0 (0) | 1 | function `DocumentFontContext::~DocumentFontContext()` | [250](250-DocumentFontContext.cpp.md) |
+| 0 (0) | 2 | function `DocumentFontContext::getCharGlyphInfo(SymbolID)` | [250](250-DocumentFontContext.cpp.md) |
+| 0 (0) | 3 | function `DocumentFontContext::realizeFont(EFontIndex)` | [250](250-DocumentFontContext.cpp.md) |
+| 0 (0) | 4 | function `DocumentFontContext::activateFont(EFontIndex)` | [250](250-DocumentFontContext.cpp.md) |
+| 0 (0) | 5 | function `DocumentFontContext::activateTemporaryFont(EFontIndex)` | [250](250-DocumentFontContext.cpp.md) |
+| 0 (0) | 6 | function `DocumentFontContext::getActiveFontIndex() const` | [250](250-DocumentFontContext.cpp.md) |
+
+</details>
+### `DocumentFontContext::TempFontContext`
+
+Vtable `0x1028e9b58`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `IDocumentFontContext::ITempFontContext` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `DocumentFontContext::TempFontContext::~TempFontContext()` | [250](250-DocumentFontContext.cpp.md) |
+| 0 (0) | 1 | function `DocumentFontContext::TempFontContext::~TempFontContext()` | [250](250-DocumentFontContext.cpp.md) |
+| 0 (0) | 2 | function `DocumentFontContext::TempFontContext::changeFont(EFontIndex)` | [250](250-DocumentFontContext.cpp.md) |
+| 0 (0) | 3 | function `DocumentFontContext::TempFontContext::endTempFont()` | [250](250-DocumentFontContext.cpp.md) |
+
+</details>
+### `std::__1::__function::__func<std::__1::shared_ptr<RestsDocumentFont> (*)(EFontIndex, std::__1::weak_ptr<DocumentFontContext> const&, std::__1::shared_ptr<RealizedInstalledFontManager> const&), std::__1::allocator<std::__1::shared_ptr<RestsDocumentFont> (*)(EFontIndex, std::__1::weak_ptr<DocumentFontContext> const&, std::__1::shared_ptr<RealizedInstalledFontManager> const&)>, std::__1::shared_ptr<RealizedDocumentFont> (EFontIndex, std::__1::weak_ptr<DocumentFontContext> const&, std::__1::shared_ptr<RealizedInstalledFontManager> const&)>`
+
+Vtable `0x1028e9c08`, 88 bytes, 1 group(s), 9 slot(s). Typeinfo: single base: `std::__1::__function::__base<std::__1::shared_ptr<RealizedDocumentFont> (EFontIndex, std::__1::weak_ptr<DocumentFontContext> const&, std::__1::shared_ptr<RealizedInstalledFontManager> const&)>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `std::__1::__function::__func<std::__1::shared_ptr<RestsDocumentFont> (*)(EFontIndex, std::__1::weak_ptr<DocumentFontContext> const&, std::__1::shared_ptr<RealizedInstalledFontManager> const&), std::__1::allocator<std::__1::shared_ptr<RestsDocumentFont> (*)(EFontIndex, std::__1::weak_ptr<DocumentFontContext> const&, std::__1::shared_ptr<RealizedInstalledFontManager> const&)>, std::__1::shared_ptr<RealizedDocumentFont> (EFontIndex, std::__1::weak_ptr<DocumentFontContext> const&, std::__1::shared_ptr<RealizedInstalledFontManager> const&)>::__clone() const` | [250](250-DocumentFontContext.cpp.md) |
+| 0 (0) | 3 | function `std::__1::__function::__func<std::__1::shared_ptr<RestsDocumentFont> (*)(EFontIndex, std::__1::weak_ptr<DocumentFontContext> const&, std::__1::shared_ptr<RealizedInstalledFontManager> const&), std::__1::allocator<std::__1::shared_ptr<RestsDocumentFont> (*)(EFontIndex, std::__1::weak_ptr<DocumentFontContext> const&, std::__1::shared_ptr<RealizedInstalledFontManager> const&)>, std::__1::shared_ptr<RealizedDocumentFont> (EFontIndex, std::__1::weak_ptr<DocumentFontContext> const&, std::__1::shared_ptr<RealizedInstalledFontManager> const&)>::__clone(std::__1::__function::__base<std::__1::shared_ptr<RealizedDocumentFont> (EFontIndex, std::__1::weak_ptr<DocumentFontContext> const&, std::__1::shared_ptr<RealizedInstalledFontManager> const&)>*) const` | [250](250-DocumentFontContext.cpp.md) |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 5 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 6 | function `std::__1::__function::__func<std::__1::shared_ptr<RestsDocumentFont> (*)(EFontIndex, std::__1::weak_ptr<DocumentFontContext> const&, std::__1::shared_ptr<RealizedInstalledFontManager> const&), std::__1::allocator<std::__1::shared_ptr<RestsDocumentFont> (*)(EFontIndex, std::__1::weak_ptr<DocumentFontContext> const&, std::__1::shared_ptr<RealizedInstalledFontManager> const&)>, std::__1::shared_ptr<RealizedDocumentFont> (EFontIndex, std::__1::weak_ptr<DocumentFontContext> const&, std::__1::shared_ptr<RealizedInstalledFontManager> const&)>::operator()(EFontIndex&&, std::__1::weak_ptr<DocumentFontContext> const&, std::__1::shared_ptr<RealizedInstalledFontManager> const&)` | [250](250-DocumentFontContext.cpp.md) |
+| 0 (0) | 7 | function `std::__1::__function::__func<std::__1::shared_ptr<RestsDocumentFont> (*)(EFontIndex, std::__1::weak_ptr<DocumentFontContext> const&, std::__1::shared_ptr<RealizedInstalledFontManager> const&), std::__1::allocator<std::__1::shared_ptr<RestsDocumentFont> (*)(EFontIndex, std::__1::weak_ptr<DocumentFontContext> const&, std::__1::shared_ptr<RealizedInstalledFontManager> const&)>, std::__1::shared_ptr<RealizedDocumentFont> (EFontIndex, std::__1::weak_ptr<DocumentFontContext> const&, std::__1::shared_ptr<RealizedInstalledFontManager> const&)>::target(std::type_info const&) const` | [250](250-DocumentFontContext.cpp.md) |
+| 0 (0) | 8 | function `std::__1::__function::__func<std::__1::shared_ptr<RestsDocumentFont> (*)(EFontIndex, std::__1::weak_ptr<DocumentFontContext> const&, std::__1::shared_ptr<RealizedInstalledFontManager> const&), std::__1::allocator<std::__1::shared_ptr<RestsDocumentFont> (*)(EFontIndex, std::__1::weak_ptr<DocumentFontContext> const&, std::__1::shared_ptr<RealizedInstalledFontManager> const&)>, std::__1::shared_ptr<RealizedDocumentFont> (EFontIndex, std::__1::weak_ptr<DocumentFontContext> const&, std::__1::shared_ptr<RealizedInstalledFontManager> const&)>::target_type() const` | [250](250-DocumentFontContext.cpp.md) |
+
+</details>
+### `FinSignal<EFontIndex>`
+
+Vtable `0x1028e9cb8`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinSignal<EFontIndex>::~FinSignal()` | [250](250-DocumentFontContext.cpp.md) |
+| 0 (0) | 1 | function `FinSignal<EFontIndex>::~FinSignal()` | [250](250-DocumentFontContext.cpp.md) |
+
+</details>
+### `std::__1::__shared_ptr_emplace<NullCharGlyphInfo, std::__1::allocator<NullCharGlyphInfo>>`
+
+Vtable `0x1028e9ce8`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<NullCharGlyphInfo, std::__1::allocator<NullCharGlyphInfo>>::~__shared_ptr_emplace()` | [250](250-DocumentFontContext.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<NullCharGlyphInfo, std::__1::allocator<NullCharGlyphInfo>>::~__shared_ptr_emplace()` | [250](250-DocumentFontContext.cpp.md) |
+| 0 (0) | 2 | function `std::__1::__shared_ptr_emplace<CharGlyphInfo, std::__1::allocator<CharGlyphInfo>>::__on_zero_shared()` | [89](089-ArticulationChar.cpp.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `std::__1::__shared_ptr_pointer<DocumentFontContext::TempFontContext*, std::__1::shared_ptr<IDocumentFontContext::ITempFontContext>::__shared_ptr_default_delete<IDocumentFontContext::ITempFontContext, DocumentFontContext::TempFontContext>, std::__1::allocator<DocumentFontContext::TempFontContext>>`
+
+Vtable `0x1028e9d38`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_pointer<AudioFileSchema::AudioFileClip*, std::__1::shared_ptr<AudioFileSchema::AudioFileClip>::__shared_ptr_default_delete<AudioFileSchema::AudioFileClip, AudioFileSchema::AudioFileClip>, std::__1::allocator<AudioFileSchema::AudioFileClip>>::~__shared_ptr_pointer()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_pointer<AudioFileSchema::AudioFileClip*, std::__1::shared_ptr<AudioFileSchema::AudioFileClip>::__shared_ptr_default_delete<AudioFileSchema::AudioFileClip, AudioFileSchema::AudioFileClip>, std::__1::allocator<AudioFileSchema::AudioFileClip>>::~__shared_ptr_pointer()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `std::__1::__shared_ptr_pointer<AudioFileSchema::AudioFileClip*, std::__1::shared_ptr<AudioFileSchema::AudioFileClip>::__shared_ptr_default_delete<AudioFileSchema::AudioFileClip, AudioFileSchema::AudioFileClip>, std::__1::allocator<AudioFileSchema::AudioFileClip>>::__on_zero_shared()` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 3 | function `std::__1::__shared_ptr_pointer<DocumentFontContext::TempFontContext*, std::__1::shared_ptr<IDocumentFontContext::ITempFontContext>::__shared_ptr_default_delete<IDocumentFontContext::ITempFontContext, DocumentFontContext::TempFontContext>, std::__1::allocator<DocumentFontContext::TempFontContext>>::__get_deleter(std::type_info const&) const` | [250](250-DocumentFontContext.cpp.md) |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>

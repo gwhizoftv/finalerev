@@ -13,6 +13,9 @@
 | Linkage | hidden 113, file-local 5 |
 | Main owners | `UniversalString` 80, `StringStyle` 21, `CSmartFindCommand` 9, (unqualified) 3, `std::__1::vector<unsigned short, std::__1::allocator<unsigned short>>` 2 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 7 objects: file-local static 1, typeinfo 2, typeinfo name 2, vtable 2 |
+| Data bytes | 128 exact, plus at most 32 more |
+| Exception tables | 36 (1,156 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -138,3 +141,46 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x10025df04` | 44 | library | file-local | `std::length_error::length_error(char const*)` |
 | `0x10025df30` | 308 | library | hidden | `std::__1::vector<unsigned short, std::__1::allocator<unsigned short>>::__append(unsigned long, unsigned short const&)` |
 | `0x10025e064` | 60 | static initializer | file-local | `__GLOBAL__sub_I_UniversalString.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10285ba50` | 14 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for StringStyle` | most functions of `StringStyle` are here |  | `11StringStyle` |
+| `0x10285ba5e` | 18 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for UniversalString` | most functions of `UniversalString` are here |  | `15UniversalString` |
+| `0x1028db6b8` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for StringStyle` | used by code in this file only | 11 functions (`StringStyle::StringStyle`, `StringStyle::~StringStyle`, …) | 1 group, 2 slots; see Classes |
+| `0x1028db6d8` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for UniversalString` | used by code in this file only | 7 functions (`UniversalString::UniversalString`, `UniversalString::UniversalString`, …) | 1 group, 2 slots; see Classes |
+| `0x1028db6f8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for StringStyle` | most functions of `StringStyle` are here |  | no base |
+| `0x1028db708` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for UniversalString` | most functions of `UniversalString` are here |  | no base |
+| `0x1029e9f50` | ≤ 32 | `__DATA,__bss` | file-local static | file-local | `NULLDynString` | used only by code in this file | 1 function (`__GLOBAL__sub_I_UniversalString.cpp`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `StringStyle`
+
+Vtable `0x1028db6b8`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `StringStyle::~StringStyle()` | [134](134-UniversalString.cpp.md) |
+| 0 (0) | 1 | function `StringStyle::~StringStyle()` | [134](134-UniversalString.cpp.md) |
+
+</details>
+### `UniversalString`
+
+Vtable `0x1028db6d8`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `UniversalString::~UniversalString()` | [134](134-UniversalString.cpp.md) |
+| 0 (0) | 1 | function `UniversalString::~UniversalString()` | [134](134-UniversalString.cpp.md) |
+
+</details>

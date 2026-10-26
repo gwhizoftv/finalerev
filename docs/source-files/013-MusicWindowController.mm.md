@@ -13,6 +13,11 @@
 | Linkage | hidden 257, file-local 246 |
 | Main owners | `MusicWindowController` 121, (unqualified) 87, `FinCocoaPrintController` 42, `boost::detail` 27, `boost::signals2::detail` 21 |
 | Cold parts at the end of the code | 14 (740 bytes) |
+| Data placed here | 87 objects: block data 6, file-local static 38, function-local static 3, guard variable 1, qualified variable 4, typeinfo 16, typeinfo name 9, vtable 10 |
+| Data bytes | 1,533 exact, plus at most 1,769 more |
+| Exception tables | 127 (3,972 bytes) |
+| Objective-C metadata | `MusicWindowController` 34, `FinCocoaPrintController` 15, `FCCocoaContextMenuListener` 7, `FCOutlineViewController` 6, `MusicWindow` 6, `StatusBar` 4 |
+| Source files in this range | at least 2: 2 copies of the file-local `___block_literal_global` are placed here |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -528,7 +533,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b06714` | 100 | cold clone | file-local | `fcdlg::DeleteDocOrSharePage::OnDoneClicked() (.cold.1)`<br>part of `0x1000241c8` |
 | `0x100b06778` | 64 | cold clone | file-local | `fcdlg::DeleteDocOrSharePage::OnDoneClicked() (.cold.2)`<br>part of `0x1000241c8` |
@@ -544,3 +549,266 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b06980` | 40 | cold clone | file-local | `-[MusicWindowController archiveMusicGlobals].cold.2`<br>part of `0x1000337ac` |
 | `0x100b069a8` | 48 | cold clone | file-local | `boost::detail::shared_count::shared_count<boost::signals2::detail::grouped_list<int, std::__1::less<int>, boost::shared_ptr<boost::signals2::detail::connection_body<std::__1::pair<boost::signals2::detail::slot_meta_group, boost::optional<int>>, boost::signals2::slot<void (BroadcastType, void*), boost::function<void (BroadcastType, void*)>>, boost::signals2::mutex>>>>(boost::signals2::detail::grouped_list<int, std::__1::less<int>, boost::shared_ptr<boost::signals2::detail::connection_body<std::__1::pair<boost::signals2::detail::slot_meta_group, boost::optional<int>>, boost::signals2::slot<void (BroadcastType, void*), boost::function<void (BroadcastType, void*)>>, boost::signals2::mutex>>>*) (.cold.1)`<br>part of `0x1000350b4` |
 | `0x100b069d8` | 40 | cold clone | file-local | `boost::detail::shared_count::shared_count<boost::signals2::slot<void (BroadcastType, void*), boost::function<void (BroadcastType, void*)>>>(boost::signals2::slot<void (BroadcastType, void*), boost::function<void (BroadcastType, void*)>>*) (.cold.1)`<br>part of `0x100035f6c` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x100c26b40` | 31 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for fcdlg::DeleteDocOrSharePage` | most functions of `fcdlg::DeleteDocOrSharePage` are here |  | `N5fcdlg20DeleteDocOrSharePageE` |
+| `0x100c26b5f` | 38 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for fcdlg::DeleteSuccessControllerBase` | lies between data placed in this file |  | `N5fcdlg27DeleteSuccessControllerBaseE` |
+| `0x100c26b85` | 9 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for TString` | most functions of `TString` are here |  | `7TString` |
+| `0x100c26b8e` | 17 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for TMutableString` | most functions of `TMutableString` are here |  | `14TMutableString` |
+| `0x100c26b9f` | 19 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for COREMIDI_OUT_DEV` | most functions of `COREMIDI_OUT_DEV` are here |  | `16COREMIDI_OUT_DEV` |
+| `0x100c26bb6` | 20 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FCTreeControlItem` | most functions of `FCTreeControlItem` are here |  | `17FCTreeControlItem` |
+| `0x100c26c08` | ≤ 1 | `__TEXT,__const` | qualified variable | file-local | `std::__1::piecewise_construct` | used only by code in this file | 1 function (`boost::signals2::detail::grouped_list<int, std::__1::less<int>, boost::shared_ptr<boost::signals2::detail::connection_body<std::__1::pair<boost::signals2::detail::slot_meta_group, boost::optional<int>>, boost::signals2::slot<void`) |  |
+| `0x100c26c09` | 186 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for boost::detail::sp_ms_deleter<boost::signals2::detail::connection_body<std::__1::pair<boost::signals2::detail::slot_meta_group, boost::optional<int>>, boost::signals2::slot<void (BroadcastType, void*), boost::function<void (BroadcastType, void*)>>, boost::signals2::mutex>>` | lies between data placed in this file |  | `N5boost6detail13sp_ms_deleterINS_8signals26detail15connectio` |
+| `0x100c26cc3` | 158 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for boost::signals2::detail::connection_body<std::__1::pair<boost::signals2::detail::slot_meta_group, boost::optional<int>>, boost::signals2::slot<void (BroadcastType, void*), boost::function<void (BroadcastType, void*)>>, boost::signals2::mutex>` | lies between data placed in this file |  | `N5boost8signals26detail15connection_bodyINSt3__14pairINS1_15` |
+| `0x100c26d61` | 47 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for boost::signals2::detail::connection_body_base` | most functions of `boost::signals2::detail::connection_body_base` are here |  | `N5boost8signals26detail20connection_body_baseE` |
+| `0x1028cd878` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for fcdlg::DeleteDocOrSharePage` | most functions of `fcdlg::DeleteDocOrSharePage` are here |  | single base: `fcdlg::MusicSharingPropertyPageLayout` (public) |
+| `0x1028cd890` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for fcdlg::MusicSharingPageControllerBase` | lies between data placed in this file | 6 functions (`fcdlg::DeleteDocOrSharePage::OnDoneClicked`, `fcdlg::ConfirmPromptPropertyPageLayout::OnNoClicked`, …) | no base |
+| `0x1028cd8a0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for fcdlg::DeleteSuccessControllerBase` | used by code in this file only | 1 function (`fcdlg::DeleteDocOrSharePage::OnDoneClicked`) | single base: `fcdlg::MusicSharingPageControllerBase` (public) |
+| `0x1028cd8b8` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for TString` | used by code in this file only | 6 functions (`TString::TString`, `TString::TString`, …) | 1 group, 6 slots; see Classes |
+| `0x1028cd8f8` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for TMutableString` | used by code in this file only | 4 functions (`TMutableString::TMutableString`, `TMutableString::TMutableString`, …) | 1 group, 6 slots; see Classes |
+| `0x1028cd938` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for TString` | most functions of `TString` are here |  | single base: `TCFType` (public) |
+| `0x1028cd950` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for TMutableString` | most functions of `TMutableString` are here |  | single base: `TString` (public) |
+| `0x1028cd968` | 96 | `__DATA_CONST,__const` | vtable | hidden | `vtable for COREMIDI_OUT_DEV` | used by code in this file only | 1 function (`COREMIDI_OUT_DEV::COREMIDI_OUT_DEV`) | 1 group, 10 slots; see Classes |
+| `0x1028cd9c8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for COREMIDI_OUT_DEV` | most functions of `COREMIDI_OUT_DEV` are here |  | single base: `MIDI_OUT_DEV` (public) |
+| `0x1028cd9e0` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FCTreeControlItem` | virtual functions of `FCTreeControlItem` are in this file | 33 functions (`-[FCOutlineViewController findItem:findProc:data:]`, `-[FCOutlineViewController deleteRow:moveData:]`, …) | 1 group, 2 slots; see Classes |
+| `0x1028cda00` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FCTreeControlItem` | most functions of `FCTreeControlItem` are here |  | no base |
+| `0x1028cda10` | ≤ 32 | `__DATA_CONST,__const` | block data | file-local | `___block_literal_global` | used only by code in this file | 1 function (`+[FinCocoaPrintController sharedPrintController]`) | 3 pointers: +0x0 external `__NSConcreteGlobalBlock`; +0x10 function `___48+[FinCocoaPrintController sharedPrintController]_block_invoke`; +0x18 block data `___block_descriptor_32_e5_v8?0l` |
+| `0x1028cda30` | ≤ 48 | `__DATA_CONST,__const` | block data | hidden | `___block_descriptor_161_e8_32o40o48o56o64o72rc80rc88r96r104r112r120c28_ZTS9FinVectorI10FCPartSpecE_e33_v32?0"FCPartSpecObject"8Q16^B24l` | used by code in this file only | 1 function (`-[FinCocoaPrintController printPanelDidEndCallSelector:returnCode:contextInfo:]`) | 3 pointers: +0x10 function `___copy_helper_block_e8_32o40o48o56o64o72rc80rc88r96r104r112r120c28_ZTS9FinVectorI10FCPartSpecE`; +0x18 function `___destroy_helper_block_e8_32o40o48o56o64o72r80r88r96r104r112r120c28_ZTS9FinVectorI10FCPartSpecE`; +0x20 string `v32@?0@"FCPartSpecObject"8Q16^B24` |
+| `0x1028cda60` | ≤ 896 | `__DATA_CONST,__const` | file-local static | file-local | `kContextMenuIDtoStrs` | used only by code in this file | 2 functions (`CreateContextMenu`, `-[FCCocoaContextMenuListener contextMenuItemSelected:]`): read 2 at +0x0; read 8 at +0x8 | 56 pointers: +0x8 CFString `RCM_ARTICULATIONS`; +0x18 CFString `RCM_MEAS_EXPR_TEXT`; +0x28 CFString `RCM_MEAS_EXPR_SHAPE`; … 53 more |
+| `0x1028cdde0` | ≤ 32 | `__DATA_CONST,__const` | block data | hidden | `___block_descriptor_32_e24_v24?0"NSMenuItem"8^B16l` | used by code in this file only | 1 function (`-[FCCocoaContextMenuListener contextMenuItemSelected:]`) | 1 pointer: +0x10 string `v24@?0@"NSMenuItem"8^B16` |
+| `0x1028cde00` | ≤ 32 | `__DATA_CONST,__const` | block data | file-local | `___block_literal_global` | used only by code in this file | 1 function (`UFinaleContextMenu::DoFinaleContextMenu`) | 3 pointers: +0x0 external `__NSConcreteGlobalBlock`; +0x10 function `invocation function for block in UFinaleContextMenu::DoFinaleContextMenu(int, EDIT_TEXT_BLOCK_SESSION*, int) const`; +0x18 block data `___block_descriptor_32_e24_v24?0"NSMenuItem"8^B16l` |
+| `0x1028cde20` | ≤ 48 | `__DATA_CONST,__const` | block data | hidden | `___block_descriptor_40_e8_32o_e5_v8?0l` | lies between data placed in this file | 7 functions (`-[MusicWindowController windowGainedFocus]`, `-[MusicWindowController prepareMusViewForStudioView]`, …) | 3 pointers: +0x10 function `___copy_helper_block_e8_32o`; +0x18 function `___destroy_helper_block_e8_32o`; +0x20 string `v8@?0` |
+| `0x1028cde50` | ≤ 32 | `__DATA_CONST,__const` | block data | hidden | `___block_descriptor_34_e5_v8?0l` | lies between data placed in this file | 2 functions (`-[MusicWindowController windowDidBecomeMain:]`, `ftool::HyperscribeTool::DoToolInitHandler`) | 2 pointers: +0x10 string `v8@?0`; +0x18 address `0x100c1b5ed` in __TEXT,__objc_classname |
+| `0x1028cde70` | 72 | `__DATA_CONST,__const` | vtable | hidden | `vtable for boost::detail::sp_counted_impl_pd<boost::signals2::detail::signal_impl<void (BroadcastType, void*), boost::signals2::optional_last_value<void>, int, std::__1::less<int>, boost::function<void (BroadcastType, void*)>, boost::function<void (boost::signals2::connection const&, BroadcastType, void*)>, boost::signals2::mutex>::invocation_state*, boost::detail::sp_ms_deleter<boost::signals2::detail::signal_impl<void (BroadcastType, void*), boost::signals2::optional_last_value<void>, int, std::__1::less<int>, boost::function<void (BroadcastType, void*)>, boost::function<void (boost::signals2::connection const&, BroadcastType, void*)>, boost::signals2::mutex>::invocation_state>>` | used by code in this file only | 3 functions (`boost::detail::shared_count::shared_count<boost::signals2::detail::signal_impl<void`, `boost::detail::sp_counted_impl_pd<boost::signals2::detail::signal_impl<void`, …) | 1 group, 7 slots; see Classes |
+| `0x1028cdeb8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for boost::detail::sp_counted_impl_pd<boost::signals2::detail::signal_impl<void (BroadcastType, void*), boost::signals2::optional_last_value<void>, int, std::__1::less<int>, boost::function<void (BroadcastType, void*)>, boost::function<void (boost::signals2::connection const&, BroadcastType, void*)>, boost::signals2::mutex>::invocation_state*, boost::detail::sp_ms_deleter<boost::signals2::detail::signal_impl<void (BroadcastType, void*), boost::signals2::optional_last_value<void>, int, std::__1::less<int>, boost::function<void (BroadcastType, void*)>, boost::function<void (boost::signals2::connection const&, BroadcastType, void*)>, boost::signals2::mutex>::invocation_state>>` | lies between data placed in this file |  | single base: `boost::detail::sp_counted_base` (public) |
+| `0x1028cded0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for boost::detail::sp_ms_deleter<boost::signals2::detail::signal_impl<void (BroadcastType, void*), boost::signals2::optional_last_value<void>, int, std::__1::less<int>, boost::function<void (BroadcastType, void*)>, boost::function<void (boost::signals2::connection const&, BroadcastType, void*)>, boost::signals2::mutex>::invocation_state>` | used by code in this file only | 1 function (`boost::detail::sp_counted_impl_pd<boost::signals2::detail::signal_impl<void`) | no base |
+| `0x1028cdee0` | 72 | `__DATA_CONST,__const` | vtable | hidden | `vtable for boost::detail::sp_counted_impl_p<boost::signals2::detail::grouped_list<int, std::__1::less<int>, boost::shared_ptr<boost::signals2::detail::connection_body<std::__1::pair<boost::signals2::detail::slot_meta_group, boost::optional<int>>, boost::signals2::slot<void (BroadcastType, void*), boost::function<void (BroadcastType, void*)>>, boost::signals2::mutex>>>>` | used by code in this file only | 1 function (`boost::detail::shared_count::shared_count<boost::signals2::detail::grouped_list<int, std::__1::less<int>, boost::shared_ptr<boost::signals2::detail::connection_body<std::__1::pair<boost::signals2::detail::slot_meta_group, boost::optional<int>>, boost::signals2::slot<void`) | 1 group, 7 slots; see Classes |
+| `0x1028cdf28` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for boost::detail::sp_counted_impl_p<boost::signals2::detail::grouped_list<int, std::__1::less<int>, boost::shared_ptr<boost::signals2::detail::connection_body<std::__1::pair<boost::signals2::detail::slot_meta_group, boost::optional<int>>, boost::signals2::slot<void (BroadcastType, void*), boost::function<void (BroadcastType, void*)>>, boost::signals2::mutex>>>>` | lies between data placed in this file |  | single base: `boost::detail::sp_counted_base` (public) |
+| `0x1028cdf40` | 72 | `__DATA_CONST,__const` | vtable | hidden | `vtable for boost::detail::sp_counted_impl_pd<boost::signals2::detail::connection_body<std::__1::pair<boost::signals2::detail::slot_meta_group, boost::optional<int>>, boost::signals2::slot<void (BroadcastType, void*), boost::function<void (BroadcastType, void*)>>, boost::signals2::mutex>*, boost::detail::sp_ms_deleter<boost::signals2::detail::connection_body<std::__1::pair<boost::signals2::detail::slot_meta_group, boost::optional<int>>, boost::signals2::slot<void (BroadcastType, void*), boost::function<void (BroadcastType, void*)>>, boost::signals2::mutex>>>` | used by code in this file only | 3 functions (`boost::detail::shared_count::shared_count<boost::signals2::detail::connection_body<std::__1::pair<boost::signals2::detail::slot_meta_group, boost::optional<int>>, boost::signals2::slot<void`, `boost::detail::sp_counted_impl_pd<boost::signals2::detail::connection_body<std::__1::pair<boost::signals2::detail::slot_meta_group, boost::optional<int>>, boost::signals2::slot<void`, …) | 1 group, 7 slots; see Classes |
+| `0x1028cdf88` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for boost::detail::sp_counted_impl_pd<boost::signals2::detail::connection_body<std::__1::pair<boost::signals2::detail::slot_meta_group, boost::optional<int>>, boost::signals2::slot<void (BroadcastType, void*), boost::function<void (BroadcastType, void*)>>, boost::signals2::mutex>*, boost::detail::sp_ms_deleter<boost::signals2::detail::connection_body<std::__1::pair<boost::signals2::detail::slot_meta_group, boost::optional<int>>, boost::signals2::slot<void (BroadcastType, void*), boost::function<void (BroadcastType, void*)>>, boost::signals2::mutex>>>` | lies between data placed in this file |  | single base: `boost::detail::sp_counted_base` (public) |
+| `0x1028cdfa0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for boost::detail::sp_ms_deleter<boost::signals2::detail::connection_body<std::__1::pair<boost::signals2::detail::slot_meta_group, boost::optional<int>>, boost::signals2::slot<void (BroadcastType, void*), boost::function<void (BroadcastType, void*)>>, boost::signals2::mutex>>` | used by code in this file only | 1 function (`boost::detail::sp_counted_impl_pd<boost::signals2::detail::connection_body<std::__1::pair<boost::signals2::detail::slot_meta_group, boost::optional<int>>, boost::signals2::slot<void`) | no base |
+| `0x1028cdfb0` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for boost::signals2::detail::connection_body<std::__1::pair<boost::signals2::detail::slot_meta_group, boost::optional<int>>, boost::signals2::slot<void (BroadcastType, void*), boost::function<void (BroadcastType, void*)>>, boost::signals2::mutex>` | used by code in this file only | 2 functions (`boost::signals2::detail::connection_body<std::__1::pair<boost::signals2::detail::slot_meta_group, boost::optional<int>>, boost::signals2::slot<void`, `boost::signals2::detail::connection_body<std::__1::pair<boost::signals2::detail::slot_meta_group, boost::optional<int>>, boost::signals2::slot<void`) | 1 group, 6 slots; see Classes |
+| `0x1028cdff0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for boost::signals2::detail::connection_body_base` | most functions of `boost::signals2::detail::connection_body_base` are here |  | no base |
+| `0x1028ce000` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for boost::signals2::detail::connection_body<std::__1::pair<boost::signals2::detail::slot_meta_group, boost::optional<int>>, boost::signals2::slot<void (BroadcastType, void*), boost::function<void (BroadcastType, void*)>>, boost::signals2::mutex>` | lies between data placed in this file |  | single base: `boost::signals2::detail::connection_body_base` (public) |
+| `0x1028ce018` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for boost::signals2::detail::connection_body_base` | lies between data placed in this file (other evidence, “virtual functions of `boost::signals2::detail::connection_body_base` are in this file”, pointed to range 635) | 6 functions (`boost::signals2::detail::connection_body<std::__1::pair<boost::signals2::detail::slot_meta_group, boost::optional<int>>, boost::signals2::slot<void`, `boost::signals2::detail::connection_body<std::__1::pair<boost::signals2::detail::slot_meta_group, boost::optional<int>>, boost::signals2::slot<void`, …) | 1 group, 6 slots; see Classes |
+| `0x1028ce058` | 72 | `__DATA_CONST,__const` | vtable | hidden | `vtable for boost::detail::sp_counted_impl_p<boost::signals2::slot<void (BroadcastType, void*), boost::function<void (BroadcastType, void*)>>>` | used by code in this file only | 1 function (`boost::detail::shared_count::shared_count<boost::signals2::slot<void`) | 1 group, 7 slots; see Classes |
+| `0x1028ce0a0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for boost::detail::sp_counted_impl_p<boost::signals2::slot<void (BroadcastType, void*), boost::function<void (BroadcastType, void*)>>>` | lies between data placed in this file |  | single base: `boost::detail::sp_counted_base` (public) |
+| `0x1028ce0b8` | ≤ 16 | `__DATA_CONST,__const` | function-local static | hidden | `void boost::function2<void, BroadcastType, void*>::assign_to<boost::_bi::bind_t<void, boost::_mfi::mf2<void, MCMListener, BroadcastType, void*>, boost::_bi::list3<boost::_bi::value<MCMListener*>, boost::arg<1>, boost::arg<2>>>>(boost::_bi::bind_t<void, boost::_mfi::mf2<void, MCMListener, BroadcastType, void*>, boost::_bi::list3<boost::_bi::value<MCMListener*>, boost::arg<1>, boost::arg<2>>>)::stored_vtable` | used by code in this file only | 1 function (`boost::enable_if_<!is_integral<boost::_bi::bind_t<void, boost::_mfi::mf2<void, MCMListener, BroadcastType, void*>, boost::_bi::list3<boost::_bi::value<MCMListener*>, boost::arg<1>, boost::arg<2>>>>::value, boost::function<void`) | 2 pointers: +0x0 function `boost::detail::function::functor_manager<boost::_bi::bind_t<void, boost::_mfi::mf2<void, MCMListener, BroadcastType, void*>, boost::_bi::list3<boost::_bi::value<MCMListener*>, boost::arg<1>, boost::arg<2>>>>::manage(boost::detail::function::function_buffer const&, boost::detail::function::function_buffer&, boost::detail::function::functor_manager_operation_type)`; +0x8 function `boost::detail::function::void_function_obj_invoker2<boost::_bi::bind_t<void, boost::_mfi::mf2<void, MCMListener, BroadcastType, void*>, boost::_bi::list3<boost::_bi::value<MCMListener*>, boost::arg<1>, boost::arg<2>>>, void, BroadcastType, void*>::invoke(boost::detail::function::function_buffer&, BroadcastType, void*)` |
+| `0x1028ce0c8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for boost::_bi::bind_t<void, boost::_mfi::mf2<void, MCMListener, BroadcastType, void*>, boost::_bi::list3<boost::_bi::value<MCMListener*>, boost::arg<1>, boost::arg<2>>>` | used by code in this file only | 1 function (`boost::detail::function::functor_manager<boost::_bi::bind_t<void, boost::_mfi::mf2<void, MCMListener, BroadcastType, void*>, boost::_bi::list3<boost::_bi::value<MCMListener*>, boost::arg<1>, boost::arg<2>>>>::manage`) | no base |
+| `0x102953a30` | ≤ 56 | `__DATA,__data` | function-local static | hidden | `FinVector<TableRow>::operator[](int)::dummy` | static in `FinVector<TableRow>::operator[](int)` | 1 function (`FinVector<TableRow>::operator[]`): write 8 at +0x0; write 16 at +0x8; write 16 at +0x18; write 8 at +0x28; write 4 at +0x30 |  |
+| `0x102953a68` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<TableRow>::operator[](int)::dummy` | static in `FinVector<TableRow>::operator[](int)` | 1 function (`FinVector<TableRow>::operator[]`) |  |
+| `0x10295c7a4` | ≤ 4 | `__DATA,__bss` | function-local static | file-local | `COREMIDI_OUT_DEV::TransmitPacketToOS(emidi::MIDIPACKET const&)::i` | static in `COREMIDI_OUT_DEV::TransmitPacketToOS(emidi::MIDIPACKET const&)` | 1 function (`COREMIDI_OUT_DEV::TransmitPacketToOS`): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x10295c7a8` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `__ZZ48+[FinCocoaPrintController sharedPrintController]E21sharedPrintController` | used only by code in this file | 2 functions (`+[FinCocoaPrintController sharedPrintController]`, `___48+[FinCocoaPrintController sharedPrintController]_block_invoke`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x10295c7b0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `__ZZ48+[FinCocoaPrintController sharedPrintController]E9onceToken` | used only by code in this file | 1 function (`+[FinCocoaPrintController sharedPrintController]`): read 8 at +0x0 | zero-filled |
+| `0x10295c7c0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusicWindowController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c7d0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusicWindowController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c7e0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusicWindowController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c7f0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusicWindowController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c800` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusicWindowController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c810` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusicWindowController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c820` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusicWindowController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c830` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusicWindowController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c840` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusicWindowController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c850` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusicWindowController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c860` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusicWindowController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c870` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusicWindowController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c880` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusicWindowController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c890` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusicWindowController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c8a0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusicWindowController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c8b0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusicWindowController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c8c0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusicWindowController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c8d0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusicWindowController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c8e0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusicWindowController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c8f0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusicWindowController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c900` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusicWindowController.mm`) | zero-filled |
+| `0x10295c918` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `DefWinBackgroundColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusicWindowController.mm`): write 8 at +0x0 | zero-filled |
+| `0x10295c920` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `DefPaperBackgroundColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusicWindowController.mm`): write 8 at +0x0 | zero-filled |
+| `0x10295c928` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusicWindowController.mm`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x10295c938` | ≤ 32 | `__DATA,__bss` | file-local static | file-local | `gUsableScreenBoxBeforeFullScreenMode` | used only by code in this file | 3 functions (`-[MusicWindow toggleFullScreen:]`, `-[MusicWindowController windowDidEnterFullScreen:]`, …): write 16 at +0x0; write 32 at +0x0; read 8 at +0x8; write 16 at +0x10; read 8 at +0x18 | zero-filled |
+| `0x10295c958` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `gMCMListener` | used only by code in this file | 1 function (`-[MusicWindowController windowDidLoad]`) | zero-filled |
+| `0x10295c960` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `__ZZ38-[MusicWindowController windowDidLoad]E24sIndividualCascadeAmount` | used only by code in this file | 1 function (`-[MusicWindowController windowDidLoad]`): read 16 at +0x0; write 8 at +0x0; write 8 at +0x8 | zero-filled |
+| `0x10295c970` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `__ZGVZ38-[MusicWindowController windowDidLoad]E24sIndividualCascadeAmount` | used only by code in this file | 1 function (`-[MusicWindowController windowDidLoad]`) | zero-filled |
+| `0x10295c980` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `__ZZ38-[MusicWindowController windowDidLoad]E16sNextCascadedLoc` | used only by code in this file | 1 function (`-[MusicWindowController windowDidLoad]`): read 16 at +0x0; write 16 at +0x0 | zero-filled |
+| `0x10295c990` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `__ZGVZ38-[MusicWindowController windowDidLoad]E16sNextCascadedLoc` | used only by code in this file | 1 function (`-[MusicWindowController windowDidLoad]`) | zero-filled |
+| `0x10295c998` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `__ZZ59-[MusicWindowController setScrollerForAction:forViewStyle:]E21defaultScrollSelector` | used only by code in this file | 1 function (`-[MusicWindowController setScrollerForAction:forViewStyle:]`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x10295c9a0` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `defaultWindowRect (.0.0)` | used only by code in this file | 2 functions (`+[MusicWindowController defaultWindowRect]`, `+[MusicWindowController setDefaultWindowRect:]`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x10295c9a8` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `defaultWindowRect (.0.1)` | used only by code in this file | 2 functions (`+[MusicWindowController defaultWindowRect]`, `+[MusicWindowController setDefaultWindowRect:]`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x10295c9b0` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `defaultWindowRect (.1.0)` | used only by code in this file | 2 functions (`+[MusicWindowController defaultWindowRect]`, `+[MusicWindowController setDefaultWindowRect:]`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x10295c9b8` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `defaultWindowRect (.1.1)` | used only by code in this file | 2 functions (`+[MusicWindowController defaultWindowRect]`, `+[MusicWindowController setDefaultWindowRect:]`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bbb5c4` | ≤ 4 | `__DATA,__common` | qualified variable | hidden | `UFinaleContextMenu::ContextMenuType` | used by code in this file only | 2 functions (`UFinaleContextMenu::DoFinaleContextMenu`, `UFinaleContextMenu::IFinaleContextMenu`): read 4 at +0x0 | zero-filled |
+| `0x102bbb5c8` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `MCMListener::refCount` | used by code in this file only | 2 functions (`-[MusicWindowController windowWillClose:]`, `MCMListener::AddListener`): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x102bbb5d0` | ≤ 16 | `__DATA,__common` | qualified variable | hidden | `MCMListener::connection` | used by code in this file only | 3 functions (`-[MusicWindowController windowWillClose:]`, `MCMListener::AddListener`, …): write 16 at +0x0 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `TString`
+
+Vtable `0x1028cd8b8`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `TCFType` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `TCFType::CopyDescription() const` | [9](009-FINFOCUS.CPP.md) |
+| 0 (0) | 1 | function `TCFType::GetRetainCount() const` | [9](009-FINFOCUS.CPP.md) |
+| 0 (0) | 2 | function `TCFType::Release()` | [9](009-FINFOCUS.CPP.md) |
+| 0 (0) | 3 | function `TCFType::Retain()` | [46](046-ENIGMAMIDI.CPP.md) |
+| 0 (0) | 4 | function `TString::~TString()` | [13](013-MusicWindowController.mm.md) |
+| 0 (0) | 5 | function `TString::~TString()` | [13](013-MusicWindowController.mm.md) |
+
+</details>
+### `TMutableString`
+
+Vtable `0x1028cd8f8`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `TString` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `TCFType::CopyDescription() const` | [9](009-FINFOCUS.CPP.md) |
+| 0 (0) | 1 | function `TCFType::GetRetainCount() const` | [9](009-FINFOCUS.CPP.md) |
+| 0 (0) | 2 | function `TCFType::Release()` | [9](009-FINFOCUS.CPP.md) |
+| 0 (0) | 3 | function `TCFType::Retain()` | [46](046-ENIGMAMIDI.CPP.md) |
+| 0 (0) | 4 | function `TMutableString::~TMutableString()` | [13](013-MusicWindowController.mm.md) |
+| 0 (0) | 5 | function `TMutableString::~TMutableString()` | [13](013-MusicWindowController.mm.md) |
+
+</details>
+### `COREMIDI_OUT_DEV`
+
+Vtable `0x1028cd968`, 96 bytes, 1 group(s), 10 slot(s). Typeinfo: single base: `MIDI_OUT_DEV` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `COREMIDI_OUT_DEV::~COREMIDI_OUT_DEV()` | [13](013-MusicWindowController.mm.md) |
+| 0 (0) | 1 | function `COREMIDI_OUT_DEV::~COREMIDI_OUT_DEV()` | [13](013-MusicWindowController.mm.md) |
+| 0 (0) | 2 | function `MIDI_DEV::GetMIDISystemID() const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 3 | function `MIDI_OUT_DEV::GetType()` | [13](013-MusicWindowController.mm.md) |
+| 0 (0) | 4 | function `COREMIDI_OUT_DEV::CheckConnection()` | [13](013-MusicWindowController.mm.md) |
+| 0 (0) | 5 | function `COREMIDI_OUT_DEV::TransmitPacketToOS(emidi::MIDIPACKET const&)` | [13](013-MusicWindowController.mm.md) |
+| 0 (0) | 6 | function `MIDI_OUT_DEV::LogKeyEvent(emidi::MIDIPACKET const&)` | [69](069-MDOUTDEV.CPP.md) |
+| 0 (0) | 7 | function `MIDI_OUT_DEV::TurnOffAllNotes()` | [69](069-MDOUTDEV.CPP.md) |
+| 0 (0) | 8 | function `MIDI_OUT_DEV::TurnOffLoggedNotes()` | [69](069-MDOUTDEV.CPP.md) |
+| 0 (0) | 9 | function `MIDI_OUT_DEV::SendNoteOffChannelMsg(bool)` | [69](069-MDOUTDEV.CPP.md) |
+
+</details>
+### `FCTreeControlItem`
+
+Vtable `0x1028cd9e0`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FCTreeControlItem::~FCTreeControlItem()` | [13](013-MusicWindowController.mm.md) |
+| 0 (0) | 1 | function `FCTreeControlItem::~FCTreeControlItem()` | [13](013-MusicWindowController.mm.md) |
+
+</details>
+### `boost::detail::sp_counted_impl_pd<boost::signals2::detail::signal_impl<void (BroadcastType, void*), boost::signals2::optional_last_value<void>, int, std::__1::less<int>, boost::function<void (BroadcastType, void*)>, boost::function<void (boost::signals2::connection const&, BroadcastType, void*)>, boost::signals2::mutex>::invocation_state*, boost::detail::sp_ms_deleter<boost::signals2::detail::signal_impl<void (BroadcastType, void*), boost::signals2::optional_last_value<void>, int, std::__1::less<int>, boost::function<void (BroadcastType, void*)>, boost::function<void (boost::signals2::connection const&, BroadcastType, void*)>, boost::signals2::mutex>::invocation_state>>`
+
+Vtable `0x1028cde70`, 72 bytes, 1 group(s), 7 slot(s). Typeinfo: single base: `boost::detail::sp_counted_base` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `boost::detail::sp_counted_impl_pd<boost::signals2::detail::signal_impl<void (BroadcastType, void*), boost::signals2::optional_last_value<void>, int, std::__1::less<int>, boost::function<void (BroadcastType, void*)>, boost::function<void (boost::signals2::connection const&, BroadcastType, void*)>, boost::signals2::mutex>::invocation_state*, boost::detail::sp_ms_deleter<boost::signals2::detail::signal_impl<void (BroadcastType, void*), boost::signals2::optional_last_value<void>, int, std::__1::less<int>, boost::function<void (BroadcastType, void*)>, boost::function<void (boost::signals2::connection const&, BroadcastType, void*)>, boost::signals2::mutex>::invocation_state>>::~sp_counted_impl_pd()` | [13](013-MusicWindowController.mm.md) |
+| 0 (0) | 1 | function `boost::detail::sp_counted_impl_pd<boost::signals2::detail::signal_impl<void (BroadcastType, void*), boost::signals2::optional_last_value<void>, int, std::__1::less<int>, boost::function<void (BroadcastType, void*)>, boost::function<void (boost::signals2::connection const&, BroadcastType, void*)>, boost::signals2::mutex>::invocation_state*, boost::detail::sp_ms_deleter<boost::signals2::detail::signal_impl<void (BroadcastType, void*), boost::signals2::optional_last_value<void>, int, std::__1::less<int>, boost::function<void (BroadcastType, void*)>, boost::function<void (boost::signals2::connection const&, BroadcastType, void*)>, boost::signals2::mutex>::invocation_state>>::~sp_counted_impl_pd()` | [13](013-MusicWindowController.mm.md) |
+| 0 (0) | 2 | function `boost::detail::sp_counted_impl_pd<boost::signals2::detail::signal_impl<void (BroadcastType, void*), boost::signals2::optional_last_value<void>, int, std::__1::less<int>, boost::function<void (BroadcastType, void*)>, boost::function<void (boost::signals2::connection const&, BroadcastType, void*)>, boost::signals2::mutex>::invocation_state*, boost::detail::sp_ms_deleter<boost::signals2::detail::signal_impl<void (BroadcastType, void*), boost::signals2::optional_last_value<void>, int, std::__1::less<int>, boost::function<void (BroadcastType, void*)>, boost::function<void (boost::signals2::connection const&, BroadcastType, void*)>, boost::signals2::mutex>::invocation_state>>::dispose()` | [13](013-MusicWindowController.mm.md) |
+| 0 (0) | 3 | function `boost::detail::sp_counted_base::destroy()` | [2](002-findata.cpp.md) |
+| 0 (0) | 4 | function `boost::detail::sp_counted_impl_pd<boost::signals2::detail::signal_impl<void (BroadcastType, void*), boost::signals2::optional_last_value<void>, int, std::__1::less<int>, boost::function<void (BroadcastType, void*)>, boost::function<void (boost::signals2::connection const&, BroadcastType, void*)>, boost::signals2::mutex>::invocation_state*, boost::detail::sp_ms_deleter<boost::signals2::detail::signal_impl<void (BroadcastType, void*), boost::signals2::optional_last_value<void>, int, std::__1::less<int>, boost::function<void (BroadcastType, void*)>, boost::function<void (boost::signals2::connection const&, BroadcastType, void*)>, boost::signals2::mutex>::invocation_state>>::get_deleter(std::type_info const&)` | [13](013-MusicWindowController.mm.md) |
+| 0 (0) | 5 | function `boost::detail::sp_counted_impl_pd<boost::signals2::detail::signal_impl<void (BroadcastType, void*), boost::signals2::optional_last_value<void>, int, std::__1::less<int>, boost::function<void (BroadcastType, void*)>, boost::function<void (boost::signals2::connection const&, BroadcastType, void*)>, boost::signals2::mutex>::invocation_state*, boost::detail::sp_ms_deleter<boost::signals2::detail::signal_impl<void (BroadcastType, void*), boost::signals2::optional_last_value<void>, int, std::__1::less<int>, boost::function<void (BroadcastType, void*)>, boost::function<void (boost::signals2::connection const&, BroadcastType, void*)>, boost::signals2::mutex>::invocation_state>>::get_local_deleter(std::type_info const&)` | [13](013-MusicWindowController.mm.md) |
+| 0 (0) | 6 | function `boost::detail::sp_counted_impl_pd<boost::signals2::detail::signal_impl<void (BroadcastType, void*), boost::signals2::optional_last_value<void>, int, std::__1::less<int>, boost::function<void (BroadcastType, void*)>, boost::function<void (boost::signals2::connection const&, BroadcastType, void*)>, boost::signals2::mutex>::invocation_state*, boost::detail::sp_ms_deleter<boost::signals2::detail::signal_impl<void (BroadcastType, void*), boost::signals2::optional_last_value<void>, int, std::__1::less<int>, boost::function<void (BroadcastType, void*)>, boost::function<void (boost::signals2::connection const&, BroadcastType, void*)>, boost::signals2::mutex>::invocation_state>>::get_untyped_deleter()` | [13](013-MusicWindowController.mm.md) |
+
+</details>
+### `boost::detail::sp_counted_impl_p<boost::signals2::detail::grouped_list<int, std::__1::less<int>, boost::shared_ptr<boost::signals2::detail::connection_body<std::__1::pair<boost::signals2::detail::slot_meta_group, boost::optional<int>>, boost::signals2::slot<void (BroadcastType, void*), boost::function<void (BroadcastType, void*)>>, boost::signals2::mutex>>>>`
+
+Vtable `0x1028cdee0`, 72 bytes, 1 group(s), 7 slot(s). Typeinfo: single base: `boost::detail::sp_counted_base` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `boost::detail::sp_counted_impl_p<boost::signals2::detail::grouped_list<int, std::__1::less<int>, boost::shared_ptr<boost::signals2::detail::connection_body<std::__1::pair<boost::signals2::detail::slot_meta_group, boost::optional<int>>, boost::signals2::slot<void (BroadcastType, void*), boost::function<void (BroadcastType, void*)>>, boost::signals2::mutex>>>>::~sp_counted_impl_p()` | [13](013-MusicWindowController.mm.md) |
+| 0 (0) | 1 | function `boost::detail::sp_counted_impl_p<boost::signals2::detail::grouped_list<int, std::__1::less<int>, boost::shared_ptr<boost::signals2::detail::connection_body<std::__1::pair<boost::signals2::detail::slot_meta_group, boost::optional<int>>, boost::signals2::slot<void (BroadcastType, void*), boost::function<void (BroadcastType, void*)>>, boost::signals2::mutex>>>>::~sp_counted_impl_p()` | [13](013-MusicWindowController.mm.md) |
+| 0 (0) | 2 | function `boost::detail::sp_counted_impl_p<boost::signals2::detail::grouped_list<int, std::__1::less<int>, boost::shared_ptr<boost::signals2::detail::connection_body<std::__1::pair<boost::signals2::detail::slot_meta_group, boost::optional<int>>, boost::signals2::slot<void (BroadcastType, void*), boost::function<void (BroadcastType, void*)>>, boost::signals2::mutex>>>>::dispose()` | [13](013-MusicWindowController.mm.md) |
+| 0 (0) | 3 | function `boost::detail::sp_counted_base::destroy()` | [2](002-findata.cpp.md) |
+| 0 (0) | 4 | function `boost::detail::sp_counted_impl_p<boost::signals2::detail::grouped_list<int, std::__1::less<int>, boost::shared_ptr<boost::signals2::detail::connection_body<std::__1::pair<boost::signals2::detail::slot_meta_group, boost::optional<int>>, boost::signals2::slot<void (BroadcastType, void*), boost::function<void (BroadcastType, void*)>>, boost::signals2::mutex>>>>::get_deleter(std::type_info const&)` | [13](013-MusicWindowController.mm.md) |
+| 0 (0) | 5 | function `boost::detail::sp_counted_impl_p<boost::signals2::detail::grouped_list<int, std::__1::less<int>, boost::shared_ptr<boost::signals2::detail::connection_body<std::__1::pair<boost::signals2::detail::slot_meta_group, boost::optional<int>>, boost::signals2::slot<void (BroadcastType, void*), boost::function<void (BroadcastType, void*)>>, boost::signals2::mutex>>>>::get_local_deleter(std::type_info const&)` | [13](013-MusicWindowController.mm.md) |
+| 0 (0) | 6 | function `boost::detail::sp_counted_impl_p<boost::signals2::detail::grouped_list<int, std::__1::less<int>, boost::shared_ptr<boost::signals2::detail::connection_body<std::__1::pair<boost::signals2::detail::slot_meta_group, boost::optional<int>>, boost::signals2::slot<void (BroadcastType, void*), boost::function<void (BroadcastType, void*)>>, boost::signals2::mutex>>>>::get_untyped_deleter()` | [13](013-MusicWindowController.mm.md) |
+
+</details>
+### `boost::detail::sp_counted_impl_pd<boost::signals2::detail::connection_body<std::__1::pair<boost::signals2::detail::slot_meta_group, boost::optional<int>>, boost::signals2::slot<void (BroadcastType, void*), boost::function<void (BroadcastType, void*)>>, boost::signals2::mutex>*, boost::detail::sp_ms_deleter<boost::signals2::detail::connection_body<std::__1::pair<boost::signals2::detail::slot_meta_group, boost::optional<int>>, boost::signals2::slot<void (BroadcastType, void*), boost::function<void (BroadcastType, void*)>>, boost::signals2::mutex>>>`
+
+Vtable `0x1028cdf40`, 72 bytes, 1 group(s), 7 slot(s). Typeinfo: single base: `boost::detail::sp_counted_base` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `boost::detail::sp_counted_impl_pd<boost::signals2::detail::connection_body<std::__1::pair<boost::signals2::detail::slot_meta_group, boost::optional<int>>, boost::signals2::slot<void (BroadcastType, void*), boost::function<void (BroadcastType, void*)>>, boost::signals2::mutex>*, boost::detail::sp_ms_deleter<boost::signals2::detail::connection_body<std::__1::pair<boost::signals2::detail::slot_meta_group, boost::optional<int>>, boost::signals2::slot<void (BroadcastType, void*), boost::function<void (BroadcastType, void*)>>, boost::signals2::mutex>>>::~sp_counted_impl_pd()` | [13](013-MusicWindowController.mm.md) |
+| 0 (0) | 1 | function `boost::detail::sp_counted_impl_pd<boost::signals2::detail::connection_body<std::__1::pair<boost::signals2::detail::slot_meta_group, boost::optional<int>>, boost::signals2::slot<void (BroadcastType, void*), boost::function<void (BroadcastType, void*)>>, boost::signals2::mutex>*, boost::detail::sp_ms_deleter<boost::signals2::detail::connection_body<std::__1::pair<boost::signals2::detail::slot_meta_group, boost::optional<int>>, boost::signals2::slot<void (BroadcastType, void*), boost::function<void (BroadcastType, void*)>>, boost::signals2::mutex>>>::~sp_counted_impl_pd()` | [13](013-MusicWindowController.mm.md) |
+| 0 (0) | 2 | function `boost::detail::sp_counted_impl_pd<boost::signals2::detail::connection_body<std::__1::pair<boost::signals2::detail::slot_meta_group, boost::optional<int>>, boost::signals2::slot<void (BroadcastType, void*), boost::function<void (BroadcastType, void*)>>, boost::signals2::mutex>*, boost::detail::sp_ms_deleter<boost::signals2::detail::connection_body<std::__1::pair<boost::signals2::detail::slot_meta_group, boost::optional<int>>, boost::signals2::slot<void (BroadcastType, void*), boost::function<void (BroadcastType, void*)>>, boost::signals2::mutex>>>::dispose()` | [13](013-MusicWindowController.mm.md) |
+| 0 (0) | 3 | function `boost::detail::sp_counted_base::destroy()` | [2](002-findata.cpp.md) |
+| 0 (0) | 4 | function `boost::detail::sp_counted_impl_pd<boost::signals2::detail::connection_body<std::__1::pair<boost::signals2::detail::slot_meta_group, boost::optional<int>>, boost::signals2::slot<void (BroadcastType, void*), boost::function<void (BroadcastType, void*)>>, boost::signals2::mutex>*, boost::detail::sp_ms_deleter<boost::signals2::detail::connection_body<std::__1::pair<boost::signals2::detail::slot_meta_group, boost::optional<int>>, boost::signals2::slot<void (BroadcastType, void*), boost::function<void (BroadcastType, void*)>>, boost::signals2::mutex>>>::get_deleter(std::type_info const&)` | [13](013-MusicWindowController.mm.md) |
+| 0 (0) | 5 | function `boost::detail::sp_counted_impl_pd<boost::signals2::detail::connection_body<std::__1::pair<boost::signals2::detail::slot_meta_group, boost::optional<int>>, boost::signals2::slot<void (BroadcastType, void*), boost::function<void (BroadcastType, void*)>>, boost::signals2::mutex>*, boost::detail::sp_ms_deleter<boost::signals2::detail::connection_body<std::__1::pair<boost::signals2::detail::slot_meta_group, boost::optional<int>>, boost::signals2::slot<void (BroadcastType, void*), boost::function<void (BroadcastType, void*)>>, boost::signals2::mutex>>>::get_local_deleter(std::type_info const&)` | [13](013-MusicWindowController.mm.md) |
+| 0 (0) | 6 | function `boost::detail::sp_counted_impl_pd<boost::signals2::detail::connection_body<std::__1::pair<boost::signals2::detail::slot_meta_group, boost::optional<int>>, boost::signals2::slot<void (BroadcastType, void*), boost::function<void (BroadcastType, void*)>>, boost::signals2::mutex>*, boost::detail::sp_ms_deleter<boost::signals2::detail::connection_body<std::__1::pair<boost::signals2::detail::slot_meta_group, boost::optional<int>>, boost::signals2::slot<void (BroadcastType, void*), boost::function<void (BroadcastType, void*)>>, boost::signals2::mutex>>>::get_untyped_deleter()` | [13](013-MusicWindowController.mm.md) |
+
+</details>
+### `boost::signals2::detail::connection_body<std::__1::pair<boost::signals2::detail::slot_meta_group, boost::optional<int>>, boost::signals2::slot<void (BroadcastType, void*), boost::function<void (BroadcastType, void*)>>, boost::signals2::mutex>`
+
+Vtable `0x1028cdfb0`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `boost::signals2::detail::connection_body_base` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `boost::signals2::detail::connection_body<std::__1::pair<boost::signals2::detail::slot_meta_group, boost::optional<int>>, boost::signals2::slot<void (BroadcastType, void*), boost::function<void (BroadcastType, void*)>>, boost::signals2::mutex>::~connection_body()` | [13](013-MusicWindowController.mm.md) |
+| 0 (0) | 1 | function `boost::signals2::detail::connection_body<std::__1::pair<boost::signals2::detail::slot_meta_group, boost::optional<int>>, boost::signals2::slot<void (BroadcastType, void*), boost::function<void (BroadcastType, void*)>>, boost::signals2::mutex>::~connection_body()` | [13](013-MusicWindowController.mm.md) |
+| 0 (0) | 2 | function `boost::signals2::detail::connection_body<std::__1::pair<boost::signals2::detail::slot_meta_group, boost::optional<int>>, boost::signals2::slot<void (BroadcastType, void*), boost::function<void (BroadcastType, void*)>>, boost::signals2::mutex>::connected() const` | [13](013-MusicWindowController.mm.md) |
+| 0 (0) | 3 | function `boost::signals2::detail::connection_body<std::__1::pair<boost::signals2::detail::slot_meta_group, boost::optional<int>>, boost::signals2::slot<void (BroadcastType, void*), boost::function<void (BroadcastType, void*)>>, boost::signals2::mutex>::lock()` | [13](013-MusicWindowController.mm.md) |
+| 0 (0) | 4 | function `boost::signals2::detail::connection_body<std::__1::pair<boost::signals2::detail::slot_meta_group, boost::optional<int>>, boost::signals2::slot<void (BroadcastType, void*), boost::function<void (BroadcastType, void*)>>, boost::signals2::mutex>::unlock()` | [13](013-MusicWindowController.mm.md) |
+| 0 (0) | 5 | function `boost::signals2::detail::connection_body<std::__1::pair<boost::signals2::detail::slot_meta_group, boost::optional<int>>, boost::signals2::slot<void (BroadcastType, void*), boost::function<void (BroadcastType, void*)>>, boost::signals2::mutex>::release_slot() const` | [13](013-MusicWindowController.mm.md) |
+
+</details>
+### `boost::signals2::detail::connection_body_base`
+
+Vtable `0x1028ce018`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `boost::signals2::detail::connection_body_base::~connection_body_base()` | [635](635-after-last-initializer.md) |
+| 0 (0) | 1 | function `boost::signals2::detail::connection_body_base::~connection_body_base()` | [635](635-after-last-initializer.md) |
+| 0 (0) | 2 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 3 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 4 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 5 | external `___cxa_pure_virtual` |  |
+
+</details>
+### `boost::detail::sp_counted_impl_p<boost::signals2::slot<void (BroadcastType, void*), boost::function<void (BroadcastType, void*)>>>`
+
+Vtable `0x1028ce058`, 72 bytes, 1 group(s), 7 slot(s). Typeinfo: single base: `boost::detail::sp_counted_base` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `boost::detail::sp_counted_impl_p<boost::signals2::slot<void (BroadcastType, void*), boost::function<void (BroadcastType, void*)>>>::~sp_counted_impl_p()` | [13](013-MusicWindowController.mm.md) |
+| 0 (0) | 1 | function `boost::detail::sp_counted_impl_p<boost::signals2::slot<void (BroadcastType, void*), boost::function<void (BroadcastType, void*)>>>::~sp_counted_impl_p()` | [13](013-MusicWindowController.mm.md) |
+| 0 (0) | 2 | function `boost::detail::sp_counted_impl_p<boost::signals2::slot<void (BroadcastType, void*), boost::function<void (BroadcastType, void*)>>>::dispose()` | [13](013-MusicWindowController.mm.md) |
+| 0 (0) | 3 | function `boost::detail::sp_counted_base::destroy()` | [2](002-findata.cpp.md) |
+| 0 (0) | 4 | function `boost::detail::sp_counted_impl_p<boost::signals2::slot<void (BroadcastType, void*), boost::function<void (BroadcastType, void*)>>>::get_deleter(std::type_info const&)` | [13](013-MusicWindowController.mm.md) |
+| 0 (0) | 5 | function `boost::detail::sp_counted_impl_p<boost::signals2::slot<void (BroadcastType, void*), boost::function<void (BroadcastType, void*)>>>::get_local_deleter(std::type_info const&)` | [13](013-MusicWindowController.mm.md) |
+| 0 (0) | 6 | function `boost::detail::sp_counted_impl_p<boost::signals2::slot<void (BroadcastType, void*), boost::function<void (BroadcastType, void*)>>>::get_untyped_deleter()` | [13](013-MusicWindowController.mm.md) |
+
+</details>

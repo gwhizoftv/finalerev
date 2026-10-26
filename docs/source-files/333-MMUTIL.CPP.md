@@ -13,6 +13,9 @@
 | Linkage | hidden 55, file-local 9 |
 | Main owners | (unqualified) 24, `FinVector<BeatObjectListElement>` 7, `std::__1` 7, `FinVector<SSREBARLOGELEM>` 5, `TGRAF` 5 |
 | Cold parts at the end of the code | 7 (252 bytes) |
+| Data placed here | 35 objects: file-local static 25, function-local static 1, guard variable 1, typeinfo 3, typeinfo name 2, vtable 3 |
+| Data bytes | 225 exact, plus at most 448 more |
+| Exception tables | 25 (1,740 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -89,7 +92,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b141d4` | 36 | cold clone | file-local | `MMReBarMusic(FINREGION&, unsigned short, MMREBAR_REBEAMTYPE, MMREBAR_PADTYPE, MMREBAR_REDUCERESTSTYPE, MMREBAR_REDUCENOTESTYPE, MMREBAR_REBUILDCLEFLSTYPE, FinVector<SaveMeasDur> const*, MMREBAR_PRESERVEOVERFILLEDTYPE, MMREBAR_RESIZEWHOLERESTTYPE, MMREBAR_REFLOWBEATATTACHEDTYPE, MMREBAR_DOINGPASTETYPE) (.cold.1)`<br>part of `0x1005d2864` |
 | `0x100b141f8` | 36 | cold clone | file-local | `MMReBarMusic(FINREGION&, unsigned short, MMREBAR_REBEAMTYPE, MMREBAR_PADTYPE, MMREBAR_REDUCERESTSTYPE, MMREBAR_REDUCENOTESTYPE, MMREBAR_REBUILDCLEFLSTYPE, FinVector<SaveMeasDur> const*, MMREBAR_PRESERVEOVERFILLEDTYPE, MMREBAR_RESIZEWHOLERESTTYPE, MMREBAR_REFLOWBEATATTACHEDTYPE, MMREBAR_DOINGPASTETYPE) (.cold.2)`<br>part of `0x1005d2864` |
@@ -98,3 +101,88 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b14264` | 36 | cold clone | file-local | `PadRegionWithRests(FINREGION const&, bool) (.cold.1)`<br>part of `0x1005d62fc` |
 | `0x100b14288` | 36 | cold clone | file-local | `saveDestTgraf(short, short, short, short, TGRAF&, TGRAF&, bool, MMREBAR_REBUILDCLEFLSTYPE, MMREBAR_REDUCERESTSTYPE, MMREBAR_REDUCENOTESTYPE, int, MMREBAR_RESIZEWHOLERESTTYPE, MMREBAR_DOINGPASTETYPE) (.cold.1)`<br>part of `0x1005d6ec8` |
 | `0x100b142ac` | 36 | cold clone | file-local | `saveDestTgraf(short, short, short, short, TGRAF&, TGRAF&, bool, MMREBAR_REBUILDCLEFLSTYPE, MMREBAR_REDUCERESTSTYPE, MMREBAR_REDUCENOTESTYPE, int, MMREBAR_RESIZEWHOLERESTTYPE, MMREBAR_DOINGPASTETYPE) (.cold.2)`<br>part of `0x1005d6ec8` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10286b22e` | 29 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<SSREBARLOGELEM>` | most functions of `FinVector<SSREBARLOGELEM>` are here |  | `9FinVectorI14SSREBARLOGELEME` |
+| `0x10286b24b` | 36 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<BeatObjectListElement>` | most functions of `FinVector<BeatObjectListElement>` are here |  | `9FinVectorI21BeatObjectListElementE` |
+| `0x1028f2e00` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<SSREBARLOGELEM>` | used by code in this file only | 3 functions (`FinVector<SSREBARLOGELEM>::~FinVector`, `FinVector<SSREBARLOGELEM>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028f2e28` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<SSREBARLOGELEM>` | most functions of `FinVector<SSREBARLOGELEM>` are here |  | no base |
+| `0x1028f2e38` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ArticDefBase` | lies between data placed in this file (other evidence, “most functions of `ArticDefBase` are here”, pointed to range 582) | 48 functions (`ftool::ArticSelection::IsAutomaticPositionAboveEntry`, `ftool::DeleteSelectedArticulations`, …) | 1 group, 2 slots; see Classes |
+| `0x1028f2e58` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ArticDefBase` | lies between data placed in this file (other evidence, “most functions of `ArticDefBase` are here”, pointed to range 582) |  | no base |
+| `0x1028f2e68` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<BeatObjectListElement>` | virtual functions of `FinVector<BeatObjectListElement>` are in this file | 4 functions (`SetTimeSignature`, `MMReBarMusic`, …) | 1 group, 3 slots; see Classes |
+| `0x1028f2e90` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<BeatObjectListElement>` | most functions of `FinVector<BeatObjectListElement>` are here |  | no base |
+| `0x102958dd8` | ≤ 16 | `__DATA,__data` | function-local static | hidden | `FinVector<BeatObjectListElement>::operator[](int)::dummy` | static in `FinVector<BeatObjectListElement>::operator[](int)` | 1 function (`FinVector<BeatObjectListElement>::operator[]`): write 8 at +0x0; write 4 at +0x8 |  |
+| `0x102958de8` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<BeatObjectListElement>::operator[](int)::dummy` | static in `FinVector<BeatObjectListElement>::operator[](int)` | 1 function (`FinVector<BeatObjectListElement>::operator[]`) |  |
+| `0x102b79268` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMUTIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b79278` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMUTIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b79288` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMUTIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b79298` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMUTIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b792a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMUTIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b792b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMUTIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b792c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMUTIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b792d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMUTIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b792e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMUTIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b792f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMUTIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b79308` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMUTIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b79318` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMUTIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b79328` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMUTIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b79338` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMUTIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b79348` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMUTIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b79358` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMUTIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b79368` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMUTIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b79378` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMUTIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b79388` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMUTIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b79398` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMUTIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b793a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMUTIL.CPP`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b793b8` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMUTIL.CPP`) | zero-filled |
+| `0x102b793d0` | ≤ 32 | `__DATA,__bss` | file-local static | file-local | `SSRebarLog` | used only by code in this file | 3 functions (`MMReBarMusic`, `saveDestTgraf`, …): read 8 at +0x0; write 16 at +0x0; read 16 at +0x8; write 16 at +0x10 | zero-filled |
+| `0x102b793f0` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `DeleteMap` | used only by code in this file | 2 functions (`MMReBarMusic`, `__GLOBAL__sub_I_MMUTIL.CPP`): write 8 at +0x0; write 8 at +0x10 | zero-filled |
+| `0x102b79408` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `RebarLevel` | used only by code in this file | 2 functions (`MMReBarMusic`, `saveDestTgraf`): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `FinVector<SSREBARLOGELEM>`
+
+Vtable `0x1028f2e00`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<SSREBARLOGELEM>::~FinVector()` | [333](333-MMUTIL.CPP.md) |
+| 0 (0) | 1 | function `FinVector<SSREBARLOGELEM>::~FinVector()` | [333](333-MMUTIL.CPP.md) |
+| 0 (0) | 2 | function `FinVector<SSREBARLOGELEM>::SetSize(int)` | [333](333-MMUTIL.CPP.md) |
+
+</details>
+### `ArticDefBase`
+
+Vtable `0x1028f2e38`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `FinVector<BeatObjectListElement>`
+
+Vtable `0x1028f2e68`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<BeatObjectListElement>::~FinVector()` | [333](333-MMUTIL.CPP.md) |
+| 0 (0) | 1 | function `FinVector<BeatObjectListElement>::~FinVector()` | [333](333-MMUTIL.CPP.md) |
+| 0 (0) | 2 | function `FinVector<BeatObjectListElement>::SetSize(int)` | [333](333-MMUTIL.CPP.md) |
+
+</details>

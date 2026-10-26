@@ -13,6 +13,9 @@
 | Linkage | hidden 31, file-local 5 |
 | Main owners | `scoremerger::MergerDocInfo` 14, `KEYSATTRIB` 11, `std::__1` 4, `EPAGERANGE` 2, `KeysAttribTags` 2 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 6 objects: qualified variable 2, static member 1, typeinfo 1, typeinfo name 1, vtable 1 |
+| Data bytes | 79 exact, plus at most 104 more |
+| Exception tables | 12 (384 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -56,3 +59,33 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x1009fcba8` | 76 | library | file-local | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(KEYSATTRIB&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(KEYSATTRIB&, MarkupElement const&)>, void*>>>>::~unique_ptr()` |
 | `0x1009fcbf4` | 128 | library | file-local | `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::operator()(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` |
 | `0x1009fcc74` | 184 | static initializer | file-local | `__GLOBAL__sub_I_KeysAttribMarkup.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10287919e` | 31 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for scoremerger::MergerDocInfo` | most functions of `scoremerger::MergerDocInfo` are here |  | `N11scoremerger13MergerDocInfoE` |
+| `0x10290ef38` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for scoremerger::MergerDocInfo` | virtual functions of `scoremerger::MergerDocInfo` are in this file | 7 functions (`std::__1::vector<scoremerger::MergerDocInfo, std::__1::allocator<scoremerger::MergerDocInfo>>::push_back`, `std::__1::vector<scoremerger::MergerDocInfo, std::__1::allocator<scoremerger::MergerDocInfo>>::__construct_one_at_end<scoremerger::MergerDocInfo const&>`, …) | 1 group, 2 slots; see Classes |
+| `0x10290ef58` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for scoremerger::MergerDocInfo` | most functions of `scoremerger::MergerDocInfo` are here |  | no base |
+| `0x102bc7658` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `KEYSATTRIB::markupReader` | most functions of `KEYSATTRIB` are here | 3 functions (`MarkupReaderForTagBase::PopulateMoveMapsForAllTags`, `KEYSATTRIB::CreateKeysAttrib`, …) | zero-filled |
+| `0x102bc76a0` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `KeysAttribTags::instance` | used by code in this file only | 1 function (`KeysAttribTags::GetInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bc76a8` | ≤ 24 | `__DATA,__common` | static member | hidden | `KEYSATTRIB::m_markupMap` | used by code in this file only | 2 functions (`KEYSATTRIB::GetKeysAttribSetterFromTag`, `__GLOBAL__sub_I_KeysAttribMarkup.cpp`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `scoremerger::MergerDocInfo`
+
+Vtable `0x10290ef38`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `scoremerger::MergerDocInfo::~MergerDocInfo()` | [593](593-KeysAttribMarkup.cpp.md) |
+| 0 (0) | 1 | function `scoremerger::MergerDocInfo::~MergerDocInfo()` | [593](593-KeysAttribMarkup.cpp.md) |
+
+</details>

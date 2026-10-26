@@ -13,6 +13,10 @@
 | Linkage | hidden 47, file-local 30 |
 | Main owners | (unqualified) 41, `SynchroScrollView` 11, `ACTIVEFONT` 5, `FinVector<ENIGMAFILE>` 5, `FinaleHelpFolderNotFoundTest` 4 |
 | Cold parts at the end of the code | 5 (268 bytes) |
+| Data placed here | 69 objects: file-local static 59, function-local static 2, global 1, guard variable 1, typeinfo 2, typeinfo name 2, vtable 2 |
+| Data bytes | 176 exact, plus at most 1,352 more |
+| Exception tables | 33 (1,288 bytes) |
+| Objective-C metadata | `SynchroScrollView` 6 |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -102,10 +106,117 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b076f0` | 80 | cold clone | file-local | `SaveFinaleFile(ENIGMAFILE&, bool, FolderSpec const*, bool, bool*, bool, bool) (.cold.1)`<br>part of `0x100094e1c` |
 | `0x100b07740` | 36 | cold clone | file-local | `SaveFinaleFile(ENIGMAFILE&, bool, FolderSpec const*, bool, bool*, bool, bool) (.cold.2)`<br>part of `0x100094e1c` |
 | `0x100b07764` | 80 | cold clone | file-local | `SaveFinaleFile(ENIGMAFILE&, bool, FolderSpec const*, bool, bool*, bool, bool) (.cold.3)`<br>part of `0x100094e1c` |
 | `0x100b077b4` | 36 | cold clone | file-local | `SaveFinaleFile(ENIGMAFILE&, bool, FolderSpec const*, bool, bool*, bool, bool) (.cold.4)`<br>part of `0x100094e1c` |
 | `0x100b077d8` | 36 | cold clone | file-local | `SaveFile(ENIGMAFILE&) (.cold.1)`<br>part of `0x100097170` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x100c28224` | 31 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinaleHelpFolderNotFoundTest` | most functions of `FinaleHelpFolderNotFoundTest` are here |  | `28FinaleHelpFolderNotFoundTest` |
+| `0x100c28243` | 25 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<ENIGMAFILE>` | most functions of `FinVector<ENIGMAFILE>` are here |  | `9FinVectorI10ENIGMAFILEE` |
+| `0x1028cfde8` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleHelpFolderNotFoundTest` | used by code in this file only | 1 function (`FinaleHelpFolderNotFoundTest::FinaleHelpFolderNotFoundTest`) | 1 group, 3 slots; see Classes |
+| `0x1028cfe10` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleHelpFolderNotFoundTest` | most functions of `FinaleHelpFolderNotFoundTest` are here |  | single base: `Test` (public) |
+| `0x1028cfe28` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<ENIGMAFILE>` | virtual functions of `FinVector<ENIGMAFILE>` are in this file | 7 functions (`FinaleFileOpenDlg`, `FinVector<ENIGMAFILE>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028cfe50` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<ENIGMAFILE>` | most functions of `FinVector<ENIGMAFILE>` are here |  | no base |
+| `0x102953d50` | ≤ 8 | `__DATA,__data` | file-local static | file-local | `g_bUseExtensionsInSaveAs` | used only by code in this file | 2 functions (`SetUseExtensionsInSaveAs`, `GetUseExtensionsInSaveAs`): read 1 at +0x0; write 1 at +0x0 |  |
+| `0x102953d58` | ≤ 104 | `__DATA,__data` | function-local static | hidden | `FinVector<ENIGMAFILE>::operator[](int)::dummy` | static in `FinVector<ENIGMAFILE>::operator[](int)` | 1 function (`FinVector<ENIGMAFILE>::operator[]`) |  |
+| `0x102953dc0` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<ENIGMAFILE>::operator[](int)::dummy` | static in `FinVector<ENIGMAFILE>::operator[](int)` | 1 function (`FinVector<ENIGMAFILE>::operator[]`) |  |
+| `0x10295fe18` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `FinaleTagName` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINALEFILER.CPP`) | zero-filled |
+| `0x10295fe30` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `MappingsTagName` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINALEFILER.CPP`) | zero-filled |
+| `0x10295fe48` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `HeaderTagName` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINALEFILER.CPP`) | zero-filled |
+| `0x10295fe60` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `OptionsTagName` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINALEFILER.CPP`) | zero-filled |
+| `0x10295fe78` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `OthersTagName` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINALEFILER.CPP`) | zero-filled |
+| `0x10295fe90` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `DetailsTagName` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINALEFILER.CPP`) | zero-filled |
+| `0x10295fea8` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `EntriesTagName` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINALEFILER.CPP`) | zero-filled |
+| `0x10295fec0` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `TextsTagName` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINALEFILER.CPP`) | zero-filled |
+| `0x10295fed8` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `ContainerTagName` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINALEFILER.CPP`) | zero-filled |
+| `0x10295fef0` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `RootfilesTagName` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINALEFILER.CPP`) | zero-filled |
+| `0x10295ff08` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `RootfileTagName` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINALEFILER.CPP`) | zero-filled |
+| `0x10295ff20` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `MediaTypeAttribute` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINALEFILER.CPP`) | zero-filled |
+| `0x10295ff38` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `MediaTypeValue` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINALEFILER.CPP`) | zero-filled |
+| `0x10295ff50` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `FullPathAttribute` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINALEFILER.CPP`) | zero-filled |
+| `0x10295ff68` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `MidiMediaTypeValue` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINALEFILER.CPP`) | zero-filled |
+| `0x10295ff80` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `SmartMusicAudioMediaTypeValue` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINALEFILER.CPP`) | zero-filled |
+| `0x10295ff98` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `VersionAttribute` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINALEFILER.CPP`) | zero-filled |
+| `0x10295ffb0` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `MetaInfFolderName` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINALEFILER.CPP`) | zero-filled |
+| `0x10295ffc8` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `GraphicsFolderName` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINALEFILER.CPP`) | zero-filled |
+| `0x10295ffe0` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `PresetsFolderName` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINALEFILER.CPP`) | zero-filled |
+| `0x10295fff8` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `ZipCryptFileName` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINALEFILER.CPP`) | zero-filled |
+| `0x102960010` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `MidiFileName` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINALEFILER.CPP`) | zero-filled |
+| `0x102960028` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `SmartMusicAudioFileName` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINALEFILER.CPP`) | zero-filled |
+| `0x102960040` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `NotationMetadataFileName` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINALEFILER.CPP`) | zero-filled |
+| `0x102960058` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `MimetypeFileName` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINALEFILER.CPP`) | zero-filled |
+| `0x102960070` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `XmlDeclText` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINALEFILER.CPP`) | zero-filled |
+| `0x102960088` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `SmpMetadataFileName` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINALEFILER.CPP`) | zero-filled |
+| `0x1029600a0` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `ZipFileName` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINALEFILER.CPP`) | zero-filled |
+| `0x1029600b8` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `XmlFileName` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINALEFILER.CPP`) | zero-filled |
+| `0x1029600d0` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `RawSMAudioFileName` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINALEFILER.CPP`) | zero-filled |
+| `0x1029600e8` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `XmlNamespaceName` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINALEFILER.CPP`) | zero-filled |
+| `0x102960100` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `XmlNamespaceContainerValue` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINALEFILER.CPP`) | zero-filled |
+| `0x102960118` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `XmlNamespaceDataValue` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINALEFILER.CPP`) | zero-filled |
+| `0x102960130` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `XmlNamespaceNotationMetadataValue` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINALEFILER.CPP`) | zero-filled |
+| `0x102960148` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `PresetExt` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINALEFILER.CPP`) | zero-filled |
+| `0x102960160` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `MimetypeValue` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINALEFILER.CPP`) | zero-filled |
+| `0x102960178` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINALEFILER.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960188` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINALEFILER.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960198` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINALEFILER.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029601a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINALEFILER.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029601b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINALEFILER.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029601c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINALEFILER.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029601d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINALEFILER.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029601e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINALEFILER.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029601f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINALEFILER.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960208` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINALEFILER.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960218` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINALEFILER.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960228` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINALEFILER.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960238` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINALEFILER.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960248` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINALEFILER.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960258` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINALEFILER.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960268` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINALEFILER.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960278` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINALEFILER.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960288` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINALEFILER.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960298` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINALEFILER.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029602a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINALEFILER.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029602b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINALEFILER.CPP`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x1029602c8` | ≤ 1 | `__DATA,__bss` | file-local static | file-local | `DidOpenOrSaveAs` | used only by code in this file | 3 functions (`GetDidOpenOrSaveAs`, `SetDidOpenOrSaveAs`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x1029602c9` | ≤ 7 | `__DATA,__bss` | function-local static | file-local | `GetDefaultFile(ENIGMAFILE&, HFSUniStr255 const*, EFOLDER)::checkedFolder` | static in `GetDefaultFile(ENIGMAFILE&, HFSUniStr255 const*, EFOLDER)` | 1 function (`GetDefaultFile`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102bbb798` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleHelpFolderNotFoundInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_FINALEFILER.CPP`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `FinaleHelpFolderNotFoundTest`
+
+Vtable `0x1028cfde8`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleHelpFolderNotFoundTest::~FinaleHelpFolderNotFoundTest()` | [34](034-FINALEFILER.CPP.md) |
+| 0 (0) | 1 | function `FinaleHelpFolderNotFoundTest::~FinaleHelpFolderNotFoundTest()` | [34](034-FINALEFILER.CPP.md) |
+| 0 (0) | 2 | function `FinaleHelpFolderNotFoundTest::run(TestResult&)` | [34](034-FINALEFILER.CPP.md) |
+
+</details>
+### `FinVector<ENIGMAFILE>`
+
+Vtable `0x1028cfe28`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<ENIGMAFILE>::~FinVector()` | [34](034-FINALEFILER.CPP.md) |
+| 0 (0) | 1 | function `FinVector<ENIGMAFILE>::~FinVector()` | [34](034-FINALEFILER.CPP.md) |
+| 0 (0) | 2 | function `FinVector<ENIGMAFILE>::SetSize(int)` | [34](034-FINALEFILER.CPP.md) |
+
+</details>

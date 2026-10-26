@@ -13,6 +13,9 @@
 | Linkage | hidden 59, file-local 7 |
 | Main owners | `ftool` 10, `RestsDocumentFont` 7, `FCNoteTypeConverter` 7, (unqualified) 6, `FinVector<InstMeasRange>` 5 |
 | Cold parts at the end of the code | 10 (360 bytes) |
+| Data placed here | 49 objects: file-local static 24, function-local static 1, guard variable 1, qualified variable 2, typeinfo 7, typeinfo name 7, vtable 7 |
+| Data bytes | 688 exact, plus at most 464 more |
+| Exception tables | 16 (708 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -91,7 +94,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b19198` | 36 | cold clone | file-local | `RestsDocumentFont::realizeInstalledFont() (.cold.1)`<br>part of `0x1007c6e64` |
 | `0x100b191bc` | 36 | cold clone | file-local | `RestsDocumentFont::getCodePointForSymbolID(SymbolID) const (.cold.1)`<br>part of `0x1007c7064` |
@@ -103,3 +106,161 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b19294` | 36 | cold clone | file-local | `RestsDocumentFont::createNewCharGlyphInfo(SymbolID) const (.cold.5)`<br>part of `0x1007c71ec` |
 | `0x100b192b8` | 36 | cold clone | file-local | `RestsDocumentFont::createNewCharGlyphInfo(SymbolID) const (.cold.6)`<br>part of `0x1007c71ec` |
 | `0x100b192dc` | 36 | cold clone | file-local | `RestsDocumentFont::createNewCharGlyphInfo(SymbolID) const (.cold.7)`<br>part of `0x1007c71ec` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102870d77` | 20 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for RestsDocumentFont` | most functions of `RestsDocumentFont` are here |  | `17RestsDocumentFont` |
+| `0x102870d8b` | 71 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<RestsDocumentFont, std::__1::allocator<RestsDocumentFont>>` | most functions of `std::__1::__shared_ptr_emplace<RestsDocumentFont, std::__1::allocator<RestsDocumentFont>>` are here |  | `NSt3__120__shared_ptr_emplaceI17RestsDocumentFontNS_9allocat` |
+| `0x102870dd2` | 36 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<PercussionMIDIMapItem>` | most functions of `FinVector<PercussionMIDIMapItem>` are here |  | `9FinVectorI21PercussionMIDIMapItemE` |
+| `0x102870df6` | 16 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for InstMeasRange` | lies between data placed in this file (other evidence, “most functions of `InstMeasRange` are here”, pointed to range 72) |  | `13InstMeasRange` |
+| `0x102870e06` | 28 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<OldToNewCmper>` | most functions of `FinVector<OldToNewCmper>` are here |  | `9FinVectorI13OldToNewCmperE` |
+| `0x102870e22` | 33 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<NewLibInputMIDIMap>` | most functions of `FinVector<NewLibInputMIDIMap>` are here |  | `9FinVectorI18NewLibInputMIDIMapE` |
+| `0x102870e43` | 28 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<InstMeasRange>` | most functions of `FinVector<InstMeasRange>` are here |  | `9FinVectorI13InstMeasRangeE` |
+| `0x102900878` | 80 | `__DATA_CONST,__const` | vtable | hidden | `vtable for RestsDocumentFont` | used by code in this file only | 1 function (`RestsDocumentFont::createRestsDocumentFont`) | 1 group, 8 slots; see Classes |
+| `0x1029008c8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for RestsDocumentFont` | most functions of `RestsDocumentFont` are here |  | single base: `RealizedDocumentFont` (public) |
+| `0x1029008e0` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<RestsDocumentFont, std::__1::allocator<RestsDocumentFont>>` | used by code in this file only | 3 functions (`RestsDocumentFont::createRestsDocumentFont`, `std::__1::__shared_ptr_emplace<RestsDocumentFont, std::__1::allocator<RestsDocumentFont>>::~__shared_ptr_emplace`, …) | 1 group, 5 slots; see Classes |
+| `0x102900918` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<RestsDocumentFont, std::__1::allocator<RestsDocumentFont>>` | most functions of `std::__1::__shared_ptr_emplace<RestsDocumentFont, std::__1::allocator<RestsDocumentFont>>` are here |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x102900930` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<PercussionMIDIMapItem>` | used by code in this file only | 7 functions (`FinVector<PercussionMIDIMapItem>::~FinVector`, `FinVector<PercussionMIDIMapItem>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x102900958` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<PercussionMIDIMapItem>` | most functions of `FinVector<PercussionMIDIMapItem>` are here |  | no base |
+| `0x102900968` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for InstMeasRange` | used by code in this file only | 5 functions (`FCNoteTypeConverter::ApplyTransposition`, `FinVector<InstMeasRange>::operator[]`, …) | 1 group, 2 slots; see Classes |
+| `0x102900988` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for InstMeasRange` | lies between data placed in this file (other evidence, “most functions of `InstMeasRange` are here”, pointed to range 72) |  | no base |
+| `0x102900998` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<OldToNewCmper>` | used by code in this file only | 3 functions (`FinVector<OldToNewCmper>::~FinVector`, `FinVector<OldToNewCmper>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1029009c0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<OldToNewCmper>` | most functions of `FinVector<OldToNewCmper>` are here |  | no base |
+| `0x1029009d0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<NewLibInputMIDIMap>` | used by code in this file only | 3 functions (`FinVector<NewLibInputMIDIMap>::~FinVector`, `FinVector<NewLibInputMIDIMap>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1029009f8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<NewLibInputMIDIMap>` | most functions of `FinVector<NewLibInputMIDIMap>` are here |  | no base |
+| `0x102900a08` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<InstMeasRange>` | used by code in this file only | 3 functions (`FCNoteTypeConverter::ApplyTransposition`, `FinVector<InstMeasRange>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x102900a30` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<InstMeasRange>` | most functions of `FinVector<InstMeasRange>` are here |  | no base |
+| `0x1029597a0` | ≤ 24 | `__DATA,__data` | function-local static | hidden | `FinVector<InstMeasRange>::operator[](int)::dummy` | static in `FinVector<InstMeasRange>::operator[](int)` | 1 function (`FinVector<InstMeasRange>::operator[]`): write 16 at +0x0; write 8 at +0x8; write 8 at +0xe |  |
+| `0x1029597b8` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<InstMeasRange>::operator[](int)::dummy` | static in `FinVector<InstMeasRange>::operator[](int)` | 1 function (`FinVector<InstMeasRange>::operator[]`) |  |
+| `0x102b8fa00` | ≤ 4 | `__DATA,__bss` | qualified variable | file-local | `ftool::g_SuspendCount` | used only by code in this file | 1 function (`ftool::UpdateToolSuspendState`): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x102b8fa04` | ≤ 4 | `__DATA,__bss` | qualified variable | file-local | `ftool::g_SuspendState` | used only by code in this file | 3 functions (`ftool::UpdateToolSuspendState`, `ftool::ClearInitSuspendState`, …): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x102b8fa08` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PercussionConversion.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8fa18` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PercussionConversion.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8fa28` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PercussionConversion.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8fa38` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PercussionConversion.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8fa48` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PercussionConversion.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8fa58` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PercussionConversion.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8fa68` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PercussionConversion.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8fa78` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PercussionConversion.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8fa88` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PercussionConversion.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8fa98` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PercussionConversion.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8faa8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PercussionConversion.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8fab8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PercussionConversion.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8fac8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PercussionConversion.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8fad8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PercussionConversion.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8fae8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PercussionConversion.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8faf8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PercussionConversion.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8fb08` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PercussionConversion.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8fb18` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PercussionConversion.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8fb28` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PercussionConversion.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8fb38` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PercussionConversion.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8fb48` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PercussionConversion.CPP`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b8fb58` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PercussionConversion.CPP`) | zero-filled |
+| `0x102b8fb70` | ≤ 32 | `__DATA,__bss` | file-local static | file-local | `OldToNewCmperList` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PercussionConversion.CPP`): write 16 at +0x0; write 16 at +0x10 | zero-filled |
+| `0x102b8fb90` | ≤ 32 | `__DATA,__bss` | file-local static | file-local | `InputMIDIMaps` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PercussionConversion.CPP`): write 16 at +0x0; write 16 at +0x10 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `RestsDocumentFont`
+
+Vtable `0x102900878`, 80 bytes, 1 group(s), 8 slot(s). Typeinfo: single base: `RealizedDocumentFont` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `RestsDocumentFont::~RestsDocumentFont()` | [470](470-PercussionConversion.CPP.md) |
+| 0 (0) | 1 | function `RestsDocumentFont::~RestsDocumentFont()` | [470](470-PercussionConversion.CPP.md) |
+| 0 (0) | 2 | function `RealizedDocumentFont::getCharGlyphInfo(SymbolID)` | [237](237-InfoExpression.cpp.md) |
+| 0 (0) | 3 | function `RestsDocumentFont::init()` | [470](470-PercussionConversion.CPP.md) |
+| 0 (0) | 4 | function `RestsDocumentFont::realizeInstalledFont()` | [470](470-PercussionConversion.CPP.md) |
+| 0 (0) | 5 | function `RestsDocumentFont::getCodePointForSymbolID(SymbolID) const` | [470](470-PercussionConversion.CPP.md) |
+| 0 (0) | 6 | function `RealizedDocumentFont::getRawCharGlyphInfo(unsigned int) const` | [237](237-InfoExpression.cpp.md) |
+| 0 (0) | 7 | function `RestsDocumentFont::createNewCharGlyphInfo(SymbolID) const` | [470](470-PercussionConversion.CPP.md) |
+
+</details>
+### `std::__1::__shared_ptr_emplace<RestsDocumentFont, std::__1::allocator<RestsDocumentFont>>`
+
+Vtable `0x1029008e0`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<RestsDocumentFont, std::__1::allocator<RestsDocumentFont>>::~__shared_ptr_emplace()` | [470](470-PercussionConversion.CPP.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<RestsDocumentFont, std::__1::allocator<RestsDocumentFont>>::~__shared_ptr_emplace()` | [470](470-PercussionConversion.CPP.md) |
+| 0 (0) | 2 | function `std::__1::__shared_ptr_emplace<CharGlyphInfo, std::__1::allocator<CharGlyphInfo>>::__on_zero_shared()` | [89](089-ArticulationChar.cpp.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `FinVector<PercussionMIDIMapItem>`
+
+Vtable `0x102900930`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<PercussionMIDIMapItem>::~FinVector()` | [470](470-PercussionConversion.CPP.md) |
+| 0 (0) | 1 | function `FinVector<PercussionMIDIMapItem>::~FinVector()` | [470](470-PercussionConversion.CPP.md) |
+| 0 (0) | 2 | function `FinVector<PercussionMIDIMapItem>::SetSize(int)` | [470](470-PercussionConversion.CPP.md) |
+
+</details>
+### `InstMeasRange`
+
+Vtable `0x102900968`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `FinVector<OldToNewCmper>`
+
+Vtable `0x102900998`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<OldToNewCmper>::~FinVector()` | [470](470-PercussionConversion.CPP.md) |
+| 0 (0) | 1 | function `FinVector<OldToNewCmper>::~FinVector()` | [470](470-PercussionConversion.CPP.md) |
+| 0 (0) | 2 | function `FinVector<OldToNewCmper>::SetSize(int)` | [470](470-PercussionConversion.CPP.md) |
+
+</details>
+### `FinVector<NewLibInputMIDIMap>`
+
+Vtable `0x1029009d0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<NewLibInputMIDIMap>::~FinVector()` | [470](470-PercussionConversion.CPP.md) |
+| 0 (0) | 1 | function `FinVector<NewLibInputMIDIMap>::~FinVector()` | [470](470-PercussionConversion.CPP.md) |
+| 0 (0) | 2 | function `FinVector<NewLibInputMIDIMap>::SetSize(int)` | [470](470-PercussionConversion.CPP.md) |
+
+</details>
+### `FinVector<InstMeasRange>`
+
+Vtable `0x102900a08`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<InstMeasRange>::~FinVector()` | [470](470-PercussionConversion.CPP.md) |
+| 0 (0) | 1 | function `FinVector<InstMeasRange>::~FinVector()` | [470](470-PercussionConversion.CPP.md) |
+| 0 (0) | 2 | function `FinVector<InstMeasRange>::SetSize(int)` | [470](470-PercussionConversion.CPP.md) |
+
+</details>

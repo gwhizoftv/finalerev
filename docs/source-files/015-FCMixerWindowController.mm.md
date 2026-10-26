@@ -13,6 +13,10 @@
 | Linkage | hidden 25, file-local 89 |
 | Main owners | `FCMixerDialView` 23, `FCMixerSliderView` 21, (unqualified) 17, `FCMixerWindowController` 17, `FCMixerMeterView` 14 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 51 objects: file-local static 25, global 20, typeinfo 3, typeinfo name 1, vtable 2 |
+| Data bytes | 176 exact, plus at most 536 more |
+| Exception tables | 4 (256 bytes) |
+| Objective-C metadata | `FCMixerMeterView` 14, `FCMixerSliderView` 12, `FCMixerDialView` 11, `ToolTip` 7, `FCMixerWindowController` 6, `FCResponder` 4, `FCMixerPatchCell` 4, `FCMixerPopupButtonCell` 4, `ToolTipTextField` 4 |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -134,3 +138,95 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x10003f608` | 200 | constructor | hidden | `UMidiPatchGroup::UMidiPatchGroup()` |
 | `0x10003f6d0` | 120 | C++ function | file-local | `RotatePoint(CGPoint, CGPoint, float)` |
 | `0x10003f748` | 552 | static initializer | file-local | `__GLOBAL__sub_I_FCMixerWindowController.mm` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x100c26f07` | 16 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinTrackMouse` | most functions of `FinTrackMouse` are here |  | `13FinTrackMouse` |
+| `0x1028ce248` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinTrackMouse` | used by code in this file only | 1 function (`FinTrackMouse::FinTrackMouse`) | 1 group, 6 slots; see Classes |
+| `0x1028ce288` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for TM_MENU_DATA` | virtual functions of `TM_MENU_DATA` are in this file | 3 functions (`TM_MENU_DATA::TM_MENU_DATA`, `TM_MENU_DATA::Clone`, …) | 1 group, 3 slots; see Classes |
+| `0x1028ce2b0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinTrackMouse` | most functions of `FinTrackMouse` are here |  | no base |
+| `0x1028ce2c0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for TM_DATA` | lies between data placed in this file |  | no base |
+| `0x1028ce2d0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for TM_MENU_DATA` | most functions of `TM_MENU_DATA` are here |  | single base: `TM_DATA` (public) |
+| `0x10295c9c0` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `TrackingMouse` | used only by code in this file | 2 functions (`TrackMouseGuts`, `FinTrackMouse::TrackMouse`): write 1 at +0x0 | zero-filled |
+| `0x10295c9c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCMixerWindowController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c9d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCMixerWindowController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c9e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCMixerWindowController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c9f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCMixerWindowController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295ca08` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCMixerWindowController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295ca18` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCMixerWindowController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295ca28` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCMixerWindowController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295ca38` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCMixerWindowController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295ca48` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCMixerWindowController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295ca58` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCMixerWindowController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295ca68` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCMixerWindowController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295ca78` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCMixerWindowController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295ca88` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCMixerWindowController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295ca98` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCMixerWindowController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295caa8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCMixerWindowController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295cab8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCMixerWindowController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295cac8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCMixerWindowController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295cad8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCMixerWindowController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295cae8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCMixerWindowController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295caf8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCMixerWindowController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295cb08` | ≤ 26 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCMixerWindowController.mm`) | zero-filled |
+| `0x10295cb22` | ≤ 6 | `__DATA,__bss` | file-local static | file-local | `__ZZ38-[FCMixerWindowController meterTimer:]E11lastPlaying` | used only by code in this file | 1 function (`-[FCMixerWindowController meterTimer:]`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x10295cb28` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `__ZGVZ38-[FCMixerWindowController meterTimer:]E11lastPlaying` | used only by code in this file | 1 function (`-[FCMixerWindowController meterTimer:]`) | zero-filled |
+| `0x10295cb30` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `sharedToolTip` | used only by code in this file | 2 functions (`+[ToolTip setString:forEvent:]`, `+[ToolTip releaseSharedToolTip]`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bbb600` | ≤ 8 | `__DATA,__common` | global | hidden | `_fMeterList` | used by code in this file only | 3 functions (`-[FCMixerWindowController meterTimer:]`, `-[FCMixerMeterView awakeFromNib]`, …): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bbb608` | ≤ 8 | `__DATA,__common` | global | hidden | `_fVSliderImage` | used by code in this file only | 3 functions (`-[FCMixerSliderView awakeFromNib]`, `-[FCMixerSliderView dealloc]`, …): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bbb610` | ≤ 8 | `__DATA,__common` | global | hidden | `_fVSliderThumbImage` | used by code in this file only | 3 functions (`-[FCMixerSliderView awakeFromNib]`, `-[FCMixerSliderView dealloc]`, …): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bbb618` | ≤ 8 | `__DATA,__common` | global | hidden | `_fHSliderImage` | used by code in this file only | 3 functions (`-[FCMixerSliderView awakeFromNib]`, `-[FCMixerSliderView dealloc]`, …): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bbb620` | ≤ 8 | `__DATA,__common` | global | hidden | `_fHSliderThumbImage` | used by code in this file only | 3 functions (`-[FCMixerSliderView awakeFromNib]`, `-[FCMixerSliderView dealloc]`, …): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bbb628` | ≤ 8 | `__DATA,__common` | global | hidden | `_fMasterHMMinimumContent` | used by code in this file only | 2 functions (`-[FCMixerSliderView awakeFromNib]`, `-[FCMixerSliderView onValueChanged:]`): read 8 at +0x0 | zero-filled |
+| `0x102bbb630` | ≤ 8 | `__DATA,__common` | global | hidden | `_fHMMinimumContent` | used by code in this file only | 2 functions (`-[FCMixerSliderView awakeFromNib]`, `-[FCMixerSliderView onValueChanged:]`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bbb638` | ≤ 8 | `__DATA,__common` | global | hidden | `_fImageClientRefCount` | used by code in this file only | 3 functions (`-[FCMixerSliderView awakeFromNib]`, `-[FCMixerSliderView dealloc]`, …): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x102bbb640` | ≤ 8 | `__DATA,__common` | global | hidden | `_fStructureImages0` | used by code in this file only | 4 functions (`-[FCMixerDialView initialize]`, `-[FCMixerDialView dealloc]`, …): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bbb648` | ≤ 8 | `__DATA,__common` | global | hidden | `_fStructureImageClientRefCount0` | used by code in this file only | 1 function (`-[FCMixerDialView dealloc]`): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x102bbb650` | ≤ 8 | `__DATA,__common` | global | hidden | `_fHMMinimumContent0` | used by code in this file only | 3 functions (`-[FCMixerDialView dealloc]`, `-[FCMixerDialView saveHMMinimumContent]`, …): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bbb658` | ≤ 8 | `__DATA,__common` | global | hidden | `_fStructureImages1` | used by code in this file only | 2 functions (`-[FCMixerDialView initialize]`, `-[FCMixerDialView dealloc]`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bbb660` | ≤ 8 | `__DATA,__common` | global | hidden | `_fStructureImageClientRefCount1` | used by code in this file only | 1 function (`-[FCMixerDialView dealloc]`): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x102bbb668` | ≤ 8 | `__DATA,__common` | global | hidden | `_fHMMinimumContent1` | used by code in this file only | 3 functions (`-[FCMixerDialView dealloc]`, `-[FCMixerDialView saveHMMinimumContent]`, …): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bbb670` | ≤ 8 | `__DATA,__common` | global | hidden | `_fStructureImages2` | used by code in this file only | 2 functions (`-[FCMixerDialView initialize]`, `-[FCMixerDialView dealloc]`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bbb678` | ≤ 8 | `__DATA,__common` | global | hidden | `_fStructureImageClientRefCount2` | used by code in this file only | 1 function (`-[FCMixerDialView dealloc]`): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x102bbb680` | ≤ 8 | `__DATA,__common` | global | hidden | `_fHMMinimumContent2` | used by code in this file only | 3 functions (`-[FCMixerDialView dealloc]`, `-[FCMixerDialView saveHMMinimumContent]`, …): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bbb688` | ≤ 8 | `__DATA,__common` | global | hidden | `_fStructureImages3` | used by code in this file only | 2 functions (`-[FCMixerDialView initialize]`, `-[FCMixerDialView dealloc]`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bbb690` | ≤ 8 | `__DATA,__common` | global | hidden | `_fStructureImageClientRefCount3` | used by code in this file only | 1 function (`-[FCMixerDialView dealloc]`): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x102bbb698` | ≤ 8 | `__DATA,__common` | global | hidden | `_fHMMinimumContent3` | used by code in this file only | 3 functions (`-[FCMixerDialView dealloc]`, `-[FCMixerDialView saveHMMinimumContent]`, …): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `FinTrackMouse`
+
+Vtable `0x1028ce248`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinTrackMouse::~FinTrackMouse()` | [15](015-FCMixerWindowController.mm.md) |
+| 0 (0) | 1 | function `FinTrackMouse::~FinTrackMouse()` | [15](015-FCMixerWindowController.mm.md) |
+| 0 (0) | 2 | function `FinTrackMouse::TrackMouse(EHPOINT const&, TConstrainCode, bool)` | [15](015-FCMixerWindowController.mm.md) |
+| 0 (0) | 3 | function `FinTrackMouse::StartDrag()` | [15](015-FCMixerWindowController.mm.md) |
+| 0 (0) | 4 | function `FinTrackMouse::EndDrag()` | [15](015-FCMixerWindowController.mm.md) |
+| 0 (0) | 5 | function `FinTrackMouse::TrackCallBack()` | [15](015-FCMixerWindowController.mm.md) |
+
+</details>
+### `TM_MENU_DATA`
+
+Vtable `0x1028ce288`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `TM_DATA` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `TM_MENU_DATA::~TM_MENU_DATA()` | [15](015-FCMixerWindowController.mm.md) |
+| 0 (0) | 1 | function `TM_MENU_DATA::~TM_MENU_DATA()` | [15](015-FCMixerWindowController.mm.md) |
+| 0 (0) | 2 | function `TM_MENU_DATA::Clone() const` | [15](015-FCMixerWindowController.mm.md) |
+
+</details>

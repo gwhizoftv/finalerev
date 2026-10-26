@@ -13,6 +13,9 @@
 | Linkage | hidden 112, file-local 19 |
 | Main owners | `edraw::ArticDefDraw` 38, `std::__1` 31, (unqualified) 22, `LTGRAF` 6, `FinVector<AcciPosInfo>` 5 |
 | Cold parts at the end of the code | 26 (936 bytes) |
+| Data placed here | 35 objects: file-local static 22, function-local static 3, guard variable 2, typeinfo 3, typeinfo name 3, vtable 2 |
+| Data bytes | 211 exact, plus at most 560 more |
+| Exception tables | 33 (3,472 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -156,7 +159,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b1e5cc` | 36 | cold clone | file-local | `STGRAF::DrawEntry(short, short, bool, unsigned short, ENIGMASTATE const&, TIMESIG const&, EKeySig const&, NoteWidthCache&, BEAMINFO const*, double, ENTRYBOUNDRECTS*, edraw::Entry_Attached_Table*, StaffSpecRangeList const*) (.cold.1)`<br>part of `0x1009d8f10` |
 | `0x100b1e5f0` | 36 | cold clone | file-local | `STGRAF::DrawEntry(short, short, bool, unsigned short, ENIGMASTATE const&, TIMESIG const&, EKeySig const&, NoteWidthCache&, BEAMINFO const*, double, ENTRYBOUNDRECTS*, edraw::Entry_Attached_Table*, StaffSpecRangeList const*) (.cold.2)`<br>part of `0x1009d8f10` |
@@ -184,3 +187,76 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b1e908` | 36 | cold clone | file-local | `DrawLyric(TEXTRACK const&, double, double, short, short, LY_JUSTIFY, bool, LY_ALIGN, bool, short, short, int, short, short, FinVector<egraf::EOBJDATA>*, FinVector<LYRICBOUNDRECT>*, edraw::Lyric_Object*, EOBJID, bool, short, bool) (.cold.2)`<br>part of `0x1009e6084` |
 | `0x100b1e92c` | 36 | cold clone | file-local | `DrawHyphenDashes(double, double, double, double, TEXTSTYLE const&, bool, bool, bool) (.cold.1)`<br>part of `0x1009e6938` |
 | `0x100b1e950` | 36 | cold clone | file-local | `edraw::ArticDefDraw::CalcDynamicCenteringOffset_25_6(bool) const (.cold.1)`<br>part of `0x1009e6d7c` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102878f10` | 23 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edraw::ArticDefDraw` | most functions of `edraw::ArticDefDraw` are here |  | `N5edraw12ArticDefDrawE` |
+| `0x102878f27` | 26 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<AcciPosInfo>` | most functions of `FinVector<AcciPosInfo>` are here |  | `9FinVectorI11AcciPosInfoE` |
+| `0x102878f41` | 26 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<VerseNumber>` | most functions of `FinVector<VerseNumber>` are here |  | `9FinVectorI11VerseNumberE` |
+| `0x10290e940` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edraw::ArticDefDraw` | most functions of `edraw::ArticDefDraw` are here |  | single base: `ArticDefBase` (public) |
+| `0x10290e958` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<AcciPosInfo>` | used by code in this file only | 3 functions (`STGRAF::doAccidentals`, `FinVector<AcciPosInfo>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x10290e980` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<AcciPosInfo>` | most functions of `FinVector<AcciPosInfo>` are here |  | no base |
+| `0x10290e990` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<VerseNumber>` | used by code in this file only | 3 functions (`LTGRAF::DrawLyrics`, `FinVector<VerseNumber>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x10290e9b8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<VerseNumber>` | most functions of `FinVector<VerseNumber>` are here |  | no base |
+| `0x10295ab78` | ≤ 112 | `__DATA,__data` | function-local static | hidden | `FinVector<edraw::Articulation_Object>::operator[](int)::dummy` | static in `FinVector<edraw::Articulation_Object>::operator[](int)` | 1 function (`FinVector<edraw::Articulation_Object>::operator[]`): write 8 at +0x0; write 16 at +0x8; write 16 at +0x18; write 4 at +0x28; write 8 at +0x2c; write 2 at +0x34; … |  |
+| `0x10295abe8` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<edraw::Articulation_Object>::operator[](int)::dummy` | static in `FinVector<edraw::Articulation_Object>::operator[](int)` | 1 function (`FinVector<edraw::Articulation_Object>::operator[]`) |  |
+| `0x10295abf0` | ≤ 64 | `__DATA,__data` | function-local static | hidden | `FinVector<edraw::SlurSlice_Object>::operator[](int)::dummy` | static in `FinVector<edraw::SlurSlice_Object>::operator[](int)` | 1 function (`FinVector<edraw::SlurSlice_Object>::operator[]`): write 8 at +0x0; write 16 at +0x8; write 16 at +0x18; write 4 at +0x28; write 8 at +0x2c |  |
+| `0x10295ac30` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<edraw::SlurSlice_Object>::operator[](int)::dummy` | static in `FinVector<edraw::SlurSlice_Object>::operator[](int)` | 1 function (`FinVector<edraw::SlurSlice_Object>::operator[]`) |  |
+| `0x10295ac38` | ≤ 8 | `__DATA,__data` | function-local static | hidden | `FinVector<VerseNumber>::operator[](int)::dummy` | used by code in this file only | 1 function (`LTGRAF::DrawLyrics`): write 8 at +0x0 |  |
+| `0x102b9ad08` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EDRAW.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9ad18` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EDRAW.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9ad28` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EDRAW.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9ad38` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EDRAW.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9ad48` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EDRAW.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9ad58` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EDRAW.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9ad68` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EDRAW.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9ad78` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EDRAW.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9ad88` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EDRAW.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9ad98` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EDRAW.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9ada8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EDRAW.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9adb8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EDRAW.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9adc8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EDRAW.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9add8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EDRAW.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9ade8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EDRAW.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9adf8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EDRAW.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9ae08` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EDRAW.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9ae18` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EDRAW.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9ae28` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EDRAW.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9ae38` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EDRAW.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9ae48` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EDRAW.CPP`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b9ae58` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EDRAW.CPP`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `FinVector<AcciPosInfo>`
+
+Vtable `0x10290e958`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<AcciPosInfo>::~FinVector()` | [588](588-EDRAW.CPP.md) |
+| 0 (0) | 1 | function `FinVector<AcciPosInfo>::~FinVector()` | [588](588-EDRAW.CPP.md) |
+| 0 (0) | 2 | function `FinVector<AcciPosInfo>::SetSize(int)` | [588](588-EDRAW.CPP.md) |
+
+</details>
+### `FinVector<VerseNumber>`
+
+Vtable `0x10290e990`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<VerseNumber>::~FinVector()` | [588](588-EDRAW.CPP.md) |
+| 0 (0) | 1 | function `FinVector<VerseNumber>::~FinVector()` | [588](588-EDRAW.CPP.md) |
+| 0 (0) | 2 | function `FinVector<VerseNumber>::SetSize(int)` | [588](588-EDRAW.CPP.md) |
+
+</details>

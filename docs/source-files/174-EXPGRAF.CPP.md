@@ -13,6 +13,9 @@
 | Linkage | hidden 60, file-local 10 |
 | Main owners | `ExportEPUB` 18, `ExportGraphic` 17, (unqualified) 14, `ExportSVG` 11, `edlg` 3 |
 | Cold parts at the end of the code | 3 (108 bytes) |
+| Data placed here | 40 objects: file-local static 23, function-local static 1, global 1, qualified variable 1, typeinfo 6, typeinfo name 4, vtable 4 |
+| Data bytes | 578 exact, plus at most 460 more |
+| Exception tables | 37 (2,848 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -95,8 +98,139 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b0d148` | 36 | cold clone | file-local | `ExportGraphic::DrawCurrentPage() (.cold.1)`<br>part of `0x100310e48` |
 | `0x100b0d16c` | 36 | cold clone | file-local | `ExportGraphic::doExport(bool) (.cold.1)`<br>part of `0x1003113d4` |
 | `0x100b0d190` | 36 | cold clone | file-local | `ExportGraphic::doExport(bool) (.cold.2)`<br>part of `0x1003113d4` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102860927` | 16 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ExportGraphic` | most functions of `ExportGraphic` are here |  | `13ExportGraphic` |
+| `0x102860937` | 11 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ExportSVG` | most functions of `ExportSVG` are here |  | `9ExportSVG` |
+| `0x102860942` | 13 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ExportEPUB` | most functions of `ExportEPUB` are here |  | `10ExportEPUB` |
+| `0x10286094f` | 26 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for LineWriterWithIndention` | most functions of `LineWriterWithIndention` are here |  | `23LineWriterWithIndention` |
+| `0x1028e1618` | 112 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ExportGraphic` | virtual functions of `ExportGraphic` are in this file | 8 functions (`ExportGraphic::ExportGraphic`, `ExportEPUB::ExportEPUB`, …) | 1 group, 12 slots; see Classes |
+| `0x1028e1688` | 112 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ExportSVG` | used by code in this file only | 2 functions (`ExportSVG::ExportSVG`, `ExportEPUB::DrawCurrentPage`) | 1 group, 12 slots; see Classes |
+| `0x1028e16f8` | 112 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ExportEPUB` | virtual functions of `ExportEPUB` are in this file | 2 functions (`ExportEPUB::ExportEPUB`, `ExportEPUB::~ExportEPUB`) | 1 group, 12 slots; see Classes |
+| `0x1028e1768` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ExportGraphic` | most functions of `ExportGraphic` are here |  | no base |
+| `0x1028e1778` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ExportSVG` | most functions of `ExportSVG` are here |  | single base: `ExportGraphic` (public) |
+| `0x1028e1790` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for LineWriterWithIndention` | most functions of `LineWriterWithIndention` are here |  | no base |
+| `0x1028e17a0` | 56 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ExportEPUB` | most functions of `ExportEPUB` are here |  | multiple or virtual bases (2): `ExportGraphic` (public, offset 0), `LineWriterWithIndention` (public, offset 242) |
+| `0x1028e17d8` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinalethatLoadResourceTextFileToFinStringUTF8WorksTest` | used by code in this file only | 1 function (`FinalethatLoadResourceTextFileToFinStringUTF8WorksTest::FinalethatLoadResourceTextFileToFinStringUTF8WorksTest`) | 1 group, 3 slots; see Classes |
+| `0x1028e1800` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinalethatLoadResourceTextFileToFinStringUTF8WorksTest` | lies between data placed in this file (other evidence, “most functions of `FinalethatLoadResourceTextFileToFinStringUTF8WorksTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x1028e1818` | ≤ 16 | `__DATA_CONST,__const` | typeinfo | file-local | `typeinfo for $_0` | used only by code in this file | 1 function (``) | enum_type_info |
+| `0x102956970` | ≤ 4 | `__DATA,__data` | file-local static | file-local | `GraphicExportResolution` | used only by code in this file | 3 functions (`GetGraphicExportResolution`, `SetGraphicExportResolution`, …): read 2 at +0x0; write 2 at +0x0 |  |
+| `0x1029ed508` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXPGRAF.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ed518` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXPGRAF.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ed528` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXPGRAF.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ed538` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXPGRAF.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ed548` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXPGRAF.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ed558` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXPGRAF.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ed568` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXPGRAF.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ed578` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXPGRAF.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ed588` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXPGRAF.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ed598` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXPGRAF.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ed5a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXPGRAF.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ed5b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXPGRAF.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ed5c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXPGRAF.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ed5d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXPGRAF.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ed5e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXPGRAF.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ed5f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXPGRAF.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ed608` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXPGRAF.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ed618` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXPGRAF.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ed628` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXPGRAF.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ed638` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXPGRAF.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ed648` | ≤ 18 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXPGRAF.CPP`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x1029ed65a` | ≤ 6 | `__DATA,__bss` | file-local static | file-local | `GraphicsExportTransparentBackground` | used only by code in this file | 2 functions (`GetGraphicExportTransparentBackground`, `SetGraphicExportTransparentBackground`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x1029ed660` | ≤ 64 | `__DATA,__bss` | qualified variable | file-local | `edlg::gProgressInfo` | used only by code in this file | 3 functions (`edlg::ExportReportBoxProc`, `edlg::ExportGraphicsProgress`, …): read 16 at +0x0; write 16 at +0x0; write 32 at +0x0; read 8 at +0x10; write 8 at +0x10; read 16 at +0x18; … | zero-filled |
+| `0x1029ed6a0` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `edlg::ExportGraphicsProgress(ExportProgress, short, short, short, short, short)::nextProgressMillis` | static in `edlg::ExportGraphicsProgress(ExportProgress, short, short, short, short, short)` | 1 function (`edlg::ExportGraphicsProgress`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bbf1f8` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinalethatLoadResourceTextFileToFinStringUTF8WorksInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_EXPGRAF.CPP`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `ExportGraphic`
+
+Vtable `0x1028e1618`, 112 bytes, 1 group(s), 12 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `CommandOptionInterface<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::~CommandOptionInterface()` | [635](635-after-last-initializer.md) |
+| 0 (0) | 1 | function `CommandOptionInterface<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::~CommandOptionInterface()` | [635](635-after-last-initializer.md) |
+| 0 (0) | 2 | function `ExportGraphic::IsError(bool) const` | [174](174-EXPGRAF.CPP.md) |
+| 0 (0) | 3 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 4 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 5 | function `ExportGraphic::StartPage()` | [174](174-EXPGRAF.CPP.md) |
+| 0 (0) | 6 | function `ExportGraphic::DrawCurrentPage()` | [174](174-EXPGRAF.CPP.md) |
+| 0 (0) | 7 | function `ExportGraphic::EndPage()` | [174](174-EXPGRAF.CPP.md) |
+| 0 (0) | 8 | function `ExportGraphic::PagesLeft()` | [174](174-EXPGRAF.CPP.md) |
+| 0 (0) | 9 | function `ExportGraphic::CopyCFName() const` | [174](174-EXPGRAF.CPP.md) |
+| 0 (0) | 10 | function `ExportGraphic::SetupOffscreenBitmap()` | [174](174-EXPGRAF.CPP.md) |
+| 0 (0) | 11 | function `ExportGraphic::SetupScaledBoundRects()` | [174](174-EXPGRAF.CPP.md) |
+
+</details>
+### `ExportSVG`
+
+Vtable `0x1028e1688`, 112 bytes, 1 group(s), 12 slot(s). Typeinfo: single base: `ExportGraphic` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `ExportSVG::~ExportSVG()` | [174](174-EXPGRAF.CPP.md) |
+| 0 (0) | 1 | function `ExportSVG::~ExportSVG()` | [174](174-EXPGRAF.CPP.md) |
+| 0 (0) | 2 | function `ExportSVG::IsError(bool) const` | [174](174-EXPGRAF.CPP.md) |
+| 0 (0) | 3 | function `ExportSVG::OpenFile(EWND)` | [174](174-EXPGRAF.CPP.md) |
+| 0 (0) | 4 | function `ExportSVG::CloseFile()` | [174](174-EXPGRAF.CPP.md) |
+| 0 (0) | 5 | function `ExportSVG::StartPage()` | [174](174-EXPGRAF.CPP.md) |
+| 0 (0) | 6 | function `ExportSVG::DrawCurrentPage()` | [174](174-EXPGRAF.CPP.md) |
+| 0 (0) | 7 | function `ExportSVG::EndPage()` | [174](174-EXPGRAF.CPP.md) |
+| 0 (0) | 8 | function `ExportGraphic::PagesLeft()` | [174](174-EXPGRAF.CPP.md) |
+| 0 (0) | 9 | function `ExportGraphic::CopyCFName() const` | [174](174-EXPGRAF.CPP.md) |
+| 0 (0) | 10 | function `ExportGraphic::SetupOffscreenBitmap()` | [174](174-EXPGRAF.CPP.md) |
+| 0 (0) | 11 | function `ExportGraphic::SetupScaledBoundRects()` | [174](174-EXPGRAF.CPP.md) |
+
+</details>
+### `ExportEPUB`
+
+Vtable `0x1028e16f8`, 112 bytes, 1 group(s), 12 slot(s). Typeinfo: multiple or virtual bases (2): `ExportGraphic` (public, offset 0), `LineWriterWithIndention` (public, offset 242).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `ExportEPUB::~ExportEPUB()` | [174](174-EXPGRAF.CPP.md) |
+| 0 (0) | 1 | function `ExportEPUB::~ExportEPUB()` | [174](174-EXPGRAF.CPP.md) |
+| 0 (0) | 2 | function `ExportEPUB::IsError(bool) const` | [174](174-EXPGRAF.CPP.md) |
+| 0 (0) | 3 | function `ExportEPUB::OpenFile(EWND)` | [174](174-EXPGRAF.CPP.md) |
+| 0 (0) | 4 | function `ExportEPUB::CloseFile()` | [174](174-EXPGRAF.CPP.md) |
+| 0 (0) | 5 | function `ExportEPUB::StartPage()` | [174](174-EXPGRAF.CPP.md) |
+| 0 (0) | 6 | function `ExportEPUB::DrawCurrentPage()` | [174](174-EXPGRAF.CPP.md) |
+| 0 (0) | 7 | function `ExportEPUB::EndPage()` | [174](174-EXPGRAF.CPP.md) |
+| 0 (0) | 8 | function `ExportGraphic::PagesLeft()` | [174](174-EXPGRAF.CPP.md) |
+| 0 (0) | 9 | function `ExportGraphic::CopyCFName() const` | [174](174-EXPGRAF.CPP.md) |
+| 0 (0) | 10 | function `ExportGraphic::SetupOffscreenBitmap()` | [174](174-EXPGRAF.CPP.md) |
+| 0 (0) | 11 | function `ExportGraphic::SetupScaledBoundRects()` | [174](174-EXPGRAF.CPP.md) |
+
+</details>
+### `FinalethatLoadResourceTextFileToFinStringUTF8WorksTest`
+
+Vtable `0x1028e17d8`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinalethatLoadResourceTextFileToFinStringUTF8WorksTest::run(TestResult&)` | [174](174-EXPGRAF.CPP.md) |
+
+</details>

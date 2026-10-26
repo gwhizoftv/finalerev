@@ -13,6 +13,9 @@
 | Linkage | hidden 191, file-local 27 |
 | Main owners | `PlogueEngineGoverness` 144, (unqualified) 18, `std::__1` 6, `std::__1::__function` 5, `PlogueEngineGoverness::TryExecuteOpcodeState` 5 |
 | Cold parts at the end of the code | 16 (740 bytes) |
+| Data placed here | 74 objects: block data 4, file-local static 30, function-local static 6, guard variable 1, qualified variable 2, typeinfo 12, typeinfo name 12, vtable 7 |
+| Data bytes | 1,348 exact, plus at most 4,761 more |
+| Exception tables | 52 (2,000 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -243,7 +246,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b15b18` | 64 | cold clone | file-local | `TENTRY::allcross() const (.cold.1)`<br>part of `0x100634e00` |
 | `0x100b15b58` | 64 | cold clone | file-local | `PlogueEngineGoverness::LogAudioDeviceSet(int, int, bool) const (.cold.1)`<br>part of `0x10063ae5c` |
@@ -261,3 +264,189 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b15d90` | 36 | cold clone | file-local | `PlogueEngineGoverness::RequestReWirePlayToggle(bool) (.cold.1)`<br>part of `0x10063cf54` |
 | `0x100b15db4` | 36 | cold clone | file-local | `PlogueEngineGoverness::RequestReWireStop(bool) (.cold.1)`<br>part of `0x10063cfe8` |
 | `0x100b15dd8` | 36 | cold clone | file-local | `PlogueEngineGoverness::RequestReWireSeekMilliseconds(int, bool) (.cold.1)`<br>part of `0x10063d07c` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10286c0c3` | 39 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for CommandQueue<ReWireTransportEntry>` | most functions of `CommandQueue<ReWireTransportEntry>` are here |  | `12CommandQueueI20ReWireTransportEntryE` |
+| `0x10286c0ea` | 125 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_pointer<MIDIPlayList*, std::__1::shared_ptr<MIDIPlayList>::__shared_ptr_default_delete<MIDIPlayList, MIDIPlayList>, std::__1::allocator<MIDIPlayList>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_pointer<MIDIPlayList*, std::__1::shared_ptr<MIDIPlayList>::__shared_ptr_default_delete<MIDIPlayList, MIDIPlayList>, std::__1::allocator<MIDIPlayList>>` are here”, pointed to range 72) |  | `NSt3__120__shared_ptr_pointerIP12MIDIPlayListNS_10shared_ptr` |
+| `0x10286c167` | 74 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::shared_ptr<MIDIPlayList>::__shared_ptr_default_delete<MIDIPlayList, MIDIPlayList>` | lies between data placed in this file |  | `NSt3__110shared_ptrI12MIDIPlayListE27__shared_ptr_default_de` |
+| `0x10286c1b1` | 41 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::default_delete<MIDIPlayList>` | lies between data placed in this file |  | `NSt3__114default_deleteI12MIDIPlayListEE` |
+| `0x10286c1de` | 92 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__function::__func<PE_STATUS (*)(PE_ENGINE_OPCODE, void*, void*, int, int, int, float), std::__1::allocator<PE_STATUS (*)(PE_ENGINE_OPCODE, void*, void*, int, int, int, float)>, PE_STATUS (PE_ENGINE_OPCODE, void*, void*, int, int, int, float)>` | lies between data placed in this file |  | `NSt3__110__function6__funcIPF9PE_STATUS16PE_ENGINE_OPCODEPvS` |
+| `0x10286c23a` | 69 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__function::__base<PE_STATUS (PE_ENGINE_OPCODE, void*, void*, int, int, int, float)>` | lies between data placed in this file |  | `NSt3__110__function6__baseIF9PE_STATUS16PE_ENGINE_OPCODEPvS4` |
+| `0x10286c27f` | ≤ 1 | `__TEXT,__const` | qualified variable | file-local | `std::__1::piecewise_construct` | used only by code in this file | 1 function (`AudioDeviceErrorLogEntry<ahLibFConv::ahFile>::Create`) |  |
+| `0x10286c280` | 41 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for PE_STATUS (*)(PE_ENGINE_OPCODE, void*, void*, int, int, int, float)` | lies between data placed in this file |  | `PF9PE_STATUS16PE_ENGINE_OPCODEPvS1_iiifE` |
+| `0x10286c2a9` | 40 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for PE_STATUS (PE_ENGINE_OPCODE, void*, void*, int, int, int, float)` | lies between data placed in this file |  | `F9PE_STATUS16PE_ENGINE_OPCODEPvS1_iiifE` |
+| `0x10286c2d1` | 100 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<PlogueEngineGoverness::TryExecuteOpcodeState, std::__1::allocator<PlogueEngineGoverness::TryExecuteOpcodeState>>` | most functions of `std::__1::__shared_ptr_emplace<PlogueEngineGoverness::TryExecuteOpcodeState, std::__1::allocator<PlogueEngineGoverness::TryExecuteOpcodeState>>` are here |  | `NSt3__120__shared_ptr_emplaceIN21PlogueEngineGoverness21TryE` |
+| `0x10286c335` | 49 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for PlogueEngineGoverness::TryExecuteOpcodeState` | most functions of `PlogueEngineGoverness::TryExecuteOpcodeState` are here |  | `N21PlogueEngineGoverness21TryExecuteOpcodeStateE` |
+| `0x10286c366` | 76 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<std::__1::condition_variable, std::__1::allocator<std::__1::condition_variable>>` | most functions of `std::__1::__shared_ptr_emplace<std::__1::condition_variable, std::__1::allocator<std::__1::condition_variable>>` are here |  | `NSt3__120__shared_ptr_emplaceINS_18condition_variableENS_9al` |
+| `0x10286c3b2` | 50 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for AudioDeviceErrorLogEntry<ahLibFConv::ahFile>` | most functions of `AudioDeviceErrorLogEntry<ahLibFConv::ahFile>` are here |  | `24AudioDeviceErrorLogEntryIN10ahLibFConv6ahFileEE` |
+| `0x1028f52f8` | ≤ 32 | `__DATA_CONST,__const` | block data | file-local | `___block_literal_global` | used only by code in this file | 1 function (`PlogueEngineGoverness::hostOpcode`) | 3 pointers: +0x0 external `__NSConcreteGlobalBlock`; +0x10 function `invocation function for block in PlogueEngineGoverness::hostOpcode(PE_HOST_OPCODE, void*, void*, int, int, int, float, void*)`; +0x18 block data `___block_descriptor_32_e5_v8?0l` |
+| `0x1028f5318` | ≤ 32 | `__DATA_CONST,__const` | block data | file-local | `___block_literal_global.43` | used only by code in this file | 1 function (`PlogueEngineGoverness::hostOpcode`) | 3 pointers: +0x0 external `__NSConcreteGlobalBlock`; +0x10 function `invocation function for block in PlogueEngineGoverness::hostOpcode(PE_HOST_OPCODE, void*, void*, int, int, int, float, void*)`; +0x18 block data `___block_descriptor_32_e5_v8?0l` |
+| `0x1028f5338` | ≤ 32 | `__DATA_CONST,__const` | block data | file-local | `___block_literal_global.44` | used only by code in this file | 1 function (`PlogueEngineGoverness::hostOpcode`) | 3 pointers: +0x0 external `__NSConcreteGlobalBlock`; +0x10 function `invocation function for block in PlogueEngineGoverness::hostOpcode(PE_HOST_OPCODE, void*, void*, int, int, int, float, void*)`; +0x18 block data `___block_descriptor_32_e5_v8?0l` |
+| `0x1028f5358` | ≤ 32 | `__DATA_CONST,__const` | block data | hidden | `___block_descriptor_36_e5_v8?0l` | used by code in this file only | 1 function (`PlogueEngineGoverness::hostOpcode`) | 2 pointers: +0x10 string `v8@?0`; +0x18 address `0x100c1b5ed` in __TEXT,__objc_classname |
+| `0x1028f5378` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for CommandQueue<ReWireTransportEntry>` | used by code in this file only | 5 functions (`PlogueEngineGoverness::PlogueEngineGoverness`, `CommandQueue<ReWireTransportEntry>::~CommandQueue`, …) | 1 group, 2 slots; see Classes |
+| `0x1028f5398` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for CommandQueue<ReWireTransportEntry>` | most functions of `CommandQueue<ReWireTransportEntry>` are here |  | no base |
+| `0x1028f53a8` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_pointer<MIDIPlayList*, std::__1::shared_ptr<MIDIPlayList>::__shared_ptr_default_delete<MIDIPlayList, MIDIPlayList>, std::__1::allocator<MIDIPlayList>>` | used by code in this file only | 1 function (`PlogueEngineGoverness::BuildMIDIEventSource`) | 1 group, 5 slots; see Classes |
+| `0x1028f53e0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_pointer<MIDIPlayList*, std::__1::shared_ptr<MIDIPlayList>::__shared_ptr_default_delete<MIDIPlayList, MIDIPlayList>, std::__1::allocator<MIDIPlayList>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_pointer<MIDIPlayList*, std::__1::shared_ptr<MIDIPlayList>::__shared_ptr_default_delete<MIDIPlayList, MIDIPlayList>, std::__1::allocator<MIDIPlayList>>` are here”, pointed to range 72) |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x1028f53f8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::default_delete<MIDIPlayList>` | lies between data placed in this file |  | no base |
+| `0x1028f5408` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::shared_ptr<MIDIPlayList>::__shared_ptr_default_delete<MIDIPlayList, MIDIPlayList>` | used by code in this file only | 1 function (`std::__1::__shared_ptr_pointer<MIDIPlayList*, std::__1::shared_ptr<MIDIPlayList>::__shared_ptr_default_delete<MIDIPlayList, MIDIPlayList>, std::__1::allocator<MIDIPlayList>>::__get_deleter`) | single base: `std::__1::default_delete<MIDIPlayList>` (public) |
+| `0x1028f5420` | 88 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__function::__func<PE_STATUS (*)(PE_ENGINE_OPCODE, void*, void*, int, int, int, float), std::__1::allocator<PE_STATUS (*)(PE_ENGINE_OPCODE, void*, void*, int, int, int, float)>, PE_STATUS (PE_ENGINE_OPCODE, void*, void*, int, int, int, float)>` | used by code in this file only | 3 functions (`std::__1::function<PE_STATUS`, `std::__1::__function::__func<PE_STATUS`, …) | 1 group, 9 slots; see Classes |
+| `0x1028f5478` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__function::__base<PE_STATUS (PE_ENGINE_OPCODE, void*, void*, int, int, int, float)>` | lies between data placed in this file |  | no base |
+| `0x1028f5488` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__function::__func<PE_STATUS (*)(PE_ENGINE_OPCODE, void*, void*, int, int, int, float), std::__1::allocator<PE_STATUS (*)(PE_ENGINE_OPCODE, void*, void*, int, int, int, float)>, PE_STATUS (PE_ENGINE_OPCODE, void*, void*, int, int, int, float)>` | lies between data placed in this file |  | single base: `std::__1::__function::__base<PE_STATUS (PE_ENGINE_OPCODE, void*, void*, int, int, int, float)>` (public) |
+| `0x1028f54a0` | ≤ 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for PE_STATUS (PE_ENGINE_OPCODE, void*, void*, int, int, int, float)` | lies between data placed in this file |  | function_type_info |
+| `0x1028f54b0` | ≤ 32 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for PE_STATUS (*)(PE_ENGINE_OPCODE, void*, void*, int, int, int, float)` | used by code in this file only | 2 functions (`std::__1::__function::__func<PE_STATUS`, `std::__1::__function::__func<PE_STATUS`) | pointer |
+| `0x1028f54d0` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<PlogueEngineGoverness::TryExecuteOpcodeState, std::__1::allocator<PlogueEngineGoverness::TryExecuteOpcodeState>>` | used by code in this file only | 3 functions (`PlogueEngineGoverness::TryExecuteOpcode`, `std::__1::__shared_ptr_emplace<PlogueEngineGoverness::TryExecuteOpcodeState, std::__1::allocator<PlogueEngineGoverness::TryExecuteOpcodeState>>::~__shared_ptr_emplace`, …) | 1 group, 5 slots; see Classes |
+| `0x1028f5508` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<PlogueEngineGoverness::TryExecuteOpcodeState, std::__1::allocator<PlogueEngineGoverness::TryExecuteOpcodeState>>` | most functions of `std::__1::__shared_ptr_emplace<PlogueEngineGoverness::TryExecuteOpcodeState, std::__1::allocator<PlogueEngineGoverness::TryExecuteOpcodeState>>` are here |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x1028f5520` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for PlogueEngineGoverness::TryExecuteOpcodeState` | used by code in this file only | 2 functions (`PlogueEngineGoverness::TryExecuteOpcodeState::TryExecuteOpcodeState`, `PlogueEngineGoverness::TryExecuteOpcodeState::~TryExecuteOpcodeState`) | 1 group, 2 slots; see Classes |
+| `0x1028f5540` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for PlogueEngineGoverness::TryExecuteOpcodeState` | most functions of `PlogueEngineGoverness::TryExecuteOpcodeState` are here |  | no base |
+| `0x1028f5550` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<std::__1::condition_variable, std::__1::allocator<std::__1::condition_variable>>` | used by code in this file only | 3 functions (`PlogueEngineGoverness::SendTransportCommand`, `std::__1::__shared_ptr_emplace<std::__1::condition_variable, std::__1::allocator<std::__1::condition_variable>>::~__shared_ptr_emplace`, …) | 1 group, 5 slots; see Classes |
+| `0x1028f5588` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<std::__1::condition_variable, std::__1::allocator<std::__1::condition_variable>>` | most functions of `std::__1::__shared_ptr_emplace<std::__1::condition_variable, std::__1::allocator<std::__1::condition_variable>>` are here |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x1028f55a0` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for AudioDeviceErrorLogEntry<ahLibFConv::ahFile>` | used by code in this file only | 3 functions (`PlogueEngineGoverness::LogErrorForDevice`, `AudioDeviceErrorLogEntry<ahLibFConv::ahFile>::~AudioDeviceErrorLogEntry`, …) | 1 group, 2 slots; see Classes |
+| `0x1028f55c0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for AudioDeviceErrorLogEntry<ahLibFConv::ahFile>` | most functions of `AudioDeviceErrorLogEntry<ahLibFConv::ahFile>` are here |  | no base |
+| `0x102b7b910` | ≤ 8 | `__DATA,__bss` | qualified variable | file-local | `juce::compileUnitMismatchSentinel` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlogueEngineGoverness.cpp`) | zero-filled |
+| `0x102b7b918` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlogueEngineGoverness.cpp`) | zero-filled |
+| `0x102b7b930` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlogueEngineGoverness.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7b940` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlogueEngineGoverness.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7b950` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlogueEngineGoverness.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7b960` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlogueEngineGoverness.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7b970` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlogueEngineGoverness.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7b980` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlogueEngineGoverness.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7b990` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlogueEngineGoverness.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7b9a0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlogueEngineGoverness.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7b9b0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlogueEngineGoverness.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7b9c0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlogueEngineGoverness.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7b9d0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlogueEngineGoverness.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7b9e0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlogueEngineGoverness.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7b9f0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlogueEngineGoverness.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7ba00` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlogueEngineGoverness.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7ba10` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlogueEngineGoverness.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7ba20` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlogueEngineGoverness.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7ba30` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlogueEngineGoverness.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7ba40` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlogueEngineGoverness.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7ba50` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlogueEngineGoverness.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7ba60` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlogueEngineGoverness.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7ba70` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlogueEngineGoverness.cpp`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b7ba80` | ≤ 32 | `__DATA,__bss` | file-local static | file-local | `kAudioDeviceAPIString_MME` | used only by code in this file | 3 functions (`AudioDeviceErrorLogEntry<ahLibFConv::ahFile>::Create`, `PlogueEngineGoverness::LogAudioDeviceSet`, …): read 4 at +0x8; read 8 at +0x10 | zero-filled |
+| `0x102b7baa0` | ≤ 32 | `__DATA,__bss` | file-local static | file-local | `kAudioDeviceAPIString_DirectSound` | used only by code in this file | 3 functions (`AudioDeviceErrorLogEntry<ahLibFConv::ahFile>::Create`, `PlogueEngineGoverness::LogAudioDeviceSet`, …): read 4 at +0x8; read 8 at +0x10 | zero-filled |
+| `0x102b7bac0` | ≤ 32 | `__DATA,__bss` | file-local static | file-local | `kAudioDeviceAPIString_ASIO` | used only by code in this file | 3 functions (`AudioDeviceErrorLogEntry<ahLibFConv::ahFile>::Create`, `PlogueEngineGoverness::LogAudioDeviceSet`, …): read 4 at +0x8; read 8 at +0x10 | zero-filled |
+| `0x102b7bae0` | ≤ 32 | `__DATA,__bss` | file-local static | file-local | `kAudioDeviceAPIString_WASAPI` | used only by code in this file | 3 functions (`AudioDeviceErrorLogEntry<ahLibFConv::ahFile>::Create`, `PlogueEngineGoverness::LogAudioDeviceSet`, …): read 4 at +0x8; read 8 at +0x10 | zero-filled |
+| `0x102b7bb00` | ≤ 32 | `__DATA,__bss` | file-local static | file-local | `kAudioDeviceAPIString_CoreAudio` | used only by code in this file | 3 functions (`AudioDeviceErrorLogEntry<ahLibFConv::ahFile>::Create`, `PlogueEngineGoverness::LogAudioDeviceSet`, …): read 4 at +0x8; read 8 at +0x10 | zero-filled |
+| `0x102b7bb20` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `PlogueEngineGoverness::StartOffline()::unsuccessfulIterations` | static in `PlogueEngineGoverness::StartOffline()` | 1 function (`PlogueEngineGoverness::StartOffline`): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x102b7bb28` | ≤ 952 | `__DATA,__bss` | function-local static | file-local | `PlogueEngineGoverness::GetInstance()::theInstance` | static in `PlogueEngineGoverness::GetInstance()` | 18 functions (`PlogueEngineGoverness::GetInstance`, `PlogueEngineGoverness::InitializePlogueEngine`, …): write 4 at +0x0; write 8 at +0x0; write 2 at +0x8; read 8 at +0x30; read 1 at +0x44; write 1 at +0x44; … | zero-filled |
+| `0x102b7bee0` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for PlogueEngineGoverness::GetInstance()::theInstance` | static in `PlogueEngineGoverness::GetInstance()` | 1 function (`PlogueEngineGoverness::GetInstance`) | zero-filled |
+| `0x102b7bee8` | ≤ 1,024 | `__DATA,__bss` | function-local static | file-local | `PlogueEngineGoverness::GetBankInstrumentPluginName(short, unsigned long, char*, PEPluginUniqueID*)::nameBuffer` | static in `PlogueEngineGoverness::GetBankInstrumentPluginName(short, unsigned long, char*, PEPluginUniqueID*)` | 1 function (`PlogueEngineGoverness::GetBankInstrumentPluginName`) | zero-filled |
+| `0x102b7c2e8` | ≤ 1,024 | `__DATA,__bss` | function-local static | file-local | `PlogueEngineGoverness::GetBankInsertPluginName(short, int, unsigned long, char*, PEPluginUniqueID*)::nameBuffer` | static in `PlogueEngineGoverness::GetBankInsertPluginName(short, int, unsigned long, char*, PEPluginUniqueID*)` | 1 function (`PlogueEngineGoverness::GetBankInsertPluginName`) | zero-filled |
+| `0x102b7c6e8` | ≤ 1,024 | `__DATA,__bss` | function-local static | file-local | `PlogueEngineGoverness::GetMasterInsertPluginName(int, unsigned long, char*, PEPluginUniqueID*)::nameBuffer` | static in `PlogueEngineGoverness::GetMasterInsertPluginName(int, unsigned long, char*, PEPluginUniqueID*)` | 1 function (`PlogueEngineGoverness::GetMasterInsertPluginName`) | zero-filled |
+| `0x102b7cae8` | ≤ 1 | `__DATA,__bss` | file-local static | file-local | `isCurrentlyInSimpleOrSpeedy` | used only by code in this file | 2 functions (`SetVirtualInstrumentsAreLoading`, `SetCurrentlyInSpeedyOrSimpleEntry`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b7cae9` | ≤ 3 | `__DATA,__bss` | file-local static | file-local | `instrumentsDidLoadWhileClickingInSimpleOrSpeedyEntry` | used only by code in this file | 3 functions (`SetVirtualInstrumentsAreLoading`, `SetCurrentlyInSpeedyOrSimpleEntry`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b7caec` | ≤ 4 | `__DATA,__bss` | file-local static | file-local | `vInstrumentLoadingCallCount` | used only by code in this file | 2 functions (`SetVirtualInstrumentsAreLoading`, `GetVirtualInstrumentsAreLoading`): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x102b7caf0` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `PlogueEngineGoverness::DoInstrumentVendorSpecificCall(int, void*, void*, int, int, float)::dummyValue` | static in `PlogueEngineGoverness::DoInstrumentVendorSpecificCall(int, void*, void*, int, int, float)` | 1 function (`PlogueEngineGoverness::DoInstrumentVendorSpecificCall`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `CommandQueue<ReWireTransportEntry>`
+
+Vtable `0x1028f5378`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `CommandQueue<ReWireTransportEntry>::~CommandQueue()` | [363](363-PlogueEngineGoverness.cpp.md) |
+| 0 (0) | 1 | function `CommandQueue<ReWireTransportEntry>::~CommandQueue()` | [363](363-PlogueEngineGoverness.cpp.md) |
+
+</details>
+### `std::__1::__shared_ptr_pointer<MIDIPlayList*, std::__1::shared_ptr<MIDIPlayList>::__shared_ptr_default_delete<MIDIPlayList, MIDIPlayList>, std::__1::allocator<MIDIPlayList>>`
+
+Vtable `0x1028f53a8`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_pointer<AudioFileSchema::AudioFileClip*, std::__1::shared_ptr<AudioFileSchema::AudioFileClip>::__shared_ptr_default_delete<AudioFileSchema::AudioFileClip, AudioFileSchema::AudioFileClip>, std::__1::allocator<AudioFileSchema::AudioFileClip>>::~__shared_ptr_pointer()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_pointer<AudioFileSchema::AudioFileClip*, std::__1::shared_ptr<AudioFileSchema::AudioFileClip>::__shared_ptr_default_delete<AudioFileSchema::AudioFileClip, AudioFileSchema::AudioFileClip>, std::__1::allocator<AudioFileSchema::AudioFileClip>>::~__shared_ptr_pointer()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `std::__1::__shared_ptr_pointer<AudioFileSchema::AudioFileClip*, std::__1::shared_ptr<AudioFileSchema::AudioFileClip>::__shared_ptr_default_delete<AudioFileSchema::AudioFileClip, AudioFileSchema::AudioFileClip>, std::__1::allocator<AudioFileSchema::AudioFileClip>>::__on_zero_shared()` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 3 | function `std::__1::__shared_ptr_pointer<MIDIPlayList*, std::__1::shared_ptr<MIDIPlayList>::__shared_ptr_default_delete<MIDIPlayList, MIDIPlayList>, std::__1::allocator<MIDIPlayList>>::__get_deleter(std::type_info const&) const` | [363](363-PlogueEngineGoverness.cpp.md) |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `std::__1::__function::__func<PE_STATUS (*)(PE_ENGINE_OPCODE, void*, void*, int, int, int, float), std::__1::allocator<PE_STATUS (*)(PE_ENGINE_OPCODE, void*, void*, int, int, int, float)>, PE_STATUS (PE_ENGINE_OPCODE, void*, void*, int, int, int, float)>`
+
+Vtable `0x1028f5420`, 88 bytes, 1 group(s), 9 slot(s). Typeinfo: single base: `std::__1::__function::__base<PE_STATUS (PE_ENGINE_OPCODE, void*, void*, int, int, int, float)>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `std::__1::__function::__func<PE_STATUS (*)(PE_ENGINE_OPCODE, void*, void*, int, int, int, float), std::__1::allocator<PE_STATUS (*)(PE_ENGINE_OPCODE, void*, void*, int, int, int, float)>, PE_STATUS (PE_ENGINE_OPCODE, void*, void*, int, int, int, float)>::__clone() const` | [363](363-PlogueEngineGoverness.cpp.md) |
+| 0 (0) | 3 | function `std::__1::__function::__func<PE_STATUS (*)(PE_ENGINE_OPCODE, void*, void*, int, int, int, float), std::__1::allocator<PE_STATUS (*)(PE_ENGINE_OPCODE, void*, void*, int, int, int, float)>, PE_STATUS (PE_ENGINE_OPCODE, void*, void*, int, int, int, float)>::__clone(std::__1::__function::__base<PE_STATUS (PE_ENGINE_OPCODE, void*, void*, int, int, int, float)>*) const` | [363](363-PlogueEngineGoverness.cpp.md) |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 5 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 6 | function `std::__1::__function::__func<PE_STATUS (*)(PE_ENGINE_OPCODE, void*, void*, int, int, int, float), std::__1::allocator<PE_STATUS (*)(PE_ENGINE_OPCODE, void*, void*, int, int, int, float)>, PE_STATUS (PE_ENGINE_OPCODE, void*, void*, int, int, int, float)>::operator()(PE_ENGINE_OPCODE&&, void*&&, void*&&, int&&, int&&, int&&, float&&)` | [363](363-PlogueEngineGoverness.cpp.md) |
+| 0 (0) | 7 | function `std::__1::__function::__func<PE_STATUS (*)(PE_ENGINE_OPCODE, void*, void*, int, int, int, float), std::__1::allocator<PE_STATUS (*)(PE_ENGINE_OPCODE, void*, void*, int, int, int, float)>, PE_STATUS (PE_ENGINE_OPCODE, void*, void*, int, int, int, float)>::target(std::type_info const&) const` | [363](363-PlogueEngineGoverness.cpp.md) |
+| 0 (0) | 8 | function `std::__1::__function::__func<PE_STATUS (*)(PE_ENGINE_OPCODE, void*, void*, int, int, int, float), std::__1::allocator<PE_STATUS (*)(PE_ENGINE_OPCODE, void*, void*, int, int, int, float)>, PE_STATUS (PE_ENGINE_OPCODE, void*, void*, int, int, int, float)>::target_type() const` | [363](363-PlogueEngineGoverness.cpp.md) |
+
+</details>
+### `std::__1::__shared_ptr_emplace<PlogueEngineGoverness::TryExecuteOpcodeState, std::__1::allocator<PlogueEngineGoverness::TryExecuteOpcodeState>>`
+
+Vtable `0x1028f54d0`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<PlogueEngineGoverness::TryExecuteOpcodeState, std::__1::allocator<PlogueEngineGoverness::TryExecuteOpcodeState>>::~__shared_ptr_emplace()` | [363](363-PlogueEngineGoverness.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<PlogueEngineGoverness::TryExecuteOpcodeState, std::__1::allocator<PlogueEngineGoverness::TryExecuteOpcodeState>>::~__shared_ptr_emplace()` | [363](363-PlogueEngineGoverness.cpp.md) |
+| 0 (0) | 2 | function `std::__1::__shared_ptr_emplace<CharGlyphInfo, std::__1::allocator<CharGlyphInfo>>::__on_zero_shared()` | [89](089-ArticulationChar.cpp.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `PlogueEngineGoverness::TryExecuteOpcodeState`
+
+Vtable `0x1028f5520`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `PlogueEngineGoverness::TryExecuteOpcodeState::~TryExecuteOpcodeState()` | [363](363-PlogueEngineGoverness.cpp.md) |
+| 0 (0) | 1 | function `PlogueEngineGoverness::TryExecuteOpcodeState::~TryExecuteOpcodeState()` | [363](363-PlogueEngineGoverness.cpp.md) |
+
+</details>
+### `std::__1::__shared_ptr_emplace<std::__1::condition_variable, std::__1::allocator<std::__1::condition_variable>>`
+
+Vtable `0x1028f5550`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<std::__1::condition_variable, std::__1::allocator<std::__1::condition_variable>>::~__shared_ptr_emplace()` | [363](363-PlogueEngineGoverness.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<std::__1::condition_variable, std::__1::allocator<std::__1::condition_variable>>::~__shared_ptr_emplace()` | [363](363-PlogueEngineGoverness.cpp.md) |
+| 0 (0) | 2 | function `std::__1::__shared_ptr_emplace<std::__1::condition_variable, std::__1::allocator<std::__1::condition_variable>>::__on_zero_shared()` | [363](363-PlogueEngineGoverness.cpp.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `AudioDeviceErrorLogEntry<ahLibFConv::ahFile>`
+
+Vtable `0x1028f55a0`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AudioDeviceErrorLogEntry<ahLibFConv::ahFile>::~AudioDeviceErrorLogEntry()` | [363](363-PlogueEngineGoverness.cpp.md) |
+| 0 (0) | 1 | function `AudioDeviceErrorLogEntry<ahLibFConv::ahFile>::~AudioDeviceErrorLogEntry()` | [363](363-PlogueEngineGoverness.cpp.md) |
+
+</details>

@@ -13,6 +13,9 @@
 | Linkage | hidden 11, file-local 5 |
 | Main owners | `CROSSCHORD` 7, `std::__1` 4, `CrossChordTags` 2, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1, `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>` 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 6 objects: function-local static 2, qualified variable 3, static member 1 |
+| Data bytes | 0 exact, plus at most 113 more |
+| Exception tables | 7 (184 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -36,3 +39,16 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x100774f3c` | 76 | library | file-local | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(CROSSCHORD&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(CROSSCHORD&, MarkupElement const&)>, void*>>>>::~unique_ptr()` |
 | `0x100774f88` | 128 | library | file-local | `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::operator()(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` |
 | `0x100775008` | 184 | static initializer | file-local | `__GLOBAL__sub_I_CrossChordMarkup.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10286fb47` | ≤ 1 | `__TEXT,__const` | qualified variable | file-local | `std::__1::piecewise_construct` | used only by code in this file | 1 function (`CROSSCHORD::CreateMarkupMap`) |  |
+| `0x102b8d838` | ≤ 4 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::FoundFretSymID` | used only by code in this file | 2 functions (`CROSSCHORD::SetFretboardSymbolID`, `CROSSCHORD::CreateCrossChord`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b8d83c` | ≤ 4 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::numKeyMatchesRead` | used only by code in this file | 2 functions (`CROSSCHORD::SetKeyMatch`, `CROSSCHORD::CreateCrossChord`): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x102bc4708` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `CrossChordTags::instance` | used by code in this file only | 1 function (`CrossChordTags::GetInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bc4710` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `CROSSCHORD::markupReader` | most functions of `CROSSCHORD` are here | 3 functions (`MarkupReaderForTagBase::PopulateMoveMapsForAllTags`, `CROSSCHORD::CreateCrossChord`, …) | zero-filled |
+| `0x102bc4758` | ≤ 24 | `__DATA,__common` | static member | hidden | `CROSSCHORD::m_markupMap` | used by code in this file only | 2 functions (`CROSSCHORD::GetCrossChordSetterFromTag`, `__GLOBAL__sub_I_CrossChordMarkup.cpp`) | zero-filled |

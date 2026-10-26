@@ -13,6 +13,9 @@
 | Linkage | hidden 207, file-local 11 |
 | Main owners | `DocumentOptions` 83, `fcdlg::FCCheckGraphicsDlg` 14, `ftool::lyric_tool` 13, `fcdlg::CheckGraphicsDlgTable` 9, (unqualified) 6 |
 | Cold parts at the end of the code | 5 (208 bytes) |
+| Data placed here | 148 objects: file-local static 22, qualified variable 2, static member 2, typeinfo 40, typeinfo name 42, vtable 40 |
+| Data bytes | 6,488 exact, plus at most 386 more |
+| Exception tables | 22 (2,260 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -243,10 +246,852 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b1d098` | 36 | cold clone | file-local | `ftool::lyric_tool::LyWordExt_KeyDownTask(TM_KEYDOWN_DATA const&) (.cold.1)`<br>part of `0x1009422fc` |
 | `0x100b1d0bc` | 36 | cold clone | file-local | `ftool::lyric_tool::LyWordExt_KeyDownTask(TM_KEYDOWN_DATA const&) (.cold.2)`<br>part of `0x1009422fc` |
 | `0x100b1d0e0` | 36 | cold clone | file-local | `ftool::lyric_tool::LyWordExt_KeyDownTask(TM_KEYDOWN_DATA const&) (.cold.3)`<br>part of `0x1009422fc` |
 | `0x100b1d104` | 36 | cold clone | file-local | `ftool::lyric_tool::LyAdjust_KeyUpTask(TM_KEYDOWN_DATA const&) (.cold.1)`<br>part of `0x100942db8` |
 | `0x100b1d128` | 64 | cold clone | file-local | `DocumentOptions::CreateAndAddToMap(short, short) (.cold.1)`<br>part of `0x100946f64` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102876d40` | 32 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for fcdlg::CheckGraphicsDlgTable` | most functions of `fcdlg::CheckGraphicsDlgTable` are here |  | `N5fcdlg21CheckGraphicsDlgTableE` |
+| `0x102876d60` | 29 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for fcdlg::FCCheckGraphicsDlg` | most functions of `fcdlg::FCCheckGraphicsDlg` are here |  | `N5fcdlg18FCCheckGraphicsDlgE` |
+| `0x102876d7d` | 24 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for fcdlg::CellGraphicID` | lies between data placed in this file (other evidence, “most functions of `fcdlg::CellGraphicID` are here”, pointed to range 72) |  | `N5fcdlg13CellGraphicIDE` |
+| `0x102876d95` | 37 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for fcdlg::DeleteDocSuccessController` | lies between data placed in this file (other evidence, “most functions of `fcdlg::DeleteDocSuccessController` are here”, pointed to range 72) |  | `N5fcdlg26DeleteDocSuccessControllerE` |
+| `0x102876dba` | 39 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for fcdlg::DeleteShareSuccessController` | lies between data placed in this file (other evidence, “most functions of `fcdlg::DeleteShareSuccessController` are here”, pointed to range 72) |  | `N5fcdlg28DeleteShareSuccessControllerE` |
+| `0x102876df0` | 21 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for UpdateMusicTracker` | lies between data placed in this file (other evidence, “most functions of `UpdateMusicTracker` are here”, pointed to range 602) |  | `18UpdateMusicTracker` |
+| `0x102876e05` | 21 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for LYRIC_SEL_AUX_INFO` | most functions of `LYRIC_SEL_AUX_INFO` are here |  | `18LYRIC_SEL_AUX_INFO` |
+| `0x102876e1c` | ≤ 4 | `__TEXT,__const` | static member | hidden | `DocumentOptions::s_kDefaultLineWidth` | most functions of `DocumentOptions` are here | 6 functions (`__GLOBAL__sub_I_RepeatOptions.cpp`, `__GLOBAL__sub_I_LineCurveOptions.cpp`, …): read 2 at +0x0; read 4 at +0x0 |  |
+| `0x102876e20` | ≤ 6 | `__TEXT,__const` | static member | hidden | `DocumentOptions::s_kDefaultEnclosureCornerRadius` | most functions of `DocumentOptions` are here | 2 functions (`LineCurveOptions::Reset`, `__GLOBAL__sub_I_TEXTBLOK.CPP`): read 4 at +0x0 |  |
+| `0x102876e26` | 71 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<AccidentalOptions, std::__1::allocator<AccidentalOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<AccidentalOptions, std::__1::allocator<AccidentalOptions>>` are here”, pointed to range 72) |  | `NSt3__120__shared_ptr_emplaceI17AccidentalOptionsNS_9allocat` |
+| `0x102876e6d` | 78 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<AlternateNotationOptions, std::__1::allocator<AlternateNotationOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<AlternateNotationOptions, std::__1::allocator<AlternateNotationOptions>>` are here”, pointed to range 72) |  | `NSt3__120__shared_ptr_emplaceI24AlternateNotationOptionsNS_9` |
+| `0x102876ebb` | 76 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<AugmentationDotOptions, std::__1::allocator<AugmentationDotOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<AugmentationDotOptions, std::__1::allocator<AugmentationDotOptions>>` are here”, pointed to range 72) |  | `NSt3__120__shared_ptr_emplaceI22AugmentationDotOptionsNS_9al` |
+| `0x102876f07` | 68 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<BarlineOptions, std::__1::allocator<BarlineOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<BarlineOptions, std::__1::allocator<BarlineOptions>>` are here”, pointed to range 72) |  | `NSt3__120__shared_ptr_emplaceI14BarlineOptionsNS_9allocatorI` |
+| `0x102876f4b` | 65 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<BeamOptions, std::__1::allocator<BeamOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<BeamOptions, std::__1::allocator<BeamOptions>>` are here”, pointed to range 72) |  | `NSt3__120__shared_ptr_emplaceI11BeamOptionsNS_9allocatorIS1_` |
+| `0x102876f8c` | 66 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<ChordOptions, std::__1::allocator<ChordOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<ChordOptions, std::__1::allocator<ChordOptions>>` are here”, pointed to range 72) |  | `NSt3__120__shared_ptr_emplaceI12ChordOptionsNS_9allocatorIS1` |
+| `0x102876fce` | 65 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<ClefOptions, std::__1::allocator<ClefOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<ClefOptions, std::__1::allocator<ClefOptions>>` are here”, pointed to range 72) |  | `NSt3__120__shared_ptr_emplaceI11ClefOptionsNS_9allocatorIS1_` |
+| `0x10287700f` | 72 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<ExtractPartOptions, std::__1::allocator<ExtractPartOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<ExtractPartOptions, std::__1::allocator<ExtractPartOptions>>` are here”, pointed to range 72) |  | `NSt3__120__shared_ptr_emplaceI18ExtractPartOptionsNS_9alloca` |
+| `0x102877057` | 65 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<FlagOptions, std::__1::allocator<FlagOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<FlagOptions, std::__1::allocator<FlagOptions>>` are here”, pointed to range 72) |  | `NSt3__120__shared_ptr_emplaceI11FlagOptionsNS_9allocatorIS1_` |
+| `0x102877098` | 65 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<FontOptions, std::__1::allocator<FontOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<FontOptions, std::__1::allocator<FontOptions>>` are here”, pointed to range 72) |  | `NSt3__120__shared_ptr_emplaceI11FontOptionsNS_9allocatorIS1_` |
+| `0x1028770d9` | 70 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<GraceNoteOptions, std::__1::allocator<GraceNoteOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<GraceNoteOptions, std::__1::allocator<GraceNoteOptions>>` are here”, pointed to range 72) |  | `NSt3__120__shared_ptr_emplaceI16GraceNoteOptionsNS_9allocato` |
+| `0x10287711f` | 70 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<GridGuideOptions, std::__1::allocator<GridGuideOptions>>` | most functions of `std::__1::__shared_ptr_emplace<GridGuideOptions, std::__1::allocator<GridGuideOptions>>` are here |  | `NSt3__120__shared_ptr_emplaceI16GridGuideOptionsNS_9allocato` |
+| `0x102877165` | 73 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<KeySignatureOptions, std::__1::allocator<KeySignatureOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<KeySignatureOptions, std::__1::allocator<KeySignatureOptions>>` are here”, pointed to range 72) |  | `NSt3__120__shared_ptr_emplaceI19KeySignatureOptionsNS_9alloc` |
+| `0x1028771ae` | 70 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<LineCurveOptions, std::__1::allocator<LineCurveOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<LineCurveOptions, std::__1::allocator<LineCurveOptions>>` are here”, pointed to range 72) |  | `NSt3__120__shared_ptr_emplaceI16LineCurveOptionsNS_9allocato` |
+| `0x1028771f4` | 66 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<LyricOptions, std::__1::allocator<LyricOptions>>` | most functions of `std::__1::__shared_ptr_emplace<LyricOptions, std::__1::allocator<LyricOptions>>` are here |  | `NSt3__120__shared_ptr_emplaceI12LyricOptionsNS_9allocatorIS1` |
+| `0x102877236` | 69 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<MetatoolOptions, std::__1::allocator<MetatoolOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<MetatoolOptions, std::__1::allocator<MetatoolOptions>>` are here”, pointed to range 72) |  | `NSt3__120__shared_ptr_emplaceI15MetatoolOptionsNS_9allocator` |
+| `0x10287727b` | 65 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<MiscOptions, std::__1::allocator<MiscOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<MiscOptions, std::__1::allocator<MiscOptions>>` are here”, pointed to range 72) |  | `NSt3__120__shared_ptr_emplaceI11MiscOptionsNS_9allocatorIS1_` |
+| `0x1028772bc` | 77 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<MultimeasureRestOptions, std::__1::allocator<MultimeasureRestOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<MultimeasureRestOptions, std::__1::allocator<MultimeasureRestOptions>>` are here”, pointed to range 72) |  | `NSt3__120__shared_ptr_emplaceI23MultimeasureRestOptionsNS_9a` |
+| `0x102877309` | 73 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<MusicSpacingOptions, std::__1::allocator<MusicSpacingOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<MusicSpacingOptions, std::__1::allocator<MusicSpacingOptions>>` are here”, pointed to range 72) |  | `NSt3__120__shared_ptr_emplaceI19MusicSpacingOptionsNS_9alloc` |
+| `0x102877352` | 72 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<MusicSymbolOptions, std::__1::allocator<MusicSymbolOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<MusicSymbolOptions, std::__1::allocator<MusicSymbolOptions>>` are here”, pointed to range 72) |  | `NSt3__120__shared_ptr_emplaceI18MusicSymbolOptionsNS_9alloca` |
+| `0x10287739a` | 69 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<NoteRestOptions, std::__1::allocator<NoteRestOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<NoteRestOptions, std::__1::allocator<NoteRestOptions>>` are here”, pointed to range 72) |  | `NSt3__120__shared_ptr_emplaceI15NoteRestOptionsNS_9allocator` |
+| `0x1028773df` | 71 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<PageFormatOptions, std::__1::allocator<PageFormatOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<PageFormatOptions, std::__1::allocator<PageFormatOptions>>` are here”, pointed to range 72) |  | `NSt3__120__shared_ptr_emplaceI17PageFormatOptionsNS_9allocat` |
+| `0x102877426` | 65 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<PartOptions, std::__1::allocator<PartOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<PartOptions, std::__1::allocator<PartOptions>>` are here”, pointed to range 72) |  | `NSt3__120__shared_ptr_emplaceI11PartOptionsNS_9allocatorIS1_` |
+| `0x102877467` | 78 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<PianoBraceBracketOptions, std::__1::allocator<PianoBraceBracketOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<PianoBraceBracketOptions, std::__1::allocator<PianoBraceBracketOptions>>` are here”, pointed to range 72) |  | `NSt3__120__shared_ptr_emplaceI24PianoBraceBracketOptionsNS_9` |
+| `0x1028774b5` | 69 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<PlaybackOptions, std::__1::allocator<PlaybackOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<PlaybackOptions, std::__1::allocator<PlaybackOptions>>` are here”, pointed to range 72) |  | `NSt3__120__shared_ptr_emplaceI15PlaybackOptionsNS_9allocator` |
+| `0x1028774fa` | 67 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<RepeatOptions, std::__1::allocator<RepeatOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<RepeatOptions, std::__1::allocator<RepeatOptions>>` are here”, pointed to range 72) |  | `NSt3__120__shared_ptr_emplaceI13RepeatOptionsNS_9allocatorIS` |
+| `0x10287753d` | 73 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<ScoreManagerOptions, std::__1::allocator<ScoreManagerOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<ScoreManagerOptions, std::__1::allocator<ScoreManagerOptions>>` are here”, pointed to range 72) |  | `NSt3__120__shared_ptr_emplaceI19ScoreManagerOptionsNS_9alloc` |
+| `0x102877586` | 71 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<SmartShapeOptions, std::__1::allocator<SmartShapeOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<SmartShapeOptions, std::__1::allocator<SmartShapeOptions>>` are here”, pointed to range 72) |  | `NSt3__120__shared_ptr_emplaceI17SmartShapeOptionsNS_9allocat` |
+| `0x1028775cd` | 66 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<StaffOptions, std::__1::allocator<StaffOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<StaffOptions, std::__1::allocator<StaffOptions>>` are here”, pointed to range 72) |  | `NSt3__120__shared_ptr_emplaceI12StaffOptionsNS_9allocatorIS1` |
+| `0x10287760f` | 65 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<StemOptions, std::__1::allocator<StemOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<StemOptions, std::__1::allocator<StemOptions>>` are here”, pointed to range 72) |  | `NSt3__120__shared_ptr_emplaceI11StemOptionsNS_9allocatorIS1_` |
+| `0x102877650` | 65 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<TextOptions, std::__1::allocator<TextOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<TextOptions, std::__1::allocator<TextOptions>>` are here”, pointed to range 72) |  | `NSt3__120__shared_ptr_emplaceI11TextOptionsNS_9allocatorIS1_` |
+| `0x102877691` | 64 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<TieOptions, std::__1::allocator<TieOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<TieOptions, std::__1::allocator<TieOptions>>` are here”, pointed to range 72) |  | `NSt3__120__shared_ptr_emplaceI10TieOptionsNS_9allocatorIS1_E` |
+| `0x1028776d1` | 74 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<TimeSignatureOptions, std::__1::allocator<TimeSignatureOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<TimeSignatureOptions, std::__1::allocator<TimeSignatureOptions>>` are here”, pointed to range 72) |  | `NSt3__120__shared_ptr_emplaceI20TimeSignatureOptionsNS_9allo` |
+| `0x10287771b` | 67 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<TupletOptions, std::__1::allocator<TupletOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<TupletOptions, std::__1::allocator<TupletOptions>>` are here”, pointed to range 72) |  | `NSt3__120__shared_ptr_emplaceI13TupletOptionsNS_9allocatorIS` |
+| `0x10287775e` | 69 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<DocumentOptions, std::__1::allocator<DocumentOptions>>` | most functions of `std::__1::__shared_ptr_emplace<DocumentOptions, std::__1::allocator<DocumentOptions>>` are here |  | `NSt3__120__shared_ptr_emplaceI15DocumentOptionsNS_9allocator` |
+| `0x10290a6f0` | 616 | `__DATA_CONST,__const` | vtable | hidden | `vtable for fcdlg::FCCheckGraphicsDlg` | virtual functions of `fcdlg::FCCheckGraphicsDlg` are in this file | 4 functions (`fcdlg::FCCheckGraphicsDlg::FCCheckGraphicsDlg`, `fcdlg::FCCheckGraphicsDlg::~FCCheckGraphicsDlg`, …) | 1 group, 75 slots; see Classes |
+| `0x10290a958` | 184 | `__DATA_CONST,__const` | vtable | hidden | `vtable for fcdlg::CheckGraphicsDlgTable` | used by code in this file only | 1 function (`fcdlg::FCCheckGraphicsDlg::FCCheckGraphicsDlg`) | 1 group, 21 slots; see Classes |
+| `0x10290aa10` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for fcdlg::CheckGraphicsDlgTable` | most functions of `fcdlg::CheckGraphicsDlgTable` are here |  | single base: `UDlgTable` (public) |
+| `0x10290aa28` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for fcdlg::FCCheckGraphicsDlg` | most functions of `fcdlg::FCCheckGraphicsDlg` are here |  | single base: `fcdlg::FCFinaleDialog` (public) |
+| `0x10290aa40` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for fcdlg::CellGraphicID` | used by code in this file only | 1 function (`fcdlg::CheckGraphicsDlgTable::SetRowFromGraphic`) | 1 group, 3 slots; see Classes |
+| `0x10290aa68` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for fcdlg::CellGraphicID` | lies between data placed in this file (other evidence, “most functions of `fcdlg::CellGraphicID` are here”, pointed to range 72) |  | single base: `CellUserData` (public) |
+| `0x10290aa80` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for fcdlg::DeleteDocSuccessController` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 312) | 1 function (`fcdlg::MusicSharingDialog::CreateControllerForPage`) | 1 group, 4 slots; see Classes |
+| `0x10290aab0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for fcdlg::DeleteDocSuccessController` | lies between data placed in this file (other evidence, “most functions of `fcdlg::DeleteDocSuccessController` are here”, pointed to range 72) |  | single base: `fcdlg::DeleteSuccessControllerBase` (public) |
+| `0x10290aac8` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for fcdlg::DeleteShareSuccessController` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 312) | 1 function (`fcdlg::MusicSharingDialog::CreateControllerForPage`) | 1 group, 4 slots; see Classes |
+| `0x10290aaf8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for fcdlg::DeleteShareSuccessController` | lies between data placed in this file (other evidence, “most functions of `fcdlg::DeleteShareSuccessController` are here”, pointed to range 72) |  | single base: `fcdlg::DeleteSuccessControllerBase` (public) |
+| `0x10290ab10` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for LYRIC_SEL_AUX_INFO` | virtual functions of `LYRIC_SEL_AUX_INFO` are in this file | 6 functions (`ftool::lyric_tool::LY_BuildHandles`, `LyricSel_GetPseudoIncident`, …) | 1 group, 5 slots; see Classes |
+| `0x10290ab48` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for LYRIC_SEL_AUX_INFO` | used by code in this file only | 1 function (`LYRIC_SEL_AUX_INFO::operator=`) | single base: `SelectionHandleAuxData` (public) |
+| `0x10290ab60` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<AccidentalOptions, std::__1::allocator<AccidentalOptions>>` | used by code in this file only | 4 functions (`DocumentOptions::DocumentOptions`, `DocumentOptions::DocumentOptions`, …) | 1 group, 5 slots; see Classes |
+| `0x10290ab98` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<AccidentalOptions, std::__1::allocator<AccidentalOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<AccidentalOptions, std::__1::allocator<AccidentalOptions>>` are here”, pointed to range 72) |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x10290abb0` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<AlternateNotationOptions, std::__1::allocator<AlternateNotationOptions>>` | used by code in this file only | 4 functions (`DocumentOptions::DocumentOptions`, `DocumentOptions::DocumentOptions`, …) | 1 group, 5 slots; see Classes |
+| `0x10290abe8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<AlternateNotationOptions, std::__1::allocator<AlternateNotationOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<AlternateNotationOptions, std::__1::allocator<AlternateNotationOptions>>` are here”, pointed to range 72) |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x10290ac00` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<AugmentationDotOptions, std::__1::allocator<AugmentationDotOptions>>` | used by code in this file only | 4 functions (`DocumentOptions::DocumentOptions`, `DocumentOptions::DocumentOptions`, …) | 1 group, 5 slots; see Classes |
+| `0x10290ac38` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<AugmentationDotOptions, std::__1::allocator<AugmentationDotOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<AugmentationDotOptions, std::__1::allocator<AugmentationDotOptions>>` are here”, pointed to range 72) |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x10290ac50` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<BarlineOptions, std::__1::allocator<BarlineOptions>>` | used by code in this file only | 4 functions (`DocumentOptions::DocumentOptions`, `DocumentOptions::DocumentOptions`, …) | 1 group, 5 slots; see Classes |
+| `0x10290ac88` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<BarlineOptions, std::__1::allocator<BarlineOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<BarlineOptions, std::__1::allocator<BarlineOptions>>` are here”, pointed to range 72) |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x10290aca0` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<BeamOptions, std::__1::allocator<BeamOptions>>` | used by code in this file only | 4 functions (`DocumentOptions::DocumentOptions`, `DocumentOptions::DocumentOptions`, …) | 1 group, 5 slots; see Classes |
+| `0x10290acd8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<BeamOptions, std::__1::allocator<BeamOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<BeamOptions, std::__1::allocator<BeamOptions>>` are here”, pointed to range 72) |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x10290acf0` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<ChordOptions, std::__1::allocator<ChordOptions>>` | used by code in this file only | 4 functions (`DocumentOptions::DocumentOptions`, `DocumentOptions::DocumentOptions`, …) | 1 group, 5 slots; see Classes |
+| `0x10290ad28` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<ChordOptions, std::__1::allocator<ChordOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<ChordOptions, std::__1::allocator<ChordOptions>>` are here”, pointed to range 72) |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x10290ad40` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<ClefOptions, std::__1::allocator<ClefOptions>>` | used by code in this file only | 4 functions (`DocumentOptions::DocumentOptions`, `DocumentOptions::DocumentOptions`, …) | 1 group, 5 slots; see Classes |
+| `0x10290ad78` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<ClefOptions, std::__1::allocator<ClefOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<ClefOptions, std::__1::allocator<ClefOptions>>` are here”, pointed to range 72) |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x10290ad90` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<ExtractPartOptions, std::__1::allocator<ExtractPartOptions>>` | used by code in this file only | 4 functions (`DocumentOptions::DocumentOptions`, `DocumentOptions::DocumentOptions`, …) | 1 group, 5 slots; see Classes |
+| `0x10290adc8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<ExtractPartOptions, std::__1::allocator<ExtractPartOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<ExtractPartOptions, std::__1::allocator<ExtractPartOptions>>` are here”, pointed to range 72) |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x10290ade0` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<FlagOptions, std::__1::allocator<FlagOptions>>` | used by code in this file only | 4 functions (`DocumentOptions::DocumentOptions`, `DocumentOptions::DocumentOptions`, …) | 1 group, 5 slots; see Classes |
+| `0x10290ae18` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<FlagOptions, std::__1::allocator<FlagOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<FlagOptions, std::__1::allocator<FlagOptions>>` are here”, pointed to range 72) |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x10290ae30` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<FontOptions, std::__1::allocator<FontOptions>>` | used by code in this file only | 4 functions (`DocumentOptions::DocumentOptions`, `DocumentOptions::DocumentOptions`, …) | 1 group, 5 slots; see Classes |
+| `0x10290ae68` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<FontOptions, std::__1::allocator<FontOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<FontOptions, std::__1::allocator<FontOptions>>` are here”, pointed to range 72) |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x10290ae80` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<GraceNoteOptions, std::__1::allocator<GraceNoteOptions>>` | used by code in this file only | 4 functions (`DocumentOptions::DocumentOptions`, `DocumentOptions::DocumentOptions`, …) | 1 group, 5 slots; see Classes |
+| `0x10290aeb8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<GraceNoteOptions, std::__1::allocator<GraceNoteOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<GraceNoteOptions, std::__1::allocator<GraceNoteOptions>>` are here”, pointed to range 72) |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x10290aed0` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<GridGuideOptions, std::__1::allocator<GridGuideOptions>>` | used by code in this file only | 4 functions (`DocumentOptions::DocumentOptions`, `DocumentOptions::DocumentOptions`, …) | 1 group, 5 slots; see Classes |
+| `0x10290af08` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<GridGuideOptions, std::__1::allocator<GridGuideOptions>>` | most functions of `std::__1::__shared_ptr_emplace<GridGuideOptions, std::__1::allocator<GridGuideOptions>>` are here |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x10290af20` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<KeySignatureOptions, std::__1::allocator<KeySignatureOptions>>` | used by code in this file only | 4 functions (`DocumentOptions::DocumentOptions`, `DocumentOptions::DocumentOptions`, …) | 1 group, 5 slots; see Classes |
+| `0x10290af58` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<KeySignatureOptions, std::__1::allocator<KeySignatureOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<KeySignatureOptions, std::__1::allocator<KeySignatureOptions>>` are here”, pointed to range 72) |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x10290af70` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<LineCurveOptions, std::__1::allocator<LineCurveOptions>>` | used by code in this file only | 4 functions (`DocumentOptions::DocumentOptions`, `DocumentOptions::DocumentOptions`, …) | 1 group, 5 slots; see Classes |
+| `0x10290afa8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<LineCurveOptions, std::__1::allocator<LineCurveOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<LineCurveOptions, std::__1::allocator<LineCurveOptions>>` are here”, pointed to range 72) |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x10290afc0` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<LyricOptions, std::__1::allocator<LyricOptions>>` | used by code in this file only | 4 functions (`DocumentOptions::DocumentOptions`, `DocumentOptions::DocumentOptions`, …) | 1 group, 5 slots; see Classes |
+| `0x10290aff8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<LyricOptions, std::__1::allocator<LyricOptions>>` | most functions of `std::__1::__shared_ptr_emplace<LyricOptions, std::__1::allocator<LyricOptions>>` are here |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x10290b010` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<MetatoolOptions, std::__1::allocator<MetatoolOptions>>` | used by code in this file only | 4 functions (`DocumentOptions::DocumentOptions`, `DocumentOptions::DocumentOptions`, …) | 1 group, 5 slots; see Classes |
+| `0x10290b048` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<MetatoolOptions, std::__1::allocator<MetatoolOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<MetatoolOptions, std::__1::allocator<MetatoolOptions>>` are here”, pointed to range 72) |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x10290b060` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<MiscOptions, std::__1::allocator<MiscOptions>>` | used by code in this file only | 4 functions (`DocumentOptions::DocumentOptions`, `DocumentOptions::DocumentOptions`, …) | 1 group, 5 slots; see Classes |
+| `0x10290b098` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<MiscOptions, std::__1::allocator<MiscOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<MiscOptions, std::__1::allocator<MiscOptions>>` are here”, pointed to range 72) |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x10290b0b0` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<MultimeasureRestOptions, std::__1::allocator<MultimeasureRestOptions>>` | used by code in this file only | 4 functions (`DocumentOptions::DocumentOptions`, `DocumentOptions::DocumentOptions`, …) | 1 group, 5 slots; see Classes |
+| `0x10290b0e8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<MultimeasureRestOptions, std::__1::allocator<MultimeasureRestOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<MultimeasureRestOptions, std::__1::allocator<MultimeasureRestOptions>>` are here”, pointed to range 72) |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x10290b100` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<MusicSpacingOptions, std::__1::allocator<MusicSpacingOptions>>` | used by code in this file only | 4 functions (`DocumentOptions::DocumentOptions`, `DocumentOptions::DocumentOptions`, …) | 1 group, 5 slots; see Classes |
+| `0x10290b138` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<MusicSpacingOptions, std::__1::allocator<MusicSpacingOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<MusicSpacingOptions, std::__1::allocator<MusicSpacingOptions>>` are here”, pointed to range 72) |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x10290b150` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<NoteRestOptions, std::__1::allocator<NoteRestOptions>>` | used by code in this file only | 4 functions (`DocumentOptions::DocumentOptions`, `DocumentOptions::DocumentOptions`, …) | 1 group, 5 slots; see Classes |
+| `0x10290b188` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<NoteRestOptions, std::__1::allocator<NoteRestOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<NoteRestOptions, std::__1::allocator<NoteRestOptions>>` are here”, pointed to range 72) |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x10290b1a0` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<PageFormatOptions, std::__1::allocator<PageFormatOptions>>` | used by code in this file only | 4 functions (`DocumentOptions::DocumentOptions`, `DocumentOptions::DocumentOptions`, …) | 1 group, 5 slots; see Classes |
+| `0x10290b1d8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<PageFormatOptions, std::__1::allocator<PageFormatOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<PageFormatOptions, std::__1::allocator<PageFormatOptions>>` are here”, pointed to range 72) |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x10290b1f0` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<PartOptions, std::__1::allocator<PartOptions>>` | used by code in this file only | 4 functions (`DocumentOptions::DocumentOptions`, `DocumentOptions::DocumentOptions`, …) | 1 group, 5 slots; see Classes |
+| `0x10290b228` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<PartOptions, std::__1::allocator<PartOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<PartOptions, std::__1::allocator<PartOptions>>` are here”, pointed to range 72) |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x10290b240` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<PianoBraceBracketOptions, std::__1::allocator<PianoBraceBracketOptions>>` | used by code in this file only | 4 functions (`DocumentOptions::DocumentOptions`, `DocumentOptions::DocumentOptions`, …) | 1 group, 5 slots; see Classes |
+| `0x10290b278` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<PianoBraceBracketOptions, std::__1::allocator<PianoBraceBracketOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<PianoBraceBracketOptions, std::__1::allocator<PianoBraceBracketOptions>>` are here”, pointed to range 72) |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x10290b290` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<PlaybackOptions, std::__1::allocator<PlaybackOptions>>` | used by code in this file only | 4 functions (`DocumentOptions::DocumentOptions`, `DocumentOptions::DocumentOptions`, …) | 1 group, 5 slots; see Classes |
+| `0x10290b2c8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<PlaybackOptions, std::__1::allocator<PlaybackOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<PlaybackOptions, std::__1::allocator<PlaybackOptions>>` are here”, pointed to range 72) |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x10290b2e0` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<RepeatOptions, std::__1::allocator<RepeatOptions>>` | used by code in this file only | 4 functions (`DocumentOptions::DocumentOptions`, `DocumentOptions::DocumentOptions`, …) | 1 group, 5 slots; see Classes |
+| `0x10290b318` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<RepeatOptions, std::__1::allocator<RepeatOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<RepeatOptions, std::__1::allocator<RepeatOptions>>` are here”, pointed to range 72) |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x10290b330` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<ScoreManagerOptions, std::__1::allocator<ScoreManagerOptions>>` | used by code in this file only | 4 functions (`DocumentOptions::DocumentOptions`, `DocumentOptions::DocumentOptions`, …) | 1 group, 5 slots; see Classes |
+| `0x10290b368` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<ScoreManagerOptions, std::__1::allocator<ScoreManagerOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<ScoreManagerOptions, std::__1::allocator<ScoreManagerOptions>>` are here”, pointed to range 72) |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x10290b380` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<SmartShapeOptions, std::__1::allocator<SmartShapeOptions>>` | used by code in this file only | 4 functions (`DocumentOptions::DocumentOptions`, `DocumentOptions::DocumentOptions`, …) | 1 group, 5 slots; see Classes |
+| `0x10290b3b8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<SmartShapeOptions, std::__1::allocator<SmartShapeOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<SmartShapeOptions, std::__1::allocator<SmartShapeOptions>>` are here”, pointed to range 72) |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x10290b3d0` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<StaffOptions, std::__1::allocator<StaffOptions>>` | used by code in this file only | 4 functions (`DocumentOptions::DocumentOptions`, `DocumentOptions::DocumentOptions`, …) | 1 group, 5 slots; see Classes |
+| `0x10290b408` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<StaffOptions, std::__1::allocator<StaffOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<StaffOptions, std::__1::allocator<StaffOptions>>` are here”, pointed to range 72) |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x10290b420` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<StemOptions, std::__1::allocator<StemOptions>>` | used by code in this file only | 4 functions (`DocumentOptions::DocumentOptions`, `DocumentOptions::DocumentOptions`, …) | 1 group, 5 slots; see Classes |
+| `0x10290b458` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<StemOptions, std::__1::allocator<StemOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<StemOptions, std::__1::allocator<StemOptions>>` are here”, pointed to range 72) |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x10290b470` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<TextOptions, std::__1::allocator<TextOptions>>` | used by code in this file only | 4 functions (`DocumentOptions::DocumentOptions`, `DocumentOptions::DocumentOptions`, …) | 1 group, 5 slots; see Classes |
+| `0x10290b4a8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<TextOptions, std::__1::allocator<TextOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<TextOptions, std::__1::allocator<TextOptions>>` are here”, pointed to range 72) |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x10290b4c0` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<TieOptions, std::__1::allocator<TieOptions>>` | used by code in this file only | 4 functions (`DocumentOptions::DocumentOptions`, `DocumentOptions::DocumentOptions`, …) | 1 group, 5 slots; see Classes |
+| `0x10290b4f8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<TieOptions, std::__1::allocator<TieOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<TieOptions, std::__1::allocator<TieOptions>>` are here”, pointed to range 72) |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x10290b510` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<TimeSignatureOptions, std::__1::allocator<TimeSignatureOptions>>` | used by code in this file only | 4 functions (`DocumentOptions::DocumentOptions`, `DocumentOptions::DocumentOptions`, …) | 1 group, 5 slots; see Classes |
+| `0x10290b548` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<TimeSignatureOptions, std::__1::allocator<TimeSignatureOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<TimeSignatureOptions, std::__1::allocator<TimeSignatureOptions>>` are here”, pointed to range 72) |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x10290b560` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<TupletOptions, std::__1::allocator<TupletOptions>>` | used by code in this file only | 4 functions (`DocumentOptions::DocumentOptions`, `DocumentOptions::DocumentOptions`, …) | 1 group, 5 slots; see Classes |
+| `0x10290b598` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<TupletOptions, std::__1::allocator<TupletOptions>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<TupletOptions, std::__1::allocator<TupletOptions>>` are here”, pointed to range 72) |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x10290b5b0` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<DocumentOptions, std::__1::allocator<DocumentOptions>>` | used by code in this file only | 4 functions (`DocumentOptions::CreateDocumentOptions`, `DocumentOptions::CreateDocumentOptions`, …) | 1 group, 5 slots; see Classes |
+| `0x10290b5e8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<DocumentOptions, std::__1::allocator<DocumentOptions>>` | most functions of `std::__1::__shared_ptr_emplace<DocumentOptions, std::__1::allocator<DocumentOptions>>` are here |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x102b98a00` | ≤ 8 | `__DATA,__bss` | qualified variable | file-local | `ftool::lyric_tool::DidNudge` | used only by code in this file | 3 functions (`ftool::lyric_tool::LyAdjust_KeyDownTask`, `ftool::lyric_tool::LyWordExt_KeyDownTask`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b98a08` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DocumentOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b98a18` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DocumentOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b98a28` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DocumentOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b98a38` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DocumentOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b98a48` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DocumentOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b98a58` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DocumentOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b98a68` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DocumentOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b98a78` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DocumentOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b98a88` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DocumentOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b98a98` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DocumentOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b98aa8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DocumentOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b98ab8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DocumentOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b98ac8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DocumentOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b98ad8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DocumentOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b98ae8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DocumentOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b98af8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DocumentOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b98b08` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DocumentOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b98b18` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DocumentOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b98b28` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DocumentOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b98b38` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DocumentOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b98b48` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DocumentOptions.cpp`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b98b58` | ≤ 8 | `__DATA,__bss` | qualified variable | file-local | `juce::compileUnitMismatchSentinel` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DocumentOptions.cpp`) | zero-filled |
+| `0x102b98b60` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DocumentOptions.cpp`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `fcdlg::FCCheckGraphicsDlg`
+
+Vtable `0x10290a6f0`, 616 bytes, 1 group(s), 75 slot(s). Typeinfo: single base: `fcdlg::FCFinaleDialog` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `fcdlg::FCCheckGraphicsDlg::~FCCheckGraphicsDlg()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 1 | function `fcdlg::FCCheckGraphicsDlg::~FCCheckGraphicsDlg()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 2 | function `fcdlg::FCMacDialog::DoModal()` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 3 | function `fcdlg::FCMacDialog::DoModeless(EWND)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 4 | function `fcdlg::FCMacDialog::EndModeless()` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 5 | function `fcdlg::FCCheckGraphicsDlg::OnCancel()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 6 | function `fcdlg::FCCheckGraphicsDlg::OnOK()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 7 | function `fcdlg::FCCheckGraphicsDlg::OnInitDialog()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 8 | function `fcdlg::FCCheckGraphicsDlg::OnWM_COMMAND(int, int, long, long)` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 9 | function `fcdlg::FCMacDialog::OnMacPreDestroy(long)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 10 | function `fcdlg::FCMacDialog::OnMSG(unsigned int, long, long)` | [2](002-findata.cpp.md) |
+| 0 (0) | 11 | function `fcdlg::FCCheckGraphicsDlg::DoDataExchange(void*)` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 12 | function `fcdlg::FCMacDialog::IsCheckboxChecked(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 13 | function `fcdlg::FCMacDialog::IsRadioButtonChecked(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 14 | function `fcdlg::FCMacDialog::GetFCDlgButton3State(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 15 | function `fcdlg::FCMacDialog::CheckFCDlgRadioButton(short, short, short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 16 | function `fcdlg::FCMacDialog::CheckFCDlgButton(short, short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 17 | function `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, char const*)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 18 | function `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, char const*, int)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 19 | function `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, FinString const&)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 20 | function `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, FinUString const&)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 21 | function `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, int)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 22 | function `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, icu::UnicodeString const&)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 23 | function `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, __CFString const*)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 24 | function `fcdlg::FCFinaleDialog::GetFCDlgItem(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 25 | function `fcdlg::FCFinaleDialog::GetFCDlgItemText(short, char*, int) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 26 | function `fcdlg::FCFinaleDialog::GetFCDlgItemText(short, unsigned short*, int) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 27 | function `fcdlg::FCFinaleDialog::GetFCDlgItemText(short, FinString&, int) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 28 | function `fcdlg::FCFinaleDialog::GetFCDlgItemText(short, FinUString&, int) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 29 | function `fcdlg::FCFinaleDialog::GetFCDlgItemText(short, icu::UnicodeString&, int) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 30 | function `fcdlg::FCFinaleDialog::GetFCDlgItemChar(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 31 | function `fcdlg::FCFinaleDialog::GetFCDlgItemCharForFont(short, short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 32 | function `fcdlg::FCFinaleDialog::SetFCDlgItemChar(short, unsigned int)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 33 | function `fcdlg::FCFinaleDialog::SetFCDlgItemCharForFont(short, unsigned int, short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 34 | function `fcdlg::FCMacDialog::EnableFCDlgItem(short, bool)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 35 | function `fcdlg::FCFinaleDialog::SetFCDlgItemBlank(short, bool)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 36 | function `fcdlg::FCFinaleDialog::IsFCDlgItemBlank(short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 37 | function `fcdlg::FCFinaleDialog::WhichRadioIsChecked(short, short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 38 | function `fcdlg::FCFinaleDialog::SetFCDlgFocus(short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 39 | function `fcdlg::FCFinaleDialog::ResetFCDlgButton(short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 40 | function `fcdlg::FCFinaleDialog::SetFCDlgButton(short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 41 | function `fcdlg::FCFinaleDialog::GetFCDlgItemTwobyte(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 42 | function `fcdlg::FCFinaleDialog::SetFCDlgItemTwobyte(short, short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 43 | function `fcdlg::FCFinaleDialog::GetFCDlgItemUtwobyte(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 44 | function `fcdlg::FCFinaleDialog::SetFCDlgItemUtwobyte(short, unsigned short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 45 | function `fcdlg::FCFinaleDialog::GetFCDlgItemFourbyte(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 46 | function `fcdlg::FCFinaleDialog::SetFCDlgItemFourbyte(short, int)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 47 | function `fcdlg::FCFinaleDialog::GetFCDlgItemUfourbyte(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 48 | function `fcdlg::FCFinaleDialog::SetFCDlgItemUfourbyte(short, unsigned int)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 49 | function `fcdlg::FCFinaleDialog::GetFCDlgItemFloat(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 50 | function `fcdlg::FCFinaleDialog::SetFCDlgItemFloat(short, float, short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 51 | function `fcdlg::FCFinaleDialog::GetFCDlgItemDouble(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 52 | function `fcdlg::FCFinaleDialog::SetFCDlgItemDouble(short, double, short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 53 | function `fcdlg::FCFinaleDialog::GetFCDlgItemTextLength(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 54 | function `fcdlg::FCFinaleDialog::SetFCDlgItemTextLimit(short, short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 55 | function `fcdlg::FCFinaleDialog::GetFCDlgItemUser(short, EUNIT) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 56 | function `fcdlg::FCFinaleDialog::GetFCDlgItemUserEvpu32(short, EUNIT) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 57 | function `fcdlg::FCFinaleDialog::GetFCDlgItemUserEvpu16(short, EUNIT) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 58 | function `fcdlg::FCFinaleDialog::GetFCDlgItemUserEfix32(short, EUNIT) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 59 | function `fcdlg::FCFinaleDialog::GetFCDlgItemUserEfix16(short, EUNIT) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 60 | function `fcdlg::FCFinaleDialog::SetFCDlgItemUser(short, double, EUNIT)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 61 | function `fcdlg::FCFinaleDialog::SetFCDlgItemUserEvpu32(short, int, EUNIT)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 62 | function `fcdlg::FCFinaleDialog::SetFCDlgItemUserEvpu16(short, short, EUNIT)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 63 | function `fcdlg::FCFinaleDialog::SetFCDlgItemUserEfix32(short, int, EUNIT)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 64 | function `fcdlg::FCFinaleDialog::SetFCDlgItemUserEfix16(short, short, EUNIT)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 65 | function `fcdlg::FCFinaleDialog::GetControlRect(short, EHRECT&)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 66 | function `fcdlg::FCFinaleDialog::ShowFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 67 | function `fcdlg::FCFinaleDialog::HideFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 68 | function `fcdlg::FCFinaleDialog::ShowHideFCDlgControl(short, bool)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 69 | function `fcdlg::FCFinaleDialog::UpdateFCDlgControl(short, bool, bool)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 70 | function `fcdlg::FCFinaleDialog::DisableFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 71 | function `fcdlg::FCFinaleDialog::EnableFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 72 | function `fcdlg::FCFinaleDialog::SetFCDlgControlState(short, bool)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 73 | function `fcdlg::FCFinaleDialog::DestroyFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 74 | function `fcdlg::FCFinaleDialog::IsFCDlgItemEnabled(short)` | [32](032-UDOCUMENT.CPP.md) |
+
+</details>
+### `fcdlg::CheckGraphicsDlgTable`
+
+Vtable `0x10290a958`, 184 bytes, 1 group(s), 21 slot(s). Typeinfo: single base: `UDlgTable` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FCNoteTypeTable::~FCNoteTypeTable()` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 1 | function `FCNoteTypeTable::~FCNoteTypeTable()` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 2 | function `UDlgTable::SetCellText(UTableCell const&, FinString const&, bool, bool, int, bool)` | [296](296-DRAWPAGE.CPP.md) |
+| 0 (0) | 3 | function `UDlgTable::SetCellText(UTableCell const&, FinUString const&, bool, bool, int)` | [296](296-DRAWPAGE.CPP.md) |
+| 0 (0) | 4 | function `UDlgTable::SetCellText(UTableCell const&, char const*, bool, bool, int)` | [296](296-DRAWPAGE.CPP.md) |
+| 0 (0) | 5 | function `UDlgTable::SetCellText(UTableCell const&, icu::UnicodeString const&, bool, bool, int)` | [296](296-DRAWPAGE.CPP.md) |
+| 0 (0) | 6 | function `UDlgTable::SetCellText(UTableCell const&, __CFString const*, bool, bool, int)` | [296](296-DRAWPAGE.CPP.md) |
+| 0 (0) | 7 | function `UDlgTable::DeleteRow(short, bool)` | [296](296-DRAWPAGE.CPP.md) |
+| 0 (0) | 8 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 9 | function `UDlgTable::OnInitDialog(EDLG, short, bool)` | [296](296-DRAWPAGE.CPP.md) |
+| 0 (0) | 10 | function `fcdlg::CheckGraphicsDlgTable::CalcInitialSize(short&, short&) const` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 11 | function `Attacher::OnPage(short, short) const` | [84](084-AudioInputSignalProcessor.cpp.md) |
+| 0 (0) | 12 | function `UDlgTable::ColumnIsHierarchical(short) const` | [148](148-TextEncoding.cpp.md) |
+| 0 (0) | 13 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 14 | function `fcdlg::CheckGraphicsDlgTable::SetInitialTitles()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 15 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 16 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 17 | function `fcdlg::CheckGraphicsDlgTable::SetInitialOptions()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 18 | function `UDlgTable::CanEditSubItem(int, int)` | [296](296-DRAWPAGE.CPP.md) |
+| 0 (0) | 19 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 20 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `fcdlg::CellGraphicID`
+
+Vtable `0x10290aa40`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `CellUserData` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `fcdlg::DeleteDocSuccessController`
+
+Vtable `0x10290aa80`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `fcdlg::DeleteSuccessControllerBase` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `fcdlg::DeleteDocSuccessController::SetupLayout(fcdlg::MusicSharingPropertyPageLayout&)` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 3 | function `fcdlg::DeleteDocSuccessController::DoDoneAction(std::__1::shared_ptr<MusicSharing const>) const` | [560](560-DocumentOptions.cpp.md) |
+
+</details>
+### `fcdlg::DeleteShareSuccessController`
+
+Vtable `0x10290aac8`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `fcdlg::DeleteSuccessControllerBase` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `fcdlg::DeleteShareSuccessController::SetupLayout(fcdlg::MusicSharingPropertyPageLayout&)` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 3 | function `fcdlg::DeleteShareSuccessController::DoDoneAction(std::__1::shared_ptr<MusicSharing const>) const` | [560](560-DocumentOptions.cpp.md) |
+
+</details>
+### `LYRIC_SEL_AUX_INFO`
+
+Vtable `0x10290ab10`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `SelectionHandleAuxData` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `LYRIC_SEL_AUX_INFO::Clone() const` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 3 | function `LYRIC_SEL_AUX_INFO::operator=(SelectionHandleAuxData const&)` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 4 | function `LYRIC_SEL_AUX_INFO::operator=(LYRIC_SEL_AUX_INFO const&)` | [560](560-DocumentOptions.cpp.md) |
+
+</details>
+### `std::__1::__shared_ptr_emplace<AccidentalOptions, std::__1::allocator<AccidentalOptions>>`
+
+Vtable `0x10290ab60`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<AccidentalOptions, std::__1::allocator<AccidentalOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<AccidentalOptions, std::__1::allocator<AccidentalOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 2 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `std::__1::__shared_ptr_emplace<AlternateNotationOptions, std::__1::allocator<AlternateNotationOptions>>`
+
+Vtable `0x10290abb0`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<AlternateNotationOptions, std::__1::allocator<AlternateNotationOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<AlternateNotationOptions, std::__1::allocator<AlternateNotationOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 2 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `std::__1::__shared_ptr_emplace<AugmentationDotOptions, std::__1::allocator<AugmentationDotOptions>>`
+
+Vtable `0x10290ac00`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<AugmentationDotOptions, std::__1::allocator<AugmentationDotOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<AugmentationDotOptions, std::__1::allocator<AugmentationDotOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 2 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `std::__1::__shared_ptr_emplace<BarlineOptions, std::__1::allocator<BarlineOptions>>`
+
+Vtable `0x10290ac50`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<BarlineOptions, std::__1::allocator<BarlineOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<BarlineOptions, std::__1::allocator<BarlineOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 2 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `std::__1::__shared_ptr_emplace<BeamOptions, std::__1::allocator<BeamOptions>>`
+
+Vtable `0x10290aca0`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<BeamOptions, std::__1::allocator<BeamOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<BeamOptions, std::__1::allocator<BeamOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 2 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `std::__1::__shared_ptr_emplace<ChordOptions, std::__1::allocator<ChordOptions>>`
+
+Vtable `0x10290acf0`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<ChordOptions, std::__1::allocator<ChordOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<ChordOptions, std::__1::allocator<ChordOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 2 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `std::__1::__shared_ptr_emplace<ClefOptions, std::__1::allocator<ClefOptions>>`
+
+Vtable `0x10290ad40`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<ClefOptions, std::__1::allocator<ClefOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<ClefOptions, std::__1::allocator<ClefOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 2 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `std::__1::__shared_ptr_emplace<ExtractPartOptions, std::__1::allocator<ExtractPartOptions>>`
+
+Vtable `0x10290ad90`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<ExtractPartOptions, std::__1::allocator<ExtractPartOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<ExtractPartOptions, std::__1::allocator<ExtractPartOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 2 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `std::__1::__shared_ptr_emplace<FlagOptions, std::__1::allocator<FlagOptions>>`
+
+Vtable `0x10290ade0`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<FlagOptions, std::__1::allocator<FlagOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<FlagOptions, std::__1::allocator<FlagOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 2 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `std::__1::__shared_ptr_emplace<FontOptions, std::__1::allocator<FontOptions>>`
+
+Vtable `0x10290ae30`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<FontOptions, std::__1::allocator<FontOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<FontOptions, std::__1::allocator<FontOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 2 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `std::__1::__shared_ptr_emplace<GraceNoteOptions, std::__1::allocator<GraceNoteOptions>>`
+
+Vtable `0x10290ae80`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<GraceNoteOptions, std::__1::allocator<GraceNoteOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<GraceNoteOptions, std::__1::allocator<GraceNoteOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 2 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `std::__1::__shared_ptr_emplace<GridGuideOptions, std::__1::allocator<GridGuideOptions>>`
+
+Vtable `0x10290aed0`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<GridGuideOptions, std::__1::allocator<GridGuideOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<GridGuideOptions, std::__1::allocator<GridGuideOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 2 | function `std::__1::__shared_ptr_emplace<GridGuideOptions, std::__1::allocator<GridGuideOptions>>::__on_zero_shared()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `std::__1::__shared_ptr_emplace<KeySignatureOptions, std::__1::allocator<KeySignatureOptions>>`
+
+Vtable `0x10290af20`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<KeySignatureOptions, std::__1::allocator<KeySignatureOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<KeySignatureOptions, std::__1::allocator<KeySignatureOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 2 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `std::__1::__shared_ptr_emplace<LineCurveOptions, std::__1::allocator<LineCurveOptions>>`
+
+Vtable `0x10290af70`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<LineCurveOptions, std::__1::allocator<LineCurveOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<LineCurveOptions, std::__1::allocator<LineCurveOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 2 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `std::__1::__shared_ptr_emplace<LyricOptions, std::__1::allocator<LyricOptions>>`
+
+Vtable `0x10290afc0`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<LyricOptions, std::__1::allocator<LyricOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<LyricOptions, std::__1::allocator<LyricOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 2 | function `std::__1::__shared_ptr_emplace<LyricOptions, std::__1::allocator<LyricOptions>>::__on_zero_shared()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `std::__1::__shared_ptr_emplace<MetatoolOptions, std::__1::allocator<MetatoolOptions>>`
+
+Vtable `0x10290b010`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<MetatoolOptions, std::__1::allocator<MetatoolOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<MetatoolOptions, std::__1::allocator<MetatoolOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 2 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `std::__1::__shared_ptr_emplace<MiscOptions, std::__1::allocator<MiscOptions>>`
+
+Vtable `0x10290b060`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<MiscOptions, std::__1::allocator<MiscOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<MiscOptions, std::__1::allocator<MiscOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 2 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `std::__1::__shared_ptr_emplace<MultimeasureRestOptions, std::__1::allocator<MultimeasureRestOptions>>`
+
+Vtable `0x10290b0b0`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<MultimeasureRestOptions, std::__1::allocator<MultimeasureRestOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<MultimeasureRestOptions, std::__1::allocator<MultimeasureRestOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 2 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `std::__1::__shared_ptr_emplace<MusicSpacingOptions, std::__1::allocator<MusicSpacingOptions>>`
+
+Vtable `0x10290b100`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<MusicSpacingOptions, std::__1::allocator<MusicSpacingOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<MusicSpacingOptions, std::__1::allocator<MusicSpacingOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 2 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `std::__1::__shared_ptr_emplace<NoteRestOptions, std::__1::allocator<NoteRestOptions>>`
+
+Vtable `0x10290b150`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<NoteRestOptions, std::__1::allocator<NoteRestOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<NoteRestOptions, std::__1::allocator<NoteRestOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 2 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `std::__1::__shared_ptr_emplace<PageFormatOptions, std::__1::allocator<PageFormatOptions>>`
+
+Vtable `0x10290b1a0`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<PageFormatOptions, std::__1::allocator<PageFormatOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<PageFormatOptions, std::__1::allocator<PageFormatOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 2 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `std::__1::__shared_ptr_emplace<PartOptions, std::__1::allocator<PartOptions>>`
+
+Vtable `0x10290b1f0`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<PartOptions, std::__1::allocator<PartOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<PartOptions, std::__1::allocator<PartOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 2 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `std::__1::__shared_ptr_emplace<PianoBraceBracketOptions, std::__1::allocator<PianoBraceBracketOptions>>`
+
+Vtable `0x10290b240`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<PianoBraceBracketOptions, std::__1::allocator<PianoBraceBracketOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<PianoBraceBracketOptions, std::__1::allocator<PianoBraceBracketOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 2 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `std::__1::__shared_ptr_emplace<PlaybackOptions, std::__1::allocator<PlaybackOptions>>`
+
+Vtable `0x10290b290`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<PlaybackOptions, std::__1::allocator<PlaybackOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<PlaybackOptions, std::__1::allocator<PlaybackOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 2 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `std::__1::__shared_ptr_emplace<RepeatOptions, std::__1::allocator<RepeatOptions>>`
+
+Vtable `0x10290b2e0`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<RepeatOptions, std::__1::allocator<RepeatOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<RepeatOptions, std::__1::allocator<RepeatOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 2 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `std::__1::__shared_ptr_emplace<ScoreManagerOptions, std::__1::allocator<ScoreManagerOptions>>`
+
+Vtable `0x10290b330`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<ScoreManagerOptions, std::__1::allocator<ScoreManagerOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<ScoreManagerOptions, std::__1::allocator<ScoreManagerOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 2 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `std::__1::__shared_ptr_emplace<SmartShapeOptions, std::__1::allocator<SmartShapeOptions>>`
+
+Vtable `0x10290b380`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<SmartShapeOptions, std::__1::allocator<SmartShapeOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<SmartShapeOptions, std::__1::allocator<SmartShapeOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 2 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `std::__1::__shared_ptr_emplace<StaffOptions, std::__1::allocator<StaffOptions>>`
+
+Vtable `0x10290b3d0`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<StaffOptions, std::__1::allocator<StaffOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<StaffOptions, std::__1::allocator<StaffOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 2 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `std::__1::__shared_ptr_emplace<StemOptions, std::__1::allocator<StemOptions>>`
+
+Vtable `0x10290b420`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<StemOptions, std::__1::allocator<StemOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<StemOptions, std::__1::allocator<StemOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 2 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `std::__1::__shared_ptr_emplace<TextOptions, std::__1::allocator<TextOptions>>`
+
+Vtable `0x10290b470`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<TextOptions, std::__1::allocator<TextOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<TextOptions, std::__1::allocator<TextOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 2 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `std::__1::__shared_ptr_emplace<TieOptions, std::__1::allocator<TieOptions>>`
+
+Vtable `0x10290b4c0`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<TieOptions, std::__1::allocator<TieOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<TieOptions, std::__1::allocator<TieOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 2 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `std::__1::__shared_ptr_emplace<TimeSignatureOptions, std::__1::allocator<TimeSignatureOptions>>`
+
+Vtable `0x10290b510`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<TimeSignatureOptions, std::__1::allocator<TimeSignatureOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<TimeSignatureOptions, std::__1::allocator<TimeSignatureOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 2 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `std::__1::__shared_ptr_emplace<TupletOptions, std::__1::allocator<TupletOptions>>`
+
+Vtable `0x10290b560`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<TupletOptions, std::__1::allocator<TupletOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<TupletOptions, std::__1::allocator<TupletOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 2 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `std::__1::__shared_ptr_emplace<DocumentOptions, std::__1::allocator<DocumentOptions>>`
+
+Vtable `0x10290b5b0`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<DocumentOptions, std::__1::allocator<DocumentOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<DocumentOptions, std::__1::allocator<DocumentOptions>>::~__shared_ptr_emplace()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 2 | function `std::__1::__shared_ptr_emplace<DocumentOptions, std::__1::allocator<DocumentOptions>>::__on_zero_shared()` | [560](560-DocumentOptions.cpp.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>

@@ -13,6 +13,9 @@
 | Linkage | hidden 37, file-local 12 |
 | Main owners | `NoteRestOptions` 26, `std::__1` 9, `FCNoteColors` 5, (unqualified) 5, `NoteRestOptionsTags` 2 |
 | Cold parts at the end of the code | 5 (180 bytes) |
+| Data placed here | 43 objects: file-local static 21, function-local static 1, qualified variable 3, static member 18 |
+| Data bytes | 0 exact, plus at most 604 more |
+| Exception tables | 13 (660 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -74,10 +77,60 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b1dcb4` | 36 | cold clone | file-local | `NoteRestOptions::CreateNoteRestOptions(MarkupElement const&, void*) (.cold.1)`<br>part of `0x10098dd08` |
 | `0x100b1dcd8` | 36 | cold clone | file-local | `NoteRestOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) (.cold.1)`<br>part of `0x10098df7c` |
 | `0x100b1dcfc` | 36 | cold clone | file-local | `NoteRestOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) (.cold.2)`<br>part of `0x10098df7c` |
 | `0x100b1dd20` | 36 | cold clone | file-local | `NoteRestOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&) (.cold.1)`<br>part of `0x10098eaa0` |
 | `0x100b1dd44` | 36 | cold clone | file-local | `NoteRestOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&) (.cold.1)`<br>part of `0x10098ebec` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102878278` | ≤ 2 | `__TEXT,__const` | static member | hidden | `NoteRestOptions::s_kMaestro_Drop8thRest` | most functions of `NoteRestOptions` are here | 2 functions (`DEFAULT_FONT_DATA::SetDefaultMusicFont`, `ENCODETEXT_SMUFL::ClearMetricsForGlobals_NoteRestOptions`): read 2 at +0x0 |  |
+| `0x10287827a` | ≤ 2 | `__TEXT,__const` | static member | hidden | `NoteRestOptions::s_kMaestro_Drop16thRest` | most functions of `NoteRestOptions` are here | 2 functions (`DEFAULT_FONT_DATA::SetDefaultMusicFont`, `ENCODETEXT_SMUFL::ClearMetricsForGlobals_NoteRestOptions`): read 2 at +0x0 |  |
+| `0x10287827c` | ≤ 2 | `__TEXT,__const` | static member | hidden | `NoteRestOptions::s_kMaestro_Drop32ndRest` | most functions of `NoteRestOptions` are here | 2 functions (`DEFAULT_FONT_DATA::SetDefaultMusicFont`, `ENCODETEXT_SMUFL::ClearMetricsForGlobals_NoteRestOptions`): read 2 at +0x0 |  |
+| `0x10287827e` | ≤ 2 | `__TEXT,__const` | static member | hidden | `NoteRestOptions::s_kMaestro_Drop64thRest` | most functions of `NoteRestOptions` are here | 2 functions (`DEFAULT_FONT_DATA::SetDefaultMusicFont`, `ENCODETEXT_SMUFL::ClearMetricsForGlobals_NoteRestOptions`): read 2 at +0x0 |  |
+| `0x102878280` | ≤ 2 | `__TEXT,__const` | static member | hidden | `NoteRestOptions::s_kMaestro_Drop128thRest` | most functions of `NoteRestOptions` are here | 2 functions (`DEFAULT_FONT_DATA::SetDefaultMusicFont`, `ENCODETEXT_SMUFL::ClearMetricsForGlobals_NoteRestOptions`): read 2 at +0x0 |  |
+| `0x102878282` | ≤ 2 | `__TEXT,__const` | static member | hidden | `NoteRestOptions::s_kSMuFL_Drop8thRest` | most functions of `NoteRestOptions` are here | 2 functions (`DEFAULT_FONT_DATA::SetDefaultMusicFont`, `ENCODETEXT_SMUFL::ClearMetricsForGlobals_NoteRestOptions`): read 2 at +0x0 |  |
+| `0x102878284` | ≤ 2 | `__TEXT,__const` | static member | hidden | `NoteRestOptions::s_kSMuFL_Drop16thRest` | most functions of `NoteRestOptions` are here | 2 functions (`DEFAULT_FONT_DATA::SetDefaultMusicFont`, `ENCODETEXT_SMUFL::ClearMetricsForGlobals_NoteRestOptions`): read 2 at +0x0 |  |
+| `0x102878286` | ≤ 2 | `__TEXT,__const` | static member | hidden | `NoteRestOptions::s_kSMuFL_Drop32ndRest` | most functions of `NoteRestOptions` are here | 2 functions (`DEFAULT_FONT_DATA::SetDefaultMusicFont`, `ENCODETEXT_SMUFL::ClearMetricsForGlobals_NoteRestOptions`): read 2 at +0x0 |  |
+| `0x102878288` | ≤ 2 | `__TEXT,__const` | static member | hidden | `NoteRestOptions::s_kSMuFL_Drop64thRest` | most functions of `NoteRestOptions` are here | 2 functions (`DEFAULT_FONT_DATA::SetDefaultMusicFont`, `ENCODETEXT_SMUFL::ClearMetricsForGlobals_NoteRestOptions`): read 2 at +0x0 |  |
+| `0x10287828a` | ≤ 2 | `__TEXT,__const` | static member | hidden | `NoteRestOptions::s_kSMuFL_Drop128thRest` | most functions of `NoteRestOptions` are here | 2 functions (`DEFAULT_FONT_DATA::SetDefaultMusicFont`, `ENCODETEXT_SMUFL::ClearMetricsForGlobals_NoteRestOptions`): read 2 at +0x0 |  |
+| `0x102959e58` | ≤ 8 | `__DATA,__data` | function-local static | file-local | `(anonymous namespace)::colorIdx` | used only by code in this file | 5 functions (`NoteRestOptions::SetNoteColor`, `NoteRestOptions::CreateNoteRestOptions`, …): read 4 at +0x0; write 4 at +0x0 |  |
+| `0x102b99de0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NoteRestOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b99df0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NoteRestOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b99e00` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NoteRestOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b99e10` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NoteRestOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b99e20` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NoteRestOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b99e30` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NoteRestOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b99e40` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NoteRestOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b99e50` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NoteRestOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b99e60` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NoteRestOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b99e70` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NoteRestOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b99e80` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NoteRestOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b99e90` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NoteRestOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b99ea0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NoteRestOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b99eb0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NoteRestOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b99ec0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NoteRestOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b99ed0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NoteRestOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b99ee0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NoteRestOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b99ef0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NoteRestOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b99f00` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NoteRestOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b99f10` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NoteRestOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b99f20` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NoteRestOptions.cpp`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102bc7060` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `NoteRestOptionsTags::instance` | used by code in this file only | 1 function (`NoteRestOptionsTags::GetInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bc7068` | ≤ 2 | `__DATA,__common` | static member | hidden | `NoteRestOptions::s_kDefaultDrop8thRest` | used by code in this file only | 3 functions (`NoteRestOptions::Load`, `NoteRestOptions::Reset`, …): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+| `0x102bc706a` | ≤ 2 | `__DATA,__common` | static member | hidden | `NoteRestOptions::s_kDefaultDrop16thRest` | used by code in this file only | 3 functions (`NoteRestOptions::Load`, `NoteRestOptions::Reset`, …): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+| `0x102bc706c` | ≤ 2 | `__DATA,__common` | static member | hidden | `NoteRestOptions::s_kDefaultDrop32ndRest` | used by code in this file only | 3 functions (`NoteRestOptions::Load`, `NoteRestOptions::Reset`, …): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+| `0x102bc706e` | ≤ 2 | `__DATA,__common` | static member | hidden | `NoteRestOptions::s_kDefaultDrop64thRest` | used by code in this file only | 3 functions (`NoteRestOptions::Load`, `NoteRestOptions::Reset`, …): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+| `0x102bc7070` | ≤ 8 | `__DATA,__common` | static member | hidden | `NoteRestOptions::s_kDefaultDrop128thRest` | used by code in this file only | 3 functions (`NoteRestOptions::Load`, `NoteRestOptions::Reset`, …): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+| `0x102bc7078` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `NoteRestOptions::markupReader` | most functions of `NoteRestOptions` are here | 3 functions (`MarkupReaderForTagBase::PopulateMoveMapsForAllTags`, `NoteRestOptions::CreateNoteRestOptions`, …) | zero-filled |
+| `0x102bc70c0` | ≤ 24 | `__DATA,__common` | static member | hidden | `NoteRestOptions::m_markupMap` | used by code in this file only | 2 functions (`NoteRestOptions::GetNoteRestOptionsSetterFromTag`, `__GLOBAL__sub_I_NoteRestOptions.cpp`) | zero-filled |
+| `0x102bc70d8` | ≤ 24 | `__DATA,__common` | static member | hidden | `NoteRestOptions::s_libIOItems` | used by code in this file only | 4 functions (`NoteRestOptions::InitializeLibIOList`, `NoteRestOptions::ReadLibRecord`, …): write 16 at +0x0; read 8 at +0x8; read 8 at +0x10; write 8 at +0x10 | zero-filled |
+| `0x102bc70f0` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `FCNoteColors::markupReader` | lies between data placed in this file (other evidence, “most functions of `FCNoteColors` are here”, pointed to range 558) | 3 functions (`MarkupReaderForTagBase::PopulateMoveMapsForAllTags`, `NoteRestOptions::SetNoteColor`, …) | zero-filled |
+| `0x102bc7138` | ≤ 24 | `__DATA,__common` | static member | hidden | `FCNoteColors::m_markupMap` | used by code in this file only | 2 functions (`FCNoteColors::GetNoteColorSetterFromTag`, `__GLOBAL__sub_I_NoteRestOptions.cpp`) | zero-filled |

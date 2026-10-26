@@ -13,6 +13,10 @@
 | Linkage | hidden 26, file-local 28 |
 | Main owners | `MenuKeyEquivalentNode` 21, (unqualified) 21, `MenuTestClassSelectors` 4, `FinaleFindCocoaMenuWithKeyEquivalentTest` 4, `ftool` 3 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 35 objects: block data 1, file-local static 23, function-local static 4, global 1, guard variable 3, typeinfo 1, typeinfo name 1, vtable 1 |
+| Data bytes | 107 exact, plus at most 480 more |
+| Exception tables | 3 (128 bytes) |
+| Objective-C metadata | `MenuKeyEquivalentNode` 10, `MenuTestClassSelectors` 5 |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -74,3 +78,63 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x1000ea7e0` | 48 | destructor | hidden | `FinaleFindCocoaMenuWithKeyEquivalentTest::~FinaleFindCocoaMenuWithKeyEquivalentTest()` |
 | `0x1000ea810` | 108 | constructor | hidden | `FinaleFindCocoaMenuWithKeyEquivalentTest::FinaleFindCocoaMenuWithKeyEquivalentTest()` |
 | `0x1000ea87c` | 580 | static initializer | file-local | `__GLOBAL__sub_I_MenuUtilities.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x100c29736` | 43 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinaleFindCocoaMenuWithKeyEquivalentTest` | most functions of `FinaleFindCocoaMenuWithKeyEquivalentTest` are here |  | `40FinaleFindCocoaMenuWithKeyEquivalentTest` |
+| `0x1028d1660` | ≤ 32 | `__DATA_CONST,__const` | block data | file-local | `___block_literal_global` | used only by code in this file | 1 function (`-[MenuKeyEquivalentNode initWithMainMenuItem:toolMenuItem:toolMenuId:]`) | 3 pointers: +0x0 external `__NSConcreteGlobalBlock`; +0x10 function `___70-[MenuKeyEquivalentNode initWithMainMenuItem:toolMenuItem:toolMenuId:]_block_invoke`; +0x18 block data `___block_descriptor_32_e5_v8?0l` |
+| `0x1028d1680` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleFindCocoaMenuWithKeyEquivalentTest` | used by code in this file only | 1 function (`FinaleFindCocoaMenuWithKeyEquivalentTest::FinaleFindCocoaMenuWithKeyEquivalentTest`) | 1 group, 3 slots; see Classes |
+| `0x1028d16a8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleFindCocoaMenuWithKeyEquivalentTest` | most functions of `FinaleFindCocoaMenuWithKeyEquivalentTest` are here |  | single base: `Test` (public) |
+| `0x102961ce8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MenuUtilities.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961cf8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MenuUtilities.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961d08` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MenuUtilities.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961d18` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MenuUtilities.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961d28` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MenuUtilities.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961d38` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MenuUtilities.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961d48` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MenuUtilities.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961d58` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MenuUtilities.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961d68` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MenuUtilities.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961d78` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MenuUtilities.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961d88` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MenuUtilities.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961d98` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MenuUtilities.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961da8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MenuUtilities.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961db8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MenuUtilities.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961dc8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MenuUtilities.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961dd8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MenuUtilities.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961de8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MenuUtilities.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961df8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MenuUtilities.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961e08` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MenuUtilities.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961e18` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MenuUtilities.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961e28` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `__ZZ70-[MenuKeyEquivalentNode initWithMainMenuItem:toolMenuItem:toolMenuId:]E9onceToken` | used only by code in this file | 1 function (`-[MenuKeyEquivalentNode initWithMainMenuItem:toolMenuItem:toolMenuId:]`): read 8 at +0x0 | zero-filled |
+| `0x102961e30` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `mutableUniqueKeyDictionary` | used only by code in this file | 6 functions (`___70-[MenuKeyEquivalentNode initWithMainMenuItem:toolMenuItem:toolMenuId:]_block_invoke`, `+[MenuKeyEquivalentNode nodeWithUniqueKey:]`, …): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102961e38` | ≤ 32 | `__DATA,__bss` | file-local static | file-local | `gToolMenus` | used only by code in this file | 3 functions (`FSLM_AddMenu`, `FSLM_DeleteMenu`, …): write 16 at +0x0; read 16 at +0x8; write 16 at +0x10 | zero-filled |
+| `0x102961e58` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `dynamicKeyEquivalentMenuItem(NSMenuItem*, int)::CMD_SHFT_S` | static in `dynamicKeyEquivalentMenuItem(NSMenuItem*, int)` | 1 function (`dynamicKeyEquivalentMenuItem`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102961e60` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for dynamicKeyEquivalentMenuItem(NSMenuItem*, int)::CMD_SHFT_S` | static in `dynamicKeyEquivalentMenuItem(NSMenuItem*, int)` | 1 function (`dynamicKeyEquivalentMenuItem`) | zero-filled |
+| `0x102961e68` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `dynamicKeyEquivalentMenuItem(NSMenuItem*, int)::CMD_SHFT_N` | static in `dynamicKeyEquivalentMenuItem(NSMenuItem*, int)` | 1 function (`dynamicKeyEquivalentMenuItem`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102961e70` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for dynamicKeyEquivalentMenuItem(NSMenuItem*, int)::CMD_SHFT_N` | static in `dynamicKeyEquivalentMenuItem(NSMenuItem*, int)` | 1 function (`dynamicKeyEquivalentMenuItem`) | zero-filled |
+| `0x102961e78` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `dynamicKeyEquivalentMenuItem(NSMenuItem*, int)::CMD_SHFT_P` | static in `dynamicKeyEquivalentMenuItem(NSMenuItem*, int)` | 1 function (`dynamicKeyEquivalentMenuItem`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102961e80` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for dynamicKeyEquivalentMenuItem(NSMenuItem*, int)::CMD_SHFT_P` | static in `dynamicKeyEquivalentMenuItem(NSMenuItem*, int)` | 1 function (`dynamicKeyEquivalentMenuItem`) | zero-filled |
+| `0x102961e88` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `GetMenuKeyEquivalentArray()::theArray` | static in `GetMenuKeyEquivalentArray()` | 1 function (`GetMenuKeyEquivalentArray`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bbc020` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleFindCocoaMenuWithKeyEquivalentInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_MenuUtilities.cpp`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `FinaleFindCocoaMenuWithKeyEquivalentTest`
+
+Vtable `0x1028d1680`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleFindCocoaMenuWithKeyEquivalentTest::~FinaleFindCocoaMenuWithKeyEquivalentTest()` | [55](055-MenuUtilities.cpp.md) |
+| 0 (0) | 1 | function `FinaleFindCocoaMenuWithKeyEquivalentTest::~FinaleFindCocoaMenuWithKeyEquivalentTest()` | [55](055-MenuUtilities.cpp.md) |
+| 0 (0) | 2 | function `FinaleFindCocoaMenuWithKeyEquivalentTest::run(TestResult&)` | [55](055-MenuUtilities.cpp.md) |
+
+</details>

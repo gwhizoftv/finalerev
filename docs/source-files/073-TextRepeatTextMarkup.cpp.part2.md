@@ -1,6 +1,6 @@
 # TextRepeatTextMarkup.cpp, part 2 of 4
 
-[Index](../SOURCE-FILES.md) · continues the function table of [TextRepeatTextMarkup.cpp](073-TextRepeatTextMarkup.cpp.md)
+[Index](../SOURCE-FILES.md) · continues [TextRepeatTextMarkup.cpp](073-TextRepeatTextMarkup.cpp.md)
 
 ## Functions in binary order, continued
 

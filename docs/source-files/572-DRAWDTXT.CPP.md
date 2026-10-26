@@ -13,6 +13,9 @@
 | Linkage | hidden 95, file-local 1 |
 | Main owners | `TextExpression` 37, `TextExprDef` 28, (unqualified) 10, `TextExpression_Pre2K4v10` 5, `TextExprDef_Pre2K4v10` 4 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 36 objects: file-local static 22, global 1, qualified variable 1, typeinfo 4, typeinfo name 4, vtable 4 |
+| Data bytes | 378 exact, plus at most 392 more |
+| Exception tables | 23 (1,320 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -116,3 +119,110 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x10098d020` | 92 | constructor | hidden | `PercMapRef::PercMapRef(unsigned short)` |
 | `0x10098d07c` | 108 | constructor | hidden | `FinaleExprRehearsalMarkSequenceFromTextTest::FinaleExprRehearsalMarkSequenceFromTextTest()` |
 | `0x10098d0e8` | 632 | static initializer | file-local | `__GLOBAL__sub_I_DRAWDTXT.CPP` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1028781d0` | 24 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for TextExprDef_Pre2K4v10` | most functions of `TextExprDef_Pre2K4v10` are here |  | `21TextExprDef_Pre2K4v10` |
+| `0x1028781e8` | 27 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for TextExpression_Pre2K4v10` | most functions of `TextExpression_Pre2K4v10` are here |  | `24TextExpression_Pre2K4v10` |
+| `0x102878203` | 14 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for TextExprDef` | most functions of `TextExprDef` are here |  | `11TextExprDef` |
+| `0x102878211` | 17 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for TextExpression` | most functions of `TextExpression` are here |  | `14TextExpression` |
+| `0x10290c518` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for TextExpression_Pre2K4v10` | virtual functions of `TextExpression_Pre2K4v10` are in this file | 5 functions (`ReadLibData`, `PasteMeasureExpressions`, …) | 1 group, 4 slots; see Classes |
+| `0x10290c548` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for TextExprDef` | used by code in this file only | 6 functions (`TextExprDef::TextExprDef`, `TextExprDef::TextExprDef`, …) | 1 group, 4 slots; see Classes |
+| `0x10290c578` | 80 | `__DATA_CONST,__const` | vtable | hidden | `vtable for TextExpression` | virtual functions of `TextExpression` are in this file | 51 functions (`edlg::ExprSelectDialog::HandleCreateEdit`, `fcdlg::CategoryDesignerDlg::OnDeletePressed`, …) | 1 group, 8 slots; see Classes |
+| `0x10290c5c8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for TextExprDef_Pre2K4v10` | most functions of `TextExprDef_Pre2K4v10` are here |  | no base |
+| `0x10290c5d8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for TextExpression_Pre2K4v10` | most functions of `TextExpression_Pre2K4v10` are here |  | single base: `TextExprDef_Pre2K4v10` (public) |
+| `0x10290c5f0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for TextExprDef` | most functions of `TextExprDef` are here |  | no base |
+| `0x10290c600` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for TextExpression` | most functions of `TextExpression` are here |  | single base: `TextExprDef` (public) |
+| `0x10290c618` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleExprRehearsalMarkSequenceFromTextTest` | used by code in this file only | 1 function (`FinaleExprRehearsalMarkSequenceFromTextTest::FinaleExprRehearsalMarkSequenceFromTextTest`) | 1 group, 3 slots; see Classes |
+| `0x102b99c78` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 3 functions (`TextExpression::LoadTextExpression`, `TextExpression::LoadTextExpressionForDrawing`, …): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b99c88` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWDTXT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b99c98` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWDTXT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b99ca8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWDTXT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b99cb8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWDTXT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b99cc8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWDTXT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b99cd8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWDTXT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b99ce8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWDTXT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b99cf8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWDTXT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b99d08` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWDTXT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b99d18` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWDTXT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b99d28` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWDTXT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b99d38` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWDTXT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b99d48` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWDTXT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b99d58` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWDTXT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b99d68` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWDTXT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b99d78` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWDTXT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b99d88` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWDTXT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b99d98` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWDTXT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b99da8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWDTXT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b99db8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWDTXT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b99dc8` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWDTXT.CPP`) | zero-filled |
+| `0x102bc7040` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `TextExpression::LastLibCmper` | most functions of `TextExpression` are here | 2 functions (`ReadLibData`, `TEXTEXPRLIB::ReadLibRecord`): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+| `0x102bc7048` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleExprRehearsalMarkSequenceFromTextInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_DRAWDTXT.CPP`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `TextExpression_Pre2K4v10`
+
+Vtable `0x10290c518`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `TextExprDef_Pre2K4v10` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `TextExpression_Pre2K4v10::LoadTextExpression(unsigned short)` | [572](572-DRAWDTXT.CPP.md) |
+| 0 (0) | 3 | function `TextExpression_Pre2K4v10::SaveTextExpression(unsigned short) const` | [572](572-DRAWDTXT.CPP.md) |
+
+</details>
+### `TextExprDef`
+
+Vtable `0x10290c548`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `TextExprDef::LoadTextExpression(unsigned short)` | [572](572-DRAWDTXT.CPP.md) |
+| 0 (0) | 3 | function `TextExprDef::SaveTextExpression(unsigned short)` | [572](572-DRAWDTXT.CPP.md) |
+
+</details>
+### `TextExpression`
+
+Vtable `0x10290c578`, 80 bytes, 1 group(s), 8 slot(s). Typeinfo: single base: `TextExprDef` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `TextExpression::~TextExpression()` | [572](572-DRAWDTXT.CPP.md) |
+| 0 (0) | 1 | function `TextExpression::~TextExpression()` | [572](572-DRAWDTXT.CPP.md) |
+| 0 (0) | 2 | function `TextExpression::LoadTextExpression(unsigned short)` | [572](572-DRAWDTXT.CPP.md) |
+| 0 (0) | 3 | function `TextExpression::SaveTextExpression(unsigned short)` | [572](572-DRAWDTXT.CPP.md) |
+| 0 (0) | 4 | function `TextExpression::LoadTextExpression(unsigned short, short)` | [572](572-DRAWDTXT.CPP.md) |
+| 0 (0) | 5 | function `TextExpression::SaveTextExpression()` | [572](572-DRAWDTXT.CPP.md) |
+| 0 (0) | 6 | function `TextExpression::SaveTextExpressionWithoutRawText(unsigned short)` | [572](572-DRAWDTXT.CPP.md) |
+| 0 (0) | 7 | function `TextExpression::SetExprPlaySettings(ExprPlay const&)` | [572](572-DRAWDTXT.CPP.md) |
+
+</details>
+### `FinaleExprRehearsalMarkSequenceFromTextTest`
+
+Vtable `0x10290c618`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleExprRehearsalMarkSequenceFromTextTest::run(TestResult&)` | [572](572-DRAWDTXT.CPP.md) |
+
+</details>

@@ -13,6 +13,9 @@
 | Linkage | hidden 147, file-local 34 |
 | Main owners | `EGraphicsPath` 61, `SHAPEDEF` 25, `ftool` 20, `ftool::OssiaTool` 17, (unqualified) 15 |
 | Cold parts at the end of the code | 8 (320 bytes) |
+| Data placed here | 37 objects: file-local static 23, function-local static 1, qualified variable 4, typeinfo 3, typeinfo name 3, vtable 3 |
+| Data bytes | 908 exact, plus at most 1,126 more |
+| Exception tables | 43 (1,576 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -206,7 +209,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b0e0a8` | 52 | cold clone | file-local | `ftool::GetOssiaPagePercent(short) (.cold.1)`<br>part of `0x100380f98` |
 | `0x100b0e0dc` | 52 | cold clone | file-local | `ftool::NewOssiaHeader(short, short, OssiaHeader&, OssiaMusic&) (.cold.1)`<br>part of `0x100382998` |
@@ -216,3 +219,172 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b0e17c` | 36 | cold clone | file-local | `GetDefaultSyllFont(short, ENIGMAFONT&) (.cold.4)`<br>part of `0x1003832d0` |
 | `0x100b0e1a0` | 36 | cold clone | file-local | `GetDefaultSyllFont(short, ENIGMAFONT&) (.cold.5)`<br>part of `0x1003832d0` |
 | `0x100b0e1c4` | 36 | cold clone | file-local | `GetDefaultSyllFont(short, ENIGMAFONT&) (.cold.6)`<br>part of `0x1003832d0` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102861a00` | 26 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ftool::OssiaDragHelper` | most functions of `ftool::OssiaDragHelper` are here |  | `N5ftool15OssiaDragHelperE` |
+| `0x102861a1a` | 19 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ftool::OssiaTool` | most functions of `ftool::OssiaTool` are here |  | `N5ftool9OssiaToolE` |
+| `0x102861a2d` | 23 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ftool::OssiaDragger` | most functions of `ftool::OssiaDragger` are here |  | `N5ftool12OssiaDraggerE` |
+| `0x1028e4a60` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ftool::OssiaDragHelper` | used by code in this file only | 1 function (`ftool::OssiaTool::DoDragItemHandler`) | single base: `FinDragHelper` (public) |
+| `0x1028e4a78` | 600 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ftool::OssiaTool` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 2) | 1 function (`ftool::FinaleToolManager::FinaleToolManager`) | 1 group, 73 slots; see Classes |
+| `0x1028e4cd0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ftool::OssiaTool` | most functions of `ftool::OssiaTool` are here |  | single base: `ftool::FinaleTool` (public) |
+| `0x1028e4ce8` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ftool::OssiaDragHelper` | used by code in this file only | 3 functions (`ftool::OssiaTool::DoDragItemPrepareHandler`, `ftool::OssiaDragger::OssiaDragger`, …) | 1 group, 4 slots; see Classes |
+| `0x1028e4d18` | 120 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ftool::OssiaDragger` | used by code in this file only | 4 functions (`ftool::OssiaTool::DoMouseClickHandler`, `ftool::OssiaDragger::~OssiaDragger`, …) | 1 group, 13 slots; see Classes |
+| `0x1028e4d90` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ftool::OssiaDragger` | most functions of `ftool::OssiaDragger` are here |  | single base: `FinObjectDragger` (public) |
+| `0x1029ef8aa` | ≤ 2 | `__DATA,__bss` | qualified variable | file-local | `ftool::ToolIsHidden` | used only by code in this file | 3 functions (`ftool::OssiaTool::DoToolInitHandler`, `ftool::AM_BuildHandles`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x1029ef8ac` | ≤ 2 | `__DATA,__bss` | qualified variable | file-local | `ftool::editSTAGE` | used only by code in this file | 3 functions (`ftool::OssiaTool::DoMouseClickHandler`, `ftool::OssiaTool::DoToolExitHandler`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x1029ef8ae` | ≤ 2 | `__DATA,__bss` | qualified variable | file-local | `ftool::CurOssiaInst` | used only by code in this file | 4 functions (`ftool::AM_BuildHandles`, `ftool::OssiaTool::DoMouseClickHandler`, …): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+| `0x1029ef8b0` | ≤ 2 | `__DATA,__bss` | qualified variable | file-local | `ftool::CurOssiaMeas` | used only by code in this file | 4 functions (`ftool::AM_BuildHandles`, `ftool::OssiaTool::DoMouseClickHandler`, …): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+| `0x1029ef8b2` | ≤ 6 | `__DATA,__bss` | function-local static | file-local | `ftool::AM_MouseClickTask(TM_MOUSECLICK_DATA const&)::pageIsMeasAttached` | used only by code in this file | 1 function (`ftool::OssiaTool::DoMouseClickHandler`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x1029ef8b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LOCKSYLL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ef8c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LOCKSYLL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ef8d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LOCKSYLL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ef8e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LOCKSYLL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ef8f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LOCKSYLL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ef908` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LOCKSYLL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ef918` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LOCKSYLL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ef928` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LOCKSYLL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ef938` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LOCKSYLL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ef948` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LOCKSYLL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ef958` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LOCKSYLL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ef968` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LOCKSYLL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ef978` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LOCKSYLL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ef988` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LOCKSYLL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ef998` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LOCKSYLL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ef9a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LOCKSYLL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ef9b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LOCKSYLL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ef9c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LOCKSYLL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ef9d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LOCKSYLL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ef9e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LOCKSYLL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ef9f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LOCKSYLL.CPP`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x1029efa08` | ≤ 768 | `__DATA,__bss` | file-local static | file-local | `Scache` | used only by code in this file | 5 functions (`TEXTRACK::LockSyllable`, `TEXTRACK::UnlockTextTrack`, …) | zero-filled |
+| `0x1029efd08` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `Scix` | used only by code in this file | 1 function (`TEXTRACK::LockSyllable`): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `ftool::OssiaTool`
+
+Vtable `0x1028e4a78`, 600 bytes, 1 group(s), 73 slot(s). Typeinfo: single base: `ftool::FinaleTool` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `ftool::FinaleTool::SendMessage(FINTOOLMSG, long)` | [475](475-ToolManager.cpp.md) |
+| 0 (0) | 1 | function `ftool::FinaleTool::DoActivateAppHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 2 | function `ftool::FinaleTool::DoDeactivateAppHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 3 | function `ftool::FinaleTool::DoAdjustMenusHandler(EMENU const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 4 | function `ftool::FinaleTool::DoAltToolInitHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 5 | function `ftool::FinaleTool::DoAltToolExitHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 6 | function `ftool::FinaleTool::DoBaselineTrackPrepareHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 7 | function `ftool::FinaleTool::DoBaselineTrackDoneHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 8 | function `ftool::FinaleTool::DoBuildPrepareHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 9 | function `ftool::FinaleTool::DoBuildDoneHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 10 | function `ftool::FinaleTool::DoChangeViewStyleHandler(ViewStyle::Style)` | [2](002-findata.cpp.md) |
+| 0 (0) | 11 | function `ftool::FinaleTool::DoClickPlayPrepareHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 12 | function `ftool::FinaleTool::DoClickPlayDoneHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 13 | function `ftool::OssiaTool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` | [209](209-LOCKSYLL.CPP.md) |
+| 0 (0) | 14 | function `ftool::OssiaTool::DoToolExitHandler(ftool::TOOL_INIT_MODE)` | [209](209-LOCKSYLL.CPP.md) |
+| 0 (0) | 15 | function `ftool::OssiaTool::DoKeyDownHandler(TM_KEYDOWN_DATA const&)` | [209](209-LOCKSYLL.CPP.md) |
+| 0 (0) | 16 | function `ftool::FinaleTool::DoKeyUpHandler(TM_KEYDOWN_DATA const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 17 | function `ftool::FinaleTool::DoKeyDownCommandHandler(unsigned int const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 18 | function `ftool::FinaleTool::DoKeyDownSearchHandler(TM_KEYDOWN_DATA const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 19 | function `ftool::FinaleTool::DoLayerChangePrepareHandler(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 20 | function `ftool::FinaleTool::DoLayerChangeDoneHandler(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 21 | function `ftool::OssiaTool::DoMenuHandler(TM_MENU_DATA const&)` | [209](209-LOCKSYLL.CPP.md) |
+| 0 (0) | 22 | function `ftool::FinaleTool::DoMenuDoneHandler(TM_MENU_DATA const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 23 | function `ftool::FinaleTool::DoMenuGetStateHandler(TM_MENU_GET_STATE_DATA&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 24 | function `ftool::FinaleTool::DoInitMidiHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 25 | function `ftool::FinaleTool::DoExitMidiHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 26 | function `ftool::OssiaTool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` | [209](209-LOCKSYLL.CPP.md) |
+| 0 (0) | 27 | function `ftool::FinaleTool::DoOptionClickHandler(edraw::HitList_Item const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 28 | function `ftool::OssiaTool::DoRightMouseUpHandler(TM_MOUSECLICK_DATA const&)` | [209](209-LOCKSYLL.CPP.md) |
+| 0 (0) | 29 | function `ftool::FinaleTool::DoMouseEnteredWindowHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 30 | function `ftool::FinaleTool::DoMouseExitedWindowHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 31 | function `ftool::FinaleTool::DoPaletteClickHandler(unsigned int)` | [2](002-findata.cpp.md) |
+| 0 (0) | 32 | function `ftool::FinaleTool::DoPaletteDoubleClickHandler(unsigned int)` | [2](002-findata.cpp.md) |
+| 0 (0) | 33 | function `ftool::FinaleTool::DoRedoPrepareHandler(edb::DocUndoInfo const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 34 | function `ftool::FinaleTool::DoRedoDoneHandler(edb::DocUndoInfo const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 35 | function `ftool::FinaleTool::DoRedoneHandler(edb::DocUndoInfo const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 36 | function `ftool::FinaleTool::DoRegionChangePrepareHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 37 | function `ftool::FinaleTool::DoRegionChangeDoneHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 38 | function `ftool::FinaleTool::DoSaveFilePrepareHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 39 | function `ftool::FinaleTool::DoScrollHandler(bool)` | [2](002-findata.cpp.md) |
+| 0 (0) | 40 | function `ftool::FinaleTool::DoSelectAllHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 41 | function `ftool::OssiaTool::DoSelectItemHandler(edraw::HitList_Item const&)` | [209](209-LOCKSYLL.CPP.md) |
+| 0 (0) | 42 | function `ftool::FinaleTool::DoSelectToolSwitchHandler(edraw::HitList_Item const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 43 | function `ftool::OssiaTool::DoDragItemPrepareHandler(TM_ITEM_DRAG_BEGIN_DATA&)` | [209](209-LOCKSYLL.CPP.md) |
+| 0 (0) | 44 | function `ftool::OssiaTool::DoDragItemHandler(TM_ITEM_DRAG_DATA const&)` | [209](209-LOCKSYLL.CPP.md) |
+| 0 (0) | 45 | function `ftool::OssiaTool::DoDragItemDoneHandler(TM_ITEM_DRAG_END_DATA&)` | [209](209-LOCKSYLL.CPP.md) |
+| 0 (0) | 46 | function `ftool::OssiaTool::DoNudgeItemHandler(TM_ITEM_NUDGE_DATA const&)` | [209](209-LOCKSYLL.CPP.md) |
+| 0 (0) | 47 | function `ftool::OssiaTool::DoDeleteHandler(edraw::HitList_Item const&)` | [209](209-LOCKSYLL.CPP.md) |
+| 0 (0) | 48 | function `ftool::FinaleTool::DoClearHandler(edraw::HitList_Item const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 49 | function `ftool::OssiaTool::DoItemContextMenuDisplayHandler(TM_ITEM_CONTEXTMENU_DISPLAY_DATA&)` | [209](209-LOCKSYLL.CPP.md) |
+| 0 (0) | 50 | function `ftool::OssiaTool::DoItemContextMenuCommandHandler(TM_ITEM_CONTEXTMENU_COMMAND_DATA const&)` | [209](209-LOCKSYLL.CPP.md) |
+| 0 (0) | 51 | function `ftool::FinaleTool::DoWordExtDisplayInitHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 52 | function `ftool::FinaleTool::DoWordExtEditInitHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 53 | function `ftool::FinaleTool::DoPreUpdateHandler(ftool::UPDATE_MODE)` | [2](002-findata.cpp.md) |
+| 0 (0) | 54 | function `ftool::FinaleTool::DoPostUpdateHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 55 | function `ftool::OssiaTool::DoSetCursorHandler(EHPOINT const&)` | [209](209-LOCKSYLL.CPP.md) |
+| 0 (0) | 56 | function `ftool::FinaleTool::DoOptionSetCursorHandler(edraw::HitList_Item const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 57 | function `ftool::FinaleTool::DoTimerEventHandler(int)` | [2](002-findata.cpp.md) |
+| 0 (0) | 58 | function `ftool::FinaleTool::DoUndoPrepareHandler(edb::DocUndoInfo const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 59 | function `ftool::FinaleTool::DoUndoDoneHandler(edb::DocUndoInfo const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 60 | function `ftool::FinaleTool::DoUndoneHandler(edb::DocUndoInfo const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 61 | function `ftool::FinaleTool::DoUnitsChangedHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 62 | function `ftool::OssiaTool::DoUpdateBeginHandler()` | [209](209-LOCKSYLL.CPP.md) |
+| 0 (0) | 63 | function `ftool::OssiaTool::DoUpdateDoneHandler()` | [209](209-LOCKSYLL.CPP.md) |
+| 0 (0) | 64 | function `ftool::FinaleTool::DoPostUpdateInactiveHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 65 | function `ftool::FinaleTool::DoViewPercChangePrepareHandler(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 66 | function `ftool::FinaleTool::DoViewPercChangeDoneHandler(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 67 | function `ftool::FinaleTool::DoToolGUICallbackHandler(ftool::FinaleTool::GUICallbackParameters const*)` | [2](002-findata.cpp.md) |
+| 0 (0) | 68 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 69 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 70 | function `ftool::FinaleTool::HasOpenEditText() const` | [2](002-findata.cpp.md) |
+| 0 (0) | 71 | function `ftool::FinaleTool::InsertText(__CFAttributedString const*, CFRange&, bool) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 72 | function `ftool::FinaleTool::InsertText(__CFString const*, CFRange&, bool) const` | [2](002-findata.cpp.md) |
+
+</details>
+### `ftool::OssiaDragHelper`
+
+Vtable `0x1028e4ce8`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `FinDragHelper` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `ftool::OssiaDragHelper::~OssiaDragHelper()` | [209](209-LOCKSYLL.CPP.md) |
+| 0 (0) | 1 | function `ftool::OssiaDragHelper::~OssiaDragHelper()` | [209](209-LOCKSYLL.CPP.md) |
+| 0 (0) | 2 | function `ftool::OssiaDragHelper::UpdateStartDrag()` | [209](209-LOCKSYLL.CPP.md) |
+| 0 (0) | 3 | function `ftool::OssiaDragHelper::UpdateEndDrag()` | [209](209-LOCKSYLL.CPP.md) |
+
+</details>
+### `ftool::OssiaDragger`
+
+Vtable `0x1028e4d18`, 120 bytes, 1 group(s), 13 slot(s). Typeinfo: single base: `FinObjectDragger` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `ftool::OssiaDragger::~OssiaDragger()` | [209](209-LOCKSYLL.CPP.md) |
+| 0 (0) | 1 | function `ftool::OssiaDragger::~OssiaDragger()` | [209](209-LOCKSYLL.CPP.md) |
+| 0 (0) | 2 | function `FinDragger::TrackMouse(EHPOINT const&, TConstrainCode, bool)` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 3 | function `FinDragger::StartDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 4 | function `FinDragger::EndDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 5 | function `FinDragger::TrackCallBack()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 6 | function `FinDragger::NeedsInitialBackgroundDrawn()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 7 | function `FinObjectDragger::InitDragger()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 8 | function `FinObjectDragger::DrawInitialBackground(EDC)` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 9 | function `FinDragger::DrawFinalBackground()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 10 | function `ftool::OssiaDragger::UpdateStartDrag()` | [209](209-LOCKSYLL.CPP.md) |
+| 0 (0) | 11 | function `ftool::OssiaDragger::UpdateEndDrag()` | [209](209-LOCKSYLL.CPP.md) |
+| 0 (0) | 12 | function `ftool::OssiaDragger::UpdateTrackMouseCallback()` | [209](209-LOCKSYLL.CPP.md) |
+
+</details>

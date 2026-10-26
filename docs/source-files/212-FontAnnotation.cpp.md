@@ -13,6 +13,9 @@
 | Linkage | hidden 89, file-local 12 |
 | Main owners | `FontAnnotation` 35, `FontAnnotationList` 17, (unqualified) 9, `std::__1::__tree<std::__1::__value_type<unsigned int, CharAnnotationElement>, std::__1::__map_value_compare<unsigned int, std::__1::__value_type<unsigned int, CharAnnotationElement>, std::__1::less<unsigned int>, true>, std::__1::allocator<std::__1::__value_type<unsigned int, CharAnnotationElement>>>` 7, `std::__1::__tree<std::__1::__value_type<unsigned int, STEMCONNECT>, std::__1::__map_value_compare<unsigned int, std::__1::__value_type<unsigned int, STEMCONNECT>, std::__1::less<unsigned int>, true>, std::__1::allocator<std::__1::__value_type<unsigned int, STEMCONNECT>>>` 6 |
 | Cold parts at the end of the code | 2 (104 bytes) |
+| Data placed here | 36 objects: file-local static 24, global 4, qualified variable 1, typeinfo 3, vtable 4 |
+| Data bytes | 232 exact, plus at most 489 more |
+| Exception tables | 44 (1,812 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -126,7 +129,107 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b0e7fc` | 52 | cold clone | file-local | `FontAnnotationList::FindListOffset(FinUString const&) (.cold.1)`<br>part of `0x1003977e8` |
 | `0x100b0e830` | 52 | cold clone | file-local | `FontAnnotationList::ValidateFontAnnotation() (.cold.1)`<br>part of `0x100397f48` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1028636c0` | ≤ 1 | `__TEXT,__const` | qualified variable | file-local | `std::__1::piecewise_construct` | used only by code in this file | 5 functions (`FontAnnotation::GetCharAdvWidths`, `FontAnnotation::EmulateFromFromAnnotation`, …) |  |
+| `0x1028e60f8` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleTestThatGetReplacementFontIDForMissingMusicFontWorksTest` | used by code in this file only | 1 function (`FinaleTestThatGetReplacementFontIDForMissingMusicFontWorksTest::FinaleTestThatGetReplacementFontIDForMissingMusicFontWorksTest`) | 1 group, 3 slots; see Classes |
+| `0x1028e6120` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleTestThatGetReplacementFontIDForMissingMusicFontWorksTest` | lies between data placed in this file (other evidence, “most functions of `FinaleTestThatGetReplacementFontIDForMissingMusicFontWorksTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x1028e6138` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleTestThatMaestroCharAnnotationMapStillMatchesTest` | used by code in this file only | 1 function (`FinaleTestThatMaestroCharAnnotationMapStillMatchesTest::FinaleTestThatMaestroCharAnnotationMapStillMatchesTest`) | 1 group, 3 slots; see Classes |
+| `0x1028e6160` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleTestThatMaestroCharAnnotationMapStillMatchesTest` | lies between data placed in this file (other evidence, “most functions of `FinaleTestThatMaestroCharAnnotationMapStillMatchesTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x1028e6178` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleTestThatMaestroCharWidthsStillMatchTest` | used by code in this file only | 1 function (`FinaleTestThatMaestroCharWidthsStillMatchTest::FinaleTestThatMaestroCharWidthsStillMatchTest`) | 1 group, 3 slots; see Classes |
+| `0x1028e61a0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleTestThatMaestroCharWidthsStillMatchTest` | lies between data placed in this file (other evidence, “most functions of `FinaleTestThatMaestroCharWidthsStillMatchTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x1028e61b8` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleTestThatMaestroEFONTSTATSMatchTest` | used by code in this file only | 1 function (`FinaleTestThatMaestroEFONTSTATSMatchTest::FinaleTestThatMaestroEFONTSTATSMatchTest`) | 1 group, 3 slots; see Classes |
+| `0x102956f60` | ≤ 8 | `__DATA,__data` | file-local static | file-local | `s_autoAnnotateWithActualPathBounds` | used only by code in this file | 3 functions (`GetAutoAnnotateWithActualPathBounds`, `SetAutoAnnotateWithActualPathBounds`, …): read 1 at +0x0; write 1 at +0x0 |  |
+| `0x1029effd8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FontAnnotation.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029effe8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FontAnnotation.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029efff8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FontAnnotation.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029f0008` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FontAnnotation.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029f0018` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FontAnnotation.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029f0028` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FontAnnotation.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029f0038` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FontAnnotation.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029f0048` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FontAnnotation.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029f0058` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FontAnnotation.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029f0068` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FontAnnotation.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029f0078` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FontAnnotation.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029f0088` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FontAnnotation.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029f0098` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FontAnnotation.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029f00a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FontAnnotation.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029f00b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FontAnnotation.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029f00c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FontAnnotation.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029f00d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FontAnnotation.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029f00e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FontAnnotation.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029f00f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FontAnnotation.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029f0108` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FontAnnotation.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029f0118` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FontAnnotation.cpp`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x1029f0128` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `MaestroCharAnnotationMap` | used only by code in this file | 2 functions (`FontAnnotation::GetMaestroFontAnnotationFromTestData`, `___cxx_global_var_init.21`): read 8 at +0x0; write 8 at +0x0; write 8 at +0x10 | zero-filled |
+| `0x1029f0140` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `MaestroCharWidths` | used only by code in this file | 2 functions (`FontAnnotation::GetMaestroCharWidthsFromTestData`, `__GLOBAL__sub_I_FontAnnotation.cpp`): read 8 at +0x0; write 8 at +0x0; write 8 at +0x10 | zero-filled |
+| `0x102bbfbd8` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleTestThatGetReplacementFontIDForMissingMusicFontWorksInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_FontAnnotation.cpp`) | zero-filled |
+| `0x102bbfbf0` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleTestThatMaestroCharAnnotationMapStillMatchesInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_FontAnnotation.cpp`) | zero-filled |
+| `0x102bbfc08` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleTestThatMaestroCharWidthsStillMatchInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_FontAnnotation.cpp`) | zero-filled |
+| `0x102bbfc20` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleTestThatMaestroEFONTSTATSMatchInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_FontAnnotation.cpp`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `FinaleTestThatGetReplacementFontIDForMissingMusicFontWorksTest`
+
+Vtable `0x1028e60f8`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleTestThatGetReplacementFontIDForMissingMusicFontWorksTest::run(TestResult&)` | [212](212-FontAnnotation.cpp.md) |
+
+</details>
+### `FinaleTestThatMaestroCharAnnotationMapStillMatchesTest`
+
+Vtable `0x1028e6138`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleTestThatMaestroCharAnnotationMapStillMatchesTest::run(TestResult&)` | [212](212-FontAnnotation.cpp.md) |
+
+</details>
+### `FinaleTestThatMaestroCharWidthsStillMatchTest`
+
+Vtable `0x1028e6178`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleTestThatMaestroCharWidthsStillMatchTest::run(TestResult&)` | [212](212-FontAnnotation.cpp.md) |
+
+</details>
+### `FinaleTestThatMaestroEFONTSTATSMatchTest`
+
+Vtable `0x1028e61b8`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleTestThatMaestroEFONTSTATSMatchTest::run(TestResult&)` | [212](212-FontAnnotation.cpp.md) |
+
+</details>

@@ -13,6 +13,9 @@
 | Linkage | hidden 183, file-local 41 |
 | Main owners | (unqualified) 92, `STAFFSTYLELIST` 12, `edlg` 11, `edlg::GROUPSTUFF` 8, `NAMESTUFF` 7 |
 | Cold parts at the end of the code | 29 (1,108 bytes) |
+| Data placed here | 85 objects: file-local static 31, function-local static 5, guard variable 4, qualified variable 1, typeinfo 15, typeinfo name 14, vtable 15 |
+| Data bytes | 1,525 exact, plus at most 576 more |
+| Exception tables | 89 (5,724 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -249,7 +252,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b0fa40` | 36 | cold clone | file-local | `STAFFSTYLELIST::DrawStaffStyleListGuts(bool, bool) (.cold.1)`<br>part of `0x10040eedc` |
 | `0x100b0fa64` | 36 | cold clone | file-local | `BuildIUSelectTable() (.cold.1)`<br>part of `0x1004101e0` |
@@ -280,3 +283,335 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b0fe28` | 36 | cold clone | file-local | `edlg::RespaceStavesBoxProc(EDLG, unsigned int, long, long, void*) (.cold.3)`<br>part of `0x100422e00` |
 | `0x100b0fe4c` | 36 | cold clone | file-local | `edlg::RespaceStavesBoxProc(EDLG, unsigned int, long, long, void*) (.cold.4)`<br>part of `0x100422e00` |
 | `0x100b0fe70` | 36 | cold clone | file-local | `edlg::RespaceStavesBoxProc(EDLG, unsigned int, long, long, void*) (.cold.5)`<br>part of `0x100422e00` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1028647d3` | 11 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for NAMESTUFF` | most functions of `NAMESTUFF` are here |  | `9NAMESTUFF` |
+| `0x1028647de` | 15 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for GROUPAUXDATA` | most functions of `GROUPAUXDATA` are here |  | `12GROUPAUXDATA` |
+| `0x1028647ed` | 22 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for StaffNameDragHelper` | most functions of `StaffNameDragHelper` are here |  | `19StaffNameDragHelper` |
+| `0x102864803` | 18 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for GroupDragHelper` | most functions of `GroupDragHelper` are here |  | `15GroupDragHelper` |
+| `0x102864815` | 15 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for StaffDragger` | most functions of `StaffDragger` are here |  | `12StaffDragger` |
+| `0x102864824` | 19 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for StaffNameDragger` | most functions of `StaffNameDragger` are here |  | `16StaffNameDragger` |
+| `0x102864837` | 15 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for GroupDragger` | most functions of `GroupDragger` are here |  | `12GroupDragger` |
+| `0x102864846` | 27 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edlg::UGroupSpinControl` | lies between data placed in this file (other evidence, “most functions of `edlg::UGroupSpinControl` are here”, pointed to range 72) |  | `N4edlg17UGroupSpinControlE` |
+| `0x102864861` | 17 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for STAFFSTYLELIST` | most functions of `STAFFSTYLELIST` are here |  | `14STAFFSTYLELIST` |
+| `0x102864872` | 31 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<STYLEASSIGNSTUFF>` | most functions of `FinVector<STYLEASSIGNSTUFF>` are here |  | `9FinVectorI16STYLEASSIGNSTUFFE` |
+| `0x102864891` | 19 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<ERECT>` | most functions of `FinVector<ERECT>` are here |  | `9FinVectorI5ERECTE` |
+| `0x1028648a4` | 22 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for OverlayStyleBarDraw` | lies between data placed in this file (other evidence, “most functions of `OverlayStyleBarDraw` are here”, pointed to range 72) |  | `19OverlayStyleBarDraw` |
+| `0x1028648ba` | 17 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for OverlayDrawing` | lies between data placed in this file (other evidence, “most functions of `OverlayDrawing` are here”, pointed to range 32) |  | `14OverlayDrawing` |
+| `0x1028648cc` | 29 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<StaffSeparPair>` | most functions of `FinVector<StaffSeparPair>` are here |  | `9FinVectorI14StaffSeparPairE` |
+| `0x1028e8820` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for NAMESTUFF` | used by code in this file only | 5 functions (`NAMESTUFF::NAMESTUFF`, `NAMESTUFF::~NAMESTUFF`, …) | 1 group, 5 slots; see Classes |
+| `0x1028e8858` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for NAMESTUFF` | most functions of `NAMESTUFF` are here | 14 functions (`NAMESTUFF::operator=`, `IU_DoNudge`, …) | single base: `SelectionHandleAuxData` (public) |
+| `0x1028e8870` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for GROUPAUXDATA` | used by code in this file only | 5 functions (`GROUPAUXDATA::operator=`, `IU_DoNudge`, …) | single base: `SelectionHandleAuxData` (public) |
+| `0x1028e8888` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for StaffNameDragHelper` | virtual functions of `StaffNameDragHelper` are in this file | 3 functions (`StaffNameDragger::StaffNameDragger`, `StaffNameDragHelper::~StaffNameDragHelper`, …) | 1 group, 4 slots; see Classes |
+| `0x1028e88b8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinDragHelper` | lies between data placed in this file (other evidence, “most functions of `FinDragHelper` are here”, pointed to range 635) | 17 functions (`ftool::ArticulationTool::DoDragItemHandler`, `ftool::ArticulationTool::DoDragItemDoneHandler`, …) | no base |
+| `0x1028e88c8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for StaffNameDragHelper` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 633) | 1 function (`ftool::StaffTool::DoDragItemHandler`) | single base: `FinDragHelper` (public) |
+| `0x1028e88e0` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for GroupDragHelper` | virtual functions of `GroupDragHelper` are in this file | 3 functions (`GroupDragger::GroupDragger`, `GroupDragHelper::~GroupDragHelper`, …) | 1 group, 4 slots; see Classes |
+| `0x1028e8910` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for GroupDragHelper` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 633) | 1 function (`ftool::StaffTool::DoDragItemHandler`) | single base: `FinDragHelper` (public) |
+| `0x1028e8928` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for GROUPAUXDATA` | used by code in this file only | 2 functions (`BuildGroupHandles`, `GROUPAUXDATA::Clone`) | 1 group, 5 slots; see Classes |
+| `0x1028e8960` | 120 | `__DATA_CONST,__const` | vtable | hidden | `vtable for StaffDragger` | used by code in this file only | 1 function (`StaffDragger::StaffDragger`) | 1 group, 13 slots; see Classes |
+| `0x1028e89d8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for StaffDragger` | most functions of `StaffDragger` are here |  | single base: `FinDragger` (public) |
+| `0x1028e89f0` | 120 | `__DATA_CONST,__const` | vtable | hidden | `vtable for StaffNameDragger` | used by code in this file only | 4 functions (`DoNameHandleClick`, `StaffNameDragger::~StaffNameDragger`, …) | 1 group, 13 slots; see Classes |
+| `0x1028e8a68` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for StaffNameDragger` | most functions of `StaffNameDragger` are here |  | single base: `FinObjectDragger` (public) |
+| `0x1028e8a80` | 120 | `__DATA_CONST,__const` | vtable | hidden | `vtable for GroupDragger` | used by code in this file only | 4 functions (`DoGroupHandleClick`, `GroupDragger::~GroupDragger`, …) | 1 group, 13 slots; see Classes |
+| `0x1028e8af8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for GroupDragger` | most functions of `GroupDragger` are here |  | single base: `FinObjectDragger` (public) |
+| `0x1028e8b10` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edlg::UGroupSpinControl` | used by code in this file only | 1 function (`edlg::GROUPSTUFF::GROUPSTUFF`) | 1 group, 5 slots; see Classes |
+| `0x1028e8b48` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edlg::UGroupSpinControl` | lies between data placed in this file (other evidence, “most functions of `edlg::UGroupSpinControl` are here”, pointed to range 72) |  | single base: `USpinControl` (public) |
+| `0x1028e8b60` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for STAFFSTYLELIST` | used by code in this file only | 1 function (`__GLOBAL__sub_I_StaffToolUtil.cpp`) | 1 group, 3 slots; see Classes |
+| `0x1028e8b88` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<STYLEASSIGNSTUFF>` | most functions of `FinVector<STYLEASSIGNSTUFF>` are here |  | no base |
+| `0x1028e8b98` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for STAFFSTYLELIST` | most functions of `STAFFSTYLELIST` are here |  | single base: `FinVector<STYLEASSIGNSTUFF>` (public) |
+| `0x1028e8bb0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<STYLEASSIGNSTUFF>` | used by code in this file only | 2 functions (`FinVector<STYLEASSIGNSTUFF>::~FinVector`, `FinVector<STYLEASSIGNSTUFF>::~FinVector`) | 1 group, 3 slots; see Classes |
+| `0x1028e8bd8` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<ERECT>` | virtual functions of `FinVector<ERECT>` are in this file | 10 functions (`RECTLIST::~RECTLIST`, `RECTLIST::~RECTLIST`, …) | 1 group, 3 slots; see Classes |
+| `0x1028e8c00` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<ERECT>` | most functions of `FinVector<ERECT>` are here |  | no base |
+| `0x1028e8c10` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for OverlayStyleBarDraw` | used by code in this file only | 1 function (`OverlayStyleBarDraw::GetInstance`) | 1 group, 4 slots; see Classes |
+| `0x1028e8c40` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for OverlayStyleBarDraw` | lies between data placed in this file (other evidence, “most functions of `OverlayStyleBarDraw` are here”, pointed to range 72) |  | single base: `OverlayDrawing` (public) |
+| `0x1028e8c58` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for UpdateRectList` | virtual functions of `UpdateRectList` are in this file | 53 functions (`ftool::ArticulationTool::DoDragItemPrepareHandler`, `ftool::ArticDoNudge`, …) | 1 group, 3 slots; see Classes |
+| `0x1028e8c80` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for UpdateRectList` | lies between data placed in this file (other evidence, “most functions of `UpdateRectList` are here”, pointed to range 308) |  | single base: `FinVector<EHRECT>` (public) |
+| `0x1028e8c98` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinDragHelper` | lies between data placed in this file (other evidence, “most functions of `FinDragHelper` are here”, pointed to range 635) | 17 functions (`ftool::ArticulationDragHelper::~ArticulationDragHelper`, `SegmentDragHelper::~SegmentDragHelper`, …) | 1 group, 4 slots; see Classes |
+| `0x1028e8cc8` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<StaffSeparPair>` | used by code in this file only | 3 functions (`SetSeparsToMaster`, `FinVector<StaffSeparPair>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028e8cf0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<StaffSeparPair>` | most functions of `FinVector<StaffSeparPair>` are here |  | no base |
+| `0x102957d18` | ≤ 8 | `__DATA,__data` | file-local static | file-local | `STAFF_DRAG_DRAW_TIME_MAX_MILLISECONDS` | used only by code in this file | 4 functions (`GetLiveDragThresholdInMilliseconds`, `SetLiveDragThresholdInMilliseconds`, …): read 8 at +0x0; write 8 at +0x0 |  |
+| `0x102957d20` | ≤ 1 | `__DATA,__data` | file-local static | file-local | `bShowStaffDistances` | used only by code in this file | 3 functions (`GetShowStaffDistances`, `SetShowStaffDistances`, …): read 1 at +0x0; write 1 at +0x0 |  |
+| `0x102957d21` | ≤ 7 | `__DATA,__data` | file-local static | file-local | `ShowFullMeasureStyleMessage` | used only by code in this file | 2 functions (`GetShowFullMeasureStyleMessage`, `SetShowFullMeasureStyleMessage`): read 1 at +0x0; write 1 at +0x0 |  |
+| `0x102957d28` | ≤ 24 | `__DATA,__data` | function-local static | hidden | `OverlayStyleBarDraw::GetInstance()::osbd` | static in `OverlayStyleBarDraw::GetInstance()` | 1 function (`OverlayStyleBarDraw::GetInstance`): write 16 at +0x0; write 2 at +0x10 |  |
+| `0x102957d40` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for OverlayStyleBarDraw::GetInstance()::osbd` | static in `OverlayStyleBarDraw::GetInstance()` | 1 function (`OverlayStyleBarDraw::GetInstance`) |  |
+| `0x102957d48` | ≤ 4 | `__DATA,__data` | function-local static | hidden | `FinVector<short>::operator[](int) const::dummy` | lies between data placed in this file | 10 functions (`SelectStaffHandlesInRegion`, `SelectIMTsForStaffHandleClick`, …): write 2 at +0x0 |  |
+| `0x102957d4c` | ≤ 12 | `__DATA,__data` | function-local static | hidden | `FinVector<StaffSeparPair>::operator[](int)::dummy` | static in `FinVector<StaffSeparPair>::operator[](int)` | 1 function (`FinVector<StaffSeparPair>::operator[]`): write 2 at +0x0; write 4 at +0x4 |  |
+| `0x102957d58` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<StaffSeparPair>::operator[](int)::dummy` | static in `FinVector<StaffSeparPair>::operator[](int)` | 1 function (`FinVector<StaffSeparPair>::operator[]`) |  |
+| `0x102957d60` | ≤ 24 | `__DATA,__data` | function-local static | hidden | `FinVector<INSTUSED>::operator[](int)::dummy` | static in `FinVector<INSTUSED>::operator[](int)` | 1 function (`FinVector<INSTUSED>::operator[]`): write 8 at +0x0; write 4 at +0x8; write 2 at +0xc; write 4 at +0xe; write 2 at +0x12; write 4 at +0x14 |  |
+| `0x102957d78` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<INSTUSED>::operator[](int)::dummy` | static in `FinVector<INSTUSED>::operator[](int)` | 1 function (`FinVector<INSTUSED>::operator[]`) |  |
+| `0x102b72308` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_StaffToolUtil.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b72318` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_StaffToolUtil.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b72328` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_StaffToolUtil.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b72338` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_StaffToolUtil.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b72348` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_StaffToolUtil.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b72358` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_StaffToolUtil.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b72368` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_StaffToolUtil.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b72378` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_StaffToolUtil.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b72388` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_StaffToolUtil.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b72398` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_StaffToolUtil.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b723a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_StaffToolUtil.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b723b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_StaffToolUtil.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b723c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_StaffToolUtil.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b723d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_StaffToolUtil.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b723e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_StaffToolUtil.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b723f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_StaffToolUtil.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b72408` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_StaffToolUtil.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b72418` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_StaffToolUtil.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b72428` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_StaffToolUtil.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b72438` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_StaffToolUtil.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b72448` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_StaffToolUtil.cpp`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b72458` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_StaffToolUtil.cpp`) | zero-filled |
+| `0x102b72470` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `sOldGroupName` | used only by code in this file | 3 functions (`EditGroupName`, `edlg::GROUPSTUFF::DidGroupNameChange`, …) | zero-filled |
+| `0x102b72488` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `bStaffDragging` | used only by code in this file | 4 functions (`GetStaffDragging`, `GetStaffDragDrawMusic`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b72490` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `nStaffDragDrawTime` | used only by code in this file | 2 functions (`GetStaffDragDrawMusic`, `SetStaffDragDrawTime`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102b72498` | ≤ 40 | `__DATA,__bss` | file-local static | file-local | `StyleAssignStuffList` | used only by code in this file | 13 functions (`GetStyleAssignStuffList`, `STAFFSTYLELIST::Deselect`, …): write 16 at +0x0; write 16 at +0x10; read 1 at +0x20; write 1 at +0x20 | zero-filled |
+| `0x102b724c0` | ≤ 1 | `__DATA,__bss` | file-local static | file-local | `ToolIsHidden` | used only by code in this file | 6 functions (`GetStaffToolIsHidden`, `SetStaffToolIsHidden`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b724c1` | ≤ 3 | `__DATA,__bss` | file-local static | file-local | `bDoLiveUpdating` | used only by code in this file | 2 functions (`SetStaffDragDrawTime`, `StaffDragger::TrackCallBack`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b724c4` | ≤ 12 | `__DATA,__bss` | function-local static | file-local | `edlg::RespaceStavesDialog(EWND, RESPACE_STUFF&)::saveData` | used only by code in this file | 1 function (`DoRespaceStaves`): read 8 at +0x0; write 4 at +0x0; write 8 at +0x0; write 4 at +0x4; read 4 at +0x8; write 2 at +0x8; … | zero-filled |
+| `0x102b724d0` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for edlg::RespaceStavesDialog(EWND, RESPACE_STUFF&)::saveData` | used only by code in this file | 1 function (`DoRespaceStaves`) | zero-filled |
+| `0x102bc0660` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `STAFFSTYLELIST::showInstrumentStyleBars` | most functions of `STAFFSTYLELIST` are here | 4 functions (`STAFFSTYLELIST::BuildStaffStyleList`, `STAFFSTYLELIST::DrawStaffStyleListGuts`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `NAMESTUFF`
+
+Vtable `0x1028e8820`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `SelectionHandleAuxData` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `NAMESTUFF::~NAMESTUFF()` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 1 | function `NAMESTUFF::~NAMESTUFF()` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 2 | function `NAMESTUFF::Clone() const` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 3 | function `NAMESTUFF::operator=(SelectionHandleAuxData const&)` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 4 | function `NAMESTUFF::operator=(NAMESTUFF const&)` | [235](235-StaffToolUtil.cpp.md) |
+
+</details>
+### `StaffNameDragHelper`
+
+Vtable `0x1028e8888`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `FinDragHelper` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `StaffNameDragHelper::~StaffNameDragHelper()` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 1 | function `StaffNameDragHelper::~StaffNameDragHelper()` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 2 | function `StaffNameDragHelper::UpdateStartDrag()` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 3 | function `StaffNameDragHelper::UpdateEndDrag()` | [235](235-StaffToolUtil.cpp.md) |
+
+</details>
+### `GroupDragHelper`
+
+Vtable `0x1028e88e0`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `FinDragHelper` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `GroupDragHelper::~GroupDragHelper()` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 1 | function `GroupDragHelper::~GroupDragHelper()` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 2 | function `GroupDragHelper::UpdateStartDrag()` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 3 | function `GroupDragHelper::UpdateEndDrag()` | [235](235-StaffToolUtil.cpp.md) |
+
+</details>
+### `GROUPAUXDATA`
+
+Vtable `0x1028e8928`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `SelectionHandleAuxData` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `GROUPAUXDATA::Clone() const` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 3 | function `GROUPAUXDATA::operator=(SelectionHandleAuxData const&)` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 4 | function `GROUPAUXDATA::operator=(GROUPAUXDATA const&)` | [235](235-StaffToolUtil.cpp.md) |
+
+</details>
+### `StaffDragger`
+
+Vtable `0x1028e8960`, 120 bytes, 1 group(s), 13 slot(s). Typeinfo: single base: `FinDragger` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `BarlineDragger::~BarlineDragger()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `BarlineDragger::~BarlineDragger()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinDragger::TrackMouse(EHPOINT const&, TConstrainCode, bool)` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 3 | function `FinDragger::StartDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 4 | function `FinDragger::EndDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 5 | function `StaffDragger::TrackCallBack()` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 6 | function `FinDragger::NeedsInitialBackgroundDrawn()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 7 | function `FinDragger::InitDragger()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 8 | function `FinDragger::DrawInitialBackground(EDC)` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 9 | function `FinDragger::DrawFinalBackground()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 10 | function `StaffDragger::UpdateStartDrag()` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 11 | function `StaffDragger::UpdateEndDrag()` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 12 | function `StaffDragger::UpdateTrackMouseCallback()` | [235](235-StaffToolUtil.cpp.md) |
+
+</details>
+### `StaffNameDragger`
+
+Vtable `0x1028e89f0`, 120 bytes, 1 group(s), 13 slot(s). Typeinfo: single base: `FinObjectDragger` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `StaffNameDragger::~StaffNameDragger()` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 1 | function `StaffNameDragger::~StaffNameDragger()` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 2 | function `FinDragger::TrackMouse(EHPOINT const&, TConstrainCode, bool)` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 3 | function `FinDragger::StartDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 4 | function `FinDragger::EndDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 5 | function `FinDragger::TrackCallBack()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 6 | function `FinDragger::NeedsInitialBackgroundDrawn()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 7 | function `FinObjectDragger::InitDragger()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 8 | function `FinObjectDragger::DrawInitialBackground(EDC)` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 9 | function `FinDragger::DrawFinalBackground()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 10 | function `StaffNameDragger::UpdateStartDrag()` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 11 | function `StaffNameDragger::UpdateEndDrag()` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 12 | function `StaffNameDragger::UpdateTrackMouseCallback()` | [235](235-StaffToolUtil.cpp.md) |
+
+</details>
+### `GroupDragger`
+
+Vtable `0x1028e8a80`, 120 bytes, 1 group(s), 13 slot(s). Typeinfo: single base: `FinObjectDragger` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `GroupDragger::~GroupDragger()` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 1 | function `GroupDragger::~GroupDragger()` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 2 | function `FinDragger::TrackMouse(EHPOINT const&, TConstrainCode, bool)` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 3 | function `FinDragger::StartDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 4 | function `FinDragger::EndDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 5 | function `FinDragger::TrackCallBack()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 6 | function `FinDragger::NeedsInitialBackgroundDrawn()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 7 | function `FinObjectDragger::InitDragger()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 8 | function `FinObjectDragger::DrawInitialBackground(EDC)` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 9 | function `FinDragger::DrawFinalBackground()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 10 | function `GroupDragger::UpdateStartDrag()` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 11 | function `GroupDragger::UpdateEndDrag()` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 12 | function `GroupDragger::UpdateTrackMouseCallback()` | [235](235-StaffToolUtil.cpp.md) |
+
+</details>
+### `edlg::UGroupSpinControl`
+
+Vtable `0x1028e8b10`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `USpinControl` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `edlg::UGroupSpinControl::DoSpin(short)` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 3 | function `USpinControl::CalcNextValue(int, short)` | [316](316-othertag.cpp.md) |
+| 0 (0) | 4 | function `USpinControl::ProcessMessage(EWND, unsigned int, long, long, void*)` | [316](316-othertag.cpp.md) |
+
+</details>
+### `STAFFSTYLELIST`
+
+Vtable `0x1028e8b60`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `FinVector<STYLEASSIGNSTUFF>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<STYLEASSIGNSTUFF>::~FinVector()` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 1 | function `FinVector<STYLEASSIGNSTUFF>::~FinVector()` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 2 | function `FinVector<STYLEASSIGNSTUFF>::SetSize(int)` | [235](235-StaffToolUtil.cpp.md) |
+
+</details>
+### `FinVector<STYLEASSIGNSTUFF>`
+
+Vtable `0x1028e8bb0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<STYLEASSIGNSTUFF>::~FinVector()` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 1 | function `FinVector<STYLEASSIGNSTUFF>::~FinVector()` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 2 | function `FinVector<STYLEASSIGNSTUFF>::SetSize(int)` | [235](235-StaffToolUtil.cpp.md) |
+
+</details>
+### `FinVector<ERECT>`
+
+Vtable `0x1028e8bd8`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<ERECT>::~FinVector()` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 1 | function `FinVector<ERECT>::~FinVector()` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 2 | function `FinVector<ERECT>::SetSize(int)` | [235](235-StaffToolUtil.cpp.md) |
+
+</details>
+### `OverlayStyleBarDraw`
+
+Vtable `0x1028e8c10`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `OverlayDrawing` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `OverlayStyleBarDraw::DrawOverlayObject(MusView*)` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 3 | function `OverlayDrawing::CurrentDocOnly() const` | [32](032-UDOCUMENT.CPP.md) |
+
+</details>
+### `UpdateRectList`
+
+Vtable `0x1028e8c58`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `FinVector<EHRECT>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `UpdateRectList::~UpdateRectList()` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 1 | function `UpdateRectList::~UpdateRectList()` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 2 | function `FinVector<EHRECT>::SetSize(int)` | [27](027-MusView.mm.md) |
+
+</details>
+### `FinDragHelper`
+
+Vtable `0x1028e8c98`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `CommandOptionInterface<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::~CommandOptionInterface()` | [635](635-after-last-initializer.md) |
+| 0 (0) | 1 | function `CommandOptionInterface<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::~CommandOptionInterface()` | [635](635-after-last-initializer.md) |
+| 0 (0) | 2 | function `Attacher::OnPage(short, short) const` | [84](084-AudioInputSignalProcessor.cpp.md) |
+| 0 (0) | 3 | external `___cxa_pure_virtual` |  |
+
+</details>
+### `FinVector<StaffSeparPair>`
+
+Vtable `0x1028e8cc8`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<StaffSeparPair>::~FinVector()` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 1 | function `FinVector<StaffSeparPair>::~FinVector()` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 2 | function `FinVector<StaffSeparPair>::SetSize(int)` | [235](235-StaffToolUtil.cpp.md) |
+
+</details>

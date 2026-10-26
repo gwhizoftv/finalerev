@@ -13,6 +13,9 @@
 | Linkage | hidden 331, file-local 38 |
 | Main owners | `FinUString` 87, `FinString` 49, `std::__1::basic_regex<char, std::__1::regex_traits<char>>` 45, (unqualified) 26, `std::__1` 21 |
 | Cold parts at the end of the code | 3 (184 bytes) |
+| Data placed here | 101 objects: file-local static 22, function-local static 1, global 1, qualified variable 1, static member 2, typeinfo 30, typeinfo name 16, vtable 28 |
+| Data bytes | 3,774 exact, plus at most 380 more |
+| Exception tables | 103 (2,624 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -394,8 +397,661 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b24ed8` | 64 | cold clone | file-local | `FinString::SplitRex(FinString const&) const (.cold.1)`<br>part of `0x100aa44fc` |
 | `0x100b24f18` | 56 | cold clone | file-local | `FinUString_to_SymbolEncodedFinUString(FinUString const&) (.cold.1)`<br>part of `0x100aaa080` |
 | `0x100b24f50` | 64 | cold clone | file-local | `fcdlg::RecipientEmailPropertyPageLayout::ValidateEmail(FinUString const&) (.cold.1)`<br>part of `0x100ab444c` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10287a8a5` | 11 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinString` | most functions of `FinString` are here |  | `9FinString` |
+| `0x10287a8b0` | 13 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinUString` | most functions of `FinUString` are here |  | `10FinUString` |
+| `0x10287a8bd` | 19 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__node<char>` | most functions of `std::__1::__node<char>` are here |  | `NSt3__16__nodeIcEE` |
+| `0x10287a8d0` | 82 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::shared_ptr<std::__1::__empty_state<char>>::__shared_ptr_default_delete<std::__1::__empty_state<char>, std::__1::__empty_state<char>>` | used by code in this file only | 1 function (`std::__1::__shared_ptr_pointer<std::__1::__empty_state<char>*, std::__1::shared_ptr<std::__1::__empty_state<char>>::__shared_ptr_default_delete<std::__1::__empty_state<char>, std::__1::__empty_state<char>>, std::__1::allocator<std::__1::__empty_state<char>>>::__get_deleter`) | `NSt3__110shared_ptrINS_13__empty_stateIcEEE27__shared_ptr_de` |
+| `0x10287a922` | 30 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__owns_one_state<char>` | most functions of `std::__1::__owns_one_state<char>` are here |  | `NSt3__116__owns_one_stateIcEE` |
+| `0x10287a940` | 29 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__has_one_state<char>` | lies between data placed in this file |  | `NSt3__115__has_one_stateIcEE` |
+| `0x10287a95d` | 53 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__match_char_icase<char, std::__1::regex_traits<char>>` | most functions of `std::__1::__match_char_icase<char, std::__1::regex_traits<char>>` are here |  | `NSt3__118__match_char_icaseIcNS_12regex_traitsIcEEEE` |
+| `0x10287a992` | 26 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__match_char<char>` | most functions of `std::__1::__match_char<char>` are here |  | `NSt3__112__match_charIcEE` |
+| `0x10287a9ac` | 51 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__back_ref_icase<char, std::__1::regex_traits<char>>` | most functions of `std::__1::__back_ref_icase<char, std::__1::regex_traits<char>>` are here |  | `NSt3__116__back_ref_icaseIcNS_12regex_traitsIcEEEE` |
+| `0x10287a9df` | 24 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__back_ref<char>` | most functions of `std::__1::__back_ref<char>` are here |  | `NSt3__110__back_refIcEE` |
+| `0x10287a9f7` | 55 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__bracket_expression<char, std::__1::regex_traits<char>>` | most functions of `std::__1::__bracket_expression<char, std::__1::regex_traits<char>>` are here |  | `NSt3__120__bracket_expressionIcNS_12regex_traitsIcEEEE` |
+| `0x10287aa2e` | 31 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__owns_two_states<char>` | most functions of `std::__1::__owns_two_states<char>` are here |  | `NSt3__117__owns_two_statesIcEE` |
+| `0x10287aa4d` | 25 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__alternate<char>` | most functions of `std::__1::__alternate<char>` are here |  | `NSt3__111__alternateIcEE` |
+| `0x10287aa66` | 25 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__match_any<char>` | most functions of `std::__1::__match_any<char>` are here |  | `NSt3__111__match_anyIcEE` |
+| `0x10287aa90` | 43 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for fcdlg::RecipientEmailPropertyPageLayout` | most functions of `fcdlg::RecipientEmailPropertyPageLayout` are here |  | `N5fcdlg32RecipientEmailPropertyPageLayoutE` |
+| `0x10287aad2` | 33 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for fcdlg::RehearsalMarkSetDialog` | most functions of `fcdlg::RehearsalMarkSetDialog` are here |  | `N5fcdlg22RehearsalMarkSetDialogE` |
+| `0x102912298` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinString` | used by code in this file only | 33 functions (`FinString::FinString`, `FinString::FinString`, …) | 1 group, 2 slots; see Classes |
+| `0x1029122b8` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinUString` | used by code in this file only | 32 functions (`FinUString::~FinUString`, `FinString::FinString`, …) | 1 group, 2 slots; see Classes |
+| `0x1029122d8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinString` | most functions of `FinString` are here |  | no base |
+| `0x1029122e8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinUString` | most functions of `FinUString` are here |  | no base |
+| `0x1029122f8` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__end_state<char>` | holds a pointer to file-local `std::__1::__node<char>::__exec_split(bool, std::__1::__state<char>&) const` | 2 functions (`std::__1::basic_regex<char, std::__1::regex_traits<char>>::__parse<std::__1::__wrap_iter<char const*>>`, `std::__1::basic_regex<char, std::__1::regex_traits<char>>::__parse<char const*>`) | 1 group, 4 slots; see Classes |
+| `0x102912328` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__node<char>` | most functions of `std::__1::__node<char>` are here |  | no base |
+| `0x102912338` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__end_state<char>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__end_state<char>` are here”, pointed to range 72) |  | single base: `std::__1::__node<char>` (public) |
+| `0x102912350` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_pointer<std::__1::__empty_state<char>*, std::__1::shared_ptr<std::__1::__empty_state<char>>::__shared_ptr_default_delete<std::__1::__empty_state<char>, std::__1::__empty_state<char>>, std::__1::allocator<std::__1::__empty_state<char>>>` | virtual functions of `std::__1::__shared_ptr_pointer<std::__1::__empty_state<char>*, std::__1::shared_ptr<std::__1::__empty_state<char>>::__shared_ptr_default_delete<std::__1::__empty_state<char>, std::__1::__empty_state<char>>, std::__1::allocator<std::__1::__empty_state<char>>>` are in this file | 2 functions (`std::__1::basic_regex<char, std::__1::regex_traits<char>>::__parse<std::__1::__wrap_iter<char const*>>`, `std::__1::basic_regex<char, std::__1::regex_traits<char>>::__parse<char const*>`) | 1 group, 5 slots; see Classes |
+| `0x102912388` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_pointer<std::__1::__empty_state<char>*, std::__1::shared_ptr<std::__1::__empty_state<char>>::__shared_ptr_default_delete<std::__1::__empty_state<char>, std::__1::__empty_state<char>>, std::__1::allocator<std::__1::__empty_state<char>>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_pointer<std::__1::__empty_state<char>*, std::__1::shared_ptr<std::__1::__empty_state<char>>::__shared_ptr_default_delete<std::__1::__empty_state<char>, std::__1::__empty_state<char>>, std::__1::allocator<std::__1::__empty_state<char>>>` are here”, pointed to range 72) |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x1029123a0` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__empty_state<char>` | holds a pointer to file-local `std::__1::__node<char>::__exec_split(bool, std::__1::__state<char>&) const` | 10 functions (`std::__1::basic_regex<char, std::__1::regex_traits<char>>::__parse<std::__1::__wrap_iter<char const*>>`, `std::__1::basic_regex<char, std::__1::regex_traits<char>>::__parse_ecma_exp<std::__1::__wrap_iter<char const*>>`, …) | 1 group, 4 slots; see Classes |
+| `0x1029123d0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__has_one_state<char>` | lies between data placed in this file |  | single base: `std::__1::__node<char>` (public) |
+| `0x1029123e8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__owns_one_state<char>` | most functions of `std::__1::__owns_one_state<char>` are here |  | single base: `std::__1::__has_one_state<char>` (public) |
+| `0x102912400` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__empty_state<char>` | most functions of `std::__1::__empty_state<char>` are here |  | single base: `std::__1::__owns_one_state<char>` (public) |
+| `0x102912418` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__owns_one_state<char>` | holds a pointer to file-local `std::__1::__node<char>::__exec(std::__1::__state<char>&) const` | 23 functions (`std::__1::basic_regex<char, std::__1::regex_traits<char>>::__parse<std::__1::__wrap_iter<char const*>>`, `std::__1::basic_regex<char, std::__1::regex_traits<char>>::__parse<char const*>`, …) | 1 group, 4 slots; see Classes |
+| `0x102912448` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__l_anchor_multiline<char>` | holds a pointer to file-local `std::__1::__node<char>::__exec_split(bool, std::__1::__state<char>&) const` | 6 functions (`std::__1::basic_regex<char, std::__1::regex_traits<char>>::__parse_basic_reg_exp<std::__1::__wrap_iter<char const*>>`, `std::__1::basic_regex<char, std::__1::regex_traits<char>>::__parse_assertion<std::__1::__wrap_iter<char const*>>`, …) | 1 group, 4 slots; see Classes |
+| `0x102912478` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__l_anchor_multiline<char>` | most functions of `std::__1::__l_anchor_multiline<char>` are here |  | single base: `std::__1::__owns_one_state<char>` (public) |
+| `0x102912490` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__r_anchor_multiline<char>` | holds a pointer to file-local `std::__1::__node<char>::__exec_split(bool, std::__1::__state<char>&) const` | 6 functions (`std::__1::basic_regex<char, std::__1::regex_traits<char>>::__parse_basic_reg_exp<std::__1::__wrap_iter<char const*>>`, `std::__1::basic_regex<char, std::__1::regex_traits<char>>::__parse_assertion<std::__1::__wrap_iter<char const*>>`, …) | 1 group, 4 slots; see Classes |
+| `0x1029124c0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__r_anchor_multiline<char>` | most functions of `std::__1::__r_anchor_multiline<char>` are here |  | single base: `std::__1::__owns_one_state<char>` (public) |
+| `0x1029124d8` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__word_boundary<char, std::__1::regex_traits<char>>` | holds a pointer to file-local `std::__1::__node<char>::__exec_split(bool, std::__1::__state<char>&) const` | 3 functions (`std::__1::basic_regex<char, std::__1::regex_traits<char>>::__push_word_boundary`, `std::__1::__word_boundary<char, std::__1::regex_traits<char>>::~__word_boundary`, …) | 1 group, 4 slots; see Classes |
+| `0x102912508` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__word_boundary<char, std::__1::regex_traits<char>>` | most functions of `std::__1::__word_boundary<char, std::__1::regex_traits<char>>` are here |  | single base: `std::__1::__owns_one_state<char>` (public) |
+| `0x102912520` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__lookahead<char, std::__1::regex_traits<char>>` | holds a pointer to file-local `std::__1::__node<char>::__exec_split(bool, std::__1::__state<char>&) const` | 3 functions (`std::__1::basic_regex<char, std::__1::regex_traits<char>>::__push_lookahead`, `std::__1::__lookahead<char, std::__1::regex_traits<char>>::~__lookahead`, …) | 1 group, 4 slots; see Classes |
+| `0x102912550` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__lookahead<char, std::__1::regex_traits<char>>` | most functions of `std::__1::__lookahead<char, std::__1::regex_traits<char>>` are here |  | single base: `std::__1::__owns_one_state<char>` (public) |
+| `0x102912568` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__match_any_but_newline<char>` | holds a pointer to file-local `std::__1::__node<char>::__exec_split(bool, std::__1::__state<char>&) const` | 2 functions (`std::__1::basic_regex<char, std::__1::regex_traits<char>>::__parse_atom<std::__1::__wrap_iter<char const*>>`, `std::__1::basic_regex<char, std::__1::regex_traits<char>>::__parse_atom<char const*>`) | 1 group, 4 slots; see Classes |
+| `0x102912598` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__match_any_but_newline<char>` | most functions of `std::__1::__match_any_but_newline<char>` are here |  | single base: `std::__1::__owns_one_state<char>` (public) |
+| `0x1029125b0` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__match_char_icase<char, std::__1::regex_traits<char>>` | holds a pointer to file-local `std::__1::__node<char>::__exec_split(bool, std::__1::__state<char>&) const` | 3 functions (`std::__1::basic_regex<char, std::__1::regex_traits<char>>::__push_char`, `std::__1::__match_char_icase<char, std::__1::regex_traits<char>>::~__match_char_icase`, …) | 1 group, 4 slots; see Classes |
+| `0x1029125e0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__match_char_icase<char, std::__1::regex_traits<char>>` | most functions of `std::__1::__match_char_icase<char, std::__1::regex_traits<char>>` are here |  | single base: `std::__1::__owns_one_state<char>` (public) |
+| `0x1029125f8` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__match_char_collate<char, std::__1::regex_traits<char>>` | holds a pointer to file-local `std::__1::__node<char>::__exec_split(bool, std::__1::__state<char>&) const` | 3 functions (`std::__1::basic_regex<char, std::__1::regex_traits<char>>::__push_char`, `std::__1::__match_char_collate<char, std::__1::regex_traits<char>>::~__match_char_collate`, …) | 1 group, 4 slots; see Classes |
+| `0x102912628` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__match_char_collate<char, std::__1::regex_traits<char>>` | most functions of `std::__1::__match_char_collate<char, std::__1::regex_traits<char>>` are here |  | single base: `std::__1::__owns_one_state<char>` (public) |
+| `0x102912640` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__match_char<char>` | holds a pointer to file-local `std::__1::__node<char>::__exec_split(bool, std::__1::__state<char>&) const` | 1 function (`std::__1::basic_regex<char, std::__1::regex_traits<char>>::__push_char`) | 1 group, 4 slots; see Classes |
+| `0x102912670` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__match_char<char>` | most functions of `std::__1::__match_char<char>` are here |  | single base: `std::__1::__owns_one_state<char>` (public) |
+| `0x102912688` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__back_ref_icase<char, std::__1::regex_traits<char>>` | holds a pointer to file-local `std::__1::__node<char>::__exec_split(bool, std::__1::__state<char>&) const` | 3 functions (`std::__1::basic_regex<char, std::__1::regex_traits<char>>::__push_back_ref`, `std::__1::__back_ref_icase<char, std::__1::regex_traits<char>>::~__back_ref_icase`, …) | 1 group, 4 slots; see Classes |
+| `0x1029126b8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__back_ref_icase<char, std::__1::regex_traits<char>>` | most functions of `std::__1::__back_ref_icase<char, std::__1::regex_traits<char>>` are here |  | single base: `std::__1::__owns_one_state<char>` (public) |
+| `0x1029126d0` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__back_ref_collate<char, std::__1::regex_traits<char>>` | holds a pointer to file-local `std::__1::__node<char>::__exec_split(bool, std::__1::__state<char>&) const` | 3 functions (`std::__1::basic_regex<char, std::__1::regex_traits<char>>::__push_back_ref`, `std::__1::__back_ref_collate<char, std::__1::regex_traits<char>>::~__back_ref_collate`, …) | 1 group, 4 slots; see Classes |
+| `0x102912700` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__back_ref_collate<char, std::__1::regex_traits<char>>` | most functions of `std::__1::__back_ref_collate<char, std::__1::regex_traits<char>>` are here |  | single base: `std::__1::__owns_one_state<char>` (public) |
+| `0x102912718` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__back_ref<char>` | holds a pointer to file-local `std::__1::__node<char>::__exec_split(bool, std::__1::__state<char>&) const` | 1 function (`std::__1::basic_regex<char, std::__1::regex_traits<char>>::__push_back_ref`) | 1 group, 4 slots; see Classes |
+| `0x102912748` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__back_ref<char>` | most functions of `std::__1::__back_ref<char>` are here |  | single base: `std::__1::__owns_one_state<char>` (public) |
+| `0x102912760` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__bracket_expression<char, std::__1::regex_traits<char>>` | holds a pointer to file-local `std::__1::__node<char>::__exec_split(bool, std::__1::__state<char>&) const` | 3 functions (`std::__1::basic_regex<char, std::__1::regex_traits<char>>::__start_matching_list`, `std::__1::__bracket_expression<char, std::__1::regex_traits<char>>::~__bracket_expression`, …) | 1 group, 4 slots; see Classes |
+| `0x102912790` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__bracket_expression<char, std::__1::regex_traits<char>>` | most functions of `std::__1::__bracket_expression<char, std::__1::regex_traits<char>>` are here |  | single base: `std::__1::__owns_one_state<char>` (public) |
+| `0x1029127a8` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__begin_marked_subexpression<char>` | holds a pointer to file-local `std::__1::__node<char>::__exec_split(bool, std::__1::__state<char>&) const` | 1 function (`std::__1::basic_regex<char, std::__1::regex_traits<char>>::__push_begin_marked_subexpression`) | 1 group, 4 slots; see Classes |
+| `0x1029127d8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__begin_marked_subexpression<char>` | most functions of `std::__1::__begin_marked_subexpression<char>` are here |  | single base: `std::__1::__owns_one_state<char>` (public) |
+| `0x1029127f0` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__end_marked_subexpression<char>` | holds a pointer to file-local `std::__1::__node<char>::__exec_split(bool, std::__1::__state<char>&) const` | 1 function (`std::__1::basic_regex<char, std::__1::regex_traits<char>>::__push_end_marked_subexpression`) | 1 group, 4 slots; see Classes |
+| `0x102912820` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__end_marked_subexpression<char>` | most functions of `std::__1::__end_marked_subexpression<char>` are here |  | single base: `std::__1::__owns_one_state<char>` (public) |
+| `0x102912838` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__loop<char>` | used by code in this file only | 1 function (`std::__1::basic_regex<char, std::__1::regex_traits<char>>::__push_loop`) | 1 group, 4 slots; see Classes |
+| `0x102912868` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__owns_two_states<char>` | most functions of `std::__1::__owns_two_states<char>` are here |  | single base: `std::__1::__owns_one_state<char>` (public) |
+| `0x102912880` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__loop<char>` | most functions of `std::__1::__loop<char>` are here |  | single base: `std::__1::__owns_two_states<char>` (public) |
+| `0x102912898` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__owns_two_states<char>` | holds a pointer to file-local `std::__1::__node<char>::__exec(std::__1::__state<char>&) const` | 3 functions (`std::__1::basic_regex<char, std::__1::regex_traits<char>>::__push_loop`, `std::__1::__alternate<char>::~__alternate`, …) | 1 group, 4 slots; see Classes |
+| `0x1029128c8` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__repeat_one_loop<char>` | holds a pointer to file-local `std::__1::__node<char>::__exec_split(bool, std::__1::__state<char>&) const` | 1 function (`std::__1::basic_regex<char, std::__1::regex_traits<char>>::__push_loop`) | 1 group, 4 slots; see Classes |
+| `0x1029128f8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__repeat_one_loop<char>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__repeat_one_loop<char>` are here”, pointed to range 72) |  | single base: `std::__1::__has_one_state<char>` (public) |
+| `0x102912910` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__alternate<char>` | used by code in this file only | 1 function (`std::__1::basic_regex<char, std::__1::regex_traits<char>>::__push_alternation`) | 1 group, 4 slots; see Classes |
+| `0x102912940` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__alternate<char>` | most functions of `std::__1::__alternate<char>` are here |  | single base: `std::__1::__owns_two_states<char>` (public) |
+| `0x102912958` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__empty_non_own_state<char>` | holds a pointer to file-local `std::__1::__node<char>::__exec_split(bool, std::__1::__state<char>&) const` | 1 function (`std::__1::basic_regex<char, std::__1::regex_traits<char>>::__push_alternation`) | 1 group, 4 slots; see Classes |
+| `0x102912988` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__empty_non_own_state<char>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__empty_non_own_state<char>` are here”, pointed to range 72) |  | single base: `std::__1::__has_one_state<char>` (public) |
+| `0x1029129a0` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__match_any<char>` | holds a pointer to file-local `std::__1::__node<char>::__exec_split(bool, std::__1::__state<char>&) const` | 4 functions (`std::__1::basic_regex<char, std::__1::regex_traits<char>>::__parse_one_char_or_coll_elem_RE<std::__1::__wrap_iter<char const*>>`, `std::__1::basic_regex<char, std::__1::regex_traits<char>>::__parse_one_char_or_coll_elem_ERE<std::__1::__wrap_iter<char const*>>`, …) | 1 group, 4 slots; see Classes |
+| `0x1029129d0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__match_any<char>` | most functions of `std::__1::__match_any<char>` are here |  | single base: `std::__1::__owns_one_state<char>` (public) |
+| `0x1029129e8` | 688 | `__DATA_CONST,__const` | vtable | hidden | `vtable for fcdlg::RecipientEmailPropertyPageLayout` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 312) | 1 function (`fcdlg::MusicSharingDialog::InitializePageLayoutMap`) | 1 group, 84 slots; see Classes |
+| `0x102912c98` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for fcdlg::RecipientEmailPropertyPageLayout` | most functions of `fcdlg::RecipientEmailPropertyPageLayout` are here |  | single base: `fcdlg::MusicSharingPropertyPageLayout` (public) |
+| `0x102912cb0` | 616 | `__DATA_CONST,__const` | vtable | hidden | `vtable for fcdlg::RehearsalMarkSetDialog` | used by code in this file only | 1 function (`fcdlg::RehearsalMarkSetDialog::RehearsalMarkSetDialog`) | 1 group, 75 slots; see Classes |
+| `0x102912f18` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for fcdlg::RehearsalMarkSetDialog` | most functions of `fcdlg::RehearsalMarkSetDialog` are here |  | single base: `fcdlg::FCFinaleDialog` (public) |
+| `0x10295b788` | ≤ 8 | `__DATA,__data` | global | hidden | `_gGetApplicationTextEncodingProcPtr` | used by code in this file only | 2 functions (`FinUString::FinUString`, `FinUString::FinUString`): read 8 at +0x0 | 1 pointer: +0x0 external `_GetApplicationTextEncoding` |
+| `0x10295b790` | ≤ 2 | `__DATA,__data` | function-local static | hidden | `FinString::operator[](int) const::dummy` | lies between data placed in this file | 8 functions (`match_string`, `freg::AuthCodeGenerator::StringToInt`, …): read 1 at +0x0 |  |
+| `0x10295b792` | ≤ 2 | `__DATA,__data` | qualified variable | file-local | `edlg::gHorzUnitsItem` | used only by code in this file | 1 function (`edlg::MeasExprAsgnBoxProc`): read 2 at +0x0; write 2 at +0x0 |  |
+| `0x102b9cfb0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYEXPASG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9cfc0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYEXPASG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9cfd0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYEXPASG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9cfe0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYEXPASG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9cff0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYEXPASG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9d000` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYEXPASG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9d010` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYEXPASG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9d020` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYEXPASG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9d030` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYEXPASG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9d040` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYEXPASG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9d050` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYEXPASG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9d060` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYEXPASG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9d070` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYEXPASG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9d080` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYEXPASG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9d090` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYEXPASG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9d0a0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYEXPASG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9d0b0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYEXPASG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9d0c0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYEXPASG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9d0d0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYEXPASG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9d0e0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYEXPASG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9d0f0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYEXPASG.CPP`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b9d100` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYEXPASG.CPP`) | zero-filled |
+| `0x102bc7f20` | ≤ 2 | `__DATA,__common` | static member | hidden | `FinString::s_emptyStringChar` | most functions of `FinString` are here | 722 functions (`+[NSString(FCExtensions) stringWithFinString:]`, `fcdlg::PDFPromptPropertyPageLayout::OnTermsClicked`, …): read 2 at +0x0; read 16 at +0x0; read 1 at +0x1 | zero-filled |
+| `0x102bc7f22` | ≤ 6 | `__DATA,__common` | static member | hidden | `FinUString::s_emptyStringChar` | used by code in this file only | 77 functions (`compare`, `FinUString::c_str`, …) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `FinString`
+
+Vtable `0x102912298`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinString::~FinString()` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 1 | function `FinString::~FinString()` | [621](621-DYEXPASG.CPP.md) |
+
+</details>
+### `FinUString`
+
+Vtable `0x1029122b8`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinUString::~FinUString()` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 1 | function `FinUString::~FinUString()` | [621](621-DYEXPASG.CPP.md) |
+
+</details>
+### `std::__1::__end_state<char>`
+
+Vtable `0x1029122f8`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `std::__1::__node<char>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `std::__1::__end_state<char>::__exec(std::__1::__state<char>&) const` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 3 | function `std::__1::__node<char>::__exec_split(bool, std::__1::__state<char>&) const` | [621](621-DYEXPASG.CPP.md) |
+
+</details>
+### `std::__1::__shared_ptr_pointer<std::__1::__empty_state<char>*, std::__1::shared_ptr<std::__1::__empty_state<char>>::__shared_ptr_default_delete<std::__1::__empty_state<char>, std::__1::__empty_state<char>>, std::__1::allocator<std::__1::__empty_state<char>>>`
+
+Vtable `0x102912350`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_pointer<AudioFileSchema::AudioFileClip*, std::__1::shared_ptr<AudioFileSchema::AudioFileClip>::__shared_ptr_default_delete<AudioFileSchema::AudioFileClip, AudioFileSchema::AudioFileClip>, std::__1::allocator<AudioFileSchema::AudioFileClip>>::~__shared_ptr_pointer()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_pointer<AudioFileSchema::AudioFileClip*, std::__1::shared_ptr<AudioFileSchema::AudioFileClip>::__shared_ptr_default_delete<AudioFileSchema::AudioFileClip, AudioFileSchema::AudioFileClip>, std::__1::allocator<AudioFileSchema::AudioFileClip>>::~__shared_ptr_pointer()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `std::__1::__shared_ptr_pointer<AudioFileSchema::AudioFileClip*, std::__1::shared_ptr<AudioFileSchema::AudioFileClip>::__shared_ptr_default_delete<AudioFileSchema::AudioFileClip, AudioFileSchema::AudioFileClip>, std::__1::allocator<AudioFileSchema::AudioFileClip>>::__on_zero_shared()` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 3 | function `std::__1::__shared_ptr_pointer<std::__1::__empty_state<char>*, std::__1::shared_ptr<std::__1::__empty_state<char>>::__shared_ptr_default_delete<std::__1::__empty_state<char>, std::__1::__empty_state<char>>, std::__1::allocator<std::__1::__empty_state<char>>>::__get_deleter(std::type_info const&) const` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `std::__1::__empty_state<char>`
+
+Vtable `0x1029123a0`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `std::__1::__owns_one_state<char>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__back_ref<char>::~__back_ref()` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 1 | function `std::__1::__back_ref<char>::~__back_ref()` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 2 | function `std::__1::__empty_non_own_state<char>::__exec(std::__1::__state<char>&) const` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 3 | function `std::__1::__node<char>::__exec_split(bool, std::__1::__state<char>&) const` | [621](621-DYEXPASG.CPP.md) |
+
+</details>
+### `std::__1::__owns_one_state<char>`
+
+Vtable `0x102912418`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `std::__1::__has_one_state<char>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__back_ref<char>::~__back_ref()` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 1 | function `std::__1::__back_ref<char>::~__back_ref()` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 2 | function `std::__1::__node<char>::__exec(std::__1::__state<char>&) const` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 3 | function `std::__1::__node<char>::__exec_split(bool, std::__1::__state<char>&) const` | [621](621-DYEXPASG.CPP.md) |
+
+</details>
+### `std::__1::__l_anchor_multiline<char>`
+
+Vtable `0x102912448`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `std::__1::__owns_one_state<char>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__back_ref<char>::~__back_ref()` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 1 | function `std::__1::__back_ref<char>::~__back_ref()` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 2 | function `std::__1::__l_anchor_multiline<char>::__exec(std::__1::__state<char>&) const` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 3 | function `std::__1::__node<char>::__exec_split(bool, std::__1::__state<char>&) const` | [621](621-DYEXPASG.CPP.md) |
+
+</details>
+### `std::__1::__r_anchor_multiline<char>`
+
+Vtable `0x102912490`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `std::__1::__owns_one_state<char>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__back_ref<char>::~__back_ref()` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 1 | function `std::__1::__back_ref<char>::~__back_ref()` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 2 | function `std::__1::__r_anchor_multiline<char>::__exec(std::__1::__state<char>&) const` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 3 | function `std::__1::__node<char>::__exec_split(bool, std::__1::__state<char>&) const` | [621](621-DYEXPASG.CPP.md) |
+
+</details>
+### `std::__1::__word_boundary<char, std::__1::regex_traits<char>>`
+
+Vtable `0x1029124d8`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `std::__1::__owns_one_state<char>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__word_boundary<char, std::__1::regex_traits<char>>::~__word_boundary()` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 1 | function `std::__1::__word_boundary<char, std::__1::regex_traits<char>>::~__word_boundary()` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 2 | function `std::__1::__word_boundary<char, std::__1::regex_traits<char>>::__exec(std::__1::__state<char>&) const` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 3 | function `std::__1::__node<char>::__exec_split(bool, std::__1::__state<char>&) const` | [621](621-DYEXPASG.CPP.md) |
+
+</details>
+### `std::__1::__lookahead<char, std::__1::regex_traits<char>>`
+
+Vtable `0x102912520`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `std::__1::__owns_one_state<char>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__lookahead<char, std::__1::regex_traits<char>>::~__lookahead()` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 1 | function `std::__1::__lookahead<char, std::__1::regex_traits<char>>::~__lookahead()` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 2 | function `std::__1::__lookahead<char, std::__1::regex_traits<char>>::__exec(std::__1::__state<char>&) const` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 3 | function `std::__1::__node<char>::__exec_split(bool, std::__1::__state<char>&) const` | [621](621-DYEXPASG.CPP.md) |
+
+</details>
+### `std::__1::__match_any_but_newline<char>`
+
+Vtable `0x102912568`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `std::__1::__owns_one_state<char>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__back_ref<char>::~__back_ref()` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 1 | function `std::__1::__back_ref<char>::~__back_ref()` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 2 | external `__ZNKSt3__123__match_any_but_newlineIcE6__execERNS_7__stateIcEE` |  |
+| 0 (0) | 3 | function `std::__1::__node<char>::__exec_split(bool, std::__1::__state<char>&) const` | [621](621-DYEXPASG.CPP.md) |
+
+</details>
+### `std::__1::__match_char_icase<char, std::__1::regex_traits<char>>`
+
+Vtable `0x1029125b0`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `std::__1::__owns_one_state<char>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__match_char_icase<char, std::__1::regex_traits<char>>::~__match_char_icase()` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 1 | function `std::__1::__match_char_icase<char, std::__1::regex_traits<char>>::~__match_char_icase()` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 2 | function `std::__1::__match_char_icase<char, std::__1::regex_traits<char>>::__exec(std::__1::__state<char>&) const` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 3 | function `std::__1::__node<char>::__exec_split(bool, std::__1::__state<char>&) const` | [621](621-DYEXPASG.CPP.md) |
+
+</details>
+### `std::__1::__match_char_collate<char, std::__1::regex_traits<char>>`
+
+Vtable `0x1029125f8`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `std::__1::__owns_one_state<char>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__match_char_collate<char, std::__1::regex_traits<char>>::~__match_char_collate()` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 1 | function `std::__1::__match_char_collate<char, std::__1::regex_traits<char>>::~__match_char_collate()` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 2 | function `std::__1::__match_char_collate<char, std::__1::regex_traits<char>>::__exec(std::__1::__state<char>&) const` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 3 | function `std::__1::__node<char>::__exec_split(bool, std::__1::__state<char>&) const` | [621](621-DYEXPASG.CPP.md) |
+
+</details>
+### `std::__1::__match_char<char>`
+
+Vtable `0x102912640`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `std::__1::__owns_one_state<char>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__back_ref<char>::~__back_ref()` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 1 | function `std::__1::__back_ref<char>::~__back_ref()` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 2 | function `std::__1::__match_char<char>::__exec(std::__1::__state<char>&) const` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 3 | function `std::__1::__node<char>::__exec_split(bool, std::__1::__state<char>&) const` | [621](621-DYEXPASG.CPP.md) |
+
+</details>
+### `std::__1::__back_ref_icase<char, std::__1::regex_traits<char>>`
+
+Vtable `0x102912688`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `std::__1::__owns_one_state<char>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__back_ref_icase<char, std::__1::regex_traits<char>>::~__back_ref_icase()` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 1 | function `std::__1::__back_ref_icase<char, std::__1::regex_traits<char>>::~__back_ref_icase()` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 2 | function `std::__1::__back_ref_icase<char, std::__1::regex_traits<char>>::__exec(std::__1::__state<char>&) const` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 3 | function `std::__1::__node<char>::__exec_split(bool, std::__1::__state<char>&) const` | [621](621-DYEXPASG.CPP.md) |
+
+</details>
+### `std::__1::__back_ref_collate<char, std::__1::regex_traits<char>>`
+
+Vtable `0x1029126d0`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `std::__1::__owns_one_state<char>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__back_ref_collate<char, std::__1::regex_traits<char>>::~__back_ref_collate()` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 1 | function `std::__1::__back_ref_collate<char, std::__1::regex_traits<char>>::~__back_ref_collate()` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 2 | function `std::__1::__back_ref_collate<char, std::__1::regex_traits<char>>::__exec(std::__1::__state<char>&) const` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 3 | function `std::__1::__node<char>::__exec_split(bool, std::__1::__state<char>&) const` | [621](621-DYEXPASG.CPP.md) |
+
+</details>
+### `std::__1::__back_ref<char>`
+
+Vtable `0x102912718`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `std::__1::__owns_one_state<char>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__back_ref<char>::~__back_ref()` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 1 | function `std::__1::__back_ref<char>::~__back_ref()` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 2 | function `std::__1::__back_ref<char>::__exec(std::__1::__state<char>&) const` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 3 | function `std::__1::__node<char>::__exec_split(bool, std::__1::__state<char>&) const` | [621](621-DYEXPASG.CPP.md) |
+
+</details>
+### `std::__1::__bracket_expression<char, std::__1::regex_traits<char>>`
+
+Vtable `0x102912760`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `std::__1::__owns_one_state<char>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__bracket_expression<char, std::__1::regex_traits<char>>::~__bracket_expression()` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 1 | function `std::__1::__bracket_expression<char, std::__1::regex_traits<char>>::~__bracket_expression()` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 2 | function `std::__1::__bracket_expression<char, std::__1::regex_traits<char>>::__exec(std::__1::__state<char>&) const` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 3 | function `std::__1::__node<char>::__exec_split(bool, std::__1::__state<char>&) const` | [621](621-DYEXPASG.CPP.md) |
+
+</details>
+### `std::__1::__begin_marked_subexpression<char>`
+
+Vtable `0x1029127a8`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `std::__1::__owns_one_state<char>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__back_ref<char>::~__back_ref()` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 1 | function `std::__1::__back_ref<char>::~__back_ref()` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 2 | function `std::__1::__begin_marked_subexpression<char>::__exec(std::__1::__state<char>&) const` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 3 | function `std::__1::__node<char>::__exec_split(bool, std::__1::__state<char>&) const` | [621](621-DYEXPASG.CPP.md) |
+
+</details>
+### `std::__1::__end_marked_subexpression<char>`
+
+Vtable `0x1029127f0`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `std::__1::__owns_one_state<char>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__back_ref<char>::~__back_ref()` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 1 | function `std::__1::__back_ref<char>::~__back_ref()` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 2 | function `std::__1::__end_marked_subexpression<char>::__exec(std::__1::__state<char>&) const` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 3 | function `std::__1::__node<char>::__exec_split(bool, std::__1::__state<char>&) const` | [621](621-DYEXPASG.CPP.md) |
+
+</details>
+### `std::__1::__loop<char>`
+
+Vtable `0x102912838`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `std::__1::__owns_two_states<char>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__alternate<char>::~__alternate()` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 1 | function `std::__1::__alternate<char>::~__alternate()` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 2 | function `std::__1::__loop<char>::__exec(std::__1::__state<char>&) const` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 3 | function `std::__1::__loop<char>::__exec_split(bool, std::__1::__state<char>&) const` | [621](621-DYEXPASG.CPP.md) |
+
+</details>
+### `std::__1::__owns_two_states<char>`
+
+Vtable `0x102912898`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `std::__1::__owns_one_state<char>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__alternate<char>::~__alternate()` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 1 | function `std::__1::__alternate<char>::~__alternate()` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 2 | function `std::__1::__node<char>::__exec(std::__1::__state<char>&) const` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 3 | function `std::__1::__node<char>::__exec_split(bool, std::__1::__state<char>&) const` | [621](621-DYEXPASG.CPP.md) |
+
+</details>
+### `std::__1::__repeat_one_loop<char>`
+
+Vtable `0x1029128c8`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `std::__1::__has_one_state<char>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `std::__1::__repeat_one_loop<char>::__exec(std::__1::__state<char>&) const` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 3 | function `std::__1::__node<char>::__exec_split(bool, std::__1::__state<char>&) const` | [621](621-DYEXPASG.CPP.md) |
+
+</details>
+### `std::__1::__alternate<char>`
+
+Vtable `0x102912910`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `std::__1::__owns_two_states<char>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__alternate<char>::~__alternate()` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 1 | function `std::__1::__alternate<char>::~__alternate()` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 2 | function `std::__1::__alternate<char>::__exec(std::__1::__state<char>&) const` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 3 | function `std::__1::__alternate<char>::__exec_split(bool, std::__1::__state<char>&) const` | [621](621-DYEXPASG.CPP.md) |
+
+</details>
+### `std::__1::__empty_non_own_state<char>`
+
+Vtable `0x102912958`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `std::__1::__has_one_state<char>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `std::__1::__empty_non_own_state<char>::__exec(std::__1::__state<char>&) const` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 3 | function `std::__1::__node<char>::__exec_split(bool, std::__1::__state<char>&) const` | [621](621-DYEXPASG.CPP.md) |
+
+</details>
+### `std::__1::__match_any<char>`
+
+Vtable `0x1029129a0`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `std::__1::__owns_one_state<char>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__back_ref<char>::~__back_ref()` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 1 | function `std::__1::__back_ref<char>::~__back_ref()` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 2 | function `std::__1::__match_any<char>::__exec(std::__1::__state<char>&) const` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 3 | function `std::__1::__node<char>::__exec_split(bool, std::__1::__state<char>&) const` | [621](621-DYEXPASG.CPP.md) |
+
+</details>
+### `fcdlg::RecipientEmailPropertyPageLayout`
+
+Vtable `0x1029129e8`, 688 bytes, 1 group(s), 84 slot(s). Typeinfo: single base: `fcdlg::MusicSharingPropertyPageLayout` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `fcdlg::ConfirmPromptPropertyPageLayout::~ConfirmPromptPropertyPageLayout()` | [140](140-DynString.cpp.md) |
+| 0 (0) | 1 | function `fcdlg::ConfirmPromptPropertyPageLayout::~ConfirmPromptPropertyPageLayout()` | [140](140-DynString.cpp.md) |
+| 0 (0) | 2 | function `fcdlg::FCMacDialog::DoModal()` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 3 | function `fcdlg::FCMacDialog::DoModeless(EWND)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 4 | function `fcdlg::FCMacDialog::EndModeless()` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 5 | function `fcdlg::FCMacPropertyPage::OnCancel()` | [2](002-findata.cpp.md) |
+| 0 (0) | 6 | function `fcdlg::FCMacPropertyPage::OnOK()` | [2](002-findata.cpp.md) |
+| 0 (0) | 7 | function `fcdlg::RecipientEmailPropertyPageLayout::OnInitDialog()` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 8 | function `fcdlg::RecipientEmailPropertyPageLayout::OnWM_COMMAND(int, int, long, long)` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 9 | function `fcdlg::FCMacPropertyPage::OnMacPreDestroy(long)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 10 | function `fcdlg::FCMacDialog::OnMSG(unsigned int, long, long)` | [2](002-findata.cpp.md) |
+| 0 (0) | 11 | function `fcdlg::FCMacDialog::DoDataExchange(void*)` | [2](002-findata.cpp.md) |
+| 0 (0) | 12 | function `fcdlg::FCFinPropertyPage::IsCheckboxChecked(short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 13 | function `fcdlg::FCFinPropertyPage::IsRadioButtonChecked(short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 14 | function `fcdlg::FCMacDialog::GetFCDlgButton3State(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 15 | function `fcdlg::FCFinPropertyPage::CheckFCDlgRadioButton(short, short, short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 16 | function `fcdlg::FCFinPropertyPage::CheckFCDlgButton(short, short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 17 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemText(short, char const*)` | [2](002-findata.cpp.md) |
+| 0 (0) | 18 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemText(short, char const*, int)` | [2](002-findata.cpp.md) |
+| 0 (0) | 19 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemText(short, FinString const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 20 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemText(short, FinUString const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 21 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemText(short, int)` | [2](002-findata.cpp.md) |
+| 0 (0) | 22 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemText(short, icu::UnicodeString const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 23 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemText(short, __CFString const*)` | [2](002-findata.cpp.md) |
+| 0 (0) | 24 | function `fcdlg::FCFinPropertyPage::GetFCDlgItem(short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 25 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemText(short, char*, int) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 26 | function `fcdlg::FCMacDialog::GetFCDlgItemText(short, unsigned short*, int) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 27 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemText(short, FinString&, int) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 28 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemText(short, FinUString&, int) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 29 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemText(short, icu::UnicodeString&, int) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 30 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemChar(short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 31 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemCharForFont(short, short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 32 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemChar(short, unsigned int)` | [2](002-findata.cpp.md) |
+| 0 (0) | 33 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemCharForFont(short, unsigned int, short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 34 | function `fcdlg::FCFinPropertyPage::EnableFCDlgItem(short, bool)` | [2](002-findata.cpp.md) |
+| 0 (0) | 35 | function `fcdlg::FCMacPropertyPage::OnReset()` | [2](002-findata.cpp.md) |
+| 0 (0) | 36 | function `fcdlg::FCMacPropertyPage::OnApply()` | [2](002-findata.cpp.md) |
+| 0 (0) | 37 | function `fcdlg::FCMacPropertyPage::OnQueryCancel()` | [2](002-findata.cpp.md) |
+| 0 (0) | 38 | function `fcdlg::FCMacPropertyPage::OnKillActive()` | [2](002-findata.cpp.md) |
+| 0 (0) | 39 | function `fcdlg::FCFinPropertyPage::OnSetActive()` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 40 | function `fcdlg::FCMacPropertyPage::OnWizardBack()` | [2](002-findata.cpp.md) |
+| 0 (0) | 41 | function `fcdlg::FCMacPropertyPage::OnWizardNext()` | [2](002-findata.cpp.md) |
+| 0 (0) | 42 | function `fcdlg::FCMacPropertyPage::OnWizardFinish()` | [2](002-findata.cpp.md) |
+| 0 (0) | 43 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemBlank(short, bool)` | [2](002-findata.cpp.md) |
+| 0 (0) | 44 | function `fcdlg::FCFinPropertyPage::IsFCDlgItemBlank(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 45 | function `fcdlg::FCFinPropertyPage::WhichRadioIsChecked(short, short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 46 | function `fcdlg::FCFinPropertyPage::SetFCDlgFocus(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 47 | function `fcdlg::FCFinPropertyPage::ResetFCDlgButton(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 48 | function `fcdlg::FCFinPropertyPage::SetFCDlgButton(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 49 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemTwobyte(short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 50 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemTwobyte(short, short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 51 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemUtwobyte(short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 52 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemUtwobyte(short, unsigned short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 53 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemFourbyte(short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 54 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemFourbyte(short, int)` | [2](002-findata.cpp.md) |
+| 0 (0) | 55 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemUfourbyte(short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 56 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemUfourbyte(short, unsigned int)` | [2](002-findata.cpp.md) |
+| 0 (0) | 57 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemFloat(short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 58 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemFloat(short, float, short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 59 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemDouble(short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 60 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemDouble(short, double, short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 61 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemTextLength(short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 62 | function `fcdlg::FCFinPropertyPage::SelectFCDlgText(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 63 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemTextLimit(short, short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 64 | function `fcdlg::FCFinPropertyPage::GetEFCDlgButton3State(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 65 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemUser(short, EUNIT) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 66 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemUserEvpu32(short, EUNIT) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 67 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemUserEvpu16(short, EUNIT) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 68 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemUserEfix32(short, EUNIT) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 69 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemUserEfix16(short, EUNIT) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 70 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemUser(short, double, EUNIT)` | [2](002-findata.cpp.md) |
+| 0 (0) | 71 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemUserEvpu32(short, int, EUNIT)` | [2](002-findata.cpp.md) |
+| 0 (0) | 72 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemUserEvpu16(short, short, EUNIT)` | [2](002-findata.cpp.md) |
+| 0 (0) | 73 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemUserEfix32(short, int, EUNIT)` | [2](002-findata.cpp.md) |
+| 0 (0) | 74 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemUserEfix16(short, short, EUNIT)` | [2](002-findata.cpp.md) |
+| 0 (0) | 75 | function `fcdlg::FCFinPropertyPage::GetControlRect(short, EHRECT&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 76 | function `fcdlg::FCFinPropertyPage::ShowFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 77 | function `fcdlg::FCFinPropertyPage::HideFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 78 | function `fcdlg::FCFinPropertyPage::ShowHideFCDlgControl(short, bool)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 79 | function `fcdlg::FCFinPropertyPage::UpdateFCDlgControl(short, bool, bool)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 80 | function `fcdlg::FCFinPropertyPage::DisableFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 81 | function `fcdlg::FCFinPropertyPage::EnableFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 82 | function `fcdlg::FCFinPropertyPage::DestroyFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 83 | function `fcdlg::FCFinPropertyPage::IsFCDlgItemEnabled(short)` | [2](002-findata.cpp.md) |
+
+</details>
+### `fcdlg::RehearsalMarkSetDialog`
+
+Vtable `0x102912cb0`, 616 bytes, 1 group(s), 75 slot(s). Typeinfo: single base: `fcdlg::FCFinaleDialog` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `fcdlg::AHPWarningMessage::~AHPWarningMessage()` | [87](087-FRETITEMSDIALOG.CPP.md) |
+| 0 (0) | 1 | function `fcdlg::AHPWarningMessage::~AHPWarningMessage()` | [87](087-FRETITEMSDIALOG.CPP.md) |
+| 0 (0) | 2 | function `fcdlg::FCMacDialog::DoModal()` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 3 | function `fcdlg::FCMacDialog::DoModeless(EWND)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 4 | function `fcdlg::FCMacDialog::EndModeless()` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 5 | function `fcdlg::FCFinaleDialog::OnCancel()` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 6 | function `fcdlg::RehearsalMarkSetDialog::OnOK()` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 7 | function `fcdlg::RehearsalMarkSetDialog::OnInitDialog()` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 8 | function `fcdlg::RehearsalMarkSetDialog::OnWM_COMMAND(int, int, long, long)` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 9 | function `fcdlg::FCMacDialog::OnMacPreDestroy(long)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 10 | function `fcdlg::RehearsalMarkSetDialog::OnMSG(unsigned int, long, long)` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 11 | function `fcdlg::RehearsalMarkSetDialog::DoDataExchange(void*)` | [621](621-DYEXPASG.CPP.md) |
+| 0 (0) | 12 | function `fcdlg::FCMacDialog::IsCheckboxChecked(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 13 | function `fcdlg::FCMacDialog::IsRadioButtonChecked(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 14 | function `fcdlg::FCMacDialog::GetFCDlgButton3State(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 15 | function `fcdlg::FCMacDialog::CheckFCDlgRadioButton(short, short, short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 16 | function `fcdlg::FCMacDialog::CheckFCDlgButton(short, short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 17 | function `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, char const*)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 18 | function `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, char const*, int)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 19 | function `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, FinString const&)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 20 | function `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, FinUString const&)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 21 | function `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, int)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 22 | function `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, icu::UnicodeString const&)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 23 | function `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, __CFString const*)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 24 | function `fcdlg::FCFinaleDialog::GetFCDlgItem(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 25 | function `fcdlg::FCFinaleDialog::GetFCDlgItemText(short, char*, int) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 26 | function `fcdlg::FCFinaleDialog::GetFCDlgItemText(short, unsigned short*, int) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 27 | function `fcdlg::FCFinaleDialog::GetFCDlgItemText(short, FinString&, int) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 28 | function `fcdlg::FCFinaleDialog::GetFCDlgItemText(short, FinUString&, int) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 29 | function `fcdlg::FCFinaleDialog::GetFCDlgItemText(short, icu::UnicodeString&, int) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 30 | function `fcdlg::FCFinaleDialog::GetFCDlgItemChar(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 31 | function `fcdlg::FCFinaleDialog::GetFCDlgItemCharForFont(short, short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 32 | function `fcdlg::FCFinaleDialog::SetFCDlgItemChar(short, unsigned int)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 33 | function `fcdlg::FCFinaleDialog::SetFCDlgItemCharForFont(short, unsigned int, short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 34 | function `fcdlg::FCMacDialog::EnableFCDlgItem(short, bool)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 35 | function `fcdlg::FCFinaleDialog::SetFCDlgItemBlank(short, bool)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 36 | function `fcdlg::FCFinaleDialog::IsFCDlgItemBlank(short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 37 | function `fcdlg::FCFinaleDialog::WhichRadioIsChecked(short, short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 38 | function `fcdlg::FCFinaleDialog::SetFCDlgFocus(short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 39 | function `fcdlg::FCFinaleDialog::ResetFCDlgButton(short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 40 | function `fcdlg::FCFinaleDialog::SetFCDlgButton(short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 41 | function `fcdlg::FCFinaleDialog::GetFCDlgItemTwobyte(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 42 | function `fcdlg::FCFinaleDialog::SetFCDlgItemTwobyte(short, short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 43 | function `fcdlg::FCFinaleDialog::GetFCDlgItemUtwobyte(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 44 | function `fcdlg::FCFinaleDialog::SetFCDlgItemUtwobyte(short, unsigned short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 45 | function `fcdlg::FCFinaleDialog::GetFCDlgItemFourbyte(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 46 | function `fcdlg::FCFinaleDialog::SetFCDlgItemFourbyte(short, int)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 47 | function `fcdlg::FCFinaleDialog::GetFCDlgItemUfourbyte(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 48 | function `fcdlg::FCFinaleDialog::SetFCDlgItemUfourbyte(short, unsigned int)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 49 | function `fcdlg::FCFinaleDialog::GetFCDlgItemFloat(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 50 | function `fcdlg::FCFinaleDialog::SetFCDlgItemFloat(short, float, short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 51 | function `fcdlg::FCFinaleDialog::GetFCDlgItemDouble(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 52 | function `fcdlg::FCFinaleDialog::SetFCDlgItemDouble(short, double, short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 53 | function `fcdlg::FCFinaleDialog::GetFCDlgItemTextLength(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 54 | function `fcdlg::FCFinaleDialog::SetFCDlgItemTextLimit(short, short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 55 | function `fcdlg::FCFinaleDialog::GetFCDlgItemUser(short, EUNIT) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 56 | function `fcdlg::FCFinaleDialog::GetFCDlgItemUserEvpu32(short, EUNIT) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 57 | function `fcdlg::FCFinaleDialog::GetFCDlgItemUserEvpu16(short, EUNIT) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 58 | function `fcdlg::FCFinaleDialog::GetFCDlgItemUserEfix32(short, EUNIT) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 59 | function `fcdlg::FCFinaleDialog::GetFCDlgItemUserEfix16(short, EUNIT) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 60 | function `fcdlg::FCFinaleDialog::SetFCDlgItemUser(short, double, EUNIT)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 61 | function `fcdlg::FCFinaleDialog::SetFCDlgItemUserEvpu32(short, int, EUNIT)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 62 | function `fcdlg::FCFinaleDialog::SetFCDlgItemUserEvpu16(short, short, EUNIT)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 63 | function `fcdlg::FCFinaleDialog::SetFCDlgItemUserEfix32(short, int, EUNIT)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 64 | function `fcdlg::FCFinaleDialog::SetFCDlgItemUserEfix16(short, short, EUNIT)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 65 | function `fcdlg::FCFinaleDialog::GetControlRect(short, EHRECT&)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 66 | function `fcdlg::FCFinaleDialog::ShowFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 67 | function `fcdlg::FCFinaleDialog::HideFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 68 | function `fcdlg::FCFinaleDialog::ShowHideFCDlgControl(short, bool)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 69 | function `fcdlg::FCFinaleDialog::UpdateFCDlgControl(short, bool, bool)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 70 | function `fcdlg::FCFinaleDialog::DisableFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 71 | function `fcdlg::FCFinaleDialog::EnableFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 72 | function `fcdlg::FCFinaleDialog::SetFCDlgControlState(short, bool)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 73 | function `fcdlg::FCFinaleDialog::DestroyFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 74 | function `fcdlg::FCFinaleDialog::IsFCDlgItemEnabled(short)` | [32](032-UDOCUMENT.CPP.md) |
+
+</details>

@@ -13,6 +13,9 @@
 | Linkage | hidden 35, file-local 19 |
 | Main owners | (unqualified) 20, `COSExt` 13, `DLG_DATA` 4, `ahLibFConv::ahList<ahLibFConv::CharString*, 16>` 3, `FinVector<int>` 3 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 36 objects: file-local static 22, function-local static 5, guard variable 1, qualified variable 3, typeinfo 3, vtable 2 |
+| Data bytes | 120 exact, plus at most 1,408 more |
+| Exception tables | 17 (888 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -74,3 +77,76 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x10012254c` | 20 | destructor | hidden | `ahLibFConv::ahList<ahLibFConv::CharString*, 16>::~ahList()` |
 | `0x100122560` | 120 | destructor | hidden | `ahLibFConv::ahList<ahLibFConv::CharString*, 16>::~ahList()` |
 | `0x1001225d8` | 592 | static initializer | file-local | `__GLOBAL__sub_I_midisetp.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1028d2918` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<int>` | virtual functions of `FinVector<int>` are in this file | 84 functions (`MIDISetupDialog`, `FinVector<int>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028d2940` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<int>` | most functions of `FinVector<int>` are here |  | no base |
+| `0x1028d2950` | ≤ 16 | `__DATA_CONST,__const` | function-local static | hidden | `void boost::function2<void, BroadcastType, void*>::assign_to<boost::_bi::bind_t<void, boost::_mfi::mf2<void, DLG_DATA, BroadcastType, void*>, boost::_bi::list3<boost::_bi::value<DLG_DATA*>, boost::arg<1>, boost::arg<2>>>>(boost::_bi::bind_t<void, boost::_mfi::mf2<void, DLG_DATA, BroadcastType, void*>, boost::_bi::list3<boost::_bi::value<DLG_DATA*>, boost::arg<1>, boost::arg<2>>>)::stored_vtable` | used by code in this file only | 1 function (`boost::enable_if_<!is_integral<boost::_bi::bind_t<void, boost::_mfi::mf2<void, DLG_DATA, BroadcastType, void*>, boost::_bi::list3<boost::_bi::value<DLG_DATA*>, boost::arg<1>, boost::arg<2>>>>::value, boost::function<void`) | 2 pointers: +0x0 function `boost::detail::function::functor_manager<boost::_bi::bind_t<void, boost::_mfi::mf2<void, DLG_DATA, BroadcastType, void*>, boost::_bi::list3<boost::_bi::value<DLG_DATA*>, boost::arg<1>, boost::arg<2>>>>::manage(boost::detail::function::function_buffer const&, boost::detail::function::function_buffer&, boost::detail::function::functor_manager_operation_type)`; +0x8 function `boost::detail::function::void_function_obj_invoker2<boost::_bi::bind_t<void, boost::_mfi::mf2<void, DLG_DATA, BroadcastType, void*>, boost::_bi::list3<boost::_bi::value<DLG_DATA*>, boost::arg<1>, boost::arg<2>>>, void, BroadcastType, void*>::invoke(boost::detail::function::function_buffer&, BroadcastType, void*)` |
+| `0x1028d2960` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for boost::_bi::bind_t<void, boost::_mfi::mf2<void, DLG_DATA, BroadcastType, void*>, boost::_bi::list3<boost::_bi::value<DLG_DATA*>, boost::arg<1>, boost::arg<2>>>` | used by code in this file only | 1 function (`boost::detail::function::functor_manager<boost::_bi::bind_t<void, boost::_mfi::mf2<void, DLG_DATA, BroadcastType, void*>, boost::_bi::list3<boost::_bi::value<DLG_DATA*>, boost::arg<1>, boost::arg<2>>>>::manage`) | no base |
+| `0x1028d2970` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ahLibFConv::ahList<ahLibFConv::CharString*, 16>` | virtual functions of `ahLibFConv::ahList<ahLibFConv::CharString*, 16>` are in this file | 4 functions (`SoftSynthSetupProc`, `SOFTSYNTH_MIDI_PREF::UpdateOutputSource`, …) | 1 group, 2 slots; see Classes |
+| `0x1028d2990` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ahLibFConv::ahList<ahLibFConv::CharString*, 16>` | most functions of `ahLibFConv::ahList<ahLibFConv::CharString*, 16>` are here |  | no base |
+| `0x102954680` | ≤ 8 | `__DATA,__data` | function-local static | file-local | `ProcessOneExHierarchy(LoadStuff*, __CFURL const*, __CFString const*, bool)::nextSubMenu` | used only by code in this file | 1 function (`COSExt::FindSubDirs`): read 2 at +0x0; write 2 at +0x0 |  |
+| `0x102962c30` | ≤ 904 | `__DATA,__bss` | function-local static | file-local | `COSExt::Load(ENIGMAFILE const&, FXPluginFuncs&)::finFuncs` | static in `COSExt::Load(ENIGMAFILE const&, FXPluginFuncs&)` | 1 function (`COSExt::Load`): write 8 at +0x0; write 16 at +0x8; write 16 at +0x18; write 16 at +0x28; write 16 at +0x38; write 16 at +0x48; … | zero-filled |
+| `0x102962fb8` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for COSExt::Load(ENIGMAFILE const&, FXPluginFuncs&)::finFuncs` | static in `COSExt::Load(ENIGMAFILE const&, FXPluginFuncs&)` | 1 function (`COSExt::Load`) | zero-filled |
+| `0x102962fc0` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `COSExt::Load(ENIGMAFILE const&, FXPluginFuncs&)::initializedFinFuncs` | static in `COSExt::Load(ENIGMAFILE const&, FXPluginFuncs&)` | 1 function (`COSExt::Load`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102962fc8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_midisetp.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102962fd8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_midisetp.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102962fe8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_midisetp.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102962ff8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_midisetp.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102963008` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_midisetp.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102963018` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_midisetp.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102963028` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_midisetp.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102963038` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_midisetp.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102963048` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_midisetp.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102963058` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_midisetp.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102963068` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_midisetp.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102963078` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_midisetp.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102963088` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_midisetp.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102963098` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_midisetp.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029630a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_midisetp.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029630b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_midisetp.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029630c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_midisetp.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029630d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_midisetp.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029630e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_midisetp.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029630f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_midisetp.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102963108` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_midisetp.cpp`) | zero-filled |
+| `0x102963120` | ≤ 8 | `__DATA,__bss` | qualified variable | file-local | `juce::compileUnitMismatchSentinel` | used only by code in this file | 1 function (`__GLOBAL__sub_I_midisetp.cpp`) | zero-filled |
+| `0x102963128` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `gpSoftSynth` | used only by code in this file | 3 functions (`SoftSynthSetupDialog`, `SoftSynthSetupProc`, …): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102963130` | ≤ 80 | `__DATA,__bss` | function-local static | file-local | `SoftSynthSetupProc(EDLG, unsigned int, long, long, void*)::saveSoundFontRep` | static in `SoftSynthSetupProc(EDLG, unsigned int, long, long, void*)` | 1 function (`SoftSynthSetupProc`): write 16 at +0x0 | zero-filled |
+| `0x102bbc338` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `COSExt::initExitParam` | most functions of `COSExt` are here | 5 functions (`FXMI_ExitPlugin`, `FinPlugIn::Invoke`, …): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bbc340` | ≤ 16 | `__DATA,__common` | qualified variable | hidden | `DLG_DATA::connection` | used by code in this file only | 2 functions (`MIDISetupDialogProc`, `__GLOBAL__sub_I_midisetp.cpp`): write 16 at +0x0 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `FinVector<int>`
+
+Vtable `0x1028d2918`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<int>::~FinVector()` | [67](067-midisetp.cpp.md) |
+| 0 (0) | 1 | function `FinVector<int>::~FinVector()` | [67](067-midisetp.cpp.md) |
+| 0 (0) | 2 | function `FinVector<int>::SetSize(int)` | [67](067-midisetp.cpp.md) |
+
+</details>
+### `ahLibFConv::ahList<ahLibFConv::CharString*, 16>`
+
+Vtable `0x1028d2970`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `ahLibFConv::ahList<ahLibFConv::CharString*, 16>::~ahList()` | [67](067-midisetp.cpp.md) |
+| 0 (0) | 1 | function `ahLibFConv::ahList<ahLibFConv::CharString*, 16>::~ahList()` | [67](067-midisetp.cpp.md) |
+
+</details>

@@ -13,6 +13,9 @@
 | Linkage | hidden 36, file-local 16 |
 | Main owners | (unqualified) 14, `TEXT_SEGMENT_LIST` 13, `CHSUFFIXPLAY` 7, `ChordAssign` 5, `std::__1` 4 |
 | Cold parts at the end of the code | 14 (504 bytes) |
+| Data placed here | 13 objects: function-local static 4, guard variable 3, qualified variable 2, static member 1, typeinfo 1, typeinfo name 1, vtable 1 |
+| Data bytes | 84 exact, plus at most 208 more |
+| Exception tables | 13 (1,112 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -77,7 +80,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b1e1d8` | 36 | cold clone | file-local | `ChordAssign::DrawChordLetter(bool, int, int, bool, EKeySig const&) const (.cold.1)`<br>part of `0x1009a77d0` |
 | `0x100b1e1fc` | 36 | cold clone | file-local | `ChordAssign::DrawChordLetter(bool, int, int, bool, EKeySig const&) const (.cold.2)`<br>part of `0x1009a77d0` |
@@ -93,3 +96,41 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b1e364` | 36 | cold clone | file-local | `DoLedgerLines(short, int, int, bool, short, int, short, double, short, int) (.cold.3)`<br>part of `0x1009aa558` |
 | `0x100b1e388` | 36 | cold clone | file-local | `DoLedgerLines(short, int, int, bool, short, int, short, double, short, int) (.cold.4)`<br>part of `0x1009aa558` |
 | `0x100b1e3ac` | 36 | cold clone | file-local | `DoLedgerLines(short, int, int, bool, short, int, short, double, short, int) (.cold.5)`<br>part of `0x1009aa558` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1028785ea` | 20 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for TEXT_SEGMENT_LIST` | most functions of `TEXT_SEGMENT_LIST` are here |  | `17TEXT_SEGMENT_LIST` |
+| `0x10290cae8` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for TEXT_SEGMENT_LIST` | virtual functions of `TEXT_SEGMENT_LIST` are in this file | 2 functions (`FORMATTED_TEXT_BLOCK::FORMATTED_TEXT_BLOCK`, `TEXT_SEGMENT_LIST::TEXT_SEGMENT_LIST`) | 1 group, 3 slots; see Classes |
+| `0x10290cb10` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for TEXT_SEGMENT_LIST` | most functions of `TEXT_SEGMENT_LIST` are here |  | single base: `FinVector<TEXTSEGMENT>` (public) |
+| `0x102b9a2f8` | ≤ 24 | `__DATA,__bss` | function-local static | file-local | `DrawGermanChordRoot(unsigned short, short, int, int, bool, bool)::flatStr` | used only by code in this file | 1 function (`ChordAssign::DrawChordLetter`) | zero-filled |
+| `0x102b9a310` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for DrawGermanChordRoot(unsigned short, short, int, int, bool, bool)::flatStr` | used only by code in this file | 1 function (`ChordAssign::DrawChordLetter`) | zero-filled |
+| `0x102b9a318` | ≤ 24 | `__DATA,__bss` | function-local static | file-local | `DrawGermanChordRoot(unsigned short, short, int, int, bool, bool)::sharpStr` | used only by code in this file | 1 function (`ChordAssign::DrawChordLetter`) | zero-filled |
+| `0x102b9a330` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for DrawGermanChordRoot(unsigned short, short, int, int, bool, bool)::sharpStr` | used only by code in this file | 1 function (`ChordAssign::DrawChordLetter`) | zero-filled |
+| `0x102b9a338` | ≤ 24 | `__DATA,__bss` | function-local static | file-local | `DrawGermanChordRoot(unsigned short, short, int, int, bool, bool)::vowelFlatStr` | used only by code in this file | 1 function (`ChordAssign::DrawChordLetter`) | zero-filled |
+| `0x102b9a350` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for DrawGermanChordRoot(unsigned short, short, int, int, bool, bool)::vowelFlatStr` | used only by code in this file | 1 function (`ChordAssign::DrawChordLetter`) | zero-filled |
+| `0x102b9a358` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::numDataElements` | used only by code in this file | 2 functions (`CHSUFFIXPLAY::SetPlayData`, `CHSUFFIXPLAY::CreateChordSuffixPlay`): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x102bc7400` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `ChordSuffixPlayTags::instance` | used by code in this file only | 1 function (`ChordSuffixPlayTags::GetInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bc7408` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `CHSUFFIXPLAY::markupReader` | most functions of `CHSUFFIXPLAY` are here | 3 functions (`MarkupReaderForTagBase::PopulateMoveMapsForAllTags`, `CHSUFFIXPLAY::CreateChordSuffixPlay`, …) | zero-filled |
+| `0x102bc7450` | ≤ 24 | `__DATA,__common` | static member | hidden | `CHSUFFIXPLAY::m_markupMap` | used by code in this file only | 2 functions (`CHSUFFIXPLAY::GetChordSuffixPlaySetterFromTag`, `__GLOBAL__sub_I_ChordSuffixPlayMarkup.cpp`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `TEXT_SEGMENT_LIST`
+
+Vtable `0x10290cae8`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `FinVector<TEXTSEGMENT>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `TEXT_SEGMENT_LIST::~TEXT_SEGMENT_LIST()` | [581](581-ChordSuffixPlayMarkup.cpp.md) |
+| 0 (0) | 1 | function `TEXT_SEGMENT_LIST::~TEXT_SEGMENT_LIST()` | [581](581-ChordSuffixPlayMarkup.cpp.md) |
+| 0 (0) | 2 | function `FinVector<TEXTSEGMENT>::SetSize(int)` | [90](090-STYTEXT.CPP.md) |
+
+</details>

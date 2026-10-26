@@ -13,6 +13,9 @@
 | Linkage | hidden 39, file-local 12 |
 | Main owners | `StaffOptions` 20, `std::__1` 9, `DefStaffOrGroupNamePos` 8, (unqualified) 6, `MeasNumbRegion` 4 |
 | Cold parts at the end of the code | 6 (244 bytes) |
+| Data placed here | 30 objects: file-local static 21, qualified variable 3, static member 6 |
+| Data bytes | 0 exact, plus at most 572 more |
+| Exception tables | 19 (788 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -76,7 +79,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b09e9c` | 64 | cold clone | file-local | `MeasNumbRegion::QueryMeasureNumberBreaksMMRest(IULIST const&, short, short, MSPEC const*, StaffSpec const*) const (.cold.1)`<br>part of `0x1001bd65c` |
 | `0x100b09edc` | 36 | cold clone | file-local | `StaffOptions::CreateStaffOptions(MarkupElement const&, void*) (.cold.1)`<br>part of `0x1001be5c8` |
@@ -84,3 +87,40 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b09f24` | 36 | cold clone | file-local | `StaffOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) (.cold.2)`<br>part of `0x1001be7e0` |
 | `0x100b09f48` | 36 | cold clone | file-local | `StaffOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&) (.cold.1)`<br>part of `0x1001bef2c` |
 | `0x100b09f6c` | 36 | cold clone | file-local | `StaffOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&) (.cold.1)`<br>part of `0x1001bf020` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102859eb8` | ≤ 4 | `__TEXT,__const` | static member | hidden | `StaffOptions::s_kDefaultStaffSepar` | most functions of `StaffOptions` are here | 3 functions (`FinaleTestArticAvoidsStaffTest::run`, `FinalethatStaffSystemInfoFirstAndLastValidIMTWorkTest::run`, …): read 4 at +0x0 |  |
+| `0x102859ebc` | ≤ 4 | `__TEXT,__const` | static member | hidden | `StaffOptions::s_kDefaultStaffSeparFirst` | most functions of `StaffOptions` are here | 8 functions (`MIDICommand`, `IU_template`, …): read 2 at +0x0; read 4 at +0x0 |  |
+| `0x102859ec0` | ≤ 4 | `__TEXT,__const` | static member | hidden | `StaffOptions::s_kDefaultStaffSeparPart` | most functions of `StaffOptions` are here | 2 functions (`MidiFile::SetDist_MTrkInfo`, `fcdlg::FCTrackChannelMappingToStavesDialog::OnSetDist`): read 2 at +0x0; read 4 at +0x0 |  |
+| `0x1029e5da0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_StaffOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e5db0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_StaffOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e5dc0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_StaffOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e5dd0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_StaffOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e5de0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_StaffOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e5df0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_StaffOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e5e00` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_StaffOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e5e10` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_StaffOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e5e20` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_StaffOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e5e30` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_StaffOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e5e40` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_StaffOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e5e50` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_StaffOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e5e60` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_StaffOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e5e70` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_StaffOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e5e80` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_StaffOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e5e90` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_StaffOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e5ea0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_StaffOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e5eb0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_StaffOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e5ec0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_StaffOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e5ed0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_StaffOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e5ee0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_StaffOptions.cpp`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102bbcc40` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `StaffOptionsTags::instance` | used by code in this file only | 1 function (`StaffOptionsTags::GetInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bbcc48` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `DefStaffOrGroupNamePos::markupReader` | lies between data placed in this file (other evidence, “most functions of `DefStaffOrGroupNamePos` are here”, pointed to range 474) | 6 functions (`StaffOptions::SetNamePos`, `StaffOptions::SetNamePosAbbrv`, …) | zero-filled |
+| `0x102bbcc90` | ≤ 24 | `__DATA,__common` | static member | hidden | `DefStaffOrGroupNamePos::m_markupMap` | used by code in this file only | 2 functions (`DefStaffOrGroupNamePos::GetDefGroupPosSetterFromTag`, `__GLOBAL__sub_I_StaffOptions.cpp`) | zero-filled |
+| `0x102bbcca8` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `StaffOptions::markupReader` | most functions of `StaffOptions` are here | 3 functions (`StaffOptions::CreateStaffOptions`, `__GLOBAL__sub_I_StaffOptions.cpp`, …) | zero-filled |
+| `0x102bbccf0` | ≤ 24 | `__DATA,__common` | static member | hidden | `StaffOptions::m_markupMap` | used by code in this file only | 2 functions (`StaffOptions::GetStaffOptionsSetterFromTag`, `__GLOBAL__sub_I_StaffOptions.cpp`) | zero-filled |
+| `0x102bbcd08` | ≤ 24 | `__DATA,__common` | static member | hidden | `StaffOptions::s_libIOItems` | used by code in this file only | 4 functions (`StaffOptions::InitializeLibIOList`, `StaffOptions::ReadLibRecord`, …): write 16 at +0x0; read 8 at +0x8; read 8 at +0x10; write 8 at +0x10 | zero-filled |

@@ -13,6 +13,9 @@
 | Linkage | hidden 49, file-local 12 |
 | Main owners | `MULTIMEASREST` 19, `ChordSuffix` 13, (unqualified) 12, `std::__1` 4, `std::__1::__tree<std::__1::__value_type<FinString, ChordSuffix::Suffix_Flags>, std::__1::__map_value_compare<FinString, std::__1::__value_type<FinString, ChordSuffix::Suffix_Flags>, std::__1::less<FinString>, true>, std::__1::allocator<std::__1::__value_type<FinString, ChordSuffix::Suffix_Flags>>>` 4 |
 | Cold parts at the end of the code | 15 (540 bytes) |
+| Data placed here | 13 objects: function-local static 8, qualified variable 2, static member 3 |
+| Data bytes | 0 exact, plus at most 344 more |
+| Exception tables | 21 (1,172 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -86,7 +89,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b1b4c0` | 36 | cold clone | file-local | `CreateMultiMeasureRests(PartExtractMode, short, short) (.cold.1)`<br>part of `0x10087ae88` |
 | `0x100b1b4e4` | 36 | cold clone | file-local | `CreateMultiMeasureRests(PartExtractMode, short, short) (.cold.2)`<br>part of `0x10087ae88` |
@@ -103,3 +106,23 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b1b670` | 36 | cold clone | file-local | `MULTIMEASREST::SetStretchHorzForShape(short, bool) (.cold.2)`<br>part of `0x10087cc88` |
 | `0x100b1b694` | 36 | cold clone | file-local | `MULTIMEASREST::DeleteShapes(short) (.cold.1)`<br>part of `0x10087ce74` |
 | `0x100b1b6b8` | 36 | cold clone | file-local | `MULTIMEASREST::DeleteShapes(short) (.cold.2)`<br>part of `0x10087ce74` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102b94860` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::PrefixNone` | used only by code in this file | 3 functions (`ChordPrefixMarkup::CreateMarkupMap`, `ChordPrefixMarkup::GetMarkupTextFromChordPrefix`, …) | zero-filled |
+| `0x102b94880` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::PrefixFlat` | used only by code in this file | 3 functions (`ChordPrefixMarkup::CreateMarkupMap`, `ChordPrefixMarkup::GetMarkupTextFromChordPrefix`, …) | zero-filled |
+| `0x102b948a0` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::PrefixSharp` | used only by code in this file | 3 functions (`ChordPrefixMarkup::CreateMarkupMap`, `ChordPrefixMarkup::GetMarkupTextFromChordPrefix`, …) | zero-filled |
+| `0x102b948c0` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::PrefixPlus` | used only by code in this file | 3 functions (`ChordPrefixMarkup::CreateMarkupMap`, `ChordPrefixMarkup::GetMarkupTextFromChordPrefix`, …) | zero-filled |
+| `0x102b948e0` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::PrefixMinus` | used only by code in this file | 3 functions (`ChordPrefixMarkup::CreateMarkupMap`, `ChordPrefixMarkup::GetMarkupTextFromChordPrefix`, …) | zero-filled |
+| `0x102b94900` | ≤ 1 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::FoundSuffixSymbol` | used only by code in this file | 2 functions (`ChordSuffix::SetSuffix`, `ChordSuffix::CreateChordSuffix`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b94901` | ≤ 1 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::FoundFontID` | used only by code in this file | 2 functions (`ChordSuffix::SetFontID`, `ChordSuffix::CreateChordSuffix`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b94902` | ≤ 6 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::FoundFontSize` | used only by code in this file | 2 functions (`ChordSuffix::SetFontSize`, `ChordSuffix::CreateChordSuffix`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102bc5b38` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `ChordSuffixTags::instance` | used by code in this file only | 1 function (`ChordSuffixTags::GetInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bc5b40` | ≤ 24 | `__DATA,__common` | static member | hidden | `ChordPrefixMarkup::m_markupMap` | used by code in this file only | 2 functions (`ChordSuffix::SetPrefix`, `__GLOBAL__sub_I_ChordSuffixMarkup.cpp`) | zero-filled |
+| `0x102bc5b58` | ≤ 48 | `__DATA,__common` | static member | hidden | `ChordPrefixMarkup::m_markupEnumReader` | most functions of `ChordPrefixMarkup` are here | 3 functions (`MarkupReaderForEnum::PopulateMapsForAllEnumerations`, `ChordSuffix::SetPrefix`, …) | zero-filled |
+| `0x102bc5b88` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `ChordSuffix::markupReader` | lies between data placed in this file (other evidence, “most functions of `ChordSuffix` are here”, pointed to range 631) | 3 functions (`MarkupReaderForTagBase::PopulateMoveMapsForAllTags`, `ChordSuffix::CreateChordSuffix`, …) | zero-filled |
+| `0x102bc5bd0` | ≤ 24 | `__DATA,__common` | static member | hidden | `ChordSuffix::m_markupMap` | used by code in this file only | 2 functions (`ChordSuffix::GetChordSuffixSetterFromTag`, `__GLOBAL__sub_I_ChordSuffixMarkup.cpp`) | zero-filled |

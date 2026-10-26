@@ -13,6 +13,9 @@
 | Linkage | hidden 25, file-local 11 |
 | Main owners | (unqualified) 14, `METASTAFFSTYLE` 6, `edlg` 5, `std::__1` 4, `edlg::FRAME_DLG_DATA` 2 |
 | Cold parts at the end of the code | 4 (208 bytes) |
+| Data placed here | 6 objects: function-local static 1, qualified variable 3, static member 1, vtable 1 |
+| Data bytes | 120 exact, plus at most 108 more |
+| Exception tables | 12 (584 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -61,9 +64,50 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b14980` | 52 | cold clone | file-local | `edlg::SpeedyEntryFrameDialog(EWND, short, short) (.cold.1)`<br>part of `0x1005f0280` |
 | `0x100b149b4` | 52 | cold clone | file-local | `edlg::SpeedyEntryFrameBoxProc(EDLG, unsigned int, long, long, void*) (.cold.1)`<br>part of `0x1005f0510` |
 | `0x100b149e8` | 52 | cold clone | file-local | `NewPathObject(EGraphicsPath*, ftool::FINTOOLID, short, int, int, int, int) (.cold.1)`<br>part of `0x1005f4d30` |
 | `0x100b14a1c` | 52 | cold clone | file-local | `ShapeBoundsDragger::ShapeBoundsDragger(ECNTL, bool (*)(ECNTL, EHPOINT const&, EHPOINT const&, int, int, int, int, int, int, EHRECT const&, void*, short), void*) (.cold.1)`<br>part of `0x1005f53cc` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1028f3b68` | 120 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ShapeBoundsDragger` | used by code in this file only | 1 function (`ShapeBoundsDragger::ShapeBoundsDragger`) | 1 group, 13 slots; see Classes |
+| `0x102b799f8` | ≤ 1 | `__DATA,__bss` | qualified variable | file-local | `edlg::FrameDlgEditStarted` | used only by code in this file | 1 function (`edlg::SpeedyEntryFrameBoxProc`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b799f9` | ≤ 3 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::FoundStyle` | used only by code in this file | 2 functions (`METASTAFFSTYLE::SetStyle`, `METASTAFFSTYLE::CreateMetaStaffStyle`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102bc2820` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `MetaStaffStyleTags::instance` | used by code in this file only | 1 function (`MetaStaffStyleTags::GetInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bc2828` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `METASTAFFSTYLE::markupReader` | lies between data placed in this file (other evidence, “most functions of `METASTAFFSTYLE` are here”, pointed to range 464) | 3 functions (`METASTAFFSTYLE::CreateMetaStaffStyle`, `__GLOBAL__sub_I_MetaStaffStyleMarkup.cpp`, …) | zero-filled |
+| `0x102bc2870` | ≤ 24 | `__DATA,__common` | static member | hidden | `METASTAFFSTYLE::m_markupMap` | used by code in this file only | 2 functions (`METASTAFFSTYLE::GetMetaStaffStyleSetterFromTag`, `__GLOBAL__sub_I_MetaStaffStyleMarkup.cpp`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `ShapeBoundsDragger`
+
+Vtable `0x1028f3b68`, 120 bytes, 1 group(s), 13 slot(s). Typeinfo: single base: `FinDragger` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `BarlineDragger::~BarlineDragger()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `BarlineDragger::~BarlineDragger()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinDragger::TrackMouse(EHPOINT const&, TConstrainCode, bool)` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 3 | function `FinDragger::StartDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 4 | function `FinDragger::EndDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 5 | function `FinDragger::TrackCallBack()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 6 | function `FinDragger::NeedsInitialBackgroundDrawn()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 7 | function `FinDragger::InitDragger()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 8 | function `FinDragger::DrawInitialBackground(EDC)` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 9 | function `FinDragger::DrawFinalBackground()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 10 | function `FinDragger::UpdateStartDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 11 | function `FinDragger::UpdateEndDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 12 | function `ShapeBoundsDragger::UpdateTrackMouseCallback()` | [340](340-MetaStaffStyleMarkup.cpp.md) |
+
+</details>

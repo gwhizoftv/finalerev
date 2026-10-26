@@ -13,6 +13,9 @@
 | Linkage | hidden 18, file-local 7 |
 | Main owners | `MoviePlayerState` 8, `std::__1` 4, `std::__1::__tree<std::__1::__value_type<FinString, MovieSizeChoices>, std::__1::__map_value_compare<FinString, std::__1::__value_type<FinString, MovieSizeChoices>, std::__1::less<FinString>, true>, std::__1::allocator<std::__1::__value_type<FinString, MovieSizeChoices>>>` 4, `MoviePlayerStateTags` 2, `MovieSizeChoicesMarkup` 2 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 9 objects: function-local static 5, qualified variable 2, static member 2 |
+| Data bytes | 0 exact, plus at most 264 more |
+| Exception tables | 12 (340 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -45,3 +48,19 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x100858af0` | 76 | library | file-local | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(MoviePlayerState&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(MoviePlayerState&, MarkupElement const&)>, void*>>>>::~unique_ptr()` |
 | `0x100858b3c` | 128 | library | file-local | `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::operator()(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` |
 | `0x100858bbc` | 420 | static initializer | file-local | `__GLOBAL__sub_I_MoviePlayerStateMarkup.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102b93d70` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::MovieSizeChoicesHalf` | used only by code in this file | 2 functions (`MovieSizeChoicesMarkup::CreateMarkupMap`, `__GLOBAL__sub_I_MoviePlayerStateMarkup.cpp`) | zero-filled |
+| `0x102b93d90` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::MovieSizeChoicesNormal` | used only by code in this file | 3 functions (`MovieSizeChoicesMarkup::CreateMarkupMap`, `MovieSizeChoicesMarkup::GetMarkupTextFromMovieSizeChoices`, …) | zero-filled |
+| `0x102b93db0` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::MovieSizeChoicesDouble` | used only by code in this file | 2 functions (`MovieSizeChoicesMarkup::CreateMarkupMap`, `__GLOBAL__sub_I_MoviePlayerStateMarkup.cpp`) | zero-filled |
+| `0x102b93dd0` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::MovieSizeChoicesOther` | used only by code in this file | 2 functions (`MovieSizeChoicesMarkup::CreateMarkupMap`, `__GLOBAL__sub_I_MoviePlayerStateMarkup.cpp`) | zero-filled |
+| `0x102b93df0` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::FoundSizeState` | used only by code in this file | 2 functions (`MoviePlayerState::SetSizeState`, `MoviePlayerState::CreateMoviePlayerState`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102bc58c0` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `MoviePlayerStateTags::instance` | used by code in this file only | 1 function (`MoviePlayerStateTags::GetInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bc58c8` | ≤ 24 | `__DATA,__common` | static member | hidden | `MovieSizeChoicesMarkup::m_markupMap` | used by code in this file only | 2 functions (`MoviePlayerState::SetSizeState`, `__GLOBAL__sub_I_MoviePlayerStateMarkup.cpp`) | zero-filled |
+| `0x102bc58e0` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `MoviePlayerState::markupReader` | most functions of `MoviePlayerState` are here | 3 functions (`MarkupReaderForTagBase::PopulateMoveMapsForAllTags`, `MoviePlayerState::CreateMoviePlayerState`, …) | zero-filled |
+| `0x102bc5928` | ≤ 24 | `__DATA,__common` | static member | hidden | `MoviePlayerState::m_markupMap` | used by code in this file only | 2 functions (`MoviePlayerState::GetMoviePlayerStateSetterFromTag`, `__GLOBAL__sub_I_MoviePlayerStateMarkup.cpp`) | zero-filled |

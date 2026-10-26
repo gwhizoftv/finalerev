@@ -13,6 +13,9 @@
 | Linkage | hidden 180, file-local 16 |
 | Main owners | `edb::TextTagList` 24, `edb::TextNumberList` 24, `ftool::lyric_tool` 22, (unqualified) 17, `edb::eDocList` 11 |
 | Cold parts at the end of the code | 13 (500 bytes) |
+| Data placed here | 57 objects: file-local static 21, function-local static 1, guard variable 1, qualified variable 1, typeinfo 11, typeinfo name 11, vtable 11 |
+| Data bytes | 1,491 exact, plus at most 536 more |
+| Exception tables | 46 (2,072 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -221,7 +224,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b12f34` | 52 | cold clone | file-local | `TGRAF::SaveTGRAF(short, short, short, GFHOLD*, unsigned short, bool, bool, TEMPOTAP_COERCE_TYPE, EntryUnlinkableItems) (.cold.1)`<br>part of `0x1005683f8` |
 | `0x100b12f68` | 52 | cold clone | file-local | `TGRAF::CoerceTapTempoTGRAF(short, short, bool) (.cold.1)`<br>part of `0x100568c4c` |
@@ -236,3 +239,264 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b130bc` | 36 | cold clone | file-local | `ftool::lyric_tool::LY_MouseClickTask(TM_MOUSECLICK_DATA const&, short&, short&) (.cold.1)`<br>part of `0x10056e3c0` |
 | `0x100b130e0` | 36 | cold clone | file-local | `ftool::lyric_tool::LY_MouseClickTask(TM_MOUSECLICK_DATA const&, short&, short&) (.cold.2)`<br>part of `0x10056e3c0` |
 | `0x100b13104` | 36 | cold clone | file-local | `ftool::lyric_tool::LY_MouseClickTask(TM_MOUSECLICK_DATA const&, short&, short&) (.cold.3)`<br>part of `0x10056e3c0` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10286a15e` | 25 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edb::TextNumberRecord` | most functions of `edb::TextNumberRecord` are here |  | `N3edb16TextNumberRecordE` |
+| `0x10286a177` | 23 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edb::TextNumberList` | most functions of `edb::TextNumberList` are here |  | `N3edb14TextNumberListE` |
+| `0x10286a18e` | 22 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edb::TextTagRecord` | most functions of `edb::TextTagRecord` are here |  | `N3edb13TextTagRecordE` |
+| `0x10286a1a4` | 20 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edb::TextTagList` | most functions of `edb::TextTagList` are here |  | `N3edb11TextTagListE` |
+| `0x10286a1b8` | 30 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for VirtualInstrumentPresetGlob` | most functions of `VirtualInstrumentPresetGlob` are here |  | `27VirtualInstrumentPresetGlob` |
+| `0x10286a1d6` | 13 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for PresetGlob` | most functions of `PresetGlob` are here |  | `10PresetGlob` |
+| `0x10286a1e9` | 38 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ftool::lyric_tool::LyricDragHelper` | most functions of `ftool::lyric_tool::LyricDragHelper` are here |  | `N5ftool10lyric_tool15LyricDragHelperE` |
+| `0x10286a20f` | 30 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<egraf::EOBJDATA>` | most functions of `FinVector<egraf::EOBJDATA>` are here |  | `9FinVectorIN5egraf8EOBJDATAEE` |
+| `0x10286a22d` | 38 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ftool::lyric_tool::LyricExtDragger` | most functions of `ftool::lyric_tool::LyricExtDragger` are here |  | `N5ftool10lyric_tool15LyricExtDraggerE` |
+| `0x10286a253` | 41 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ftool::lyric_tool::LyricExtDragHelper` | most functions of `ftool::lyric_tool::LyricExtDragHelper` are here |  | `N5ftool10lyric_tool18LyricExtDragHelperE` |
+| `0x10286a27c` | 35 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ftool::lyric_tool::LyricDragger` | most functions of `ftool::lyric_tool::LyricDragger` are here |  | `N5ftool10lyric_tool12LyricDraggerE` |
+| `0x1028f1138` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edb::TextNumberRecord` | virtual functions of `edb::TextNumberRecord` are in this file | 23 functions (`edb::TextNumberList::next_text`, `edb::TextNumberList::get_text`, …) | 1 group, 6 slots; see Classes |
+| `0x1028f1178` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edb::TextNumberRecord` | most functions of `edb::TextNumberRecord` are here |  | single base: `edb::eDatabaseObject` (public) |
+| `0x1028f1190` | 136 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edb::TextNumberList` | virtual functions of `edb::TextNumberList` are in this file | 9 functions (`edb::TextTagList::append_text`, `edb::TextTagList::put_text`, …) | 2 groups, 13 slots; see Classes |
+| `0x1028f1218` | 56 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edb::TextNumberList` | most functions of `edb::TextNumberList` are here |  | multiple or virtual bases (2): `FinVector<edb::TextNumberRecord>` (public, offset 0), `edb::eDatabaseObject` (public, offset 32) |
+| `0x1028f1250` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edb::TextTagRecord` | virtual functions of `edb::TextTagRecord` are in this file | 11 functions (`edb::TextTagList::append_text`, `edb::TextTagList::put_text`, …) | 1 group, 6 slots; see Classes |
+| `0x1028f1290` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edb::TextTagRecord` | most functions of `edb::TextTagRecord` are here |  | single base: `edb::eDatabaseObject` (public) |
+| `0x1028f12a8` | 136 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edb::TextTagList` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 388) | 2 functions (`edb::eDocRec::eDocRec`, `edb::eDocRec::eDocRec`) | 2 groups, 13 slots; see Classes |
+| `0x1028f1330` | 56 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edb::TextTagList` | most functions of `edb::TextTagList` are here |  | multiple or virtual bases (2): `FinVector<edb::TextTagRecord>` (public, offset 0), `edb::eDatabaseObject` (public, offset 32) |
+| `0x1028f1368` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for PresetGlob` | used by code in this file only | 6 functions (`PresetGlob::PresetGlob`, `PresetGlob::~PresetGlob`, …) | 1 group, 3 slots; see Classes |
+| `0x1028f1390` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for VirtualInstrumentPresetGlob` | virtual functions of `VirtualInstrumentPresetGlob` are in this file | 12 functions (`VirtualInstrumentHost::Unload`, `VirtualInstrumentPresetManager::WriteBankInstPresetToEnigmaDatabase`, …) | 1 group, 4 slots; see Classes |
+| `0x1028f13c0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for PresetGlob` | most functions of `PresetGlob` are here |  | no base |
+| `0x1028f13d0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for VirtualInstrumentPresetGlob` | most functions of `VirtualInstrumentPresetGlob` are here |  | single base: `PresetGlob` (public) |
+| `0x1028f13e8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ftool::lyric_tool::LyricDragHelper` | used by code in this file only | 1 function (`ftool::lyric_tool::LyricDrag`) | single base: `FinDragHelper` (public) |
+| `0x1028f1400` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<egraf::EOBJDATA>` | used by code in this file only | 3 functions (`ftool::lyric_tool::DrawSelectedLyrics`, `FinVector<egraf::EOBJDATA>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028f1428` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<egraf::EOBJDATA>` | most functions of `FinVector<egraf::EOBJDATA>` are here |  | no base |
+| `0x1028f1438` | 120 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ftool::lyric_tool::LyricExtDragger` | used by code in this file only | 2 functions (`ftool::lyric_tool::LyricExtDragger::LyricExtDragger`, `ftool::lyric_tool::LyricExtDragger::~LyricExtDragger`) | 1 group, 13 slots; see Classes |
+| `0x1028f14b0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ftool::lyric_tool::LyricExtDragger` | most functions of `ftool::lyric_tool::LyricExtDragger` are here |  | single base: `FinObjectDragger` (public) |
+| `0x1028f14c8` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ftool::lyric_tool::LyricExtDragHelper` | used by code in this file only | 1 function (`ftool::lyric_tool::LyricExtDragger::LyricExtDragger`) | 1 group, 4 slots; see Classes |
+| `0x1028f14f8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ftool::lyric_tool::LyricExtDragHelper` | most functions of `ftool::lyric_tool::LyricExtDragHelper` are here |  | single base: `FinDragHelper` (public) |
+| `0x1028f1510` | 120 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ftool::lyric_tool::LyricDragger` | used by code in this file only | 4 functions (`ftool::lyric_tool::LY_MouseClickTask`, `ftool::lyric_tool::LyricDragger::~LyricDragger`, …) | 1 group, 13 slots; see Classes |
+| `0x1028f1588` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ftool::lyric_tool::LyricDragger` | most functions of `ftool::lyric_tool::LyricDragger` are here |  | single base: `FinObjectDragger` (public) |
+| `0x1028f15a0` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ftool::lyric_tool::LyricDragHelper` | used by code in this file only | 3 functions (`ftool::lyric_tool::LyricDragBegin`, `ftool::lyric_tool::LyricDragger::LyricDragger`, …) | 1 group, 4 slots; see Classes |
+| `0x102958598` | ≤ 120 | `__DATA,__data` | function-local static | hidden | `FinVector<egraf::EOBJDATA>::operator[](int)::dummy` | static in `FinVector<egraf::EOBJDATA>::operator[](int)` | 1 function (`FinVector<egraf::EOBJDATA>::operator[]`): write 32 at +0x0; write 32 at +0x20; write 32 at +0x40; write 16 at +0x60; write 1 at +0x70 |  |
+| `0x102958610` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<egraf::EOBJDATA>::operator[](int)::dummy` | static in `FinVector<egraf::EOBJDATA>::operator[](int)` | 1 function (`FinVector<egraf::EOBJDATA>::operator[]`) |  |
+| `0x102b77458` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricMouse.cpp`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b77468` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricMouse.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b77478` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricMouse.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b77488` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricMouse.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b77498` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricMouse.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b774a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricMouse.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b774b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricMouse.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b774c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricMouse.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b774d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricMouse.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b774e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricMouse.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b774f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricMouse.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b77508` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricMouse.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b77518` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricMouse.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b77528` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricMouse.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b77538` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricMouse.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b77548` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricMouse.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b77558` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricMouse.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b77568` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricMouse.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b77578` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricMouse.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b77588` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricMouse.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b77598` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricMouse.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b775a8` | ≤ 72 | `__DATA,__bss` | qualified variable | file-local | `ftool::lyric_tool::LyricBaseLineWindow` | used only by code in this file | 15 functions (`ftool::lyric_tool::SetLyricCursorForBaseline`, `ftool::lyric_tool::UpdateLyricBaselineWnd`, …): read 16 at +0x2c | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `edb::TextNumberRecord`
+
+Vtable `0x1028f1138`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `edb::eDatabaseObject` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `edb::TextNumberRecord::~TextNumberRecord()` | [313](313-LyricMouse.cpp.md) |
+| 0 (0) | 1 | function `edb::TextNumberRecord::~TextNumberRecord()` | [313](313-LyricMouse.cpp.md) |
+| 0 (0) | 2 | function `edb::TextNumberRecord::GetObjectSize() const` | [313](313-LyricMouse.cpp.md) |
+| 0 (0) | 3 | function `edb::TextNumberRecord::GetObjectCount() const` | [313](313-LyricMouse.cpp.md) |
+| 0 (0) | 4 | function `edb::TextNumberRecord::GetRecordCount() const` | [313](313-LyricMouse.cpp.md) |
+| 0 (0) | 5 | function `edb::TextNumberRecord::GetObjectSlack() const` | [313](313-LyricMouse.cpp.md) |
+
+</details>
+### `edb::TextNumberList`
+
+Vtable `0x1028f1190`, 136 bytes, 2 group(s), 13 slot(s). Typeinfo: multiple or virtual bases (2): `FinVector<edb::TextNumberRecord>` (public, offset 0), `edb::eDatabaseObject` (public, offset 32).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<edb::TextNumberRecord>::~FinVector()` | [313](313-LyricMouse.cpp.md) |
+| 0 (0) | 1 | function `FinVector<edb::TextNumberRecord>::~FinVector()` | [313](313-LyricMouse.cpp.md) |
+| 0 (0) | 2 | function `FinVector<edb::TextNumberRecord>::SetSize(int)` | [388](388-edbDocList.cpp.md) |
+| 0 (0) | 3 | function `edb::TextNumberList::GetObjectSize() const` | [313](313-LyricMouse.cpp.md) |
+| 0 (0) | 4 | function `edb::TextNumberList::GetObjectCount() const` | [313](313-LyricMouse.cpp.md) |
+| 0 (0) | 5 | function `edb::TextNumberList::GetRecordCount() const` | [313](313-LyricMouse.cpp.md) |
+| 0 (0) | 6 | function `edb::TextNumberList::GetObjectSlack() const` | [313](313-LyricMouse.cpp.md) |
+| 1 (32) | 0 | function `non-virtual thunk to edb::TextNumberList::~TextNumberList()` | [313](313-LyricMouse.cpp.md) |
+| 1 (32) | 1 | function `non-virtual thunk to edb::TextNumberList::~TextNumberList()` | [313](313-LyricMouse.cpp.md) |
+| 1 (32) | 2 | function `non-virtual thunk to edb::TextNumberList::GetObjectSize() const` | [313](313-LyricMouse.cpp.md) |
+| 1 (32) | 3 | function `non-virtual thunk to edb::TextNumberList::GetObjectCount() const` | [313](313-LyricMouse.cpp.md) |
+| 1 (32) | 4 | function `non-virtual thunk to edb::TextNumberList::GetRecordCount() const` | [313](313-LyricMouse.cpp.md) |
+| 1 (32) | 5 | function `non-virtual thunk to edb::TextNumberList::GetObjectSlack() const` | [313](313-LyricMouse.cpp.md) |
+
+</details>
+### `edb::TextTagRecord`
+
+Vtable `0x1028f1250`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `edb::eDatabaseObject` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `edb::TextTagRecord::~TextTagRecord()` | [313](313-LyricMouse.cpp.md) |
+| 0 (0) | 1 | function `edb::TextTagRecord::~TextTagRecord()` | [313](313-LyricMouse.cpp.md) |
+| 0 (0) | 2 | function `edb::TextTagRecord::GetObjectSize() const` | [313](313-LyricMouse.cpp.md) |
+| 0 (0) | 3 | function `edb::TextTagRecord::GetObjectCount() const` | [313](313-LyricMouse.cpp.md) |
+| 0 (0) | 4 | function `edb::TextTagRecord::GetRecordCount() const` | [313](313-LyricMouse.cpp.md) |
+| 0 (0) | 5 | function `edb::TextTagRecord::GetObjectSlack() const` | [313](313-LyricMouse.cpp.md) |
+
+</details>
+### `edb::TextTagList`
+
+Vtable `0x1028f12a8`, 136 bytes, 2 group(s), 13 slot(s). Typeinfo: multiple or virtual bases (2): `FinVector<edb::TextTagRecord>` (public, offset 0), `edb::eDatabaseObject` (public, offset 32).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<edb::TextTagRecord>::~FinVector()` | [313](313-LyricMouse.cpp.md) |
+| 0 (0) | 1 | function `FinVector<edb::TextTagRecord>::~FinVector()` | [313](313-LyricMouse.cpp.md) |
+| 0 (0) | 2 | function `FinVector<edb::TextTagRecord>::SetSize(int)` | [388](388-edbDocList.cpp.md) |
+| 0 (0) | 3 | function `edb::TextTagList::GetObjectSize() const` | [313](313-LyricMouse.cpp.md) |
+| 0 (0) | 4 | function `edb::TextTagList::GetObjectCount() const` | [313](313-LyricMouse.cpp.md) |
+| 0 (0) | 5 | function `edb::TextTagList::GetRecordCount() const` | [313](313-LyricMouse.cpp.md) |
+| 0 (0) | 6 | function `edb::TextTagList::GetObjectSlack() const` | [313](313-LyricMouse.cpp.md) |
+| 1 (32) | 0 | function `non-virtual thunk to edb::TextTagList::~TextTagList()` | [313](313-LyricMouse.cpp.md) |
+| 1 (32) | 1 | function `non-virtual thunk to edb::TextTagList::~TextTagList()` | [313](313-LyricMouse.cpp.md) |
+| 1 (32) | 2 | function `non-virtual thunk to edb::TextTagList::GetObjectSize() const` | [313](313-LyricMouse.cpp.md) |
+| 1 (32) | 3 | function `non-virtual thunk to edb::TextTagList::GetObjectCount() const` | [313](313-LyricMouse.cpp.md) |
+| 1 (32) | 4 | function `non-virtual thunk to edb::TextTagList::GetRecordCount() const` | [313](313-LyricMouse.cpp.md) |
+| 1 (32) | 5 | function `non-virtual thunk to edb::TextTagList::GetObjectSlack() const` | [313](313-LyricMouse.cpp.md) |
+
+</details>
+### `PresetGlob`
+
+Vtable `0x1028f1368`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `PresetGlob::~PresetGlob()` | [313](313-LyricMouse.cpp.md) |
+| 0 (0) | 1 | function `PresetGlob::~PresetGlob()` | [313](313-LyricMouse.cpp.md) |
+| 0 (0) | 2 | function `PresetGlob::SetGlob(unsigned char const*, unsigned long)` | [313](313-LyricMouse.cpp.md) |
+
+</details>
+### `VirtualInstrumentPresetGlob`
+
+Vtable `0x1028f1390`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `PresetGlob` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `VirtualInstrumentPresetGlob::~VirtualInstrumentPresetGlob()` | [313](313-LyricMouse.cpp.md) |
+| 0 (0) | 1 | function `VirtualInstrumentPresetGlob::~VirtualInstrumentPresetGlob()` | [313](313-LyricMouse.cpp.md) |
+| 0 (0) | 2 | function `VirtualInstrumentPresetGlob::SetGlob(unsigned char const*, unsigned long)` | [313](313-LyricMouse.cpp.md) |
+| 0 (0) | 3 | function `VirtualInstrumentPresetGlob::SetGlob(ComponentInstanceRecord*)` | [313](313-LyricMouse.cpp.md) |
+
+</details>
+### `FinVector<egraf::EOBJDATA>`
+
+Vtable `0x1028f1400`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<egraf::EOBJDATA>::~FinVector()` | [313](313-LyricMouse.cpp.md) |
+| 0 (0) | 1 | function `FinVector<egraf::EOBJDATA>::~FinVector()` | [313](313-LyricMouse.cpp.md) |
+| 0 (0) | 2 | function `FinVector<egraf::EOBJDATA>::SetSize(int)` | [313](313-LyricMouse.cpp.md) |
+
+</details>
+### `ftool::lyric_tool::LyricExtDragger`
+
+Vtable `0x1028f1438`, 120 bytes, 1 group(s), 13 slot(s). Typeinfo: single base: `FinObjectDragger` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `ftool::lyric_tool::LyricExtDragger::~LyricExtDragger()` | [313](313-LyricMouse.cpp.md) |
+| 0 (0) | 1 | function `ftool::lyric_tool::LyricExtDragger::~LyricExtDragger()` | [313](313-LyricMouse.cpp.md) |
+| 0 (0) | 2 | function `FinDragger::TrackMouse(EHPOINT const&, TConstrainCode, bool)` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 3 | function `FinDragger::StartDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 4 | function `FinDragger::EndDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 5 | function `FinDragger::TrackCallBack()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 6 | function `FinDragger::NeedsInitialBackgroundDrawn()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 7 | function `FinObjectDragger::InitDragger()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 8 | function `FinObjectDragger::DrawInitialBackground(EDC)` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 9 | function `FinDragger::DrawFinalBackground()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 10 | function `ftool::lyric_tool::LyricExtDragger::UpdateStartDrag()` | [313](313-LyricMouse.cpp.md) |
+| 0 (0) | 11 | function `ftool::lyric_tool::LyricExtDragger::UpdateEndDrag()` | [313](313-LyricMouse.cpp.md) |
+| 0 (0) | 12 | function `ftool::lyric_tool::LyricExtDragger::UpdateTrackMouseCallback()` | [313](313-LyricMouse.cpp.md) |
+
+</details>
+### `ftool::lyric_tool::LyricExtDragHelper`
+
+Vtable `0x1028f14c8`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `FinDragHelper` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `ftool::lyric_tool::LyricExtDragHelper::~LyricExtDragHelper()` | [313](313-LyricMouse.cpp.md) |
+| 0 (0) | 1 | function `ftool::lyric_tool::LyricExtDragHelper::~LyricExtDragHelper()` | [313](313-LyricMouse.cpp.md) |
+| 0 (0) | 2 | function `ftool::lyric_tool::LyricExtDragHelper::UpdateStartDrag()` | [313](313-LyricMouse.cpp.md) |
+| 0 (0) | 3 | function `ftool::lyric_tool::LyricExtDragHelper::UpdateEndDrag()` | [313](313-LyricMouse.cpp.md) |
+
+</details>
+### `ftool::lyric_tool::LyricDragger`
+
+Vtable `0x1028f1510`, 120 bytes, 1 group(s), 13 slot(s). Typeinfo: single base: `FinObjectDragger` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `ftool::lyric_tool::LyricDragger::~LyricDragger()` | [313](313-LyricMouse.cpp.md) |
+| 0 (0) | 1 | function `ftool::lyric_tool::LyricDragger::~LyricDragger()` | [313](313-LyricMouse.cpp.md) |
+| 0 (0) | 2 | function `FinDragger::TrackMouse(EHPOINT const&, TConstrainCode, bool)` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 3 | function `FinDragger::StartDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 4 | function `FinDragger::EndDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 5 | function `FinDragger::TrackCallBack()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 6 | function `FinDragger::NeedsInitialBackgroundDrawn()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 7 | function `FinObjectDragger::InitDragger()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 8 | function `FinObjectDragger::DrawInitialBackground(EDC)` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 9 | function `FinDragger::DrawFinalBackground()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 10 | function `ftool::lyric_tool::LyricDragger::UpdateStartDrag()` | [313](313-LyricMouse.cpp.md) |
+| 0 (0) | 11 | function `ftool::lyric_tool::LyricDragger::UpdateEndDrag()` | [313](313-LyricMouse.cpp.md) |
+| 0 (0) | 12 | function `ftool::lyric_tool::LyricDragger::UpdateTrackMouseCallback()` | [313](313-LyricMouse.cpp.md) |
+
+</details>
+### `ftool::lyric_tool::LyricDragHelper`
+
+Vtable `0x1028f15a0`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `FinDragHelper` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `ftool::lyric_tool::LyricDragHelper::~LyricDragHelper()` | [313](313-LyricMouse.cpp.md) |
+| 0 (0) | 1 | function `ftool::lyric_tool::LyricDragHelper::~LyricDragHelper()` | [313](313-LyricMouse.cpp.md) |
+| 0 (0) | 2 | function `ftool::lyric_tool::LyricDragHelper::UpdateStartDrag()` | [313](313-LyricMouse.cpp.md) |
+| 0 (0) | 3 | function `ftool::lyric_tool::LyricDragHelper::UpdateEndDrag()` | [313](313-LyricMouse.cpp.md) |
+
+</details>

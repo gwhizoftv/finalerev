@@ -13,6 +13,9 @@
 | Linkage | hidden 41, file-local 7 |
 | Main owners | `LTGRAF` 12, `ClickGenerator` 12, (unqualified) 10, `NoteCallBackTEntryAndENote` 5, `TENTRY` 4 |
 | Cold parts at the end of the code | 18 (676 bytes) |
+| Data placed here | 34 objects: file-local static 22, function-local static 2, guard variable 1, qualified variable 1, typeinfo 3, typeinfo name 2, vtable 3 |
+| Data bytes | 254 exact, plus at most 1,344 more |
+| Exception tables | 17 (1,040 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -73,7 +76,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b105bc` | 36 | cold clone | file-local | `LTGRAF::DrawNote(ENIGMASTATE const&, EKeySig const&, short, short, Efix32BoundRect*, bool, StaffSpecRangeList const*) const (.cold.1)`<br>part of `0x100444008` |
 | `0x100b105e0` | 36 | cold clone | file-local | `LTGRAF::DrawLedgerLines(ENOTE const&, TENTRY const&, ENIGMASTATE const&, NOTEINFO const&, EKeySig const&, int, int) const (.cold.1)`<br>part of `0x100444b88` |
@@ -93,3 +96,92 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b107d8` | 36 | cold clone | file-local | `TENTRY::GetNoteheadChar() const (.cold.1)`<br>part of `0x100446e0c` |
 | `0x100b107fc` | 36 | cold clone | file-local | `TENTRY::UpdateNoteStemInfo() (.cold.1)`<br>part of `0x100446f74` |
 | `0x100b10820` | 64 | cold clone | file-local | `ClickGenerator::recalcMajorMinorClicks() (.cold.1)`<br>part of `0x100447e2c` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1028655c8` | 29 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for NoteCallBackTEntryAndENote` | most functions of `NoteCallBackTEntryAndENote` are here |  | `26NoteCallBackTEntryAndENote` |
+| `0x1028655e5` | ≤ 596 | `__TEXT,__const` | function-local static | file-local | `ClickGenerator::createClickFromInternalClickSamples(double)::samples` | static in `ClickGenerator::createClickFromInternalClickSamples(double)` | 1 function (`ClickGenerator::createClickFromInternalClickSamples`): read 1 at +0x0 |  |
+| `0x102865839` | 17 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ClickGenerator` | most functions of `ClickGenerator` are here |  | `14ClickGenerator` |
+| `0x1028e9db0` | 88 | `__DATA_CONST,__const` | vtable | hidden | `vtable for NoteCallBackTEntryAndENote` | used by code in this file only | 1 function (`LTGRAF::DrawNotehead`) | 1 group, 9 slots; see Classes |
+| `0x1028e9e08` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for NoteCallBackEntryData` | lies between data placed in this file |  | no base |
+| `0x1028e9e18` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for NoteCallBackTEntryAndENote` | most functions of `NoteCallBackTEntryAndENote` are here |  | single base: `NoteCallBackEntryData` (public) |
+| `0x1028e9e30` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ClickGenerator` | used by code in this file only | 2 functions (`ClickGenerator::ClickGenerator`, `ClickGenerator::~ClickGenerator`) | 1 group, 2 slots; see Classes |
+| `0x1028e9e50` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ClickGenerator` | most functions of `ClickGenerator` are here |  | no base |
+| `0x1028e9e60` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for TestAudioSignal` | virtual functions of `TestAudioSignal` are in this file | 5 functions (`ClickGenerator::ClickGenerator`, `TestAudioSignal::~TestAudioSignal`, …) | 1 group, 2 slots; see Classes |
+| `0x102b7311c` | ≤ 4 | `__DATA,__bss` | file-local static | file-local | `gShowPercMIDI` | used only by code in this file | 2 functions (`GetShowPercMIDI`, `SetShowPercMIDI`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b73120` | ≤ 8 | `__DATA,__bss` | qualified variable | file-local | `juce::compileUnitMismatchSentinel` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ClickGenerator.cpp`) | zero-filled |
+| `0x102b73128` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ClickGenerator.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b73138` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ClickGenerator.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b73148` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ClickGenerator.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b73158` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ClickGenerator.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b73168` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ClickGenerator.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b73178` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ClickGenerator.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b73188` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ClickGenerator.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b73198` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ClickGenerator.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b731a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ClickGenerator.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b731b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ClickGenerator.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b731c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ClickGenerator.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b731d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ClickGenerator.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b731e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ClickGenerator.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b731f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ClickGenerator.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b73208` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ClickGenerator.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b73218` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ClickGenerator.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b73228` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ClickGenerator.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b73238` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ClickGenerator.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b73248` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ClickGenerator.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b73258` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ClickGenerator.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b73268` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ClickGenerator.cpp`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b73278` | ≤ 392 | `__DATA,__bss` | function-local static | file-local | `ClickGenerator::GetInstance()::theClickGenerator` | static in `ClickGenerator::GetInstance()` | 1 function (`ClickGenerator::GetInstance`) | zero-filled |
+| `0x102b73400` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for ClickGenerator::GetInstance()::theClickGenerator` | static in `ClickGenerator::GetInstance()` | 1 function (`ClickGenerator::GetInstance`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `NoteCallBackTEntryAndENote`
+
+Vtable `0x1028e9db0`, 88 bytes, 1 group(s), 9 slot(s). Typeinfo: single base: `NoteCallBackEntryData` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `NoteCallBackTEntryAndENote::GetEntryNumber() const` | [252](252-ClickGenerator.cpp.md) |
+| 0 (0) | 3 | function `NoteCallBackEntryReportAndENote::GetNoteID() const` | [252](252-ClickGenerator.cpp.md) |
+| 0 (0) | 4 | function `NoteCallBackTEntryAndENote::GetSymbolicDuration() const` | [252](252-ClickGenerator.cpp.md) |
+| 0 (0) | 5 | function `NoteCallBackTEntryAndENote::GetEduPos() const` | [252](252-ClickGenerator.cpp.md) |
+| 0 (0) | 6 | function `NoteCallBackTEntryAndENote::GetActDur() const` | [252](252-ClickGenerator.cpp.md) |
+| 0 (0) | 7 | function `NoteCallBackEntryReportAndENote::GetENote() const` | [252](252-ClickGenerator.cpp.md) |
+| 0 (0) | 8 | function `NoteCallBackTEntryAndENote::GetCheckedEnharmonics() const` | [252](252-ClickGenerator.cpp.md) |
+
+</details>
+### `ClickGenerator`
+
+Vtable `0x1028e9e30`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `ClickGenerator::~ClickGenerator()` | [252](252-ClickGenerator.cpp.md) |
+| 0 (0) | 1 | function `ClickGenerator::~ClickGenerator()` | [252](252-ClickGenerator.cpp.md) |
+
+</details>
+### `TestAudioSignal`
+
+Vtable `0x1028e9e60`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `TestAudioSignal::~TestAudioSignal()` | [252](252-ClickGenerator.cpp.md) |
+| 0 (0) | 1 | function `TestAudioSignal::~TestAudioSignal()` | [252](252-ClickGenerator.cpp.md) |
+
+</details>

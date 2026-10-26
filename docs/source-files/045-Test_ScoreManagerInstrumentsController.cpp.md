@@ -13,6 +13,10 @@
 | Linkage | hidden 115, file-local 66 |
 | Main owners | `FCSpeedyOptionsDlgController` 22, (unqualified) 20, `FCMidiModifiersDlgController` 17, `fcdlg::ShareUploadedDocPage` 7, `std::__1::deque<short, std::__1::allocator<short>>` 7 |
 | Cold parts at the end of the code | 45 (1,732 bytes) |
+| Data placed here | 116 objects: file-local static 28, function-local static 2, global 18, guard variable 2, typeinfo 22, typeinfo name 22, vtable 22 |
+| Data bytes | 3,223 exact, plus at most 1,144 more |
+| Exception tables | 50 (4,300 bytes) |
+| Objective-C metadata | `FCSpeedyOptionsDlgController` 22, `FCMidiModifiersDlgController` 8 |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -206,7 +210,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b07d44` | 64 | cold clone | file-local | `-[FCSpeedyOptionsDlgController windowDidLoad].cold.1`<br>part of `0x1000c239c` |
 | `0x100b07d84` | 36 | cold clone | file-local | `-[FCSpeedyOptionsDlgController windowDidLoad].cold.2`<br>part of `0x1000c239c` |
@@ -253,3 +257,499 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b0839c` | 36 | cold clone | file-local | `FinaleTwoOrganStavesAndTwoPianoStavesShouldEachHavePianoGroupTest::run(TestResult&) (.cold.2)`<br>part of `0x1000cce7c` |
 | `0x100b083c0` | 36 | cold clone | file-local | `FinaleTwoPianoStavesUnderOneOrganStaffShouldHavePianoGroupTest::run(TestResult&) (.cold.1)`<br>part of `0x1000cd484` |
 | `0x100b083e4` | 36 | cold clone | file-local | `FinaleTwoPianoStavesUnderOneOrganStaffShouldHavePianoGroupTest::run(TestResult&) (.cold.2)`<br>part of `0x1000cd484` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x100c291e0` | 9 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for OBJLIST` | most functions of `OBJLIST` are here |  | `7OBJLIST` |
+| `0x100c291e9` | 24 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<FINOBJECT*>` | most functions of `FinVector<FINOBJECT*>` are here |  | `9FinVectorIP9FINOBJECTE` |
+| `0x100c29201` | 31 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for fcdlg::ShareUploadedDocPage` | most functions of `fcdlg::ShareUploadedDocPage` are here |  | `N5fcdlg20ShareUploadedDocPageE` |
+| `0x100c29220` | 47 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinaleAllSameInstShouldHaveOrchGroupOnlyTest` | most functions of `FinaleAllSameInstShouldHaveOrchGroupOnlyTest` are here |  | `44FinaleAllSameInstShouldHaveOrchGroupOnlyTest` |
+| `0x100c2924f` | 47 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinaleUnrelatedInstShouldHaveOwnPartNodeTest` | most functions of `FinaleUnrelatedInstShouldHaveOwnPartNodeTest` are here |  | `44FinaleUnrelatedInstShouldHaveOwnPartNodeTest` |
+| `0x100c2927e` | 49 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinaleInstsInSameFamilyShouldHaveOrchGroupTest` | most functions of `FinaleInstsInSameFamilyShouldHaveOrchGroupTest` are here |  | `46FinaleInstsInSameFamilyShouldHaveOrchGroupTest` |
+| `0x100c292af` | 69 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinaleMatchingInstsAtTopOfFamilyShouldHaveInstGroupInOrchGroupTest` | most functions of `FinaleMatchingInstsAtTopOfFamilyShouldHaveInstGroupInOrchGroupTest` are here |  | `66FinaleMatchingInstsAtTopOfFamilyShouldHaveInstGroupInOrchG` |
+| `0x100c292f4` | 72 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinaleMatchingInstsAtBottomOfFamilyShouldHaveInstGroupInOrchGroupTest` | most functions of `FinaleMatchingInstsAtBottomOfFamilyShouldHaveInstGroupInOrchGroupTest` are here |  | `69FinaleMatchingInstsAtBottomOfFamilyShouldHaveInstGroupInOr` |
+| `0x100c2933c` | 99 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinaleMatchingInstsAtBottomOfFamilyWithUnrelatedInstUnderneathShouldHaveInstGroupInOrchGroupTest` | most functions of `FinaleMatchingInstsAtBottomOfFamilyWithUnrelatedInstUnderneathShouldHaveInstGroupInOrchGroupTest` are here |  | `96FinaleMatchingInstsAtBottomOfFamilyWithUnrelatedInstUndern` |
+| `0x100c2939f` | 47 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinaleTwoPianoStavesShouldHavePianoGroupTest` | most functions of `FinaleTwoPianoStavesShouldHavePianoGroupTest` are here |  | `44FinaleTwoPianoStavesShouldHavePianoGroupTest` |
+| `0x100c293ce` | 63 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinaleTwoPianosWithTwoStavesEachShouldEachHavePianoGroupTest` | most functions of `FinaleTwoPianosWithTwoStavesEachShouldEachHavePianoGroupTest` are here |  | `60FinaleTwoPianosWithTwoStavesEachShouldEachHavePianoGroupTe` |
+| `0x100c2940d` | 60 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinaleSingleStaffPlusTwoPianoStavesShouldHaveTwoNodesTest` | most functions of `FinaleSingleStaffPlusTwoPianoStavesShouldHaveTwoNodesTest` are here |  | `57FinaleSingleStaffPlusTwoPianoStavesShouldHaveTwoNodesTest` |
+| `0x100c29449` | 64 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinaleSingleStaffPianoPlusTwoStaffPianoShouldHaveTwoNodesTest` | most functions of `FinaleSingleStaffPianoPlusTwoStaffPianoShouldHaveTwoNodesTest` are here |  | `61FinaleSingleStaffPianoPlusTwoStaffPianoShouldHaveTwoNodesT` |
+| `0x100c29489` | 49 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinaleSinglePianoStaffShouldHaveItsOwnNodeTest` | most functions of `FinaleSinglePianoStaffShouldHaveItsOwnNodeTest` are here |  | `46FinaleSinglePianoStaffShouldHaveItsOwnNodeTest` |
+| `0x100c294ba` | 68 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinaleSinglePianoStaffAboveUnrelatedStaffShouldHaveItsOwnNodeTest` | most functions of `FinaleSinglePianoStaffAboveUnrelatedStaffShouldHaveItsOwnNodeTest` are here |  | `65FinaleSinglePianoStaffAboveUnrelatedStaffShouldHaveItsOwnN` |
+| `0x100c294fe` | 40 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinaleOneOrganShouldHaveTwoGroupsTest` | most functions of `FinaleOneOrganShouldHaveTwoGroupsTest` are here |  | `37FinaleOneOrganShouldHaveTwoGroupsTest` |
+| `0x100c29526` | 45 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinaleTwoOrgansShouldEachHaveTwoGroupsTest` | most functions of `FinaleTwoOrgansShouldEachHaveTwoGroupsTest` are here |  | `42FinaleTwoOrgansShouldEachHaveTwoGroupsTest` |
+| `0x100c29553` | 47 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinaleTwoOrganStavesShouldHavePianoGroupTest` | most functions of `FinaleTwoOrganStavesShouldHavePianoGroupTest` are here |  | `44FinaleTwoOrganStavesShouldHavePianoGroupTest` |
+| `0x100c29582` | 64 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinaleTwoOrganStavesAboveAnotherStaffShouldHavePianoGroupTest` | most functions of `FinaleTwoOrganStavesAboveAnotherStaffShouldHavePianoGroupTest` are here |  | `61FinaleTwoOrganStavesAboveAnotherStaffShouldHavePianoGroupT` |
+| `0x100c295c2` | 68 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinaleTwoOrganStavesAndTwoPianoStavesShouldEachHavePianoGroupTest` | most functions of `FinaleTwoOrganStavesAndTwoPianoStavesShouldEachHavePianoGroupTest` are here |  | `65FinaleTwoOrganStavesAndTwoPianoStavesShouldEachHavePianoGr` |
+| `0x100c29606` | 65 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinaleTwoPianoStavesUnderOneOrganStaffShouldHavePianoGroupTest` | most functions of `FinaleTwoPianoStavesUnderOneOrganStaffShouldHavePianoGroupTest` are here |  | `62FinaleTwoPianoStavesUnderOneOrganStaffShouldHavePianoGroup` |
+| `0x100c29647` | 40 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for MockScoreManagerInstrumentsController` | most functions of `MockScoreManagerInstrumentsController` are here |  | `37MockScoreManagerInstrumentsController` |
+| `0x1028d0cf0` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for OBJLIST` | used by code in this file only | 2 functions (`OBJLIST::OBJLIST`, `OBJLIST::~OBJLIST`) | 1 group, 4 slots; see Classes |
+| `0x1028d0d20` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<FINOBJECT*>` | most functions of `FinVector<FINOBJECT*>` are here |  | no base |
+| `0x1028d0d30` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for OBJLIST` | most functions of `OBJLIST` are here |  | single base: `FinVector<FINOBJECT*>` (public) |
+| `0x1028d0d48` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<FINOBJECT*>` | used by code in this file only | 4 functions (`OBJLIST::~OBJLIST`, `FinVector<FINOBJECT*>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028d0d70` | 688 | `__DATA_CONST,__const` | vtable | hidden | `vtable for fcdlg::ShareUploadedDocPage` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 312) | 1 function (`fcdlg::MusicSharingDialog::InitializePageLayoutMap`) | 1 group, 84 slots; see Classes |
+| `0x1028d1020` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for fcdlg::ShareUploadedDocPage` | most functions of `fcdlg::ShareUploadedDocPage` are here |  | single base: `fcdlg::MusicSharingPropertyPageLayout` (public) |
+| `0x1028d1038` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for MockScoreManagerInstrumentsController` | used by code in this file only | 20 functions (`FinaleAllSameInstShouldHaveOrchGroupOnlyTest::run`, `MockScoreManagerInstrumentsController::~MockScoreManagerInstrumentsController`, …) | 1 group, 3 slots; see Classes |
+| `0x1028d1060` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleAllSameInstShouldHaveOrchGroupOnlyTest` | used by code in this file only | 1 function (`FinaleAllSameInstShouldHaveOrchGroupOnlyTest::FinaleAllSameInstShouldHaveOrchGroupOnlyTest`) | 1 group, 3 slots; see Classes |
+| `0x1028d1088` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleAllSameInstShouldHaveOrchGroupOnlyTest` | most functions of `FinaleAllSameInstShouldHaveOrchGroupOnlyTest` are here |  | single base: `Test` (public) |
+| `0x1028d10a0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleUnrelatedInstShouldHaveOwnPartNodeTest` | used by code in this file only | 1 function (`FinaleUnrelatedInstShouldHaveOwnPartNodeTest::FinaleUnrelatedInstShouldHaveOwnPartNodeTest`) | 1 group, 3 slots; see Classes |
+| `0x1028d10c8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleUnrelatedInstShouldHaveOwnPartNodeTest` | most functions of `FinaleUnrelatedInstShouldHaveOwnPartNodeTest` are here |  | single base: `Test` (public) |
+| `0x1028d10e0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleInstsInSameFamilyShouldHaveOrchGroupTest` | used by code in this file only | 1 function (`FinaleInstsInSameFamilyShouldHaveOrchGroupTest::FinaleInstsInSameFamilyShouldHaveOrchGroupTest`) | 1 group, 3 slots; see Classes |
+| `0x1028d1108` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleInstsInSameFamilyShouldHaveOrchGroupTest` | most functions of `FinaleInstsInSameFamilyShouldHaveOrchGroupTest` are here |  | single base: `Test` (public) |
+| `0x1028d1120` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleMatchingInstsAtTopOfFamilyShouldHaveInstGroupInOrchGroupTest` | used by code in this file only | 1 function (`FinaleMatchingInstsAtTopOfFamilyShouldHaveInstGroupInOrchGroupTest::FinaleMatchingInstsAtTopOfFamilyShouldHaveInstGroupInOrchGroupTest`) | 1 group, 3 slots; see Classes |
+| `0x1028d1148` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleMatchingInstsAtTopOfFamilyShouldHaveInstGroupInOrchGroupTest` | most functions of `FinaleMatchingInstsAtTopOfFamilyShouldHaveInstGroupInOrchGroupTest` are here |  | single base: `Test` (public) |
+| `0x1028d1160` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleMatchingInstsAtBottomOfFamilyShouldHaveInstGroupInOrchGroupTest` | used by code in this file only | 1 function (`FinaleMatchingInstsAtBottomOfFamilyShouldHaveInstGroupInOrchGroupTest::FinaleMatchingInstsAtBottomOfFamilyShouldHaveInstGroupInOrchGroupTest`) | 1 group, 3 slots; see Classes |
+| `0x1028d1188` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleMatchingInstsAtBottomOfFamilyShouldHaveInstGroupInOrchGroupTest` | most functions of `FinaleMatchingInstsAtBottomOfFamilyShouldHaveInstGroupInOrchGroupTest` are here |  | single base: `Test` (public) |
+| `0x1028d11a0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleMatchingInstsAtBottomOfFamilyWithUnrelatedInstUnderneathShouldHaveInstGroupInOrchGroupTest` | used by code in this file only | 1 function (`FinaleMatchingInstsAtBottomOfFamilyWithUnrelatedInstUnderneathShouldHaveInstGroupInOrchGroupTest::FinaleMatchingInstsAtBottomOfFamilyWithUnrelatedInstUnderneathShouldHaveInstGroupInOrchGroupTest`) | 1 group, 3 slots; see Classes |
+| `0x1028d11c8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleMatchingInstsAtBottomOfFamilyWithUnrelatedInstUnderneathShouldHaveInstGroupInOrchGroupTest` | most functions of `FinaleMatchingInstsAtBottomOfFamilyWithUnrelatedInstUnderneathShouldHaveInstGroupInOrchGroupTest` are here |  | single base: `Test` (public) |
+| `0x1028d11e0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleTwoPianoStavesShouldHavePianoGroupTest` | used by code in this file only | 1 function (`FinaleTwoPianoStavesShouldHavePianoGroupTest::FinaleTwoPianoStavesShouldHavePianoGroupTest`) | 1 group, 3 slots; see Classes |
+| `0x1028d1208` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleTwoPianoStavesShouldHavePianoGroupTest` | most functions of `FinaleTwoPianoStavesShouldHavePianoGroupTest` are here |  | single base: `Test` (public) |
+| `0x1028d1220` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleTwoPianosWithTwoStavesEachShouldEachHavePianoGroupTest` | used by code in this file only | 1 function (`FinaleTwoPianosWithTwoStavesEachShouldEachHavePianoGroupTest::FinaleTwoPianosWithTwoStavesEachShouldEachHavePianoGroupTest`) | 1 group, 3 slots; see Classes |
+| `0x1028d1248` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleTwoPianosWithTwoStavesEachShouldEachHavePianoGroupTest` | most functions of `FinaleTwoPianosWithTwoStavesEachShouldEachHavePianoGroupTest` are here |  | single base: `Test` (public) |
+| `0x1028d1260` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleSingleStaffPlusTwoPianoStavesShouldHaveTwoNodesTest` | used by code in this file only | 1 function (`FinaleSingleStaffPlusTwoPianoStavesShouldHaveTwoNodesTest::FinaleSingleStaffPlusTwoPianoStavesShouldHaveTwoNodesTest`) | 1 group, 3 slots; see Classes |
+| `0x1028d1288` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleSingleStaffPlusTwoPianoStavesShouldHaveTwoNodesTest` | most functions of `FinaleSingleStaffPlusTwoPianoStavesShouldHaveTwoNodesTest` are here |  | single base: `Test` (public) |
+| `0x1028d12a0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleSingleStaffPianoPlusTwoStaffPianoShouldHaveTwoNodesTest` | used by code in this file only | 1 function (`FinaleSingleStaffPianoPlusTwoStaffPianoShouldHaveTwoNodesTest::FinaleSingleStaffPianoPlusTwoStaffPianoShouldHaveTwoNodesTest`) | 1 group, 3 slots; see Classes |
+| `0x1028d12c8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleSingleStaffPianoPlusTwoStaffPianoShouldHaveTwoNodesTest` | most functions of `FinaleSingleStaffPianoPlusTwoStaffPianoShouldHaveTwoNodesTest` are here |  | single base: `Test` (public) |
+| `0x1028d12e0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleSinglePianoStaffShouldHaveItsOwnNodeTest` | used by code in this file only | 1 function (`FinaleSinglePianoStaffShouldHaveItsOwnNodeTest::FinaleSinglePianoStaffShouldHaveItsOwnNodeTest`) | 1 group, 3 slots; see Classes |
+| `0x1028d1308` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleSinglePianoStaffShouldHaveItsOwnNodeTest` | most functions of `FinaleSinglePianoStaffShouldHaveItsOwnNodeTest` are here |  | single base: `Test` (public) |
+| `0x1028d1320` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleSinglePianoStaffAboveUnrelatedStaffShouldHaveItsOwnNodeTest` | used by code in this file only | 1 function (`FinaleSinglePianoStaffAboveUnrelatedStaffShouldHaveItsOwnNodeTest::FinaleSinglePianoStaffAboveUnrelatedStaffShouldHaveItsOwnNodeTest`) | 1 group, 3 slots; see Classes |
+| `0x1028d1348` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleSinglePianoStaffAboveUnrelatedStaffShouldHaveItsOwnNodeTest` | most functions of `FinaleSinglePianoStaffAboveUnrelatedStaffShouldHaveItsOwnNodeTest` are here |  | single base: `Test` (public) |
+| `0x1028d1360` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleOneOrganShouldHaveTwoGroupsTest` | used by code in this file only | 1 function (`FinaleOneOrganShouldHaveTwoGroupsTest::FinaleOneOrganShouldHaveTwoGroupsTest`) | 1 group, 3 slots; see Classes |
+| `0x1028d1388` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleOneOrganShouldHaveTwoGroupsTest` | most functions of `FinaleOneOrganShouldHaveTwoGroupsTest` are here |  | single base: `Test` (public) |
+| `0x1028d13a0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleTwoOrgansShouldEachHaveTwoGroupsTest` | used by code in this file only | 1 function (`FinaleTwoOrgansShouldEachHaveTwoGroupsTest::FinaleTwoOrgansShouldEachHaveTwoGroupsTest`) | 1 group, 3 slots; see Classes |
+| `0x1028d13c8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleTwoOrgansShouldEachHaveTwoGroupsTest` | most functions of `FinaleTwoOrgansShouldEachHaveTwoGroupsTest` are here |  | single base: `Test` (public) |
+| `0x1028d13e0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleTwoOrganStavesShouldHavePianoGroupTest` | used by code in this file only | 1 function (`FinaleTwoOrganStavesShouldHavePianoGroupTest::FinaleTwoOrganStavesShouldHavePianoGroupTest`) | 1 group, 3 slots; see Classes |
+| `0x1028d1408` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleTwoOrganStavesShouldHavePianoGroupTest` | most functions of `FinaleTwoOrganStavesShouldHavePianoGroupTest` are here |  | single base: `Test` (public) |
+| `0x1028d1420` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleTwoOrganStavesAboveAnotherStaffShouldHavePianoGroupTest` | used by code in this file only | 1 function (`FinaleTwoOrganStavesAboveAnotherStaffShouldHavePianoGroupTest::FinaleTwoOrganStavesAboveAnotherStaffShouldHavePianoGroupTest`) | 1 group, 3 slots; see Classes |
+| `0x1028d1448` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleTwoOrganStavesAboveAnotherStaffShouldHavePianoGroupTest` | most functions of `FinaleTwoOrganStavesAboveAnotherStaffShouldHavePianoGroupTest` are here |  | single base: `Test` (public) |
+| `0x1028d1460` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleTwoOrganStavesAndTwoPianoStavesShouldEachHavePianoGroupTest` | used by code in this file only | 1 function (`FinaleTwoOrganStavesAndTwoPianoStavesShouldEachHavePianoGroupTest::FinaleTwoOrganStavesAndTwoPianoStavesShouldEachHavePianoGroupTest`) | 1 group, 3 slots; see Classes |
+| `0x1028d1488` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleTwoOrganStavesAndTwoPianoStavesShouldEachHavePianoGroupTest` | most functions of `FinaleTwoOrganStavesAndTwoPianoStavesShouldEachHavePianoGroupTest` are here |  | single base: `Test` (public) |
+| `0x1028d14a0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleTwoPianoStavesUnderOneOrganStaffShouldHavePianoGroupTest` | used by code in this file only | 1 function (`FinaleTwoPianoStavesUnderOneOrganStaffShouldHavePianoGroupTest::FinaleTwoPianoStavesUnderOneOrganStaffShouldHavePianoGroupTest`) | 1 group, 3 slots; see Classes |
+| `0x1028d14c8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleTwoPianoStavesUnderOneOrganStaffShouldHavePianoGroupTest` | most functions of `FinaleTwoPianoStavesUnderOneOrganStaffShouldHavePianoGroupTest` are here |  | single base: `Test` (public) |
+| `0x1028d14e0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for MockScoreManagerInstrumentsController` | most functions of `MockScoreManagerInstrumentsController` are here |  | single base: `ScoreManagerInstrumentsController` (public) |
+| `0x102954280` | ≤ 72 | `__DATA,__data` | function-local static | hidden | `FinVector<FCPartNode>::operator[](int)::dummy` | static in `FinVector<FCPartNode>::operator[](int)` | 1 function (`FinVector<FCPartNode>::operator[]`): write 16 at +0x0; write 16 at +0x10; write 16 at +0x20; write 16 at +0x30; write 1 at +0x40 |  |
+| `0x1029542c8` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<FCPartNode>::operator[](int)::dummy` | static in `FinVector<FCPartNode>::operator[](int)` | 1 function (`FinVector<FCPartNode>::operator[]`) |  |
+| `0x1029542d0` | ≤ 64 | `__DATA,__data` | function-local static | hidden | `FinVector<FCPartNodeGroup>::operator[](int)::dummy` | static in `FinVector<FCPartNodeGroup>::operator[](int)` | 1 function (`FinVector<FCPartNodeGroup>::operator[]`): write 2 at +0x28; write 8 at +0x2c; write 8 at +0x32 |  |
+| `0x102954310` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<FCPartNodeGroup>::operator[](int)::dummy` | static in `FinVector<FCPartNodeGroup>::operator[](int)` | 1 function (`FinVector<FCPartNodeGroup>::operator[]`) |  |
+| `0x102960fc8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_Test_ScoreManagerInstrumentsController.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960fd8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_Test_ScoreManagerInstrumentsController.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960fe8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_Test_ScoreManagerInstrumentsController.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960ff8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_Test_ScoreManagerInstrumentsController.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961008` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_Test_ScoreManagerInstrumentsController.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961018` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_Test_ScoreManagerInstrumentsController.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961028` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_Test_ScoreManagerInstrumentsController.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961038` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_Test_ScoreManagerInstrumentsController.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961048` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_Test_ScoreManagerInstrumentsController.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961058` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_Test_ScoreManagerInstrumentsController.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961068` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_Test_ScoreManagerInstrumentsController.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961078` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_Test_ScoreManagerInstrumentsController.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961088` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_Test_ScoreManagerInstrumentsController.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961098` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_Test_ScoreManagerInstrumentsController.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029610a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_Test_ScoreManagerInstrumentsController.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029610b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_Test_ScoreManagerInstrumentsController.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029610c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_Test_ScoreManagerInstrumentsController.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029610d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_Test_ScoreManagerInstrumentsController.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029610e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_Test_ScoreManagerInstrumentsController.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029610f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_Test_ScoreManagerInstrumentsController.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961108` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_Test_ScoreManagerInstrumentsController.cpp`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102961118` | ≤ 32 | `__DATA,__bss` | file-local static | file-local | `PiccoloUUID` | used only by code in this file | 7 functions (`FinaleAllSameInstShouldHaveOrchGroupOnlyTest::run`, `FinaleUnrelatedInstShouldHaveOwnPartNodeTest::run`, …) | zero-filled |
+| `0x102961138` | ≤ 32 | `__DATA,__bss` | file-local static | file-local | `FluteUUID` | used only by code in this file | 5 functions (`FinaleInstsInSameFamilyShouldHaveOrchGroupTest::run`, `FinaleMatchingInstsAtTopOfFamilyShouldHaveInstGroupInOrchGroupTest::run`, …) | zero-filled |
+| `0x102961158` | ≤ 32 | `__DATA,__bss` | file-local static | file-local | `BbClarinetUUID` | used only by code in this file | 3 functions (`FinaleInstsInSameFamilyShouldHaveOrchGroupTest::run`, `FinaleMatchingInstsAtTopOfFamilyShouldHaveInstGroupInOrchGroupTest::run`, …) | zero-filled |
+| `0x102961178` | ≤ 32 | `__DATA,__bss` | file-local static | file-local | `EnglishHornUUID` | used only by code in this file | 1 function (`__GLOBAL__sub_I_Test_ScoreManagerInstrumentsController.cpp`) | zero-filled |
+| `0x102961198` | ≤ 32 | `__DATA,__bss` | file-local static | file-local | `BanjoUUID` | used only by code in this file | 5 functions (`FinaleUnrelatedInstShouldHaveOwnPartNodeTest::run`, `FinaleMatchingInstsAtBottomOfFamilyWithUnrelatedInstUnderneathShouldHaveInstGroupInOrchGroupTest::run`, …) | zero-filled |
+| `0x1029611b8` | ≤ 32 | `__DATA,__bss` | file-local static | file-local | `PianoUUID` | used only by code in this file | 9 functions (`FinaleTwoPianoStavesShouldHavePianoGroupTest::run`, `FinaleTwoPianosWithTwoStavesEachShouldEachHavePianoGroupTest::run`, …) | zero-filled |
+| `0x1029611d8` | ≤ 32 | `__DATA,__bss` | file-local static | file-local | `OrganUUID` | used only by code in this file | 7 functions (`FinaleOneOrganShouldHaveTwoGroupsTest::run`, `FinaleTwoOrgansShouldEachHaveTwoGroupsTest::run`, …) | zero-filled |
+| `0x102bbb818` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleAllSameInstShouldHaveOrchGroupOnlyInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_Test_ScoreManagerInstrumentsController.cpp`) | zero-filled |
+| `0x102bbb830` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleUnrelatedInstShouldHaveOwnPartNodeInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_Test_ScoreManagerInstrumentsController.cpp`) | zero-filled |
+| `0x102bbb848` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleInstsInSameFamilyShouldHaveOrchGroupInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_Test_ScoreManagerInstrumentsController.cpp`) | zero-filled |
+| `0x102bbb860` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleMatchingInstsAtTopOfFamilyShouldHaveInstGroupInOrchGroupInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_Test_ScoreManagerInstrumentsController.cpp`) | zero-filled |
+| `0x102bbb878` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleMatchingInstsAtBottomOfFamilyShouldHaveInstGroupInOrchGroupInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_Test_ScoreManagerInstrumentsController.cpp`) | zero-filled |
+| `0x102bbb890` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleMatchingInstsAtBottomOfFamilyWithUnrelatedInstUnderneathShouldHaveInstGroupInOrchGroupInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_Test_ScoreManagerInstrumentsController.cpp`) | zero-filled |
+| `0x102bbb8a8` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleTwoPianoStavesShouldHavePianoGroupInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_Test_ScoreManagerInstrumentsController.cpp`) | zero-filled |
+| `0x102bbb8c0` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleTwoPianosWithTwoStavesEachShouldEachHavePianoGroupInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_Test_ScoreManagerInstrumentsController.cpp`) | zero-filled |
+| `0x102bbb8d8` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleSingleStaffPlusTwoPianoStavesShouldHaveTwoNodesInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_Test_ScoreManagerInstrumentsController.cpp`) | zero-filled |
+| `0x102bbb8f0` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleSingleStaffPianoPlusTwoStaffPianoShouldHaveTwoNodesInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_Test_ScoreManagerInstrumentsController.cpp`) | zero-filled |
+| `0x102bbb908` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleSinglePianoStaffShouldHaveItsOwnNodeInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_Test_ScoreManagerInstrumentsController.cpp`) | zero-filled |
+| `0x102bbb920` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleSinglePianoStaffAboveUnrelatedStaffShouldHaveItsOwnNodeInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_Test_ScoreManagerInstrumentsController.cpp`) | zero-filled |
+| `0x102bbb938` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleOneOrganShouldHaveTwoGroupsInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_Test_ScoreManagerInstrumentsController.cpp`) | zero-filled |
+| `0x102bbb950` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleTwoOrgansShouldEachHaveTwoGroupsInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_Test_ScoreManagerInstrumentsController.cpp`) | zero-filled |
+| `0x102bbb968` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleTwoOrganStavesShouldHavePianoGroupInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_Test_ScoreManagerInstrumentsController.cpp`) | zero-filled |
+| `0x102bbb980` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleTwoOrganStavesAboveAnotherStaffShouldHavePianoGroupInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_Test_ScoreManagerInstrumentsController.cpp`) | zero-filled |
+| `0x102bbb998` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleTwoOrganStavesAndTwoPianoStavesShouldEachHavePianoGroupInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_Test_ScoreManagerInstrumentsController.cpp`) | zero-filled |
+| `0x102bbb9b0` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleTwoPianoStavesUnderOneOrganStaffShouldHavePianoGroupInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_Test_ScoreManagerInstrumentsController.cpp`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `OBJLIST`
+
+Vtable `0x1028d0cf0`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `FinVector<FINOBJECT*>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `OBJLIST::~OBJLIST()` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+| 0 (0) | 1 | function `OBJLIST::~OBJLIST()` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+| 0 (0) | 2 | function `FinVector<FINOBJECT*>::SetSize(int)` | [24](024-MDSYS.CPP.md) |
+| 0 (0) | 3 | function `OBJLIST::DisposeObject(FINOBJECT*)` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+
+</details>
+### `FinVector<FINOBJECT*>`
+
+Vtable `0x1028d0d48`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<FINOBJECT*>::~FinVector()` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+| 0 (0) | 1 | function `FinVector<FINOBJECT*>::~FinVector()` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+| 0 (0) | 2 | function `FinVector<FINOBJECT*>::SetSize(int)` | [24](024-MDSYS.CPP.md) |
+
+</details>
+### `fcdlg::ShareUploadedDocPage`
+
+Vtable `0x1028d0d70`, 688 bytes, 1 group(s), 84 slot(s). Typeinfo: single base: `fcdlg::MusicSharingPropertyPageLayout` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `fcdlg::ShareUploadedDocPage::~ShareUploadedDocPage()` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+| 0 (0) | 1 | function `fcdlg::ShareUploadedDocPage::~ShareUploadedDocPage()` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+| 0 (0) | 2 | function `fcdlg::FCMacDialog::DoModal()` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 3 | function `fcdlg::FCMacDialog::DoModeless(EWND)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 4 | function `fcdlg::FCMacDialog::EndModeless()` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 5 | function `fcdlg::FCMacPropertyPage::OnCancel()` | [2](002-findata.cpp.md) |
+| 0 (0) | 6 | function `fcdlg::FCMacPropertyPage::OnOK()` | [2](002-findata.cpp.md) |
+| 0 (0) | 7 | function `fcdlg::ShareUploadedDocPage::OnInitDialog()` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+| 0 (0) | 8 | function `fcdlg::ShareUploadedDocPage::OnWM_COMMAND(int, int, long, long)` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+| 0 (0) | 9 | function `fcdlg::FCMacPropertyPage::OnMacPreDestroy(long)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 10 | function `fcdlg::ShareUploadedDocPage::OnMSG(unsigned int, long, long)` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+| 0 (0) | 11 | function `fcdlg::FCMacDialog::DoDataExchange(void*)` | [2](002-findata.cpp.md) |
+| 0 (0) | 12 | function `fcdlg::FCFinPropertyPage::IsCheckboxChecked(short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 13 | function `fcdlg::FCFinPropertyPage::IsRadioButtonChecked(short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 14 | function `fcdlg::FCMacDialog::GetFCDlgButton3State(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 15 | function `fcdlg::FCFinPropertyPage::CheckFCDlgRadioButton(short, short, short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 16 | function `fcdlg::FCFinPropertyPage::CheckFCDlgButton(short, short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 17 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemText(short, char const*)` | [2](002-findata.cpp.md) |
+| 0 (0) | 18 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemText(short, char const*, int)` | [2](002-findata.cpp.md) |
+| 0 (0) | 19 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemText(short, FinString const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 20 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemText(short, FinUString const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 21 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemText(short, int)` | [2](002-findata.cpp.md) |
+| 0 (0) | 22 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemText(short, icu::UnicodeString const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 23 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemText(short, __CFString const*)` | [2](002-findata.cpp.md) |
+| 0 (0) | 24 | function `fcdlg::FCFinPropertyPage::GetFCDlgItem(short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 25 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemText(short, char*, int) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 26 | function `fcdlg::FCMacDialog::GetFCDlgItemText(short, unsigned short*, int) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 27 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemText(short, FinString&, int) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 28 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemText(short, FinUString&, int) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 29 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemText(short, icu::UnicodeString&, int) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 30 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemChar(short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 31 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemCharForFont(short, short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 32 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemChar(short, unsigned int)` | [2](002-findata.cpp.md) |
+| 0 (0) | 33 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemCharForFont(short, unsigned int, short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 34 | function `fcdlg::FCFinPropertyPage::EnableFCDlgItem(short, bool)` | [2](002-findata.cpp.md) |
+| 0 (0) | 35 | function `fcdlg::FCMacPropertyPage::OnReset()` | [2](002-findata.cpp.md) |
+| 0 (0) | 36 | function `fcdlg::FCMacPropertyPage::OnApply()` | [2](002-findata.cpp.md) |
+| 0 (0) | 37 | function `fcdlg::FCMacPropertyPage::OnQueryCancel()` | [2](002-findata.cpp.md) |
+| 0 (0) | 38 | function `fcdlg::FCMacPropertyPage::OnKillActive()` | [2](002-findata.cpp.md) |
+| 0 (0) | 39 | function `fcdlg::FCFinPropertyPage::OnSetActive()` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 40 | function `fcdlg::FCMacPropertyPage::OnWizardBack()` | [2](002-findata.cpp.md) |
+| 0 (0) | 41 | function `fcdlg::FCMacPropertyPage::OnWizardNext()` | [2](002-findata.cpp.md) |
+| 0 (0) | 42 | function `fcdlg::FCMacPropertyPage::OnWizardFinish()` | [2](002-findata.cpp.md) |
+| 0 (0) | 43 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemBlank(short, bool)` | [2](002-findata.cpp.md) |
+| 0 (0) | 44 | function `fcdlg::FCFinPropertyPage::IsFCDlgItemBlank(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 45 | function `fcdlg::FCFinPropertyPage::WhichRadioIsChecked(short, short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 46 | function `fcdlg::FCFinPropertyPage::SetFCDlgFocus(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 47 | function `fcdlg::FCFinPropertyPage::ResetFCDlgButton(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 48 | function `fcdlg::FCFinPropertyPage::SetFCDlgButton(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 49 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemTwobyte(short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 50 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemTwobyte(short, short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 51 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemUtwobyte(short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 52 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemUtwobyte(short, unsigned short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 53 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemFourbyte(short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 54 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemFourbyte(short, int)` | [2](002-findata.cpp.md) |
+| 0 (0) | 55 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemUfourbyte(short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 56 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemUfourbyte(short, unsigned int)` | [2](002-findata.cpp.md) |
+| 0 (0) | 57 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemFloat(short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 58 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemFloat(short, float, short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 59 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemDouble(short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 60 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemDouble(short, double, short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 61 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemTextLength(short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 62 | function `fcdlg::FCFinPropertyPage::SelectFCDlgText(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 63 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemTextLimit(short, short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 64 | function `fcdlg::FCFinPropertyPage::GetEFCDlgButton3State(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 65 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemUser(short, EUNIT) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 66 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemUserEvpu32(short, EUNIT) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 67 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemUserEvpu16(short, EUNIT) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 68 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemUserEfix32(short, EUNIT) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 69 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemUserEfix16(short, EUNIT) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 70 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemUser(short, double, EUNIT)` | [2](002-findata.cpp.md) |
+| 0 (0) | 71 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemUserEvpu32(short, int, EUNIT)` | [2](002-findata.cpp.md) |
+| 0 (0) | 72 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemUserEvpu16(short, short, EUNIT)` | [2](002-findata.cpp.md) |
+| 0 (0) | 73 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemUserEfix32(short, int, EUNIT)` | [2](002-findata.cpp.md) |
+| 0 (0) | 74 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemUserEfix16(short, short, EUNIT)` | [2](002-findata.cpp.md) |
+| 0 (0) | 75 | function `fcdlg::FCFinPropertyPage::GetControlRect(short, EHRECT&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 76 | function `fcdlg::FCFinPropertyPage::ShowFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 77 | function `fcdlg::FCFinPropertyPage::HideFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 78 | function `fcdlg::FCFinPropertyPage::ShowHideFCDlgControl(short, bool)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 79 | function `fcdlg::FCFinPropertyPage::UpdateFCDlgControl(short, bool, bool)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 80 | function `fcdlg::FCFinPropertyPage::DisableFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 81 | function `fcdlg::FCFinPropertyPage::EnableFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 82 | function `fcdlg::FCFinPropertyPage::DestroyFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 83 | function `fcdlg::FCFinPropertyPage::IsFCDlgItemEnabled(short)` | [2](002-findata.cpp.md) |
+
+</details>
+### `MockScoreManagerInstrumentsController`
+
+Vtable `0x1028d1038`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `ScoreManagerInstrumentsController` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `MockScoreManagerInstrumentsController::~MockScoreManagerInstrumentsController()` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+| 0 (0) | 1 | function `MockScoreManagerInstrumentsController::~MockScoreManagerInstrumentsController()` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+| 0 (0) | 2 | function `MockScoreManagerInstrumentsController::CreateStaffListFromViewTree(std::__1::deque<short, std::__1::allocator<short>>&)` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+
+</details>
+### `FinaleAllSameInstShouldHaveOrchGroupOnlyTest`
+
+Vtable `0x1028d1060`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAllSameInstShouldHaveOrchGroupOnlyTest::~FinaleAllSameInstShouldHaveOrchGroupOnlyTest()` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+| 0 (0) | 1 | function `FinaleAllSameInstShouldHaveOrchGroupOnlyTest::~FinaleAllSameInstShouldHaveOrchGroupOnlyTest()` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+| 0 (0) | 2 | function `FinaleAllSameInstShouldHaveOrchGroupOnlyTest::run(TestResult&)` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+
+</details>
+### `FinaleUnrelatedInstShouldHaveOwnPartNodeTest`
+
+Vtable `0x1028d10a0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleUnrelatedInstShouldHaveOwnPartNodeTest::~FinaleUnrelatedInstShouldHaveOwnPartNodeTest()` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+| 0 (0) | 1 | function `FinaleUnrelatedInstShouldHaveOwnPartNodeTest::~FinaleUnrelatedInstShouldHaveOwnPartNodeTest()` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+| 0 (0) | 2 | function `FinaleUnrelatedInstShouldHaveOwnPartNodeTest::run(TestResult&)` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+
+</details>
+### `FinaleInstsInSameFamilyShouldHaveOrchGroupTest`
+
+Vtable `0x1028d10e0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleInstsInSameFamilyShouldHaveOrchGroupTest::~FinaleInstsInSameFamilyShouldHaveOrchGroupTest()` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+| 0 (0) | 1 | function `FinaleInstsInSameFamilyShouldHaveOrchGroupTest::~FinaleInstsInSameFamilyShouldHaveOrchGroupTest()` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+| 0 (0) | 2 | function `FinaleInstsInSameFamilyShouldHaveOrchGroupTest::run(TestResult&)` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+
+</details>
+### `FinaleMatchingInstsAtTopOfFamilyShouldHaveInstGroupInOrchGroupTest`
+
+Vtable `0x1028d1120`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleMatchingInstsAtTopOfFamilyShouldHaveInstGroupInOrchGroupTest::~FinaleMatchingInstsAtTopOfFamilyShouldHaveInstGroupInOrchGroupTest()` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+| 0 (0) | 1 | function `FinaleMatchingInstsAtTopOfFamilyShouldHaveInstGroupInOrchGroupTest::~FinaleMatchingInstsAtTopOfFamilyShouldHaveInstGroupInOrchGroupTest()` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+| 0 (0) | 2 | function `FinaleMatchingInstsAtTopOfFamilyShouldHaveInstGroupInOrchGroupTest::run(TestResult&)` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+
+</details>
+### `FinaleMatchingInstsAtBottomOfFamilyShouldHaveInstGroupInOrchGroupTest`
+
+Vtable `0x1028d1160`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleMatchingInstsAtBottomOfFamilyShouldHaveInstGroupInOrchGroupTest::~FinaleMatchingInstsAtBottomOfFamilyShouldHaveInstGroupInOrchGroupTest()` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+| 0 (0) | 1 | function `FinaleMatchingInstsAtBottomOfFamilyShouldHaveInstGroupInOrchGroupTest::~FinaleMatchingInstsAtBottomOfFamilyShouldHaveInstGroupInOrchGroupTest()` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+| 0 (0) | 2 | function `FinaleMatchingInstsAtBottomOfFamilyShouldHaveInstGroupInOrchGroupTest::run(TestResult&)` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+
+</details>
+### `FinaleMatchingInstsAtBottomOfFamilyWithUnrelatedInstUnderneathShouldHaveInstGroupInOrchGroupTest`
+
+Vtable `0x1028d11a0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleMatchingInstsAtBottomOfFamilyWithUnrelatedInstUnderneathShouldHaveInstGroupInOrchGroupTest::~FinaleMatchingInstsAtBottomOfFamilyWithUnrelatedInstUnderneathShouldHaveInstGroupInOrchGroupTest()` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+| 0 (0) | 1 | function `FinaleMatchingInstsAtBottomOfFamilyWithUnrelatedInstUnderneathShouldHaveInstGroupInOrchGroupTest::~FinaleMatchingInstsAtBottomOfFamilyWithUnrelatedInstUnderneathShouldHaveInstGroupInOrchGroupTest()` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+| 0 (0) | 2 | function `FinaleMatchingInstsAtBottomOfFamilyWithUnrelatedInstUnderneathShouldHaveInstGroupInOrchGroupTest::run(TestResult&)` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+
+</details>
+### `FinaleTwoPianoStavesShouldHavePianoGroupTest`
+
+Vtable `0x1028d11e0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleTwoPianoStavesShouldHavePianoGroupTest::~FinaleTwoPianoStavesShouldHavePianoGroupTest()` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+| 0 (0) | 1 | function `FinaleTwoPianoStavesShouldHavePianoGroupTest::~FinaleTwoPianoStavesShouldHavePianoGroupTest()` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+| 0 (0) | 2 | function `FinaleTwoPianoStavesShouldHavePianoGroupTest::run(TestResult&)` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+
+</details>
+### `FinaleTwoPianosWithTwoStavesEachShouldEachHavePianoGroupTest`
+
+Vtable `0x1028d1220`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleTwoPianosWithTwoStavesEachShouldEachHavePianoGroupTest::~FinaleTwoPianosWithTwoStavesEachShouldEachHavePianoGroupTest()` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+| 0 (0) | 1 | function `FinaleTwoPianosWithTwoStavesEachShouldEachHavePianoGroupTest::~FinaleTwoPianosWithTwoStavesEachShouldEachHavePianoGroupTest()` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+| 0 (0) | 2 | function `FinaleTwoPianosWithTwoStavesEachShouldEachHavePianoGroupTest::run(TestResult&)` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+
+</details>
+### `FinaleSingleStaffPlusTwoPianoStavesShouldHaveTwoNodesTest`
+
+Vtable `0x1028d1260`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleSingleStaffPlusTwoPianoStavesShouldHaveTwoNodesTest::~FinaleSingleStaffPlusTwoPianoStavesShouldHaveTwoNodesTest()` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+| 0 (0) | 1 | function `FinaleSingleStaffPlusTwoPianoStavesShouldHaveTwoNodesTest::~FinaleSingleStaffPlusTwoPianoStavesShouldHaveTwoNodesTest()` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+| 0 (0) | 2 | function `FinaleSingleStaffPlusTwoPianoStavesShouldHaveTwoNodesTest::run(TestResult&)` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+
+</details>
+### `FinaleSingleStaffPianoPlusTwoStaffPianoShouldHaveTwoNodesTest`
+
+Vtable `0x1028d12a0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleSingleStaffPianoPlusTwoStaffPianoShouldHaveTwoNodesTest::~FinaleSingleStaffPianoPlusTwoStaffPianoShouldHaveTwoNodesTest()` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+| 0 (0) | 1 | function `FinaleSingleStaffPianoPlusTwoStaffPianoShouldHaveTwoNodesTest::~FinaleSingleStaffPianoPlusTwoStaffPianoShouldHaveTwoNodesTest()` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+| 0 (0) | 2 | function `FinaleSingleStaffPianoPlusTwoStaffPianoShouldHaveTwoNodesTest::run(TestResult&)` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+
+</details>
+### `FinaleSinglePianoStaffShouldHaveItsOwnNodeTest`
+
+Vtable `0x1028d12e0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleSinglePianoStaffShouldHaveItsOwnNodeTest::~FinaleSinglePianoStaffShouldHaveItsOwnNodeTest()` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+| 0 (0) | 1 | function `FinaleSinglePianoStaffShouldHaveItsOwnNodeTest::~FinaleSinglePianoStaffShouldHaveItsOwnNodeTest()` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+| 0 (0) | 2 | function `FinaleSinglePianoStaffShouldHaveItsOwnNodeTest::run(TestResult&)` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+
+</details>
+### `FinaleSinglePianoStaffAboveUnrelatedStaffShouldHaveItsOwnNodeTest`
+
+Vtable `0x1028d1320`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleSinglePianoStaffAboveUnrelatedStaffShouldHaveItsOwnNodeTest::~FinaleSinglePianoStaffAboveUnrelatedStaffShouldHaveItsOwnNodeTest()` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+| 0 (0) | 1 | function `FinaleSinglePianoStaffAboveUnrelatedStaffShouldHaveItsOwnNodeTest::~FinaleSinglePianoStaffAboveUnrelatedStaffShouldHaveItsOwnNodeTest()` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+| 0 (0) | 2 | function `FinaleSinglePianoStaffAboveUnrelatedStaffShouldHaveItsOwnNodeTest::run(TestResult&)` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+
+</details>
+### `FinaleOneOrganShouldHaveTwoGroupsTest`
+
+Vtable `0x1028d1360`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleOneOrganShouldHaveTwoGroupsTest::~FinaleOneOrganShouldHaveTwoGroupsTest()` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+| 0 (0) | 1 | function `FinaleOneOrganShouldHaveTwoGroupsTest::~FinaleOneOrganShouldHaveTwoGroupsTest()` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+| 0 (0) | 2 | function `FinaleOneOrganShouldHaveTwoGroupsTest::run(TestResult&)` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+
+</details>
+### `FinaleTwoOrgansShouldEachHaveTwoGroupsTest`
+
+Vtable `0x1028d13a0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleTwoOrgansShouldEachHaveTwoGroupsTest::~FinaleTwoOrgansShouldEachHaveTwoGroupsTest()` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+| 0 (0) | 1 | function `FinaleTwoOrgansShouldEachHaveTwoGroupsTest::~FinaleTwoOrgansShouldEachHaveTwoGroupsTest()` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+| 0 (0) | 2 | function `FinaleTwoOrgansShouldEachHaveTwoGroupsTest::run(TestResult&)` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+
+</details>
+### `FinaleTwoOrganStavesShouldHavePianoGroupTest`
+
+Vtable `0x1028d13e0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleTwoOrganStavesShouldHavePianoGroupTest::~FinaleTwoOrganStavesShouldHavePianoGroupTest()` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+| 0 (0) | 1 | function `FinaleTwoOrganStavesShouldHavePianoGroupTest::~FinaleTwoOrganStavesShouldHavePianoGroupTest()` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+| 0 (0) | 2 | function `FinaleTwoOrganStavesShouldHavePianoGroupTest::run(TestResult&)` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+
+</details>
+### `FinaleTwoOrganStavesAboveAnotherStaffShouldHavePianoGroupTest`
+
+Vtable `0x1028d1420`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleTwoOrganStavesAboveAnotherStaffShouldHavePianoGroupTest::~FinaleTwoOrganStavesAboveAnotherStaffShouldHavePianoGroupTest()` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+| 0 (0) | 1 | function `FinaleTwoOrganStavesAboveAnotherStaffShouldHavePianoGroupTest::~FinaleTwoOrganStavesAboveAnotherStaffShouldHavePianoGroupTest()` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+| 0 (0) | 2 | function `FinaleTwoOrganStavesAboveAnotherStaffShouldHavePianoGroupTest::run(TestResult&)` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+
+</details>
+### `FinaleTwoOrganStavesAndTwoPianoStavesShouldEachHavePianoGroupTest`
+
+Vtable `0x1028d1460`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleTwoOrganStavesAndTwoPianoStavesShouldEachHavePianoGroupTest::~FinaleTwoOrganStavesAndTwoPianoStavesShouldEachHavePianoGroupTest()` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+| 0 (0) | 1 | function `FinaleTwoOrganStavesAndTwoPianoStavesShouldEachHavePianoGroupTest::~FinaleTwoOrganStavesAndTwoPianoStavesShouldEachHavePianoGroupTest()` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+| 0 (0) | 2 | function `FinaleTwoOrganStavesAndTwoPianoStavesShouldEachHavePianoGroupTest::run(TestResult&)` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+
+</details>
+### `FinaleTwoPianoStavesUnderOneOrganStaffShouldHavePianoGroupTest`
+
+Vtable `0x1028d14a0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleTwoPianoStavesUnderOneOrganStaffShouldHavePianoGroupTest::~FinaleTwoPianoStavesUnderOneOrganStaffShouldHavePianoGroupTest()` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+| 0 (0) | 1 | function `FinaleTwoPianoStavesUnderOneOrganStaffShouldHavePianoGroupTest::~FinaleTwoPianoStavesUnderOneOrganStaffShouldHavePianoGroupTest()` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+| 0 (0) | 2 | function `FinaleTwoPianoStavesUnderOneOrganStaffShouldHavePianoGroupTest::run(TestResult&)` | [45](045-Test_ScoreManagerInstrumentsController.cpp.md) |
+
+</details>

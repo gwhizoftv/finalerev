@@ -13,6 +13,9 @@
 | Linkage | hidden 11, file-local 4 |
 | Main owners | `std::__1::__tree<std::__1::__value_type<FinString, CH_BASS_POS_MODE>, std::__1::__map_value_compare<FinString, std::__1::__value_type<FinString, CH_BASS_POS_MODE>, std::__1::less<FinString>, true>, std::__1::allocator<std::__1::__value_type<FinString, CH_BASS_POS_MODE>>>` 4, `ChordDefTags` 3, `ChordBassPosMarkup` 3, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1, `std::__1::map<FinString, CH_BASS_POS_MODE, std::__1::less<FinString>, std::__1::allocator<std::__1::pair<FinString const, CH_BASS_POS_MODE>>>` 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 6 objects: function-local static 3, qualified variable 1, static member 2 |
+| Data bytes | 0 exact, plus at most 176 more |
+| Exception tables | 8 (380 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -35,3 +38,16 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x100abcac4` | 68 | library | file-local | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<FinString, CH_BASS_POS_MODE>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<FinString, CH_BASS_POS_MODE>, void*>>>>::~unique_ptr()` |
 | `0x100abcb08` | 856 | library | hidden | `std::__1::__tree_const_iterator<std::__1::__value_type<FinString, CH_BASS_POS_MODE>, std::__1::__tree_node<std::__1::__value_type<FinString, CH_BASS_POS_MODE>, void*>*, long> std::__1::__tree<std::__1::__value_type<FinString, CH_BASS_POS_MODE>, std::__1::__map_value_compare<FinString, std::__1::__value_type<FinString, CH_BASS_POS_MODE>, std::__1::less<FinString>, true>, std::__1::allocator<std::__1::__value_type<FinString, CH_BASS_POS_MODE>>>::find<FinString>(FinString const&) const` |
 | `0x100abce60` | 328 | static initializer | file-local | `__GLOBAL__sub_I_ChordDefMarkup.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102b9d540` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::BassPosAfterRoot` | used only by code in this file | 3 functions (`ChordBassPosMarkup::CreateMarkupMap`, `ChordBassPosMarkup::GetMarkupTextFromChordBassPos`, …) | zero-filled |
+| `0x102b9d560` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::BassPosUnderRoot` | used only by code in this file | 3 functions (`ChordBassPosMarkup::CreateMarkupMap`, `ChordBassPosMarkup::GetMarkupTextFromChordBassPos`, …) | zero-filled |
+| `0x102b9d580` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::BassPosSubtext` | used only by code in this file | 3 functions (`ChordBassPosMarkup::CreateMarkupMap`, `ChordBassPosMarkup::GetMarkupTextFromChordBassPos`, …) | zero-filled |
+| `0x102bc7fb0` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `ChordDefTags::instance` | most functions of `ChordDefTags` are here | 2 functions (`edlg::AudioClipAttributesBoxProc`, `ChordDefTags::GetInstance`): read 8 at +0x0; write 8 at +0x0; write 16 at +0x0 | zero-filled |
+| `0x102bc7fb8` | ≤ 24 | `__DATA,__common` | static member | hidden | `ChordBassPosMarkup::m_markupMap` | most functions of `ChordBassPosMarkup` are here | 3 functions (`MeasNumbRegion::FX_LoadEData`, `ChordBassPosMarkup::GetChordBassPosFromMarkupText`, …): read 16 at +0x14 | zero-filled |
+| `0x102bc7fd0` | ≤ 48 | `__DATA,__common` | static member | hidden | `ChordBassPosMarkup::m_markupEnumReader` | most functions of `ChordBassPosMarkup` are here | 3 functions (`MarkupReaderForEnum::PopulateMapsForAllEnumerations`, `ChordBassPosMarkup::GetChordBassPosFromMarkupText`, …) | zero-filled |

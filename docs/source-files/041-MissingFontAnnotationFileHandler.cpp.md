@@ -13,6 +13,10 @@
 | Linkage | hidden 19, file-local 62 |
 | Main owners | `FCIntervalTransposeDlgController` 19, `FCSnapGridGuideDlgController` 14, `FXList` 11, (unqualified) 10, `EngineInterface::MissingFontAnnotationFileHandler` 9 |
 | Cold parts at the end of the code | 10 (632 bytes) |
+| Data placed here | 26 objects: file-local static 21, static member 1, typeinfo 2, typeinfo name 1, vtable 1 |
+| Data bytes | 166 exact, plus at most 368 more |
+| Exception tables | 6 (388 bytes) |
+| Objective-C metadata | `FCIntervalTransposeDlgController` 14, `FCSnapGridGuideDlgController` 6, `FXList` 6, `FCSaveLibraryDlgController` 5 |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -106,7 +110,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b079c4` | 80 | cold clone | file-local | `-[FCIntervalTransposeDlgController windowDidLoad].cold.1`<br>part of `0x1000ba00c` |
 | `0x100b07a14` | 52 | cold clone | file-local | `-[FCIntervalTransposeDlgController windowDidLoad].cold.2`<br>part of `0x1000ba00c` |
@@ -118,3 +122,57 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b07ba0` | 52 | cold clone | file-local | `-[FCSaveLibraryDlgController onOK:].cold.2`<br>part of `0x1000bb410` |
 | `0x100b07bd4` | 52 | cold clone | file-local | `EngineInterface::MissingFontAnnotationFileHandler::SelectAnnotationFile() const (.cold.1)`<br>part of `0x1000bb750` |
 | `0x100b07c08` | 52 | cold clone | file-local | `EngineInterface::MissingFontAnnotationFileHandler::AutoGenerateFile() const (.cold.1)`<br>part of `0x1000bbb0c` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x100c28e69` | 54 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for EngineInterface::MissingFontAnnotationFileHandler` | most functions of `EngineInterface::MissingFontAnnotationFileHandler` are here |  | `N15EngineInterface32MissingFontAnnotationFileHandlerE` |
+| `0x1028d0b00` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for EngineInterface::MissingFontAnnotationFileHandler` | used by code in this file only | 1 function (`EngineInterface::MissingFontAnnotationFileHandler::MissingFontAnnotationFileHandler`) | 1 group, 6 slots; see Classes |
+| `0x1028d0b40` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for EngineInterface::MissingFontAnnotationFileHandlerInterface` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 380) | 1 function (`fcdlg::FCMissingFontAnnotationFileDialog::Start`) | single base: `EngineInterface::DialogData` (public) |
+| `0x1028d0b58` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for EngineInterface::MissingFontAnnotationFileHandler` | most functions of `EngineInterface::MissingFontAnnotationFileHandler` are here |  | single base: `EngineInterface::MissingFontAnnotationFileHandlerInterface` (public) |
+| `0x102960a68` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MissingFontAnnotationFileHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960a78` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MissingFontAnnotationFileHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960a88` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MissingFontAnnotationFileHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960a98` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MissingFontAnnotationFileHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960aa8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MissingFontAnnotationFileHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960ab8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MissingFontAnnotationFileHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960ac8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MissingFontAnnotationFileHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960ad8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MissingFontAnnotationFileHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960ae8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MissingFontAnnotationFileHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960af8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MissingFontAnnotationFileHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960b08` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MissingFontAnnotationFileHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960b18` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MissingFontAnnotationFileHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960b28` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MissingFontAnnotationFileHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960b38` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MissingFontAnnotationFileHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960b48` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MissingFontAnnotationFileHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960b58` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MissingFontAnnotationFileHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960b68` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MissingFontAnnotationFileHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960b78` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MissingFontAnnotationFileHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960b88` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MissingFontAnnotationFileHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960b98` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MissingFontAnnotationFileHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102960ba8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MissingFontAnnotationFileHandler.cpp`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102bbb7c8` | ≤ 32 | `__DATA,__common` | static member | hidden | `EngineInterface::MissingFontAnnotationFileHandler::s_run` | most functions of `EngineInterface::MissingFontAnnotationFileHandler` are here | 3 functions (`EngineInterface::InitCallbacks`, `EngineInterface::MissingFontAnnotationFileHandler::Run`, …): read 8 at +0x18; write 8 at +0x18 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `EngineInterface::MissingFontAnnotationFileHandler`
+
+Vtable `0x1028d0b00`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `EngineInterface::MissingFontAnnotationFileHandlerInterface` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `EngineInterface::MissingFontAnnotationFileHandler::~MissingFontAnnotationFileHandler()` | [41](041-MissingFontAnnotationFileHandler.cpp.md) |
+| 0 (0) | 1 | function `EngineInterface::MissingFontAnnotationFileHandler::~MissingFontAnnotationFileHandler()` | [41](041-MissingFontAnnotationFileHandler.cpp.md) |
+| 0 (0) | 2 | function `EngineInterface::MissingFontAnnotationFileHandler::Run(EngineInterface::DialogResult)` | [41](041-MissingFontAnnotationFileHandler.cpp.md) |
+| 0 (0) | 3 | function `EngineInterface::MissingFontAnnotationFileHandler::SetHandleOption(EngineInterface::MissingFontAnnotationFileHandlerInterface::HandleOption)` | [41](041-MissingFontAnnotationFileHandler.cpp.md) |
+| 0 (0) | 4 | function `EngineInterface::MissingFontAnnotationFileHandler::SetSaveAutoGeneratedFile(bool)` | [41](041-MissingFontAnnotationFileHandler.cpp.md) |
+| 0 (0) | 5 | function `EngineInterface::MissingFontAnnotationFileHandler::GetSaveAutoGeneratedFile() const` | [41](041-MissingFontAnnotationFileHandler.cpp.md) |
+
+</details>

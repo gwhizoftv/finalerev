@@ -13,6 +13,9 @@
 | Linkage | hidden 183, file-local 15 |
 | Main owners | `ahLibFConv::ahFile` 55, `BeamOptions` 30, `ahLibFConv::ahFileImpl_stdDisk` 28, `ahLibFConv::ahFileImpl_Mem` 25, `ahLibFConv` 15 |
 | Cold parts at the end of the code | 6 (216 bytes) |
+| Data placed here | 45 objects: file-local static 21, function-local static 4, qualified variable 3, static member 4, typeinfo 5, typeinfo name 4, vtable 4 |
+| Data bytes | 1,240 exact, plus at most 674 more |
+| Exception tables | 49 (1,732 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -223,7 +226,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b19640` | 36 | cold clone | file-local | `BeamOptions::CreateBeamOptions(MarkupElement const&, void*) (.cold.1)`<br>part of `0x1007e8444` |
 | `0x100b19664` | 36 | cold clone | file-local | `BeamOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) (.cold.1)`<br>part of `0x1007e8668` |
@@ -231,3 +234,219 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b196ac` | 36 | cold clone | file-local | `BeamOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&) (.cold.1)`<br>part of `0x1007e8e6c` |
 | `0x100b196d0` | 36 | cold clone | file-local | `BeamOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&) (.cold.1)`<br>part of `0x1007e8f5c` |
 | `0x100b196f4` | 36 | cold clone | file-local | `BeamOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&) (.cold.2)`<br>part of `0x1007e8f5c` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102871130` | 35 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ahLibFConv::ahFileImpl_stdDisk` | most functions of `ahLibFConv::ahFileImpl_stdDisk` are here |  | `N10ahLibFConv18ahFileImpl_stdDiskE` |
+| `0x102871153` | 32 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ahLibFConv::ahFileImpl_Disk` | lies between data placed in this file |  | `N10ahLibFConv15ahFileImpl_DiskE` |
+| `0x102871173` | 31 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ahLibFConv::ahFileImpl_Mem` | most functions of `ahLibFConv::ahFileImpl_Mem` are here |  | `N10ahLibFConv14ahFileImpl_MemE` |
+| `0x102871192` | 22 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ahLibFConv::ahFile` | most functions of `ahLibFConv::ahFile` are here |  | `N10ahLibFConv6ahFileE` |
+| `0x1028711ae` | ≤ 10 | `__TEXT,__const` | qualified variable | file-local | `std::__1::piecewise_construct` | used only by code in this file | 3 functions (`BeamingStyleMarkup::CreateMarkupMap`, `BeamOptions::CreateMarkupMap`, …): read 8 at +0x2 |  |
+| `0x1029011b0` | 328 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ahLibFConv::ahFileImpl_stdDisk` | used by code in this file only | 2 functions (`ahLibFConv::ahFileImpl::NewFileImpl`, `ahLibFConv::ahFileImpl_stdDisk::Clone`) | 1 group, 39 slots; see Classes |
+| `0x1029012f8` | 328 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ahLibFConv::ahFileImpl_Mem` | used by code in this file only | 3 functions (`ahLibFConv::ahFileImpl_Mem::ahFileImpl_Mem`, `ahLibFConv::ahFileImpl_Mem::ahFileImpl_Mem`, …) | 1 group, 39 slots; see Classes |
+| `0x102901440` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ahLibFConv::ahFile` | used by code in this file only | 8 functions (`ahLibFConv::ahFileCreateCFURLRef`, `ahLibFConv::ahFileImpl_stdDisk::Search`, …) | 1 group, 2 slots; see Classes |
+| `0x102901460` | 328 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ahLibFConv::ahFileImpl` | used by code in this file only | 8 functions (`ahLibFConv::ahFileImpl::NewFileImpl`, `ahLibFConv::ahFileImpl_Mem::ahFileImpl_Mem`, …) | 1 group, 39 slots; see Classes |
+| `0x1029015a8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ahLibFConv::ahFileImpl` | lies between data placed in this file (other evidence, “most functions of `ahLibFConv::ahFileImpl` are here”, pointed to range 82) |  | no base |
+| `0x1029015b8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ahLibFConv::ahFileImpl_Disk` | lies between data placed in this file |  | single base: `ahLibFConv::ahFileImpl` (public) |
+| `0x1029015d0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ahLibFConv::ahFileImpl_stdDisk` | most functions of `ahLibFConv::ahFileImpl_stdDisk` are here |  | single base: `ahLibFConv::ahFileImpl_Disk` (public) |
+| `0x1029015e8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ahLibFConv::ahFileImpl_Mem` | most functions of `ahLibFConv::ahFileImpl_Mem` are here |  | single base: `ahLibFConv::ahFileImpl` (public) |
+| `0x102901600` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ahLibFConv::ahFile` | most functions of `ahLibFConv::ahFile` are here |  | no base |
+| `0x102b90b48` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeamOptions.cpp`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b90b58` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeamOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b90b68` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeamOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b90b78` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeamOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b90b88` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeamOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b90b98` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeamOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b90ba8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeamOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b90bb8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeamOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b90bc8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeamOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b90bd8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeamOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b90be8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeamOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b90bf8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeamOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b90c08` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeamOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b90c18` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeamOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b90c28` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeamOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b90c38` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeamOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b90c48` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeamOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b90c58` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeamOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b90c68` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeamOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b90c78` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeamOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b90c88` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_BeamOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b90c98` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::BeamOnEndNotes` | used only by code in this file | 3 functions (`BeamingStyleMarkup::CreateMarkupMap`, `BeamingStyleMarkup::GetMarkupTextFromBeamingStyle`, …) | zero-filled |
+| `0x102b90cb8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::BeamAlwaysFlat` | used only by code in this file | 3 functions (`BeamingStyleMarkup::CreateMarkupMap`, `BeamingStyleMarkup::GetMarkupTextFromBeamingStyle`, …) | zero-filled |
+| `0x102b90cd8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::BeamOnStandardNote` | used only by code in this file | 3 functions (`BeamingStyleMarkup::CreateMarkupMap`, `BeamingStyleMarkup::GetMarkupTextFromBeamingStyle`, …) | zero-filled |
+| `0x102b90cf8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::BeamOnExtremeNote` | used only by code in this file | 3 functions (`BeamingStyleMarkup::CreateMarkupMap`, `BeamingStyleMarkup::GetMarkupTextFromBeamingStyle`, …) | zero-filled |
+| `0x102bc5068` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `BeamOptionsTags::instance` | used by code in this file only | 1 function (`BeamOptionsTags::GetInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bc5070` | ≤ 24 | `__DATA,__common` | static member | hidden | `BeamingStyleMarkup::m_markupMap` | used by code in this file only | 3 functions (`BeamingStyleMarkup::GetBeamingStyleFromMarkupText`, `BeamOptions::SetBeamingStyle`, …) | zero-filled |
+| `0x102bc5088` | ≤ 48 | `__DATA,__common` | static member | hidden | `BeamingStyleMarkup::m_markupEnumReader` | most functions of `BeamingStyleMarkup` are here | 4 functions (`MarkupReaderForEnum::PopulateMapsForAllEnumerations`, `BeamingStyleMarkup::GetBeamingStyleFromMarkupText`, …) | zero-filled |
+| `0x102bc50b8` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `BeamOptions::markupReader` | most functions of `BeamOptions` are here | 3 functions (`MarkupReaderForTagBase::PopulateMoveMapsForAllTags`, `BeamOptions::CreateBeamOptions`, …) | zero-filled |
+| `0x102bc5100` | ≤ 24 | `__DATA,__common` | static member | hidden | `BeamOptions::m_markupMap` | used by code in this file only | 2 functions (`BeamOptions::GetBeamOptionsSetterFromTag`, `__GLOBAL__sub_I_BeamOptions.cpp`) | zero-filled |
+| `0x102bc5118` | ≤ 24 | `__DATA,__common` | static member | hidden | `BeamOptions::s_libIOItems` | used by code in this file only | 4 functions (`BeamOptions::InitializeLibIOList`, `BeamOptions::ReadLibRecord`, …): write 16 at +0x0; read 8 at +0x8; read 8 at +0x10; write 8 at +0x10 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `ahLibFConv::ahFileImpl_stdDisk`
+
+Vtable `0x1029011b0`, 328 bytes, 1 group(s), 39 slot(s). Typeinfo: single base: `ahLibFConv::ahFileImpl_Disk` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `ahLibFConv::ahFileImpl::~ahFileImpl()` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 1 | function `ahLibFConv::ahFileImpl::~ahFileImpl()` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 2 | function `ahLibFConv::ahFileImpl_stdDisk::Clone()` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 3 | function `ahLibFConv::ahFileImpl::Release()` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 4 | function `ahLibFConv::ahFileImpl::GetFullPath() const` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 5 | function `ahLibFConv::ahFileImpl::GetFileName() const` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 6 | function `ahLibFConv::ahFileImpl::GetLongFileName() const` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 7 | function `ahLibFConv::ahFileImpl::GetStorageType() const` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 8 | function `ahLibFConv::ahFileImpl_stdDisk::FileExists(bool) const` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 9 | function `ahLibFConv::ahFileImpl_stdDisk::DirExists(bool) const` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 10 | function `ahLibFConv::ahFileImpl::IsSpecified() const` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 11 | function `ahLibFConv::ahFileImpl_Mem::FileExists(bool) const` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 12 | function `ahLibFConv::ahFileImpl::IsClosed() const` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 13 | function `ahLibFConv::ahFileImpl_stdDisk::IsDirectory() const` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 14 | function `ahLibFConv::ahFileImpl_stdDisk::IsHidden() const` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 15 | function `ahLibFConv::ahFileImpl_stdDisk::IsReadOnly() const` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 16 | function `ahLibFConv::ahFileImpl_stdDisk::OpenForRead(int)` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 17 | function `ahLibFConv::ahFileImpl_stdDisk::OpenForAppend(int)` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 18 | function `ahLibFConv::ahFileImpl_stdDisk::Close()` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 19 | function `ahLibFConv::ahFileImpl_stdDisk::Create(int)` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 20 | function `ahLibFConv::ahFileImpl_stdDisk::CreateDir()` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 21 | function `ahLibFConv::ahFileImpl_stdDisk::Delete()` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 22 | function `ahLibFConv::ahFileImpl_stdDisk::Rename(ahLibFConv::CharString const&)` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 23 | function `ahLibFConv::ahFileImpl_stdDisk::Move(ahLibFConv::ahFileImpl&)` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 24 | function `ahLibFConv::ahFileImpl_stdDisk::Hide(bool)` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 25 | function `ahLibFConv::ahFileImpl_stdDisk::ReadOnly(bool)` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 26 | function `ahLibFConv::ahFileImpl_stdDisk::MakeWriteAll()` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 27 | function `ahLibFConv::ahFileImpl::Copy(ahLibFConv::ahFileImpl&, bool (*)(int, void*), void*)` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 28 | function `ahLibFConv::ahFileImpl_stdDisk::Search(ahLibFConv::ahList<ahLibFConv::ahFile*, 16>&, bool)` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 29 | function `ahLibFConv::ahFileImpl_stdDisk::Flush()` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 30 | function `ahLibFConv::ahFileImpl_stdDisk::GetPos()` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 31 | function `ahLibFConv::ahFileImpl_stdDisk::MovePos(int)` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 32 | function `ahLibFConv::ahFileImpl_stdDisk::SetPos(int)` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 33 | function `ahLibFConv::ahFileImpl_stdDisk::GoToEndPos()` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 34 | function `ahLibFConv::ahFileImpl_stdDisk::IsEOF()` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 35 | function `ahLibFConv::ahFileImpl_stdDisk::GetEndOfFile()` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 36 | function `ahLibFConv::ahFileImpl_stdDisk::SetEndOfFile(int)` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 37 | function `ahLibFConv::ahFileImpl_stdDisk::Read(unsigned char*, int)` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 38 | function `ahLibFConv::ahFileImpl_stdDisk::Write(unsigned char const*, int)` | [479](479-BeamOptions.cpp.md) |
+
+</details>
+### `ahLibFConv::ahFileImpl_Mem`
+
+Vtable `0x1029012f8`, 328 bytes, 1 group(s), 39 slot(s). Typeinfo: single base: `ahLibFConv::ahFileImpl` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `ahLibFConv::ahFileImpl_Mem::~ahFileImpl_Mem()` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 1 | function `ahLibFConv::ahFileImpl_Mem::~ahFileImpl_Mem()` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 2 | function `ahLibFConv::ahFileImpl_Mem::Clone()` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 3 | function `ahLibFConv::ahFileImpl::Release()` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 4 | function `ahLibFConv::ahFileImpl::GetFullPath() const` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 5 | function `ahLibFConv::ahFileImpl::GetFileName() const` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 6 | function `ahLibFConv::ahFileImpl::GetLongFileName() const` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 7 | function `ahLibFConv::ahFileImpl::GetStorageType() const` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 8 | function `ahLibFConv::ahFileImpl_Mem::FileExists(bool) const` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 9 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 10 | function `ahLibFConv::ahFileImpl::IsSpecified() const` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 11 | function `ahLibFConv::ahFileImpl_Mem::IsOpen() const` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 12 | function `ahLibFConv::ahFileImpl_Mem::IsClosed() const` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 13 | function `ahLibFConv::ahFileImpl::IsDirectory() const` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 14 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 15 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 16 | function `ahLibFConv::ahFileImpl_Mem::OpenForRead(int)` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 17 | function `ahLibFConv::ahFileImpl_Mem::OpenForAppend(int)` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 18 | function `ahLibFConv::ahFileImpl_Mem::Close()` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 19 | function `ahLibFConv::ahFileImpl_Mem::Create(int)` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 20 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 21 | function `ahLibFConv::ahFileImpl_Mem::Delete()` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 22 | function `ahLibFConv::ahFileImpl_Mem::Rename(ahLibFConv::CharString const&)` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 23 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 24 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 25 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 26 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 27 | function `ahLibFConv::ahFileImpl_Mem::Copy(ahLibFConv::ahFileImpl&, bool (*)(int, void*), void*)` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 28 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 29 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 30 | function `ahLibFConv::ahFileImpl_Mem::GetPos()` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 31 | function `ahLibFConv::ahFileImpl_Mem::MovePos(int)` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 32 | function `ahLibFConv::ahFileImpl_Mem::SetPos(int)` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 33 | function `ahLibFConv::ahFileImpl_Mem::GoToEndPos()` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 34 | function `ahLibFConv::ahFileImpl_Mem::IsEOF()` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 35 | function `ahLibFConv::ahFileImpl_Mem::GetEndOfFile()` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 36 | function `ahLibFConv::ahFileImpl_Mem::SetEndOfFile(int)` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 37 | function `ahLibFConv::ahFileImpl_Mem::Read(unsigned char*, int)` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 38 | function `ahLibFConv::ahFileImpl_Mem::Write(unsigned char const*, int)` | [479](479-BeamOptions.cpp.md) |
+
+</details>
+### `ahLibFConv::ahFile`
+
+Vtable `0x102901440`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `ahLibFConv::ahFile::~ahFile()` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 1 | function `ahLibFConv::ahFile::~ahFile()` | [479](479-BeamOptions.cpp.md) |
+
+</details>
+### `ahLibFConv::ahFileImpl`
+
+Vtable `0x102901460`, 328 bytes, 1 group(s), 39 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `ahLibFConv::ahFileImpl::~ahFileImpl()` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 1 | function `ahLibFConv::ahFileImpl::~ahFileImpl()` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 2 | function `ahLibFConv::ahFileImpl::Clone()` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 3 | function `ahLibFConv::ahFileImpl::Release()` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 4 | function `ahLibFConv::ahFileImpl::GetFullPath() const` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 5 | function `ahLibFConv::ahFileImpl::GetFileName() const` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 6 | function `ahLibFConv::ahFileImpl::GetLongFileName() const` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 7 | function `ahLibFConv::ahFileImpl::GetStorageType() const` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 8 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 9 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 10 | function `ahLibFConv::ahFileImpl::IsSpecified() const` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 11 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 12 | function `ahLibFConv::ahFileImpl::IsClosed() const` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 13 | function `ahLibFConv::ahFileImpl::IsDirectory() const` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 14 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 15 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 16 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 17 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 18 | function `Attacher::OnPage(short, short) const` | [84](084-AudioInputSignalProcessor.cpp.md) |
+| 0 (0) | 19 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 20 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 21 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 22 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 23 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 24 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 25 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 26 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 27 | function `ahLibFConv::ahFileImpl::Copy(ahLibFConv::ahFileImpl&, bool (*)(int, void*), void*)` | [479](479-BeamOptions.cpp.md) |
+| 0 (0) | 28 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 29 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 30 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 31 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 32 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 33 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 34 | function `Attacher::OnPage(short, short) const` | [84](084-AudioInputSignalProcessor.cpp.md) |
+| 0 (0) | 35 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 36 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 37 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 38 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+
+</details>

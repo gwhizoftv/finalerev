@@ -13,6 +13,9 @@
 | Linkage | hidden 81, file-local 5 |
 | Main owners | `piechaud` 81, (unqualified) 5 |
 | Cold parts at the end of the code | 8 (288 bytes) |
+| Data placed here | 46 objects: file-local static 44, function-local static 2 |
+| Data bytes | 0 exact, plus at most 783 more |
+| Exception tables | 30 (1,144 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -111,7 +114,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b1bdbc` | 36 | cold clone | file-local | `piechaud::UncheckShowExpressionsForParts() (.cold.1)`<br>part of `0x1008bcfc0` |
 | `0x100b1bde0` | 36 | cold clone | file-local | `piechaud::IsCommonTimeAbbreviate() (.cold.1)`<br>part of `0x1008bd074` |
@@ -121,3 +124,56 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b1be70` | 36 | cold clone | file-local | `piechaud::SetPickUpMeasureValue(int) (.cold.2)`<br>part of `0x1008bd1f8` |
 | `0x100b1be94` | 36 | cold clone | file-local | `piechaud::IsThereApickUpMeasure() (.cold.1)`<br>part of `0x1008bf830` |
 | `0x100b1beb8` | 36 | cold clone | file-local | `piechaud::SetFinaleSwing(short) (.cold.1)`<br>part of `0x1008bf994` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102874b63` | ≤ 10 | `__TEXT,__const` | file-local static | file-local | `kDeviceName_FinaleGPO` | used only by code in this file | 1 function (`piechaud::GetVSTslotName`) |  |
+| `0x102874b6d` | ≤ 15 | `__TEXT,__const` | file-local static | file-local | `kLibraryName_FinaleGarritan` | used only by code in this file | 2 functions (`piechaud::GetVSTslotName`, `piechaud::GetChannelKontaktOrAriaLibraryAndPatch`) |  |
+| `0x102874b7c` | ≤ 26 | `__TEXT,__const` | file-local static | file-local | `kDeviceName_GarritanPersonalOrchestra` | used only by code in this file | 1 function (`piechaud::GetVSTslotName`) |  |
+| `0x102874b96` | ≤ 29 | `__TEXT,__const` | file-local static | file-local | `kLibraryName_GarritanPersonalOrchestra` | used only by code in this file | 2 functions (`piechaud::GetVSTslotName`, `piechaud::GetChannelKontaktOrAriaLibraryAndPatch`) |  |
+| `0x102874bb3` | ≤ 13 | `__TEXT,__const` | file-local static | file-local | `kDeviceName_JABB` | used only by code in this file | 1 function (`piechaud::GetVSTslotName`) |  |
+| `0x102874bc0` | ≤ 17 | `__TEXT,__const` | file-local static | file-local | `kLibraryName_JABB` | used only by code in this file | 2 functions (`piechaud::GetVSTslotName`, `piechaud::GetChannelKontaktOrAriaLibraryAndPatch`) |  |
+| `0x102874bd1` | ≤ 10 | `__TEXT,__const` | file-local static | file-local | `kDeviceName_SoftSynth` | used only by code in this file | 1 function (`piechaud::GetChannelDeviceName`) |  |
+| `0x102874bdb` | ≤ 13 | `__TEXT,__const` | file-local static | file-local | `kDeviceName_MSGSWaveTable` | used only by code in this file | 1 function (`piechaud::GetChannelDeviceName`) |  |
+| `0x102874be8` | ≤ 21 | `__TEXT,__const` | file-local static | file-local | `kLibraryName_StradivariViolin` | used only by code in this file | 1 function (`piechaud::GetChannelKontaktOrAriaLibraryAndPatch`) |  |
+| `0x102874bfd` | ≤ 15 | `__TEXT,__const` | file-local static | file-local | `kLibraryName_GofrillerCello` | used only by code in this file | 1 function (`piechaud::GetChannelKontaktOrAriaLibraryAndPatch`) |  |
+| `0x102874c0c` | ≤ 21 | `__TEXT,__const` | file-local static | file-local | `kLibraryName_GarritanMarchingBand` | used only by code in this file | 1 function (`piechaud::GetChannelKontaktOrAriaLibraryAndPatch`) |  |
+| `0x102874c21` | ≤ 20 | `__TEXT,__const` | file-local static | file-local | `kLibraryName_GarritanGeneralMIDI` | used only by code in this file | 1 function (`piechaud::GetChannelKontaktOrAriaLibraryAndPatch`) |  |
+| `0x102874c35` | ≤ 10 | `__TEXT,__const` | file-local static | file-local | `kLibraryName_Bandstand` | used only by code in this file | 1 function (`piechaud::GetChannelKontaktOrAriaLibraryAndPatch`) |  |
+| `0x102874c3f` | ≤ 14 | `__TEXT,__const` | file-local static | file-local | `kLibraryName_AkoustikPiano` | used only by code in this file | 1 function (`piechaud::GetChannelKontaktOrAriaLibraryAndPatch`) |  |
+| `0x102874c4d` | ≤ 14 | `__TEXT,__const` | file-local static | file-local | `kLibraryName_ElektrikPiano` | used only by code in this file | 1 function (`piechaud::GetChannelKontaktOrAriaLibraryAndPatch`) |  |
+| `0x102874c5b` | ≤ 19 | `__TEXT,__const` | file-local static | file-local | `kLibraryName_DanDeanSoloStrings` | used only by code in this file | 1 function (`piechaud::GetChannelKontaktOrAriaLibraryAndPatch`) |  |
+| `0x102874c6e` | ≤ 23 | `__TEXT,__const` | file-local static | file-local | `kLibraryName_BluthnerDigitalModeOne` | used only by code in this file | 1 function (`piechaud::GetChannelKontaktOrAriaLibraryAndPatch`) |  |
+| `0x102874c85` | ≤ 25 | `__TEXT,__const` | file-local static | file-local | `kLibraryName_BigFishSoloStrings` | used only by code in this file | 1 function (`piechaud::GetChannelKontaktOrAriaLibraryAndPatch`) |  |
+| `0x102874c9e` | ≤ 22 | `__TEXT,__const` | file-local static | file-local | `kLibraryName_BigFishFirstCallHorns` | used only by code in this file | 1 function (`piechaud::GetChannelKontaktOrAriaLibraryAndPatch`) |  |
+| `0x102874cb4` | ≤ 18 | `__TEXT,__const` | file-local static | file-local | `kLibraryName_VirtualDrumLine2_5` | used only by code in this file | 1 function (`piechaud::GetChannelKontaktOrAriaLibraryAndPatch`) |  |
+| `0x102874cc6` | ≤ 20 | `__TEXT,__const` | file-local static | file-local | `kLibraryName_BestServiceGalaxyII` | used only by code in this file | 1 function (`piechaud::GetChannelKontaktOrAriaLibraryAndPatch`) |  |
+| `0x102959a80` | ≤ 8 | `__DATA,__data` | function-local static | file-local | `piechaud::ConvertNoteToMIDIKeyNumber(ENOTE const&, short)::lastKey` | static in `piechaud::ConvertNoteToMIDIKeyNumber(ENOTE const&, short)` | 1 function (`piechaud::ConvertNoteToMIDIKeyNumber`): read 2 at +0x0; write 2 at +0x0 |  |
+| `0x102b95be8` | ≤ 32 | `__DATA,__bss` | file-local static | file-local | `NULLDynString` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PiechaudHelpers.cpp`) | zero-filled |
+| `0x102b95c08` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PiechaudHelpers.cpp`) | zero-filled |
+| `0x102b95c20` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PiechaudHelpers.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b95c30` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PiechaudHelpers.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b95c40` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PiechaudHelpers.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b95c50` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PiechaudHelpers.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b95c60` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PiechaudHelpers.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b95c70` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PiechaudHelpers.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b95c80` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PiechaudHelpers.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b95c90` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PiechaudHelpers.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b95ca0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PiechaudHelpers.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b95cb0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PiechaudHelpers.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b95cc0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PiechaudHelpers.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b95cd0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PiechaudHelpers.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b95ce0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PiechaudHelpers.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b95cf0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PiechaudHelpers.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b95d00` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PiechaudHelpers.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b95d10` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PiechaudHelpers.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b95d20` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PiechaudHelpers.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b95d30` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PiechaudHelpers.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b95d40` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PiechaudHelpers.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b95d50` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PiechaudHelpers.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b95d60` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PiechaudHelpers.cpp`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b95d70` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `piechaud::ConvertNoteToMIDIKeyNumber(ENOTE const&, short)::pKeyInfo` | static in `piechaud::ConvertNoteToMIDIKeyNumber(ENOTE const&, short)` | 1 function (`piechaud::ConvertNoteToMIDIKeyNumber`): read 8 at +0x0; write 8 at +0x0 | zero-filled |

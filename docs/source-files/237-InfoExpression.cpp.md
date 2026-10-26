@@ -13,6 +13,9 @@
 | Linkage | hidden 73, file-local 22 |
 | Main owners | `std::__1::__function` 19, `RealizedDocumentFont` 13, `fcdlg::ExportLyricsDlg` 10, (unqualified) 10, `CharGlyphInfoCache<SymbolID, ICharGlyphInfo>` 8 |
 | Cold parts at the end of the code | 8 (272 bytes) |
+| Data placed here | 56 objects: file-local static 1, qualified variable 1, typeinfo 20, typeinfo name 20, vtable 14 |
+| Data bytes | 3,139 exact, plus at most 33 more |
+| Exception tables | 22 (588 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -120,7 +123,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b0fe94` | 24 | cold clone | file-local | `RealizedDocumentFont::RealizedDocumentFont(RealizedDocumentFont::ProtectedConstructionParams) (.cold.1)`<br>part of `0x1004255cc` |
 | `0x100b0feac` | 32 | cold clone | file-local | `RealizedDocumentFont::init() (.cold.1)`<br>part of `0x100425924` |
@@ -130,3 +133,364 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b0ff60` | 20 | cold clone | file-local | `CharGlyphInfoCache<SymbolID, ICharGlyphInfo>::CharGlyphInfoCache(std::__1::function<std::__1::shared_ptr<ICharGlyphInfo> (SymbolID)>) (.cold.1)`<br>part of `0x100426288` |
 | `0x100b0ff74` | 24 | cold clone | file-local | `FinSlot<RealizedDocumentFont, EFontIndex>::connect() (.cold.1)`<br>part of `0x1004265ec` |
 | `0x100b0ff8c` | 24 | cold clone | file-local | `FinSlot<RealizedDocumentFont>::connect() (.cold.1)`<br>part of `0x100426dc0` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1028648fa` | 26 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for fcdlg::ExportLyricsDlg` | most functions of `fcdlg::ExportLyricsDlg` are here |  | `N5fcdlg15ExportLyricsDlgE` |
+| `0x102864914` | 9 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ETFFILE` | lies between data placed in this file (other evidence, “most functions of `ETFFILE` are here”, pointed to range 112) |  | `7ETFFILE` |
+| `0x10286491d` | 23 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for RealizedDocumentFont` | most functions of `RealizedDocumentFont` are here |  | `20RealizedDocumentFont` |
+| `0x102864934` | 58 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::enable_shared_from_this<RealizedDocumentFont>` | lies between data placed in this file |  | `NSt3__123enable_shared_from_thisI20RealizedDocumentFontEE` |
+| `0x10286496e` | 74 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<RealizedDocumentFont, std::__1::allocator<RealizedDocumentFont>>` | most functions of `std::__1::__shared_ptr_emplace<RealizedDocumentFont, std::__1::allocator<RealizedDocumentFont>>` are here |  | `NSt3__120__shared_ptr_emplaceI20RealizedDocumentFontNS_9allo` |
+| `0x1028649b8` | 47 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinSlot<RealizedDocumentFont, EFontIndex>` | most functions of `FinSlot<RealizedDocumentFont, EFontIndex>` are here |  | `7FinSlotI20RealizedDocumentFontJ10EFontIndexEE` |
+| `0x1028649e7` | 35 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinSlot<RealizedDocumentFont>` | most functions of `FinSlot<RealizedDocumentFont>` are here |  | `7FinSlotI20RealizedDocumentFontJEE` |
+| `0x102864a0a` | 160 | `__TEXT,__const` | typeinfo name | file-local | `typeinfo name for std::__1::__function::__func<RealizedDocumentFont::RealizedDocumentFont(RealizedDocumentFont::ProtectedConstructionParams)::$_0, std::__1::allocator<RealizedDocumentFont::RealizedDocumentFont(RealizedDocumentFont::ProtectedConstructionParams)::$_0>, std::__1::shared_ptr<ICharGlyphInfo> (SymbolID)>` | lies between data placed in this file |  | `NSt3__110__function6__funcIZN20RealizedDocumentFontC1ENS2_27` |
+| `0x102864aaa` | 75 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__function::__base<std::__1::shared_ptr<ICharGlyphInfo> (SymbolID)>` | lies between data placed in this file |  | `NSt3__110__function6__baseIFNS_10shared_ptrI14ICharGlyphInfo` |
+| `0x102864af5` | ≤ 1 | `__TEXT,__const` | qualified variable | file-local | `std::__1::piecewise_construct` | used only by code in this file | 1 function (`CharGlyphInfoCache<SymbolID, ICharGlyphInfo>::createEntry`) |  |
+| `0x102864af6` | 66 | `__TEXT,__const` | typeinfo name | file-local | `typeinfo name for RealizedDocumentFont::RealizedDocumentFont(RealizedDocumentFont::ProtectedConstructionParams)::$_0` | lies between data placed in this file |  | `ZN20RealizedDocumentFontC1ENS_27ProtectedConstructionParamsE` |
+| `0x102864b38` | 48 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for CharGlyphInfoCache<SymbolID, ICharGlyphInfo>` | most functions of `CharGlyphInfoCache<SymbolID, ICharGlyphInfo>` are here |  | `18CharGlyphInfoCacheI8SymbolID14ICharGlyphInfoE` |
+| `0x102864b68` | 87 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<FinSignalListener<EFontIndex>, std::__1::allocator<FinSignalListener<EFontIndex>>>` | most functions of `std::__1::__shared_ptr_emplace<FinSignalListener<EFontIndex>, std::__1::allocator<FinSignalListener<EFontIndex>>>` are here |  | `NSt3__120__shared_ptr_emplaceI17FinSignalListenerIJ10EFontIn` |
+| `0x102864bbf` | 121 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__function::__func<FinSlot<RealizedDocumentFont, EFontIndex>::connect()::'lambda'(EFontIndex), std::__1::allocator<FinSlot<RealizedDocumentFont, EFontIndex>::connect()::'lambda'(EFontIndex)>, void (EFontIndex)>` | lies between data placed in this file |  | `NSt3__110__function6__funcIZN7FinSlotI20RealizedDocumentFont` |
+| `0x102864c38` | 45 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__function::__base<void (EFontIndex)>` | lies between data placed in this file |  | `NSt3__110__function6__baseIFv10EFontIndexEEE` |
+| `0x102864c65` | 67 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinSlot<RealizedDocumentFont, EFontIndex>::connect()::'lambda'(EFontIndex)` | lies between data placed in this file |  | `ZN7FinSlotI20RealizedDocumentFontJ10EFontIndexEE7connectEvEU` |
+| `0x102864ca8` | 75 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<FinSignalListener<>, std::__1::allocator<FinSignalListener<>>>` | most functions of `std::__1::__shared_ptr_emplace<FinSignalListener<>, std::__1::allocator<FinSignalListener<>>>` are here |  | `NSt3__120__shared_ptr_emplaceI17FinSignalListenerIJEENS_9all` |
+| `0x102864cf3` | 105 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__function::__func<FinSlot<RealizedDocumentFont>::connect()::'lambda'(), std::__1::allocator<FinSlot<RealizedDocumentFont>::connect()::'lambda'()>, void ()>` | lies between data placed in this file |  | `NSt3__110__function6__funcIZN7FinSlotI20RealizedDocumentFont` |
+| `0x102864d5c` | 53 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinSlot<RealizedDocumentFont>::connect()::'lambda'()` | lies between data placed in this file |  | `ZN7FinSlotI20RealizedDocumentFontJEE7connectEvEUlvE_` |
+| `0x102864d91` | 67 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<CharGlyphInfo, std::__1::allocator<CharGlyphInfo>>` | most functions of `std::__1::__shared_ptr_emplace<CharGlyphInfo, std::__1::allocator<CharGlyphInfo>>` are here |  | `NSt3__120__shared_ptr_emplaceI13CharGlyphInfoNS_9allocatorIS` |
+| `0x102864dd4` | 34 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for humanplayback::InfoExpression` | most functions of `humanplayback::InfoExpression` are here |  | `N13humanplayback14InfoExpressionE` |
+| `0x1028e8d30` | 616 | `__DATA_CONST,__const` | vtable | hidden | `vtable for fcdlg::ExportLyricsDlg` | used by code in this file only | 1 function (`fcdlg::ExportLyricsDlg::ExportLyricsDlg`) | 1 group, 75 slots; see Classes |
+| `0x1028e8f98` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for fcdlg::ExportLyricsDlg` | most functions of `fcdlg::ExportLyricsDlg` are here |  | single base: `fcdlg::FCFinaleDialog` (public) |
+| `0x1028e8fb0` | 136 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ETFFILE` | used by code in this file only | 1 function (`fcdlg::ExportLyricsDlg::saveTextFile`) | 1 group, 15 slots; see Classes |
+| `0x1028e9038` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ETFFILE` | lies between data placed in this file (other evidence, “most functions of `ETFFILE` are here”, pointed to range 112) |  | single base: `ENIGMAFILE` (public) |
+| `0x1028e9050` | 80 | `__DATA_CONST,__const` | vtable | hidden | `vtable for RealizedDocumentFont` | used by code in this file only | 2 functions (`RealizedDocumentFont::RealizedDocumentFont`, `RealizedDocumentFont::~RealizedDocumentFont`) | 1 group, 8 slots; see Classes |
+| `0x1028e90a0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::enable_shared_from_this<RealizedDocumentFont>` | lies between data placed in this file |  | no base |
+| `0x1028e90b0` | 40 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for RealizedDocumentFont` | most functions of `RealizedDocumentFont` are here |  | multiple or virtual bases (1): `std::__1::enable_shared_from_this<RealizedDocumentFont>` (public, offset 8) |
+| `0x1028e90d8` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<RealizedDocumentFont, std::__1::allocator<RealizedDocumentFont>>` | used by code in this file only | 3 functions (`RealizedDocumentFont::createRealizedDocumentFont`, `std::__1::__shared_ptr_emplace<RealizedDocumentFont, std::__1::allocator<RealizedDocumentFont>>::~__shared_ptr_emplace`, …) | 1 group, 5 slots; see Classes |
+| `0x1028e9110` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<RealizedDocumentFont, std::__1::allocator<RealizedDocumentFont>>` | most functions of `std::__1::__shared_ptr_emplace<RealizedDocumentFont, std::__1::allocator<RealizedDocumentFont>>` are here |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x1028e9128` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinSlot<RealizedDocumentFont, EFontIndex>` | used by code in this file only | 4 functions (`RealizedDocumentFont::RealizedDocumentFont`, `FinSlot<RealizedDocumentFont, EFontIndex>::~FinSlot`, …) | 1 group, 2 slots; see Classes |
+| `0x1028e9148` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinSlot<RealizedDocumentFont, EFontIndex>` | most functions of `FinSlot<RealizedDocumentFont, EFontIndex>` are here |  | no base |
+| `0x1028e9158` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinSlot<RealizedDocumentFont>` | used by code in this file only | 4 functions (`RealizedDocumentFont::RealizedDocumentFont`, `FinSlot<RealizedDocumentFont>::~FinSlot`, …) | 1 group, 2 slots; see Classes |
+| `0x1028e9178` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinSlot<RealizedDocumentFont>` | most functions of `FinSlot<RealizedDocumentFont>` are here |  | no base |
+| `0x1028e9188` | 88 | `__DATA_CONST,__const` | vtable | file-local | `vtable for std::__1::__function::__func<RealizedDocumentFont::RealizedDocumentFont(RealizedDocumentFont::ProtectedConstructionParams)::$_0, std::__1::allocator<RealizedDocumentFont::RealizedDocumentFont(RealizedDocumentFont::ProtectedConstructionParams)::$_0>, std::__1::shared_ptr<ICharGlyphInfo> (SymbolID)>` | used only by code in this file | 3 functions (`RealizedDocumentFont::RealizedDocumentFont`, `std::__1::__function::__func<RealizedDocumentFont::RealizedDocumentFont`, …) | 1 group, 9 slots; see Classes |
+| `0x1028e91e0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__function::__base<std::__1::shared_ptr<ICharGlyphInfo> (SymbolID)>` | lies between data placed in this file |  | no base |
+| `0x1028e91f0` | 24 | `__DATA_CONST,__const` | typeinfo | file-local | `typeinfo for std::__1::__function::__func<RealizedDocumentFont::RealizedDocumentFont(RealizedDocumentFont::ProtectedConstructionParams)::$_0, std::__1::allocator<RealizedDocumentFont::RealizedDocumentFont(RealizedDocumentFont::ProtectedConstructionParams)::$_0>, std::__1::shared_ptr<ICharGlyphInfo> (SymbolID)>` | lies between data placed in this file |  | single base: `std::__1::__function::__base<std::__1::shared_ptr<ICharGlyphInfo> (SymbolID)>` (public) |
+| `0x1028e9208` | 16 | `__DATA_CONST,__const` | typeinfo | file-local | `typeinfo for RealizedDocumentFont::RealizedDocumentFont(RealizedDocumentFont::ProtectedConstructionParams)::$_0` | used only by code in this file | 2 functions (`std::__1::__function::__func<RealizedDocumentFont::RealizedDocumentFont`, `std::__1::__function::__func<RealizedDocumentFont::RealizedDocumentFont`) | no base |
+| `0x1028e9218` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for CharGlyphInfoCache<SymbolID, ICharGlyphInfo>` | used by code in this file only | 2 functions (`CharGlyphInfoCache<SymbolID, ICharGlyphInfo>::CharGlyphInfoCache`, `CharGlyphInfoCache<SymbolID, ICharGlyphInfo>::~CharGlyphInfoCache`) | 1 group, 2 slots; see Classes |
+| `0x1028e9238` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for CharGlyphInfoCache<SymbolID, ICharGlyphInfo>` | most functions of `CharGlyphInfoCache<SymbolID, ICharGlyphInfo>` are here |  | no base |
+| `0x1028e9248` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<FinSignalListener<EFontIndex>, std::__1::allocator<FinSignalListener<EFontIndex>>>` | used by code in this file only | 3 functions (`FinSlot<RealizedDocumentFont, EFontIndex>::connect`, `std::__1::__shared_ptr_emplace<FinSignalListener<EFontIndex>, std::__1::allocator<FinSignalListener<EFontIndex>>>::~__shared_ptr_emplace`, …) | 1 group, 5 slots; see Classes |
+| `0x1028e9280` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<FinSignalListener<EFontIndex>, std::__1::allocator<FinSignalListener<EFontIndex>>>` | most functions of `std::__1::__shared_ptr_emplace<FinSignalListener<EFontIndex>, std::__1::allocator<FinSignalListener<EFontIndex>>>` are here |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x1028e9298` | 88 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__function::__func<FinSlot<RealizedDocumentFont, EFontIndex>::connect()::'lambda'(EFontIndex), std::__1::allocator<FinSlot<RealizedDocumentFont, EFontIndex>::connect()::'lambda'(EFontIndex)>, void (EFontIndex)>` | used by code in this file only | 3 functions (`FinSlot<RealizedDocumentFont, EFontIndex>::connect`, `std::__1::__function::__func<FinSlot<RealizedDocumentFont, EFontIndex>::connect`, …) | 1 group, 9 slots; see Classes |
+| `0x1028e92f0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__function::__base<void (EFontIndex)>` | lies between data placed in this file |  | no base |
+| `0x1028e9300` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__function::__func<FinSlot<RealizedDocumentFont, EFontIndex>::connect()::'lambda'(EFontIndex), std::__1::allocator<FinSlot<RealizedDocumentFont, EFontIndex>::connect()::'lambda'(EFontIndex)>, void (EFontIndex)>` | lies between data placed in this file |  | single base: `std::__1::__function::__base<void (EFontIndex)>` (public) |
+| `0x1028e9318` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinSlot<RealizedDocumentFont, EFontIndex>::connect()::'lambda'(EFontIndex)` | used by code in this file only | 2 functions (`std::__1::__function::__func<FinSlot<RealizedDocumentFont, EFontIndex>::connect`, `std::__1::__function::__func<FinSlot<RealizedDocumentFont, EFontIndex>::connect`) | no base |
+| `0x1028e9328` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<FinSignalListener<>, std::__1::allocator<FinSignalListener<>>>` | used by code in this file only | 3 functions (`FinSlot<RealizedDocumentFont>::connect`, `std::__1::__shared_ptr_emplace<FinSignalListener<>, std::__1::allocator<FinSignalListener<>>>::~__shared_ptr_emplace`, …) | 1 group, 5 slots; see Classes |
+| `0x1028e9360` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<FinSignalListener<>, std::__1::allocator<FinSignalListener<>>>` | most functions of `std::__1::__shared_ptr_emplace<FinSignalListener<>, std::__1::allocator<FinSignalListener<>>>` are here |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x1028e9378` | 88 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__function::__func<FinSlot<RealizedDocumentFont>::connect()::'lambda'(), std::__1::allocator<FinSlot<RealizedDocumentFont>::connect()::'lambda'()>, void ()>` | used by code in this file only | 3 functions (`FinSlot<RealizedDocumentFont>::connect`, `std::__1::__function::__func<FinSlot<RealizedDocumentFont>::connect`, …) | 1 group, 9 slots; see Classes |
+| `0x1028e93d0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__function::__func<FinSlot<RealizedDocumentFont>::connect()::'lambda'(), std::__1::allocator<FinSlot<RealizedDocumentFont>::connect()::'lambda'()>, void ()>` | lies between data placed in this file |  | single base: `std::__1::__function::__base<void ()>` (public) |
+| `0x1028e93e8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinSlot<RealizedDocumentFont>::connect()::'lambda'()` | used by code in this file only | 2 functions (`std::__1::__function::__func<FinSlot<RealizedDocumentFont>::connect`, `std::__1::__function::__func<FinSlot<RealizedDocumentFont>::connect`) | no base |
+| `0x1028e93f8` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<CharGlyphInfo, std::__1::allocator<CharGlyphInfo>>` | used by code in this file only | 3 functions (`RealizedDocumentFont::createNewCharGlyphInfo`, `std::__1::__shared_ptr_emplace<CharGlyphInfo, std::__1::allocator<CharGlyphInfo>>::~__shared_ptr_emplace`, …) | 1 group, 5 slots; see Classes |
+| `0x1028e9430` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<CharGlyphInfo, std::__1::allocator<CharGlyphInfo>>` | most functions of `std::__1::__shared_ptr_emplace<CharGlyphInfo, std::__1::allocator<CharGlyphInfo>>` are here |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x1028e9448` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for humanplayback::InfoExpression` | virtual functions of `humanplayback::InfoExpression` are in this file | 6 functions (`humanplayback::InfoExpression::InfoExpression`, `humanplayback::InfoExpression::~InfoExpression`, …) | 1 group, 2 slots; see Classes |
+| `0x1028e9468` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for humanplayback::InfoExpression` | most functions of `humanplayback::InfoExpression` are here |  | no base |
+| `0x102b724e0` | ≤ 32 | `__DATA,__bss` | file-local static | file-local | `NULLDynString` | used only by code in this file | 1 function (`__GLOBAL__sub_I_InfoExpression.cpp`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `fcdlg::ExportLyricsDlg`
+
+Vtable `0x1028e8d30`, 616 bytes, 1 group(s), 75 slot(s). Typeinfo: single base: `fcdlg::FCFinaleDialog` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `fcdlg::ExportLyricsDlg::~ExportLyricsDlg()` | [237](237-InfoExpression.cpp.md) |
+| 0 (0) | 1 | function `fcdlg::ExportLyricsDlg::~ExportLyricsDlg()` | [237](237-InfoExpression.cpp.md) |
+| 0 (0) | 2 | function `fcdlg::FCMacDialog::DoModal()` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 3 | function `fcdlg::FCMacDialog::DoModeless(EWND)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 4 | function `fcdlg::FCMacDialog::EndModeless()` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 5 | function `fcdlg::FCFinaleDialog::OnCancel()` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 6 | function `fcdlg::ExportLyricsDlg::OnOK()` | [237](237-InfoExpression.cpp.md) |
+| 0 (0) | 7 | function `fcdlg::ExportLyricsDlg::OnInitDialog()` | [237](237-InfoExpression.cpp.md) |
+| 0 (0) | 8 | function `fcdlg::ExportLyricsDlg::OnWM_COMMAND(int, int, long, long)` | [237](237-InfoExpression.cpp.md) |
+| 0 (0) | 9 | function `fcdlg::FCMacDialog::OnMacPreDestroy(long)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 10 | function `fcdlg::FCMacDialog::OnMSG(unsigned int, long, long)` | [2](002-findata.cpp.md) |
+| 0 (0) | 11 | function `fcdlg::FCMacDialog::DoDataExchange(void*)` | [2](002-findata.cpp.md) |
+| 0 (0) | 12 | function `fcdlg::FCMacDialog::IsCheckboxChecked(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 13 | function `fcdlg::FCMacDialog::IsRadioButtonChecked(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 14 | function `fcdlg::FCMacDialog::GetFCDlgButton3State(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 15 | function `fcdlg::FCMacDialog::CheckFCDlgRadioButton(short, short, short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 16 | function `fcdlg::FCMacDialog::CheckFCDlgButton(short, short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 17 | function `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, char const*)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 18 | function `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, char const*, int)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 19 | function `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, FinString const&)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 20 | function `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, FinUString const&)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 21 | function `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, int)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 22 | function `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, icu::UnicodeString const&)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 23 | function `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, __CFString const*)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 24 | function `fcdlg::FCFinaleDialog::GetFCDlgItem(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 25 | function `fcdlg::FCFinaleDialog::GetFCDlgItemText(short, char*, int) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 26 | function `fcdlg::FCFinaleDialog::GetFCDlgItemText(short, unsigned short*, int) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 27 | function `fcdlg::FCFinaleDialog::GetFCDlgItemText(short, FinString&, int) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 28 | function `fcdlg::FCFinaleDialog::GetFCDlgItemText(short, FinUString&, int) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 29 | function `fcdlg::FCFinaleDialog::GetFCDlgItemText(short, icu::UnicodeString&, int) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 30 | function `fcdlg::FCFinaleDialog::GetFCDlgItemChar(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 31 | function `fcdlg::FCFinaleDialog::GetFCDlgItemCharForFont(short, short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 32 | function `fcdlg::FCFinaleDialog::SetFCDlgItemChar(short, unsigned int)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 33 | function `fcdlg::FCFinaleDialog::SetFCDlgItemCharForFont(short, unsigned int, short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 34 | function `fcdlg::FCMacDialog::EnableFCDlgItem(short, bool)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 35 | function `fcdlg::FCFinaleDialog::SetFCDlgItemBlank(short, bool)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 36 | function `fcdlg::FCFinaleDialog::IsFCDlgItemBlank(short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 37 | function `fcdlg::FCFinaleDialog::WhichRadioIsChecked(short, short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 38 | function `fcdlg::FCFinaleDialog::SetFCDlgFocus(short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 39 | function `fcdlg::FCFinaleDialog::ResetFCDlgButton(short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 40 | function `fcdlg::FCFinaleDialog::SetFCDlgButton(short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 41 | function `fcdlg::FCFinaleDialog::GetFCDlgItemTwobyte(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 42 | function `fcdlg::FCFinaleDialog::SetFCDlgItemTwobyte(short, short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 43 | function `fcdlg::FCFinaleDialog::GetFCDlgItemUtwobyte(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 44 | function `fcdlg::FCFinaleDialog::SetFCDlgItemUtwobyte(short, unsigned short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 45 | function `fcdlg::FCFinaleDialog::GetFCDlgItemFourbyte(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 46 | function `fcdlg::FCFinaleDialog::SetFCDlgItemFourbyte(short, int)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 47 | function `fcdlg::FCFinaleDialog::GetFCDlgItemUfourbyte(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 48 | function `fcdlg::FCFinaleDialog::SetFCDlgItemUfourbyte(short, unsigned int)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 49 | function `fcdlg::FCFinaleDialog::GetFCDlgItemFloat(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 50 | function `fcdlg::FCFinaleDialog::SetFCDlgItemFloat(short, float, short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 51 | function `fcdlg::FCFinaleDialog::GetFCDlgItemDouble(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 52 | function `fcdlg::FCFinaleDialog::SetFCDlgItemDouble(short, double, short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 53 | function `fcdlg::FCFinaleDialog::GetFCDlgItemTextLength(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 54 | function `fcdlg::FCFinaleDialog::SetFCDlgItemTextLimit(short, short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 55 | function `fcdlg::FCFinaleDialog::GetFCDlgItemUser(short, EUNIT) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 56 | function `fcdlg::FCFinaleDialog::GetFCDlgItemUserEvpu32(short, EUNIT) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 57 | function `fcdlg::FCFinaleDialog::GetFCDlgItemUserEvpu16(short, EUNIT) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 58 | function `fcdlg::FCFinaleDialog::GetFCDlgItemUserEfix32(short, EUNIT) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 59 | function `fcdlg::FCFinaleDialog::GetFCDlgItemUserEfix16(short, EUNIT) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 60 | function `fcdlg::FCFinaleDialog::SetFCDlgItemUser(short, double, EUNIT)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 61 | function `fcdlg::FCFinaleDialog::SetFCDlgItemUserEvpu32(short, int, EUNIT)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 62 | function `fcdlg::FCFinaleDialog::SetFCDlgItemUserEvpu16(short, short, EUNIT)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 63 | function `fcdlg::FCFinaleDialog::SetFCDlgItemUserEfix32(short, int, EUNIT)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 64 | function `fcdlg::FCFinaleDialog::SetFCDlgItemUserEfix16(short, short, EUNIT)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 65 | function `fcdlg::FCFinaleDialog::GetControlRect(short, EHRECT&)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 66 | function `fcdlg::FCFinaleDialog::ShowFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 67 | function `fcdlg::FCFinaleDialog::HideFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 68 | function `fcdlg::FCFinaleDialog::ShowHideFCDlgControl(short, bool)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 69 | function `fcdlg::FCFinaleDialog::UpdateFCDlgControl(short, bool, bool)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 70 | function `fcdlg::FCFinaleDialog::DisableFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 71 | function `fcdlg::FCFinaleDialog::EnableFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 72 | function `fcdlg::FCFinaleDialog::SetFCDlgControlState(short, bool)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 73 | function `fcdlg::FCFinaleDialog::DestroyFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 74 | function `fcdlg::FCFinaleDialog::IsFCDlgItemEnabled(short)` | [32](032-UDOCUMENT.CPP.md) |
+
+</details>
+### `ETFFILE`
+
+Vtable `0x1028e8fb0`, 136 bytes, 1 group(s), 15 slot(s). Typeinfo: single base: `ENIGMAFILE` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `ETFFILE::~ETFFILE()` | [185](185-MIDIFILE.CPP.md) |
+| 0 (0) | 1 | function `ETFFILE::~ETFFILE()` | [185](185-MIDIFILE.CPP.md) |
+| 0 (0) | 2 | function `ENIGMAFILE::OpenEnigmaFile(EFILE_MODE)` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 3 | function `ENIGMAFILE::CreateEnigmaFile(bool)` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 4 | function `ENIGMAFILE::CloseEnigmaFile()` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 5 | function `ENIGMAFILE::DeleteEnigmaFile()` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 6 | function `ENIGMAFILE::DeleteEnigmaFolder()` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 7 | function `ENIGMAFILE::GetEnigmaFilePos(int&)` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 8 | function `ENIGMAFILE::GetEnigmaFilePos()` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 9 | function `ENIGMAFILE::SetEnigmaFilePos(int)` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 10 | function `ENIGMAFILE::WriteEnigmaFileBuf(void const*, int)` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 11 | function `ENIGMAFILE::ReadEnigmaFileBuf(void*, int, int*)` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 12 | function `ENIGMAFILE::GetEnigmaFileLen(int&)` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 13 | function `ENIGMAFILE::SeekEnigmaFileEOF()` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 14 | function `ENIGMAFILE::EnigmaFileExists() const` | [35](035-FCBaselineView.mm.md) |
+
+</details>
+### `RealizedDocumentFont`
+
+Vtable `0x1028e9050`, 80 bytes, 1 group(s), 8 slot(s). Typeinfo: multiple or virtual bases (1): `std::__1::enable_shared_from_this<RealizedDocumentFont>` (public, offset 8).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `RealizedDocumentFont::~RealizedDocumentFont()` | [237](237-InfoExpression.cpp.md) |
+| 0 (0) | 1 | function `RealizedDocumentFont::~RealizedDocumentFont()` | [237](237-InfoExpression.cpp.md) |
+| 0 (0) | 2 | function `RealizedDocumentFont::getCharGlyphInfo(SymbolID)` | [237](237-InfoExpression.cpp.md) |
+| 0 (0) | 3 | function `RealizedDocumentFont::init()` | [237](237-InfoExpression.cpp.md) |
+| 0 (0) | 4 | function `RealizedDocumentFont::realizeInstalledFont()` | [237](237-InfoExpression.cpp.md) |
+| 0 (0) | 5 | function `RealizedDocumentFont::getCodePointForSymbolID(SymbolID) const` | [237](237-InfoExpression.cpp.md) |
+| 0 (0) | 6 | function `RealizedDocumentFont::getRawCharGlyphInfo(unsigned int) const` | [237](237-InfoExpression.cpp.md) |
+| 0 (0) | 7 | function `RealizedDocumentFont::createNewCharGlyphInfo(SymbolID) const` | [237](237-InfoExpression.cpp.md) |
+
+</details>
+### `std::__1::__shared_ptr_emplace<RealizedDocumentFont, std::__1::allocator<RealizedDocumentFont>>`
+
+Vtable `0x1028e90d8`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<RealizedDocumentFont, std::__1::allocator<RealizedDocumentFont>>::~__shared_ptr_emplace()` | [237](237-InfoExpression.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<RealizedDocumentFont, std::__1::allocator<RealizedDocumentFont>>::~__shared_ptr_emplace()` | [237](237-InfoExpression.cpp.md) |
+| 0 (0) | 2 | function `std::__1::__shared_ptr_emplace<CharGlyphInfo, std::__1::allocator<CharGlyphInfo>>::__on_zero_shared()` | [89](089-ArticulationChar.cpp.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `FinSlot<RealizedDocumentFont, EFontIndex>`
+
+Vtable `0x1028e9128`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinSlot<RealizedDocumentFont, EFontIndex>::~FinSlot()` | [237](237-InfoExpression.cpp.md) |
+| 0 (0) | 1 | function `FinSlot<RealizedDocumentFont, EFontIndex>::~FinSlot()` | [237](237-InfoExpression.cpp.md) |
+
+</details>
+### `FinSlot<RealizedDocumentFont>`
+
+Vtable `0x1028e9158`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinSlot<RealizedDocumentFont>::~FinSlot()` | [237](237-InfoExpression.cpp.md) |
+| 0 (0) | 1 | function `FinSlot<RealizedDocumentFont>::~FinSlot()` | [237](237-InfoExpression.cpp.md) |
+
+</details>
+### `std::__1::__function::__func<RealizedDocumentFont::RealizedDocumentFont(RealizedDocumentFont::ProtectedConstructionParams)::$_0, std::__1::allocator<RealizedDocumentFont::RealizedDocumentFont(RealizedDocumentFont::ProtectedConstructionParams)::$_0>, std::__1::shared_ptr<ICharGlyphInfo> (SymbolID)>`
+
+Vtable `0x1028e9188`, 88 bytes, 1 group(s), 9 slot(s). Typeinfo: single base: `std::__1::__function::__base<std::__1::shared_ptr<ICharGlyphInfo> (SymbolID)>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__function::__func<RealizedDocumentFont::RealizedDocumentFont(RealizedDocumentFont::ProtectedConstructionParams)::$_0, std::__1::allocator<RealizedDocumentFont::RealizedDocumentFont(RealizedDocumentFont::ProtectedConstructionParams)::$_0>, std::__1::shared_ptr<ICharGlyphInfo> (SymbolID)>::~__func()` | [237](237-InfoExpression.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__function::__func<RealizedDocumentFont::RealizedDocumentFont(RealizedDocumentFont::ProtectedConstructionParams)::$_0, std::__1::allocator<RealizedDocumentFont::RealizedDocumentFont(RealizedDocumentFont::ProtectedConstructionParams)::$_0>, std::__1::shared_ptr<ICharGlyphInfo> (SymbolID)>::~__func()` | [237](237-InfoExpression.cpp.md) |
+| 0 (0) | 2 | function `std::__1::__function::__func<RealizedDocumentFont::RealizedDocumentFont(RealizedDocumentFont::ProtectedConstructionParams)::$_0, std::__1::allocator<RealizedDocumentFont::RealizedDocumentFont(RealizedDocumentFont::ProtectedConstructionParams)::$_0>, std::__1::shared_ptr<ICharGlyphInfo> (SymbolID)>::__clone() const` | [237](237-InfoExpression.cpp.md) |
+| 0 (0) | 3 | function `std::__1::__function::__func<RealizedDocumentFont::RealizedDocumentFont(RealizedDocumentFont::ProtectedConstructionParams)::$_0, std::__1::allocator<RealizedDocumentFont::RealizedDocumentFont(RealizedDocumentFont::ProtectedConstructionParams)::$_0>, std::__1::shared_ptr<ICharGlyphInfo> (SymbolID)>::__clone(std::__1::__function::__base<std::__1::shared_ptr<ICharGlyphInfo> (SymbolID)>*) const` | [237](237-InfoExpression.cpp.md) |
+| 0 (0) | 4 | function `std::__1::__function::__func<RealizedDocumentFont::RealizedDocumentFont(RealizedDocumentFont::ProtectedConstructionParams)::$_0, std::__1::allocator<RealizedDocumentFont::RealizedDocumentFont(RealizedDocumentFont::ProtectedConstructionParams)::$_0>, std::__1::shared_ptr<ICharGlyphInfo> (SymbolID)>::destroy()` | [237](237-InfoExpression.cpp.md) |
+| 0 (0) | 5 | function `std::__1::__function::__func<RealizedDocumentFont::RealizedDocumentFont(RealizedDocumentFont::ProtectedConstructionParams)::$_0, std::__1::allocator<RealizedDocumentFont::RealizedDocumentFont(RealizedDocumentFont::ProtectedConstructionParams)::$_0>, std::__1::shared_ptr<ICharGlyphInfo> (SymbolID)>::destroy_deallocate()` | [237](237-InfoExpression.cpp.md) |
+| 0 (0) | 6 | function `std::__1::__function::__func<RealizedDocumentFont::RealizedDocumentFont(RealizedDocumentFont::ProtectedConstructionParams)::$_0, std::__1::allocator<RealizedDocumentFont::RealizedDocumentFont(RealizedDocumentFont::ProtectedConstructionParams)::$_0>, std::__1::shared_ptr<ICharGlyphInfo> (SymbolID)>::operator()(SymbolID&&)` | [237](237-InfoExpression.cpp.md) |
+| 0 (0) | 7 | function `std::__1::__function::__func<RealizedDocumentFont::RealizedDocumentFont(RealizedDocumentFont::ProtectedConstructionParams)::$_0, std::__1::allocator<RealizedDocumentFont::RealizedDocumentFont(RealizedDocumentFont::ProtectedConstructionParams)::$_0>, std::__1::shared_ptr<ICharGlyphInfo> (SymbolID)>::target(std::type_info const&) const` | [237](237-InfoExpression.cpp.md) |
+| 0 (0) | 8 | function `std::__1::__function::__func<RealizedDocumentFont::RealizedDocumentFont(RealizedDocumentFont::ProtectedConstructionParams)::$_0, std::__1::allocator<RealizedDocumentFont::RealizedDocumentFont(RealizedDocumentFont::ProtectedConstructionParams)::$_0>, std::__1::shared_ptr<ICharGlyphInfo> (SymbolID)>::target_type() const` | [237](237-InfoExpression.cpp.md) |
+
+</details>
+### `CharGlyphInfoCache<SymbolID, ICharGlyphInfo>`
+
+Vtable `0x1028e9218`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `CharGlyphInfoCache<SymbolID, ICharGlyphInfo>::~CharGlyphInfoCache()` | [237](237-InfoExpression.cpp.md) |
+| 0 (0) | 1 | function `CharGlyphInfoCache<SymbolID, ICharGlyphInfo>::~CharGlyphInfoCache()` | [237](237-InfoExpression.cpp.md) |
+
+</details>
+### `std::__1::__shared_ptr_emplace<FinSignalListener<EFontIndex>, std::__1::allocator<FinSignalListener<EFontIndex>>>`
+
+Vtable `0x1028e9248`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<FinSignalListener<EFontIndex>, std::__1::allocator<FinSignalListener<EFontIndex>>>::~__shared_ptr_emplace()` | [237](237-InfoExpression.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<FinSignalListener<EFontIndex>, std::__1::allocator<FinSignalListener<EFontIndex>>>::~__shared_ptr_emplace()` | [237](237-InfoExpression.cpp.md) |
+| 0 (0) | 2 | function `std::__1::__shared_ptr_emplace<FinSignalListener<>, std::__1::allocator<FinSignalListener<>>>::__on_zero_shared()` | [237](237-InfoExpression.cpp.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `std::__1::__function::__func<FinSlot<RealizedDocumentFont, EFontIndex>::connect()::'lambda'(EFontIndex), std::__1::allocator<FinSlot<RealizedDocumentFont, EFontIndex>::connect()::'lambda'(EFontIndex)>, void (EFontIndex)>`
+
+Vtable `0x1028e9298`, 88 bytes, 1 group(s), 9 slot(s). Typeinfo: single base: `std::__1::__function::__base<void (EFontIndex)>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `std::__1::__function::__func<FinSlot<RealizedDocumentFont, EFontIndex>::connect()::'lambda'(EFontIndex), std::__1::allocator<FinSlot<RealizedDocumentFont, EFontIndex>::connect()::'lambda'(EFontIndex)>, void (EFontIndex)>::__clone() const` | [237](237-InfoExpression.cpp.md) |
+| 0 (0) | 3 | function `std::__1::__function::__func<FinSlot<RealizedDocumentFont, EFontIndex>::connect()::'lambda'(EFontIndex), std::__1::allocator<FinSlot<RealizedDocumentFont, EFontIndex>::connect()::'lambda'(EFontIndex)>, void (EFontIndex)>::__clone(std::__1::__function::__base<void (EFontIndex)>*) const` | [237](237-InfoExpression.cpp.md) |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 5 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 6 | function `std::__1::__function::__func<FinSlot<RealizedDocumentFont, EFontIndex>::connect()::'lambda'(EFontIndex), std::__1::allocator<FinSlot<RealizedDocumentFont, EFontIndex>::connect()::'lambda'(EFontIndex)>, void (EFontIndex)>::operator()(EFontIndex&&)` | [237](237-InfoExpression.cpp.md) |
+| 0 (0) | 7 | function `std::__1::__function::__func<FinSlot<RealizedDocumentFont, EFontIndex>::connect()::'lambda'(EFontIndex), std::__1::allocator<FinSlot<RealizedDocumentFont, EFontIndex>::connect()::'lambda'(EFontIndex)>, void (EFontIndex)>::target(std::type_info const&) const` | [237](237-InfoExpression.cpp.md) |
+| 0 (0) | 8 | function `std::__1::__function::__func<FinSlot<RealizedDocumentFont, EFontIndex>::connect()::'lambda'(EFontIndex), std::__1::allocator<FinSlot<RealizedDocumentFont, EFontIndex>::connect()::'lambda'(EFontIndex)>, void (EFontIndex)>::target_type() const` | [237](237-InfoExpression.cpp.md) |
+
+</details>
+### `std::__1::__shared_ptr_emplace<FinSignalListener<>, std::__1::allocator<FinSignalListener<>>>`
+
+Vtable `0x1028e9328`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<FinSignalListener<>, std::__1::allocator<FinSignalListener<>>>::~__shared_ptr_emplace()` | [237](237-InfoExpression.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<FinSignalListener<>, std::__1::allocator<FinSignalListener<>>>::~__shared_ptr_emplace()` | [237](237-InfoExpression.cpp.md) |
+| 0 (0) | 2 | function `std::__1::__shared_ptr_emplace<FinSignalListener<>, std::__1::allocator<FinSignalListener<>>>::__on_zero_shared()` | [237](237-InfoExpression.cpp.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `std::__1::__function::__func<FinSlot<RealizedDocumentFont>::connect()::'lambda'(), std::__1::allocator<FinSlot<RealizedDocumentFont>::connect()::'lambda'()>, void ()>`
+
+Vtable `0x1028e9378`, 88 bytes, 1 group(s), 9 slot(s). Typeinfo: single base: `std::__1::__function::__base<void ()>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `std::__1::__function::__func<FinSlot<RealizedDocumentFont>::connect()::'lambda'(), std::__1::allocator<FinSlot<RealizedDocumentFont>::connect()::'lambda'()>, void ()>::__clone() const` | [237](237-InfoExpression.cpp.md) |
+| 0 (0) | 3 | function `std::__1::__function::__func<FinSlot<RealizedDocumentFont>::connect()::'lambda'(), std::__1::allocator<FinSlot<RealizedDocumentFont>::connect()::'lambda'()>, void ()>::__clone(std::__1::__function::__base<void ()>*) const` | [237](237-InfoExpression.cpp.md) |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 5 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 6 | function `std::__1::__function::__func<FinSlot<RealizedDocumentFont>::connect()::'lambda'(), std::__1::allocator<FinSlot<RealizedDocumentFont>::connect()::'lambda'()>, void ()>::operator()()` | [237](237-InfoExpression.cpp.md) |
+| 0 (0) | 7 | function `std::__1::__function::__func<FinSlot<RealizedDocumentFont>::connect()::'lambda'(), std::__1::allocator<FinSlot<RealizedDocumentFont>::connect()::'lambda'()>, void ()>::target(std::type_info const&) const` | [237](237-InfoExpression.cpp.md) |
+| 0 (0) | 8 | function `std::__1::__function::__func<FinSlot<RealizedDocumentFont>::connect()::'lambda'(), std::__1::allocator<FinSlot<RealizedDocumentFont>::connect()::'lambda'()>, void ()>::target_type() const` | [237](237-InfoExpression.cpp.md) |
+
+</details>
+### `std::__1::__shared_ptr_emplace<CharGlyphInfo, std::__1::allocator<CharGlyphInfo>>`
+
+Vtable `0x1028e93f8`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<CharGlyphInfo, std::__1::allocator<CharGlyphInfo>>::~__shared_ptr_emplace()` | [237](237-InfoExpression.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<CharGlyphInfo, std::__1::allocator<CharGlyphInfo>>::~__shared_ptr_emplace()` | [237](237-InfoExpression.cpp.md) |
+| 0 (0) | 2 | function `std::__1::__shared_ptr_emplace<CharGlyphInfo, std::__1::allocator<CharGlyphInfo>>::__on_zero_shared()` | [89](089-ArticulationChar.cpp.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `humanplayback::InfoExpression`
+
+Vtable `0x1028e9448`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `humanplayback::InfoExpression::~InfoExpression()` | [237](237-InfoExpression.cpp.md) |
+| 0 (0) | 1 | function `humanplayback::InfoExpression::~InfoExpression()` | [237](237-InfoExpression.cpp.md) |
+
+</details>

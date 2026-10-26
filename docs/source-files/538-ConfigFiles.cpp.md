@@ -13,6 +13,9 @@
 | Linkage | hidden 90, file-local 21 |
 | Main owners | `boost::property_tree::detail::rapidxml::xml_document<char>` 29, (unqualified) 14, `boost::wrapexcept<boost::property_tree::ptree_bad_path>` 11, `boost::property_tree::xml_parser` 6, `boost::wrapexcept<boost::property_tree::xml_parser::xml_parser_error>` 5 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 47 objects: file-local static 1, function-local static 7, global 3, guard variable 5, qualified variable 8, typeinfo 10, typeinfo name 4, vtable 9 |
+| Data bytes | 1,227 exact, plus at most 2,310 more |
+| Exception tables | 50 (3,460 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -131,3 +134,192 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x1008d1230` | 108 | constructor | hidden | `FinaleCreateEmptySupportFolderTest::FinaleCreateEmptySupportFolderTest()` |
 | `0x1008d129c` | 108 | constructor | hidden | `FinaleGetFolderSpecContentsTest::FinaleGetFolderSpecContentsTest()` |
 | `0x1008d1308` | 136 | static initializer | file-local | `__GLOBAL__sub_I_ConfigFiles.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102874ee7` | ≤ 256 | `__TEXT,__const` | qualified variable | hidden | `boost::property_tree::detail::rapidxml::internal::lookup_tables<0>::lookup_whitespace` | used by code in this file only | 18 functions (`boost::property_tree::detail::rapidxml::xml_document<char>::parse<3072>`, `boost::property_tree::detail::rapidxml::xml_document<char>::parse<0>`, …) |  |
+| `0x102874fe7` | ≤ 256 | `__TEXT,__const` | qualified variable | hidden | `boost::property_tree::detail::rapidxml::internal::lookup_tables<0>::lookup_node_name` | used by code in this file only | 8 functions (`boost::property_tree::detail::rapidxml::xml_document<char>::parse_element<3072>`, `boost::property_tree::detail::rapidxml::xml_document<char>::parse_node_contents<3072>`, …) |  |
+| `0x1028750e7` | ≤ 256 | `__TEXT,__const` | qualified variable | hidden | `boost::property_tree::detail::rapidxml::internal::lookup_tables<0>::lookup_attribute_name` | used by code in this file only | 1 function (`boost::property_tree::detail::rapidxml::xml_document<char>::parse_node_attributes<0>`) |  |
+| `0x1028751e7` | ≤ 256 | `__TEXT,__const` | qualified variable | hidden | `boost::property_tree::detail::rapidxml::internal::lookup_tables<0>::lookup_digits` | used by code in this file only | 4 functions (`boost::property_tree::detail::rapidxml::xml_document<char>::skip_and_expand_character_refs<boost::property_tree::detail::rapidxml::xml_document<char>::attribute_value_pred<`, `boost::property_tree::detail::rapidxml::xml_document<char>::skip_and_expand_character_refs<boost::property_tree::detail::rapidxml::xml_document<char>::attribute_value_pred<`, …) |  |
+| `0x1028752e7` | ≤ 256 | `__TEXT,__const` | qualified variable | hidden | `boost::property_tree::detail::rapidxml::internal::lookup_tables<0>::lookup_attribute_data_1_pure` | used by code in this file only | 1 function (`boost::property_tree::detail::rapidxml::xml_document<char>::skip_and_expand_character_refs<boost::property_tree::detail::rapidxml::xml_document<char>::attribute_value_pred<`) |  |
+| `0x1028753e7` | ≤ 256 | `__TEXT,__const` | qualified variable | hidden | `boost::property_tree::detail::rapidxml::internal::lookup_tables<0>::lookup_attribute_data_2_pure` | used by code in this file only | 1 function (`boost::property_tree::detail::rapidxml::xml_document<char>::skip_and_expand_character_refs<boost::property_tree::detail::rapidxml::xml_document<char>::attribute_value_pred<`) |  |
+| `0x1028754e7` | ≤ 256 | `__TEXT,__const` | qualified variable | hidden | `boost::property_tree::detail::rapidxml::internal::lookup_tables<0>::lookup_text_pure_with_ws` | used by code in this file only | 1 function (`boost::property_tree::detail::rapidxml::xml_document<char>::skip_and_expand_character_refs<boost::property_tree::detail::rapidxml::xml_document<char>::text_pred, boost::property_tree::detail::rapidxml::xml_document<char>::text_pure_with_ws_pred, 3072>`) |  |
+| `0x1028755e7` | ≤ 256 | `__TEXT,__const` | qualified variable | hidden | `boost::property_tree::detail::rapidxml::internal::lookup_tables<0>::lookup_text_pure_no_ws` | used by code in this file only | 1 function (`boost::property_tree::detail::rapidxml::xml_document<char>::skip_and_expand_character_refs<boost::property_tree::detail::rapidxml::xml_document<char>::text_pred, boost::property_tree::detail::rapidxml::xml_document<char>::text_pure_no_ws_pred, 0>`) |  |
+| `0x1028756e7` | 58 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for boost::wrapexcept<boost::property_tree::ptree_bad_path>` | most functions of `boost::wrapexcept<boost::property_tree::ptree_bad_path>` are here |  | `N5boost10wrapexceptINS_13property_tree14ptree_bad_pathEEE` |
+| `0x102875721` | 40 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for boost::property_tree::ptree_bad_path` | most functions of `boost::property_tree::ptree_bad_path` are here |  | `N5boost13property_tree14ptree_bad_pathE` |
+| `0x102875749` | 145 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for boost::any::holder<boost::property_tree::string_path<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, boost::property_tree::id_translator<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>>>` | most functions of `boost::any::holder<boost::property_tree::string_path<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, boost::property_tree::id_translator<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>>>` are here |  | `N5boost3any6holderINS_13property_tree11string_pathINSt3__112` |
+| `0x1028757da` | 128 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for boost::property_tree::string_path<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, boost::property_tree::id_translator<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>>` | most functions of `boost::property_tree::string_path<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, boost::property_tree::id_translator<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>>` are here |  | `N5boost13property_tree11string_pathINSt3__112basic_stringIcN` |
+| `0x102906818` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleVerifyConfigFileTest` | used by code in this file only | 1 function (`FinaleVerifyConfigFileTest::FinaleVerifyConfigFileTest`) | 1 group, 3 slots; see Classes |
+| `0x102906840` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleVerifyConfigFileTest` | lies between data placed in this file (other evidence, “most functions of `FinaleVerifyConfigFileTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x102906858` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleCreateEmptySupportFolderTest` | used by code in this file only | 1 function (`FinaleCreateEmptySupportFolderTest::FinaleCreateEmptySupportFolderTest`) | 1 group, 3 slots; see Classes |
+| `0x102906880` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleCreateEmptySupportFolderTest` | lies between data placed in this file (other evidence, “most functions of `FinaleCreateEmptySupportFolderTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x102906898` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleGetFolderSpecContentsTest` | used by code in this file only | 1 function (`FinaleGetFolderSpecContentsTest::FinaleGetFolderSpecContentsTest`) | 1 group, 3 slots; see Classes |
+| `0x1029068c0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleGetFolderSpecContentsTest` | lies between data placed in this file (other evidence, “most functions of `FinaleGetFolderSpecContentsTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x1029068d8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for boost::property_tree::xml_parser::xml_parser_error` | lies between data placed in this file (other evidence, “most functions of `boost::property_tree::xml_parser::xml_parser_error` are here”, pointed to range 389) |  | single base: `boost::property_tree::file_parser_error` (public) |
+| `0x1029068f0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for boost::property_tree::detail::rapidxml::parse_error` | used by code in this file only | 27 functions (`boost::property_tree::detail::rapidxml::xml_document<char>::parse<3072>`, `boost::property_tree::detail::rapidxml::xml_document<char>::parse<0>`, …) | single base: `std::exception` (external) (public) |
+| `0x102906908` | 72 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for boost::wrapexcept<boost::property_tree::xml_parser::xml_parser_error>` | used by code in this file only | 2 functions (`boost::throw_exception<boost::property_tree::xml_parser::xml_parser_error>`, `boost::wrapexcept<boost::property_tree::xml_parser::xml_parser_error>::rethrow`) | multiple or virtual bases (3): `boost::exception_detail::clone_base` (public, offset 0), `boost::property_tree::xml_parser::xml_parser_error` (public, offset 8), `boost::exception` (public, offset 80) |
+| `0x102906950` | 120 | `__DATA_CONST,__const` | vtable | hidden | `vtable for boost::wrapexcept<boost::property_tree::xml_parser::xml_parser_error>` | used by code in this file only | 3 functions (`boost::wrapexcept<boost::property_tree::xml_parser::xml_parser_error>::wrapexcept`, `boost::wrapexcept<boost::property_tree::xml_parser::xml_parser_error>::clone`, …) | 3 groups, 9 slots; see Classes |
+| `0x1029069c8` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for boost::property_tree::xml_parser::xml_parser_error` | used by code in this file only | 4 functions (`MatchesKnownShippedFile`, `boost::property_tree::xml_parser::read_xml_internal<boost::property_tree::basic_ptree<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>>>`, …) | 1 group, 3 slots; see Classes |
+| `0x1029069f0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for boost::property_tree::detail::rapidxml::parse_error` | used by code in this file only | 27 functions (`boost::property_tree::detail::rapidxml::xml_document<char>::parse<3072>`, `boost::property_tree::detail::rapidxml::xml_document<char>::parse<0>`, …) | 1 group, 3 slots; see Classes |
+| `0x102906a18` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for boost::property_tree::ptree_bad_path` | most functions of `boost::property_tree::ptree_bad_path` are here |  | single base: `boost::property_tree::ptree_error` (public) |
+| `0x102906a30` | 72 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for boost::wrapexcept<boost::property_tree::ptree_bad_path>` | used by code in this file only | 2 functions (`boost::throw_exception<boost::property_tree::ptree_bad_path>`, `boost::wrapexcept<boost::property_tree::ptree_bad_path>::rethrow`) | multiple or virtual bases (3): `boost::exception_detail::clone_base` (public, offset 0), `boost::property_tree::ptree_bad_path` (public, offset 8), `boost::exception` (public, offset 32) |
+| `0x102906a78` | 120 | `__DATA_CONST,__const` | vtable | hidden | `vtable for boost::wrapexcept<boost::property_tree::ptree_bad_path>` | used by code in this file only | 3 functions (`boost::wrapexcept<boost::property_tree::ptree_bad_path>::wrapexcept`, `boost::wrapexcept<boost::property_tree::ptree_bad_path>::clone`, …) | 3 groups, 9 slots; see Classes |
+| `0x102906af0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for boost::property_tree::ptree_bad_path` | used by code in this file only | 12 functions (`boost::property_tree::basic_ptree<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>>::get_child`, `boost::property_tree::ptree_bad_path::~ptree_bad_path`, …) | 1 group, 3 slots; see Classes |
+| `0x102906b18` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for boost::any::holder<boost::property_tree::string_path<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, boost::property_tree::id_translator<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>>>` | used by code in this file only | 3 functions (`boost::any::holder<boost::property_tree::string_path<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, boost::property_tree::id_translator<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>>>::holder`, `boost::any::holder<boost::property_tree::string_path<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, boost::property_tree::id_translator<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>>>::~holder`, …) | 1 group, 4 slots; see Classes |
+| `0x102906b48` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for boost::any::holder<boost::property_tree::string_path<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, boost::property_tree::id_translator<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>>>` | most functions of `boost::any::holder<boost::property_tree::string_path<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, boost::property_tree::id_translator<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>>>` are here |  | single base: `boost::any::placeholder` (public) |
+| `0x102906b60` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for boost::property_tree::string_path<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, boost::property_tree::id_translator<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>>` | used by code in this file only | 1 function (`boost::any::holder<boost::property_tree::string_path<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, boost::property_tree::id_translator<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>>>::type`) | no base |
+| `0x102959b38` | ≤ 8 | `__DATA,__data` | function-local static | hidden | `boost::property_tree::detail::rapidxml::xml_base<char>::nullstr()::zero` | used by code in this file only | 8 functions (`boost::property_tree::xml_parser::read_xml_node<boost::property_tree::basic_ptree<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>>, char>`, `boost::property_tree::detail::rapidxml::xml_document<char>::parse_element<3072>`, …) |  |
+| `0x102959b40` | ≤ 24 | `__DATA,__data` | function-local static | hidden | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const& boost::property_tree::xml_parser::xmlattr<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>()::s` | static in `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const& boost::property_tree::xml_parser::xmlattr<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>()` | 1 function (`boost::property_tree::xml_parser::xmlattr<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>`) |  |
+| `0x102959b58` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const& boost::property_tree::xml_parser::xmlattr<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>()::s` | static in `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const& boost::property_tree::xml_parser::xmlattr<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>()` | 1 function (`boost::property_tree::xml_parser::xmlattr<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>`) |  |
+| `0x102959b60` | ≤ 24 | `__DATA,__data` | function-local static | hidden | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const& boost::property_tree::xml_parser::xmltext<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>()::s` | static in `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const& boost::property_tree::xml_parser::xmltext<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>()` | 1 function (`boost::property_tree::xml_parser::xmltext<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>`) |  |
+| `0x102959b78` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const& boost::property_tree::xml_parser::xmltext<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>()::s` | static in `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const& boost::property_tree::xml_parser::xmltext<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>()` | 1 function (`boost::property_tree::xml_parser::xmltext<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>`) |  |
+| `0x102959b80` | ≤ 24 | `__DATA,__data` | function-local static | hidden | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const& boost::property_tree::xml_parser::xmlcomment<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>()::s` | static in `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const& boost::property_tree::xml_parser::xmlcomment<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>()` | 1 function (`boost::property_tree::xml_parser::xmlcomment<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>`) |  |
+| `0x102959b98` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const& boost::property_tree::xml_parser::xmlcomment<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>()::s` | static in `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const& boost::property_tree::xml_parser::xmlcomment<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>()` | 1 function (`boost::property_tree::xml_parser::xmlcomment<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>`) |  |
+| `0x102b9614a` | ≤ 6 | `__DATA,__bss` | file-local static | file-local | `mockTheKnownFileDataStructure` | used only by code in this file | 1 function (`MatchesKnownShippedFile`): read 1 at +0x0 | zero-filled |
+| `0x102b96150` | ≤ 24 | `__DATA,__bss` | function-local static | file-local | `MockGetKnownVersionsDataStructure()::versionTree` | used only by code in this file | 1 function (`MatchesKnownShippedFile`): write 16 at +0x0; write 8 at +0x10 | zero-filled |
+| `0x102b96168` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for MockGetKnownVersionsDataStructure()::versionTree` | used only by code in this file | 1 function (`MatchesKnownShippedFile`) | zero-filled |
+| `0x102b96170` | ≤ 24 | `__DATA,__bss` | function-local static | file-local | `GetKnownVersionsDataStructure()::versionTree` | used only by code in this file | 1 function (`MatchesKnownShippedFile`): read 16 at +0x0; write 16 at +0x0; write 8 at +0x10 | zero-filled |
+| `0x102b96188` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for GetKnownVersionsDataStructure()::versionTree` | used only by code in this file | 1 function (`MatchesKnownShippedFile`) | zero-filled |
+| `0x102b96190` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `GetKnownVersionsDataStructure()::versionTreeInited` | used only by code in this file | 1 function (`MatchesKnownShippedFile`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102bc5eb0` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleVerifyConfigFileInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_ConfigFiles.cpp`) | zero-filled |
+| `0x102bc5ec8` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleCreateEmptySupportFolderInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_ConfigFiles.cpp`) | zero-filled |
+| `0x102bc5ee0` | ≤ 32 | `__DATA,__common` | global | hidden | `_FinaleGetFolderSpecContentsInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_ConfigFiles.cpp`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `FinaleVerifyConfigFileTest`
+
+Vtable `0x102906818`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleVerifyConfigFileTest::run(TestResult&)` | [538](538-ConfigFiles.cpp.md) |
+
+</details>
+### `FinaleCreateEmptySupportFolderTest`
+
+Vtable `0x102906858`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleCreateEmptySupportFolderTest::run(TestResult&)` | [538](538-ConfigFiles.cpp.md) |
+
+</details>
+### `FinaleGetFolderSpecContentsTest`
+
+Vtable `0x102906898`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleGetFolderSpecContentsTest::run(TestResult&)` | [538](538-ConfigFiles.cpp.md) |
+
+</details>
+### `boost::wrapexcept<boost::property_tree::xml_parser::xml_parser_error>`
+
+Vtable `0x102906950`, 120 bytes, 3 group(s), 9 slot(s). Typeinfo: multiple or virtual bases (3): `boost::exception_detail::clone_base` (public, offset 0), `boost::property_tree::xml_parser::xml_parser_error` (public, offset 8), `boost::exception` (public, offset 80).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `boost::wrapexcept<boost::property_tree::xml_parser::xml_parser_error>::clone() const` | [538](538-ConfigFiles.cpp.md) |
+| 0 (0) | 1 | function `boost::wrapexcept<boost::property_tree::xml_parser::xml_parser_error>::rethrow() const` | [538](538-ConfigFiles.cpp.md) |
+| 0 (0) | 2 | function `boost::wrapexcept<boost::property_tree::json_parser::json_parser_error>::~wrapexcept()` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 3 | function `boost::wrapexcept<boost::property_tree::json_parser::json_parser_error>::~wrapexcept()` | [389](389-FDEBUG.CPP.md) |
+| 1 (8) | 0 | function `non-virtual thunk to boost::wrapexcept<boost::property_tree::json_parser::json_parser_error>::~wrapexcept()` | [389](389-FDEBUG.CPP.md) |
+| 1 (8) | 1 | function `non-virtual thunk to boost::wrapexcept<boost::property_tree::json_parser::json_parser_error>::~wrapexcept()` | [389](389-FDEBUG.CPP.md) |
+| 1 (8) | 2 | external `__ZNKSt13runtime_error4whatEv` |  |
+| 2 (80) | 0 | function `non-virtual thunk to boost::wrapexcept<boost::property_tree::json_parser::json_parser_error>::~wrapexcept()` | [389](389-FDEBUG.CPP.md) |
+| 2 (80) | 1 | function `non-virtual thunk to boost::wrapexcept<boost::property_tree::json_parser::json_parser_error>::~wrapexcept()` | [389](389-FDEBUG.CPP.md) |
+
+</details>
+### `boost::property_tree::xml_parser::xml_parser_error`
+
+Vtable `0x1029069c8`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `boost::property_tree::file_parser_error` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `boost::property_tree::file_parser_error::~file_parser_error()` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 1 | function `boost::property_tree::file_parser_error::~file_parser_error()` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 2 | external `__ZNKSt13runtime_error4whatEv` |  |
+
+</details>
+### `boost::property_tree::detail::rapidxml::parse_error`
+
+Vtable `0x1029069f0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `std::exception` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `CharEncodeException::~CharEncodeException()` | [148](148-TextEncoding.cpp.md) |
+| 0 (0) | 1 | function `CharEncodeException::~CharEncodeException()` | [148](148-TextEncoding.cpp.md) |
+| 0 (0) | 2 | function `boost::property_tree::detail::rapidxml::parse_error::what() const` | [538](538-ConfigFiles.cpp.md) |
+
+</details>
+### `boost::wrapexcept<boost::property_tree::ptree_bad_path>`
+
+Vtable `0x102906a78`, 120 bytes, 3 group(s), 9 slot(s). Typeinfo: multiple or virtual bases (3): `boost::exception_detail::clone_base` (public, offset 0), `boost::property_tree::ptree_bad_path` (public, offset 8), `boost::exception` (public, offset 32).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `boost::wrapexcept<boost::property_tree::ptree_bad_path>::clone() const` | [538](538-ConfigFiles.cpp.md) |
+| 0 (0) | 1 | function `boost::wrapexcept<boost::property_tree::ptree_bad_path>::rethrow() const` | [538](538-ConfigFiles.cpp.md) |
+| 0 (0) | 2 | function `boost::wrapexcept<boost::property_tree::ptree_bad_path>::~wrapexcept()` | [538](538-ConfigFiles.cpp.md) |
+| 0 (0) | 3 | function `boost::wrapexcept<boost::property_tree::ptree_bad_path>::~wrapexcept()` | [538](538-ConfigFiles.cpp.md) |
+| 1 (8) | 0 | function `non-virtual thunk to boost::wrapexcept<boost::property_tree::ptree_bad_path>::~wrapexcept()` | [538](538-ConfigFiles.cpp.md) |
+| 1 (8) | 1 | function `non-virtual thunk to boost::wrapexcept<boost::property_tree::ptree_bad_path>::~wrapexcept()` | [538](538-ConfigFiles.cpp.md) |
+| 1 (8) | 2 | external `__ZNKSt13runtime_error4whatEv` |  |
+| 2 (32) | 0 | function `non-virtual thunk to boost::wrapexcept<boost::property_tree::ptree_bad_path>::~wrapexcept()` | [538](538-ConfigFiles.cpp.md) |
+| 2 (32) | 1 | function `non-virtual thunk to boost::wrapexcept<boost::property_tree::ptree_bad_path>::~wrapexcept()` | [538](538-ConfigFiles.cpp.md) |
+
+</details>
+### `boost::property_tree::ptree_bad_path`
+
+Vtable `0x102906af0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `boost::property_tree::ptree_error` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `boost::property_tree::ptree_bad_path::~ptree_bad_path()` | [538](538-ConfigFiles.cpp.md) |
+| 0 (0) | 1 | function `boost::property_tree::ptree_bad_path::~ptree_bad_path()` | [538](538-ConfigFiles.cpp.md) |
+| 0 (0) | 2 | external `__ZNKSt13runtime_error4whatEv` |  |
+
+</details>
+### `boost::any::holder<boost::property_tree::string_path<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, boost::property_tree::id_translator<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>>>`
+
+Vtable `0x102906b18`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `boost::any::placeholder` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `boost::any::holder<boost::property_tree::string_path<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, boost::property_tree::id_translator<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>>>::~holder()` | [538](538-ConfigFiles.cpp.md) |
+| 0 (0) | 1 | function `boost::any::holder<boost::property_tree::string_path<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, boost::property_tree::id_translator<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>>>::~holder()` | [538](538-ConfigFiles.cpp.md) |
+| 0 (0) | 2 | function `boost::any::holder<boost::property_tree::string_path<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, boost::property_tree::id_translator<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>>>::type() const` | [538](538-ConfigFiles.cpp.md) |
+| 0 (0) | 3 | function `boost::any::holder<boost::property_tree::string_path<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, boost::property_tree::id_translator<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>>>::clone() const` | [538](538-ConfigFiles.cpp.md) |
+
+</details>

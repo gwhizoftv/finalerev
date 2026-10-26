@@ -13,6 +13,9 @@
 | Linkage | hidden 68, file-local 23 |
 | Main owners | `edlg` 31, (unqualified) 14, `ChangeNotesForNotationStylesIterator` 7, `edlg::SETSEL_DATA` 6, `GetPercussionNotesIterator` 6 |
 | Cold parts at the end of the code | 24 (920 bytes) |
+| Data placed here | 55 objects: file-local static 27, function-local static 1, global 2, guard variable 1, qualified variable 5, typeinfo 7, typeinfo name 5, vtable 7 |
+| Data bytes | 707 exact, plus at most 482 more |
+| Exception tables | 32 (3,916 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -116,7 +119,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b1708c` | 92 | cold clone | file-local | `edlg::AddArticulation(FINREGION const&, short) (.cold.1)`<br>part of `0x1006c594c` |
 | `0x100b170e8` | 36 | cold clone | file-local | `edlg::AddArticulation(FINREGION const&, short) (.cold.2)`<br>part of `0x1006c594c` |
@@ -142,3 +145,176 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b173b8` | 36 | cold clone | file-local | `edlg::GetCharForSelectedRadioButtonSMuFL(EDLG, short) (.cold.2)`<br>part of `0x1006d229c` |
 | `0x100b173dc` | 36 | cold clone | file-local | `edlg::GetCharForSelectedRadioButton(EDLG, short, bool) (.cold.1)`<br>part of `0x1006d2420` |
 | `0x100b17400` | 36 | cold clone | file-local | `edlg::GetCharForSelectedRadioButton(EDLG, short, bool) (.cold.2)`<br>part of `0x1006d2420` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10286db50` | ≤ 2 | `__TEXT,__const` | file-local static | file-local | `IDC_MMIT_MARKINGS` | used only by code in this file | 1 function (`edlg::FilterDlgBoxes::FilterDlgBoxes`) |  |
+| `0x10286db52` | ≤ 2 | `__TEXT,__const` | file-local static | file-local | `IDC_MMIT_TEXTITEMS` | used only by code in this file | 1 function (`edlg::FilterDlgBoxes::FilterDlgBoxes`) |  |
+| `0x10286db54` | ≤ 2 | `__TEXT,__const` | file-local static | file-local | `IDC_MMIT_SPECIAL` | used only by code in this file | 1 function (`edlg::FilterDlgBoxes::FilterDlgBoxes`) |  |
+| `0x10286db56` | ≤ 2 | `__TEXT,__const` | file-local static | file-local | `IDC_MMIT_MIDIDATA` | used only by code in this file | 1 function (`edlg::FilterDlgBoxes::FilterDlgBoxes`) |  |
+| `0x10286db58` | ≤ 2 | `__TEXT,__const` | file-local static | file-local | `IDC_MMIT_MEASURESTACK` | used only by code in this file | 1 function (`edlg::FilterDlgBoxes::FilterDlgBoxes`) |  |
+| `0x10286db5a` | 26 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for AddArticulationIterator` | most functions of `AddArticulationIterator` are here |  | `23AddArticulationIterator` |
+| `0x10286db74` | 17 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for IterateEntries` | lies between data placed in this file (other evidence, “most functions of `IterateEntries` are here”, pointed to range 72) |  | `14IterateEntries` |
+| `0x10286db85` | 36 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edlg::ChangeArticulationIterator` | most functions of `edlg::ChangeArticulationIterator` are here |  | `N4edlg26ChangeArticulationIteratorE` |
+| `0x10286dba9` | 39 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ChangeNotesForNotationStylesIterator` | most functions of `ChangeNotesForNotationStylesIterator` are here |  | `36ChangeNotesForNotationStylesIterator` |
+| `0x10286dbd0` | 29 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for GetPercussionNotesIterator` | most functions of `GetPercussionNotesIterator` are here |  | `26GetPercussionNotesIterator` |
+| `0x1028fa2e8` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for AddArticulationIterator` | used by code in this file only | 1 function (`edlg::AddArticData::DoAddArticulations`) | 1 group, 6 slots; see Classes |
+| `0x1028fa328` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for IterateEntries` | lies between data placed in this file (other evidence, “most functions of `IterateEntries` are here”, pointed to range 72) |  | no base |
+| `0x1028fa338` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for AddArticulationIterator` | most functions of `AddArticulationIterator` are here |  | single base: `IterateEntries` (public) |
+| `0x1028fa350` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edlg::ChangeArticulationIterator` | used by code in this file only | 1 function (`edlg::ChangeArticAssignData::DoChangeArticulations`) | 1 group, 6 slots; see Classes |
+| `0x1028fa390` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edlg::ChangeArticulationIterator` | most functions of `edlg::ChangeArticulationIterator` are here |  | single base: `IterateEntries` (public) |
+| `0x1028fa3a8` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ChangeNotesForNotationStylesIterator` | used by code in this file only | 4 functions (`ChangeNotesForNotationStyles`, `ChangeNotesForNotationStylesIterator::~ChangeNotesForNotationStylesIterator`, …) | 1 group, 6 slots; see Classes |
+| `0x1028fa3e8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ChangeNotesForNotationStylesIterator` | most functions of `ChangeNotesForNotationStylesIterator` are here |  | single base: `IterateEntries` (public) |
+| `0x1028fa400` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for GetPercussionNotesIterator` | used by code in this file only | 4 functions (`GetPercussionNotes`, `GetPercussionNotesIterator::~GetPercussionNotesIterator`, …) | 1 group, 6 slots; see Classes |
+| `0x1028fa440` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for GetPercussionNotesIterator` | most functions of `GetPercussionNotesIterator` are here |  | single base: `IterateEntries` (public) |
+| `0x1028fa458` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleTestChangeArticUtility_Swap_Stack_SlurAvoid_DeleteTest` | used by code in this file only | 1 function (`FinaleTestChangeArticUtility_Swap_Stack_SlurAvoid_DeleteTest::FinaleTestChangeArticUtility_Swap_Stack_SlurAvoid_DeleteTest`) | 1 group, 3 slots; see Classes |
+| `0x1028fa480` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleTestChangeArticUtility_Swap_Stack_SlurAvoid_DeleteTest` | lies between data placed in this file (other evidence, “most functions of `FinaleTestChangeArticUtility_Swap_Stack_SlurAvoid_DeleteTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x1028fa498` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleTestChangeArticUtility_PositioningTest` | used by code in this file only | 1 function (`FinaleTestChangeArticUtility_PositioningTest::FinaleTestChangeArticUtility_PositioningTest`) | 1 group, 3 slots; see Classes |
+| `0x1028fa4c0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleTestChangeArticUtility_PositioningTest` | lies between data placed in this file (other evidence, “most functions of `FinaleTestChangeArticUtility_PositioningTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x1028fa4d8` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for IterateEntries` | used by code in this file only | 12 functions (`edlg::AddArticData::DoAddArticulations`, `AddArticulationIterator::~AddArticulationIterator`, …) | 1 group, 6 slots; see Classes |
+| `0x1029591d8` | ≤ 8 | `__DATA,__data` | qualified variable | file-local | `edlg::IsDiatonic` | used only by code in this file | 2 functions (`edlg::ForcedTransposeDialog`, `edlg::TransposeDialog`): read 1 at +0x0; write 1 at +0x0 |  |
+| `0x102b7f060` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMBOXES.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7f070` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMBOXES.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7f080` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMBOXES.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7f090` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMBOXES.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7f0a0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMBOXES.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7f0b0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMBOXES.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7f0c0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMBOXES.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7f0d0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMBOXES.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7f0e0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMBOXES.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7f0f0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMBOXES.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7f100` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMBOXES.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7f110` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMBOXES.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7f120` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMBOXES.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7f130` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMBOXES.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7f140` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMBOXES.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7f150` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMBOXES.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7f160` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMBOXES.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7f170` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMBOXES.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7f180` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMBOXES.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7f190` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMBOXES.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7f1a0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMBOXES.CPP`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b7f1b0` | ≤ 26 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMBOXES.CPP`) | zero-filled |
+| `0x102b7f1ca` | ≤ 2 | `__DATA,__bss` | qualified variable | file-local | `edlg::TransposeSteps` | used only by code in this file | 2 functions (`edlg::ForcedTransposeDialog`, `edlg::TransposeDialog`): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+| `0x102b7f1cc` | ≤ 4 | `__DATA,__bss` | qualified variable | file-local | `edlg::TransposeKeep` | used only by code in this file | 2 functions (`edlg::ForcedTransposeDialog`, `edlg::TransposeDialog`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b7f1d0` | ≤ 24 | `__DATA,__bss` | qualified variable | file-local | `edlg::filterDlgBoxes` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMBOXES.CPP`) | zero-filled |
+| `0x102b7f1e8` | ≤ 4 | `__DATA,__bss` | qualified variable | file-local | `edlg::lowestFretToUse` | used only by code in this file | 1 function (`edlg::QueryLowestFretDialog`): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x102b7f1ec` | ≤ 12 | `__DATA,__bss` | function-local static | file-local | `edlg::PasteMultiple(EWND, bool)::dlgData` | static in `edlg::PasteMultiple(EWND, bool)` | 1 function (`edlg::PasteMultiple`): read 1 at +0x0; write 1 at +0x0; read 1 at +0x1; write 1 at +0x1; read 2 at +0x2; write 2 at +0x2; … | zero-filled |
+| `0x102b7f1f8` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for edlg::PasteMultiple(EWND, bool)::dlgData` | static in `edlg::PasteMultiple(EWND, bool)` | 1 function (`edlg::PasteMultiple`) | zero-filled |
+| `0x102bc3b48` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleTestChangeArticUtility_Swap_Stack_SlurAvoid_DeleteInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_MMBOXES.CPP`) | zero-filled |
+| `0x102bc3b60` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleTestChangeArticUtility_PositioningInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_MMBOXES.CPP`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `AddArticulationIterator`
+
+Vtable `0x1028fa2e8`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `IterateEntries` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AddArticulationIterator::~AddArticulationIterator()` | [403](403-MMBOXES.CPP.md) |
+| 0 (0) | 1 | function `AddArticulationIterator::~AddArticulationIterator()` | [403](403-MMBOXES.CPP.md) |
+| 0 (0) | 2 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 3 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 4 | function `AddArticulationIterator::ForEachEntry()` | [403](403-MMBOXES.CPP.md) |
+| 0 (0) | 5 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `edlg::ChangeArticulationIterator`
+
+Vtable `0x1028fa350`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `IterateEntries` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AddArticulationIterator::~AddArticulationIterator()` | [403](403-MMBOXES.CPP.md) |
+| 0 (0) | 1 | function `AddArticulationIterator::~AddArticulationIterator()` | [403](403-MMBOXES.CPP.md) |
+| 0 (0) | 2 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 3 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 4 | function `edlg::ChangeArticulationIterator::ForEachEntry()` | [403](403-MMBOXES.CPP.md) |
+| 0 (0) | 5 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `ChangeNotesForNotationStylesIterator`
+
+Vtable `0x1028fa3a8`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `IterateEntries` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `ChangeNotesForNotationStylesIterator::~ChangeNotesForNotationStylesIterator()` | [403](403-MMBOXES.CPP.md) |
+| 0 (0) | 1 | function `ChangeNotesForNotationStylesIterator::~ChangeNotesForNotationStylesIterator()` | [403](403-MMBOXES.CPP.md) |
+| 0 (0) | 2 | function `ChangeNotesForNotationStylesIterator::ForEachInstMeas()` | [403](403-MMBOXES.CPP.md) |
+| 0 (0) | 3 | function `ChangeNotesForNotationStylesIterator::EndForEachInstMeas()` | [403](403-MMBOXES.CPP.md) |
+| 0 (0) | 4 | function `ChangeNotesForNotationStylesIterator::ForEachEntry()` | [403](403-MMBOXES.CPP.md) |
+| 0 (0) | 5 | function `ChangeNotesForNotationStylesIterator::EndForEachLayer()` | [403](403-MMBOXES.CPP.md) |
+
+</details>
+### `GetPercussionNotesIterator`
+
+Vtable `0x1028fa400`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `IterateEntries` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `GetPercussionNotesIterator::~GetPercussionNotesIterator()` | [403](403-MMBOXES.CPP.md) |
+| 0 (0) | 1 | function `GetPercussionNotesIterator::~GetPercussionNotesIterator()` | [403](403-MMBOXES.CPP.md) |
+| 0 (0) | 2 | function `GetPercussionNotesIterator::ForEachInstMeas()` | [403](403-MMBOXES.CPP.md) |
+| 0 (0) | 3 | function `GetPercussionNotesIterator::EndForEachInstMeas()` | [403](403-MMBOXES.CPP.md) |
+| 0 (0) | 4 | function `GetPercussionNotesIterator::ForEachEntry()` | [403](403-MMBOXES.CPP.md) |
+| 0 (0) | 5 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `FinaleTestChangeArticUtility_Swap_Stack_SlurAvoid_DeleteTest`
+
+Vtable `0x1028fa458`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleTestChangeArticUtility_Swap_Stack_SlurAvoid_DeleteTest::run(TestResult&)` | [403](403-MMBOXES.CPP.md) |
+
+</details>
+### `FinaleTestChangeArticUtility_PositioningTest`
+
+Vtable `0x1028fa498`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleTestChangeArticUtility_PositioningTest::run(TestResult&)` | [403](403-MMBOXES.CPP.md) |
+
+</details>
+### `IterateEntries`
+
+Vtable `0x1028fa4d8`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `CommandOptionInterface<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::~CommandOptionInterface()` | [635](635-after-last-initializer.md) |
+| 0 (0) | 1 | function `CommandOptionInterface<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::~CommandOptionInterface()` | [635](635-after-last-initializer.md) |
+| 0 (0) | 2 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 3 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 4 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 5 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>

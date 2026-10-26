@@ -13,6 +13,9 @@
 | Linkage | hidden 214, file-local 22 |
 | Main owners | `MeasNumbRegion` 37, `ScoreManagerInstrumentsViewMac` 30, `edb` 24, `MeasNumbIndivPos` 22, (unqualified) 20 |
 | Cold parts at the end of the code | 7 (220 bytes) |
+| Data placed here | 48 objects: file-local static 22, qualified variable 4, typeinfo 9, typeinfo name 8, vtable 5 |
+| Data bytes | 1,021 exact, plus at most 454 more |
+| Exception tables | 42 (1,844 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -261,7 +264,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b18358` | 36 | cold clone | file-local | `MeasNumbRegion::ResetMeasNumbRegion() (.cold.1)`<br>part of `0x10075d50c` |
 | `0x100b1837c` | 36 | cold clone | file-local | `MeasNumbRegion::ResetMeasNumbRegion() (.cold.2)`<br>part of `0x10075d50c` |
@@ -270,3 +273,169 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b183c8` | 4 | cold clone | file-local | `std::__1::vector<MeasNumbRegion, std::__1::allocator<MeasNumbRegion>>::insert(std::__1::__wrap_iter<MeasNumbRegion const*>, MeasNumbRegion const&) (.cold.1)`<br>part of `0x100763764` |
 | `0x100b183cc` | 52 | cold clone | file-local | `ScoreManagerInstrumentsViewMac::ResyncScoreOrderPopup() (.cold.1)`<br>part of `0x100766f20` |
 | `0x100b18400` | 52 | cold clone | file-local | `ScoreManagerInstrumentsViewMac::ResyncScoreOrderPopup() (.cold.2)`<br>part of `0x100766f20` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10286f840` | ≤ 84 | `__TEXT,__const` | qualified variable | file-local | `std::__1::piecewise_construct` | used only by code in this file | 11 functions (`PasteRangeChecker::SaveUUIDForSourceStaff`, `PasteRangeChecker::SaveDestStaffForSourceStaff`, …): read 8 at +0x8; read 8 at +0x10 |  |
+| `0x10286f894` | ≤ 2 | `__TEXT,__const` | qualified variable | hidden | `MeasNumbIndivPos::kPhysInciPerLogInci` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 387) | 2 functions (`MeasNumbIndivPos::LoadMask`, `MeasNumbIndivPos::CreateMeasNumbIndivPos`): read 2 at +0x0 |  |
+| `0x10286f896` | 21 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for MeasNumbRegionList` | most functions of `MeasNumbRegionList` are here |  | `18MeasNumbRegionList` |
+| `0x10286f8ab` | 27 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for MeasNumbRegionListEditor` | most functions of `MeasNumbRegionListEditor` are here |  | `24MeasNumbRegionListEditor` |
+| `0x10286f8c6` | 30 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ScoreManagerFileInfoViewMac` | most functions of `ScoreManagerFileInfoViewMac` are here |  | `27ScoreManagerFileInfoViewMac` |
+| `0x10286f8e4` | 27 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ScoreManagerFileInfoView` | lies between data placed in this file (other evidence, “most functions of `ScoreManagerFileInfoView` are here”, pointed to range 133) |  | `24ScoreManagerFileInfoView` |
+| `0x10286f8ff` | 74 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for MVCViewBase<ScoreManagerFileInfoView, ScoreManagerFileInfoController>` | lies between data placed in this file |  | `11MVCViewBaseI24ScoreManagerFileInfoView30ScoreManagerFileIn` |
+| `0x10286f949` | 33 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ScoreManagerInstrumentsViewMac` | most functions of `ScoreManagerInstrumentsViewMac` are here |  | `30ScoreManagerInstrumentsViewMac` |
+| `0x10286f96a` | 22 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ScoreManagerViewMac` | most functions of `ScoreManagerViewMac` are here |  | `19ScoreManagerViewMac` |
+| `0x10286f980` | 19 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ScoreManagerView` | most functions of `ScoreManagerView` are here |  | `16ScoreManagerView` |
+| `0x1028fdaa8` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for MeasNumbRegionList` | virtual functions of `MeasNumbRegionList` are in this file | 14 functions (`ftool::MeasureTool::DoMouseClickHandler`, `ftool::MeasureTool::DoMenuHandler`, …) | 1 group, 3 slots; see Classes |
+| `0x1028fdad0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for MeasNumbRegionListEditor` | virtual functions of `MeasNumbRegionListEditor` are in this file | 7 functions (`SetPickup`, `InitNewFinaleDocument`, …) | 1 group, 3 slots; see Classes |
+| `0x1028fdaf8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for MeasNumbRegionList` | most functions of `MeasNumbRegionList` are here |  | no base |
+| `0x1028fdb08` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for MeasNumbRegionListEditor` | most functions of `MeasNumbRegionListEditor` are here |  | single base: `MeasNumbRegionList` (public) |
+| `0x1028fdb20` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ScoreManagerFileInfoViewMac` | used by code in this file only | 2 functions (`ScoreManagerFileInfoViewMac::~ScoreManagerFileInfoViewMac`, `ScoreManagerViewMac::ScoreManagerViewMac`) | 1 group, 5 slots; see Classes |
+| `0x1028fdb58` | 248 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ScoreManagerInstrumentsViewMac` | used by code in this file only | 2 functions (`ScoreManagerInstrumentsViewMac::ScoreManagerInstrumentsViewMac`, `ScoreManagerInstrumentsViewMac::~ScoreManagerInstrumentsViewMac`) | 1 group, 29 slots; see Classes |
+| `0x1028fdc50` | 144 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ScoreManagerViewMac` | used by code in this file only | 2 functions (`ScoreManagerViewMac::ScoreManagerViewMac`, `ScoreManagerViewMac::~ScoreManagerViewMac`) | 1 group, 16 slots; see Classes |
+| `0x1028fdce0` | 40 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for MVCViewBase<ScoreManagerFileInfoView, ScoreManagerFileInfoController>` | lies between data placed in this file |  | multiple or virtual bases (1): `boost::noncopyable_::noncopyable` (non-public, offset 0) |
+| `0x1028fdd08` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ScoreManagerFileInfoView` | lies between data placed in this file (other evidence, “most functions of `ScoreManagerFileInfoView` are here”, pointed to range 133) |  | single base: `MVCViewBase<ScoreManagerFileInfoView, ScoreManagerFileInfoController>` (public) |
+| `0x1028fdd20` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ScoreManagerFileInfoViewMac` | most functions of `ScoreManagerFileInfoViewMac` are here |  | single base: `ScoreManagerFileInfoView` (public) |
+| `0x1028fdd38` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ScoreManagerInstrumentsViewMac` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 585) | 1 function (`-[ScoreManagerDlgMacController windowWillClose:]`) | single base: `ScoreManagerInstrumentsView` (public) |
+| `0x1028fdd50` | 40 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for MVCViewBase<ScoreManagerView, ScoreManagerController>` | lies between data placed in this file |  | multiple or virtual bases (1): `boost::noncopyable_::noncopyable` (non-public, offset 0) |
+| `0x1028fdd78` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ScoreManagerView` | most functions of `ScoreManagerView` are here |  | single base: `MVCViewBase<ScoreManagerView, ScoreManagerController>` (public) |
+| `0x1028fdd90` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ScoreManagerViewMac` | most functions of `ScoreManagerViewMac` are here |  | single base: `ScoreManagerView` (public) |
+| `0x102959570` | ≤ 2 | `__DATA,__data` | qualified variable | file-local | `edlg::LyShiftMode` | used only by code in this file | 2 functions (`edlg::ShiftLyricsDlg`, `GetLyricShiftMode`): read 2 at +0x0; write 2 at +0x0 |  |
+| `0x102959572` | ≤ 6 | `__DATA,__data` | qualified variable | file-local | `edlg::LyShiftDir` | used only by code in this file | 2 functions (`edlg::ShiftLyricsDlg`, `IsLyricShiftDirectionForward`): read 2 at +0x0; write 2 at +0x0 |  |
+| `0x102b8d548` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerViewMac.mm`) | zero-filled |
+| `0x102b8d560` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerViewMac.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d570` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerViewMac.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d580` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerViewMac.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d590` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerViewMac.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d5a0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerViewMac.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d5b0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerViewMac.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d5c0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerViewMac.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d5d0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerViewMac.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d5e0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerViewMac.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d5f0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerViewMac.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d600` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerViewMac.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d610` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerViewMac.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d620` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerViewMac.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d630` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerViewMac.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d640` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerViewMac.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d650` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerViewMac.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d660` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerViewMac.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d670` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerViewMac.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d680` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerViewMac.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d690` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerViewMac.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d6a0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerViewMac.mm`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `MeasNumbRegionList`
+
+Vtable `0x1028fdaa8`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `MeasNumbRegionList::~MeasNumbRegionList()` | [442](442-ScoreManagerViewMac.mm.md) |
+| 0 (0) | 1 | function `MeasNumbRegionList::~MeasNumbRegionList()` | [442](442-ScoreManagerViewMac.mm.md) |
+| 0 (0) | 2 | function `MeasNumbRegionList::LoadMeasNumbRegionList(short, bool)` | [442](442-ScoreManagerViewMac.mm.md) |
+
+</details>
+### `MeasNumbRegionListEditor`
+
+Vtable `0x1028fdad0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `MeasNumbRegionList` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `MeasNumbRegionListEditor::~MeasNumbRegionListEditor()` | [442](442-ScoreManagerViewMac.mm.md) |
+| 0 (0) | 1 | function `MeasNumbRegionListEditor::~MeasNumbRegionListEditor()` | [442](442-ScoreManagerViewMac.mm.md) |
+| 0 (0) | 2 | function `MeasNumbRegionListEditor::LoadMeasNumbRegionList(short, bool)` | [442](442-ScoreManagerViewMac.mm.md) |
+
+</details>
+### `ScoreManagerFileInfoViewMac`
+
+Vtable `0x1028fdb20`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `ScoreManagerFileInfoView` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `ScoreManagerFileInfoViewMac::~ScoreManagerFileInfoViewMac()` | [442](442-ScoreManagerViewMac.mm.md) |
+| 0 (0) | 1 | function `ScoreManagerFileInfoViewMac::~ScoreManagerFileInfoViewMac()` | [442](442-ScoreManagerViewMac.mm.md) |
+| 0 (0) | 2 | function `ScoreManagerFileInfoViewMac::SetFileInfoStrings(FileInfoStrings const&)` | [442](442-ScoreManagerViewMac.mm.md) |
+| 0 (0) | 3 | function `ScoreManagerFileInfoViewMac::GetFileInfoStrings(FileInfoStrings&)` | [442](442-ScoreManagerViewMac.mm.md) |
+| 0 (0) | 4 | function `ScoreManagerFileInfoViewMac::UpdateControlsForPlayState()` | [442](442-ScoreManagerViewMac.mm.md) |
+
+</details>
+### `ScoreManagerInstrumentsViewMac`
+
+Vtable `0x1028fdb58`, 248 bytes, 1 group(s), 29 slot(s). Typeinfo: single base: `ScoreManagerInstrumentsView` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `ScoreManagerInstrumentsViewMac::~ScoreManagerInstrumentsViewMac()` | [442](442-ScoreManagerViewMac.mm.md) |
+| 0 (0) | 1 | function `ScoreManagerInstrumentsViewMac::~ScoreManagerInstrumentsViewMac()` | [442](442-ScoreManagerViewMac.mm.md) |
+| 0 (0) | 2 | function `ScoreManagerInstrumentsViewMac::RebuildInstrumentList(PlaybackSoundsUpdateType, bool)` | [442](442-ScoreManagerViewMac.mm.md) |
+| 0 (0) | 3 | function `ScoreManagerInstrumentsViewMac::ResyncScoreOrderPopup()` | [442](442-ScoreManagerViewMac.mm.md) |
+| 0 (0) | 4 | function `ScoreManagerInstrumentsViewMac::GetTreeNodeForRow(int)` | [442](442-ScoreManagerViewMac.mm.md) |
+| 0 (0) | 5 | function `ScoreManagerInstrumentsViewMac::RefreshClefs()` | [442](442-ScoreManagerViewMac.mm.md) |
+| 0 (0) | 6 | function `ScoreManagerInstrumentsViewMac::RefreshForMIDIOutputDevicesChange()` | [442](442-ScoreManagerViewMac.mm.md) |
+| 0 (0) | 7 | function `ScoreManagerInstrumentsViewMac::RefreshForSplitTypeChange()` | [442](442-ScoreManagerViewMac.mm.md) |
+| 0 (0) | 8 | function `ScoreManagerInstrumentsViewMac::SyncToVirtInstState()` | [442](442-ScoreManagerViewMac.mm.md) |
+| 0 (0) | 9 | function `ScoreManagerInstrumentsViewMac::AddScoreOrderToMenu(FinString const&, int)` | [442](442-ScoreManagerViewMac.mm.md) |
+| 0 (0) | 10 | function `ScoreManagerInstrumentsViewMac::AreBankChannelColumnsVisible() const` | [442](442-ScoreManagerViewMac.mm.md) |
+| 0 (0) | 11 | function `ScoreManagerInstrumentsViewMac::SaveColumnPreferences() const` | [442](442-ScoreManagerViewMac.mm.md) |
+| 0 (0) | 12 | function `ScoreManagerInstrumentsViewMac::SelectStaff(short)` | [442](442-ScoreManagerViewMac.mm.md) |
+| 0 (0) | 13 | function `ScoreManagerInstrumentsViewMac::UpdateControlsForPlayState()` | [442](442-ScoreManagerViewMac.mm.md) |
+| 0 (0) | 14 | function `ScoreManagerInstrumentsViewMac::UpdateChangeMute(short, short)` | [442](442-ScoreManagerViewMac.mm.md) |
+| 0 (0) | 15 | function `ScoreManagerInstrumentsViewMac::UpdateChangeSolo(short, short)` | [442](442-ScoreManagerViewMac.mm.md) |
+| 0 (0) | 16 | function `ScoreManagerInstrumentsViewMac::UpdateChangeRecord(short, short)` | [442](442-ScoreManagerViewMac.mm.md) |
+| 0 (0) | 17 | function `ScoreManagerInstrumentsViewMac::UpdateChangeChannelSpec(short, short)` | [442](442-ScoreManagerViewMac.mm.md) |
+| 0 (0) | 18 | function `ScoreManagerInstrumentsView::CanUpdateUI() const` | [86](086-ScoreManagerInstrumentsView.cpp.md) |
+| 0 (0) | 19 | function `ScoreManagerInstrumentsViewMac::ClearInstrumentList()` | [442](442-ScoreManagerViewMac.mm.md) |
+| 0 (0) | 20 | function `ScoreManagerInstrumentsViewMac::TreeUpdated(ScoreManagerTreeNode const*)` | [442](442-ScoreManagerViewMac.mm.md) |
+| 0 (0) | 21 | function `ScoreManagerInstrumentsViewMac::ShowInsertDeleteColumns(bool)` | [442](442-ScoreManagerViewMac.mm.md) |
+| 0 (0) | 22 | function `ScoreManagerInstrumentsViewMac::RefreshInstrumentAttributeControls(FCInstAttsForView)` | [442](442-ScoreManagerViewMac.mm.md) |
+| 0 (0) | 23 | function `ScoreManagerInstrumentsViewMac::EnableAttributeControls(bool, bool)` | [442](442-ScoreManagerViewMac.mm.md) |
+| 0 (0) | 24 | function `ScoreManagerInstrumentsViewMac::GetSelectedRow()` | [442](442-ScoreManagerViewMac.mm.md) |
+| 0 (0) | 25 | function `ScoreManagerInstrumentsViewMac::SetSelectedRow(short)` | [442](442-ScoreManagerViewMac.mm.md) |
+| 0 (0) | 26 | function `ScoreManagerInstrumentsView::GetTopIndex(int&)` | [86](086-ScoreManagerInstrumentsView.cpp.md) |
+| 0 (0) | 27 | function `ScoreManagerInstrumentsView::SetTopIndex(int)` | [86](086-ScoreManagerInstrumentsView.cpp.md) |
+| 0 (0) | 28 | function `ScoreManagerInstrumentsViewMac::GetDisplayName(bool) const` | [442](442-ScoreManagerViewMac.mm.md) |
+
+</details>
+### `ScoreManagerViewMac`
+
+Vtable `0x1028fdc50`, 144 bytes, 1 group(s), 16 slot(s). Typeinfo: single base: `ScoreManagerView` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `ScoreManagerViewMac::~ScoreManagerViewMac()` | [442](442-ScoreManagerViewMac.mm.md) |
+| 0 (0) | 1 | function `ScoreManagerViewMac::~ScoreManagerViewMac()` | [442](442-ScoreManagerViewMac.mm.md) |
+| 0 (0) | 2 | function `ScoreManagerViewMac::FileInfoView()` | [442](442-ScoreManagerViewMac.mm.md) |
+| 0 (0) | 3 | function `ScoreManagerViewMac::InstrumentsView()` | [442](442-ScoreManagerViewMac.mm.md) |
+| 0 (0) | 4 | function `ScoreManagerViewMac::FileInfoView()` | [442](442-ScoreManagerViewMac.mm.md) |
+| 0 (0) | 5 | function `ScoreManagerViewMac::InstrumentsView()` | [442](442-ScoreManagerViewMac.mm.md) |
+| 0 (0) | 6 | function `ScoreManagerViewMac::Initialize()` | [442](442-ScoreManagerViewMac.mm.md) |
+| 0 (0) | 7 | function `ScoreManagerViewMac::OnViewReady()` | [442](442-ScoreManagerViewMac.mm.md) |
+| 0 (0) | 8 | function `ScoreManagerView::ToggleVisibility()` | [442](442-ScoreManagerViewMac.mm.md) |
+| 0 (0) | 9 | function `ScoreManagerViewMac::SetVisible(bool, bool)` | [442](442-ScoreManagerViewMac.mm.md) |
+| 0 (0) | 10 | function `ScoreManagerViewMac::IsVisible() const` | [442](442-ScoreManagerViewMac.mm.md) |
+| 0 (0) | 11 | function `ScoreManagerViewMac::SetActiveTabIndex(int)` | [442](442-ScoreManagerViewMac.mm.md) |
+| 0 (0) | 12 | function `ScoreManagerViewMac::GetActiveTabIndex() const` | [442](442-ScoreManagerViewMac.mm.md) |
+| 0 (0) | 13 | function `ScoreManagerViewMac::SetScoreManagerRect(EHRECT const&)` | [442](442-ScoreManagerViewMac.mm.md) |
+| 0 (0) | 14 | function `ScoreManagerViewMac::GetScoreManagerRect() const` | [442](442-ScoreManagerViewMac.mm.md) |
+| 0 (0) | 15 | function `ScoreManagerViewMac::SaveScoreManagerPosition() const` | [442](442-ScoreManagerViewMac.mm.md) |
+
+</details>

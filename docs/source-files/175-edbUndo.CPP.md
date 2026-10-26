@@ -13,6 +13,9 @@
 | Linkage | hidden 372, file-local 5 |
 | Main owners | `edb::UndoTransactionList` 40, `edb::OtherUndoRecordList` 17, `edb::DetailUndoRecordList` 17, `edb::EntryUndoRecordList` 17, `edb::TextUndoRecordList` 17 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 118 objects: file-local static 22, qualified variable 4, typeinfo 31, typeinfo name 30, vtable 31 |
+| Data bytes | 3,719 exact, plus at most 380 more |
+| Exception tables | 79 (1,732 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -397,3 +400,594 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x100322d34` | 124 | library | hidden | `std::__1::vector<edb::SpecialEditUndoRecord, std::__1::allocator<edb::SpecialEditUndoRecord>>::resize(unsigned long)` |
 | `0x100322db0` | 372 | library | hidden | `std::__1::vector<edb::SpecialEditUndoRecord, std::__1::allocator<edb::SpecialEditUndoRecord>>::__append(unsigned long)` |
 | `0x100322f24` | 592 | static initializer | file-local | `__GLOBAL__sub_I_edbUndo.CPP` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1028609f1` | 28 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edb::OtherUndoRecordList` | most functions of `edb::OtherUndoRecordList` are here |  | `N3edb19OtherUndoRecordListE` |
+| `0x102860a0d` | 55 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FINLIST<FinStrictSmartPtr<edb::OtherUndoRecord>>` | most functions of `FINLIST<FinStrictSmartPtr<edb::OtherUndoRecord>>` are here |  | `7FINLISTI17FinStrictSmartPtrIN3edb15OtherUndoRecordEEE` |
+| `0x102860a44` | 29 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edb::DetailUndoRecordList` | most functions of `edb::DetailUndoRecordList` are here |  | `N3edb20DetailUndoRecordListE` |
+| `0x102860a61` | 56 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FINLIST<FinStrictSmartPtr<edb::DetailUndoRecord>>` | most functions of `FINLIST<FinStrictSmartPtr<edb::DetailUndoRecord>>` are here |  | `7FINLISTI17FinStrictSmartPtrIN3edb16DetailUndoRecordEEE` |
+| `0x102860a99` | 28 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edb::EntryUndoRecordList` | most functions of `edb::EntryUndoRecordList` are here |  | `N3edb19EntryUndoRecordListE` |
+| `0x102860ab5` | 55 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FINLIST<FinStrictSmartPtr<edb::EntryUndoRecord>>` | most functions of `FINLIST<FinStrictSmartPtr<edb::EntryUndoRecord>>` are here |  | `7FINLISTI17FinStrictSmartPtrIN3edb15EntryUndoRecordEEE` |
+| `0x102860aec` | 27 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edb::TextUndoRecordList` | most functions of `edb::TextUndoRecordList` are here |  | `N3edb18TextUndoRecordListE` |
+| `0x102860b07` | 54 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FINLIST<FinStrictSmartPtr<edb::TextUndoRecord>>` | most functions of `FINLIST<FinStrictSmartPtr<edb::TextUndoRecord>>` are here |  | `7FINLISTI17FinStrictSmartPtrIN3edb14TextUndoRecordEEE` |
+| `0x102860b3d` | 34 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edb::SpecialEditUndoRecordList` | most functions of `edb::SpecialEditUndoRecordList` are here |  | `N3edb25SpecialEditUndoRecordListE` |
+| `0x102860b5f` | 42 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<edb::SpecialEditUndoRecord>` | most functions of `FinVector<edb::SpecialEditUndoRecord>` are here |  | `9FinVectorIN3edb21SpecialEditUndoRecordEE` |
+| `0x102860b89` | 19 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edb::UndoHeader` | most functions of `edb::UndoHeader` are here |  | `N3edb10UndoHeaderE` |
+| `0x102860b9c` | 28 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edb::UndoTransactionList` | most functions of `edb::UndoTransactionList` are here |  | `N3edb19UndoTransactionListE` |
+| `0x102860bb8` | 36 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<edb::UndoTransaction>` | most functions of `FinVector<edb::UndoTransaction>` are here |  | `9FinVectorIN3edb15UndoTransactionEE` |
+| `0x102860bdc` | 24 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edb::UndoTransaction` | most functions of `edb::UndoTransaction` are here |  | `N3edb15UndoTransactionE` |
+| `0x102860bf4` | 24 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edb::OtherUndoRecord` | most functions of `edb::OtherUndoRecord` are here |  | `N3edb15OtherUndoRecordE` |
+| `0x102860c0c` | 25 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edb::DetailUndoRecord` | most functions of `edb::DetailUndoRecord` are here |  | `N3edb16DetailUndoRecordE` |
+| `0x102860c25` | 24 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edb::EntryUndoRecord` | most functions of `edb::EntryUndoRecord` are here |  | `N3edb15EntryUndoRecordE` |
+| `0x102860c3d` | 23 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edb::TextUndoRecord` | most functions of `edb::TextUndoRecord` are here |  | `N3edb14TextUndoRecordE` |
+| `0x102860c54` | 30 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edb::GraphicUndoRecordList` | most functions of `edb::GraphicUndoRecordList` are here |  | `N3edb21GraphicUndoRecordListE` |
+| `0x102860c72` | 41 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<edb::GraphicUndoRecordPtr>` | most functions of `FinVector<edb::GraphicUndoRecordPtr>` are here |  | `9FinVectorIN3edb20GraphicUndoRecordPtrEE` |
+| `0x102860c9b` | 29 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edb::PresetUndoRecordList` | most functions of `edb::PresetUndoRecordList` are here |  | `N3edb20PresetUndoRecordListE` |
+| `0x102860cb8` | 40 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<edb::PresetUndoRecordPtr>` | most functions of `FinVector<edb::PresetUndoRecordPtr>` are here |  | `9FinVectorIN3edb19PresetUndoRecordPtrEE` |
+| `0x102860ce0` | 45 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinStrictSmartPtr<edb::OtherUndoRecord>` | most functions of `FinStrictSmartPtr<edb::OtherUndoRecord>` are here |  | `17FinStrictSmartPtrIN3edb15OtherUndoRecordEE` |
+| `0x102860d0d` | 39 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinSmartPtr<edb::OtherUndoRecord>` | most functions of `FinSmartPtr<edb::OtherUndoRecord>` are here |  | `11FinSmartPtrIN3edb15OtherUndoRecordEE` |
+| `0x102860d34` | 46 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinStrictSmartPtr<edb::DetailUndoRecord>` | most functions of `FinStrictSmartPtr<edb::DetailUndoRecord>` are here |  | `17FinStrictSmartPtrIN3edb16DetailUndoRecordEE` |
+| `0x102860d62` | 40 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinSmartPtr<edb::DetailUndoRecord>` | most functions of `FinSmartPtr<edb::DetailUndoRecord>` are here |  | `11FinSmartPtrIN3edb16DetailUndoRecordEE` |
+| `0x102860d8a` | 45 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinStrictSmartPtr<edb::EntryUndoRecord>` | most functions of `FinStrictSmartPtr<edb::EntryUndoRecord>` are here |  | `17FinStrictSmartPtrIN3edb15EntryUndoRecordEE` |
+| `0x102860db7` | 39 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinSmartPtr<edb::EntryUndoRecord>` | most functions of `FinSmartPtr<edb::EntryUndoRecord>` are here |  | `11FinSmartPtrIN3edb15EntryUndoRecordEE` |
+| `0x102860dde` | 44 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinStrictSmartPtr<edb::TextUndoRecord>` | most functions of `FinStrictSmartPtr<edb::TextUndoRecord>` are here |  | `17FinStrictSmartPtrIN3edb14TextUndoRecordEE` |
+| `0x102860e0a` | 38 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinSmartPtr<edb::TextUndoRecord>` | most functions of `FinSmartPtr<edb::TextUndoRecord>` are here |  | `11FinSmartPtrIN3edb14TextUndoRecordEE` |
+| `0x1028e1828` | 136 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edb::UndoTransactionList` | used by code in this file only | 2 functions (`edb::UndoTransactionList::UndoTransactionList`, `edb::UndoTransactionList::UndoTransactionList`) | 2 groups, 13 slots; see Classes |
+| `0x1028e18b0` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edb::UndoHeader` | virtual functions of `edb::UndoHeader` are in this file | 27 functions (`-[FCFinaleUndoManager undoActionName]`, `-[FCFinaleUndoManager redoActionName]`, …) | 1 group, 2 slots; see Classes |
+| `0x1028e18d0` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edb::UndoTransaction` | used by code in this file only | 3 functions (`edb::UndoTransaction::UndoTransaction`, `edb::UndoTransaction::~UndoTransaction`, …) | 1 group, 6 slots; see Classes |
+| `0x1028e1910` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edb::OtherUndoRecord` | used by code in this file only | 4 functions (`edb::OtherUndoRecordList::LogEditOther`, `edb::OtherUndoRecord::OtherUndoRecord`, …) | 1 group, 2 slots; see Classes |
+| `0x1028e1930` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edb::DetailUndoRecord` | used by code in this file only | 5 functions (`edb::DetailUndoRecordList::LogEditDetail`, `edb::DetailUndoRecordList::LogEditDetail`, …) | 1 group, 2 slots; see Classes |
+| `0x1028e1950` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edb::EntryUndoRecord` | used by code in this file only | 6 functions (`edb::EntryUndoRecordList::LogEditEntry`, `edb::EntryUndoRecord::~EntryUndoRecord`, …) | 1 group, 2 slots; see Classes |
+| `0x1028e1970` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edb::TextUndoRecord` | used by code in this file only | 6 functions (`edb::TextUndoRecordList::LogEditText`, `edb::TextUndoRecord::~TextUndoRecord`, …) | 1 group, 2 slots; see Classes |
+| `0x1028e1990` | 136 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edb::SpecialEditUndoRecordList` | used by code in this file only | 2 functions (`edb::UndoTransaction::UndoTransaction`, `edb::UndoTransaction::UndoTransaction`) | 2 groups, 13 slots; see Classes |
+| `0x1028e1a18` | 144 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edb::OtherUndoRecordList` | used by code in this file only | 2 functions (`edb::UndoTransaction::UndoTransaction`, `edb::UndoTransaction::UndoTransaction`) | 2 groups, 14 slots; see Classes |
+| `0x1028e1aa8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FINLIST<FinStrictSmartPtr<edb::OtherUndoRecord>>` | most functions of `FINLIST<FinStrictSmartPtr<edb::OtherUndoRecord>>` are here |  | single base: `FINLIST_BASE` (public) |
+| `0x1028e1ac0` | 56 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edb::OtherUndoRecordList` | most functions of `edb::OtherUndoRecordList` are here |  | multiple or virtual bases (2): `FINLIST<FinStrictSmartPtr<edb::OtherUndoRecord>>` (public, offset 0), `edb::eDatabaseObject` (public, offset 24) |
+| `0x1028e1af8` | 144 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edb::DetailUndoRecordList` | used by code in this file only | 2 functions (`edb::UndoTransaction::UndoTransaction`, `edb::UndoTransaction::UndoTransaction`) | 2 groups, 14 slots; see Classes |
+| `0x1028e1b88` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FINLIST<FinStrictSmartPtr<edb::DetailUndoRecord>>` | most functions of `FINLIST<FinStrictSmartPtr<edb::DetailUndoRecord>>` are here |  | single base: `FINLIST_BASE` (public) |
+| `0x1028e1ba0` | 56 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edb::DetailUndoRecordList` | most functions of `edb::DetailUndoRecordList` are here |  | multiple or virtual bases (2): `FINLIST<FinStrictSmartPtr<edb::DetailUndoRecord>>` (public, offset 0), `edb::eDatabaseObject` (public, offset 24) |
+| `0x1028e1bd8` | 144 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edb::EntryUndoRecordList` | used by code in this file only | 2 functions (`edb::UndoTransaction::UndoTransaction`, `edb::UndoTransaction::UndoTransaction`) | 2 groups, 14 slots; see Classes |
+| `0x1028e1c68` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FINLIST<FinStrictSmartPtr<edb::EntryUndoRecord>>` | most functions of `FINLIST<FinStrictSmartPtr<edb::EntryUndoRecord>>` are here |  | single base: `FINLIST_BASE` (public) |
+| `0x1028e1c80` | 56 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edb::EntryUndoRecordList` | most functions of `edb::EntryUndoRecordList` are here |  | multiple or virtual bases (2): `FINLIST<FinStrictSmartPtr<edb::EntryUndoRecord>>` (public, offset 0), `edb::eDatabaseObject` (public, offset 24) |
+| `0x1028e1cb8` | 144 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edb::TextUndoRecordList` | used by code in this file only | 2 functions (`edb::UndoTransaction::UndoTransaction`, `edb::UndoTransaction::UndoTransaction`) | 2 groups, 14 slots; see Classes |
+| `0x1028e1d48` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FINLIST<FinStrictSmartPtr<edb::TextUndoRecord>>` | most functions of `FINLIST<FinStrictSmartPtr<edb::TextUndoRecord>>` are here |  | single base: `FINLIST_BASE` (public) |
+| `0x1028e1d60` | 56 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edb::TextUndoRecordList` | most functions of `edb::TextUndoRecordList` are here |  | multiple or virtual bases (2): `FINLIST<FinStrictSmartPtr<edb::TextUndoRecord>>` (public, offset 0), `edb::eDatabaseObject` (public, offset 24) |
+| `0x1028e1d98` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<edb::SpecialEditUndoRecord>` | most functions of `FinVector<edb::SpecialEditUndoRecord>` are here |  | no base |
+| `0x1028e1da8` | 56 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edb::SpecialEditUndoRecordList` | most functions of `edb::SpecialEditUndoRecordList` are here |  | multiple or virtual bases (2): `FinVector<edb::SpecialEditUndoRecord>` (non-public, offset 0), `edb::eDatabaseObject` (non-public, offset 32) |
+| `0x1028e1de0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edb::UndoHeader` | most functions of `edb::UndoHeader` are here |  | no base |
+| `0x1028e1df0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<edb::UndoTransaction>` | most functions of `FinVector<edb::UndoTransaction>` are here |  | no base |
+| `0x1028e1e00` | 56 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edb::UndoTransactionList` | most functions of `edb::UndoTransactionList` are here |  | multiple or virtual bases (2): `FinVector<edb::UndoTransaction>` (public, offset 0), `edb::eDatabaseObject` (public, offset 32) |
+| `0x1028e1e38` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edb::UndoTransaction` | most functions of `edb::UndoTransaction` are here |  | single base: `edb::eDatabaseObject` (public) |
+| `0x1028e1e50` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edb::OtherUndoRecord` | most functions of `edb::OtherUndoRecord` are here |  | no base |
+| `0x1028e1e60` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edb::DetailUndoRecord` | most functions of `edb::DetailUndoRecord` are here |  | no base |
+| `0x1028e1e70` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edb::EntryUndoRecord` | most functions of `edb::EntryUndoRecord` are here |  | no base |
+| `0x1028e1e80` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edb::TextUndoRecord` | most functions of `edb::TextUndoRecord` are here |  | no base |
+| `0x1028e1e90` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FINLIST<FinStrictSmartPtr<edb::OtherUndoRecord>>` | used by code in this file only | 2 functions (`FINLIST<FinStrictSmartPtr<edb::OtherUndoRecord>>::~FINLIST`, `FINLIST<FinStrictSmartPtr<edb::OtherUndoRecord>>::FINLIST`) | 1 group, 4 slots; see Classes |
+| `0x1028e1ec0` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FINLIST<FinStrictSmartPtr<edb::DetailUndoRecord>>` | used by code in this file only | 2 functions (`FINLIST<FinStrictSmartPtr<edb::DetailUndoRecord>>::~FINLIST`, `FINLIST<FinStrictSmartPtr<edb::DetailUndoRecord>>::FINLIST`) | 1 group, 4 slots; see Classes |
+| `0x1028e1ef0` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FINLIST<FinStrictSmartPtr<edb::EntryUndoRecord>>` | used by code in this file only | 2 functions (`FINLIST<FinStrictSmartPtr<edb::EntryUndoRecord>>::~FINLIST`, `FINLIST<FinStrictSmartPtr<edb::EntryUndoRecord>>::FINLIST`) | 1 group, 4 slots; see Classes |
+| `0x1028e1f20` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edb::GraphicUndoRecordList` | used by code in this file only | 2 functions (`edb::UndoTransaction::UndoTransaction`, `edb::UndoTransaction::UndoTransaction`) | 1 group, 3 slots; see Classes |
+| `0x1028e1f48` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<edb::GraphicUndoRecordPtr>` | most functions of `FinVector<edb::GraphicUndoRecordPtr>` are here |  | no base |
+| `0x1028e1f58` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edb::GraphicUndoRecordList` | most functions of `edb::GraphicUndoRecordList` are here |  | single base: `FinVector<edb::GraphicUndoRecordPtr>` (public) |
+| `0x1028e1f70` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<edb::GraphicUndoRecordPtr>` | used by code in this file only | 4 functions (`FinVector<edb::GraphicUndoRecordPtr>::~FinVector`, `edb::UndoTransaction::~UndoTransaction`, …) | 1 group, 3 slots; see Classes |
+| `0x1028e1f98` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edb::PresetUndoRecordList` | used by code in this file only | 2 functions (`edb::UndoTransaction::UndoTransaction`, `edb::UndoTransaction::UndoTransaction`) | 1 group, 3 slots; see Classes |
+| `0x1028e1fc0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<edb::PresetUndoRecordPtr>` | most functions of `FinVector<edb::PresetUndoRecordPtr>` are here |  | no base |
+| `0x1028e1fd0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edb::PresetUndoRecordList` | most functions of `edb::PresetUndoRecordList` are here |  | single base: `FinVector<edb::PresetUndoRecordPtr>` (public) |
+| `0x1028e1fe8` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<edb::PresetUndoRecordPtr>` | used by code in this file only | 4 functions (`FinVector<edb::PresetUndoRecordPtr>::~FinVector`, `edb::UndoTransaction::~UndoTransaction`, …) | 1 group, 3 slots; see Classes |
+| `0x1028e2010` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FINLIST<FinStrictSmartPtr<edb::TextUndoRecord>>` | used by code in this file only | 2 functions (`FINLIST<FinStrictSmartPtr<edb::TextUndoRecord>>::~FINLIST`, `FINLIST<FinStrictSmartPtr<edb::TextUndoRecord>>::FINLIST`) | 1 group, 4 slots; see Classes |
+| `0x1028e2040` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinStrictSmartPtr<edb::OtherUndoRecord>` | used by code in this file only | 4 functions (`edb::OtherUndoRecordList::LogEditOther`, `edb::OtherUndoRecordList::LogEditOther`, …) | 1 group, 2 slots; see Classes |
+| `0x1028e2060` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinSmartPtr<edb::OtherUndoRecord>` | most functions of `FinSmartPtr<edb::OtherUndoRecord>` are here |  | no base |
+| `0x1028e2070` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinStrictSmartPtr<edb::OtherUndoRecord>` | most functions of `FinStrictSmartPtr<edb::OtherUndoRecord>` are here |  | single base: `FinSmartPtr<edb::OtherUndoRecord>` (public) |
+| `0x1028e2088` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinSmartPtr<edb::OtherUndoRecord>` | used by code in this file only | 8 functions (`edb::OtherUndoRecordList::LogEditOther`, `FinSmartPtr<edb::OtherUndoRecord>::~FinSmartPtr`, …) | 1 group, 2 slots; see Classes |
+| `0x1028e20a8` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinStrictSmartPtr<edb::DetailUndoRecord>` | used by code in this file only | 4 functions (`edb::DetailUndoRecordList::LogEditDetail`, `edb::DetailUndoRecordList::LogEditDetail`, …) | 1 group, 2 slots; see Classes |
+| `0x1028e20c8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinSmartPtr<edb::DetailUndoRecord>` | most functions of `FinSmartPtr<edb::DetailUndoRecord>` are here |  | no base |
+| `0x1028e20d8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinStrictSmartPtr<edb::DetailUndoRecord>` | most functions of `FinStrictSmartPtr<edb::DetailUndoRecord>` are here |  | single base: `FinSmartPtr<edb::DetailUndoRecord>` (public) |
+| `0x1028e20f0` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinSmartPtr<edb::DetailUndoRecord>` | used by code in this file only | 7 functions (`edb::DetailUndoRecordList::LogEditDetail`, `FinSmartPtr<edb::DetailUndoRecord>::~FinSmartPtr`, …) | 1 group, 2 slots; see Classes |
+| `0x1028e2110` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinStrictSmartPtr<edb::EntryUndoRecord>` | used by code in this file only | 4 functions (`edb::EntryUndoRecordList::LogEditEntry`, `edb::EntryUndoRecordList::LogEditEntry`, …) | 1 group, 2 slots; see Classes |
+| `0x1028e2130` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinSmartPtr<edb::EntryUndoRecord>` | most functions of `FinSmartPtr<edb::EntryUndoRecord>` are here |  | no base |
+| `0x1028e2140` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinStrictSmartPtr<edb::EntryUndoRecord>` | most functions of `FinStrictSmartPtr<edb::EntryUndoRecord>` are here |  | single base: `FinSmartPtr<edb::EntryUndoRecord>` (public) |
+| `0x1028e2158` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinSmartPtr<edb::EntryUndoRecord>` | used by code in this file only | 8 functions (`edb::EntryUndoRecordList::LogEditEntry`, `FinSmartPtr<edb::EntryUndoRecord>::~FinSmartPtr`, …) | 1 group, 2 slots; see Classes |
+| `0x1028e2178` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinStrictSmartPtr<edb::TextUndoRecord>` | used by code in this file only | 4 functions (`edb::TextUndoRecordList::LogEditText`, `edb::TextUndoRecordList::LogEditText`, …) | 1 group, 2 slots; see Classes |
+| `0x1028e2198` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinSmartPtr<edb::TextUndoRecord>` | most functions of `FinSmartPtr<edb::TextUndoRecord>` are here |  | no base |
+| `0x1028e21a8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinStrictSmartPtr<edb::TextUndoRecord>` | most functions of `FinStrictSmartPtr<edb::TextUndoRecord>` are here |  | single base: `FinSmartPtr<edb::TextUndoRecord>` (public) |
+| `0x1028e21c0` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinSmartPtr<edb::TextUndoRecord>` | used by code in this file only | 8 functions (`edb::TextUndoRecordList::LogEditText`, `FinSmartPtr<edb::TextUndoRecord>::~FinSmartPtr`, …) | 1 group, 2 slots; see Classes |
+| `0x1028e21e0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<edb::SpecialEditUndoRecord>` | used by code in this file only | 6 functions (`edb::UndoTransaction::~UndoTransaction`, `FinVector<edb::SpecialEditUndoRecord>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028e2208` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edb::UndoBuffer` | used by code in this file only | 5 functions (`edb::OtherUndoRecordList::LogEditOther`, `edb::OtherUndoRecord::ReverseUndoTransaction`, …) | 1 group, 3 slots; see Classes |
+| `0x1028e2230` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edb::UndoBuffer` | lies between data placed in this file (other evidence, “most functions of `edb::UndoBuffer` are here”, pointed to range 147) |  | single base: `FinVector<unsigned char>` (public) |
+| `0x1028e2248` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<edb::UndoTransaction>` | virtual functions of `FinVector<edb::UndoTransaction>` are in this file | 7 functions (`edb::UndoTransactionList::UndoTransactionList`, `FinVector<edb::UndoTransaction>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x102956974` | ≤ 4 | `__DATA,__data` | qualified variable | file-local | `edb::UndoPastSave` | used only by code in this file | 2 functions (`edb::GetUndoPastSave`, `edb::SetUndoPastSave`): read 1 at +0x0; write 1 at +0x0 |  |
+| `0x102956978` | ≤ 8 | `__DATA,__data` | qualified variable | file-local | `edb::MaxUndoLevels` | used only by code in this file | 3 functions (`edb::GetMaxUndoLevels`, `edb::SetMaxUndoLevels`, …): read 4 at +0x0; write 4 at +0x0 |  |
+| `0x1029ed6a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_edbUndo.CPP`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x1029ed6b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_edbUndo.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ed6c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_edbUndo.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ed6d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_edbUndo.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ed6e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_edbUndo.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ed6f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_edbUndo.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ed708` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_edbUndo.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ed718` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_edbUndo.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ed728` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_edbUndo.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ed738` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_edbUndo.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ed748` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_edbUndo.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ed758` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_edbUndo.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ed768` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_edbUndo.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ed778` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_edbUndo.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ed788` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_edbUndo.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ed798` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_edbUndo.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ed7a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_edbUndo.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ed7b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_edbUndo.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ed7c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_edbUndo.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ed7d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_edbUndo.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ed7e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_edbUndo.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ed7f8` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_edbUndo.CPP`) | zero-filled |
+| `0x1029ed810` | ≤ 4 | `__DATA,__bss` | qualified variable | file-local | `edb::CurrentEditDocument` | used only by code in this file | 12 functions (`edb::GetCurrentUndoID`, `edb::UndoTransactionList::StartEdit`, …): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+| `0x1029ed814` | ≤ 4 | `__DATA,__bss` | qualified variable | file-local | `edb::CurrentTransaction` | used only by code in this file | 15 functions (`edb::GetCurrentUndoID`, `edb::UndoTransactionList::StartEdit`, …): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `edb::UndoTransactionList`
+
+Vtable `0x1028e1828`, 136 bytes, 2 group(s), 13 slot(s). Typeinfo: multiple or virtual bases (2): `FinVector<edb::UndoTransaction>` (public, offset 0), `edb::eDatabaseObject` (public, offset 32).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<edb::UndoTransaction>::~FinVector()` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 1 | function `FinVector<edb::UndoTransaction>::~FinVector()` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 2 | function `FinVector<edb::UndoTransaction>::SetSize(int)` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 3 | function `edb::UndoTransactionList::GetObjectSize() const` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 4 | function `edb::UndoTransactionList::GetObjectCount() const` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 5 | function `edb::UndoTransactionList::GetRecordCount() const` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 6 | function `edb::UndoTransactionList::GetObjectSlack() const` | [175](175-edbUndo.CPP.md) |
+| 1 (32) | 0 | function `non-virtual thunk to edb::UndoTransactionList::~UndoTransactionList()` | [175](175-edbUndo.CPP.md) |
+| 1 (32) | 1 | function `non-virtual thunk to edb::UndoTransactionList::~UndoTransactionList()` | [175](175-edbUndo.CPP.md) |
+| 1 (32) | 2 | function `non-virtual thunk to edb::UndoTransactionList::GetObjectSize() const` | [175](175-edbUndo.CPP.md) |
+| 1 (32) | 3 | function `non-virtual thunk to edb::UndoTransactionList::GetObjectCount() const` | [175](175-edbUndo.CPP.md) |
+| 1 (32) | 4 | function `non-virtual thunk to edb::UndoTransactionList::GetRecordCount() const` | [175](175-edbUndo.CPP.md) |
+| 1 (32) | 5 | function `non-virtual thunk to edb::UndoTransactionList::GetObjectSlack() const` | [175](175-edbUndo.CPP.md) |
+
+</details>
+### `edb::UndoHeader`
+
+Vtable `0x1028e18b0`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `edb::UndoHeader::~UndoHeader()` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 1 | function `edb::UndoHeader::~UndoHeader()` | [175](175-edbUndo.CPP.md) |
+
+</details>
+### `edb::UndoTransaction`
+
+Vtable `0x1028e18d0`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `edb::eDatabaseObject` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `edb::UndoTransaction::~UndoTransaction()` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 1 | function `edb::UndoTransaction::~UndoTransaction()` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 2 | function `edb::UndoTransaction::GetObjectSize() const` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 3 | function `edb::UndoTransaction::GetObjectCount() const` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 4 | function `edb::UndoTransaction::GetRecordCount() const` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 5 | function `edb::UndoTransaction::GetObjectSlack() const` | [175](175-edbUndo.CPP.md) |
+
+</details>
+### `edb::OtherUndoRecord`
+
+Vtable `0x1028e1910`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `edb::OtherUndoRecord::~OtherUndoRecord()` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 1 | function `edb::OtherUndoRecord::~OtherUndoRecord()` | [175](175-edbUndo.CPP.md) |
+
+</details>
+### `edb::DetailUndoRecord`
+
+Vtable `0x1028e1930`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `edb::EntryUndoRecord`
+
+Vtable `0x1028e1950`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `edb::EntryUndoRecord::~EntryUndoRecord()` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 1 | function `edb::EntryUndoRecord::~EntryUndoRecord()` | [175](175-edbUndo.CPP.md) |
+
+</details>
+### `edb::TextUndoRecord`
+
+Vtable `0x1028e1970`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `edb::TextUndoRecord::~TextUndoRecord()` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 1 | function `edb::TextUndoRecord::~TextUndoRecord()` | [175](175-edbUndo.CPP.md) |
+
+</details>
+### `edb::SpecialEditUndoRecordList`
+
+Vtable `0x1028e1990`, 136 bytes, 2 group(s), 13 slot(s). Typeinfo: multiple or virtual bases (2): `FinVector<edb::SpecialEditUndoRecord>` (non-public, offset 0), `edb::eDatabaseObject` (non-public, offset 32).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<edb::SpecialEditUndoRecord>::~FinVector()` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 1 | function `FinVector<edb::SpecialEditUndoRecord>::~FinVector()` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 2 | function `FinVector<edb::SpecialEditUndoRecord>::SetSize(int)` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 3 | function `edb::SpecialEditUndoRecordList::GetObjectSize() const` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 4 | function `edb::SpecialEditUndoRecordList::GetObjectCount() const` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 5 | function `edb::SpecialEditUndoRecordList::GetRecordCount() const` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 6 | function `edb::SpecialEditUndoRecordList::GetObjectSlack() const` | [175](175-edbUndo.CPP.md) |
+| 1 (32) | 0 | function `non-virtual thunk to edb::SpecialEditUndoRecordList::~SpecialEditUndoRecordList()` | [175](175-edbUndo.CPP.md) |
+| 1 (32) | 1 | function `non-virtual thunk to edb::SpecialEditUndoRecordList::~SpecialEditUndoRecordList()` | [175](175-edbUndo.CPP.md) |
+| 1 (32) | 2 | function `non-virtual thunk to edb::SpecialEditUndoRecordList::GetObjectSize() const` | [175](175-edbUndo.CPP.md) |
+| 1 (32) | 3 | function `non-virtual thunk to edb::SpecialEditUndoRecordList::GetObjectCount() const` | [175](175-edbUndo.CPP.md) |
+| 1 (32) | 4 | function `non-virtual thunk to edb::SpecialEditUndoRecordList::GetRecordCount() const` | [175](175-edbUndo.CPP.md) |
+| 1 (32) | 5 | function `non-virtual thunk to edb::SpecialEditUndoRecordList::GetObjectSlack() const` | [175](175-edbUndo.CPP.md) |
+
+</details>
+### `edb::OtherUndoRecordList`
+
+Vtable `0x1028e1a18`, 144 bytes, 2 group(s), 14 slot(s). Typeinfo: multiple or virtual bases (2): `FINLIST<FinStrictSmartPtr<edb::OtherUndoRecord>>` (public, offset 0), `edb::eDatabaseObject` (public, offset 24).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FINLIST<FinStrictSmartPtr<edb::OtherUndoRecord>>::~FINLIST()` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 1 | function `FINLIST<FinStrictSmartPtr<edb::OtherUndoRecord>>::~FINLIST()` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 2 | function `FINLIST<FinStrictSmartPtr<edb::OtherUndoRecord>>::SetSize(int, bool)` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 3 | function `FINLIST<FinStrictSmartPtr<edb::DetailUndoRecord>>::SetSizeRaw(int)` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 4 | function `edb::OtherUndoRecordList::GetObjectSize() const` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 5 | function `edb::OtherUndoRecordList::GetObjectCount() const` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 6 | function `edb::OtherUndoRecordList::GetRecordCount() const` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 7 | function `edb::OtherUndoRecordList::GetObjectSlack() const` | [175](175-edbUndo.CPP.md) |
+| 1 (24) | 0 | function `non-virtual thunk to edb::OtherUndoRecordList::~OtherUndoRecordList()` | [175](175-edbUndo.CPP.md) |
+| 1 (24) | 1 | function `non-virtual thunk to edb::OtherUndoRecordList::~OtherUndoRecordList()` | [175](175-edbUndo.CPP.md) |
+| 1 (24) | 2 | function `non-virtual thunk to edb::OtherUndoRecordList::GetObjectSize() const` | [175](175-edbUndo.CPP.md) |
+| 1 (24) | 3 | function `non-virtual thunk to edb::OtherUndoRecordList::GetObjectCount() const` | [175](175-edbUndo.CPP.md) |
+| 1 (24) | 4 | function `non-virtual thunk to edb::OtherUndoRecordList::GetRecordCount() const` | [175](175-edbUndo.CPP.md) |
+| 1 (24) | 5 | function `non-virtual thunk to edb::OtherUndoRecordList::GetObjectSlack() const` | [175](175-edbUndo.CPP.md) |
+
+</details>
+### `edb::DetailUndoRecordList`
+
+Vtable `0x1028e1af8`, 144 bytes, 2 group(s), 14 slot(s). Typeinfo: multiple or virtual bases (2): `FINLIST<FinStrictSmartPtr<edb::DetailUndoRecord>>` (public, offset 0), `edb::eDatabaseObject` (public, offset 24).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FINLIST<FinStrictSmartPtr<edb::DetailUndoRecord>>::~FINLIST()` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 1 | function `FINLIST<FinStrictSmartPtr<edb::DetailUndoRecord>>::~FINLIST()` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 2 | function `FINLIST<FinStrictSmartPtr<edb::DetailUndoRecord>>::SetSize(int, bool)` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 3 | function `FINLIST<FinStrictSmartPtr<edb::DetailUndoRecord>>::SetSizeRaw(int)` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 4 | function `edb::DetailUndoRecordList::GetObjectSize() const` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 5 | function `edb::DetailUndoRecordList::GetObjectCount() const` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 6 | function `edb::DetailUndoRecordList::GetRecordCount() const` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 7 | function `edb::DetailUndoRecordList::GetObjectSlack() const` | [175](175-edbUndo.CPP.md) |
+| 1 (24) | 0 | function `non-virtual thunk to edb::DetailUndoRecordList::~DetailUndoRecordList()` | [175](175-edbUndo.CPP.md) |
+| 1 (24) | 1 | function `non-virtual thunk to edb::DetailUndoRecordList::~DetailUndoRecordList()` | [175](175-edbUndo.CPP.md) |
+| 1 (24) | 2 | function `non-virtual thunk to edb::DetailUndoRecordList::GetObjectSize() const` | [175](175-edbUndo.CPP.md) |
+| 1 (24) | 3 | function `non-virtual thunk to edb::DetailUndoRecordList::GetObjectCount() const` | [175](175-edbUndo.CPP.md) |
+| 1 (24) | 4 | function `non-virtual thunk to edb::DetailUndoRecordList::GetRecordCount() const` | [175](175-edbUndo.CPP.md) |
+| 1 (24) | 5 | function `non-virtual thunk to edb::DetailUndoRecordList::GetObjectSlack() const` | [175](175-edbUndo.CPP.md) |
+
+</details>
+### `edb::EntryUndoRecordList`
+
+Vtable `0x1028e1bd8`, 144 bytes, 2 group(s), 14 slot(s). Typeinfo: multiple or virtual bases (2): `FINLIST<FinStrictSmartPtr<edb::EntryUndoRecord>>` (public, offset 0), `edb::eDatabaseObject` (public, offset 24).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FINLIST<FinStrictSmartPtr<edb::EntryUndoRecord>>::~FINLIST()` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 1 | function `FINLIST<FinStrictSmartPtr<edb::EntryUndoRecord>>::~FINLIST()` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 2 | function `FINLIST<FinStrictSmartPtr<edb::EntryUndoRecord>>::SetSize(int, bool)` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 3 | function `FINLIST<FinStrictSmartPtr<edb::DetailUndoRecord>>::SetSizeRaw(int)` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 4 | function `edb::EntryUndoRecordList::GetObjectSize() const` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 5 | function `edb::EntryUndoRecordList::GetObjectCount() const` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 6 | function `edb::EntryUndoRecordList::GetRecordCount() const` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 7 | function `edb::EntryUndoRecordList::GetObjectSlack() const` | [175](175-edbUndo.CPP.md) |
+| 1 (24) | 0 | function `non-virtual thunk to edb::EntryUndoRecordList::~EntryUndoRecordList()` | [175](175-edbUndo.CPP.md) |
+| 1 (24) | 1 | function `non-virtual thunk to edb::EntryUndoRecordList::~EntryUndoRecordList()` | [175](175-edbUndo.CPP.md) |
+| 1 (24) | 2 | function `non-virtual thunk to edb::EntryUndoRecordList::GetObjectSize() const` | [175](175-edbUndo.CPP.md) |
+| 1 (24) | 3 | function `non-virtual thunk to edb::EntryUndoRecordList::GetObjectCount() const` | [175](175-edbUndo.CPP.md) |
+| 1 (24) | 4 | function `non-virtual thunk to edb::EntryUndoRecordList::GetRecordCount() const` | [175](175-edbUndo.CPP.md) |
+| 1 (24) | 5 | function `non-virtual thunk to edb::EntryUndoRecordList::GetObjectSlack() const` | [175](175-edbUndo.CPP.md) |
+
+</details>
+### `edb::TextUndoRecordList`
+
+Vtable `0x1028e1cb8`, 144 bytes, 2 group(s), 14 slot(s). Typeinfo: multiple or virtual bases (2): `FINLIST<FinStrictSmartPtr<edb::TextUndoRecord>>` (public, offset 0), `edb::eDatabaseObject` (public, offset 24).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FINLIST<FinStrictSmartPtr<edb::TextUndoRecord>>::~FINLIST()` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 1 | function `FINLIST<FinStrictSmartPtr<edb::TextUndoRecord>>::~FINLIST()` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 2 | function `FINLIST<FinStrictSmartPtr<edb::TextUndoRecord>>::SetSize(int, bool)` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 3 | function `FINLIST<FinStrictSmartPtr<edb::DetailUndoRecord>>::SetSizeRaw(int)` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 4 | function `edb::TextUndoRecordList::GetObjectSize() const` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 5 | function `edb::TextUndoRecordList::GetObjectCount() const` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 6 | function `edb::TextUndoRecordList::GetRecordCount() const` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 7 | function `edb::TextUndoRecordList::GetObjectSlack() const` | [175](175-edbUndo.CPP.md) |
+| 1 (24) | 0 | function `non-virtual thunk to edb::TextUndoRecordList::~TextUndoRecordList()` | [175](175-edbUndo.CPP.md) |
+| 1 (24) | 1 | function `non-virtual thunk to edb::TextUndoRecordList::~TextUndoRecordList()` | [175](175-edbUndo.CPP.md) |
+| 1 (24) | 2 | function `non-virtual thunk to edb::TextUndoRecordList::GetObjectSize() const` | [175](175-edbUndo.CPP.md) |
+| 1 (24) | 3 | function `non-virtual thunk to edb::TextUndoRecordList::GetObjectCount() const` | [175](175-edbUndo.CPP.md) |
+| 1 (24) | 4 | function `non-virtual thunk to edb::TextUndoRecordList::GetRecordCount() const` | [175](175-edbUndo.CPP.md) |
+| 1 (24) | 5 | function `non-virtual thunk to edb::TextUndoRecordList::GetObjectSlack() const` | [175](175-edbUndo.CPP.md) |
+
+</details>
+### `FINLIST<FinStrictSmartPtr<edb::OtherUndoRecord>>`
+
+Vtable `0x1028e1e90`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `FINLIST_BASE` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FINLIST<FinStrictSmartPtr<edb::OtherUndoRecord>>::~FINLIST()` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 1 | function `FINLIST<FinStrictSmartPtr<edb::OtherUndoRecord>>::~FINLIST()` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 2 | function `FINLIST<FinStrictSmartPtr<edb::OtherUndoRecord>>::SetSize(int, bool)` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 3 | function `FINLIST<FinStrictSmartPtr<edb::DetailUndoRecord>>::SetSizeRaw(int)` | [175](175-edbUndo.CPP.md) |
+
+</details>
+### `FINLIST<FinStrictSmartPtr<edb::DetailUndoRecord>>`
+
+Vtable `0x1028e1ec0`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `FINLIST_BASE` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FINLIST<FinStrictSmartPtr<edb::DetailUndoRecord>>::~FINLIST()` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 1 | function `FINLIST<FinStrictSmartPtr<edb::DetailUndoRecord>>::~FINLIST()` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 2 | function `FINLIST<FinStrictSmartPtr<edb::DetailUndoRecord>>::SetSize(int, bool)` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 3 | function `FINLIST<FinStrictSmartPtr<edb::DetailUndoRecord>>::SetSizeRaw(int)` | [175](175-edbUndo.CPP.md) |
+
+</details>
+### `FINLIST<FinStrictSmartPtr<edb::EntryUndoRecord>>`
+
+Vtable `0x1028e1ef0`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `FINLIST_BASE` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FINLIST<FinStrictSmartPtr<edb::EntryUndoRecord>>::~FINLIST()` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 1 | function `FINLIST<FinStrictSmartPtr<edb::EntryUndoRecord>>::~FINLIST()` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 2 | function `FINLIST<FinStrictSmartPtr<edb::EntryUndoRecord>>::SetSize(int, bool)` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 3 | function `FINLIST<FinStrictSmartPtr<edb::DetailUndoRecord>>::SetSizeRaw(int)` | [175](175-edbUndo.CPP.md) |
+
+</details>
+### `edb::GraphicUndoRecordList`
+
+Vtable `0x1028e1f20`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `FinVector<edb::GraphicUndoRecordPtr>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<edb::GraphicUndoRecordPtr>::~FinVector()` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 1 | function `FinVector<edb::GraphicUndoRecordPtr>::~FinVector()` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 2 | function `FinVector<edb::GraphicUndoRecordPtr>::SetSize(int)` | [175](175-edbUndo.CPP.md) |
+
+</details>
+### `FinVector<edb::GraphicUndoRecordPtr>`
+
+Vtable `0x1028e1f70`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<edb::GraphicUndoRecordPtr>::~FinVector()` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 1 | function `FinVector<edb::GraphicUndoRecordPtr>::~FinVector()` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 2 | function `FinVector<edb::GraphicUndoRecordPtr>::SetSize(int)` | [175](175-edbUndo.CPP.md) |
+
+</details>
+### `edb::PresetUndoRecordList`
+
+Vtable `0x1028e1f98`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `FinVector<edb::PresetUndoRecordPtr>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<edb::PresetUndoRecordPtr>::~FinVector()` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 1 | function `FinVector<edb::PresetUndoRecordPtr>::~FinVector()` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 2 | function `FinVector<edb::PresetUndoRecordPtr>::SetSize(int)` | [175](175-edbUndo.CPP.md) |
+
+</details>
+### `FinVector<edb::PresetUndoRecordPtr>`
+
+Vtable `0x1028e1fe8`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<edb::PresetUndoRecordPtr>::~FinVector()` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 1 | function `FinVector<edb::PresetUndoRecordPtr>::~FinVector()` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 2 | function `FinVector<edb::PresetUndoRecordPtr>::SetSize(int)` | [175](175-edbUndo.CPP.md) |
+
+</details>
+### `FINLIST<FinStrictSmartPtr<edb::TextUndoRecord>>`
+
+Vtable `0x1028e2010`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `FINLIST_BASE` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FINLIST<FinStrictSmartPtr<edb::TextUndoRecord>>::~FINLIST()` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 1 | function `FINLIST<FinStrictSmartPtr<edb::TextUndoRecord>>::~FINLIST()` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 2 | function `FINLIST<FinStrictSmartPtr<edb::TextUndoRecord>>::SetSize(int, bool)` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 3 | function `FINLIST<FinStrictSmartPtr<edb::DetailUndoRecord>>::SetSizeRaw(int)` | [175](175-edbUndo.CPP.md) |
+
+</details>
+### `FinStrictSmartPtr<edb::OtherUndoRecord>`
+
+Vtable `0x1028e2040`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: single base: `FinSmartPtr<edb::OtherUndoRecord>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinSmartPtr<edb::OtherUndoRecord>::~FinSmartPtr()` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 1 | function `FinSmartPtr<edb::OtherUndoRecord>::~FinSmartPtr()` | [175](175-edbUndo.CPP.md) |
+
+</details>
+### `FinSmartPtr<edb::OtherUndoRecord>`
+
+Vtable `0x1028e2088`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinSmartPtr<edb::OtherUndoRecord>::~FinSmartPtr()` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 1 | function `FinSmartPtr<edb::OtherUndoRecord>::~FinSmartPtr()` | [175](175-edbUndo.CPP.md) |
+
+</details>
+### `FinStrictSmartPtr<edb::DetailUndoRecord>`
+
+Vtable `0x1028e20a8`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: single base: `FinSmartPtr<edb::DetailUndoRecord>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinSmartPtr<edb::DetailUndoRecord>::~FinSmartPtr()` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 1 | function `FinSmartPtr<edb::DetailUndoRecord>::~FinSmartPtr()` | [175](175-edbUndo.CPP.md) |
+
+</details>
+### `FinSmartPtr<edb::DetailUndoRecord>`
+
+Vtable `0x1028e20f0`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinSmartPtr<edb::DetailUndoRecord>::~FinSmartPtr()` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 1 | function `FinSmartPtr<edb::DetailUndoRecord>::~FinSmartPtr()` | [175](175-edbUndo.CPP.md) |
+
+</details>
+### `FinStrictSmartPtr<edb::EntryUndoRecord>`
+
+Vtable `0x1028e2110`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: single base: `FinSmartPtr<edb::EntryUndoRecord>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinSmartPtr<edb::EntryUndoRecord>::~FinSmartPtr()` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 1 | function `FinSmartPtr<edb::EntryUndoRecord>::~FinSmartPtr()` | [175](175-edbUndo.CPP.md) |
+
+</details>
+### `FinSmartPtr<edb::EntryUndoRecord>`
+
+Vtable `0x1028e2158`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinSmartPtr<edb::EntryUndoRecord>::~FinSmartPtr()` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 1 | function `FinSmartPtr<edb::EntryUndoRecord>::~FinSmartPtr()` | [175](175-edbUndo.CPP.md) |
+
+</details>
+### `FinStrictSmartPtr<edb::TextUndoRecord>`
+
+Vtable `0x1028e2178`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: single base: `FinSmartPtr<edb::TextUndoRecord>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinSmartPtr<edb::TextUndoRecord>::~FinSmartPtr()` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 1 | function `FinSmartPtr<edb::TextUndoRecord>::~FinSmartPtr()` | [175](175-edbUndo.CPP.md) |
+
+</details>
+### `FinSmartPtr<edb::TextUndoRecord>`
+
+Vtable `0x1028e21c0`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinSmartPtr<edb::TextUndoRecord>::~FinSmartPtr()` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 1 | function `FinSmartPtr<edb::TextUndoRecord>::~FinSmartPtr()` | [175](175-edbUndo.CPP.md) |
+
+</details>
+### `FinVector<edb::SpecialEditUndoRecord>`
+
+Vtable `0x1028e21e0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<edb::SpecialEditUndoRecord>::~FinVector()` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 1 | function `FinVector<edb::SpecialEditUndoRecord>::~FinVector()` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 2 | function `FinVector<edb::SpecialEditUndoRecord>::SetSize(int)` | [175](175-edbUndo.CPP.md) |
+
+</details>
+### `edb::UndoBuffer`
+
+Vtable `0x1028e2208`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `FinVector<unsigned char>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<unsigned char>::~FinVector()` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 1 | function `FinVector<unsigned char>::~FinVector()` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 2 | function `FinVector<char>::SetSize(int)` | [90](090-STYTEXT.CPP.md) |
+
+</details>
+### `FinVector<edb::UndoTransaction>`
+
+Vtable `0x1028e2248`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<edb::UndoTransaction>::~FinVector()` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 1 | function `FinVector<edb::UndoTransaction>::~FinVector()` | [175](175-edbUndo.CPP.md) |
+| 0 (0) | 2 | function `FinVector<edb::UndoTransaction>::SetSize(int)` | [175](175-edbUndo.CPP.md) |
+
+</details>

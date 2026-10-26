@@ -13,6 +13,9 @@
 | Linkage | hidden 7, file-local 4 |
 | Main owners | `FinaleAppGlobals` 4, (unqualified) 4, `std::__1::unique_ptr<FinaleStartupSettings, std::__1::default_delete<FinaleStartupSettings>>` 1, `std::__1::unique_ptr<UsageTracking::EventTrackingSuppressor, std::__1::default_delete<UsageTracking::EventTrackingSuppressor>>` 1, `std::__1::unique_ptr<DisplayGlobals, std::__1::default_delete<DisplayGlobals>>` 1 |
 | Cold parts at the end of the code | 1 (24 bytes) |
+| Data placed here | none |
+| Data bytes | 0 exact, plus at most 0 more |
+| Exception tables | 3 (44 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -36,6 +39,6 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b12984` | 24 | cold clone | file-local | `FinaleAppGlobals::FinaleAppGlobals() (.cold.1)`<br>part of `0x100506c9c` |

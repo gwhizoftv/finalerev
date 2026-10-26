@@ -13,6 +13,10 @@
 | Linkage | hidden 54, file-local 63 |
 | Main owners | `ChordOptions` 35, `FCInstrumentBrowserController` 33, `FCInstrumentBrowserNode` 15, `std::__1` 5, (unqualified) 5 |
 | Cold parts at the end of the code | 7 (252 bytes) |
+| Data placed here | 44 objects: file-local static 21, function-local static 12, qualified variable 3, static member 8 |
+| Data bytes | 0 exact, plus at most 950 more |
+| Exception tables | 25 (740 bytes) |
+| Objective-C metadata | `FCInstrumentBrowserController` 13, `FCInstrumentBrowserNode` 9, `FCInstrumentBrowserView` 4 |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -142,7 +146,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b0aad4` | 36 | cold clone | file-local | `ChordOptions::CreateChordOptions(MarkupElement const&, void*) (.cold.1)`<br>part of `0x1001fe250` |
 | `0x100b0aaf8` | 36 | cold clone | file-local | `ChordOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) (.cold.1)`<br>part of `0x1001fe4c4` |
@@ -151,3 +155,54 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b0ab64` | 36 | cold clone | file-local | `ChordOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&) (.cold.2)`<br>part of `0x1001febe4` |
 | `0x100b0ab88` | 36 | cold clone | file-local | `ChordOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&) (.cold.1)`<br>part of `0x1001fee5c` |
 | `0x100b0abac` | 36 | cold clone | file-local | `ChordOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&) (.cold.2)`<br>part of `0x1001fee5c` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10285b132` | ≤ 2 | `__TEXT,__const` | static member | hidden | `ChordOptions::s_kDefaultRootAdd` | most functions of `ChordOptions` are here | 2 functions (`ChordAssign::chordcalc`, `ChordAssign::GetFingerboardID`): read 2 at +0x0 |  |
+| `0x10285b134` | ≤ 8 | `__TEXT,__const` | static member | hidden | `ChordOptions::s_kDefaultAltBassAdd` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 159) | 1 function (`ChordAssign::chordcalc`): read 2 at +0x0 |  |
+| `0x10285b13c` | ≤ 4 | `__TEXT,__const` | qualified variable | file-local | `std::__1::piecewise_construct` | used only by code in this file | 3 functions (`ChordAlignmentMarkup::CreateMarkupMap`, `ChordStyleMarkup::CreateMarkupMap`, …) |  |
+| `0x1029e79e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ChordOptions.cpp`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x1029e79f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ChordOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e7a08` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ChordOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e7a18` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ChordOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e7a28` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ChordOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e7a38` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ChordOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e7a48` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ChordOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e7a58` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ChordOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e7a68` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ChordOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e7a78` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ChordOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e7a88` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ChordOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e7a98` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ChordOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e7aa8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ChordOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e7ab8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ChordOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e7ac8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ChordOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e7ad8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ChordOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e7ae8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ChordOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e7af8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ChordOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e7b08` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ChordOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e7b18` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ChordOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e7b28` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ChordOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e7b38` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::ChordAlignmentLeft` | used only by code in this file | 3 functions (`ChordAlignmentMarkup::CreateMarkupMap`, `ChordAlignmentMarkup::GetMarkupTextFromChordAlignment`, …) | zero-filled |
+| `0x1029e7b58` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::ChordAlignmentCenter` | used only by code in this file | 3 functions (`ChordAlignmentMarkup::CreateMarkupMap`, `ChordAlignmentMarkup::GetMarkupTextFromChordAlignment`, …) | zero-filled |
+| `0x1029e7b78` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::ChordStyleNormal` | used only by code in this file | 3 functions (`ChordStyleMarkup::CreateMarkupMap`, `ChordStyleMarkup::GetMarkupTextFromChordStyle`, …) | zero-filled |
+| `0x1029e7b98` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::ChordStyleRoman` | used only by code in this file | 3 functions (`ChordStyleMarkup::CreateMarkupMap`, `ChordStyleMarkup::GetMarkupTextFromChordStyle`, …) | zero-filled |
+| `0x1029e7bb8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::ChordStyleNashvilleA` | used only by code in this file | 3 functions (`ChordStyleMarkup::CreateMarkupMap`, `ChordStyleMarkup::GetMarkupTextFromChordStyle`, …) | zero-filled |
+| `0x1029e7bd8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::ChordStyleGerman` | used only by code in this file | 3 functions (`ChordStyleMarkup::CreateMarkupMap`, `ChordStyleMarkup::GetMarkupTextFromChordStyle`, …) | zero-filled |
+| `0x1029e7bf8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::ChordStyleSolfeggio` | used only by code in this file | 3 functions (`ChordStyleMarkup::CreateMarkupMap`, `ChordStyleMarkup::GetMarkupTextFromChordStyle`, …) | zero-filled |
+| `0x1029e7c18` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::ChordStyleEuropean` | used only by code in this file | 3 functions (`ChordStyleMarkup::CreateMarkupMap`, `ChordStyleMarkup::GetMarkupTextFromChordStyle`, …) | zero-filled |
+| `0x1029e7c38` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::ChordStyleScandinavian` | used only by code in this file | 3 functions (`ChordStyleMarkup::CreateMarkupMap`, `ChordStyleMarkup::GetMarkupTextFromChordStyle`, …) | zero-filled |
+| `0x1029e7c58` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::ChordStyleNashvilleB` | used only by code in this file | 3 functions (`ChordStyleMarkup::CreateMarkupMap`, `ChordStyleMarkup::GetMarkupTextFromChordStyle`, …) | zero-filled |
+| `0x1029e7c78` | ≤ 1 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::FoundFretPercent` | used only by code in this file | 2 functions (`ChordOptions::SetFretPercent`, `ChordOptions::CreateChordOptions`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x1029e7c79` | ≤ 7 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::FoundChordPercent` | used only by code in this file | 2 functions (`ChordOptions::SetChordPercent`, `ChordOptions::CreateChordOptions`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102bbd998` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `ChordOptionsTags::instance` | used by code in this file only | 1 function (`ChordOptionsTags::GetInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bbd9a0` | ≤ 24 | `__DATA,__common` | static member | hidden | `ChordAlignmentMarkup::m_markupMap` | used by code in this file only | 2 functions (`ChordOptions::SetChordAlignment`, `__GLOBAL__sub_I_ChordOptions.cpp`) | zero-filled |
+| `0x102bbd9b8` | ≤ 48 | `__DATA,__common` | static member | hidden | `ChordAlignmentMarkup::m_markupEnumReader` | most functions of `ChordAlignmentMarkup` are here | 3 functions (`ChordOptions::SetChordAlignment`, `__GLOBAL__sub_I_ChordOptions.cpp`, …) | zero-filled |
+| `0x102bbd9e8` | ≤ 24 | `__DATA,__common` | static member | hidden | `ChordStyleMarkup::m_markupMap` | used by code in this file only | 2 functions (`ChordOptions::SetChordStyle`, `__GLOBAL__sub_I_ChordOptions.cpp`) | zero-filled |
+| `0x102bbda00` | ≤ 48 | `__DATA,__common` | static member | hidden | `ChordStyleMarkup::m_markupEnumReader` | most functions of `ChordStyleMarkup` are here | 3 functions (`ChordOptions::SetChordStyle`, `__GLOBAL__sub_I_ChordOptions.cpp`, …) | zero-filled |
+| `0x102bbda30` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `ChordOptions::markupReader` | most functions of `ChordOptions` are here | 3 functions (`ChordOptions::CreateChordOptions`, `__GLOBAL__sub_I_ChordOptions.cpp`, …) | zero-filled |
+| `0x102bbda78` | ≤ 24 | `__DATA,__common` | static member | hidden | `ChordOptions::m_markupMap` | used by code in this file only | 2 functions (`ChordOptions::GetChordOptionsSetterFromTag`, `__GLOBAL__sub_I_ChordOptions.cpp`) | zero-filled |
+| `0x102bbda90` | ≤ 24 | `__DATA,__common` | static member | hidden | `ChordOptions::s_libIOItems` | used by code in this file only | 4 functions (`ChordOptions::InitializeLibIOList`, `ChordOptions::ReadLibRecord`, …): write 16 at +0x0; read 8 at +0x8; read 8 at +0x10; write 8 at +0x10 | zero-filled |

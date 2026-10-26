@@ -13,6 +13,9 @@
 | Linkage | hidden 31, file-local 8 |
 | Main owners | (unqualified) 10, `FinDragRect` 8, `PanBehavior` 6, `ChordSuffixList` 3, `FinVector<ChordSuffix>` 2 |
 | Cold parts at the end of the code | 6 (232 bytes) |
+| Data placed here | 16 objects: qualified variable 1, typeinfo 5, typeinfo name 5, vtable 5 |
+| Data bytes | 589 exact, plus at most 7 more |
+| Exception tables | 6 (332 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -64,7 +67,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b10860` | 36 | cold clone | file-local | `ChordSuffix::DrawChordSuffixChar(int, int, bool, int*, bool, bool) const (.cold.1)`<br>part of `0x100448ce4` |
 | `0x100b10884` | 36 | cold clone | file-local | `ChordSuffix::DrawChordSuffixChar(int, int, bool, int*, bool, bool) const (.cold.2)`<br>part of `0x100448ce4` |
@@ -72,3 +75,120 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b108cc` | 36 | cold clone | file-local | `ChordSuffix::DrawChordSuffixChar(int, int, bool, int*, bool, bool) const (.cold.4)`<br>part of `0x100448ce4` |
 | `0x100b108f0` | 36 | cold clone | file-local | `ChordSuffixToString(short, unsigned short*, short, bool) (.cold.1)`<br>part of `0x100449654` |
 | `0x100b10914` | 52 | cold clone | file-local | `FinDragRect::FinDragRect(EHPOINT const&, bool) (.cold.1)`<br>part of `0x10044a168` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1028658a2` | 18 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ChordSuffixList` | most functions of `ChordSuffixList` are here |  | `15ChordSuffixList` |
+| `0x1028658b4` | 26 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<ChordSuffix>` | most functions of `FinVector<ChordSuffix>` are here |  | `9FinVectorI11ChordSuffixE` |
+| `0x1028658ce` | 14 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinDragRect` | most functions of `FinDragRect` are here |  | `11FinDragRect` |
+| `0x1028658dc` | 21 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinDragRectHandles` | lies between data placed in this file (other evidence, “most functions of `FinDragRectHandles` are here”, pointed to range 78) |  | `18FinDragRectHandles` |
+| `0x102865910` | 14 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for PanBehavior` | most functions of `PanBehavior` are here |  | `11PanBehavior` |
+| `0x1028e9e90` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ChordSuffixList` | used by code in this file only | 1 function (`DrawChordSuffix`) | 1 group, 3 slots; see Classes |
+| `0x1028e9eb8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<ChordSuffix>` | most functions of `FinVector<ChordSuffix>` are here |  | no base |
+| `0x1028e9ec8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ChordSuffixList` | most functions of `ChordSuffixList` are here |  | single base: `FinVector<ChordSuffix>` (public) |
+| `0x1028e9ee0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<ChordSuffix>` | used by code in this file only | 3 functions (`DrawChordSuffix`, `ChordSuffixList::~ChordSuffixList`, …) | 1 group, 3 slots; see Classes |
+| `0x1028e9f08` | 120 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinDragRect` | used by code in this file only | 1 function (`FinDragRect::FinDragRect`) | 1 group, 13 slots; see Classes |
+| `0x1028e9f80` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinDragRect` | most functions of `FinDragRect` are here |  | single base: `FinDragger` (public) |
+| `0x1028e9f98` | 120 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinDragRectHandles` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 459) | 1 function (`SELTABLE::DragSelectHandles`) | 1 group, 13 slots; see Classes |
+| `0x1028ea010` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinDragRectHandles` | lies between data placed in this file (other evidence, “most functions of `FinDragRectHandles` are here”, pointed to range 78) |  | single base: `FinDragRect` (public) |
+| `0x1028ea028` | 72 | `__DATA_CONST,__const` | vtable | hidden | `vtable for PanBehavior` | used by code in this file only | 1 function (`PanBehavior::PanBehavior`) | 1 group, 7 slots; see Classes |
+| `0x1028ea070` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for PanBehavior` | most functions of `PanBehavior` are here |  | no base |
+| `0x102b73409` | ≤ 7 | `__DATA,__bss` | qualified variable | file-local | `juce::compileUnitMismatchSentinel` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PanBehavior.cpp`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `ChordSuffixList`
+
+Vtable `0x1028e9e90`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `FinVector<ChordSuffix>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `ChordSuffixList::~ChordSuffixList()` | [254](254-PanBehavior.cpp.md) |
+| 0 (0) | 1 | function `ChordSuffixList::~ChordSuffixList()` | [254](254-PanBehavior.cpp.md) |
+| 0 (0) | 2 | function `FinVector<ChordSuffix>::SetSize(int)` | [254](254-PanBehavior.cpp.md) |
+
+</details>
+### `FinVector<ChordSuffix>`
+
+Vtable `0x1028e9ee0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `ChordSuffixList::~ChordSuffixList()` | [254](254-PanBehavior.cpp.md) |
+| 0 (0) | 1 | function `ChordSuffixList::~ChordSuffixList()` | [254](254-PanBehavior.cpp.md) |
+| 0 (0) | 2 | function `FinVector<ChordSuffix>::SetSize(int)` | [254](254-PanBehavior.cpp.md) |
+
+</details>
+### `FinDragRect`
+
+Vtable `0x1028e9f08`, 120 bytes, 1 group(s), 13 slot(s). Typeinfo: single base: `FinDragger` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `BarlineDragger::~BarlineDragger()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `BarlineDragger::~BarlineDragger()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinDragRect::TrackMouse(EHPOINT const&, TConstrainCode, bool)` | [254](254-PanBehavior.cpp.md) |
+| 0 (0) | 3 | function `FinDragger::StartDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 4 | function `FinDragger::EndDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 5 | function `FinDragger::TrackCallBack()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 6 | function `FinDragRect::NeedsInitialBackgroundDrawn()` | [254](254-PanBehavior.cpp.md) |
+| 0 (0) | 7 | function `FinDragger::InitDragger()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 8 | function `FinDragger::DrawInitialBackground(EDC)` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 9 | function `FinDragger::DrawFinalBackground()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 10 | function `FinDragRect::UpdateStartDrag()` | [254](254-PanBehavior.cpp.md) |
+| 0 (0) | 11 | function `FinDragRect::UpdateEndDrag()` | [254](254-PanBehavior.cpp.md) |
+| 0 (0) | 12 | function `FinDragRect::UpdateTrackMouseCallback()` | [254](254-PanBehavior.cpp.md) |
+
+</details>
+### `FinDragRectHandles`
+
+Vtable `0x1028e9f98`, 120 bytes, 1 group(s), 13 slot(s). Typeinfo: single base: `FinDragRect` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `BarlineDragger::~BarlineDragger()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `BarlineDragger::~BarlineDragger()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinDragRectHandles::TrackMouse(EHPOINT const&, TConstrainCode, bool)` | [254](254-PanBehavior.cpp.md) |
+| 0 (0) | 3 | function `FinDragger::StartDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 4 | function `FinDragger::EndDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 5 | function `FinDragger::TrackCallBack()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 6 | function `FinDragRect::NeedsInitialBackgroundDrawn()` | [254](254-PanBehavior.cpp.md) |
+| 0 (0) | 7 | function `FinDragger::InitDragger()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 8 | function `FinDragRectHandles::DrawInitialBackground(EDC)` | [254](254-PanBehavior.cpp.md) |
+| 0 (0) | 9 | function `FinDragger::DrawFinalBackground()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 10 | function `FinDragRect::UpdateStartDrag()` | [254](254-PanBehavior.cpp.md) |
+| 0 (0) | 11 | function `FinDragRect::UpdateEndDrag()` | [254](254-PanBehavior.cpp.md) |
+| 0 (0) | 12 | function `FinDragRect::UpdateTrackMouseCallback()` | [254](254-PanBehavior.cpp.md) |
+
+</details>
+### `PanBehavior`
+
+Vtable `0x1028ea028`, 72 bytes, 1 group(s), 7 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `PanBehavior::SetPan(float)` | [254](254-PanBehavior.cpp.md) |
+| 0 (0) | 3 | function `PanBehavior::GetPan()` | [587](587-AudioFileSchema.cpp.md) |
+| 0 (0) | 4 | function `PanBehavior::SetPanMode(PanMode)` | [254](254-PanBehavior.cpp.md) |
+| 0 (0) | 5 | function `PanBehavior::ApplyPanToBuffer(ahLibFConv::ahAudioBuffer&)` | [254](254-PanBehavior.cpp.md) |
+| 0 (0) | 6 | function `PanBehavior::ApplyPanToBuffer(juce::AudioBuffer<float>&)` | [254](254-PanBehavior.cpp.md) |
+
+</details>

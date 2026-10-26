@@ -13,6 +13,9 @@
 | Linkage | hidden 49, file-local 9 |
 | Main owners | `edlg::SymbolSelectDialog` 38, `EnumIterator<SMuFLRange>` 3, `ChordAssign` 2, (unqualified) 2, `std::__1::map<SMuFLRange, int, std::__1::less<SMuFLRange>, std::__1::allocator<std::__1::pair<SMuFLRange const, int>>>` 2 |
 | Cold parts at the end of the code | 2 (104 bytes) |
+| Data placed here | 35 objects: file-local static 23, function-local static 3, guard variable 2, static member 4, typeinfo 1, typeinfo name 1, vtable 1 |
+| Data bytes | 420 exact, plus at most 476 more |
+| Exception tables | 19 (992 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -83,7 +86,108 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b1557c` | 52 | cold clone | file-local | `ChordAssign::chorder(GET_LINK_STATE, EKeySig const&, int, int, ObjectPosition*) const (.cold.1)`<br>part of `0x100624fcc` |
 | `0x100b155b0` | 52 | cold clone | file-local | `ChordAssign::subchord(GET_LINK_STATE, EKeySig const&, int, int, int&, bool, int&) const (.cold.1)`<br>part of `0x100625348` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10286be70` | 28 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edlg::SymbolSelectDialog` | most functions of `edlg::SymbolSelectDialog` are here |  | `N4edlg18SymbolSelectDialogE` |
+| `0x1028f4ce8` | 368 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edlg::SymbolSelectDialog` | used by code in this file only | 2 functions (`edlg::SymbolSelectDialog::~SymbolSelectDialog`, `edlg::SymbolSelectDialog::SymbolSelectDialog`) | 1 group, 44 slots; see Classes |
+| `0x1028f4e58` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edlg::SymbolSelectDialog` | most functions of `edlg::SymbolSelectDialog` are here |  | single base: `edlg::SelectDialog` (public) |
+| `0x102959080` | ≤ 8 | `__DATA,__data` | function-local static | hidden | `EnumIterator<SMuFLRange>::end()::endIter` | static in `EnumIterator<SMuFLRange>::end()` | 1 function (`EnumIterator<SMuFLRange>::end`): read 4 at +0x0; write 4 at +0x0 |  |
+| `0x102959088` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for EnumIterator<SMuFLRange>::end()::endIter` | static in `EnumIterator<SMuFLRange>::end()` | 1 function (`EnumIterator<SMuFLRange>::end`) |  |
+| `0x102959090` | ≤ 8 | `__DATA,__data` | function-local static | hidden | `EnumIterator<SMuFLRange>::beforeBegin()::beforeBeginIter` | static in `EnumIterator<SMuFLRange>::beforeBegin()` | 1 function (`EnumIterator<SMuFLRange>::beforeBegin`): read 4 at +0x0; write 4 at +0x0 |  |
+| `0x102959098` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for EnumIterator<SMuFLRange>::beforeBegin()::beforeBeginIter` | static in `EnumIterator<SMuFLRange>::beforeBegin()` | 1 function (`EnumIterator<SMuFLRange>::beforeBegin`) |  |
+| `0x102b7b078` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SymbolSelectDialog.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7b088` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SymbolSelectDialog.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7b098` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SymbolSelectDialog.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7b0a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SymbolSelectDialog.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7b0b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SymbolSelectDialog.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7b0c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SymbolSelectDialog.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7b0d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SymbolSelectDialog.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7b0e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SymbolSelectDialog.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7b0f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SymbolSelectDialog.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7b108` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SymbolSelectDialog.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7b118` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SymbolSelectDialog.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7b128` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SymbolSelectDialog.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7b138` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SymbolSelectDialog.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7b148` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SymbolSelectDialog.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7b158` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SymbolSelectDialog.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7b168` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SymbolSelectDialog.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7b178` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SymbolSelectDialog.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7b188` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SymbolSelectDialog.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7b198` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SymbolSelectDialog.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7b1a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SymbolSelectDialog.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7b1b8` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SymbolSelectDialog.cpp`) | zero-filled |
+| `0x102b7b1d0` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `SMuFLRanges` | used only by code in this file | 5 functions (`edlg::SymbolSelectDialog::CharIsInRange`, `edlg::SymbolSelectDialog::FilterSymbolChars`, …): read 8 at +0x0; write 8 at +0x0; write 8 at +0x10 | zero-filled |
+| `0x102b7b1e8` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `SMuFLRangeDescriptions` | used only by code in this file | 3 functions (`edlg::SymbolSelectDialog::OrderListBoxRanges`, `edlg::SymbolSelectDialog::PopulateSMuFLRangeListBox`, …): write 8 at +0x0; write 8 at +0x10 | zero-filled |
+| `0x102b7b200` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `edlg::SymbolSelectDialog::FilterRangesAndChars()::b_refiltering` | static in `edlg::SymbolSelectDialog::FilterRangesAndChars()` | 1 function (`edlg::SymbolSelectDialog::FilterRangesAndChars`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102bc2fbc` | ≤ 16 | `__DATA,__common` | static member | hidden | `edlg::SymbolSelectDialog::s_savedWindowRect` | most functions of `edlg::SymbolSelectDialog` are here | 5 functions (`+[MCPreferences copyGeneralProgramOptionsToGlobals:]`, `+[MCPreferences saveGeneralProgramOptionsFromGlobals:useDefaults:]`, …): read 16 at +0x0; write 16 at +0x0 | zero-filled |
+| `0x102bc2fcc` | ≤ 4 | `__DATA,__common` | static member | hidden | `edlg::SymbolSelectDialog::s_savedZoom` | most functions of `edlg::SymbolSelectDialog` are here | 5 functions (`+[MCPreferences copyGeneralProgramOptionsToGlobals:]`, `+[MCPreferences saveGeneralProgramOptionsFromGlobals:useDefaults:]`, …): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x102bc2fd0` | ≤ 16 | `__DATA,__common` | static member | hidden | `edlg::SymbolSelectDialog::s_savedWindowRectSMuFL` | most functions of `edlg::SymbolSelectDialog` are here | 5 functions (`+[MCPreferences copyGeneralProgramOptionsToGlobals:]`, `+[MCPreferences saveGeneralProgramOptionsFromGlobals:useDefaults:]`, …): read 16 at +0x0; write 16 at +0x0 | zero-filled |
+| `0x102bc2fe0` | ≤ 8 | `__DATA,__common` | static member | hidden | `edlg::SymbolSelectDialog::s_savedZoomSMuFL` | most functions of `edlg::SymbolSelectDialog` are here | 5 functions (`+[MCPreferences copyGeneralProgramOptionsToGlobals:]`, `+[MCPreferences saveGeneralProgramOptionsFromGlobals:useDefaults:]`, …): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `edlg::SymbolSelectDialog`
+
+Vtable `0x1028f4ce8`, 368 bytes, 1 group(s), 44 slot(s). Typeinfo: single base: `edlg::SelectDialog` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `edlg::SymbolSelectDialog::~SymbolSelectDialog()` | [358](358-SymbolSelectDialog.cpp.md) |
+| 0 (0) | 1 | function `edlg::SymbolSelectDialog::~SymbolSelectDialog()` | [358](358-SymbolSelectDialog.cpp.md) |
+| 0 (0) | 2 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 3 | function `edlg::SymbolSelectDialog::InitControlBindings()` | [358](358-SymbolSelectDialog.cpp.md) |
+| 0 (0) | 4 | function `edlg::SymbolSelectDialog::InitZoomSettings()` | [358](358-SymbolSelectDialog.cpp.md) |
+| 0 (0) | 5 | function `edlg::SelectDialog::SetCurrentZoom(int)` | [314](314-SelectDialog.cpp.md) |
+| 0 (0) | 6 | function `edlg::SymbolSelectDialog::SetWindowZoom(int)` | [358](358-SymbolSelectDialog.cpp.md) |
+| 0 (0) | 7 | function `edlg::SymbolSelectDialog::GetWindowZoom() const` | [358](358-SymbolSelectDialog.cpp.md) |
+| 0 (0) | 8 | function `edlg::SymbolSelectDialog::SaveWindowPos()` | [358](358-SymbolSelectDialog.cpp.md) |
+| 0 (0) | 9 | function `edlg::SymbolSelectDialog::SetWindowPos()` | [358](358-SymbolSelectDialog.cpp.md) |
+| 0 (0) | 10 | function `edlg::SymbolSelectDialog::InitShSelDlg(EDLG, bool)` | [358](358-SymbolSelectDialog.cpp.md) |
+| 0 (0) | 11 | function `edlg::SelectDialog::DrawItems(short, short) const` | [314](314-SelectDialog.cpp.md) |
+| 0 (0) | 12 | function `edlg::SelectDialog::SelectItem(EHPOINT const&)` | [314](314-SelectDialog.cpp.md) |
+| 0 (0) | 13 | function `edlg::SymbolSelectDialog::CmperExists(SelectionDialogItem const&)` | [358](358-SymbolSelectDialog.cpp.md) |
+| 0 (0) | 14 | function `edlg::SelectDialog::HiliteItem(int) const` | [314](314-SelectDialog.cpp.md) |
+| 0 (0) | 15 | function `edlg::SymbolSelectDialog::CreateCmperListSub()` | [358](358-SymbolSelectDialog.cpp.md) |
+| 0 (0) | 16 | function `edlg::SelectDialog::UpdateCmperListAfterCreate(SelectionDialogItem const&)` | [314](314-SelectDialog.cpp.md) |
+| 0 (0) | 17 | function `edlg::SelectDialog::AddCmperToList(SelectionDialogItem const&, SelectionDialogItem const&)` | [314](314-SelectDialog.cpp.md) |
+| 0 (0) | 18 | function `edlg::SymbolSelectDialog::IndexToCMPER(int) const` | [358](358-SymbolSelectDialog.cpp.md) |
+| 0 (0) | 19 | function `edlg::SymbolSelectDialog::CMPERToIndex(SelectionDialogItem const&) const` | [358](358-SymbolSelectDialog.cpp.md) |
+| 0 (0) | 20 | function `edlg::SymbolSelectDialog::SelectionChanged() const` | [358](358-SymbolSelectDialog.cpp.md) |
+| 0 (0) | 21 | function `edlg::SymbolSelectDialog::UpdateCommonControls(int) const` | [358](358-SymbolSelectDialog.cpp.md) |
+| 0 (0) | 22 | function `edlg::SelectDialog::HandleMoveItem(bool)` | [314](314-SelectDialog.cpp.md) |
+| 0 (0) | 23 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 24 | function `edlg::SelectDialog::HandleSwapItem(SelectionDialogItem const&, SelectionDialogItem const&)` | [314](314-SelectDialog.cpp.md) |
+| 0 (0) | 25 | function `edlg::SelectDialog::HandleDeleteSub(EWND, SelectionDialogItem const&, bool&, DeleteAction&)` | [314](314-SelectDialog.cpp.md) |
+| 0 (0) | 26 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 27 | function `edlg::SelectDialog::HandleDuplicateSub(SelectionDialogItem const&, SelectionDialogItem&)` | [314](314-SelectDialog.cpp.md) |
+| 0 (0) | 28 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 29 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 30 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 31 | function `edlg::SymbolSelectDialog::HandleCommandMessage(int, int)` | [358](358-SymbolSelectDialog.cpp.md) |
+| 0 (0) | 32 | function `edlg::SelectDialog::HandleKeyDown(long, long)` | [314](314-SelectDialog.cpp.md) |
+| 0 (0) | 33 | function `edlg::SelectDialog::GetNumberItemsSelected(bool) const` | [314](314-SelectDialog.cpp.md) |
+| 0 (0) | 34 | function `edlg::SymbolSelectDialog::GetDialogID() const` | [358](358-SymbolSelectDialog.cpp.md) |
+| 0 (0) | 35 | function `edlg::SymbolSelectDialog::HandleChar(int)` | [358](358-SymbolSelectDialog.cpp.md) |
+| 0 (0) | 36 | function `edlg::SymbolSelectDialog::GetTag() const` | [358](358-SymbolSelectDialog.cpp.md) |
+| 0 (0) | 37 | function `edlg::SelectDialog::InitItemsSub()` | [314](314-SelectDialog.cpp.md) |
+| 0 (0) | 38 | function `edlg::SymbolSelectDialog::GetInitialIndex(SelectionDialogItem const&)` | [358](358-SymbolSelectDialog.cpp.md) |
+| 0 (0) | 39 | function `edlg::SymbolSelectDialog::DrawObjectInRect(int, SelectionDialogItem const&, EHRECT&) const` | [358](358-SymbolSelectDialog.cpp.md) |
+| 0 (0) | 40 | function `edlg::SymbolSelectDialog::SwapMetaTools(SelectionDialogItem const&, SelectionDialogItem const&) const` | [358](358-SymbolSelectDialog.cpp.md) |
+| 0 (0) | 41 | function `edlg::SymbolSelectDialog::DeleteMetaTool(SelectionDialogItem const&, int) const` | [358](358-SymbolSelectDialog.cpp.md) |
+| 0 (0) | 42 | function `edlg::SymbolSelectDialog::GetGridSize(int&, int&) const` | [358](358-SymbolSelectDialog.cpp.md) |
+| 0 (0) | 43 | function `edlg::SymbolSelectDialog::CountObjects() const` | [358](358-SymbolSelectDialog.cpp.md) |
+
+</details>

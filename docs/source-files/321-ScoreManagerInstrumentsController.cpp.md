@@ -13,6 +13,9 @@
 | Linkage | hidden 127, file-local 12 |
 | Main owners | `ScoreManagerInstrumentsController` 78, (unqualified) 7, `GroupsForPart` 6, `std::__1::deque<short, std::__1::allocator<short>>` 6, `std::__1::vector<SlotSetupData, std::__1::allocator<SlotSetupData>>` 6 |
 | Cold parts at the end of the code | 14 (592 bytes) |
+| Data placed here | 41 objects: file-local static 22, function-local static 1, guard variable 1, typeinfo 6, typeinfo name 6, vtable 5 |
+| Data bytes | 546 exact, plus at most 456 more |
+| Exception tables | 76 (3,916 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -164,7 +167,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b13680` | 80 | cold clone | file-local | `ScoreManagerInstrumentsController::telerikLogAudioLibraryUsage(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) (.cold.1)`<br>part of `0x100596770` |
 | `0x100b136d0` | 36 | cold clone | file-local | `ScoreManagerInstrumentsController::telerikLogAudioLibraryUsage(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) (.cold.2)`<br>part of `0x100596770` |
@@ -180,3 +183,120 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b13864` | 36 | cold clone | file-local | `ScoreManagerInstrumentsController::AddInstrument(FCInstrumentData*, short, int, short&, short&, int, FinUString*, bool) (.cold.2)`<br>part of `0x10059c484` |
 | `0x100b13888` | 36 | cold clone | file-local | `ScoreManagerInstrumentsController::DoScoreOrderChange(bool) (.cold.1)`<br>part of `0x10059c7f0` |
 | `0x100b138ac` | 36 | cold clone | file-local | `ScoreManagerInstrumentsController::AddMultiStaffInstrument(FCInstrumentData*, short, int, short&, short&, int, FinUString*) (.cold.1)`<br>part of `0x10059d8f4` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10286aaed` | 36 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ScoreManagerInstrumentsController` | most functions of `ScoreManagerInstrumentsController` are here |  | `33ScoreManagerInstrumentsController` |
+| `0x10286ab11` | 90 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for MVCControllerBase<ScoreManagerInstrumentsController, ScoreManagerInstrumentsView, false>` | lies between data placed in this file |  | `17MVCControllerBaseI33ScoreManagerInstrumentsController27Sco` |
+| `0x10286ab6b` | 28 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<SlotSetupData>` | lies between data placed in this file (other evidence, “most functions of `FinVector<SlotSetupData>` are here”, pointed to range 304) |  | `9FinVectorI13SlotSetupDataE` |
+| `0x10286ab87` | 28 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<BankSetupData>` | lies between data placed in this file (other evidence, “most functions of `FinVector<BankSetupData>` are here”, pointed to range 304) |  | `9FinVectorI13BankSetupDataE` |
+| `0x10286aba3` | 16 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for GroupsForPart` | most functions of `GroupsForPart` are here |  | `13GroupsForPart` |
+| `0x10286abb3` | 28 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<GroupsForPart>` | most functions of `FinVector<GroupsForPart>` are here |  | `9FinVectorI13GroupsForPartE` |
+| `0x1028f25e8` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ScoreManagerInstrumentsController` | used by code in this file only | 2 functions (`ScoreManagerInstrumentsController::ScoreManagerInstrumentsController`, `ScoreManagerInstrumentsController::ScoreManagerInstrumentsController`) | 1 group, 3 slots; see Classes |
+| `0x1028f2610` | 40 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for MVCControllerBase<ScoreManagerInstrumentsController, ScoreManagerInstrumentsView, false>` | lies between data placed in this file |  | multiple or virtual bases (1): `boost::noncopyable_::noncopyable` (non-public, offset 0) |
+| `0x1028f2638` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ScoreManagerInstrumentsController` | most functions of `ScoreManagerInstrumentsController` are here |  | single base: `MVCControllerBase<ScoreManagerInstrumentsController, ScoreManagerInstrumentsView, false>` (public) |
+| `0x1028f2650` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<SlotSetupData>` | virtual functions of `FinVector<SlotSetupData>` are in this file | 23 functions (`PlaybackRouteHandler::PlaybackRouteHandler`, `BankSetupData::~BankSetupData`, …) | 1 group, 3 slots; see Classes |
+| `0x1028f2678` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<SlotSetupData>` | lies between data placed in this file (other evidence, “most functions of `FinVector<SlotSetupData>` are here”, pointed to range 304) |  | no base |
+| `0x1028f2688` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<BankSetupData>` | virtual functions of `FinVector<BankSetupData>` are in this file | 4 functions (`PlaybackRouteHandler::PlaybackRouteHandler`, `PlaybackRouteHandler::~PlaybackRouteHandler`, …) | 1 group, 3 slots; see Classes |
+| `0x1028f26b0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<BankSetupData>` | lies between data placed in this file (other evidence, “most functions of `FinVector<BankSetupData>` are here”, pointed to range 304) |  | no base |
+| `0x1028f26c0` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for GroupsForPart` | used by code in this file only | 5 functions (`FinVector<GroupsForPart>::operator[]`, `GroupsForPart::GroupsForPart`, …) | 1 group, 2 slots; see Classes |
+| `0x1028f26e0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for GroupsForPart` | most functions of `GroupsForPart` are here |  | no base |
+| `0x1028f26f0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<GroupsForPart>` | used by code in this file only | 4 functions (`ScoreManagerInstrumentsController::DoChangeStavesInstrument`, `FinVector<GroupsForPart>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028f2718` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<GroupsForPart>` | most functions of `FinVector<GroupsForPart>` are here |  | no base |
+| `0x102958d70` | ≤ 88 | `__DATA,__data` | function-local static | hidden | `FinVector<GroupsForPart>::operator[](int) const::dummy` | static in `FinVector<GroupsForPart>::operator[](int) const` | 1 function (`FinVector<GroupsForPart>::operator[]`): write 8 at +0x0; write 2 at +0x8; write 16 at +0x10; write 16 at +0x20; write 2 at +0x30; write 16 at +0x38; … |  |
+| `0x102958dc8` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<GroupsForPart>::operator[](int) const::dummy` | static in `FinVector<GroupsForPart>::operator[](int) const` | 1 function (`FinVector<GroupsForPart>::operator[]`) |  |
+| `0x102b78320` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerInstrumentsController.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b78330` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerInstrumentsController.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b78340` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerInstrumentsController.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b78350` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerInstrumentsController.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b78360` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerInstrumentsController.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b78370` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerInstrumentsController.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b78380` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerInstrumentsController.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b78390` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerInstrumentsController.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b783a0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerInstrumentsController.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b783b0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerInstrumentsController.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b783c0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerInstrumentsController.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b783d0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerInstrumentsController.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b783e0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerInstrumentsController.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b783f0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerInstrumentsController.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b78400` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerInstrumentsController.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b78410` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerInstrumentsController.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b78420` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerInstrumentsController.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b78430` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerInstrumentsController.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b78440` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerInstrumentsController.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b78450` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerInstrumentsController.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b78460` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerInstrumentsController.cpp`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b78470` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerInstrumentsController.cpp`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `ScoreManagerInstrumentsController`
+
+Vtable `0x1028f25e8`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `MVCControllerBase<ScoreManagerInstrumentsController, ScoreManagerInstrumentsView, false>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `ScoreManagerInstrumentsController::CreateStaffListFromViewTree(std::__1::deque<short, std::__1::allocator<short>>&)` | [321](321-ScoreManagerInstrumentsController.cpp.md) |
+
+</details>
+### `FinVector<SlotSetupData>`
+
+Vtable `0x1028f2650`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<SlotSetupData>::~FinVector()` | [321](321-ScoreManagerInstrumentsController.cpp.md) |
+| 0 (0) | 1 | function `FinVector<SlotSetupData>::~FinVector()` | [321](321-ScoreManagerInstrumentsController.cpp.md) |
+| 0 (0) | 2 | function `FinVector<SlotSetupData>::SetSize(int)` | [321](321-ScoreManagerInstrumentsController.cpp.md) |
+
+</details>
+### `FinVector<BankSetupData>`
+
+Vtable `0x1028f2688`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<BankSetupData>::~FinVector()` | [321](321-ScoreManagerInstrumentsController.cpp.md) |
+| 0 (0) | 1 | function `FinVector<BankSetupData>::~FinVector()` | [321](321-ScoreManagerInstrumentsController.cpp.md) |
+| 0 (0) | 2 | function `FinVector<BankSetupData>::SetSize(int)` | [321](321-ScoreManagerInstrumentsController.cpp.md) |
+
+</details>
+### `GroupsForPart`
+
+Vtable `0x1028f26c0`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `GroupsForPart::~GroupsForPart()` | [321](321-ScoreManagerInstrumentsController.cpp.md) |
+| 0 (0) | 1 | function `GroupsForPart::~GroupsForPart()` | [321](321-ScoreManagerInstrumentsController.cpp.md) |
+
+</details>
+### `FinVector<GroupsForPart>`
+
+Vtable `0x1028f26f0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<GroupsForPart>::~FinVector()` | [321](321-ScoreManagerInstrumentsController.cpp.md) |
+| 0 (0) | 1 | function `FinVector<GroupsForPart>::~FinVector()` | [321](321-ScoreManagerInstrumentsController.cpp.md) |
+| 0 (0) | 2 | function `FinVector<GroupsForPart>::SetSize(int)` | [321](321-ScoreManagerInstrumentsController.cpp.md) |
+
+</details>

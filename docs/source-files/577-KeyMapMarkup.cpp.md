@@ -13,6 +13,9 @@
 | Linkage | hidden 18, file-local 9 |
 | Main owners | `KEYMAP` 13, (unqualified) 5, `std::__1` 4, `KeyMapTags` 2, `TENTRY` 1 |
 | Cold parts at the end of the code | 10 (360 bytes) |
+| Data placed here | 5 objects: function-local static 1, qualified variable 3, static member 1 |
+| Data bytes | 0 exact, plus at most 113 more |
+| Exception tables | 9 (676 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -52,7 +55,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b1dea0` | 36 | cold clone | file-local | `TENTRY::DrawRest(int, bool) const (.cold.1)`<br>part of `0x10099c694` |
 | `0x100b1dec4` | 36 | cold clone | file-local | `TENTRY::DrawRest(int, bool) const (.cold.2)`<br>part of `0x10099c694` |
@@ -64,3 +67,15 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b1df9c` | 36 | cold clone | file-local | `TENTRY::DrawRest(int, bool) const (.cold.8)`<br>part of `0x10099c694` |
 | `0x100b1dfc0` | 36 | cold clone | file-local | `TENTRY::DrawRest(int, bool) const (.cold.9)`<br>part of `0x10099c694` |
 | `0x100b1dfe4` | 36 | cold clone | file-local | `TENTRY::DrawRest(int, bool) const (.cold.10)`<br>part of `0x10099c694` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1028783c9` | ≤ 1 | `__TEXT,__const` | qualified variable | file-local | `std::__1::piecewise_construct` | used only by code in this file | 1 function (`KEYMAP::CreateMarkupMap`) |  |
+| `0x102b9a020` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::numKeyChs` | used only by code in this file | 8 functions (`KEYMAP::SetKeych`, `KEYMAP::SetDiatonic`, …): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x102bc7298` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `KEYMAP::markupReader` | most functions of `KEYMAP` are here | 4 functions (`MarkupReaderForTagBase::PopulateMoveMapsForAllTags`, `KEYMAP::SetKeych`, …): write 1 at +0x38 | zero-filled |
+| `0x102bc72e0` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `KeyMapTags::instance` | used by code in this file only | 1 function (`KeyMapTags::GetInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bc72e8` | ≤ 24 | `__DATA,__common` | static member | hidden | `KEYMAP::m_markupMap` | used by code in this file only | 2 functions (`KEYMAP::GetKeyMapSetterFromTag`, `__GLOBAL__sub_I_KeyMapMarkup.cpp`) | zero-filled |

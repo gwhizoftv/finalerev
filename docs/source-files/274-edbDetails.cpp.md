@@ -13,6 +13,9 @@
 | Linkage | hidden 365, file-local 12 |
 | Main owners | `edb::DetailCmperMapPartialSharedMgr` 60, `edb::DetailCmperMapSharedMgr` 49, `edb::DetailCmperMapUnsharedMgr` 49, `edb::DetailPartialSharedList` 38, `edb::DetailUnsharedList` 32 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 53 objects: file-local static 1, function-local static 5, qualified variable 1, typeinfo 17, typeinfo name 16, vtable 13 |
+| Data bytes | 3,384 exact, plus at most 992 more |
+| Exception tables | 56 (1,944 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -397,3 +400,426 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x1004a1d40` | 164 | library | hidden | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<edb::CmperPair, edb::DetailPartialSharedList>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<edb::CmperPair, edb::DetailPartialSharedList>, void*>>>> std::__1::__tree<std::__1::__value_type<edb::CmperPair, edb::DetailPartialSharedList>, std::__1::__map_value_compare<edb::CmperPair, std::__1::__value_type<edb::CmperPair, edb::DetailPartialSharedList>, std::__1::less<edb::CmperPair>, true>, std::__1::allocator<std::__1::__value_type<edb::CmperPair, edb::DetailPartialSharedList>>>::__construct_node<std::__1::pair<edb::CmperPair, edb::DetailPartialSharedList>>(std::__1::pair<edb::CmperPair, edb::DetailPartialSharedList>&&)` |
 | `0x1004a1de4` | 172 | library | hidden | `std::__1::__tree<std::__1::__value_type<edb::CmperPair, edb::DetailPartialSharedList>, std::__1::__map_value_compare<edb::CmperPair, std::__1::__value_type<edb::CmperPair, edb::DetailPartialSharedList>, std::__1::less<edb::CmperPair>, true>, std::__1::allocator<std::__1::__value_type<edb::CmperPair, edb::DetailPartialSharedList>>>::erase(std::__1::__tree_const_iterator<std::__1::__value_type<edb::CmperPair, edb::DetailPartialSharedList>, std::__1::__tree_node<std::__1::__value_type<edb::CmperPair, edb::DetailPartialSharedList>, void*>*, long>)` |
 | `0x1004a1e90` | 104 | static initializer | file-local | `__GLOBAL__sub_I_edbDetails.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1028662bc` | 39 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edb::DetailCmperMapPartialSharedMgr` | most functions of `edb::DetailCmperMapPartialSharedMgr` are here |  | `N3edb30DetailCmperMapPartialSharedMgrE` |
+| `0x1028662e3` | 109 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::map<edb::CmperPair, edb::DetailPartialSharedList, std::__1::less<edb::CmperPair>, std::__1::allocator<std::__1::pair<edb::CmperPair const, edb::DetailPartialSharedList>>>` | lies between data placed in this file |  | `NSt3__13mapIN3edb9CmperPairENS1_23DetailPartialSharedListENS` |
+| `0x102866350` | 23 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edb::DetailInciList` | most functions of `edb::DetailInciList` are here |  | `N3edb14DetailInciListE` |
+| `0x102866367` | 32 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edb::DetailCmperMapSharedMgr` | most functions of `edb::DetailCmperMapSharedMgr` are here |  | `N3edb23DetailCmperMapSharedMgrE` |
+| `0x102866387` | 100 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::map<edb::CmperPair, edb::DetailInciList, std::__1::less<edb::CmperPair>, std::__1::allocator<std::__1::pair<edb::CmperPair const, edb::DetailInciList>>>` | lies between data placed in this file |  | `NSt3__13mapIN3edb9CmperPairENS1_14DetailInciListENS_4lessIS2` |
+| `0x1028663eb` | 27 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edb::DetailUnsharedList` | most functions of `edb::DetailUnsharedList` are here |  | `N3edb18DetailUnsharedListE` |
+| `0x102866406` | 35 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<edb::DetailInciList>` | most functions of `FinVector<edb::DetailInciList>` are here |  | `9FinVectorIN3edb14DetailInciListEE` |
+| `0x102866429` | 34 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edb::DetailCmperMapUnsharedMgr` | most functions of `edb::DetailCmperMapUnsharedMgr` are here |  | `N3edb25DetailCmperMapUnsharedMgrE` |
+| `0x10286644b` | 104 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::map<edb::CmperPair, edb::DetailUnsharedList, std::__1::less<edb::CmperPair>, std::__1::allocator<std::__1::pair<edb::CmperPair const, edb::DetailUnsharedList>>>` | lies between data placed in this file |  | `NSt3__13mapIN3edb9CmperPairENS1_18DetailUnsharedListENS_4les` |
+| `0x1028664b3` | 32 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edb::DetailPartialSharedPair` | most functions of `edb::DetailPartialSharedPair` are here |  | `N3edb23DetailPartialSharedPairE` |
+| `0x1028664d3` | 32 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edb::DetailPartialSharedList` | most functions of `edb::DetailPartialSharedList` are here |  | `N3edb23DetailPartialSharedListE` |
+| `0x1028664f3` | 44 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<edb::DetailPartialSharedPair>` | most functions of `FinVector<edb::DetailPartialSharedPair>` are here |  | `9FinVectorIN3edb23DetailPartialSharedPairEE` |
+| `0x10286651f` | 22 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edb::DetailTagList` | most functions of `edb::DetailTagList` are here |  | `N3edb13DetailTagListE` |
+| `0x102866535` | 36 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edb::FinaleSweepEntryDetailsTest` | lies between data placed in this file (other evidence, “most functions of `edb::FinaleSweepEntryDetailsTest` are here”, pointed to range 78) |  | `N3edb27FinaleSweepEntryDetailsTestE` |
+| `0x102866559` | 17 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edb::CmperPair` | lies between data placed in this file (other evidence, “most functions of `edb::CmperPair` are here”, pointed to range 72) |  | `N3edb9CmperPairE` |
+| `0x10286656a` | 26 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<DETAILBLOCK>` | most functions of `FinVector<DETAILBLOCK>` are here |  | `9FinVectorI11DETAILBLOCKE` |
+| `0x1028876f2` | ≤ 944 | `__TEXT,__ustring` | function-local static | file-local | `LYRICS::GetLyricAssignment(int, short, short, short)::dt_lytags` | static in `LYRICS::GetLyricAssignment(int, short, short, short)` | 14 functions (`LYRICS::GetLyricAssignment`, `fcdlg::FCFretInstDlg::SetStringFocus`, …) |  |
+| `0x1028eb4b8` | 136 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edb::DetailTagList` | used by code in this file only | 2 functions (`edb::DetailTagList::DetailTagList`, `edb::DetailTagList::DetailTagList`) | 2 groups, 13 slots; see Classes |
+| `0x1028eb540` | 432 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edb::DetailCmperMapSharedMgr` | used by code in this file only | 1 function (`edb::DetailTagRecord::AllocMgr`) | 1 group, 52 slots; see Classes |
+| `0x1028eb6f0` | 432 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edb::DetailCmperMapUnsharedMgr` | used by code in this file only | 1 function (`edb::DetailTagRecord::AllocMgr`) | 1 group, 52 slots; see Classes |
+| `0x1028eb8a0` | 136 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edb::DetailUnsharedList` | used by code in this file only | 11 functions (`edb::DetailCmperMapUnsharedMgr::SaveDetail`, `edb::DetailCmperMapUnsharedMgr::SaveDetailMultiple`, …) | 2 groups, 13 slots; see Classes |
+| `0x1028eb928` | 136 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edb::DetailPartialSharedList` | used by code in this file only | 14 functions (`edb::DetailCmperMapPartialSharedMgr::SaveDetail`, `edb::DetailCmperMapPartialSharedMgr::SaveDetailMask`, …) | 2 groups, 13 slots; see Classes |
+| `0x1028eb9b0` | 432 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edb::DetailCmperMapPartialSharedMgr` | used by code in this file only | 1 function (`edb::DetailTagRecord::AllocMgr`) | 1 group, 52 slots; see Classes |
+| `0x1028ebb60` | 136 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edb::DetailInciList` | used by code in this file only | 18 functions (`edb::DetailRecMgr::ExtractDetailsToPart`, `edb::DetailCmperMapSharedMgr::SaveDetail`, …) | 2 groups, 13 slots; see Classes |
+| `0x1028ebbe8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edb::DetailRecMgr` | lies between data placed in this file (other evidence, “most functions of `edb::DetailRecMgr` are here”, pointed to range 147) | 87 functions (`StemAdjust::SaveStemAdjustForPart`, `StemAdjust::SetLinkState`, …) | single base: `edb::eDatabaseObject` (public) |
+| `0x1028ebc00` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::map<edb::CmperPair, edb::DetailPartialSharedList, std::__1::less<edb::CmperPair>, std::__1::allocator<std::__1::pair<edb::CmperPair const, edb::DetailPartialSharedList>>>` | lies between data placed in this file |  | no base |
+| `0x1028ebc10` | 56 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edb::DetailCmperMapPartialSharedMgr` | most functions of `edb::DetailCmperMapPartialSharedMgr` are here | 86 functions (`StemAdjust::SaveStemAdjustForPart`, `StemAdjust::SetLinkState`, …) | multiple or virtual bases (2): `std::__1::map<edb::CmperPair, edb::DetailPartialSharedList, std::__1::less<edb::CmperPair>, std::__1::allocator<std::__1::pair<edb::CmperPair const, edb::DetailPartialSharedList>>>` (public, offset 32), `edb::DetailRecMgr` (public, offset 0) |
+| `0x1028ebc48` | 56 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edb::DetailInciList` | most functions of `edb::DetailInciList` are here |  | multiple or virtual bases (2): `FinVector<unsigned char>` (public, offset 0), `edb::eDatabaseObject` (public, offset 32) |
+| `0x1028ebc80` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::map<edb::CmperPair, edb::DetailInciList, std::__1::less<edb::CmperPair>, std::__1::allocator<std::__1::pair<edb::CmperPair const, edb::DetailInciList>>>` | lies between data placed in this file |  | no base |
+| `0x1028ebc90` | 56 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edb::DetailCmperMapSharedMgr` | most functions of `edb::DetailCmperMapSharedMgr` are here | 2 functions (`edb::DetailTagRecord::DetailTagRecord`, `AcciAlterBase::SaveAcciAlterByIncidentForPart`) | multiple or virtual bases (2): `std::__1::map<edb::CmperPair, edb::DetailInciList, std::__1::less<edb::CmperPair>, std::__1::allocator<std::__1::pair<edb::CmperPair const, edb::DetailInciList>>>` (public, offset 32), `edb::DetailRecMgr` (public, offset 0) |
+| `0x1028ebcc8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<edb::DetailInciList>` | most functions of `FinVector<edb::DetailInciList>` are here |  | no base |
+| `0x1028ebcd8` | 56 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edb::DetailUnsharedList` | most functions of `edb::DetailUnsharedList` are here |  | multiple or virtual bases (2): `FinVector<edb::DetailInciList>` (public, offset 0), `edb::eDatabaseObject` (public, offset 32) |
+| `0x1028ebd10` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::map<edb::CmperPair, edb::DetailUnsharedList, std::__1::less<edb::CmperPair>, std::__1::allocator<std::__1::pair<edb::CmperPair const, edb::DetailUnsharedList>>>` | lies between data placed in this file |  | no base |
+| `0x1028ebd20` | 56 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edb::DetailCmperMapUnsharedMgr` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 388) | 1 function (`edb::DetailTagRecord::DetailTagRecord`) | multiple or virtual bases (2): `std::__1::map<edb::CmperPair, edb::DetailUnsharedList, std::__1::less<edb::CmperPair>, std::__1::allocator<std::__1::pair<edb::CmperPair const, edb::DetailUnsharedList>>>` (public, offset 32), `edb::DetailRecMgr` (public, offset 0) |
+| `0x1028ebd58` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edb::DetailPartialSharedPair` | used by code in this file only | 4 functions (`edb::DetailPartialSharedPair::~DetailPartialSharedPair`, `std::__1::vector<edb::DetailPartialSharedPair, std::__1::allocator<edb::DetailPartialSharedPair>>::__append`, …) | 1 group, 6 slots; see Classes |
+| `0x1028ebd98` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edb::DetailPartialSharedPair` | most functions of `edb::DetailPartialSharedPair` are here |  | single base: `edb::eDatabaseObject` (public) |
+| `0x1028ebdb0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<edb::DetailPartialSharedPair>` | most functions of `FinVector<edb::DetailPartialSharedPair>` are here |  | no base |
+| `0x1028ebdc0` | 56 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edb::DetailPartialSharedList` | most functions of `edb::DetailPartialSharedList` are here |  | multiple or virtual bases (2): `FinVector<edb::DetailPartialSharedPair>` (public, offset 0), `edb::eDatabaseObject` (public, offset 32) |
+| `0x1028ebdf8` | 56 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edb::DetailTagList` | most functions of `edb::DetailTagList` are here |  | multiple or virtual bases (2): `FinVector<edb::DetailTagRecord>` (public, offset 0), `edb::eDatabaseObject` (public, offset 32) |
+| `0x1028ebe30` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edb::FinaleSweepEntryDetailsTest` | used by code in this file only | 1 function (`edb::FinaleSweepEntryDetailsTest::FinaleSweepEntryDetailsTest`) | 1 group, 3 slots; see Classes |
+| `0x1028ebe58` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edb::FinaleSweepEntryDetailsTest` | lies between data placed in this file (other evidence, “most functions of `edb::FinaleSweepEntryDetailsTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x1028ebe70` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edb::CmperPair` | used by code in this file only | 71 functions (`edb::DetailCmperMapSharedMgr::LoadDetail`, `edb::DetailCmperMapSharedMgr::LoadDetailMultiple`, …) | 1 group, 2 slots; see Classes |
+| `0x1028ebe90` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edb::CmperPair` | lies between data placed in this file (other evidence, “most functions of `edb::CmperPair` are here”, pointed to range 72) |  | no base |
+| `0x1028ebea0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<edb::DetailInciList>` | used by code in this file only | 18 functions (`edb::DetailCmperMapUnsharedMgr::SaveDetail`, `FinVector<edb::DetailInciList>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028ebec8` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<edb::DetailPartialSharedPair>` | used by code in this file only | 21 functions (`edb::DetailCmperMapPartialSharedMgr::SaveDetail`, `FinVector<edb::DetailPartialSharedPair>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028ebef0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<DETAILBLOCK>` | used by code in this file only | 8 functions (`edb::DetailCmperMapSharedMgr::CopyDetailsAppend`, `FinVector<DETAILBLOCK>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028ebf18` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<DETAILBLOCK>` | most functions of `FinVector<DETAILBLOCK>` are here |  | no base |
+| `0x102b73ad8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_edbDetails.cpp`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b73ae8` | ≤ 2 | `__DATA,__bss` | function-local static | file-local | `edb::DetailRecPre2007::ConvertDetailWordOrder(FinVersion const&, FinVersion const&)::lastTag` | static in `edb::DetailRecPre2007::ConvertDetailWordOrder(FinVersion const&, FinVersion const&)` | 1 function (`edb::DetailRecPre2007::ConvertDetailWordOrder`): read 2 at +0x0 | zero-filled |
+| `0x102b73aea` | ≤ 2 | `__DATA,__bss` | function-local static | file-local | `edb::DetailRecPre2007::ConvertDetailWordOrder(FinVersion const&, FinVersion const&)::lastCmp1` | static in `edb::DetailRecPre2007::ConvertDetailWordOrder(FinVersion const&, FinVersion const&)` | 1 function (`edb::DetailRecPre2007::ConvertDetailWordOrder`): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+| `0x102b73aec` | ≤ 2 | `__DATA,__bss` | function-local static | file-local | `edb::DetailRecPre2007::ConvertDetailWordOrder(FinVersion const&, FinVersion const&)::lastCmp2` | static in `edb::DetailRecPre2007::ConvertDetailWordOrder(FinVersion const&, FinVersion const&)` | 1 function (`edb::DetailRecPre2007::ConvertDetailWordOrder`): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+| `0x102b73aee` | ≤ 2 | `__DATA,__bss` | function-local static | file-local | `edb::DetailRecPre2007::ConvertDetailWordOrder(FinVersion const&, FinVersion const&)::lastInci` | static in `edb::DetailRecPre2007::ConvertDetailWordOrder(FinVersion const&, FinVersion const&)` | 1 function (`edb::DetailRecPre2007::ConvertDetailWordOrder`): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+| `0x102bc1300` | ≤ 24 | `__DATA,__common` | qualified variable | hidden | `edb::FinaleSweepEntryDetailsInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_edbDetails.cpp`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `edb::DetailTagList`
+
+Vtable `0x1028eb4b8`, 136 bytes, 2 group(s), 13 slot(s). Typeinfo: multiple or virtual bases (2): `FinVector<edb::DetailTagRecord>` (public, offset 0), `edb::eDatabaseObject` (public, offset 32).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<edb::DetailTagRecord>::~FinVector()` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 1 | function `FinVector<edb::DetailTagRecord>::~FinVector()` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 2 | function `FinVector<edb::DetailTagRecord>::SetSize(int)` | [388](388-edbDocList.cpp.md) |
+| 0 (0) | 3 | function `edb::DetailTagList::GetObjectSize() const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 4 | function `edb::DetailTagList::GetObjectCount() const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 5 | function `edb::DetailTagList::GetRecordCount() const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 6 | function `edb::DetailTagList::GetObjectSlack() const` | [274](274-edbDetails.cpp.md) |
+| 1 (32) | 0 | function `non-virtual thunk to edb::DetailTagList::~DetailTagList()` | [274](274-edbDetails.cpp.md) |
+| 1 (32) | 1 | function `non-virtual thunk to edb::DetailTagList::~DetailTagList()` | [274](274-edbDetails.cpp.md) |
+| 1 (32) | 2 | function `non-virtual thunk to edb::DetailTagList::GetObjectSize() const` | [274](274-edbDetails.cpp.md) |
+| 1 (32) | 3 | function `non-virtual thunk to edb::DetailTagList::GetObjectCount() const` | [274](274-edbDetails.cpp.md) |
+| 1 (32) | 4 | function `non-virtual thunk to edb::DetailTagList::GetRecordCount() const` | [274](274-edbDetails.cpp.md) |
+| 1 (32) | 5 | function `non-virtual thunk to edb::DetailTagList::GetObjectSlack() const` | [274](274-edbDetails.cpp.md) |
+
+</details>
+### `edb::DetailCmperMapSharedMgr`
+
+Vtable `0x1028eb540`, 432 bytes, 1 group(s), 52 slot(s). Typeinfo: multiple or virtual bases (2): `std::__1::map<edb::CmperPair, edb::DetailInciList, std::__1::less<edb::CmperPair>, std::__1::allocator<std::__1::pair<edb::CmperPair const, edb::DetailInciList>>>` (public, offset 32), `edb::DetailRecMgr` (public, offset 0).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `edb::DetailCmperMapSharedMgr::~DetailCmperMapSharedMgr()` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 1 | function `edb::DetailCmperMapSharedMgr::~DetailCmperMapSharedMgr()` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 2 | function `edb::DetailCmperMapSharedMgr::GetObjectSize() const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 3 | function `edb::DetailCmperMapSharedMgr::GetObjectCount() const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 4 | function `edb::DetailCmperMapSharedMgr::GetRecordCount() const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 5 | function `edb::DetailCmperMapSharedMgr::GetObjectSlack() const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 6 | function `edb::DetailRecMgr::operator=(edb::DetailRecMgr const&)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 7 | function `edb::DetailCmperMapSharedMgr::LoadDetail(edb::eDetailKey const&, edb::DETAIL_RECORD*, short*) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 8 | function `edb::DetailCmperMapSharedMgr::LoadDetailMultiple(edb::eDetailKey const&, short, edb::DETAIL_RECORD*, short*) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 9 | function `edb::DetailCmperMapSharedMgr::LoadDetailList(unsigned short, unsigned short, short, FinVector<DETAILBLOCK>&) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 10 | function `edb::DetailCmperMapSharedMgr::LoadDetailList(unsigned short, unsigned short, short, edb::DetailInciList&) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 11 | function `edb::DetailCmperMapSharedMgr::CreateDetail(edb::eDetailKey const&, edb::DETAIL_RECORD const*, edb::UndoTransactionList*)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 12 | function `edb::DetailCmperMapSharedMgr::CreateDetailMultiple(edb::eDetailKey const&, short, edb::DETAIL_RECORD const*, edb::UndoTransactionList*)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 13 | function `edb::DetailCmperMapSharedMgr::SaveDetail(edb::eDetailKey const&, edb::DETAIL_RECORD const*, edb::UndoTransactionList*)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 14 | function `edb::DetailCmperMapSharedMgr::SaveDetailMultiple(edb::eDetailKey const&, short, edb::DETAIL_RECORD const*, edb::UndoTransactionList*)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 15 | function `edb::DetailCmperMapSharedMgr::SaveDetailList(edb::eDetailKey const&, FinVector<DETAILBLOCK> const&, edb::UndoTransactionList*)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 16 | function `edb::DetailCmperMapSharedMgr::SaveDetailList(edb::eDetailKey const&, edb::DetailInciList const&, edb::UndoTransactionList*)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 17 | function `edb::DetailCmperMapSharedMgr::DeleteDetail(edb::eDetailKey const&, edb::UndoTransactionList*)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 18 | function `edb::DetailCmperMapSharedMgr::DeleteDetailMultiple(edb::eDetailKey const&, short, edb::UndoTransactionList*)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 19 | function `edb::DetailCmperMapSharedMgr::ExistDetail(edb::eDetailKey const&) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 20 | function `edb::DetailCmperMapSharedMgr::NextDetailPre2007(edb::DetailRecPre2007&, short) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 21 | function `edb::DetailCmperMapSharedMgr::NextDetail(edb::DetailRec&) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 22 | function `edb::DetailCmperMapSharedMgr::PrevDetail(edb::DetailRec&) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 23 | function `edb::DetailCmperMapSharedMgr::NextDetailKey(edb::eDetailKey&) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 24 | function `edb::DetailCmperMapSharedMgr::LoadDetailRec(edb::DetailRec&)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 25 | function `edb::DetailCmperMapSharedMgr::HasData() const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 26 | function `edb::DetailCmperMapSharedMgr::SweepDetails(unsigned short, unsigned short, short, edb::eDetailKey&) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 27 | function `edb::DetailCmperMapSharedMgr::SweepDetailsBack(unsigned short, unsigned short, short, edb::eDetailKey&) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 28 | function `edb::DetailCmperMapSharedMgr::SweepEntryDetails(int, short, edb::eDetailKey&) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 29 | function `edb::DetailCmperMapSharedMgr::SweepEntryDetailsBack(int, short, edb::eDetailKey&) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 30 | function `edb::DetailCmperMapSharedMgr::CountDetailIncis(unsigned short, unsigned short, short) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 31 | function `edb::DetailCmperMapSharedMgr::GetNewDetailsCmp1(unsigned short, unsigned short) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 32 | function `edb::DetailCmperMapSharedMgr::GetNewDetailsCmp2(unsigned short, unsigned short) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 33 | function `edb::DetailCmperMapSharedMgr::MoveDetailsAppend(short, unsigned short, unsigned short, unsigned short, unsigned short, short, edb::UndoTransactionList*)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 34 | function `edb::DetailCmperMapSharedMgr::MoveDetailsReplace(short, unsigned short, unsigned short, unsigned short, unsigned short, short, edb::UndoTransactionList*)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 35 | function `edb::DetailCmperMapSharedMgr::CopyDetailsAppend(short, unsigned short, unsigned short, unsigned short, unsigned short, short, edb::UndoTransactionList*)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 36 | function `edb::DetailCmperMapSharedMgr::CopyDetailsReplace(short, unsigned short, unsigned short, unsigned short, unsigned short, short, edb::UndoTransactionList*)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 37 | function `edb::DetailCmperMapSharedMgr::MoveDetailInci(short, unsigned short, unsigned short, short, unsigned short, unsigned short, short, edb::UndoTransactionList*)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 38 | function `edb::DetailCmperMapSharedMgr::CopyDetailInci(short, unsigned short, unsigned short, short, unsigned short, unsigned short, short, edb::UndoTransactionList*)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 39 | function `edb::DetailRecMgr::ExtractDetailsToPart(short, short, short, short) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 40 | function `edb::DetailCmperMapSharedMgr::LoadNoteDetail(edb::eDetailKey const&, short, edb::DETAIL_RECORD*, short*) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 41 | function `edb::DetailCmperMapSharedMgr::SaveNoteDetail(edb::eDetailKey const&, short, edb::DETAIL_RECORD const*, edb::UndoTransactionList*)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 42 | function `edb::DetailCmperMapSharedMgr::DeleteNoteDetail(edb::eDetailKey const&, short, edb::UndoTransactionList*)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 43 | function `edb::DetailCmperMapSharedMgr::UndoSystem_CreateDetail(edb::eDetailKey const&, bool, DETAILBLOCK const&)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 44 | function `edb::DetailCmperMapSharedMgr::UndoSystem_SaveDetail(edb::eDetailKey const&, bool, DETAILBLOCK const&)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 45 | function `edb::DetailCmperMapSharedMgr::UndoSystem_DeleteDetail(edb::eDetailKey const&, bool)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 46 | function `edb::DetailCmperMapSharedMgr::GetDataPtr(unsigned short, unsigned short, short, short) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 47 | function `edb::DetailCmperMapSharedMgr::GetEntryDetailDataPtr(int, short, short) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 48 | function `edb::DetailCmperMapSharedMgr::GetDetailRecMgrName() const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 49 | function `edb::DetailCmperMapSharedMgr::GetDetailRecMgrID() const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 50 | function `edb::DetailCmperMapPartialSharedMgr::GetSize() const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 51 | function `edb::DetailCmperMapSharedMgr::operator=(edb::DetailCmperMapSharedMgr const&)` | [274](274-edbDetails.cpp.md) |
+
+</details>
+### `edb::DetailCmperMapUnsharedMgr`
+
+Vtable `0x1028eb6f0`, 432 bytes, 1 group(s), 52 slot(s). Typeinfo: multiple or virtual bases (2): `std::__1::map<edb::CmperPair, edb::DetailUnsharedList, std::__1::less<edb::CmperPair>, std::__1::allocator<std::__1::pair<edb::CmperPair const, edb::DetailUnsharedList>>>` (public, offset 32), `edb::DetailRecMgr` (public, offset 0).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `edb::DetailCmperMapUnsharedMgr::~DetailCmperMapUnsharedMgr()` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 1 | function `edb::DetailCmperMapUnsharedMgr::~DetailCmperMapUnsharedMgr()` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 2 | function `edb::DetailCmperMapUnsharedMgr::GetObjectSize() const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 3 | function `edb::DetailCmperMapUnsharedMgr::GetObjectCount() const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 4 | function `edb::DetailCmperMapUnsharedMgr::GetRecordCount() const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 5 | function `edb::DetailCmperMapUnsharedMgr::GetObjectSlack() const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 6 | function `edb::DetailRecMgr::operator=(edb::DetailRecMgr const&)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 7 | function `edb::DetailCmperMapUnsharedMgr::LoadDetail(edb::eDetailKey const&, edb::DETAIL_RECORD*, short*) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 8 | function `edb::DetailCmperMapUnsharedMgr::LoadDetailMultiple(edb::eDetailKey const&, short, edb::DETAIL_RECORD*, short*) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 9 | function `edb::DetailCmperMapUnsharedMgr::LoadDetailList(unsigned short, unsigned short, short, FinVector<DETAILBLOCK>&) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 10 | function `edb::DetailCmperMapUnsharedMgr::LoadDetailList(unsigned short, unsigned short, short, edb::DetailInciList&) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 11 | function `edb::DetailCmperMapUnsharedMgr::CreateDetail(edb::eDetailKey const&, edb::DETAIL_RECORD const*, edb::UndoTransactionList*)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 12 | function `edb::DetailCmperMapUnsharedMgr::CreateDetailMultiple(edb::eDetailKey const&, short, edb::DETAIL_RECORD const*, edb::UndoTransactionList*)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 13 | function `edb::DetailCmperMapUnsharedMgr::SaveDetail(edb::eDetailKey const&, edb::DETAIL_RECORD const*, edb::UndoTransactionList*)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 14 | function `edb::DetailCmperMapUnsharedMgr::SaveDetailMultiple(edb::eDetailKey const&, short, edb::DETAIL_RECORD const*, edb::UndoTransactionList*)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 15 | function `edb::DetailCmperMapUnsharedMgr::SaveDetailList(edb::eDetailKey const&, FinVector<DETAILBLOCK> const&, edb::UndoTransactionList*)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 16 | function `edb::DetailCmperMapUnsharedMgr::SaveDetailList(edb::eDetailKey const&, edb::DetailInciList const&, edb::UndoTransactionList*)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 17 | function `edb::DetailCmperMapUnsharedMgr::DeleteDetail(edb::eDetailKey const&, edb::UndoTransactionList*)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 18 | function `edb::DetailCmperMapUnsharedMgr::DeleteDetailMultiple(edb::eDetailKey const&, short, edb::UndoTransactionList*)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 19 | function `edb::DetailCmperMapUnsharedMgr::ExistDetail(edb::eDetailKey const&) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 20 | function `edb::DetailCmperMapUnsharedMgr::NextDetailPre2007(edb::DetailRecPre2007&, short) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 21 | function `edb::DetailCmperMapUnsharedMgr::NextDetail(edb::DetailRec&) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 22 | function `edb::DetailCmperMapUnsharedMgr::PrevDetail(edb::DetailRec&) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 23 | function `edb::DetailCmperMapUnsharedMgr::NextDetailKey(edb::eDetailKey&) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 24 | function `edb::DetailCmperMapUnsharedMgr::LoadDetailRec(edb::DetailRec&)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 25 | function `edb::DetailCmperMapUnsharedMgr::HasData() const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 26 | function `edb::DetailCmperMapUnsharedMgr::SweepDetails(unsigned short, unsigned short, short, edb::eDetailKey&) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 27 | function `edb::DetailCmperMapUnsharedMgr::SweepDetailsBack(unsigned short, unsigned short, short, edb::eDetailKey&) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 28 | function `edb::DetailCmperMapUnsharedMgr::SweepEntryDetails(int, short, edb::eDetailKey&) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 29 | function `edb::DetailCmperMapUnsharedMgr::SweepEntryDetailsBack(int, short, edb::eDetailKey&) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 30 | function `edb::DetailCmperMapUnsharedMgr::CountDetailIncis(unsigned short, unsigned short, short) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 31 | function `edb::DetailCmperMapUnsharedMgr::GetNewDetailsCmp1(unsigned short, unsigned short) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 32 | function `edb::DetailCmperMapUnsharedMgr::GetNewDetailsCmp2(unsigned short, unsigned short) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 33 | function `edb::DetailCmperMapUnsharedMgr::MoveDetailsAppend(short, unsigned short, unsigned short, unsigned short, unsigned short, short, edb::UndoTransactionList*)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 34 | function `edb::DetailCmperMapUnsharedMgr::MoveDetailsReplace(short, unsigned short, unsigned short, unsigned short, unsigned short, short, edb::UndoTransactionList*)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 35 | function `edb::DetailCmperMapUnsharedMgr::CopyDetailsAppend(short, unsigned short, unsigned short, unsigned short, unsigned short, short, edb::UndoTransactionList*)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 36 | function `edb::DetailCmperMapUnsharedMgr::CopyDetailsReplace(short, unsigned short, unsigned short, unsigned short, unsigned short, short, edb::UndoTransactionList*)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 37 | function `edb::DetailCmperMapUnsharedMgr::MoveDetailInci(short, unsigned short, unsigned short, short, unsigned short, unsigned short, short, edb::UndoTransactionList*)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 38 | function `edb::DetailCmperMapUnsharedMgr::CopyDetailInci(short, unsigned short, unsigned short, short, unsigned short, unsigned short, short, edb::UndoTransactionList*)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 39 | function `edb::DetailRecMgr::ExtractDetailsToPart(short, short, short, short) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 40 | function `edb::DetailCmperMapUnsharedMgr::LoadNoteDetail(edb::eDetailKey const&, short, edb::DETAIL_RECORD*, short*) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 41 | function `edb::DetailCmperMapUnsharedMgr::SaveNoteDetail(edb::eDetailKey const&, short, edb::DETAIL_RECORD const*, edb::UndoTransactionList*)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 42 | function `edb::DetailCmperMapUnsharedMgr::DeleteNoteDetail(edb::eDetailKey const&, short, edb::UndoTransactionList*)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 43 | function `edb::DetailCmperMapUnsharedMgr::UndoSystem_CreateDetail(edb::eDetailKey const&, bool, DETAILBLOCK const&)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 44 | function `edb::DetailCmperMapUnsharedMgr::UndoSystem_SaveDetail(edb::eDetailKey const&, bool, DETAILBLOCK const&)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 45 | function `edb::DetailCmperMapUnsharedMgr::UndoSystem_DeleteDetail(edb::eDetailKey const&, bool)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 46 | function `edb::DetailCmperMapUnsharedMgr::GetDataPtr(unsigned short, unsigned short, short, short) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 47 | function `edb::DetailCmperMapUnsharedMgr::GetEntryDetailDataPtr(int, short, short) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 48 | function `edb::DetailCmperMapUnsharedMgr::GetDetailRecMgrName() const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 49 | function `edb::DetailCmperMapUnsharedMgr::GetDetailRecMgrID() const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 50 | function `edb::DetailCmperMapPartialSharedMgr::GetSize() const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 51 | function `edb::DetailCmperMapUnsharedMgr::operator=(edb::DetailCmperMapUnsharedMgr const&)` | [274](274-edbDetails.cpp.md) |
+
+</details>
+### `edb::DetailUnsharedList`
+
+Vtable `0x1028eb8a0`, 136 bytes, 2 group(s), 13 slot(s). Typeinfo: multiple or virtual bases (2): `FinVector<edb::DetailInciList>` (public, offset 0), `edb::eDatabaseObject` (public, offset 32).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<edb::DetailInciList>::~FinVector()` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 1 | function `FinVector<edb::DetailInciList>::~FinVector()` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 2 | function `FinVector<edb::DetailInciList>::SetSize(int)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 3 | function `edb::DetailUnsharedList::GetObjectSize() const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 4 | function `edb::DetailUnsharedList::GetObjectCount() const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 5 | function `edb::DetailUnsharedList::GetRecordCount() const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 6 | function `edb::DetailUnsharedList::GetObjectSlack() const` | [274](274-edbDetails.cpp.md) |
+| 1 (32) | 0 | function `non-virtual thunk to edb::DetailUnsharedList::~DetailUnsharedList()` | [274](274-edbDetails.cpp.md) |
+| 1 (32) | 1 | function `non-virtual thunk to edb::DetailUnsharedList::~DetailUnsharedList()` | [274](274-edbDetails.cpp.md) |
+| 1 (32) | 2 | function `non-virtual thunk to edb::DetailUnsharedList::GetObjectSize() const` | [274](274-edbDetails.cpp.md) |
+| 1 (32) | 3 | function `non-virtual thunk to edb::DetailUnsharedList::GetObjectCount() const` | [274](274-edbDetails.cpp.md) |
+| 1 (32) | 4 | function `non-virtual thunk to edb::DetailUnsharedList::GetRecordCount() const` | [274](274-edbDetails.cpp.md) |
+| 1 (32) | 5 | function `non-virtual thunk to edb::DetailUnsharedList::GetObjectSlack() const` | [274](274-edbDetails.cpp.md) |
+
+</details>
+### `edb::DetailPartialSharedList`
+
+Vtable `0x1028eb928`, 136 bytes, 2 group(s), 13 slot(s). Typeinfo: multiple or virtual bases (2): `FinVector<edb::DetailPartialSharedPair>` (public, offset 0), `edb::eDatabaseObject` (public, offset 32).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<edb::DetailPartialSharedPair>::~FinVector()` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 1 | function `FinVector<edb::DetailPartialSharedPair>::~FinVector()` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 2 | function `FinVector<edb::DetailPartialSharedPair>::SetSize(int)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 3 | function `edb::DetailPartialSharedList::GetObjectSize() const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 4 | function `edb::DetailPartialSharedList::GetObjectCount() const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 5 | function `edb::DetailPartialSharedList::GetRecordCount() const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 6 | function `edb::DetailPartialSharedList::GetObjectSlack() const` | [274](274-edbDetails.cpp.md) |
+| 1 (32) | 0 | function `non-virtual thunk to edb::DetailPartialSharedList::~DetailPartialSharedList()` | [274](274-edbDetails.cpp.md) |
+| 1 (32) | 1 | function `non-virtual thunk to edb::DetailPartialSharedList::~DetailPartialSharedList()` | [274](274-edbDetails.cpp.md) |
+| 1 (32) | 2 | function `non-virtual thunk to edb::DetailPartialSharedList::GetObjectSize() const` | [274](274-edbDetails.cpp.md) |
+| 1 (32) | 3 | function `non-virtual thunk to edb::DetailPartialSharedList::GetObjectCount() const` | [274](274-edbDetails.cpp.md) |
+| 1 (32) | 4 | function `non-virtual thunk to edb::DetailPartialSharedList::GetRecordCount() const` | [274](274-edbDetails.cpp.md) |
+| 1 (32) | 5 | function `non-virtual thunk to edb::DetailPartialSharedList::GetObjectSlack() const` | [274](274-edbDetails.cpp.md) |
+
+</details>
+### `edb::DetailCmperMapPartialSharedMgr`
+
+Vtable `0x1028eb9b0`, 432 bytes, 1 group(s), 52 slot(s). Typeinfo: multiple or virtual bases (2): `std::__1::map<edb::CmperPair, edb::DetailPartialSharedList, std::__1::less<edb::CmperPair>, std::__1::allocator<std::__1::pair<edb::CmperPair const, edb::DetailPartialSharedList>>>` (public, offset 32), `edb::DetailRecMgr` (public, offset 0).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `edb::DetailCmperMapPartialSharedMgr::~DetailCmperMapPartialSharedMgr()` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 1 | function `edb::DetailCmperMapPartialSharedMgr::~DetailCmperMapPartialSharedMgr()` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 2 | function `edb::DetailCmperMapPartialSharedMgr::GetObjectSize() const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 3 | function `edb::DetailCmperMapPartialSharedMgr::GetObjectCount() const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 4 | function `edb::DetailCmperMapPartialSharedMgr::GetRecordCount() const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 5 | function `edb::DetailCmperMapPartialSharedMgr::GetObjectSlack() const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 6 | function `edb::DetailRecMgr::operator=(edb::DetailRecMgr const&)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 7 | function `edb::DetailCmperMapPartialSharedMgr::LoadDetail(edb::eDetailKey const&, edb::DETAIL_RECORD*, short*) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 8 | function `edb::DetailCmperMapPartialSharedMgr::LoadDetailMultiple(edb::eDetailKey const&, short, edb::DETAIL_RECORD*, short*) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 9 | function `edb::DetailCmperMapPartialSharedMgr::LoadDetailList(unsigned short, unsigned short, short, FinVector<DETAILBLOCK>&) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 10 | function `edb::DetailCmperMapPartialSharedMgr::LoadDetailList(unsigned short, unsigned short, short, edb::DetailInciList&) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 11 | function `edb::DetailCmperMapPartialSharedMgr::CreateDetail(edb::eDetailKey const&, edb::DETAIL_RECORD const*, edb::UndoTransactionList*)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 12 | function `edb::DetailCmperMapPartialSharedMgr::CreateDetailMultiple(edb::eDetailKey const&, short, edb::DETAIL_RECORD const*, edb::UndoTransactionList*)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 13 | function `edb::DetailCmperMapPartialSharedMgr::SaveDetail(edb::eDetailKey const&, edb::DETAIL_RECORD const*, edb::UndoTransactionList*)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 14 | function `edb::DetailCmperMapPartialSharedMgr::SaveDetailMultiple(edb::eDetailKey const&, short, edb::DETAIL_RECORD const*, edb::UndoTransactionList*)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 15 | function `edb::DetailCmperMapPartialSharedMgr::SaveDetailList(edb::eDetailKey const&, FinVector<DETAILBLOCK> const&, edb::UndoTransactionList*)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 16 | function `edb::DetailCmperMapPartialSharedMgr::SaveDetailList(edb::eDetailKey const&, edb::DetailInciList const&, edb::UndoTransactionList*)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 17 | function `edb::DetailCmperMapPartialSharedMgr::DeleteDetail(edb::eDetailKey const&, edb::UndoTransactionList*)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 18 | function `edb::DetailCmperMapPartialSharedMgr::DeleteDetailMultiple(edb::eDetailKey const&, short, edb::UndoTransactionList*)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 19 | function `edb::DetailCmperMapPartialSharedMgr::ExistDetail(edb::eDetailKey const&) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 20 | function `edb::DetailCmperMapPartialSharedMgr::NextDetailPre2007(edb::DetailRecPre2007&, short) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 21 | function `edb::DetailCmperMapPartialSharedMgr::NextDetail(edb::DetailRec&) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 22 | function `edb::DetailCmperMapPartialSharedMgr::PrevDetail(edb::DetailRec&) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 23 | function `edb::DetailCmperMapPartialSharedMgr::NextDetailKey(edb::eDetailKey&) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 24 | function `edb::DetailCmperMapPartialSharedMgr::LoadDetailRec(edb::DetailRec&)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 25 | function `edb::DetailCmperMapPartialSharedMgr::HasData() const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 26 | function `edb::DetailCmperMapPartialSharedMgr::SweepDetails(unsigned short, unsigned short, short, edb::eDetailKey&) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 27 | function `edb::DetailCmperMapPartialSharedMgr::SweepDetailsBack(unsigned short, unsigned short, short, edb::eDetailKey&) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 28 | function `edb::DetailCmperMapPartialSharedMgr::SweepEntryDetails(int, short, edb::eDetailKey&) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 29 | function `edb::DetailCmperMapPartialSharedMgr::SweepEntryDetailsBack(int, short, edb::eDetailKey&) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 30 | function `edb::DetailCmperMapPartialSharedMgr::CountDetailIncis(unsigned short, unsigned short, short) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 31 | function `edb::DetailCmperMapPartialSharedMgr::GetNewDetailsCmp1(unsigned short, unsigned short) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 32 | function `edb::DetailCmperMapPartialSharedMgr::GetNewDetailsCmp2(unsigned short, unsigned short) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 33 | function `edb::DetailCmperMapPartialSharedMgr::MoveDetailsAppend(short, unsigned short, unsigned short, unsigned short, unsigned short, short, edb::UndoTransactionList*)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 34 | function `edb::DetailCmperMapPartialSharedMgr::MoveDetailsReplace(short, unsigned short, unsigned short, unsigned short, unsigned short, short, edb::UndoTransactionList*)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 35 | function `edb::DetailCmperMapPartialSharedMgr::CopyDetailsAppend(short, unsigned short, unsigned short, unsigned short, unsigned short, short, edb::UndoTransactionList*)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 36 | function `edb::DetailCmperMapPartialSharedMgr::CopyDetailsReplace(short, unsigned short, unsigned short, unsigned short, unsigned short, short, edb::UndoTransactionList*)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 37 | function `edb::DetailCmperMapPartialSharedMgr::MoveDetailInci(short, unsigned short, unsigned short, short, unsigned short, unsigned short, short, edb::UndoTransactionList*)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 38 | function `edb::DetailCmperMapPartialSharedMgr::CopyDetailInci(short, unsigned short, unsigned short, short, unsigned short, unsigned short, short, edb::UndoTransactionList*)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 39 | function `edb::DetailRecMgr::ExtractDetailsToPart(short, short, short, short) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 40 | function `edb::DetailCmperMapPartialSharedMgr::LoadNoteDetail(edb::eDetailKey const&, short, edb::DETAIL_RECORD*, short*) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 41 | function `edb::DetailCmperMapPartialSharedMgr::SaveNoteDetail(edb::eDetailKey const&, short, edb::DETAIL_RECORD const*, edb::UndoTransactionList*)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 42 | function `edb::DetailCmperMapPartialSharedMgr::DeleteNoteDetail(edb::eDetailKey const&, short, edb::UndoTransactionList*)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 43 | function `edb::DetailCmperMapPartialSharedMgr::UndoSystem_CreateDetail(edb::eDetailKey const&, bool, DETAILBLOCK const&)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 44 | function `edb::DetailCmperMapPartialSharedMgr::UndoSystem_SaveDetail(edb::eDetailKey const&, bool, DETAILBLOCK const&)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 45 | function `edb::DetailCmperMapPartialSharedMgr::UndoSystem_DeleteDetail(edb::eDetailKey const&, bool)` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 46 | function `edb::DetailCmperMapPartialSharedMgr::GetDataPtr(unsigned short, unsigned short, short, short) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 47 | function `edb::DetailCmperMapPartialSharedMgr::GetEntryDetailDataPtr(int, short, short) const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 48 | function `edb::DetailCmperMapPartialSharedMgr::GetDetailRecMgrName() const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 49 | function `edb::DetailCmperMapPartialSharedMgr::GetDetailRecMgrID() const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 50 | function `edb::DetailCmperMapPartialSharedMgr::GetSize() const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 51 | function `edb::DetailCmperMapPartialSharedMgr::operator=(edb::DetailCmperMapPartialSharedMgr const&)` | [274](274-edbDetails.cpp.md) |
+
+</details>
+### `edb::DetailInciList`
+
+Vtable `0x1028ebb60`, 136 bytes, 2 group(s), 13 slot(s). Typeinfo: multiple or virtual bases (2): `FinVector<unsigned char>` (public, offset 0), `edb::eDatabaseObject` (public, offset 32).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<unsigned char>::~FinVector()` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 1 | function `FinVector<unsigned char>::~FinVector()` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 2 | function `FinVector<char>::SetSize(int)` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 3 | function `edb::DetailInciList::GetObjectSize() const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 4 | function `edb::DetailInciList::GetObjectCount() const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 5 | function `edb::DetailInciList::GetRecordCount() const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 6 | function `edb::DetailInciList::GetObjectSlack() const` | [274](274-edbDetails.cpp.md) |
+| 1 (32) | 0 | function `non-virtual thunk to edb::DetailInciList::~DetailInciList()` | [147](147-MarkupMaps.cpp.md) |
+| 1 (32) | 1 | function `non-virtual thunk to edb::DetailInciList::~DetailInciList()` | [147](147-MarkupMaps.cpp.md) |
+| 1 (32) | 2 | function `non-virtual thunk to edb::DetailInciList::GetObjectSize() const` | [274](274-edbDetails.cpp.md) |
+| 1 (32) | 3 | function `non-virtual thunk to edb::DetailInciList::GetObjectCount() const` | [274](274-edbDetails.cpp.md) |
+| 1 (32) | 4 | function `non-virtual thunk to edb::DetailInciList::GetRecordCount() const` | [274](274-edbDetails.cpp.md) |
+| 1 (32) | 5 | function `non-virtual thunk to edb::DetailInciList::GetObjectSlack() const` | [274](274-edbDetails.cpp.md) |
+
+</details>
+### `edb::DetailPartialSharedPair`
+
+Vtable `0x1028ebd58`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `edb::eDatabaseObject` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `edb::DetailPartialSharedPair::~DetailPartialSharedPair()` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 1 | function `edb::DetailPartialSharedPair::~DetailPartialSharedPair()` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 2 | function `edb::DetailPartialSharedPair::GetObjectSize() const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 3 | function `edb::DetailPartialSharedPair::GetObjectCount() const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 4 | function `edb::DetailPartialSharedPair::GetRecordCount() const` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 5 | function `edb::DetailPartialSharedPair::GetObjectSlack() const` | [274](274-edbDetails.cpp.md) |
+
+</details>
+### `edb::FinaleSweepEntryDetailsTest`
+
+Vtable `0x1028ebe30`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `edb::FinaleSweepEntryDetailsTest::run(TestResult&)` | [274](274-edbDetails.cpp.md) |
+
+</details>
+### `edb::CmperPair`
+
+Vtable `0x1028ebe70`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `FinVector<edb::DetailInciList>`
+
+Vtable `0x1028ebea0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<edb::DetailInciList>::~FinVector()` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 1 | function `FinVector<edb::DetailInciList>::~FinVector()` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 2 | function `FinVector<edb::DetailInciList>::SetSize(int)` | [274](274-edbDetails.cpp.md) |
+
+</details>
+### `FinVector<edb::DetailPartialSharedPair>`
+
+Vtable `0x1028ebec8`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<edb::DetailPartialSharedPair>::~FinVector()` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 1 | function `FinVector<edb::DetailPartialSharedPair>::~FinVector()` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 2 | function `FinVector<edb::DetailPartialSharedPair>::SetSize(int)` | [274](274-edbDetails.cpp.md) |
+
+</details>
+### `FinVector<DETAILBLOCK>`
+
+Vtable `0x1028ebef0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<DETAILBLOCK>::~FinVector()` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 1 | function `FinVector<DETAILBLOCK>::~FinVector()` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 2 | function `FinVector<DETAILBLOCK>::SetSize(int)` | [274](274-edbDetails.cpp.md) |
+
+</details>

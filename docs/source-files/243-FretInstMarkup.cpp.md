@@ -13,6 +13,9 @@
 | Linkage | hidden 46, file-local 8 |
 | Main owners | `WizardPageSize` 15, `FCFretInst` 15, `CSfntCmapFmtZeroSubtable` 9, `std::__1` 5, (unqualified) 3 |
 | Cold parts at the end of the code | 2 (104 bytes) |
+| Data placed here | 39 objects: file-local static 21, function-local static 8, qualified variable 3, static member 1, typeinfo 2, typeinfo name 2, vtable 2 |
+| Data bytes | 196 exact, plus at most 457 more |
+| Exception tables | 17 (792 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -79,7 +82,88 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b10208` | 52 | cold clone | file-local | `WizardPageSize::SetPageControlValues(bool) (.cold.1)`<br>part of `0x10042dc60` |
 | `0x100b1023c` | 52 | cold clone | file-local | `WizardPageSize::SetPageControlValues(bool) (.cold.2)`<br>part of `0x10042dc60` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102864eed` | 27 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for CSfntCmapFmtZeroSubtable` | most functions of `CSfntCmapFmtZeroSubtable` are here |  | `24CSfntCmapFmtZeroSubtable` |
+| `0x102864f08` | 17 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for WizardPageSize` | most functions of `WizardPageSize` are here |  | `14WizardPageSize` |
+| `0x102864f19` | ≤ 1 | `__TEXT,__const` | qualified variable | file-local | `std::__1::piecewise_construct` | used only by code in this file | 1 function (`FCFretInst::CreateMarkupMap`) |  |
+| `0x1028e9658` | 80 | `__DATA_CONST,__const` | vtable | hidden | `vtable for CSfntCmapFmtZeroSubtable` | used by code in this file only | 1 function (`CSfntCmapFmtZeroSubtable::CSfntCmapFmtZeroSubtable`) | 1 group, 8 slots; see Classes |
+| `0x1028e96a8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for CSfntCmapFmtZeroSubtable` | most functions of `CSfntCmapFmtZeroSubtable` are here |  | single base: `CSfntCmapSubtable` (public) |
+| `0x1028e96c0` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for WizardPageSize` | virtual functions of `WizardPageSize` are in this file | 2 functions (`WizardPageSize::WizardPageSize`, `DoSetupWizard`) | 1 group, 2 slots; see Classes |
+| `0x1028e96e0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for WizardPageSize` | most functions of `WizardPageSize` are here |  | no base |
+| `0x102b72938` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FretInstMarkup.cpp`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b72948` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FretInstMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b72958` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FretInstMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b72968` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FretInstMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b72978` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FretInstMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b72988` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FretInstMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b72998` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FretInstMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b729a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FretInstMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b729b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FretInstMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b729c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FretInstMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b729d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FretInstMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b729e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FretInstMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b729f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FretInstMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b72a08` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FretInstMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b72a18` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FretInstMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b72a28` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FretInstMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b72a38` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FretInstMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b72a48` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FretInstMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b72a58` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FretInstMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b72a68` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FretInstMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b72a78` | ≤ 12 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FretInstMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b72a84` | ≤ 1 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::FoundNumFrets` | used only by code in this file | 2 functions (`FCFretInst::SetNumFrets`, `FCFretInst::CreateFretInst`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b72a85` | ≤ 1 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::FoundNumStrings` | used only by code in this file | 2 functions (`FCFretInst::SetNumStrings`, `FCFretInst::CreateFretInst`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b72a86` | ≤ 2 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::FoundName` | used only by code in this file | 2 functions (`FCFretInst::SetName`, `FCFretInst::CreateFretInst`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b72a88` | ≤ 4 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::NumStringsRead` | used only by code in this file | 4 functions (`FCFretInst::SetString`, `FCFretInst::SetPitch`, …): read 2 at +0x0; read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x102b72a8c` | ≤ 1 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::FoundString` | used only by code in this file | 2 functions (`FCFretInst::SetString`, `FCFretInst::CreateFretInst`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b72a8d` | ≤ 1 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::FoundPitch` | used only by code in this file | 2 functions (`FCFretInst::SetPitch`, `FCFretInst::CreateFretInst`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b72a8e` | ≤ 2 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::diatonic1Flags` | used only by code in this file | 2 functions (`FCFretInst::SetFret`, `FCFretInst::CreateFretInst`): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+| `0x102b72a90` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::diatonic2Flags` | used only by code in this file | 2 functions (`FCFretInst::SetFret`, `FCFretInst::CreateFretInst`): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+| `0x102bc0828` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `FretInstTags::instance` | used by code in this file only | 1 function (`FretInstTags::GetInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bc0830` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `FCFretInst::markupReader` | lies between data placed in this file (other evidence, “most functions of `FCFretInst` are here”, pointed to range 552) | 5 functions (`FCFretInst::SetString`, `FCFretInst::SetDiatonic`, …): write 1 at +0x38 | zero-filled |
+| `0x102bc0878` | ≤ 24 | `__DATA,__common` | static member | hidden | `FCFretInst::m_markupMap` | used by code in this file only | 2 functions (`FCFretInst::GetFretInstSetterFromTag`, `__GLOBAL__sub_I_FretInstMarkup.cpp`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `CSfntCmapFmtZeroSubtable`
+
+Vtable `0x1028e9658`, 80 bytes, 1 group(s), 8 slot(s). Typeinfo: single base: `CSfntCmapSubtable` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `CSfntCmapFmtZeroSubtable::~CSfntCmapFmtZeroSubtable()` | [243](243-FretInstMarkup.cpp.md) |
+| 0 (0) | 1 | function `CSfntCmapFmtZeroSubtable::~CSfntCmapFmtZeroSubtable()` | [243](243-FretInstMarkup.cpp.md) |
+| 0 (0) | 2 | function `CSfntCmapFmtZeroSubtable::FindMappedGlyphIndex(unsigned short, unsigned short, unsigned short, unsigned short&, unsigned short) const` | [243](243-FretInstMarkup.cpp.md) |
+| 0 (0) | 3 | function `CSfntCmapFmtZeroSubtable::MapCharsToGlyphs(std::__1::vector<unsigned char, std::__1::allocator<unsigned char>> const&, std::__1::vector<unsigned short, std::__1::allocator<unsigned short>>&) const` | [243](243-FretInstMarkup.cpp.md) |
+| 0 (0) | 4 | function `CSfntCmapFmtZeroSubtable::MapCharsToGlyphs(std::__1::vector<unsigned short, std::__1::allocator<unsigned short>> const&, std::__1::vector<unsigned short, std::__1::allocator<unsigned short>>&) const` | [243](243-FretInstMarkup.cpp.md) |
+| 0 (0) | 5 | function `CSfntCmapFmtZeroSubtable::MapCharsToGlyphs(std::__1::set<unsigned short, std::__1::less<unsigned short>, std::__1::allocator<unsigned short>> const&, std::__1::set<unsigned short, std::__1::less<unsigned short>, std::__1::allocator<unsigned short>>&) const` | [243](243-FretInstMarkup.cpp.md) |
+| 0 (0) | 6 | function `CSfntCmapFmtZeroSubtable::DumpTable()` | [243](243-FretInstMarkup.cpp.md) |
+| 0 (0) | 7 | function `CSfntCmapFmtZeroSubtable::ReadFromStream(CStream*)` | [243](243-FretInstMarkup.cpp.md) |
+
+</details>
+### `WizardPageSize`
+
+Vtable `0x1028e96c0`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `WizardPageSize::~WizardPageSize()` | [243](243-FretInstMarkup.cpp.md) |
+| 0 (0) | 1 | function `WizardPageSize::~WizardPageSize()` | [243](243-FretInstMarkup.cpp.md) |
+
+</details>

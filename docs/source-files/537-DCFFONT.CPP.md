@@ -13,6 +13,9 @@
 | Linkage | hidden 80, file-local 2 |
 | Main owners | (unqualified) 72, `NullCharGlyphInfo` 9, `STGRAF` 1 |
 | Cold parts at the end of the code | 2 (104 bytes) |
+| Data placed here | 42 objects: file-local static 22, function-local static 8, guard variable 8, typeinfo 2, typeinfo name 1, vtable 1 |
+| Data bytes | 156 exact, plus at most 658 more |
+| Exception tables | 18 (636 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -107,7 +110,81 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b1bf90` | 52 | cold clone | file-local | `STGRAF::mdraw(short, unsigned short, ENIGMASTATE const&, TIMESIG const&, EKeySig const&, MDRAW_TIE_INFO const*, StaffSpecRangeList*) (.cold.1)`<br>part of `0x1008c427c` |
 | `0x100b1bfc4` | 52 | cold clone | file-local | `STGRAF::mdraw(short, unsigned short, ENIGMASTATE const&, TIMESIG const&, EKeySig const&, MDRAW_TIE_INFO const*, StaffSpecRangeList*) (.cold.2)`<br>part of `0x1008c427c` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102874d7b` | 20 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for NullCharGlyphInfo` | most functions of `NullCharGlyphInfo` are here |  | `17NullCharGlyphInfo` |
+| `0x102906790` | 96 | `__DATA_CONST,__const` | vtable | hidden | `vtable for NullCharGlyphInfo` | used by code in this file only | 1 function (`NullCharGlyphInfo::NullCharGlyphInfo`) | 1 group, 10 slots; see Classes |
+| `0x1029067f0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ICharGlyphInfo` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 470) | 1 function (`RestsDocumentFont::createNewCharGlyphInfo`) | no base |
+| `0x102906800` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for NullCharGlyphInfo` | most functions of `NullCharGlyphInfo` are here |  | single base: `ICharGlyphInfo` (public) |
+| `0x102959a88` | ≤ 32 | `__DATA,__data` | function-local static | hidden | `FinString CreateSizeFormatString<FinString>(short)::size_fmt` | static in `FinString CreateSizeFormatString<FinString>(short)` | 1 function (`FinString CreateSizeFormatString<FinString>`): read 4 at +0x8; read 8 at +0x10 |  |
+| `0x102959aa8` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinString CreateSizeFormatString<FinString>(short)::size_fmt` | static in `FinString CreateSizeFormatString<FinString>(short)` | 1 function (`FinString CreateSizeFormatString<FinString>`) |  |
+| `0x102959ab0` | ≤ 24 | `__DATA,__data` | function-local static | hidden | `FinUString CreateSizeFormatString<FinUString>(short)::size_fmt` | static in `FinUString CreateSizeFormatString<FinUString>(short)` | 1 function (`FinUString CreateSizeFormatString<FinUString>`) |  |
+| `0x102959ac8` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinUString CreateSizeFormatString<FinUString>(short)::size_fmt` | static in `FinUString CreateSizeFormatString<FinUString>(short)` | 1 function (`FinUString CreateSizeFormatString<FinUString>`) |  |
+| `0x102959ad0` | ≤ 32 | `__DATA,__data` | function-local static | hidden | `FinString CreateBaselineShiftFormatString<FinString>(int)::base_fmt` | static in `FinString CreateBaselineShiftFormatString<FinString>(int)` | 1 function (`FinString CreateBaselineShiftFormatString<FinString>`): read 4 at +0x8; read 8 at +0x10 |  |
+| `0x102959af0` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinString CreateBaselineShiftFormatString<FinString>(int)::base_fmt` | static in `FinString CreateBaselineShiftFormatString<FinString>(int)` | 1 function (`FinString CreateBaselineShiftFormatString<FinString>`) |  |
+| `0x102959af8` | ≤ 24 | `__DATA,__data` | function-local static | hidden | `FinUString CreateBaselineShiftFormatString<FinUString>(int)::base_fmt` | static in `FinUString CreateBaselineShiftFormatString<FinUString>(int)` | 1 function (`FinUString CreateBaselineShiftFormatString<FinUString>`) |  |
+| `0x102959b10` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinUString CreateBaselineShiftFormatString<FinUString>(int)::base_fmt` | static in `FinUString CreateBaselineShiftFormatString<FinUString>(int)` | 1 function (`FinUString CreateBaselineShiftFormatString<FinUString>`) |  |
+| `0x102959b18` | ≤ 24 | `__DATA,__data` | function-local static | hidden | `FinUString CreateTrackingFormatString<FinUString>(int)::tracking_fmt` | static in `FinUString CreateTrackingFormatString<FinUString>(int)` | 1 function (`FinUString CreateTrackingFormatString<FinUString>`) |  |
+| `0x102959b30` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinUString CreateTrackingFormatString<FinUString>(int)::tracking_fmt` | static in `FinUString CreateTrackingFormatString<FinUString>(int)` | 1 function (`FinUString CreateTrackingFormatString<FinUString>`) |  |
+| `0x102b95f68` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DCFFONT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b95f78` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DCFFONT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b95f88` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DCFFONT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b95f98` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DCFFONT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b95fa8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DCFFONT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b95fb8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DCFFONT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b95fc8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DCFFONT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b95fd8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DCFFONT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b95fe8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DCFFONT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b95ff8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DCFFONT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b96008` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DCFFONT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b96018` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DCFFONT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b96028` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DCFFONT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b96038` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DCFFONT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b96048` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DCFFONT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b96058` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DCFFONT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b96068` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DCFFONT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b96078` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DCFFONT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b96088` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DCFFONT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b96098` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DCFFONT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b960a8` | ≤ 32 | `__DATA,__bss` | file-local static | file-local | `FONT_0` | used only by code in this file | 2 functions (`dcf_font`, `__GLOBAL__sub_I_DCFFONT.CPP`): read 4 at +0x8; read 8 at +0x10 | zero-filled |
+| `0x102b960c8` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `UFONT_0` | used only by code in this file | 3 functions (`dcf_font`, `CreateFontFormatUString`, …) | zero-filled |
+| `0x102b960e0` | ≤ 24 | `__DATA,__bss` | function-local static | file-local | `CreateEfxFormatString(unsigned short)::efx_fmt` | static in `CreateEfxFormatString(unsigned short)` | 1 function (`CreateEfxFormatString`) | zero-filled |
+| `0x102b960f8` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for CreateEfxFormatString(unsigned short)::efx_fmt` | static in `CreateEfxFormatString(unsigned short)` | 1 function (`CreateEfxFormatString`) | zero-filled |
+| `0x102b96100` | ≤ 24 | `__DATA,__bss` | function-local static | file-local | `CreateEfxFormatUString(unsigned short)::efx_fmt` | static in `CreateEfxFormatUString(unsigned short)` | 1 function (`CreateEfxFormatUString`) | zero-filled |
+| `0x102b96118` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for CreateEfxFormatUString(unsigned short)::efx_fmt` | static in `CreateEfxFormatUString(unsigned short)` | 1 function (`CreateEfxFormatUString`) | zero-filled |
+| `0x102b96120` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `CreatePre2K4EfxFormatString(unsigned short)::efx_fmt` | static in `CreatePre2K4EfxFormatString(unsigned short)` | 1 function (`CreatePre2K4EfxFormatString`): read 4 at +0x8; read 8 at +0x10 | zero-filled |
+| `0x102b96140` | ≤ 10 | `__DATA,__bss` | guard variable | file-local | `guard variable for CreatePre2K4EfxFormatString(unsigned short)::efx_fmt` | static in `CreatePre2K4EfxFormatString(unsigned short)` | 1 function (`CreatePre2K4EfxFormatString`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `NullCharGlyphInfo`
+
+Vtable `0x102906790`, 96 bytes, 1 group(s), 10 slot(s). Typeinfo: single base: `ICharGlyphInfo` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `NullCharGlyphInfo::getSymbolID() const` | [537](537-DCFFONT.CPP.md) |
+| 0 (0) | 3 | function `NullCharGlyphInfo::getCodePoint() const` | [537](537-DCFFONT.CPP.md) |
+| 0 (0) | 4 | function `NullCharGlyphInfo::isUnicode() const` | [537](537-DCFFONT.CPP.md) |
+| 0 (0) | 5 | function `NullCharGlyphInfo::getLegacyASCIICodePoint() const` | [537](537-DCFFONT.CPP.md) |
+| 0 (0) | 6 | function `NullCharGlyphInfo::getBaselineAdjustment() const` | [537](537-DCFFONT.CPP.md) |
+| 0 (0) | 7 | function `NullCharGlyphInfo::getWidth() const` | [537](537-DCFFONT.CPP.md) |
+| 0 (0) | 8 | function `NullCharGlyphInfo::getOwningEnigmaFont() const` | [537](537-DCFFONT.CPP.md) |
+| 0 (0) | 9 | function `NullCharGlyphInfo::isOwningEnigmaFontHidden() const` | [537](537-DCFFONT.CPP.md) |
+
+</details>

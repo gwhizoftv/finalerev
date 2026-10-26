@@ -13,6 +13,10 @@
 | Linkage | hidden 2, file-local 52 |
 | Main owners | `FinaleAppDelegate` 33, `FCBorderlessWindow` 5, `FCBorderlessPanel` 5, `FCPopupPanel` 3, (unqualified) 3 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 23 objects: block data 1, file-local static 22 |
+| Data bytes | 0 exact, plus at most 392 more |
+| Exception tables | 6 (468 bytes) |
+| Objective-C metadata | `FinaleAppDelegate` 10, `FCBorderlessWindow` 6, `FCBorderlessPanel` 6, `FCBorderlessKeyWindow` 4, `FCBorderlessKeyPanel` 4, `FCPopupPanel` 4 |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -74,3 +78,33 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x1000d5ffc` | 12 | Objective-C method | file-local | `-[FinaleAppDelegate defaultMenuBarHeight]` |
 | `0x1000d6008` | 12 | Objective-C method | file-local | `-[FinaleAppDelegate setDefaultMenuBarHeight:]` |
 | `0x1000d6014` | 592 | static initializer | file-local | `__GLOBAL__sub_I_FinaleAppDelegate.mm` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1028d1580` | ≤ 32 | `__DATA_CONST,__const` | block data | file-local | `___block_literal_global` | used only by code in this file | 1 function (`-[FinaleAppDelegate applicationDidFinishLaunching:]`) | 3 pointers: +0x0 external `__NSConcreteGlobalBlock`; +0x10 function `___51-[FinaleAppDelegate applicationDidFinishLaunching:]_block_invoke`; +0x18 block data `___block_descriptor_32_e5_v8?0l` |
+| `0x102961520` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FinaleAppDelegate.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961530` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FinaleAppDelegate.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961540` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FinaleAppDelegate.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961550` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FinaleAppDelegate.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961560` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FinaleAppDelegate.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961570` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FinaleAppDelegate.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961580` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FinaleAppDelegate.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961590` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FinaleAppDelegate.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029615a0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FinaleAppDelegate.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029615b0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FinaleAppDelegate.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029615c0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FinaleAppDelegate.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029615d0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FinaleAppDelegate.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029615e0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FinaleAppDelegate.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029615f0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FinaleAppDelegate.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961600` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FinaleAppDelegate.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961610` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FinaleAppDelegate.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961620` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FinaleAppDelegate.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961630` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FinaleAppDelegate.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961640` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FinaleAppDelegate.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961650` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FinaleAppDelegate.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961660` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FinaleAppDelegate.mm`) | zero-filled |
+| `0x102961678` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FinaleAppDelegate.mm`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |

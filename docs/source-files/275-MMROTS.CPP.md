@@ -13,6 +13,9 @@
 | Linkage | hidden 180, file-local 20 |
 | Main owners | (unqualified) 40, `IULIST` 37, `EXECSHAPE` 22, `ftool::EditSelectTool` 16, `std::__1` 9 |
 | Cold parts at the end of the code | 14 (600 bytes) |
+| Data placed here | 58 objects: file-local static 32, function-local static 5, guard variable 4, typeinfo 6, typeinfo name 6, vtable 5 |
+| Data bytes | 449 exact, plus at most 3,644 more |
+| Exception tables | 39 (6,120 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -225,7 +228,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b11758` | 64 | cold clone | file-local | `ReorderStavesForAllSystems(bool) (.cold.1)`<br>part of `0x1004a52f4` |
 | `0x100b11798` | 36 | cold clone | file-local | `MMInvokeMetaTool(int) (.cold.1)`<br>part of `0x1004ad6a0` |
@@ -241,3 +244,136 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b11944` | 36 | cold clone | file-local | `ftool::EditSelectTool::DoMenuHandler(TM_MENU_DATA const&) (.cold.1)`<br>part of `0x1004b0510` |
 | `0x100b11968` | 36 | cold clone | file-local | `ftool::EditSelectTool::DoMenuHandler(TM_MENU_DATA const&) (.cold.2)`<br>part of `0x1004b0510` |
 | `0x100b1198c` | 36 | cold clone | file-local | `MassEditTask(int) (.cold.1)`<br>part of `0x1004b17a4` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102866584` | 22 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<EXECLIST>` | most functions of `FinVector<EXECLIST>` are here |  | `9FinVectorI8EXECLISTE` |
+| `0x1028665a6` | 28 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<StaffAndSepar>` | most functions of `FinVector<StaffAndSepar>` are here |  | `9FinVectorI13StaffAndSeparE` |
+| `0x1028665e1` | 25 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ftool::EditSelectTool` | most functions of `ftool::EditSelectTool` are here |  | `N5ftool14EditSelectToolE` |
+| `0x1028665fa` | 30 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<SSINSERTLOGELEM>` | most functions of `FinVector<SSINSERTLOGELEM>` are here |  | `9FinVectorI15SSINSERTLOGELEME` |
+| `0x102866618` | 26 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for PercussionTransposeInfo` | most functions of `PercussionTransposeInfo` are here |  | `23PercussionTransposeInfo` |
+| `0x102866632` | 22 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for NOTATIONSTYLE_FLAGS` | most functions of `NOTATIONSTYLE_FLAGS` are here |  | `19NOTATIONSTYLE_FLAGS` |
+| `0x1028ebf28` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<EXECLIST>` | used by code in this file only | 3 functions (`EXECSHAPE::SwapExecutableShape`, `FinVector<EXECLIST>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028ebf50` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<EXECLIST>` | most functions of `FinVector<EXECLIST>` are here |  | no base |
+| `0x1028ebf60` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<StaffAndSepar>` | used by code in this file only | 3 functions (`ReorderStavesForAllSystems`, `FinVector<StaffAndSepar>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028ebf88` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<StaffAndSepar>` | most functions of `FinVector<StaffAndSepar>` are here |  | no base |
+| `0x1028ebf98` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ftool::EditSelectTool` | most functions of `ftool::EditSelectTool` are here |  | single base: `ftool::FinaleTool` (public) |
+| `0x1028ebfb0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<SSINSERTLOGELEM>` | used by code in this file only | 4 functions (`SSINSERTLOG::~SSINSERTLOG`, `FinVector<SSINSERTLOGELEM>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028ebfd8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<SSINSERTLOGELEM>` | most functions of `FinVector<SSINSERTLOGELEM>` are here |  | no base |
+| `0x1028ebfe8` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for PercussionTransposeInfo` | virtual functions of `PercussionTransposeInfo` are in this file | 7 functions (`ENTACTION::ENTACTION`, `ENTACTION::operator=`, …) | 1 group, 2 slots; see Classes |
+| `0x1028ec008` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for PercussionTransposeInfo` | most functions of `PercussionTransposeInfo` are here |  | no base |
+| `0x1028ec018` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for NOTATIONSTYLE_FLAGS` | virtual functions of `NOTATIONSTYLE_FLAGS` are in this file | 2 functions (`ftool::EditSelectTool::DoMenuGetStateHandler`, `TransposePercussionNotes`) | 1 group, 2 slots; see Classes |
+| `0x1028ec038` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for NOTATIONSTYLE_FLAGS` | most functions of `NOTATIONSTYLE_FLAGS` are here |  | single base: `BitVector` (public) |
+| `0x102957f50` | ≤ 8 | `__DATA,__data` | function-local static | hidden | `FinVector<StaffAndSepar>::operator[](int)::dummy` | static in `FinVector<StaffAndSepar>::operator[](int)` | 1 function (`FinVector<StaffAndSepar>::operator[]`): write 2 at +0x0; write 4 at +0x4 |  |
+| `0x102957f58` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<StaffAndSepar>::operator[](int)::dummy` | static in `FinVector<StaffAndSepar>::operator[](int)` | 1 function (`FinVector<StaffAndSepar>::operator[]`) |  |
+| `0x102957f60` | ≤ 1 | `__DATA,__data` | function-local static | file-local | `MassEditTask(int)::swapMove` | static in `MassEditTask(int)` | 1 function (`MassEditTask`): read 1 at +0x0 |  |
+| `0x102957f61` | ≤ 1 | `__DATA,__data` | file-local static | file-local | `ShowFullMeasureMessage` | used only by code in this file | 4 functions (`edlg::MustBeFullMeasures`, `GetShowFullMeasureMessage`, …): read 1 at +0x0; write 1 at +0x0 |  |
+| `0x102957f62` | ≤ 6 | `__DATA,__data` | file-local static | file-local | `ShowStyleConflictWarning` | used only by code in this file | 4 functions (`GetShowStyleConflictWarningMessage`, `SetShowStyleConflictWarningMessage`, …): read 1 at +0x0; write 1 at +0x0 |  |
+| `0x102b73af0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b73b00` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b73b10` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b73b20` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b73b30` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b73b40` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b73b50` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b73b60` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b73b70` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b73b80` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b73b90` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b73ba0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b73bb0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b73bc0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b73bd0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b73be0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b73bf0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b73c00` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b73c10` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b73c20` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b73c30` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMROTS.CPP`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b73c40` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMROTS.CPP`) | zero-filled |
+| `0x102b73c58` | ≤ 40 | `__DATA,__bss` | file-local static | file-local | `SSInsertLog` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MMROTS.CPP`): write 2 at +0x0; write 16 at +0x8; write 16 at +0x18 | zero-filled |
+| `0x102b73c80` | ≤ 736 | `__DATA,__bss` | file-local static | file-local | `sMMMem` | used only by code in this file | 5 functions (`GetMMMem`, `SetMMMem`, …): read 16 at +0x0; write 16 at +0x0; read 8 at +0x10; write 8 at +0x10; read 16 at +0x38; read 16 at +0x48; … | zero-filled |
+| `0x102b73f60` | ≤ 736 | `__DATA,__bss` | file-local static | file-local | `sMMMemDefaultOn` | used only by code in this file | 2 functions (`GetMMMem`, `__GLOBAL__sub_I_MMROTS.CPP`) | zero-filled |
+| `0x102b74240` | ≤ 104 | `__DATA,__bss` | file-local static | file-local | `MeasureTags` | used only by code in this file | 2 functions (`MMMem::LoadActionLists`, `__GLOBAL__sub_I_MMROTS.CPP`): read 4 at +0x0; write 4 at +0x0; read 1 at +0x4; write 1 at +0x4; read 4 at +0x8; write 4 at +0x8; … | zero-filled |
+| `0x102b742a8` | ≤ 72 | `__DATA,__bss` | file-local static | file-local | `InstMeasTags` | used only by code in this file | 2 functions (`MMMem::LoadActionLists`, `__GLOBAL__sub_I_MMROTS.CPP`): read 4 at +0x0; write 4 at +0x0; read 1 at +0x4; write 1 at +0x4; read 4 at +0x8; write 4 at +0x8; … | zero-filled |
+| `0x102b742f0` | ≤ 60 | `__DATA,__bss` | file-local static | file-local | `smartFindCommand` | used only by code in this file | 15 functions (`ftool::EditSelectTool::DoToolInitHandler`, `ftool::EditSelectTool::DoToolExitHandler`, …) | zero-filled |
+| `0x102b7432c` | ≤ 4 | `__DATA,__bss` | file-local static | file-local | `gUseFilterForPaste` | used only by code in this file | 5 functions (`GetMMMem`, `GetUseFilterForPaste`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b74330` | ≤ 736 | `__DATA,__bss` | function-local static | file-local | `MMEditErase(FINREGION const&, MMMem*, bool, int, bool, bool)::defaultPmmm` | static in `MMEditErase(FINREGION const&, MMMem*, bool, int, bool, bool)` | 1 function (`MMEditErase`) | zero-filled |
+| `0x102b74610` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for MMEditErase(FINREGION const&, MMMem*, bool, int, bool, bool)::defaultPmmm` | static in `MMEditErase(FINREGION const&, MMMem*, bool, int, bool, bool)` | 1 function (`MMEditErase`) | zero-filled |
+| `0x102b74618` | ≤ 736 | `__DATA,__bss` | function-local static | file-local | `MassEditTask(int)::saveMM` | static in `MassEditTask(int)` | 1 function (`MassEditTask`): read 16 at +0x0; write 16 at +0x0; read 8 at +0x10; write 8 at +0x10; read 16 at +0x38; read 16 at +0x48; … | zero-filled |
+| `0x102b748f8` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for MassEditTask(int)::saveMM` | static in `MassEditTask(int)` | 1 function (`MassEditTask`) | zero-filled |
+| `0x102b74900` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `MassEditTask(int)::timesig` | static in `MassEditTask(int)` | 1 function (`MassEditTask`) | zero-filled |
+| `0x102b74908` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for MassEditTask(int)::timesig` | static in `MassEditTask(int)` | 1 function (`MassEditTask`) | zero-filled |
+| `0x102b74910` | ≤ 4 | `__DATA,__bss` | file-local static | file-local | `StyleConflictAction` | used only by code in this file | 3 functions (`GetStyleConflictAction`, `SetStyleConflictAction`, …): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `FinVector<EXECLIST>`
+
+Vtable `0x1028ebf28`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<EXECLIST>::~FinVector()` | [275](275-MMROTS.CPP.md) |
+| 0 (0) | 1 | function `FinVector<EXECLIST>::~FinVector()` | [275](275-MMROTS.CPP.md) |
+| 0 (0) | 2 | function `FinVector<EXECLIST>::SetSize(int)` | [275](275-MMROTS.CPP.md) |
+
+</details>
+### `FinVector<StaffAndSepar>`
+
+Vtable `0x1028ebf60`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<StaffAndSepar>::~FinVector()` | [275](275-MMROTS.CPP.md) |
+| 0 (0) | 1 | function `FinVector<StaffAndSepar>::~FinVector()` | [275](275-MMROTS.CPP.md) |
+| 0 (0) | 2 | function `FinVector<StaffAndSepar>::SetSize(int)` | [275](275-MMROTS.CPP.md) |
+
+</details>
+### `FinVector<SSINSERTLOGELEM>`
+
+Vtable `0x1028ebfb0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<SSINSERTLOGELEM>::~FinVector()` | [275](275-MMROTS.CPP.md) |
+| 0 (0) | 1 | function `FinVector<SSINSERTLOGELEM>::~FinVector()` | [275](275-MMROTS.CPP.md) |
+| 0 (0) | 2 | function `FinVector<SSINSERTLOGELEM>::SetSize(int)` | [275](275-MMROTS.CPP.md) |
+
+</details>
+### `PercussionTransposeInfo`
+
+Vtable `0x1028ebfe8`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `PercussionTransposeInfo::~PercussionTransposeInfo()` | [275](275-MMROTS.CPP.md) |
+| 0 (0) | 1 | function `PercussionTransposeInfo::~PercussionTransposeInfo()` | [275](275-MMROTS.CPP.md) |
+
+</details>
+### `NOTATIONSTYLE_FLAGS`
+
+Vtable `0x1028ec018`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: single base: `BitVector` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `NOTATIONSTYLE_FLAGS::~NOTATIONSTYLE_FLAGS()` | [275](275-MMROTS.CPP.md) |
+| 0 (0) | 1 | function `NOTATIONSTYLE_FLAGS::~NOTATIONSTYLE_FLAGS()` | [275](275-MMROTS.CPP.md) |
+
+</details>

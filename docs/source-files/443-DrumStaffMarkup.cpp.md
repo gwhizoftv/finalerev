@@ -13,6 +13,9 @@
 | Linkage | hidden 11, file-local 5 |
 | Main owners | `DRUMSTAFF` 8, `std::__1` 4, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1, `DrumStaffTags` 1, `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>` 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 6 objects: function-local static 1, qualified variable 4, static member 1 |
+| Data bytes | 0 exact, plus at most 178 more |
+| Exception tables | 6 (152 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -36,3 +39,16 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x100769648` | 76 | library | file-local | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(DRUMSTAFF&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(DRUMSTAFF&, MarkupElement const&)>, void*>>>>::~unique_ptr()` |
 | `0x100769694` | 128 | library | file-local | `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::operator()(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` |
 | `0x100769714` | 272 | static initializer | file-local | `__GLOBAL__sub_I_DrumStaffMarkup.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10286f9cd` | ≤ 1 | `__TEXT,__const` | qualified variable | file-local | `std::__1::piecewise_construct` | used only by code in this file | 1 function (`DRUMSTAFF::CreateMarkupMap`) |  |
+| `0x102b8d6b0` | ≤ 1 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::FoundWhichDrumLib` | used only by code in this file | 2 functions (`DRUMSTAFF::SetWhichDrumLib`, `DRUMSTAFF::CreateDrumStaffOrStyle`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102bc45d8` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `DrumStaffTags::instance` | used by code in this file only | 1 function (`DrumStaffTags::GetInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bc45e0` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `DRUMSTAFF::markupReaderDrumStaff` | most functions of `DRUMSTAFF` are here | 3 functions (`MarkupReaderForTagBase::PopulateMoveMapsForAllTags`, `DRUMSTAFF::CreateDrumStaffOrStyle`, …) | zero-filled |
+| `0x102bc4628` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `DRUMSTAFF::markupReaderDrumStaffStyle` | most functions of `DRUMSTAFF` are here | 3 functions (`MarkupReaderForTagBase::PopulateMoveMapsForAllTags`, `DRUMSTAFF::CreateDrumStaffOrStyle`, …) | zero-filled |
+| `0x102bc4670` | ≤ 24 | `__DATA,__common` | static member | hidden | `DRUMSTAFF::m_markupMap` | used by code in this file only | 2 functions (`DRUMSTAFF::GetDrumStaffSetterFromTag`, `__GLOBAL__sub_I_DrumStaffMarkup.cpp`) | zero-filled |

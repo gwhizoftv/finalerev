@@ -13,6 +13,9 @@
 | Linkage | hidden 16, file-local 5 |
 | Main owners | `edb::MusicSharingLinkage` 12, `std::__1` 4, `MusicSharingLinkageTags` 2, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1, `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>` 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 3 objects: qualified variable 2, static member 1 |
+| Data bytes | 0 exact, plus at most 104 more |
+| Exception tables | 7 (180 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -41,3 +44,13 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x1006f6ee0` | 76 | library | file-local | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(edb::MusicSharingLinkage&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(edb::MusicSharingLinkage&, MarkupElement const&)>, void*>>>>::~unique_ptr()` |
 | `0x1006f6f2c` | 128 | library | file-local | `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::operator()(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` |
 | `0x1006f6fac` | 184 | static initializer | file-local | `__GLOBAL__sub_I_MusicSharingLinkage.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102bc4018` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `MusicSharingLinkageTags::instance` | used by code in this file only | 1 function (`MusicSharingLinkageTags::GetInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bc4020` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `edb::MusicSharingLinkage::markupReader` | most functions of `edb::MusicSharingLinkage` are here | 3 functions (`MarkupReaderForTagBase::PopulateMoveMapsForAllTags`, `edb::MusicSharingLinkage::CreateMusicSharingLinkage`, …) | zero-filled |
+| `0x102bc4068` | ≤ 24 | `__DATA,__common` | static member | hidden | `edb::MusicSharingLinkage::m_markupMap` | used by code in this file only | 2 functions (`edb::MusicSharingLinkage::GetMusicSharingLinkageSetterFromTag`, `__GLOBAL__sub_I_MusicSharingLinkage.cpp`) | zero-filled |

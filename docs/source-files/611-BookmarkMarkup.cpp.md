@@ -13,6 +13,9 @@
 | Linkage | hidden 26, file-local 5 |
 | Main owners | `BOOKMARK` 21, `std::__1` 4, `BookmarkTags` 2, `TENTRY` 1, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 6 objects: function-local static 2, qualified variable 3, static member 1 |
+| Data bytes | 0 exact, plus at most 113 more |
+| Exception tables | 9 (628 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -51,3 +54,16 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x100a78dec` | 76 | library | file-local | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(BOOKMARK&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(BOOKMARK&, MarkupElement const&)>, void*>>>>::~unique_ptr()` |
 | `0x100a78e38` | 128 | library | file-local | `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::operator()(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` |
 | `0x100a78eb8` | 184 | static initializer | file-local | `__GLOBAL__sub_I_BookmarkMarkup.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10287a3b9` | ≤ 1 | `__TEXT,__const` | qualified variable | file-local | `std::__1::piecewise_construct` | used only by code in this file | 1 function (`BOOKMARK::CreateMarkupMap`) |  |
+| `0x102b9c768` | ≤ 1 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::FoundScrollViewStyle` | used only by code in this file | 3 functions (`BOOKMARK::SetPageViewStyle`, `BOOKMARK::SetScrollViewStyle`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b9c769` | ≤ 7 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::FoundPageViewStyle` | used only by code in this file | 3 functions (`BOOKMARK::SetPageViewStyle`, `BOOKMARK::SetScrollViewStyle`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102bc7dd0` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `BookmarkTags::instance` | used by code in this file only | 1 function (`BookmarkTags::GetInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bc7dd8` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `BOOKMARK::markupReader` | most functions of `BOOKMARK` are here | 5 functions (`MarkupReaderForTagBase::PopulateMoveMapsForAllTags`, `BOOKMARK::SetPageViewStyle`, …): write 1 at +0x38 | zero-filled |
+| `0x102bc7e20` | ≤ 24 | `__DATA,__common` | static member | hidden | `BOOKMARK::m_markupMap` | used by code in this file only | 2 functions (`BOOKMARK::GetBookmarkSetterFromTag`, `__GLOBAL__sub_I_BookmarkMarkup.cpp`) | zero-filled |

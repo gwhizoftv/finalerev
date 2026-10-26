@@ -13,6 +13,9 @@
 | Linkage | hidden 27, file-local 14 |
 | Main owners | (unqualified) 25, `std::__1::vector<edraw::Page_Object, std::__1::allocator<edraw::Page_Object>>` 4, `FinVector<edraw::Page_Object>` 3, `ftool::FinaleTool` 2, `edraw::Page_Table` 1 |
 | Cold parts at the end of the code | 12 (520 bytes) |
+| Data placed here | 24 objects: file-local static 22, typeinfo 1, vtable 1 |
+| Data bytes | 56 exact, plus at most 360 more |
+| Exception tables | 17 (1,444 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -66,7 +69,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b0b6d8` | 36 | cold clone | file-local | `DrawFinView(std::__1::shared_ptr<FinaleMusicView>, DrawFinViewConstraints) (.cold.1)`<br>part of `0x10024da1c` |
 | `0x100b0b6fc` | 112 | cold clone | file-local | `DrawFinView(std::__1::shared_ptr<FinaleMusicView>, DrawFinViewConstraints) (.cold.2)`<br>part of `0x10024da1c` |
@@ -80,3 +83,52 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b0b874` | 36 | cold clone | file-local | `DrawFinViewGuts(unsigned short, bool, bool&, bool, EPAGERANGE*, bool, std::__1::shared_ptr<FinaleMusicView>) (.cold.1)`<br>part of `0x1002511a0` |
 | `0x100b0b898` | 36 | cold clone | file-local | `DrawFinViewGuts(unsigned short, bool, bool&, bool, EPAGERANGE*, bool, std::__1::shared_ptr<FinaleMusicView>) (.cold.2)`<br>part of `0x1002511a0` |
 | `0x100b0b8bc` | 36 | cold clone | file-local | `DrawPaperForScrollViewStyles(std::__1::shared_ptr<FinaleMusicView const>, EHRECT) (.cold.1)`<br>part of `0x100251d34` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1028db188` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<edraw::Page_Object>` | virtual functions of `FinVector<edraw::Page_Object>` are in this file | 12 functions (`CalcPageRangeInRect`, `CalcPageViewStyleSize`, …) | 1 group, 3 slots; see Classes |
+| `0x1028db1b0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<edraw::Page_Object>` | most functions of `FinVector<edraw::Page_Object>` are here |  | no base |
+| `0x1029e9c48` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DrawFinView.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9c58` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DrawFinView.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9c68` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DrawFinView.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9c78` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DrawFinView.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9c88` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DrawFinView.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9c98` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DrawFinView.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9ca8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DrawFinView.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9cb8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DrawFinView.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9cc8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DrawFinView.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9cd8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DrawFinView.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9ce8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DrawFinView.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9cf8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DrawFinView.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9d08` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DrawFinView.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9d18` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DrawFinView.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9d28` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DrawFinView.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9d38` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DrawFinView.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9d48` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DrawFinView.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9d58` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DrawFinView.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9d68` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DrawFinView.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9d78` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DrawFinView.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9d88` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DrawFinView.cpp`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x1029e9d98` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DrawFinView.cpp`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `FinVector<edraw::Page_Object>`
+
+Vtable `0x1028db188`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<edraw::Page_Object>::~FinVector()` | [131](131-DrawFinView.cpp.md) |
+| 0 (0) | 1 | function `FinVector<edraw::Page_Object>::~FinVector()` | [131](131-DrawFinView.cpp.md) |
+| 0 (0) | 2 | function `FinVector<edraw::Page_Object>::SetSize(int)` | [131](131-DrawFinView.cpp.md) |
+
+</details>

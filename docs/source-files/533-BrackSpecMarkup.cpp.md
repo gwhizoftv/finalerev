@@ -13,6 +13,9 @@
 | Linkage | hidden 56, file-local 7 |
 | Main owners | `EGraphicsPath` 31, `BRACKSPEC` 12, (unqualified) 5, `std::__1` 5, `SHAPEPOINTSTUFF` 3 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 6 objects: qualified variable 2, static member 1, typeinfo 1, typeinfo name 1, vtable 1 |
+| Data bytes | 98 exact, plus at most 104 more |
+| Exception tables | 14 (528 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -83,3 +86,36 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x1008b9180` | 76 | library | file-local | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(BRACKSPEC&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(BRACKSPEC&, MarkupElement const&)>, void*>>>>::~unique_ptr()` |
 | `0x1008b91cc` | 128 | library | file-local | `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::operator()(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` |
 | `0x1008b924c` | 184 | static initializer | file-local | `__GLOBAL__sub_I_BrackSpecMarkup.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102874b24` | 18 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for SHAPEPOINTSTUFF` | most functions of `SHAPEPOINTSTUFF` are here |  | `15SHAPEPOINTSTUFF` |
+| `0x1029063a8` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for SHAPEPOINTSTUFF` | used by code in this file only | 4 functions (`EGraphicsPath::MovePointHandle`, `EGraphicsPath::BuildShapeSelectionHandles`, …) | 1 group, 5 slots; see Classes |
+| `0x1029063e0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for SHAPEPOINTSTUFF` | used by code in this file only | 1 function (`SHAPEPOINTSTUFF::operator=`) | single base: `SelectionHandleAuxData` (public) |
+| `0x102bc5ca0` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `BrackSpecTags::instance` | used by code in this file only | 1 function (`BrackSpecTags::GetInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bc5ca8` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `BRACKSPEC::markupReader` | most functions of `BRACKSPEC` are here | 4 functions (`MarkupReaderForTagBase::PopulateMoveMapsForAllTags`, `BRACKSPEC::CreateBrackSpec`, …) | zero-filled |
+| `0x102bc5cf0` | ≤ 24 | `__DATA,__common` | static member | hidden | `BRACKSPEC::m_markupMap` | used by code in this file only | 2 functions (`BRACKSPEC::GetBrackSpecSetterFromTag`, `__GLOBAL__sub_I_BrackSpecMarkup.cpp`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `SHAPEPOINTSTUFF`
+
+Vtable `0x1029063a8`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `SelectionHandleAuxData` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `SHAPEPOINTSTUFF::Clone() const` | [533](533-BrackSpecMarkup.cpp.md) |
+| 0 (0) | 3 | function `SHAPEPOINTSTUFF::operator=(SelectionHandleAuxData const&)` | [533](533-BrackSpecMarkup.cpp.md) |
+| 0 (0) | 4 | function `SHAPEPOINTSTUFF::operator=(SHAPEPOINTSTUFF const&)` | [533](533-BrackSpecMarkup.cpp.md) |
+
+</details>

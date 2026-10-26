@@ -13,6 +13,9 @@
 | Linkage | hidden 64, file-local 16 |
 | Main owners | `SSDRAWCONTEXT_SLUR` 23, (unqualified) 13, `SmartShape` 10, `std::__1` 10, `CALCSLURSTATE` 5 |
 | Cold parts at the end of the code | 15 (540 bytes) |
+| Data placed here | 33 objects: file-local static 24, qualified variable 1, typeinfo 2, typeinfo name 4, vtable 2 |
+| Data bytes | 244 exact, plus at most 1,081 more |
+| Exception tables | 22 (6,112 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -105,7 +108,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b13b00` | 36 | cold clone | file-local | `SmartShape::DrawNewSlur(short, unsigned short, FBezier const&, STAFF_ASPECT const&, SMARTDIR, bool, bool, FinVector<EPOINT>&, EOBJID) const (.cold.1)`<br>part of `0x1005ad13c` |
 | `0x100b13b24` | 36 | cold clone | file-local | `SmartShape::GetSlurControlAdj(SSDRAWCONTEXT const&, EPOINT const&, EPOINT const&, SSCTLPTADJ&) const (.cold.1)`<br>part of `0x1005ad808` |
@@ -122,3 +125,75 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b13cb0` | 36 | cold clone | file-local | `SSDRAWCONTEXT_SLUR::ApplyLift(FBezier&, EPOINT const*, int, int, FinVector<DPOINT>&) const (.cold.1)`<br>part of `0x1005b1068` |
 | `0x100b13cd4` | 36 | cold clone | file-local | `EPOINT_ANCHOR::GetSlurEntryConnectPt(edraw::ENTREPORT const&, short, SSDRAWCONTEXT_SLUR const&, bool, int*, ETOFFSET*) (.cold.1)`<br>part of `0x1005b164c` |
 | `0x100b13cf8` | 36 | cold clone | file-local | `EPOINT_ANCHOR::GetSlurEntryConnectPt(edraw::ENTREPORT const&, short, SSDRAWCONTEXT_SLUR const&, bool, int*, ETOFFSET*) (.cold.2)`<br>part of `0x1005b164c` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10286ae04` | 21 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for SSDRAWCONTEXT_SLUR` | most functions of `SSDRAWCONTEXT_SLUR` are here |  | `18SSDRAWCONTEXT_SLUR` |
+| `0x10286ae19` | 23 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<TIEREPORT>` | most functions of `FinVector<TIEREPORT>` are here |  | `9FinVectorI9TIEREPORTE` |
+| `0x10286ae30` | 39 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<edraw::SlurSlice_Object>` | lies between data placed in this file (other evidence, “most functions of `FinVector<edraw::SlurSlice_Object>` are here”, pointed to range 107) |  | `9FinVectorIN5edraw16SlurSlice_ObjectEE` |
+| `0x10286ae58` | 33 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<edraw::NOTEREPORT>` | lies between data placed in this file (other evidence, “most functions of `FinVector<edraw::NOTEREPORT>` are here”, pointed to range 107) |  | `9FinVectorIN5edraw10NOTEREPORTEE` |
+| `0x10286aeac` | ≤ 1 | `__TEXT,__const` | qualified variable | file-local | `std::__1::piecewise_construct` | used only by code in this file | 1 function (`MarkupTagMap::MarkupTagMap`) |  |
+| `0x1028f2830` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for SSDRAWCONTEXT_SLUR` | virtual functions of `SSDRAWCONTEXT_SLUR` are in this file | 3 functions (`SSDRAWCONTEXT_SLUR::SSDRAWCONTEXT_SLUR`, `SSDRAWCONTEXT_SLUR::SSDRAWCONTEXT_SLUR`, …) | 1 group, 4 slots; see Classes |
+| `0x1028f2860` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for SSDRAWCONTEXT_SLUR` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 263) | 5 functions (`SmartShape::ResolveSmartShapeContext`, `SmartShape::ResolveSmartShapeSegment`, …) | single base: `SSDRAWCONTEXT` (public) |
+| `0x1028f2878` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<TIEREPORT>` | used by code in this file only | 4 functions (`SSDRAWCONTEXT_SLUR::CalcSlurDrawContext`, `FinVector<TIEREPORT>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028f28a0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<TIEREPORT>` | most functions of `FinVector<TIEREPORT>` are here |  | no base |
+| `0x102b78858` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MarkupTagMap.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b78868` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MarkupTagMap.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b78878` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MarkupTagMap.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b78888` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MarkupTagMap.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b78898` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MarkupTagMap.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b788a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MarkupTagMap.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b788b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MarkupTagMap.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b788c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MarkupTagMap.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b788d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MarkupTagMap.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b788e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MarkupTagMap.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b788f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MarkupTagMap.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b78908` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MarkupTagMap.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b78918` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MarkupTagMap.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b78928` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MarkupTagMap.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b78938` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MarkupTagMap.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b78948` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MarkupTagMap.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b78958` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MarkupTagMap.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b78968` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MarkupTagMap.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b78978` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MarkupTagMap.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b78988` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MarkupTagMap.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b78998` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MarkupTagMap.cpp`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b789a8` | ≤ 32 | `__DATA,__bss` | file-local static | file-local | `NULLDynString` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MarkupTagMap.cpp`) | zero-filled |
+| `0x102b789c8` | ≤ 688 | `__DATA,__bss` | file-local static | file-local | `_presets` | used only by code in this file | 2 functions (`___cxx_global_array_dtor`, `__GLOBAL__sub_I_MarkupTagMap.cpp`) | zero-filled |
+| `0x102b78c78` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MarkupTagMap.cpp`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `SSDRAWCONTEXT_SLUR`
+
+Vtable `0x1028f2830`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `SSDRAWCONTEXT` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `SSDRAWCONTEXT_SLUR::~SSDRAWCONTEXT_SLUR()` | [326](326-MarkupTagMap.cpp.md) |
+| 0 (0) | 1 | function `SSDRAWCONTEXT_SLUR::~SSDRAWCONTEXT_SLUR()` | [326](326-MarkupTagMap.cpp.md) |
+| 0 (0) | 2 | function `SSDRAWCONTEXT_SLUR::Clear()` | [326](326-MarkupTagMap.cpp.md) |
+| 0 (0) | 3 | function `SSDRAWCONTEXT_SLUR::SmartShapeAdjContext(SS_CONTEXT&, short) const` | [326](326-MarkupTagMap.cpp.md) |
+
+</details>
+### `FinVector<TIEREPORT>`
+
+Vtable `0x1028f2878`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<TIEREPORT>::~FinVector()` | [326](326-MarkupTagMap.cpp.md) |
+| 0 (0) | 1 | function `FinVector<TIEREPORT>::~FinVector()` | [326](326-MarkupTagMap.cpp.md) |
+| 0 (0) | 2 | function `FinVector<TIEREPORT>::SetSize(int)` | [326](326-MarkupTagMap.cpp.md) |
+
+</details>

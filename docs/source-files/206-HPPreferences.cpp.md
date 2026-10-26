@@ -13,6 +13,9 @@
 | Linkage | hidden 122, file-local 5 |
 | Main owners | `FC_HPPref_Data` 37, `humanplayback::PreferencesRoot` 30, `humanplayback::Preferences` 26, `TreeStructure_Base<humanplayback::TechniqueDefinition, TreeItem_Base<humanplayback::TechniqueDefinition>>` 11, `std::__1::vector<TreeItem_Base<humanplayback::TechniqueDefinition>, std::__1::allocator<TreeItem_Base<humanplayback::TechniqueDefinition>>>` 7 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 13 objects: file-local static 1, typeinfo 4, typeinfo name 4, vtable 4 |
+| Data bytes | 419 exact, plus at most 32 more |
+| Exception tables | 25 (1,228 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -147,3 +150,78 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x10037629c` | 96 | constructor | hidden | `TreeItem_Base<humanplayback::TechniqueDefinition>::TreeItem_Base()` |
 | `0x1003762fc` | 132 | destructor | hidden | `TreeItem_Base<humanplayback::TechniqueDefinition>::~TreeItem_Base()` |
 | `0x100376380` | 60 | static initializer | file-local | `__GLOBAL__sub_I_HPPreferences.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102861920` | 31 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for humanplayback::Preferences` | most functions of `humanplayback::Preferences` are here |  | `N13humanplayback11PreferencesE` |
+| `0x10286193f` | 35 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for humanplayback::PreferencesRoot` | most functions of `humanplayback::PreferencesRoot` are here |  | `N13humanplayback15PreferencesRootE` |
+| `0x102861962` | 81 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for TreeStructure_Base<humanplayback::TechniqueDefinition, TreeItem_Base<humanplayback::TechniqueDefinition>>` | most functions of `TreeStructure_Base<humanplayback::TechniqueDefinition, TreeItem_Base<humanplayback::TechniqueDefinition>>` are here |  | `18TreeStructure_BaseIN13humanplayback19TechniqueDefinitionE1` |
+| `0x1028619b3` | 56 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for TreeItem_Base<humanplayback::TechniqueDefinition>` | most functions of `TreeItem_Base<humanplayback::TechniqueDefinition>` are here |  | `13TreeItem_BaseIN13humanplayback19TechniqueDefinitionEE` |
+| `0x1028e4938` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for humanplayback::PreferencesRoot` | used by code in this file only | 1 function (`humanplayback::Preferences::Preferences`) | 1 group, 2 slots; see Classes |
+| `0x1028e4958` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for humanplayback::Preferences` | used by code in this file only | 4 functions (`humanplayback::Preferences::Preferences`, `humanplayback::Preferences::Preferences`, …) | 1 group, 2 slots; see Classes |
+| `0x1028e4978` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for humanplayback::PreferencesRoot` | most functions of `humanplayback::PreferencesRoot` are here |  | no base |
+| `0x1028e4988` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for humanplayback::Preferences` | most functions of `humanplayback::Preferences` are here |  | single base: `humanplayback::PreferencesRoot` (public) |
+| `0x1028e49a0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for TreeStructure_Base<humanplayback::TechniqueDefinition, TreeItem_Base<humanplayback::TechniqueDefinition>>` | used by code in this file only | 6 functions (`humanplayback::Preferences::Preferences`, `TreeStructure_Base<humanplayback::TechniqueDefinition, TreeItem_Base<humanplayback::TechniqueDefinition>>::~TreeStructure_Base`, …) | 1 group, 3 slots; see Classes |
+| `0x1028e49c8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for TreeStructure_Base<humanplayback::TechniqueDefinition, TreeItem_Base<humanplayback::TechniqueDefinition>>` | most functions of `TreeStructure_Base<humanplayback::TechniqueDefinition, TreeItem_Base<humanplayback::TechniqueDefinition>>` are here |  | no base |
+| `0x1028e49d8` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for TreeItem_Base<humanplayback::TechniqueDefinition>` | used by code in this file only | 3 functions (`TreeItem_Base<humanplayback::TechniqueDefinition>::TreeItem_Base`, `TreeItem_Base<humanplayback::TechniqueDefinition>::TreeItem_Base`, …) | 1 group, 3 slots; see Classes |
+| `0x1028e4a00` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for TreeItem_Base<humanplayback::TechniqueDefinition>` | most functions of `TreeItem_Base<humanplayback::TechniqueDefinition>` are here |  | no base |
+| `0x1029ef888` | ≤ 32 | `__DATA,__bss` | file-local static | file-local | `NULLDynString` | used only by code in this file | 1 function (`__GLOBAL__sub_I_HPPreferences.cpp`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `humanplayback::PreferencesRoot`
+
+Vtable `0x1028e4938`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `humanplayback::Preferences`
+
+Vtable `0x1028e4958`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: single base: `humanplayback::PreferencesRoot` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `humanplayback::Preferences::~Preferences()` | [206](206-HPPreferences.cpp.md) |
+| 0 (0) | 1 | function `humanplayback::Preferences::~Preferences()` | [206](206-HPPreferences.cpp.md) |
+
+</details>
+### `TreeStructure_Base<humanplayback::TechniqueDefinition, TreeItem_Base<humanplayback::TechniqueDefinition>>`
+
+Vtable `0x1028e49a0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `TreeStructure_Base<humanplayback::TechniqueDefinition, TreeItem_Base<humanplayback::TechniqueDefinition>>::~TreeStructure_Base()` | [206](206-HPPreferences.cpp.md) |
+| 0 (0) | 1 | function `TreeStructure_Base<humanplayback::TechniqueDefinition, TreeItem_Base<humanplayback::TechniqueDefinition>>::~TreeStructure_Base()` | [206](206-HPPreferences.cpp.md) |
+| 0 (0) | 2 | function `TreeStructure_Base<humanplayback::TechniqueDefinition, TreeItem_Base<humanplayback::TechniqueDefinition>>::duplicateItem(unsigned long)` | [206](206-HPPreferences.cpp.md) |
+
+</details>
+### `TreeItem_Base<humanplayback::TechniqueDefinition>`
+
+Vtable `0x1028e49d8`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `TreeItem_Base<humanplayback::TechniqueDefinition>::~TreeItem_Base()` | [206](206-HPPreferences.cpp.md) |
+| 0 (0) | 1 | function `TreeItem_Base<humanplayback::TechniqueDefinition>::~TreeItem_Base()` | [206](206-HPPreferences.cpp.md) |
+| 0 (0) | 2 | function `TreeItem_Base<humanplayback::TechniqueDefinition>::clear()` | [206](206-HPPreferences.cpp.md) |
+
+</details>

@@ -13,6 +13,9 @@
 | Linkage | hidden 31, file-local 10 |
 | Main owners | `ArticAssign` 19, `edlg` 4, `edlg::TIStuff` 4, `std::__1` 4, (unqualified) 3 |
 | Cold parts at the end of the code | 2 (104 bytes) |
+| Data placed here | 4 objects: qualified variable 3, static member 1 |
+| Data bytes | 0 exact, plus at most 112 more |
+| Exception tables | 10 (636 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -66,7 +69,18 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b1148c` | 52 | cold clone | file-local | `edlg::TIStuff::InitializeAbbreviateCheckbox(EDLG) const (.cold.1)`<br>part of `0x1004838d8` |
 | `0x100b114c0` | 52 | cold clone | file-local | `edlg::TIStuff::InitializeAbbreviateCheckbox(EDLG) const (.cold.2)`<br>part of `0x1004838d8` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102957f40` | ≤ 8 | `__DATA,__data` | qualified variable | hidden | `ArticAssign::loadMask` | used by code in this file only | 2 functions (`ArticAssign::CreateArticAssign`, `ArticAssign::GetMarkupText`): read 8 at +0x0 | 1 pointer: +0x0 function `ArticAssign::LoadMask(ArticAssign&, int, short, short)` |
+| `0x102bc1150` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `ArticAssignTags::instance` | used by code in this file only | 1 function (`ArticAssignTags::GetInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bc1158` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `ArticAssign::markupReader` | lies between data placed in this file (other evidence, “most functions of `ArticAssign` are here”, pointed to range 582) | 3 functions (`ArticAssign::CreateArticAssign`, `__GLOBAL__sub_I_ArticAssignMarkup.cpp`, …) | zero-filled |
+| `0x102bc11a0` | ≤ 24 | `__DATA,__common` | static member | hidden | `ArticAssign::m_markupMap` | used by code in this file only | 2 functions (`ArticAssign::GetArticAssignSetterFromTag`, `__GLOBAL__sub_I_ArticAssignMarkup.cpp`) | zero-filled |

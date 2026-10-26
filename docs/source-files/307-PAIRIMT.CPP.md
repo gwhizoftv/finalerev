@@ -13,6 +13,9 @@
 | Linkage | hidden 45, file-local 12 |
 | Main owners | `edraw::EPageMgr` 18, (unqualified) 14, `MeasDragMover` 6, `edraw::IMTRACKER` 4, `std::__1::vector<bool, std::__1::allocator<bool>>` 4 |
 | Cold parts at the end of the code | 6 (216 bytes) |
+| Data placed here | 36 objects: file-local static 23, function-local static 2, global 2, guard variable 1, typeinfo 3, typeinfo name 1, vtable 4 |
+| Data bytes | 352 exact, plus at most 424 more |
+| Exception tables | 22 (1,168 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -82,7 +85,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b12cb8` | 36 | cold clone | file-local | `edraw::EPageMgr::RectSelectMass(FINREGION&, EHRECT const&, bool, bool) const (.cold.1)`<br>part of `0x100554548` |
 | `0x100b12cdc` | 36 | cold clone | file-local | `edraw::EPageMgr::RectSelectMass(FINREGION&, EHRECT const&, bool, bool) const (.cold.2)`<br>part of `0x100554548` |
@@ -90,3 +93,116 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b12d24` | 36 | cold clone | file-local | `DoQuantizePoint(FINMUSICPOINT_TYPE, FINMUSICPOINT&, int, bool) (.cold.1)`<br>part of `0x100554f98` |
 | `0x100b12d48` | 36 | cold clone | file-local | `DrawPaperIntoRectList(FinVector<EHRECT> const&) (.cold.1)`<br>part of `0x100556a58` |
 | `0x100b12d6c` | 36 | cold clone | file-local | `edraw::EPageMgr::PlayDispListIntoRects(StQuartzContext&, FinVector<EHRECT> const&, FinVector<EHRECT> const*) (.cold.1)`<br>part of `0x100556e8c` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102869180` | 16 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for MeasDragMover` | most functions of `MeasDragMover` are here |  | `13MeasDragMover` |
+| `0x1028efac8` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for MeasDragMover` | used by code in this file only | 2 functions (`MeasDragMover::MeasDragMover`, `MeasDragMover::~MeasDragMover`) | 1 group, 6 slots; see Classes |
+| `0x1028efb08` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for MeasDragMover` | most functions of `MeasDragMover` are here |  | single base: `FinTrackMouse` (public) |
+| `0x1028efb20` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleIsInsertAllowedTest` | used by code in this file only | 1 function (`FinaleIsInsertAllowedTest::FinaleIsInsertAllowedTest`) | 1 group, 3 slots; see Classes |
+| `0x1028efb48` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleIsInsertAllowedTest` | lies between data placed in this file (other evidence, “most functions of `FinaleIsInsertAllowedTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x1028efb60` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleIsInsertAllowedMIDITest` | used by code in this file only | 1 function (`FinaleIsInsertAllowedMIDITest::FinaleIsInsertAllowedMIDITest`) | 1 group, 3 slots; see Classes |
+| `0x1028efb88` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleIsInsertAllowedMIDITest` | lies between data placed in this file (other evidence, “most functions of `FinaleIsInsertAllowedMIDITest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x1028efba0` | 120 | `__DATA_CONST,__const` | vtable | hidden | `vtable for MeasDragSelector` | used by code in this file only | 1 function (`edraw::EPageMgr::pair_imt`) | 1 group, 13 slots; see Classes |
+| `0x102958568` | ≤ 1 | `__DATA,__data` | file-local static | file-local | `bVisibleHilitingEnabled` | used only by code in this file | 1 function (`edraw::EPageMgr::HiliteRegion`): read 1 at +0x0 |  |
+| `0x102958569` | ≤ 7 | `__DATA,__data` | file-local static | file-local | `MasterInsertAllowedSwitch` | used only by code in this file | 4 functions (`IsInsertAllowed`, `FinaleIsInsertAllowedTest::run`, …): read 1 at +0x0; write 1 at +0x0 |  |
+| `0x102958570` | ≤ 16 | `__DATA,__data` | function-local static | hidden | `FinVector<EHRECT>::operator[](int) const::dummy` | static in `FinVector<EHRECT>::operator[](int) const` | 1 function (`FinVector<EHRECT>::operator[]`): write 16 at +0x0 |  |
+| `0x102958580` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<EHRECT>::operator[](int) const::dummy` | static in `FinVector<EHRECT>::operator[](int) const` | 1 function (`FinVector<EHRECT>::operator[]`) |  |
+| `0x102b77038` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PAIRIMT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b77048` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PAIRIMT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b77058` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PAIRIMT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b77068` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PAIRIMT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b77078` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PAIRIMT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b77088` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PAIRIMT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b77098` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PAIRIMT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b770a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PAIRIMT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b770b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PAIRIMT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b770c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PAIRIMT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b770d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PAIRIMT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b770e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PAIRIMT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b770f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PAIRIMT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b77108` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PAIRIMT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b77118` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PAIRIMT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b77128` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PAIRIMT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b77138` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PAIRIMT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b77148` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PAIRIMT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b77158` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PAIRIMT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b77168` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PAIRIMT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b77178` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PAIRIMT.CPP`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b77188` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `AddIMTRectToList(FinVector<EHRECT>&, std::__1::vector<bool, std::__1::allocator<bool>>*, DMODE, edraw::IMTRACKER const&, bool, int, int)::previouslyAddedStaffSys` | used only by code in this file | 1 function (`edraw::EPageMgr::HiliteRegion`): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+| `0x102bc1dc8` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleIsInsertAllowedInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_PAIRIMT.CPP`) | zero-filled |
+| `0x102bc1de0` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleIsInsertAllowedMIDIInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_PAIRIMT.CPP`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `MeasDragMover`
+
+Vtable `0x1028efac8`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `FinTrackMouse` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `MeasDragMover::~MeasDragMover()` | [307](307-PAIRIMT.CPP.md) |
+| 0 (0) | 1 | function `MeasDragMover::~MeasDragMover()` | [307](307-PAIRIMT.CPP.md) |
+| 0 (0) | 2 | function `FinTrackMouse::TrackMouse(EHPOINT const&, TConstrainCode, bool)` | [15](015-FCMixerWindowController.mm.md) |
+| 0 (0) | 3 | function `FinTrackMouse::StartDrag()` | [15](015-FCMixerWindowController.mm.md) |
+| 0 (0) | 4 | function `FinTrackMouse::EndDrag()` | [15](015-FCMixerWindowController.mm.md) |
+| 0 (0) | 5 | function `MeasDragMover::TrackCallBack()` | [307](307-PAIRIMT.CPP.md) |
+
+</details>
+### `FinaleIsInsertAllowedTest`
+
+Vtable `0x1028efb20`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleIsInsertAllowedTest::run(TestResult&)` | [307](307-PAIRIMT.CPP.md) |
+
+</details>
+### `FinaleIsInsertAllowedMIDITest`
+
+Vtable `0x1028efb60`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleIsInsertAllowedMIDITest::run(TestResult&)` | [307](307-PAIRIMT.CPP.md) |
+
+</details>
+### `MeasDragSelector`
+
+Vtable `0x1028efba0`, 120 bytes, 1 group(s), 13 slot(s). Typeinfo: single base: `FinDragRect` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `BarlineDragger::~BarlineDragger()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `BarlineDragger::~BarlineDragger()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinDragRect::TrackMouse(EHPOINT const&, TConstrainCode, bool)` | [254](254-PanBehavior.cpp.md) |
+| 0 (0) | 3 | function `FinDragger::StartDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 4 | function `FinDragger::EndDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 5 | function `FinDragger::TrackCallBack()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 6 | function `FinDragRect::NeedsInitialBackgroundDrawn()` | [254](254-PanBehavior.cpp.md) |
+| 0 (0) | 7 | function `FinDragger::InitDragger()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 8 | function `MeasDragSelector::DrawInitialBackground(EDC)` | [307](307-PAIRIMT.CPP.md) |
+| 0 (0) | 9 | function `FinDragger::DrawFinalBackground()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 10 | function `FinDragRect::UpdateStartDrag()` | [254](254-PanBehavior.cpp.md) |
+| 0 (0) | 11 | function `FinDragRect::UpdateEndDrag()` | [254](254-PanBehavior.cpp.md) |
+| 0 (0) | 12 | function `FinDragRect::UpdateTrackMouseCallback()` | [254](254-PanBehavior.cpp.md) |
+
+</details>

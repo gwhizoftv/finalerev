@@ -13,6 +13,9 @@
 | Linkage | hidden 23, file-local 9 |
 | Main owners | `AccidentalOptions` 21, (unqualified) 5, `AccidentalOptionsTags` 2, `std::__1` 2, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1 |
 | Cold parts at the end of the code | 6 (216 bytes) |
+| Data placed here | 27 objects: file-local static 21, qualified variable 2, static member 4 |
+| Data bytes | 0 exact, plus at most 468 more |
+| Exception tables | 10 (388 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -57,7 +60,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b11fb0` | 36 | cold clone | file-local | `AccidentalOptions::CreateAccidentalOptions(MarkupElement const&, void*) (.cold.1)`<br>part of `0x1004d6104` |
 | `0x100b11fd4` | 36 | cold clone | file-local | `AccidentalOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) (.cold.1)`<br>part of `0x1004d633c` |
@@ -65,3 +68,37 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b1201c` | 36 | cold clone | file-local | `AccidentalOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&) (.cold.1)`<br>part of `0x1004d6930` |
 | `0x100b12040` | 36 | cold clone | file-local | `AccidentalOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&) (.cold.1)`<br>part of `0x1004d6a38` |
 | `0x100b12064` | 36 | cold clone | file-local | `AccidentalOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&) (.cold.2)`<br>part of `0x1004d6a38` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102866de0` | ≤ 2 | `__TEXT,__const` | static member | hidden | `AccidentalOptions::s_kDefaultAcciNoteSpace` | most functions of `AccidentalOptions` are here | 2 functions (`ConvertPre2KLibPacket`, `NumericGlobalHandler::SetDataFromGlobal59Inci0`): read 2 at +0x0 |  |
+| `0x102866de2` | ≤ 2 | `__TEXT,__const` | static member | hidden | `AccidentalOptions::s_kDefaultAcciAcciSpace` | most functions of `AccidentalOptions` are here | 2 functions (`ConvertPre2KLibPacket`, `NumericGlobalHandler::SetDataFromGlobal59Inci0`): read 2 at +0x0 |  |
+| `0x102b74ef8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_AccidentalOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b74f08` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_AccidentalOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b74f18` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_AccidentalOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b74f28` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_AccidentalOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b74f38` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_AccidentalOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b74f48` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_AccidentalOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b74f58` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_AccidentalOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b74f68` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_AccidentalOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b74f78` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_AccidentalOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b74f88` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_AccidentalOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b74f98` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_AccidentalOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b74fa8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_AccidentalOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b74fb8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_AccidentalOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b74fc8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_AccidentalOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b74fd8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_AccidentalOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b74fe8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_AccidentalOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b74ff8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_AccidentalOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b75008` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_AccidentalOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b75018` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_AccidentalOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b75028` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_AccidentalOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b75038` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_AccidentalOptions.cpp`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102bc16c0` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `AccidentalOptionsTags::instance` | used by code in this file only | 1 function (`AccidentalOptionsTags::GetInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bc16c8` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `AccidentalOptions::markupReader` | most functions of `AccidentalOptions` are here | 3 functions (`AccidentalOptions::CreateAccidentalOptions`, `__GLOBAL__sub_I_AccidentalOptions.cpp`, …) | zero-filled |
+| `0x102bc1710` | ≤ 24 | `__DATA,__common` | static member | hidden | `AccidentalOptions::m_markupMap` | used by code in this file only | 2 functions (`AccidentalOptions::GetAccidentalOptionsSetterFromTag`, `__GLOBAL__sub_I_AccidentalOptions.cpp`) | zero-filled |
+| `0x102bc1728` | ≤ 24 | `__DATA,__common` | static member | hidden | `AccidentalOptions::s_libIOItems` | used by code in this file only | 4 functions (`AccidentalOptions::InitializeLibIOList`, `AccidentalOptions::ReadLibRecord`, …): write 16 at +0x0; read 8 at +0x8; read 8 at +0x10; write 8 at +0x10 | zero-filled |

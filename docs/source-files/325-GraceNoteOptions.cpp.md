@@ -13,6 +13,9 @@
 | Linkage | hidden 90, file-local 13 |
 | Main owners | (unqualified) 30, `GraceNoteOptions` 21, `FCListBox` 19, `ahLibFConv::ahAudioBufferConverter` 9, `std::__1` 6 |
 | Cold parts at the end of the code | 6 (216 bytes) |
+| Data placed here | 26 objects: file-local static 21, qualified variable 2, static member 3 |
+| Data bytes | 0 exact, plus at most 472 more |
+| Exception tables | 30 (1,144 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -128,7 +131,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b13a28` | 36 | cold clone | file-local | `GraceNoteOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&) (.cold.1)`<br>part of `0x1005ac2c0` |
 | `0x100b13a4c` | 36 | cold clone | file-local | `GraceNoteOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&) (.cold.1)`<br>part of `0x1005ac3ac` |
@@ -136,3 +139,36 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b13a94` | 36 | cold clone | file-local | `GraceNoteOptions::CreateGraceNoteOptions(MarkupElement const&, void*) (.cold.1)`<br>part of `0x1005ac760` |
 | `0x100b13ab8` | 36 | cold clone | file-local | `GraceNoteOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) (.cold.1)`<br>part of `0x1005ac93c` |
 | `0x100b13adc` | 36 | cold clone | file-local | `GraceNoteOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) (.cold.2)`<br>part of `0x1005ac93c` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102b78708` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_GraceNoteOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b78718` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_GraceNoteOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b78728` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_GraceNoteOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b78738` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_GraceNoteOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b78748` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_GraceNoteOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b78758` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_GraceNoteOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b78768` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_GraceNoteOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b78778` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_GraceNoteOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b78788` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_GraceNoteOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b78798` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_GraceNoteOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b787a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_GraceNoteOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b787b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_GraceNoteOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b787c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_GraceNoteOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b787d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_GraceNoteOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b787e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_GraceNoteOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b787f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_GraceNoteOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b78808` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_GraceNoteOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b78818` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_GraceNoteOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b78828` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_GraceNoteOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b78838` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_GraceNoteOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b78848` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_GraceNoteOptions.cpp`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102bc2618` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `GraceNoteOptionsTags::instance` | used by code in this file only | 1 function (`GraceNoteOptionsTags::GetInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bc2620` | ≤ 8 | `__DATA,__common` | static member | hidden | `GraceNoteOptions::s_kDefaultSlashGraceLineWidth` | used by code in this file only | 2 functions (`GraceNoteOptions::Reset`, `__GLOBAL__sub_I_GraceNoteOptions.cpp`): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+| `0x102bc2628` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `GraceNoteOptions::markupReader` | most functions of `GraceNoteOptions` are here | 3 functions (`GraceNoteOptions::CreateGraceNoteOptions`, `__GLOBAL__sub_I_GraceNoteOptions.cpp`, …) | zero-filled |
+| `0x102bc2670` | ≤ 24 | `__DATA,__common` | static member | hidden | `GraceNoteOptions::s_libIOItems` | used by code in this file only | 4 functions (`GraceNoteOptions::InitializeLibIOList`, `GraceNoteOptions::ReadLibRecord`, …): write 16 at +0x0; read 8 at +0x8; read 8 at +0x10; write 8 at +0x10 | zero-filled |
+| `0x102bc2688` | ≤ 24 | `__DATA,__common` | static member | hidden | `GraceNoteOptions::m_markupMap` | used by code in this file only | 2 functions (`GraceNoteOptions::GetGraceNoteOptionsSetterFromTag`, `__GLOBAL__sub_I_GraceNoteOptions.cpp`) | zero-filled |

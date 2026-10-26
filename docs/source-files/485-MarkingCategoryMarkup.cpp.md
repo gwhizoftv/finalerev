@@ -13,6 +13,9 @@
 | Linkage | hidden 108, file-local 24 |
 | Main owners | `GFHOLD` 24, `MarkingCategory` 24, (unqualified) 23, `std::__1` 18, `CLEFLIST` 7 |
 | Cold parts at the end of the code | 9 (324 bytes) |
+| Data placed here | 27 objects: file-local static 1, function-local static 9, qualified variable 4, static member 4, typeinfo 3, typeinfo name 3, vtable 3 |
+| Data bytes | 243 exact, plus at most 521 more |
+| Exception tables | 38 (1,596 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -157,7 +160,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b19b70` | 36 | cold clone | file-local | `DoUpdateLayout(bool, bool) (.cold.1)`<br>part of `0x1007fe4dc` |
 | `0x100b19b94` | 36 | cold clone | file-local | `DoUpdateLayout(bool, bool) (.cold.2)`<br>part of `0x1007fe4dc` |
@@ -168,3 +171,84 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b19c48` | 36 | cold clone | file-local | `GFHOLD::Reset() (.cold.1)`<br>part of `0x1007ff52c` |
 | `0x100b19c6c` | 36 | cold clone | file-local | `GFHOLD::LoadGFHOLD(short, short) (.cold.1)`<br>part of `0x1007ff5f0` |
 | `0x100b19c90` | 36 | cold clone | file-local | `GFHOLD::LoadGFHOLD(short, short, edb::DetailRecMgr const&) (.cold.1)`<br>part of `0x1007ff6f8` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10287141e` | 8 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for GFHOLD` | most functions of `GFHOLD` are here |  | `6GFHOLD` |
+| `0x102871426` | 10 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for CLEFLIST` | most functions of `CLEFLIST` are here |  | `8CLEFLIST` |
+| `0x102871430` | 25 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<GHCLEFDATA>` | most functions of `FinVector<GHCLEFDATA>` are here |  | `9FinVectorI10GHCLEFDATAE` |
+| `0x102871450` | ≤ 1 | `__TEXT,__const` | qualified variable | file-local | `std::__1::piecewise_construct` | used only by code in this file | 3 functions (`CategoryTypeMarkup::CreateMarkupMap`, `MarkingCategory::CreateMarkupMap`, …) |  |
+| `0x102901bb0` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for GFHOLD` | virtual functions of `GFHOLD` are in this file | 9 functions (`GFHOLD::CreateGFHOLD`, `del_FRAME`, …) | 1 group, 6 slots; see Classes |
+| `0x102901bf0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for CLEFLIST` | used by code in this file only | 1 function (`CLEFLIST::CLEFLIST`) | 1 group, 3 slots; see Classes |
+| `0x102901c18` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for GFHOLD` | most functions of `GFHOLD` are here |  | no base |
+| `0x102901c28` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for CLEFLIST` | most functions of `CLEFLIST` are here |  | single base: `FinVector<CLEFENUM>` (public) |
+| `0x102901c40` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<GHCLEFDATA>` | used by code in this file only | 3 functions (`GFHOLD::CheckClefCorruption`, `FinVector<GHCLEFDATA>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x102901c68` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<GHCLEFDATA>` | most functions of `FinVector<GHCLEFDATA>` are here |  | no base |
+| `0x102b917f0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MarkingCategoryMarkup.cpp`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b91800` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::CategoryTypeDynamics` | used only by code in this file | 3 functions (`CategoryTypeMarkup::CreateMarkupMap`, `CategoryTypeMarkup::GetMarkupTextFromCategoryType`, …) | zero-filled |
+| `0x102b91820` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::CategoryTypeTempoMarks` | used only by code in this file | 3 functions (`CategoryTypeMarkup::CreateMarkupMap`, `CategoryTypeMarkup::GetMarkupTextFromCategoryType`, …) | zero-filled |
+| `0x102b91840` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::CategoryTypeTempoAlts` | used only by code in this file | 3 functions (`CategoryTypeMarkup::CreateMarkupMap`, `CategoryTypeMarkup::GetMarkupTextFromCategoryType`, …) | zero-filled |
+| `0x102b91860` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::CategoryTypeExpressiveText` | used only by code in this file | 3 functions (`CategoryTypeMarkup::CreateMarkupMap`, `CategoryTypeMarkup::GetMarkupTextFromCategoryType`, …) | zero-filled |
+| `0x102b91880` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::CategoryTypeTechniqueText` | used only by code in this file | 3 functions (`CategoryTypeMarkup::CreateMarkupMap`, `CategoryTypeMarkup::GetMarkupTextFromCategoryType`, …) | zero-filled |
+| `0x102b918a0` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::CategoryTypeRehearsalMarks` | used only by code in this file | 3 functions (`CategoryTypeMarkup::CreateMarkupMap`, `CategoryTypeMarkup::GetMarkupTextFromCategoryType`, …) | zero-filled |
+| `0x102b918c0` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::CategoryTypeMisc` | used only by code in this file | 3 functions (`CategoryTypeMarkup::CreateMarkupMap`, `CategoryTypeMarkup::GetMarkupTextFromCategoryType`, …) | zero-filled |
+| `0x102b918e0` | ≤ 1 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::FoundCategoryType` | used only by code in this file | 2 functions (`MarkingCategory::SetCategoryType`, `MarkingCategory::CreateMarkingCategory`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b918e1` | ≤ 7 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::foundName` | used only by code in this file | 3 functions (`MarkingCategoryName::SetName`, `MarkingCategoryName::ResetFoundNameFlag`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102bc51d0` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `MarkingCategoryTags::instance` | used by code in this file only | 1 function (`MarkingCategoryTags::GetInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bc51d8` | ≤ 24 | `__DATA,__common` | static member | hidden | `CategoryTypeMarkup::m_markupMap` | used by code in this file only | 2 functions (`MarkingCategory::SetCategoryType`, `__GLOBAL__sub_I_MarkingCategoryMarkup.cpp`) | zero-filled |
+| `0x102bc51f0` | ≤ 48 | `__DATA,__common` | static member | hidden | `CategoryTypeMarkup::m_markupEnumReader` | most functions of `CategoryTypeMarkup` are here | 3 functions (`MarkupReaderForEnum::PopulateMapsForAllEnumerations`, `MarkingCategory::SetCategoryType`, …) | zero-filled |
+| `0x102bc5220` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `MarkingCategory::markupReader` | lies between data placed in this file (other evidence, “most functions of `MarkingCategory` are here”, pointed to range 405) | 3 functions (`MarkupReaderForTagBase::PopulateMoveMapsForAllTags`, `MarkingCategory::CreateMarkingCategory`, …) | zero-filled |
+| `0x102bc5268` | ≤ 24 | `__DATA,__common` | static member | hidden | `MarkingCategory::m_markupMap` | used by code in this file only | 2 functions (`MarkingCategory::GetMarkingCategorySetterFromTag`, `__GLOBAL__sub_I_MarkingCategoryMarkup.cpp`) | zero-filled |
+| `0x102bc5280` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `MarkingCategoryName::markupReader` | most functions of `MarkingCategoryName` are here | 3 functions (`MarkupReaderForTagBase::PopulateMoveMapsForAllTags`, `MarkingCategoryName::CreateMarkingCategoryName`, …) | zero-filled |
+| `0x102bc52c8` | ≤ 24 | `__DATA,__common` | static member | hidden | `MarkingCategoryName::m_markupMap` | used by code in this file only | 2 functions (`MarkingCategoryName::GetMarkingCategoryNameSetterFromTag`, `__GLOBAL__sub_I_MarkingCategoryMarkup.cpp`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `GFHOLD`
+
+Vtable `0x102901bb0`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `GFHOLD::LoadGFHOLD(short, short)` | [485](485-MarkingCategoryMarkup.cpp.md) |
+| 0 (0) | 3 | function `GFHOLD::LoadGFHOLD(short, short, edb::DetailRecMgr const&)` | [485](485-MarkingCategoryMarkup.cpp.md) |
+| 0 (0) | 4 | function `GFHOLD::SaveGFHOLD(short, short) const` | [485](485-MarkingCategoryMarkup.cpp.md) |
+| 0 (0) | 5 | function `GFHOLD::SafeSaveGFHOLD(short, short) const` | [485](485-MarkingCategoryMarkup.cpp.md) |
+
+</details>
+### `CLEFLIST`
+
+Vtable `0x102901bf0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `FinVector<CLEFENUM>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `CLEFLIST::~CLEFLIST()` | [171](171-HPPreferencesMarkup.cpp.md) |
+| 0 (0) | 1 | function `CLEFLIST::~CLEFLIST()` | [171](171-HPPreferencesMarkup.cpp.md) |
+| 0 (0) | 2 | function `FinVector<CLEFENUM>::SetSize(int)` | [171](171-HPPreferencesMarkup.cpp.md) |
+
+</details>
+### `FinVector<GHCLEFDATA>`
+
+Vtable `0x102901c40`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<GHCLEFDATA>::~FinVector()` | [485](485-MarkingCategoryMarkup.cpp.md) |
+| 0 (0) | 1 | function `FinVector<GHCLEFDATA>::~FinVector()` | [485](485-MarkingCategoryMarkup.cpp.md) |
+| 0 (0) | 2 | function `FinVector<GHCLEFDATA>::SetSize(int)` | [485](485-MarkingCategoryMarkup.cpp.md) |
+
+</details>

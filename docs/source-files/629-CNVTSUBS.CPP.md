@@ -13,6 +13,9 @@
 | Linkage | hidden 67, file-local 3 |
 | Main owners | `FCFretStyle` 44, (unqualified) 15, `FCFretStyle_Pre25_3` 5, `FCScoreOrderData` 4, `LTGRAF` 1 |
 | Cold parts at the end of the code | 3 (168 bytes) |
+| Data placed here | 23 objects: file-local static 22, function-local static 1 |
+| Data bytes | 0 exact, plus at most 368 more |
+| Exception tables | 7 (352 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -95,8 +98,38 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b25524` | 52 | cold clone | file-local | `LTGRAF::rebeam(TIMESIG const&, int, int, bool, bool) (.cold.1)`<br>part of `0x100ac95d4` |
 | `0x100b25558` | 52 | cold clone | file-local | `DoClassicBeaming(TENTRY*, short, short) (.cold.1)`<br>part of `0x100ac9cbc` |
 | `0x100b2558c` | 64 | cold clone | file-local | `TENTRY::CalcNoteVertPos(unsigned short, short, short, short, short, int, StaffSpec const&, EKeySig const&, short*, StaffLocation*) const (.cold.1)`<br>part of `0x100acbf28` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102b9d858` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CNVTSUBS.CPP`) | zero-filled |
+| `0x102b9d870` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CNVTSUBS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9d880` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CNVTSUBS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9d890` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CNVTSUBS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9d8a0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CNVTSUBS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9d8b0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CNVTSUBS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9d8c0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CNVTSUBS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9d8d0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CNVTSUBS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9d8e0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CNVTSUBS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9d8f0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CNVTSUBS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9d900` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CNVTSUBS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9d910` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CNVTSUBS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9d920` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CNVTSUBS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9d930` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CNVTSUBS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9d940` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CNVTSUBS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9d950` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CNVTSUBS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9d960` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CNVTSUBS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9d970` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CNVTSUBS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9d980` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CNVTSUBS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9d990` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CNVTSUBS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9d9a0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CNVTSUBS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9d9b0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CNVTSUBS.CPP`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b9d9c0` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `Convert380_ClefChartLibPacket(OLD_LIBPACKET*)::useCYADJ` | static in `Convert380_ClefChartLibPacket(OLD_LIBPACKET*)` | 1 function (`Convert380_ClefChartLibPacket`): read 1 at +0x0; write 1 at +0x0 | zero-filled |

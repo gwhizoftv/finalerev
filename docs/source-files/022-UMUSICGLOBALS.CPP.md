@@ -13,6 +13,9 @@
 | Linkage | hidden 14, file-local 6 |
 | Main owners | `MusicGlobalsRec` 7, `NSAlert(MCAlertExtensions)` 5, (unqualified) 2, `TestRunOptions` 2, `CommandOptionParser<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>` 2 |
 | Cold parts at the end of the code | 1 (72 bytes) |
+| Data placed here | 6 objects: static member 1, typeinfo 2, typeinfo name 1, vtable 2 |
+| Data bytes | 184 exact, plus at most 16 more |
+| Exception tables | 4 (184 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -45,6 +48,48 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b070b0` | 72 | cold clone | file-local | `MusicGlobalsRec::MusicGlobals_Install(std::__1::shared_ptr<MusicGlobalsRec>) (.cold.1)`<br>part of `0x1000589cc` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x100c27472` | 88 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for CommandOptionParser<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>` | most functions of `CommandOptionParser<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>` are here |  | `19CommandOptionParserINSt3__112basic_stringIcNS0_11char_trai` |
+| `0x1028cea40` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for TestRunOptions` | virtual functions of `TestRunOptions` are in this file | 9 functions (`_main`, `TestRunOptions::~TestRunOptions`, …) | 1 group, 2 slots; see Classes |
+| `0x1028cea60` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for TestRunOptions` | most functions of `TestRunOptions` are here |  | no base |
+| `0x1028cea70` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for CommandOptionParser<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>` | used by code in this file only | 1 function (`_main`) | 1 group, 2 slots; see Classes |
+| `0x1028cea90` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for CommandOptionParser<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>` | most functions of `CommandOptionParser<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>` are here |  | no base |
+| `0x102bbb720` | ≤ 16 | `__DATA,__common` | static member | hidden | `MusicGlobalsRec::s_installedMusicGlobals` | most functions of `MusicGlobalsRec` are here | 7 functions (`MusicGlobalsRec::MusicGlobals_Archive`, `MusicGlobalsRec::MusicGlobals_Install`, …): read 8 at +0x0; read 16 at +0x0; write 16 at +0x0; read 8 at +0x8 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `TestRunOptions`
+
+Vtable `0x1028cea40`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `TestRunOptions::~TestRunOptions()` | [22](022-UMUSICGLOBALS.CPP.md) |
+| 0 (0) | 1 | function `TestRunOptions::~TestRunOptions()` | [22](022-UMUSICGLOBALS.CPP.md) |
+
+</details>
+### `CommandOptionParser<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>`
+
+Vtable `0x1028cea70`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `CommandOptionParser<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::~CommandOptionParser()` | [22](022-UMUSICGLOBALS.CPP.md) |
+| 0 (0) | 1 | function `CommandOptionParser<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::~CommandOptionParser()` | [22](022-UMUSICGLOBALS.CPP.md) |
+
+</details>

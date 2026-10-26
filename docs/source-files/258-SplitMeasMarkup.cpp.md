@@ -13,6 +13,9 @@
 | Linkage | hidden 11, file-local 3 |
 | Main owners | `SPLITMEAS` 6, (unqualified) 5, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1, `SplitMeasTags` 1, `std::__1` 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 4 objects: function-local static 1, qualified variable 2, static member 1 |
+| Data bytes | 0 exact, plus at most 112 more |
+| Exception tables | 5 (128 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -34,3 +37,14 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x10045236c` | 140 | method | hidden | `SPLITMEAS::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` |
 | `0x1004523f8` | 304 | method | hidden | `SPLITMEAS::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, short const*, int)` |
 | `0x100452528` | 184 | static initializer | file-local | `__GLOBAL__sub_I_SplitMeasMarkup.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102b73518` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::dataIdx` | used only by code in this file | 2 functions (`SPLITMEAS::SetData`, `SPLITMEAS::CreateSplitMeas`): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x102bc0e48` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `SplitMeasTags::instance` | used by code in this file only | 1 function (`SplitMeasTags::GetInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bc0e50` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `SPLITMEAS::markupReader` | most functions of `SPLITMEAS` are here | 3 functions (`SPLITMEAS::CreateSplitMeas`, `__GLOBAL__sub_I_SplitMeasMarkup.cpp`, …) | zero-filled |
+| `0x102bc0e98` | ≤ 24 | `__DATA,__common` | static member | hidden | `SPLITMEAS::m_markupMap` | used by code in this file only | 2 functions (`SPLITMEAS::GetSplitMeasureSetterFromTag`, `__GLOBAL__sub_I_SplitMeasMarkup.cpp`) | zero-filled |
