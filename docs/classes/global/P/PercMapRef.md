@@ -1,10 +1,14 @@
 # `PercMapRef`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 18, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 106 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -30,27 +34,27 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10081c17c` | `PercMapRef::GetPercMapRefSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [492](../../../source-files/492-PercMapRefMarkup.cpp.md) |
-| `0x10081c1c0` | `PercMapRef::SetMapFileDescID(PercMapRef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [492](../../../source-files/492-PercMapRefMarkup.cpp.md) |
-| `0x10081c1ec` | `PercMapRef::SetMapName(PercMapRef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [492](../../../source-files/492-PercMapRefMarkup.cpp.md) |
-| `0x10081c244` | `PercMapRef::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [492](../../../source-files/492-PercMapRefMarkup.cpp.md) |
-| `0x10081c380` | `PercMapRef::CreatePercMapRef(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [492](../../../source-files/492-PercMapRefMarkup.cpp.md) |
-| `0x10081c4ac` | `PercMapRef::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [492](../../../source-files/492-PercMapRefMarkup.cpp.md) |
-| `0x10081c518` | `PercMapRef::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [492](../../../source-files/492-PercMapRefMarkup.cpp.md) |
-| `0x10091ee0c` | `PercMapRef::Sweep(unsigned short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [556](../../../source-files/556-PercNotation.cpp.md) |
-| `0x10091ee68` | `PercMapRef::Load(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [556](../../../source-files/556-PercNotation.cpp.md) |
-| `0x10091f408` | `PercMapRef::Delete(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [556](../../../source-files/556-PercNotation.cpp.md) |
-| `0x10091f488` | `PercMapRef::CreateFromPMMIndex(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [556](../../../source-files/556-PercNotation.cpp.md) |
-| `0x10091f500` | `PercMapRef::UpdateFromPMMIndex(unsigned short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [556](../../../source-files/556-PercNotation.cpp.md) |
-| `0x100920138` | `PercMapRef::Save(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [556](../../../source-files/556-PercNotation.cpp.md) |
-| `0x10092020c` | `PercMapRef::GetNewCmper()` | method | `unknown_return_t` **slot** | none | [556](../../../source-files/556-PercNotation.cpp.md) |
-| `0x100920220` | `PercMapRef::SetupFileDescID(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [556](../../../source-files/556-PercNotation.cpp.md) |
-| `0x100920288` | `PercMapRef::DeleteAll()` | method | `unknown_return_t` **slot** | none | [556](../../../source-files/556-PercNotation.cpp.md) |
-| `0x1009202c4` | `PercMapRef::Duplicate(unsigned short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [556](../../../source-files/556-PercNotation.cpp.md) |
-| `0x1009203a8` | `PercMapRef::SetupFileDescID(ENIGMAFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [556](../../../source-files/556-PercNotation.cpp.md) |
-| `0x10098d020` | `PercMapRef::PercMapRef(unsigned short)` | constructor | none | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10081c17c` | `PercMapRef::GetPercMapRefSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [492](../../../source-files/492-PercMapRefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:492` |
+| `0x10081c1c0` | `PercMapRef::SetMapFileDescID(PercMapRef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [492](../../../source-files/492-PercMapRefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:492` |
+| `0x10081c1ec` | `PercMapRef::SetMapName(PercMapRef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [492](../../../source-files/492-PercMapRefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:492` |
+| `0x10081c244` | `PercMapRef::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [492](../../../source-files/492-PercMapRefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:492` |
+| `0x10081c380` | `PercMapRef::CreatePercMapRef(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [492](../../../source-files/492-PercMapRefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:492` |
+| `0x10081c4ac` | `PercMapRef::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [492](../../../source-files/492-PercMapRefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:492` |
+| `0x10081c518` | `PercMapRef::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [492](../../../source-files/492-PercMapRefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:492` |
+| `0x10091ee0c` | `PercMapRef::Sweep(unsigned short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [556](../../../source-files/556-PercNotation.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:556` |
+| `0x10091ee68` | `PercMapRef::Load(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [556](../../../source-files/556-PercNotation.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:556` |
+| `0x10091f408` | `PercMapRef::Delete(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [556](../../../source-files/556-PercNotation.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:556` |
+| `0x10091f488` | `PercMapRef::CreateFromPMMIndex(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [556](../../../source-files/556-PercNotation.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:556` |
+| `0x10091f500` | `PercMapRef::UpdateFromPMMIndex(unsigned short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [556](../../../source-files/556-PercNotation.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:556` |
+| `0x100920138` | `PercMapRef::Save(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [556](../../../source-files/556-PercNotation.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:556` |
+| `0x10092020c` | `PercMapRef::GetNewCmper()` | method | `unknown_return_t` **slot** | none | [556](../../../source-files/556-PercNotation.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:556` |
+| `0x100920220` | `PercMapRef::SetupFileDescID(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [556](../../../source-files/556-PercNotation.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:556` |
+| `0x100920288` | `PercMapRef::DeleteAll()` | method | `unknown_return_t` **slot** | none | [556](../../../source-files/556-PercNotation.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:556` |
+| `0x1009202c4` | `PercMapRef::Duplicate(unsigned short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [556](../../../source-files/556-PercNotation.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:556` |
+| `0x1009203a8` | `PercMapRef::SetupFileDescID(ENIGMAFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [556](../../../source-files/556-PercNotation.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:556` |
+| `0x10098d020` | `PercMapRef::PercMapRef(unsigned short)` | constructor | none | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:572` |
 
 ## Static members
 

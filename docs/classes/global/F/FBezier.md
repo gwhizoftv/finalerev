@@ -1,10 +1,14 @@
 # `FBezier`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 18, constructor 4, destructor 3 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 76 bytes | |
 | Polymorphic | yes: vtable `0x102906c28`, 4 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -35,32 +39,32 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10013ab50` | `FBezier::Recalc()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10013ab50` | `FBezier::~FBezier()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x1008eddc4` | `FBezier::FBezier()` | constructor | none | none | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008eddec` | `FBezier::FBezier(DPOINT const*, FBezier::CP_TYPE)` | constructor | none | `a1`, `a2` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008ede34` | `FBezier::FBezier(EPOINT const&, EPOINT const&, EPOINT const&, EPOINT const&, FBezier::CP_TYPE)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008ede88` | `FBezier::FBezier(LBezier const&)` | constructor | none | `a1` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008edebc` | `FBezier::SetControlPointsAndCPType(DPOINT const*, FBezier::CP_TYPE)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008edeec` | `FBezier::GetControlPoints(DPOINT*) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008edf10` | `FBezier::GetControlPointBoundRect() const` | method | `unknown_return_t` **slot** | none | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008ee0f8` | `FBezier::CalcBoundRect(double) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008ee7c8` | `FBezier::ChangeCPType(FBezier::CP_TYPE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008ee82c` | `FBezier::Rotate(DPOINT const&, EROTATION const&, EROT_DIRECTION)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008ee8d8` | `FBezier::RotateAroundStart(EROTATION const&, EROT_DIRECTION)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008ee970` | `FBezier::RotateAroundEnd(EROTATION const&, EROT_DIRECTION)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008eea08` | `FBezier::ScaleRotateAroundStart(EROTATION const&, EROT_DIRECTION)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008eebc4` | `FBezier::Offset(double, double)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008eebfc` | `FBezier::Scale(double, double)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008eec48` | `FBezier::ScaleRotateAroundEnd(EROTATION const&, EROT_DIRECTION)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008eee0c` | `FBezier::ScaleLiftStart(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008eeed0` | `FBezier::ScaleLiftEnd(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008eef94` | `FBezier::Offset(DPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008eefc0` | `FBezier::Reverse()` | method | `unknown_return_t` **slot** | none | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008eeff8` | `FBezier::GetPointList(FinVector<DPOINT>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008ef030` | `FBezier::DrawBezier() const` | method | `unknown_return_t` **slot** | none | [545](../../../source-files/545-TestRegistry.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10013ab50` | `FBezier::Recalc()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce), [TinyXML](../../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x10013ab50` | `FBezier::~FBezier()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce), [TinyXML](../../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x1008eddc4` | `FBezier::FBezier()` | constructor | none | none | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008eddec` | `FBezier::FBezier(DPOINT const*, FBezier::CP_TYPE)` | constructor | none | `a1`, `a2` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008ede34` | `FBezier::FBezier(EPOINT const&, EPOINT const&, EPOINT const&, EPOINT const&, FBezier::CP_TYPE)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008ede88` | `FBezier::FBezier(LBezier const&)` | constructor | none | `a1` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008edebc` | `FBezier::SetControlPointsAndCPType(DPOINT const*, FBezier::CP_TYPE)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008edeec` | `FBezier::GetControlPoints(DPOINT*) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008edf10` | `FBezier::GetControlPointBoundRect() const` | method | `unknown_return_t` **slot** | none | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008ee0f8` | `FBezier::CalcBoundRect(double) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008ee7c8` | `FBezier::ChangeCPType(FBezier::CP_TYPE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008ee82c` | `FBezier::Rotate(DPOINT const&, EROTATION const&, EROT_DIRECTION)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008ee8d8` | `FBezier::RotateAroundStart(EROTATION const&, EROT_DIRECTION)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008ee970` | `FBezier::RotateAroundEnd(EROTATION const&, EROT_DIRECTION)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008eea08` | `FBezier::ScaleRotateAroundStart(EROTATION const&, EROT_DIRECTION)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008eebc4` | `FBezier::Offset(double, double)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008eebfc` | `FBezier::Scale(double, double)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008eec48` | `FBezier::ScaleRotateAroundEnd(EROTATION const&, EROT_DIRECTION)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008eee0c` | `FBezier::ScaleLiftStart(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008eeed0` | `FBezier::ScaleLiftEnd(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008eef94` | `FBezier::Offset(DPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008eefc0` | `FBezier::Reverse()` | method | `unknown_return_t` **slot** | none | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008eeff8` | `FBezier::GetPointList(FinVector<DPOINT>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008ef030` | `FBezier::DrawBezier() const` | method | `unknown_return_t` **slot** | none | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
 
 <a id="header"></a>
 

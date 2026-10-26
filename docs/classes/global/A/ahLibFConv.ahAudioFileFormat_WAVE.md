@@ -1,10 +1,14 @@
 # `ahLibFConv::ahAudioFileFormat_WAVE`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 7, destructor 2, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 4,440 bytes (allocation) | `operator new(4440)` before its constructor |
 | Polymorphic | yes: vtable `0x1028fe2b0`, 23 slots in its first group | decoded vtable |
 | Base classes | `ahLibFConv::ahAudioFileFormat` (public) | typeinfo |
@@ -54,17 +58,17 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10017a180` | `ahLibFConv::ahAudioFileFormat_WAVE::GetFormatType() const` | method | `unknown_return_t` **slot** | none | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x1007899b8` | `ahLibFConv::ahAudioFileFormat_WAVE::ahAudioFileFormat_WAVE()` | constructor | none | none | [457](../../../source-files/457-DRAWKEY.CPP.md) |
-| `0x100789b80` | `ahLibFConv::ahAudioFileFormat_WAVE::FormatIsSupported(ahLibFConv::ahFile&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) |
-| `0x100789e00` | `ahLibFConv::ahAudioFileFormat_WAVE::ReadHeader(ahLibFConv::MMFile*, tWAVEFORMATEX*, int, unsigned char*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) |
-| `0x100789f98` | `ahLibFConv::ahAudioFileFormat_WAVE::WriteHeader(ahLibFConv::MMFile*, tWAVEFORMATEX*, unsigned char*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) |
-| `0x10078a12c` | `ahLibFConv::ahAudioFileFormat_WAVE::Create(ahLibFConv::ahFile&, int, float, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) |
-| `0x10078a408` | `ahLibFConv::ahAudioFileFormat_WAVE::Open(ahLibFConv::ahFile&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) |
-| `0x10078a638` | `ahLibFConv::ahAudioFileFormat_WAVE::Close()` | method | `unknown_return_t` **slot** | none | [457](../../../source-files/457-DRAWKEY.CPP.md) |
-| `0x10078cd8c` | `ahLibFConv::ahAudioFileFormat_WAVE::~ahAudioFileFormat_WAVE()` | destructor | none | none | [457](../../../source-files/457-DRAWKEY.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10017a180` | `ahLibFConv::ahAudioFileFormat_WAVE::GetFormatType() const` | method | `unknown_return_t` **slot** | none | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce) | `juce-corroborated-definition; range-inference:84; folded/shared-origins` |
+| `0x1007899b8` | `ahLibFConv::ahAudioFileFormat_WAVE::ahAudioFileFormat_WAVE()` | constructor | none | none | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
+| `0x100789b80` | `ahLibFConv::ahAudioFileFormat_WAVE::FormatIsSupported(ahLibFConv::ahFile&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
+| `0x100789e00` | `ahLibFConv::ahAudioFileFormat_WAVE::ReadHeader(ahLibFConv::MMFile*, tWAVEFORMATEX*, int, unsigned char*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
+| `0x100789f98` | `ahLibFConv::ahAudioFileFormat_WAVE::WriteHeader(ahLibFConv::MMFile*, tWAVEFORMATEX*, unsigned char*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
+| `0x10078a12c` | `ahLibFConv::ahAudioFileFormat_WAVE::Create(ahLibFConv::ahFile&, int, float, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
+| `0x10078a408` | `ahLibFConv::ahAudioFileFormat_WAVE::Open(ahLibFConv::ahFile&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
+| `0x10078a638` | `ahLibFConv::ahAudioFileFormat_WAVE::Close()` | method | `unknown_return_t` **slot** | none | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
+| `0x10078cd8c` | `ahLibFConv::ahAudioFileFormat_WAVE::~ahAudioFileFormat_WAVE()` | destructor | none | none | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
 
 <a id="header"></a>
 

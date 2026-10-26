@@ -1,10 +1,14 @@
 # `ahLibFConv::ahAudioBufferConverter`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 6, constructor 2, destructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 40 bytes (allocation) | `operator new(40)` before its constructor |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -31,16 +35,16 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1005aa6a4` | `ahLibFConv::ahAudioBufferConverter::ahAudioBufferConverter(int, int, float, float)` | constructor | none | `a1`, `a2`, `a3`, `a4` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) |
-| `0x1005aa700` | `ahLibFConv::ahAudioBufferConverter::~ahAudioBufferConverter()` | destructor | none | none | [325](../../../source-files/325-GraceNoteOptions.cpp.md) |
-| `0x1005aa704` | `ahLibFConv::ahAudioBufferConverter::FillArrayFromBytes(std::__1::valarray<float>&, unsigned char*, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) |
-| `0x1005aab48` | `ahLibFConv::ahAudioBufferConverter::FillBytesFromArray(std::__1::valarray<float>&, unsigned char*, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) |
-| `0x1005aafac` | `ahLibFConv::ahAudioBufferConverter::ConvertFromBytes(unsigned char*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) |
-| `0x1005ab108` | `ahLibFConv::ahAudioBufferConverter::ConvertToBytes(float, unsigned char*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) |
-| `0x1005ab25c` | `ahLibFConv::ahAudioBufferConverter::FromBytes(ahLibFConv::ahAudioBuffer&, unsigned char*, int, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) |
-| `0x1005ab560` | `ahLibFConv::ahAudioBufferConverter::ToBytes(ahLibFConv::ahAudioBuffer&, unsigned char*, int, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1005aa6a4` | `ahLibFConv::ahAudioBufferConverter::ahAudioBufferConverter(int, int, float, float)` | constructor | none | `a1`, `a2`, `a3`, `a4` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:325` |
+| `0x1005aa700` | `ahLibFConv::ahAudioBufferConverter::~ahAudioBufferConverter()` | destructor | none | none | [325](../../../source-files/325-GraceNoteOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:325` |
+| `0x1005aa704` | `ahLibFConv::ahAudioBufferConverter::FillArrayFromBytes(std::__1::valarray<float>&, unsigned char*, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:325` |
+| `0x1005aab48` | `ahLibFConv::ahAudioBufferConverter::FillBytesFromArray(std::__1::valarray<float>&, unsigned char*, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:325` |
+| `0x1005aafac` | `ahLibFConv::ahAudioBufferConverter::ConvertFromBytes(unsigned char*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:325` |
+| `0x1005ab108` | `ahLibFConv::ahAudioBufferConverter::ConvertToBytes(float, unsigned char*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:325` |
+| `0x1005ab25c` | `ahLibFConv::ahAudioBufferConverter::FromBytes(ahLibFConv::ahAudioBuffer&, unsigned char*, int, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:325` |
+| `0x1005ab560` | `ahLibFConv::ahAudioBufferConverter::ToBytes(ahLibFConv::ahAudioBuffer&, unsigned char*, int, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:325` |
 
 <a id="header"></a>
 

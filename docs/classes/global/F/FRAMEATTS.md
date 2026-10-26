@@ -1,10 +1,14 @@
 # `FRAMEATTS`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 32 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 106 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -42,40 +46,40 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100367e04` | `FRAMEATTS::GetFrameAttsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) |
-| `0x100367e48` | `FRAMEATTS::SetTranspose(FRAMEATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) |
-| `0x100367e74` | `FRAMEATTS::SetRestLevel(FRAMEATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) |
-| `0x100367ea0` | `FRAMEATTS::SetHhockID(FRAMEATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) |
-| `0x100367ecc` | `FRAMEATTS::SetDoMask(FRAMEATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) |
-| `0x100367ee4` | `FRAMEATTS::SetNoNoteAlt(FRAMEATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) |
-| `0x100367ef4` | `FRAMEATTS::SetNoArtics(FRAMEATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) |
-| `0x100367f04` | `FRAMEATTS::SetNoSlurs(FRAMEATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) |
-| `0x100367f14` | `FRAMEATTS::SetNoLyrics(FRAMEATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) |
-| `0x100367f24` | `FRAMEATTS::SetNoBeamExt(FRAMEATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) |
-| `0x100367f34` | `FRAMEATTS::SetNoSecBeam(FRAMEATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) |
-| `0x100367f44` | `FRAMEATTS::SetNoStemAlt(FRAMEATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) |
-| `0x100367f54` | `FRAMEATTS::SetNoCrossEnt(FRAMEATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) |
-| `0x100367f64` | `FRAMEATTS::SetNoRevUpStem(FRAMEATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) |
-| `0x100367f74` | `FRAMEATTS::SetNoRevDownStem(FRAMEATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) |
-| `0x100367f84` | `FRAMEATTS::SetNoDblStem(FRAMEATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) |
-| `0x100367f94` | `FRAMEATTS::SetNoSplitStem(FRAMEATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) |
-| `0x100367fa4` | `FRAMEATTS::SetDoTranspose(FRAMEATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) |
-| `0x100367fb4` | `FRAMEATTS::SetDoHocketting(FRAMEATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) |
-| `0x100367fc4` | `FRAMEATTS::SetFreezeStems(FRAMEATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) |
-| `0x100367fd4` | `FRAMEATTS::SetHideOthers(FRAMEATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) |
-| `0x100367fe4` | `FRAMEATTS::SetHideVoice2(FRAMEATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) |
-| `0x100367ff4` | `FRAMEATTS::SetUseRestLevel(FRAMEATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) |
-| `0x100368004` | `FRAMEATTS::SetRebeam(FRAMEATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) |
-| `0x100368014` | `FRAMEATTS::SetUseBeamChart(FRAMEATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) |
-| `0x100368024` | `FRAMEATTS::SetFreezeToUp(FRAMEATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) |
-| `0x100368034` | `FRAMEATTS::SetHockEntVsDur(FRAMEATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) |
-| `0x100368044` | `FRAMEATTS::SetRealChrom(FRAMEATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) |
-| `0x100368054` | `FRAMEATTS::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) |
-| `0x1003689c4` | `FRAMEATTS::CreateFrameAtts(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) |
-| `0x100368ad0` | `FRAMEATTS::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) |
-| `0x100368b28` | `FRAMEATTS::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100367e04` | `FRAMEATTS::GetFrameAttsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:203` |
+| `0x100367e48` | `FRAMEATTS::SetTranspose(FRAMEATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:203` |
+| `0x100367e74` | `FRAMEATTS::SetRestLevel(FRAMEATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:203` |
+| `0x100367ea0` | `FRAMEATTS::SetHhockID(FRAMEATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:203` |
+| `0x100367ecc` | `FRAMEATTS::SetDoMask(FRAMEATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:203` |
+| `0x100367ee4` | `FRAMEATTS::SetNoNoteAlt(FRAMEATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:203` |
+| `0x100367ef4` | `FRAMEATTS::SetNoArtics(FRAMEATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:203` |
+| `0x100367f04` | `FRAMEATTS::SetNoSlurs(FRAMEATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:203` |
+| `0x100367f14` | `FRAMEATTS::SetNoLyrics(FRAMEATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:203` |
+| `0x100367f24` | `FRAMEATTS::SetNoBeamExt(FRAMEATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:203` |
+| `0x100367f34` | `FRAMEATTS::SetNoSecBeam(FRAMEATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:203` |
+| `0x100367f44` | `FRAMEATTS::SetNoStemAlt(FRAMEATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:203` |
+| `0x100367f54` | `FRAMEATTS::SetNoCrossEnt(FRAMEATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:203` |
+| `0x100367f64` | `FRAMEATTS::SetNoRevUpStem(FRAMEATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:203` |
+| `0x100367f74` | `FRAMEATTS::SetNoRevDownStem(FRAMEATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:203` |
+| `0x100367f84` | `FRAMEATTS::SetNoDblStem(FRAMEATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:203` |
+| `0x100367f94` | `FRAMEATTS::SetNoSplitStem(FRAMEATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:203` |
+| `0x100367fa4` | `FRAMEATTS::SetDoTranspose(FRAMEATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:203` |
+| `0x100367fb4` | `FRAMEATTS::SetDoHocketting(FRAMEATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:203` |
+| `0x100367fc4` | `FRAMEATTS::SetFreezeStems(FRAMEATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:203` |
+| `0x100367fd4` | `FRAMEATTS::SetHideOthers(FRAMEATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:203` |
+| `0x100367fe4` | `FRAMEATTS::SetHideVoice2(FRAMEATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:203` |
+| `0x100367ff4` | `FRAMEATTS::SetUseRestLevel(FRAMEATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:203` |
+| `0x100368004` | `FRAMEATTS::SetRebeam(FRAMEATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:203` |
+| `0x100368014` | `FRAMEATTS::SetUseBeamChart(FRAMEATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:203` |
+| `0x100368024` | `FRAMEATTS::SetFreezeToUp(FRAMEATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:203` |
+| `0x100368034` | `FRAMEATTS::SetHockEntVsDur(FRAMEATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:203` |
+| `0x100368044` | `FRAMEATTS::SetRealChrom(FRAMEATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:203` |
+| `0x100368054` | `FRAMEATTS::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:203` |
+| `0x1003689c4` | `FRAMEATTS::CreateFrameAtts(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:203` |
+| `0x100368ad0` | `FRAMEATTS::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:203` |
+| `0x100368b28` | `FRAMEATTS::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [203](../../../source-files/203-FrameAttsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:203` |
 
 ## Static members
 

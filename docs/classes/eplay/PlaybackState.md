@@ -1,10 +1,14 @@
 # `eplay::PlaybackState`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 21, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 261 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -49,30 +53,30 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100008e74` | `eplay::PlaybackState::~PlaybackState()` | destructor | none | none | [2](../../source-files/002-findata.cpp.md) |
-| `0x1002270e8` | `eplay::PlaybackState::GetPlaybackVolumeLevel(int, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [125](../../source-files/125-PINTPROC.CPP.md) |
-| `0x100a53958` | `eplay::PlaybackState::ResetPlaybackState(VirtualChannel const*, FIN_PATCH const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [605](../../source-files/605-CLRMIDIM.CPP.md) |
-| `0x100a55d40` | `eplay::PlaybackState::RestorePlaybackState()` | method | `unknown_return_t` **slot** | none | [605](../../source-files/605-CLRMIDIM.CPP.md) |
-| `0x100a55fdc` | `eplay::PlaybackState::SavePlaybackState() const` | method | `unknown_return_t` **slot** | none | [605](../../source-files/605-CLRMIDIM.CPP.md) |
-| `0x100a564a4` | `eplay::PlaybackState::HaveSavedPlaybackState()` | method | `unknown_return_t` **slot** | none | [605](../../source-files/605-CLRMIDIM.CPP.md) |
-| `0x100a564b4` | `eplay::PlaybackState::AllocPlaybackState()` | method | `unknown_return_t` **slot** | none | [605](../../source-files/605-CLRMIDIM.CPP.md) |
-| `0x100a56520` | `eplay::PlaybackState::Clear()` | method | `unknown_return_t` **slot** | none | [605](../../source-files/605-CLRMIDIM.CPP.md) |
-| `0x100a565e0` | `eplay::PlaybackState::IsPlaybackStateAllocated() const` | method | `unknown_return_t` **slot** | none | [605](../../source-files/605-CLRMIDIM.CPP.md) |
-| `0x100a56604` | `eplay::PlaybackState::SendMidiPatches(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [605](../../source-files/605-CLRMIDIM.CPP.md) |
-| `0x100a5676c` | `eplay::PlaybackState::GetPlaySpecIndex(short, eplay::PLAY_SPEC_INDEX&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [605](../../source-files/605-CLRMIDIM.CPP.md) |
-| `0x100a56848` | `eplay::PlaybackState::UpdateStaffPlaySpec(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [605](../../source-files/605-CLRMIDIM.CPP.md) |
-| `0x100a56c30` | `eplay::PlaybackState::UpdateChannelPlaySpec(short, unsigned char)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [605](../../source-files/605-CLRMIDIM.CPP.md) |
-| `0x100a56cf0` | `eplay::PlaybackState::UpdateMasterPlaySpec(unsigned char)` | method | `unknown_return_t` **slot** | `a1` **slots** | [605](../../source-files/605-CLRMIDIM.CPP.md) |
-| `0x100a56e1c` | `eplay::PlaybackState::UpdatePlaySpecForMasterVolChange(short, bool, bool*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [605](../../source-files/605-CLRMIDIM.CPP.md) |
-| `0x100a56ec4` | `eplay::PlaybackState::UpdateChannelPatch(short, FIN_PATCH const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [605](../../source-files/605-CLRMIDIM.CPP.md) |
-| `0x100a56f54` | `eplay::PlaybackState::GetSolo(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [605](../../source-files/605-CLRMIDIM.CPP.md) |
-| `0x100a57190` | `eplay::PlaybackState::GetMute(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [605](../../source-files/605-CLRMIDIM.CPP.md) |
-| `0x100a57264` | `eplay::PlaybackState::GetPercMapRefID(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [605](../../source-files/605-CLRMIDIM.CPP.md) |
-| `0x100a572f4` | `eplay::PlaybackState::SetPercMapRefID(short, short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [605](../../source-files/605-CLRMIDIM.CPP.md) |
-| `0x100a57394` | `eplay::PlaybackState::SendInitialChannelPackets()` | method | `unknown_return_t` **slot** | none | [605](../../source-files/605-CLRMIDIM.CPP.md) |
-| `0x100a57564` | `eplay::PlaybackState::SendInitialPlaySpecPackets(short, bool, bool*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [605](../../source-files/605-CLRMIDIM.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100008e74` | `eplay::PlaybackState::~PlaybackState()` | destructor | none | none | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x1002270e8` | `eplay::PlaybackState::GetPlaybackVolumeLevel(int, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [125](../../source-files/125-PINTPROC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:125` |
+| `0x100a53958` | `eplay::PlaybackState::ResetPlaybackState(VirtualChannel const*, FIN_PATCH const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [605](../../source-files/605-CLRMIDIM.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:605` |
+| `0x100a55d40` | `eplay::PlaybackState::RestorePlaybackState()` | method | `unknown_return_t` **slot** | none | [605](../../source-files/605-CLRMIDIM.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:605` |
+| `0x100a55fdc` | `eplay::PlaybackState::SavePlaybackState() const` | method | `unknown_return_t` **slot** | none | [605](../../source-files/605-CLRMIDIM.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:605` |
+| `0x100a564a4` | `eplay::PlaybackState::HaveSavedPlaybackState()` | method | `unknown_return_t` **slot** | none | [605](../../source-files/605-CLRMIDIM.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:605` |
+| `0x100a564b4` | `eplay::PlaybackState::AllocPlaybackState()` | method | `unknown_return_t` **slot** | none | [605](../../source-files/605-CLRMIDIM.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:605` |
+| `0x100a56520` | `eplay::PlaybackState::Clear()` | method | `unknown_return_t` **slot** | none | [605](../../source-files/605-CLRMIDIM.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:605` |
+| `0x100a565e0` | `eplay::PlaybackState::IsPlaybackStateAllocated() const` | method | `unknown_return_t` **slot** | none | [605](../../source-files/605-CLRMIDIM.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:605` |
+| `0x100a56604` | `eplay::PlaybackState::SendMidiPatches(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [605](../../source-files/605-CLRMIDIM.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:605` |
+| `0x100a5676c` | `eplay::PlaybackState::GetPlaySpecIndex(short, eplay::PLAY_SPEC_INDEX&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [605](../../source-files/605-CLRMIDIM.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:605` |
+| `0x100a56848` | `eplay::PlaybackState::UpdateStaffPlaySpec(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [605](../../source-files/605-CLRMIDIM.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:605` |
+| `0x100a56c30` | `eplay::PlaybackState::UpdateChannelPlaySpec(short, unsigned char)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [605](../../source-files/605-CLRMIDIM.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:605` |
+| `0x100a56cf0` | `eplay::PlaybackState::UpdateMasterPlaySpec(unsigned char)` | method | `unknown_return_t` **slot** | `a1` **slots** | [605](../../source-files/605-CLRMIDIM.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:605` |
+| `0x100a56e1c` | `eplay::PlaybackState::UpdatePlaySpecForMasterVolChange(short, bool, bool*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [605](../../source-files/605-CLRMIDIM.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:605` |
+| `0x100a56ec4` | `eplay::PlaybackState::UpdateChannelPatch(short, FIN_PATCH const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [605](../../source-files/605-CLRMIDIM.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:605` |
+| `0x100a56f54` | `eplay::PlaybackState::GetSolo(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [605](../../source-files/605-CLRMIDIM.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:605` |
+| `0x100a57190` | `eplay::PlaybackState::GetMute(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [605](../../source-files/605-CLRMIDIM.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:605` |
+| `0x100a57264` | `eplay::PlaybackState::GetPercMapRefID(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [605](../../source-files/605-CLRMIDIM.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:605` |
+| `0x100a572f4` | `eplay::PlaybackState::SetPercMapRefID(short, short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [605](../../source-files/605-CLRMIDIM.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:605` |
+| `0x100a57394` | `eplay::PlaybackState::SendInitialChannelPackets()` | method | `unknown_return_t` **slot** | none | [605](../../source-files/605-CLRMIDIM.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:605` |
+| `0x100a57564` | `eplay::PlaybackState::SendInitialPlaySpecPackets(short, bool, bool*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [605](../../source-files/605-CLRMIDIM.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:605` |
 
 <a id="header"></a>
 

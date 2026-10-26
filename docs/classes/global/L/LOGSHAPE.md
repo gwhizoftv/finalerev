@@ -1,10 +1,14 @@
 # `LOGSHAPE`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 28, operator 1, destructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 256 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -82,38 +86,38 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100233360` | `LOGSHAPE::ReselectHandle(DeprecatedSelectionHandle*) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [129](../../../source-files/129-SMRTROTS.CPP.md) |
-| `0x100233f60` | `LOGSHAPE::NativeToSSPt(EHPOINT const&, EPOINT&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [129](../../../source-files/129-SMRTROTS.CPP.md) |
-| `0x100234020` | `LOGSHAPE::UpdateLogShape(LOGSHAPE&, bool, bool, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [129](../../../source-files/129-SMRTROTS.CPP.md) |
-| `0x1002346d0` | `LOGSHAPE::HiliteSegEntries(UpdateRectList*) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [129](../../../source-files/129-SMRTROTS.CPP.md) |
-| `0x100234784` | `LOGSHAPE::operator=(LOGSHAPE const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [129](../../../source-files/129-SMRTROTS.CPP.md) |
-| `0x10023487c` | `LOGSHAPE::SaveLogShape(bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [129](../../../source-files/129-SMRTROTS.CPP.md) |
-| `0x100236a58` | `LOGSHAPE::UpdateSysDraw()` | method | `unknown_return_t` **slot** | none | [129](../../../source-files/129-SMRTROTS.CPP.md) |
-| `0x100236b34` | `LOGSHAPE::PaintLogShape(bool, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [129](../../../source-files/129-SMRTROTS.CPP.md) |
-| `0x100239050` | `LOGSHAPE::InitDefaultCenterShape()` | method | `unknown_return_t` **slot** | none | [129](../../../source-files/129-SMRTROTS.CPP.md) |
-| `0x10023ce68` | `LOGSHAPE::Clear()` | method | `unknown_return_t` **slot** | none | [129](../../../source-files/129-SMRTROTS.CPP.md) |
-| `0x10023cee4` | `LOGSHAPE::CheckVertSync()` | method | `unknown_return_t` **slot** | none | [129](../../../source-files/129-SMRTROTS.CPP.md) |
-| `0x10023cf08` | `LOGSHAPE::AutoEntryAttach()` | method | `unknown_return_t` **slot** | none | [129](../../../source-files/129-SMRTROTS.CPP.md) |
-| `0x10023d670` | `LOGSHAPE::HitTestLogShape(EHPOINT const&, bool, SMARTDIR*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [129](../../../source-files/129-SMRTROTS.CPP.md) |
-| `0x10023d76c` | `LOGSHAPE::SaveNewShape()` | method | `unknown_return_t` **slot** | none | [129](../../../source-files/129-SMRTROTS.CPP.md) |
-| `0x10023d974` | `LOGSHAPE::TrackingTerminator(SSTRACKPART, SSTRACK_TYPE*) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [129](../../../source-files/129-SMRTROTS.CPP.md) |
-| `0x10023d9f0` | `LOGSHAPE::AdjustTermLyric()` | method | `unknown_return_t` **slot** | none | [129](../../../source-files/129-SMRTROTS.CPP.md) |
-| `0x10023da90` | `LOGSHAPE::AdjustTermEntry(EHPOINT const&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [129](../../../source-files/129-SMRTROTS.CPP.md) |
-| `0x10023deec` | `LOGSHAPE::AdjustTermEntryOffset(EPOINT const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [129](../../../source-files/129-SMRTROTS.CPP.md) |
-| `0x10023e23c` | `LOGSHAPE::AdjustTermLyricOffset(EPOINT const&, bool, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [129](../../../source-files/129-SMRTROTS.CPP.md) |
-| `0x10023e56c` | `LOGSHAPE::SortSmartEnds(LOGSHAPE const&, EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [129](../../../source-files/129-SMRTROTS.CPP.md) |
-| `0x10023e790` | `LOGSHAPE::CompareSmartEnds(EHPOINT const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [129](../../../source-files/129-SMRTROTS.CPP.md) |
-| `0x10023e9c8` | `LOGSHAPE::UpdateLogPartCode()` | method | `unknown_return_t` **slot** | none | [129](../../../source-files/129-SMRTROTS.CPP.md) |
-| `0x10023ebdc` | `LOGSHAPE::HiliteCurEntry(UpdateRectList*) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [129](../../../source-files/129-SMRTROTS.CPP.md) |
-| `0x10023ece0` | `LOGSHAPE::GetSysDraw(SYSDRAW&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [129](../../../source-files/129-SMRTROTS.CPP.md) |
-| `0x10023ed2c` | `LOGSHAPE::SetSysDraw(SYSDRAW const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [129](../../../source-files/129-SMRTROTS.CPP.md) |
-| `0x10023ed74` | `LOGSHAPE::PaintLogShapeSeg(edraw::SSYSDISPINFO const&, SMARTSEG_TYPE, SPAN_DATA*, bool, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [129](../../../source-files/129-SMRTROTS.CPP.md) |
-| `0x10023f0b0` | `LOGSHAPE::ShowLogShapeSegmentBoundingQuad()` | method | `unknown_return_t` **slot** | none | [129](../../../source-files/129-SMRTROTS.CPP.md) |
-| `0x10023fe24` | `LOGSHAPE::SSToNativePt(EPOINT const&, EHPOINT&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [129](../../../source-files/129-SMRTROTS.CPP.md) |
-| `0x10023fee4` | `LOGSHAPE::DisableAutoConstrain() const` | method | `unknown_return_t` **slot** | none | [129](../../../source-files/129-SMRTROTS.CPP.md) |
-| `0x10024a3d4` | `LOGSHAPE::~LOGSHAPE()` | destructor | none | none | [129](../../../source-files/129-SMRTROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100233360` | `LOGSHAPE::ReselectHandle(DeprecatedSelectionHandle*) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [129](../../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x100233f60` | `LOGSHAPE::NativeToSSPt(EHPOINT const&, EPOINT&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [129](../../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x100234020` | `LOGSHAPE::UpdateLogShape(LOGSHAPE&, bool, bool, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [129](../../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x1002346d0` | `LOGSHAPE::HiliteSegEntries(UpdateRectList*) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [129](../../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x100234784` | `LOGSHAPE::operator=(LOGSHAPE const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [129](../../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x10023487c` | `LOGSHAPE::SaveLogShape(bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [129](../../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x100236a58` | `LOGSHAPE::UpdateSysDraw()` | method | `unknown_return_t` **slot** | none | [129](../../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x100236b34` | `LOGSHAPE::PaintLogShape(bool, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [129](../../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x100239050` | `LOGSHAPE::InitDefaultCenterShape()` | method | `unknown_return_t` **slot** | none | [129](../../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x10023ce68` | `LOGSHAPE::Clear()` | method | `unknown_return_t` **slot** | none | [129](../../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x10023cee4` | `LOGSHAPE::CheckVertSync()` | method | `unknown_return_t` **slot** | none | [129](../../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x10023cf08` | `LOGSHAPE::AutoEntryAttach()` | method | `unknown_return_t` **slot** | none | [129](../../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x10023d670` | `LOGSHAPE::HitTestLogShape(EHPOINT const&, bool, SMARTDIR*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [129](../../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x10023d76c` | `LOGSHAPE::SaveNewShape()` | method | `unknown_return_t` **slot** | none | [129](../../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x10023d974` | `LOGSHAPE::TrackingTerminator(SSTRACKPART, SSTRACK_TYPE*) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [129](../../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x10023d9f0` | `LOGSHAPE::AdjustTermLyric()` | method | `unknown_return_t` **slot** | none | [129](../../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x10023da90` | `LOGSHAPE::AdjustTermEntry(EHPOINT const&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [129](../../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x10023deec` | `LOGSHAPE::AdjustTermEntryOffset(EPOINT const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [129](../../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x10023e23c` | `LOGSHAPE::AdjustTermLyricOffset(EPOINT const&, bool, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [129](../../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x10023e56c` | `LOGSHAPE::SortSmartEnds(LOGSHAPE const&, EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [129](../../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x10023e790` | `LOGSHAPE::CompareSmartEnds(EHPOINT const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [129](../../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x10023e9c8` | `LOGSHAPE::UpdateLogPartCode()` | method | `unknown_return_t` **slot** | none | [129](../../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x10023ebdc` | `LOGSHAPE::HiliteCurEntry(UpdateRectList*) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [129](../../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x10023ece0` | `LOGSHAPE::GetSysDraw(SYSDRAW&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [129](../../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x10023ed2c` | `LOGSHAPE::SetSysDraw(SYSDRAW const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [129](../../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x10023ed74` | `LOGSHAPE::PaintLogShapeSeg(edraw::SSYSDISPINFO const&, SMARTSEG_TYPE, SPAN_DATA*, bool, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [129](../../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x10023f0b0` | `LOGSHAPE::ShowLogShapeSegmentBoundingQuad()` | method | `unknown_return_t` **slot** | none | [129](../../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x10023fe24` | `LOGSHAPE::SSToNativePt(EPOINT const&, EHPOINT&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [129](../../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x10023fee4` | `LOGSHAPE::DisableAutoConstrain() const` | method | `unknown_return_t` **slot** | none | [129](../../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x10024a3d4` | `LOGSHAPE::~LOGSHAPE()` | destructor | none | none | [129](../../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:129` |
 
 <a id="header"></a>
 

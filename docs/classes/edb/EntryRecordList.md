@@ -1,10 +1,14 @@
 # `edb::EntryRecordList`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 18, constructor 2, destructor 2, operator 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028dc0b8`, 6 slots in its first group | decoded vtable |
 | Base classes | `edb::eDatabaseObject` (public) | typeinfo |
@@ -29,29 +33,29 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10026e558` | `edb::EntryRecordList::EntryRecordList(edb::EntryRecordList const&)` | constructor | none | `a1` **slots** | [144](../../source-files/144-edbEntries.cpp.md) |
-| `0x10026e6e0` | `edb::EntryRecordList::operator=(edb::EntryRecordList const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [144](../../source-files/144-edbEntries.cpp.md) |
-| `0x10026e72c` | `edb::EntryRecordList::GetNewEntryNumber() const` | method | `unknown_return_t` **slot** | none | [144](../../source-files/144-edbEntries.cpp.md) |
-| `0x10026e790` | `edb::EntryRecordList::CreateEntryEmpty(edb::UndoTransactionList&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [144](../../source-files/144-edbEntries.cpp.md) |
-| `0x10026e834` | `edb::EntryRecordList::CreateEntryIfNeeded(int, edb::UndoTransactionList&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [144](../../source-files/144-edbEntries.cpp.md) |
-| `0x10026e884` | `edb::EntryRecordList::CreateEntry(HENTRY&, edb::UndoTransactionList&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [144](../../source-files/144-edbEntries.cpp.md) |
-| `0x10026ea2c` | `edb::EntryRecordList::CreateEntry(int, edb::FinEntry const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [144](../../source-files/144-edbEntries.cpp.md) |
-| `0x10026ea84` | `edb::EntryRecordList::DeleteEntry(int, edb::UndoTransactionList&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [144](../../source-files/144-edbEntries.cpp.md) |
-| `0x10026eba0` | `edb::EntryRecordList::DeleteEntry(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [144](../../source-files/144-edbEntries.cpp.md) |
-| `0x10026ec04` | `edb::EntryRecordList::GetNextEntryNumber(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [144](../../source-files/144-edbEntries.cpp.md) |
-| `0x10026ecbc` | `edb::EntryRecordList::LoadEntry(int, edb::FinEntry&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [144](../../source-files/144-edbEntries.cpp.md) |
-| `0x10026ed1c` | `edb::EntryRecordList::LoadEntry(int, HENTRY&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [144](../../source-files/144-edbEntries.cpp.md) |
-| `0x10026ee68` | `edb::EntryRecordList::SaveEntry(HENTRY const&, edb::UndoTransactionList&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [144](../../source-files/144-edbEntries.cpp.md) |
-| `0x10026ef4c` | `edb::EntryRecordList::SaveEntry(int, edb::FinEntry const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [144](../../source-files/144-edbEntries.cpp.md) |
-| `0x10026efa4` | `edb::EntryRecordList::DeleteAllEntryRecords()` | method | `unknown_return_t` **slot** | none | [144](../../source-files/144-edbEntries.cpp.md) |
-| `0x10026efd8` | `edb::EntryRecordList::GetObjectSize() const` | method | `unknown_return_t` **slot** | none | [144](../../source-files/144-edbEntries.cpp.md) |
-| `0x10026f000` | `edb::EntryRecordList::GetObjectCount() const` | method | `unknown_return_t` **slot** | none | [144](../../source-files/144-edbEntries.cpp.md) |
-| `0x10026f020` | `edb::EntryRecordList::GetObjectSlack() const` | method | `unknown_return_t` **slot** | none | [144](../../source-files/144-edbEntries.cpp.md) |
-| `0x10026f028` | `edb::EntryRecordList::GetRecordCount() const` | method | `unknown_return_t` **slot** | none | [144](../../source-files/144-edbEntries.cpp.md) |
-| `0x10026f030` | `edb::EntryRecordList::GetPrevEntryNumber(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [144](../../source-files/144-edbEntries.cpp.md) |
-| `0x10026f114` | `edb::EntryRecordList::~EntryRecordList()` | destructor | none | none | [144](../../source-files/144-edbEntries.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10026e558` | `edb::EntryRecordList::EntryRecordList(edb::EntryRecordList const&)` | constructor | none | `a1` **slots** | [144](../../source-files/144-edbEntries.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:144` |
+| `0x10026e6e0` | `edb::EntryRecordList::operator=(edb::EntryRecordList const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [144](../../source-files/144-edbEntries.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:144` |
+| `0x10026e72c` | `edb::EntryRecordList::GetNewEntryNumber() const` | method | `unknown_return_t` **slot** | none | [144](../../source-files/144-edbEntries.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:144` |
+| `0x10026e790` | `edb::EntryRecordList::CreateEntryEmpty(edb::UndoTransactionList&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [144](../../source-files/144-edbEntries.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:144` |
+| `0x10026e834` | `edb::EntryRecordList::CreateEntryIfNeeded(int, edb::UndoTransactionList&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [144](../../source-files/144-edbEntries.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:144` |
+| `0x10026e884` | `edb::EntryRecordList::CreateEntry(HENTRY&, edb::UndoTransactionList&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [144](../../source-files/144-edbEntries.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:144` |
+| `0x10026ea2c` | `edb::EntryRecordList::CreateEntry(int, edb::FinEntry const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [144](../../source-files/144-edbEntries.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:144` |
+| `0x10026ea84` | `edb::EntryRecordList::DeleteEntry(int, edb::UndoTransactionList&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [144](../../source-files/144-edbEntries.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:144` |
+| `0x10026eba0` | `edb::EntryRecordList::DeleteEntry(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [144](../../source-files/144-edbEntries.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:144` |
+| `0x10026ec04` | `edb::EntryRecordList::GetNextEntryNumber(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [144](../../source-files/144-edbEntries.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:144` |
+| `0x10026ecbc` | `edb::EntryRecordList::LoadEntry(int, edb::FinEntry&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [144](../../source-files/144-edbEntries.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:144` |
+| `0x10026ed1c` | `edb::EntryRecordList::LoadEntry(int, HENTRY&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [144](../../source-files/144-edbEntries.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:144` |
+| `0x10026ee68` | `edb::EntryRecordList::SaveEntry(HENTRY const&, edb::UndoTransactionList&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [144](../../source-files/144-edbEntries.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:144` |
+| `0x10026ef4c` | `edb::EntryRecordList::SaveEntry(int, edb::FinEntry const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [144](../../source-files/144-edbEntries.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:144` |
+| `0x10026efa4` | `edb::EntryRecordList::DeleteAllEntryRecords()` | method | `unknown_return_t` **slot** | none | [144](../../source-files/144-edbEntries.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:144` |
+| `0x10026efd8` | `edb::EntryRecordList::GetObjectSize() const` | method | `unknown_return_t` **slot** | none | [144](../../source-files/144-edbEntries.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:144` |
+| `0x10026f000` | `edb::EntryRecordList::GetObjectCount() const` | method | `unknown_return_t` **slot** | none | [144](../../source-files/144-edbEntries.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:144` |
+| `0x10026f020` | `edb::EntryRecordList::GetObjectSlack() const` | method | `unknown_return_t` **slot** | none | [144](../../source-files/144-edbEntries.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:144` |
+| `0x10026f028` | `edb::EntryRecordList::GetRecordCount() const` | method | `unknown_return_t` **slot** | none | [144](../../source-files/144-edbEntries.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:144` |
+| `0x10026f030` | `edb::EntryRecordList::GetPrevEntryNumber(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [144](../../source-files/144-edbEntries.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:144` |
+| `0x10026f114` | `edb::EntryRecordList::~EntryRecordList()` | destructor | none | none | [144](../../source-files/144-edbEntries.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:144` |
 
 <a id="header"></a>
 

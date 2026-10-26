@@ -1,10 +1,14 @@
 # `TestResult`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 8, constructor 2, destructor 2 |
+| Origin | [CppUnitLite framework](../../../THIRD-PARTY.md#cppunitlite) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 113 bytes | |
 | Polymorphic | yes: vtable `0x1028e2318`, 9 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -44,18 +48,18 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10032e060` | `TestResult::TestResult()` | constructor | none | none | [179](../../../source-files/179-TestResult.cpp.md) |
-| `0x10032e16c` | `TestResult::testsStarted()` | method | `unknown_return_t` **slot** | none | [179](../../../source-files/179-TestResult.cpp.md) |
-| `0x10032e17c` | `TestResult::ResetForNextTest()` | method | `unknown_return_t` **slot** | none | [179](../../../source-files/179-TestResult.cpp.md) |
-| `0x10032e188` | `TestResult::recordResult(ahLibFConv::CharString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [179](../../../source-files/179-TestResult.cpp.md) |
-| `0x10032e26c` | `TestResult::recordSuccess(ahLibFConv::CharString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [179](../../../source-files/179-TestResult.cpp.md) |
-| `0x10032e344` | `TestResult::addFailure(Failure const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [179](../../../source-files/179-TestResult.cpp.md) |
-| `0x10032e468` | `TestResult::testsEnded()` | method | `unknown_return_t` **slot** | none | [179](../../../source-files/179-TestResult.cpp.md) |
-| `0x10032e7d0` | `TestResult::~TestResult()` | destructor | none | none | [179](../../../source-files/179-TestResult.cpp.md) |
-| `0x10032e868` | `TestResult::GetFailureCount()` | method | `unknown_return_t` **slot** | none | [179](../../../source-files/179-TestResult.cpp.md) |
-| `0x10032e870` | `TestResult::incrementTestCount()` | method | `unknown_return_t` **slot** | none | [179](../../../source-files/179-TestResult.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10032e060` | `TestResult::TestResult()` | constructor | none | none | [179](../../../source-files/179-TestResult.cpp.md) | [CppUnitLite framework](../../../THIRD-PARTY.md#cppunitlite) | `cppunitlite-corroborated-definition` |
+| `0x10032e16c` | `TestResult::testsStarted()` | method | `unknown_return_t` **slot** | none | [179](../../../source-files/179-TestResult.cpp.md) | [CppUnitLite framework](../../../THIRD-PARTY.md#cppunitlite) | `cppunitlite-corroborated-definition` |
+| `0x10032e17c` | `TestResult::ResetForNextTest()` | method | `unknown_return_t` **slot** | none | [179](../../../source-files/179-TestResult.cpp.md) | [CppUnitLite framework](../../../THIRD-PARTY.md#cppunitlite) | `cppunitlite-corroborated-definition` |
+| `0x10032e188` | `TestResult::recordResult(ahLibFConv::CharString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [179](../../../source-files/179-TestResult.cpp.md) | [CppUnitLite framework](../../../THIRD-PARTY.md#cppunitlite) | `cppunitlite-corroborated-definition` |
+| `0x10032e26c` | `TestResult::recordSuccess(ahLibFConv::CharString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [179](../../../source-files/179-TestResult.cpp.md) | [CppUnitLite framework](../../../THIRD-PARTY.md#cppunitlite) | `cppunitlite-corroborated-definition` |
+| `0x10032e344` | `TestResult::addFailure(Failure const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [179](../../../source-files/179-TestResult.cpp.md) | [CppUnitLite framework](../../../THIRD-PARTY.md#cppunitlite) | `cppunitlite-corroborated-definition` |
+| `0x10032e468` | `TestResult::testsEnded()` | method | `unknown_return_t` **slot** | none | [179](../../../source-files/179-TestResult.cpp.md) | [CppUnitLite framework](../../../THIRD-PARTY.md#cppunitlite) | `cppunitlite-corroborated-definition` |
+| `0x10032e7d0` | `TestResult::~TestResult()` | destructor | none | none | [179](../../../source-files/179-TestResult.cpp.md) | [CppUnitLite framework](../../../THIRD-PARTY.md#cppunitlite) | `cppunitlite-corroborated-definition` |
+| `0x10032e868` | `TestResult::GetFailureCount()` | method | `unknown_return_t` **slot** | none | [179](../../../source-files/179-TestResult.cpp.md) | [CppUnitLite framework](../../../THIRD-PARTY.md#cppunitlite) | `cppunitlite-corroborated-definition` |
+| `0x10032e870` | `TestResult::incrementTestCount()` | method | `unknown_return_t` **slot** | none | [179](../../../source-files/179-TestResult.cpp.md) | [CppUnitLite framework](../../../THIRD-PARTY.md#cppunitlite) | `cppunitlite-corroborated-definition` |
 
 <a id="header"></a>
 

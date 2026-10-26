@@ -1,10 +1,14 @@
 # `edraw::EntryDataForArticDraw`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | constructor 4, destructor 3 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 212 bytes | |
 | Polymorphic | yes: vtable `0x10290cce0`, 2 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -51,11 +55,11 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1009b15e8` | `edraw::EntryDataForArticDraw::EntryDataForArticDraw()` | constructor | none | none | [582](../../source-files/582-ARTIC.CPP.md) |
-| `0x1009b15ec` | `edraw::EntryDataForArticDraw::~EntryDataForArticDraw()` | destructor | none | none | [582](../../source-files/582-ARTIC.CPP.md) |
-| `0x1009b21a8` | `edraw::EntryDataForArticDraw::EntryDataForArticDraw(int, int, int, int, bool, bool, short, STEMTYPE, short, short, short, int, int, Efix32BoundRect const&, Efix32BoundRect const&, FinVector<Efix32BoundRect> const&, FinVector<Efix32BoundRect> const&, std::__1::pair<double, double> const&, bool, bool, std::__1::vector<Efix32BoundRect, std::__1::allocator<Efix32BoundRect>> const&, Efix32BoundRect const&, ForceStemStatus)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9`, `a10`, `a11`, `a12`, `a13`, `a14`, `a15`, `a16`, `a17`, `a18`, `a19`, `a20`, `a21`, `a22`, `a23` **slots** | [582](../../source-files/582-ARTIC.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1009b15e8` | `edraw::EntryDataForArticDraw::EntryDataForArticDraw()` | constructor | none | none | [582](../../source-files/582-ARTIC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:582` |
+| `0x1009b15ec` | `edraw::EntryDataForArticDraw::~EntryDataForArticDraw()` | destructor | none | none | [582](../../source-files/582-ARTIC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:582` |
+| `0x1009b21a8` | `edraw::EntryDataForArticDraw::EntryDataForArticDraw(int, int, int, int, bool, bool, short, STEMTYPE, short, short, short, int, int, Efix32BoundRect const&, Efix32BoundRect const&, FinVector<Efix32BoundRect> const&, FinVector<Efix32BoundRect> const&, std::__1::pair<double, double> const&, bool, bool, std::__1::vector<Efix32BoundRect, std::__1::allocator<Efix32BoundRect>> const&, Efix32BoundRect const&, ForceStemStatus)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9`, `a10`, `a11`, `a12`, `a13`, `a14`, `a15`, `a16`, `a17`, `a18`, `a19`, `a20`, `a21`, `a22`, `a23` **slots** | [582](../../source-files/582-ARTIC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:582` |
 
 <a id="header"></a>
 

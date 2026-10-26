@@ -1,10 +1,14 @@
 # `PartSelectionControls`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 7, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 80 bytes | |
 | Polymorphic | yes: vtable `0x1028d6408`, 2 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -39,16 +43,16 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100175b10` | `PartSelectionControls::Init(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [82](../../../source-files/082-PartFormatting.cpp.md) |
-| `0x100175bc4` | `PartSelectionControls::~PartSelectionControls()` | destructor | none | none | [82](../../../source-files/082-PartFormatting.cpp.md) |
-| `0x100175c3c` | `PartSelectionControls::GetSettingForCurrentDoc()` | method | `unknown_return_t` **slot** | none | [82](../../../source-files/082-PartFormatting.cpp.md) |
-| `0x100175d6c` | `PartSelectionControls::Close()` | method | `unknown_return_t` **slot** | none | [82](../../../source-files/082-PartFormatting.cpp.md) |
-| `0x100175d80` | `PartSelectionControls::SavePartMenuSettings()` | method | `unknown_return_t` **slot** | none | [82](../../../source-files/082-PartFormatting.cpp.md) |
-| `0x100176114` | `PartSelectionControls::ShouldOperateOnPart(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [82](../../../source-files/082-PartFormatting.cpp.md) |
-| `0x1001761c0` | `PartSelectionControls::Update()` | method | `unknown_return_t` **slot** | none | [82](../../../source-files/082-PartFormatting.cpp.md) |
-| `0x10017622c` | `PartSelectionControls::GetApplyToType()` | method | `unknown_return_t` **slot** | none | [82](../../../source-files/082-PartFormatting.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100175b10` | `PartSelectionControls::Init(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [82](../../../source-files/082-PartFormatting.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:82` |
+| `0x100175bc4` | `PartSelectionControls::~PartSelectionControls()` | destructor | none | none | [82](../../../source-files/082-PartFormatting.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:82` |
+| `0x100175c3c` | `PartSelectionControls::GetSettingForCurrentDoc()` | method | `unknown_return_t` **slot** | none | [82](../../../source-files/082-PartFormatting.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:82` |
+| `0x100175d6c` | `PartSelectionControls::Close()` | method | `unknown_return_t` **slot** | none | [82](../../../source-files/082-PartFormatting.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:82` |
+| `0x100175d80` | `PartSelectionControls::SavePartMenuSettings()` | method | `unknown_return_t` **slot** | none | [82](../../../source-files/082-PartFormatting.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:82` |
+| `0x100176114` | `PartSelectionControls::ShouldOperateOnPart(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [82](../../../source-files/082-PartFormatting.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:82` |
+| `0x1001761c0` | `PartSelectionControls::Update()` | method | `unknown_return_t` **slot** | none | [82](../../../source-files/082-PartFormatting.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:82` |
+| `0x10017622c` | `PartSelectionControls::GetApplyToType()` | method | `unknown_return_t` **slot** | none | [82](../../../source-files/082-PartFormatting.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:82` |
 
 <a id="header"></a>
 

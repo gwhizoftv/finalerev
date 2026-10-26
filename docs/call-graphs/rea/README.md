@@ -1,5 +1,7 @@
 # REA/Ghidra static call graph
 
+[Component origins](../../THIRD-PARTY.md) are recorded separately in [origins.tsv](../origins.tsv), keyed by binary SHA-256 and address. Regeneration reads the original documentation baseline from Git; subsequent origin annotations do not change the shared graph tables.
+
 This is the independent REA implementation for [issue 34](https://github.com/gwhizoftv/finalerev/issues/34).
 It analyzes the Finale 27.4.1.146 arm64 copy with SHA-256
 `ae22f1b3604de365256a2e932a3309a06216421ac7975906facc48da952aec8c`.

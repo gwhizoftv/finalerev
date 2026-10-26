@@ -1,10 +1,14 @@
 # `egraf::DLDATA_RECTANGLE`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 4, destructor 2, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 112 bytes (allocation) | `operator new(112)` before its constructor |
 | Polymorphic | yes: vtable `0x1028fef20`, 6 slots in its first group | decoded vtable |
 | Base classes | `egraf::DLDATA` (public) | typeinfo |
@@ -44,14 +48,14 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10013ab50` | `egraf::DLDATA_RECTANGLE::~DLDATA_RECTANGLE()` | destructor | none | none | [72](../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10079c084` | `egraf::DLDATA_RECTANGLE::PlayObject(egraf::EGraphicsContextHard&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x10079c0c8` | `egraf::DLDATA_RECTANGLE::OffsetObject(double, double)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x10079cb08` | `egraf::DLDATA_RECTANGLE::LogDispListInfo(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x10079e0e0` | `egraf::DLDATA_RECTANGLE::Clone() const` | method | `unknown_return_t` **slot** | none | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x10079f0b0` | `egraf::DLDATA_RECTANGLE::DLDATA_RECTANGLE(egraf::DLDATA_RECTANGLE const&)` | constructor | none | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10013ab50` | `egraf::DLDATA_RECTANGLE::~DLDATA_RECTANGLE()` | destructor | none | none | [72](../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../THIRD-PARTY.md#finale), [JUCE](../../THIRD-PARTY.md#juce), [TinyXML](../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x10079c084` | `egraf::DLDATA_RECTANGLE::PlayObject(egraf::EGraphicsContextHard&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x10079c0c8` | `egraf::DLDATA_RECTANGLE::OffsetObject(double, double)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x10079cb08` | `egraf::DLDATA_RECTANGLE::LogDispListInfo(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x10079e0e0` | `egraf::DLDATA_RECTANGLE::Clone() const` | method | `unknown_return_t` **slot** | none | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x10079f0b0` | `egraf::DLDATA_RECTANGLE::DLDATA_RECTANGLE(egraf::DLDATA_RECTANGLE const&)` | constructor | none | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
 
 <a id="header"></a>
 

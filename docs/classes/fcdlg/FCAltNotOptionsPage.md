@@ -1,10 +1,14 @@
 # `fcdlg::FCAltNotOptionsPage`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 10, constructor 2, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 128 bytes | |
 | Polymorphic | yes: vtable `0x1029044e0`, 86 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinOptionPropertyPage` (public) | typeinfo |
@@ -122,20 +126,20 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100872fd0` | `fcdlg::FCAltNotOptionsPage::FCAltNotOptionsPage()` | constructor | none | none | [517](../../source-files/517-altnotoptionspage.cpp.md) |
-| `0x100873040` | `fcdlg::FCAltNotOptionsPage::LoadAltNotSettings()` | method | `unknown_return_t` **slot** | none | [517](../../source-files/517-altnotoptionspage.cpp.md) |
-| `0x1008733e0` | `fcdlg::FCAltNotOptionsPage::~FCAltNotOptionsPage()` | destructor | none | none | [517](../../source-files/517-altnotoptionspage.cpp.md) |
-| `0x10087344c` | `fcdlg::FCAltNotOptionsPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [517](../../source-files/517-altnotoptionspage.cpp.md) |
-| `0x100873450` | `fcdlg::FCAltNotOptionsPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [517](../../source-files/517-altnotoptionspage.cpp.md) |
-| `0x100873508` | `fcdlg::FCAltNotOptionsPage::OnSelectClicked()` | method | `unknown_return_t` **slot** | none | [517](../../source-files/517-altnotoptionspage.cpp.md) |
-| `0x100873624` | `fcdlg::FCAltNotOptionsPage::OnOK()` | method | `unknown_return_t` **slot** | none | [517](../../source-files/517-altnotoptionspage.cpp.md) |
-| `0x100873628` | `fcdlg::FCAltNotOptionsPage::SaveSettings()` | method | `unknown_return_t` **slot** | none | [517](../../source-files/517-altnotoptionspage.cpp.md) |
-| `0x100873abc` | `fcdlg::FCAltNotOptionsPage::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [517](../../source-files/517-altnotoptionspage.cpp.md) |
-| `0x100873ac4` | `fcdlg::FCAltNotOptionsPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [517](../../source-files/517-altnotoptionspage.cpp.md) |
-| `0x100873c00` | `fcdlg::FCAltNotOptionsPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [517](../../source-files/517-altnotoptionspage.cpp.md) |
-| `0x100873ce0` | `fcdlg::FCAltNotOptionsPage::LoadSettings()` | method | `unknown_return_t` **slot** | none | [517](../../source-files/517-altnotoptionspage.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100872fd0` | `fcdlg::FCAltNotOptionsPage::FCAltNotOptionsPage()` | constructor | none | none | [517](../../source-files/517-altnotoptionspage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:517` |
+| `0x100873040` | `fcdlg::FCAltNotOptionsPage::LoadAltNotSettings()` | method | `unknown_return_t` **slot** | none | [517](../../source-files/517-altnotoptionspage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:517` |
+| `0x1008733e0` | `fcdlg::FCAltNotOptionsPage::~FCAltNotOptionsPage()` | destructor | none | none | [517](../../source-files/517-altnotoptionspage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:517` |
+| `0x10087344c` | `fcdlg::FCAltNotOptionsPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [517](../../source-files/517-altnotoptionspage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:517` |
+| `0x100873450` | `fcdlg::FCAltNotOptionsPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [517](../../source-files/517-altnotoptionspage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:517` |
+| `0x100873508` | `fcdlg::FCAltNotOptionsPage::OnSelectClicked()` | method | `unknown_return_t` **slot** | none | [517](../../source-files/517-altnotoptionspage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:517` |
+| `0x100873624` | `fcdlg::FCAltNotOptionsPage::OnOK()` | method | `unknown_return_t` **slot** | none | [517](../../source-files/517-altnotoptionspage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:517` |
+| `0x100873628` | `fcdlg::FCAltNotOptionsPage::SaveSettings()` | method | `unknown_return_t` **slot** | none | [517](../../source-files/517-altnotoptionspage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:517` |
+| `0x100873abc` | `fcdlg::FCAltNotOptionsPage::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [517](../../source-files/517-altnotoptionspage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:517` |
+| `0x100873ac4` | `fcdlg::FCAltNotOptionsPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [517](../../source-files/517-altnotoptionspage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:517` |
+| `0x100873c00` | `fcdlg::FCAltNotOptionsPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [517](../../source-files/517-altnotoptionspage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:517` |
+| `0x100873ce0` | `fcdlg::FCAltNotOptionsPage::LoadSettings()` | method | `unknown_return_t` **slot** | none | [517](../../source-files/517-altnotoptionspage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:517` |
 
 ## Static members
 

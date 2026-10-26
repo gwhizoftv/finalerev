@@ -1,10 +1,14 @@
 # `humanplayback::HP_DataFetcher_Fonts`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 9, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028f60b0`, 11 slots in its first group | decoded vtable |
 | Base classes | `humanplayback::HP_DataFetcher_Fonts_Base` (public) | typeinfo |
@@ -34,18 +38,18 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10013ab50` | `humanplayback::HP_DataFetcher_Fonts::~HP_DataFetcher_Fonts()` | destructor | none | none | [72](../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100648d54` | `humanplayback::HP_DataFetcher_Fonts::GetFontName(FinUString&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [368](../../source-files/368-LaunchURL.cpp.md) |
-| `0x100648d60` | `humanplayback::HP_DataFetcher_Fonts::HPFontIDToEFontID(HPFontID)` | method | `unknown_return_t` **slot** | `a1` **slots** | [368](../../source-files/368-LaunchURL.cpp.md) |
-| `0x100648fbc` | `humanplayback::HP_DataFetcher_Fonts::MatchFontName(FinUString const&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [368](../../source-files/368-LaunchURL.cpp.md) |
-| `0x100648fc8` | `humanplayback::HP_DataFetcher_Fonts::AddFontByName(FinUString const&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [368](../../source-files/368-LaunchURL.cpp.md) |
-| `0x100648fd4` | `humanplayback::HP_DataFetcher_Fonts::SetupFontIDByFontName(FinUString const&, HPFontID&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [368](../../source-files/368-LaunchURL.cpp.md) |
-| `0x1006493cc` | `humanplayback::HP_DataFetcher_Fonts::IsLegacyMusicFont(FinUString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [368](../../source-files/368-LaunchURL.cpp.md) |
-| `0x100649444` | `humanplayback::HP_DataFetcher_Fonts::IsSMuFLFont(FinUString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [368](../../source-files/368-LaunchURL.cpp.md) |
-| `0x10064944c` | `humanplayback::HP_DataFetcher_Fonts::IsFinaleSMuFLFont(FinUString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [368](../../source-files/368-LaunchURL.cpp.md) |
-| `0x100649470` | `humanplayback::HP_DataFetcher_Fonts::CharEncodeFromUnicode(unsigned int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [368](../../source-files/368-LaunchURL.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10013ab50` | `humanplayback::HP_DataFetcher_Fonts::~HP_DataFetcher_Fonts()` | destructor | none | none | [72](../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../THIRD-PARTY.md#finale), [JUCE](../../THIRD-PARTY.md#juce), [TinyXML](../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x100648d54` | `humanplayback::HP_DataFetcher_Fonts::GetFontName(FinUString&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [368](../../source-files/368-LaunchURL.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:368` |
+| `0x100648d60` | `humanplayback::HP_DataFetcher_Fonts::HPFontIDToEFontID(HPFontID)` | method | `unknown_return_t` **slot** | `a1` **slots** | [368](../../source-files/368-LaunchURL.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:368` |
+| `0x100648fbc` | `humanplayback::HP_DataFetcher_Fonts::MatchFontName(FinUString const&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [368](../../source-files/368-LaunchURL.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:368` |
+| `0x100648fc8` | `humanplayback::HP_DataFetcher_Fonts::AddFontByName(FinUString const&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [368](../../source-files/368-LaunchURL.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:368` |
+| `0x100648fd4` | `humanplayback::HP_DataFetcher_Fonts::SetupFontIDByFontName(FinUString const&, HPFontID&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [368](../../source-files/368-LaunchURL.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:368` |
+| `0x1006493cc` | `humanplayback::HP_DataFetcher_Fonts::IsLegacyMusicFont(FinUString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [368](../../source-files/368-LaunchURL.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:368` |
+| `0x100649444` | `humanplayback::HP_DataFetcher_Fonts::IsSMuFLFont(FinUString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [368](../../source-files/368-LaunchURL.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:368` |
+| `0x10064944c` | `humanplayback::HP_DataFetcher_Fonts::IsFinaleSMuFLFont(FinUString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [368](../../source-files/368-LaunchURL.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:368` |
+| `0x100649470` | `humanplayback::HP_DataFetcher_Fonts::CharEncodeFromUnicode(unsigned int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [368](../../source-files/368-LaunchURL.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:368` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `AccidentalOptions`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 19, constructor 1, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 32 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -46,29 +50,29 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1004d5ccc` | `AccidentalOptions::AccidentalOptions(AccidentalOptions const&)` | constructor | none | `a1` **slots** | [284](../../../source-files/284-AccidentalOptions.cpp.md) |
-| `0x1004d5d10` | `AccidentalOptions::operator=(AccidentalOptions const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [284](../../../source-files/284-AccidentalOptions.cpp.md) |
-| `0x1004d5d4c` | `AccidentalOptions::GetAccidentalOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [284](../../../source-files/284-AccidentalOptions.cpp.md) |
-| `0x1004d5d90` | `AccidentalOptions::SetOverlap(AccidentalOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [284](../../../source-files/284-AccidentalOptions.cpp.md) |
-| `0x1004d5dbc` | `AccidentalOptions::SetMultiSymAcciIntraSymGap(AccidentalOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [284](../../../source-files/284-AccidentalOptions.cpp.md) |
-| `0x1004d5de8` | `AccidentalOptions::SetUseNewAcciPositioning(AccidentalOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [284](../../../source-files/284-AccidentalOptions.cpp.md) |
-| `0x1004d5df4` | `AccidentalOptions::SetFrontAcciSepar(AccidentalOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [284](../../../source-files/284-AccidentalOptions.cpp.md) |
-| `0x1004d5e20` | `AccidentalOptions::SetAcciNoteSpace(AccidentalOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [284](../../../source-files/284-AccidentalOptions.cpp.md) |
-| `0x1004d5e4c` | `AccidentalOptions::SetAcciAcciSpace(AccidentalOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [284](../../../source-files/284-AccidentalOptions.cpp.md) |
-| `0x1004d5e78` | `AccidentalOptions::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [284](../../../source-files/284-AccidentalOptions.cpp.md) |
-| `0x1004d6104` | `AccidentalOptions::CreateAccidentalOptions(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [284](../../../source-files/284-AccidentalOptions.cpp.md) |
-| `0x1004d62f8` | `AccidentalOptions::Load()` | method | `unknown_return_t` **slot** | none | [284](../../../source-files/284-AccidentalOptions.cpp.md) |
-| `0x1004d633c` | `AccidentalOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [284](../../../source-files/284-AccidentalOptions.cpp.md) |
-| `0x1004d640c` | `AccidentalOptions::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [284](../../../source-files/284-AccidentalOptions.cpp.md) |
-| `0x1004d6608` | `AccidentalOptions::Reset()` | method | `unknown_return_t` **slot** | none | [284](../../../source-files/284-AccidentalOptions.cpp.md) |
-| `0x1004d6668` | `AccidentalOptions::Save() const` | method | `unknown_return_t` **slot** | none | [284](../../../source-files/284-AccidentalOptions.cpp.md) |
-| `0x1004d66b4` | `AccidentalOptions::InitializeLibIOList() const` | method | `unknown_return_t` **slot** | none | [284](../../../source-files/284-AccidentalOptions.cpp.md) |
-| `0x1004d6818` | `AccidentalOptions::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [284](../../../source-files/284-AccidentalOptions.cpp.md) |
-| `0x1004d68a4` | `AccidentalOptions::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [284](../../../source-files/284-AccidentalOptions.cpp.md) |
-| `0x1004d6930` | `AccidentalOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [284](../../../source-files/284-AccidentalOptions.cpp.md) |
-| `0x1004d6a38` | `AccidentalOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [284](../../../source-files/284-AccidentalOptions.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1004d5ccc` | `AccidentalOptions::AccidentalOptions(AccidentalOptions const&)` | constructor | none | `a1` **slots** | [284](../../../source-files/284-AccidentalOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:284` |
+| `0x1004d5d10` | `AccidentalOptions::operator=(AccidentalOptions const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [284](../../../source-files/284-AccidentalOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:284` |
+| `0x1004d5d4c` | `AccidentalOptions::GetAccidentalOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [284](../../../source-files/284-AccidentalOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:284` |
+| `0x1004d5d90` | `AccidentalOptions::SetOverlap(AccidentalOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [284](../../../source-files/284-AccidentalOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:284` |
+| `0x1004d5dbc` | `AccidentalOptions::SetMultiSymAcciIntraSymGap(AccidentalOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [284](../../../source-files/284-AccidentalOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:284` |
+| `0x1004d5de8` | `AccidentalOptions::SetUseNewAcciPositioning(AccidentalOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [284](../../../source-files/284-AccidentalOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:284` |
+| `0x1004d5df4` | `AccidentalOptions::SetFrontAcciSepar(AccidentalOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [284](../../../source-files/284-AccidentalOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:284` |
+| `0x1004d5e20` | `AccidentalOptions::SetAcciNoteSpace(AccidentalOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [284](../../../source-files/284-AccidentalOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:284` |
+| `0x1004d5e4c` | `AccidentalOptions::SetAcciAcciSpace(AccidentalOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [284](../../../source-files/284-AccidentalOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:284` |
+| `0x1004d5e78` | `AccidentalOptions::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [284](../../../source-files/284-AccidentalOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:284` |
+| `0x1004d6104` | `AccidentalOptions::CreateAccidentalOptions(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [284](../../../source-files/284-AccidentalOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:284` |
+| `0x1004d62f8` | `AccidentalOptions::Load()` | method | `unknown_return_t` **slot** | none | [284](../../../source-files/284-AccidentalOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:284` |
+| `0x1004d633c` | `AccidentalOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [284](../../../source-files/284-AccidentalOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:284` |
+| `0x1004d640c` | `AccidentalOptions::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [284](../../../source-files/284-AccidentalOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:284` |
+| `0x1004d6608` | `AccidentalOptions::Reset()` | method | `unknown_return_t` **slot** | none | [284](../../../source-files/284-AccidentalOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:284` |
+| `0x1004d6668` | `AccidentalOptions::Save() const` | method | `unknown_return_t` **slot** | none | [284](../../../source-files/284-AccidentalOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:284` |
+| `0x1004d66b4` | `AccidentalOptions::InitializeLibIOList() const` | method | `unknown_return_t` **slot** | none | [284](../../../source-files/284-AccidentalOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:284` |
+| `0x1004d6818` | `AccidentalOptions::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [284](../../../source-files/284-AccidentalOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:284` |
+| `0x1004d68a4` | `AccidentalOptions::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [284](../../../source-files/284-AccidentalOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:284` |
+| `0x1004d6930` | `AccidentalOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [284](../../../source-files/284-AccidentalOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:284` |
+| `0x1004d6a38` | `AccidentalOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [284](../../../source-files/284-AccidentalOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:284` |
 
 ## Static members
 

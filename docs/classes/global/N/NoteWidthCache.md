@@ -1,10 +1,14 @@
 # `NoteWidthCache`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | constructor 1, destructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 33 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -28,10 +32,10 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1004563b4` | `NoteWidthCache::NoteWidthCache()` | constructor | none | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100456418` | `NoteWidthCache::~NoteWidthCache()` | destructor | none | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1004563b4` | `NoteWidthCache::NoteWidthCache()` | constructor | none | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100456418` | `NoteWidthCache::~NoteWidthCache()` | destructor | none | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
 
 <a id="header"></a>
 

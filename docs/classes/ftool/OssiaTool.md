@@ -1,10 +1,14 @@
 # `ftool::OssiaTool`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 17, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028e4a78`, 73 slots in its first group | decoded vtable |
 | Base classes | `ftool::FinaleTool` (public) | typeinfo |
@@ -96,26 +100,26 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10013ab50` | `ftool::OssiaTool::~OssiaTool()` | destructor | none | none | [72](../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10037ef54` | `ftool::OssiaTool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../source-files/209-LOCKSYLL.CPP.md) |
-| `0x10037f418` | `ftool::OssiaTool::DoKeyDownHandler(TM_KEYDOWN_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../source-files/209-LOCKSYLL.CPP.md) |
-| `0x10037f560` | `ftool::OssiaTool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../source-files/209-LOCKSYLL.CPP.md) |
-| `0x10037fe58` | `ftool::OssiaTool::DoRightMouseUpHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../source-files/209-LOCKSYLL.CPP.md) |
-| `0x10037ff10` | `ftool::OssiaTool::DoUpdateBeginHandler()` | method | `unknown_return_t` **slot** | none | [209](../../source-files/209-LOCKSYLL.CPP.md) |
-| `0x10037ff2c` | `ftool::OssiaTool::DoUpdateDoneHandler()` | method | `unknown_return_t` **slot** | none | [209](../../source-files/209-LOCKSYLL.CPP.md) |
-| `0x10037ff44` | `ftool::OssiaTool::DoToolExitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../source-files/209-LOCKSYLL.CPP.md) |
-| `0x10037ff7c` | `ftool::OssiaTool::DoSetCursorHandler(EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../source-files/209-LOCKSYLL.CPP.md) |
-| `0x10037ffac` | `ftool::OssiaTool::DoSelectItemHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../source-files/209-LOCKSYLL.CPP.md) |
-| `0x10038022c` | `ftool::OssiaTool::DoDragItemPrepareHandler(TM_ITEM_DRAG_BEGIN_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../source-files/209-LOCKSYLL.CPP.md) |
-| `0x100380364` | `ftool::OssiaTool::DoDragItemHandler(TM_ITEM_DRAG_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../source-files/209-LOCKSYLL.CPP.md) |
-| `0x100380460` | `ftool::OssiaTool::DoDragItemDoneHandler(TM_ITEM_DRAG_END_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../source-files/209-LOCKSYLL.CPP.md) |
-| `0x100380488` | `ftool::OssiaTool::DoNudgeItemHandler(TM_ITEM_NUDGE_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../source-files/209-LOCKSYLL.CPP.md) |
-| `0x100380678` | `ftool::OssiaTool::DoItemContextMenuDisplayHandler(TM_ITEM_CONTEXTMENU_DISPLAY_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../source-files/209-LOCKSYLL.CPP.md) |
-| `0x1003808c8` | `ftool::OssiaTool::DoItemContextMenuCommandHandler(TM_ITEM_CONTEXTMENU_COMMAND_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../source-files/209-LOCKSYLL.CPP.md) |
-| `0x100380ae0` | `ftool::OssiaTool::DoDeleteHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../source-files/209-LOCKSYLL.CPP.md) |
-| `0x100380d40` | `ftool::OssiaTool::DoMenuHandler(TM_MENU_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../source-files/209-LOCKSYLL.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10013ab50` | `ftool::OssiaTool::~OssiaTool()` | destructor | none | none | [72](../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../THIRD-PARTY.md#finale), [JUCE](../../THIRD-PARTY.md#juce), [TinyXML](../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x10037ef54` | `ftool::OssiaTool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../source-files/209-LOCKSYLL.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:209` |
+| `0x10037f418` | `ftool::OssiaTool::DoKeyDownHandler(TM_KEYDOWN_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../source-files/209-LOCKSYLL.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:209` |
+| `0x10037f560` | `ftool::OssiaTool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../source-files/209-LOCKSYLL.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:209` |
+| `0x10037fe58` | `ftool::OssiaTool::DoRightMouseUpHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../source-files/209-LOCKSYLL.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:209` |
+| `0x10037ff10` | `ftool::OssiaTool::DoUpdateBeginHandler()` | method | `unknown_return_t` **slot** | none | [209](../../source-files/209-LOCKSYLL.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:209` |
+| `0x10037ff2c` | `ftool::OssiaTool::DoUpdateDoneHandler()` | method | `unknown_return_t` **slot** | none | [209](../../source-files/209-LOCKSYLL.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:209` |
+| `0x10037ff44` | `ftool::OssiaTool::DoToolExitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../source-files/209-LOCKSYLL.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:209` |
+| `0x10037ff7c` | `ftool::OssiaTool::DoSetCursorHandler(EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../source-files/209-LOCKSYLL.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:209` |
+| `0x10037ffac` | `ftool::OssiaTool::DoSelectItemHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../source-files/209-LOCKSYLL.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:209` |
+| `0x10038022c` | `ftool::OssiaTool::DoDragItemPrepareHandler(TM_ITEM_DRAG_BEGIN_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../source-files/209-LOCKSYLL.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:209` |
+| `0x100380364` | `ftool::OssiaTool::DoDragItemHandler(TM_ITEM_DRAG_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../source-files/209-LOCKSYLL.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:209` |
+| `0x100380460` | `ftool::OssiaTool::DoDragItemDoneHandler(TM_ITEM_DRAG_END_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../source-files/209-LOCKSYLL.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:209` |
+| `0x100380488` | `ftool::OssiaTool::DoNudgeItemHandler(TM_ITEM_NUDGE_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../source-files/209-LOCKSYLL.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:209` |
+| `0x100380678` | `ftool::OssiaTool::DoItemContextMenuDisplayHandler(TM_ITEM_CONTEXTMENU_DISPLAY_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../source-files/209-LOCKSYLL.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:209` |
+| `0x1003808c8` | `ftool::OssiaTool::DoItemContextMenuCommandHandler(TM_ITEM_CONTEXTMENU_COMMAND_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../source-files/209-LOCKSYLL.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:209` |
+| `0x100380ae0` | `ftool::OssiaTool::DoDeleteHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../source-files/209-LOCKSYLL.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:209` |
+| `0x100380d40` | `ftool::OssiaTool::DoMenuHandler(TM_MENU_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../source-files/209-LOCKSYLL.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:209` |
 
 <a id="header"></a>
 

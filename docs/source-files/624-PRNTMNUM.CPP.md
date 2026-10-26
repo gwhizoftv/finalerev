@@ -1,5 +1,7 @@
 # PRNTMNUM.CPP
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 624 of 635 · previous: [SETUPWIZ.CPP](623-SETUPWIZ.CPP.md) · next: [ChordDefMarkup.cpp](625-ChordDefMarkup.cpp.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 15 (15 names) |
 | Static initializer | `__GLOBAL__sub_I_PRNTMNUM.CPP` at `0x100abb8cc`, 596 bytes |
 | Types | static initializer 1, method 4, C++ function 10 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 15 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 11, file-local 4 |
 | Main owners | (unqualified) 11, `MeasNumbRegion` 4 |
 | Cold parts at the end of the code | 0 (0 bytes) |
@@ -22,23 +26,23 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x100ab9b54` | 12 | C++ function | hidden | `GetTranslateMeasureNumbers()` | — | none |
-| `0x100ab9b60` | 12 | C++ function | hidden | `SetTranslateMeasureNumbers(bool)` | — | 1. `bool` |
-| `0x100ab9b6c` | 8 | C++ function | hidden | `UpdateChangeTranslateMeasureNumbers(bool)` | — | 1. `bool` |
-| `0x100ab9b74` | 3,024 | method | hidden | `MeasNumbRegion::DrawMeasureNumber(short, short, bool, bool, bool, bool, int, int, bool, bool, bool, bool, MN_TYPE, bool, ERECT*, edraw::EPageMgr const*) const` | — | 1. `short`<br>2. `short`<br>3. `bool`<br>4. `bool`<br>5. `bool`<br>6. `bool`<br>7. `int`<br>8. `int`<br>9. `bool`<br>10. `bool`<br>11. `bool`<br>12. `bool`<br>13. `MN_TYPE`<br>14. `bool`<br>15. `ERECT*`<br>16. `edraw::EPageMgr const*`<br>qualifier `const` |
-| `0x100aba744` | 1,796 | method | hidden | `MeasNumbRegion::CreateMeasureNumberString(short, FinUString&, bool, edraw::EPageMgr const*, short, bool) const` | — | 1. `short`<br>2. `FinUString&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>3. `bool`<br>4. `edraw::EPageMgr const*`<br>5. `short`<br>6. `bool`<br>qualifier `const` |
-| `0x100abae48` | 20 | C++ function | hidden | `MeasureNumberToMeasureStr(short)` | — | 1. `short` |
-| `0x100abae5c` | 360 | C++ function | hidden | `MeasureNumberToMeasureStr(short, bool, bool, bool)` | — | 1. `short`<br>2. `bool`<br>3. `bool`<br>4. `bool` |
-| `0x100abafc4` | 280 | C++ function | file-local | `QualifyMeasureNumberString(FinUString&, short, short, edraw::EPageMgr const*)` | — | 1. `FinUString&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>2. `short`<br>3. `short`<br>4. `edraw::EPageMgr const*` |
-| `0x100abb0dc` | 12 | C++ function | hidden | `MeasureStrToMeasureNumber(FinUString const&)` | — | 1. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString)) |
-| `0x100abb0e8` | 124 | C++ function | hidden | `MeasureStrToMeasureNumber(FinUString const&, bool)` | — | 1. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>2. `bool` |
-| `0x100abb164` | 908 | C++ function | file-local | `ParseMeasureNumber(FinUString, edraw::EPageMgr const*, bool*)` | — | 1. `FinUString` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>2. `edraw::EPageMgr const*`<br>3. `bool*` |
-| `0x100abb4f0` | 180 | method | hidden | `MeasNumbRegion::StripPrefix(FinUString const&) const` | — | 1. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>qualifier `const` |
-| `0x100abb5a4` | 216 | method | hidden | `MeasNumbRegion::StripSuffix(FinUString const&) const` | — | 1. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>qualifier `const` |
-| `0x100abb67c` | 592 | C++ function | file-local | `doParseMeasureNumber(FinUString const&, MeasNumbRegion const&, edraw::EPageMgr const*)` | — | 1. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>2. `MeasNumbRegion const&`<br>3. `edraw::EPageMgr const*` |
-| `0x100abb8cc` | 596 | static initializer | file-local | `__GLOBAL__sub_I_PRNTMNUM.CPP` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x100ab9b54` | 12 | C++ function | hidden | `GetTranslateMeasureNumbers()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:624` |
+| `0x100ab9b60` | 12 | C++ function | hidden | `SetTranslateMeasureNumbers(bool)` | — | 1. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:624` |
+| `0x100ab9b6c` | 8 | C++ function | hidden | `UpdateChangeTranslateMeasureNumbers(bool)` | — | 1. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:624` |
+| `0x100ab9b74` | 3,024 | method | hidden | `MeasNumbRegion::DrawMeasureNumber(short, short, bool, bool, bool, bool, int, int, bool, bool, bool, bool, MN_TYPE, bool, ERECT*, edraw::EPageMgr const*) const` | — | 1. `short`<br>2. `short`<br>3. `bool`<br>4. `bool`<br>5. `bool`<br>6. `bool`<br>7. `int`<br>8. `int`<br>9. `bool`<br>10. `bool`<br>11. `bool`<br>12. `bool`<br>13. `MN_TYPE`<br>14. `bool`<br>15. `ERECT*`<br>16. `edraw::EPageMgr const*`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:624` |
+| `0x100aba744` | 1,796 | method | hidden | `MeasNumbRegion::CreateMeasureNumberString(short, FinUString&, bool, edraw::EPageMgr const*, short, bool) const` | — | 1. `short`<br>2. `FinUString&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>3. `bool`<br>4. `edraw::EPageMgr const*`<br>5. `short`<br>6. `bool`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:624` |
+| `0x100abae48` | 20 | C++ function | hidden | `MeasureNumberToMeasureStr(short)` | — | 1. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:624` |
+| `0x100abae5c` | 360 | C++ function | hidden | `MeasureNumberToMeasureStr(short, bool, bool, bool)` | — | 1. `short`<br>2. `bool`<br>3. `bool`<br>4. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:624` |
+| `0x100abafc4` | 280 | C++ function | file-local | `QualifyMeasureNumberString(FinUString&, short, short, edraw::EPageMgr const*)` | — | 1. `FinUString&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>2. `short`<br>3. `short`<br>4. `edraw::EPageMgr const*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:624` |
+| `0x100abb0dc` | 12 | C++ function | hidden | `MeasureStrToMeasureNumber(FinUString const&)` | — | 1. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:624` |
+| `0x100abb0e8` | 124 | C++ function | hidden | `MeasureStrToMeasureNumber(FinUString const&, bool)` | — | 1. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>2. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:624` |
+| `0x100abb164` | 908 | C++ function | file-local | `ParseMeasureNumber(FinUString, edraw::EPageMgr const*, bool*)` | — | 1. `FinUString` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>2. `edraw::EPageMgr const*`<br>3. `bool*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:624` |
+| `0x100abb4f0` | 180 | method | hidden | `MeasNumbRegion::StripPrefix(FinUString const&) const` | — | 1. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:624` |
+| `0x100abb5a4` | 216 | method | hidden | `MeasNumbRegion::StripSuffix(FinUString const&) const` | — | 1. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:624` |
+| `0x100abb67c` | 592 | C++ function | file-local | `doParseMeasureNumber(FinUString const&, MeasNumbRegion const&, edraw::EPageMgr const*)` | — | 1. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>2. `MeasNumbRegion const&`<br>3. `edraw::EPageMgr const*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:624` |
+| `0x100abb8cc` | 596 | static initializer | file-local | `__GLOBAL__sub_I_PRNTMNUM.CPP` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:624` |
 
 ## Data in binary order
 

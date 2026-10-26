@@ -1,10 +1,14 @@
 # `MusicGlobalsRec`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 3, constructor 2, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 44 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -30,13 +34,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100058818` | `MusicGlobalsRec::MusicGlobalsRec(EHRECT const&)` | constructor | none | `a1` **slots** | [22](../../../source-files/022-UMUSICGLOBALS.CPP.md) |
-| `0x1000588a4` | `MusicGlobalsRec::~MusicGlobalsRec()` | destructor | none | none | [22](../../../source-files/022-UMUSICGLOBALS.CPP.md) |
-| `0x1000588e8` | `MusicGlobalsRec::MusicGlobals_Archive(std::__1::shared_ptr<MusicGlobalsRec>)` | method | `unknown_return_t` **slot** | `a1` **slots** | [22](../../../source-files/022-UMUSICGLOBALS.CPP.md) |
-| `0x10005895c` | `MusicGlobalsRec::SyncValuesWithActualGlobals()` | method | `unknown_return_t` **slot** | none | [22](../../../source-files/022-UMUSICGLOBALS.CPP.md) |
-| `0x1000589cc` | `MusicGlobalsRec::MusicGlobals_Install(std::__1::shared_ptr<MusicGlobalsRec>)` | method | `unknown_return_t` **slot** | `a1` **slots** | [22](../../../source-files/022-UMUSICGLOBALS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100058818` | `MusicGlobalsRec::MusicGlobalsRec(EHRECT const&)` | constructor | none | `a1` **slots** | [22](../../../source-files/022-UMUSICGLOBALS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:22` |
+| `0x1000588a4` | `MusicGlobalsRec::~MusicGlobalsRec()` | destructor | none | none | [22](../../../source-files/022-UMUSICGLOBALS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:22` |
+| `0x1000588e8` | `MusicGlobalsRec::MusicGlobals_Archive(std::__1::shared_ptr<MusicGlobalsRec>)` | method | `unknown_return_t` **slot** | `a1` **slots** | [22](../../../source-files/022-UMUSICGLOBALS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:22` |
+| `0x10005895c` | `MusicGlobalsRec::SyncValuesWithActualGlobals()` | method | `unknown_return_t` **slot** | none | [22](../../../source-files/022-UMUSICGLOBALS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:22` |
+| `0x1000589cc` | `MusicGlobalsRec::MusicGlobals_Install(std::__1::shared_ptr<MusicGlobalsRec>)` | method | `unknown_return_t` **slot** | `a1` **slots** | [22](../../../source-files/022-UMUSICGLOBALS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:22` |
 
 ## Static members
 

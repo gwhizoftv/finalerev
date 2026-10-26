@@ -1,10 +1,14 @@
 # `icu::CharacterIterator`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | destructor 3, method 3, constructor 2 |
+| Origin | [ICU](../../../THIRD-PARTY.md#icu) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028d3138`, 27 slots in its first group | decoded vtable |
 | Base classes | `icu::ForwardCharacterIterator` (public) | typeinfo |
@@ -50,14 +54,14 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10012902c` | `icu::CharacterIterator::CharacterIterator(int)` | constructor | none | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x1001290b4` | `icu::CharacterIterator::~CharacterIterator()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100129108` | `icu::CharacterIterator::CharacterIterator(icu::CharacterIterator const&)` | constructor | none | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10012918c` | `icu::CharacterIterator::firstPostInc()` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x1001291d0` | `icu::CharacterIterator::setToStart()` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10012920c` | `icu::CharacterIterator::first32PostInc()` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10012902c` | `icu::CharacterIterator::CharacterIterator(int)` | constructor | none | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x1001290b4` | `icu::CharacterIterator::~CharacterIterator()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x100129108` | `icu::CharacterIterator::CharacterIterator(icu::CharacterIterator const&)` | constructor | none | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x10012918c` | `icu::CharacterIterator::firstPostInc()` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x1001291d0` | `icu::CharacterIterator::setToStart()` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x10012920c` | `icu::CharacterIterator::first32PostInc()` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
 
 <a id="header"></a>
 

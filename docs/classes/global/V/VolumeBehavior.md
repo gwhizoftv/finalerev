@@ -1,10 +1,14 @@
 # `VolumeBehavior`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 5, destructor 2, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 29 bytes | |
 | Polymorphic | yes: vtable `0x1028ec330`, 7 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -40,15 +44,15 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10013ab50` | `VolumeBehavior::~VolumeBehavior()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x1004b7f38` | `VolumeBehavior::VolumeBehavior(float, float)` | constructor | none | `a1`, `a2` **slots** | [276](../../../source-files/276-VolumeBehavior.cpp.md) |
-| `0x1004b7f78` | `VolumeBehavior::SetVolume(float)` | method | `unknown_return_t` **slot** | `a1` **slots** | [276](../../../source-files/276-VolumeBehavior.cpp.md) |
-| `0x1004b7fa4` | `VolumeBehavior::SetSecondaryVolume(float)` | method | `unknown_return_t` **slot** | `a1` **slots** | [276](../../../source-files/276-VolumeBehavior.cpp.md) |
-| `0x1004b7fd0` | `VolumeBehavior::ApplyVolumeToBuffer(ahLibFConv::ahAudioBuffer&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [276](../../../source-files/276-VolumeBehavior.cpp.md) |
-| `0x1004b802c` | `VolumeBehavior::ApplyVolumeToBuffer(juce::AudioBuffer<float>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [276](../../../source-files/276-VolumeBehavior.cpp.md) |
-| `0x1009d8d9c` | `VolumeBehavior::GetVolume()` | method | `unknown_return_t` **slot** | none | [587](../../../source-files/587-AudioFileSchema.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10013ab50` | `VolumeBehavior::~VolumeBehavior()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce), [TinyXML](../../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x1004b7f38` | `VolumeBehavior::VolumeBehavior(float, float)` | constructor | none | `a1`, `a2` **slots** | [276](../../../source-files/276-VolumeBehavior.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:276` |
+| `0x1004b7f78` | `VolumeBehavior::SetVolume(float)` | method | `unknown_return_t` **slot** | `a1` **slots** | [276](../../../source-files/276-VolumeBehavior.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:276` |
+| `0x1004b7fa4` | `VolumeBehavior::SetSecondaryVolume(float)` | method | `unknown_return_t` **slot** | `a1` **slots** | [276](../../../source-files/276-VolumeBehavior.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:276` |
+| `0x1004b7fd0` | `VolumeBehavior::ApplyVolumeToBuffer(ahLibFConv::ahAudioBuffer&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [276](../../../source-files/276-VolumeBehavior.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:276` |
+| `0x1004b802c` | `VolumeBehavior::ApplyVolumeToBuffer(juce::AudioBuffer<float>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [276](../../../source-files/276-VolumeBehavior.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:276` |
+| `0x1009d8d9c` | `VolumeBehavior::GetVolume()` | method | `unknown_return_t` **slot** | none | [587](../../../source-files/587-AudioFileSchema.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:587` |
 
 <a id="header"></a>
 

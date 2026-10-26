@@ -1,10 +1,14 @@
 # `FCInstrumentManager`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 44, constructor 1, destructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 2,424 bytes (allocation) | `operator new(2424)` before its constructor |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -43,54 +47,54 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1008133bc` | `FCInstrumentManager::GetInstance()` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x100813464` | `FCInstrumentManager::LoadSoundmaps()` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x100813f48` | `FCInstrumentManager::LoadInstrumentNames(FCInstrumentData&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x100814004` | `FCInstrumentManager::GetFamiliesForInstrument(FCInstrumentData const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x100814898` | `FCInstrumentManager::FCInstrumentManager()` | constructor | none | none | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x100814e30` | `FCInstrumentManager::OpenDatabase()` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x1008153cc` | `FCInstrumentManager::GetFilters()` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x1008158b4` | `FCInstrumentManager::~FCInstrumentManager()` | destructor | none | none | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x100815da4` | `FCInstrumentManager::DeleteGeneralMIDISoundmapPtr()` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x100815dcc` | `FCInstrumentManager::CloseDatabase()` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x100815ef8` | `FCInstrumentManager::GetDatabasePath(FinString const&, FinString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x100816048` | `FCInstrumentManager::StoreSoundmap(FCSoundmap*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x1008163fc` | `FCInstrumentManager::SetSoundmapPriorities(std::__1::deque<SoundmapPriority*, std::__1::allocator<SoundmapPriority*>> const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x100816788` | `FCInstrumentManager::StoreSounds(FCSoundmap*, FinString&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x1008168fc` | `FCInstrumentManager::StoreInstrumentSounds(FCSoundmap*, FinString&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x100816b98` | `FCInstrumentManager::StoreSoundGroups(FCSoundmap*, FinString&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x100816ee4` | `FCInstrumentManager::GetInstrumentIDs()` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x100817070` | `FCInstrumentManager::GetInstrumentByID(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x100817440` | `FCInstrumentManager::GetInstrumentByUUID(boost::uuids::uuid const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x1008174f8` | `FCInstrumentManager::GetInstrumentByUUID(FinString const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x100817608` | `FCInstrumentManager::GetUnknownStaffInstUUID()` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x100817634` | `FCInstrumentManager::GetInstrumentByName(FinString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x1008176bc` | `FCInstrumentManager::GetInstrumentByStaffNum(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x100817728` | `FCInstrumentManager::LoadScoreOrder(SqliteStatement&, FCScoreOrderData*&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x100817998` | `FCInstrumentManager::GetScoreOrders()` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x100817af4` | `FCInstrumentManager::GetFamilies(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x100817b2c` | `FCInstrumentManager::GetFamiliesByParent(FCInstrumentFamily const*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x100817d00` | `FCInstrumentManager::GetFamilyByID(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x1008180a4` | `FCInstrumentManager::GetInstrumentsForFamily(FCInstrumentFamily const*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x100818258` | `FCInstrumentManager::IsInstrumentInFilter(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x1008182f0` | `FCInstrumentManager::GetMIDISoundmap(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x1008183d4` | `FCInstrumentManager::GetSoundmapByID(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x10081841c` | `FCInstrumentManager::GetUsableSoundmaps()` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x100818518` | `FCInstrumentManager::HaveDeviceForSoundmap(FCSoundmap const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x100818654` | `FCInstrumentManager::GetSoundByID(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x10081869c` | `FCInstrumentManager::GetSoundByUUID(boost::uuids::uuid const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x10081874c` | `FCInstrumentManager::GetSoundByUUID(FinUString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x100818808` | `FCInstrumentManager::GetPreferredSoundForInstrument(FCInstrumentData const*, FCSoundmap const*, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x1008189cc` | `FCInstrumentManager::GetDefaultSoundInSoundmap(FCInstrumentData const*, FCSoundmap const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x100818ab0` | `FCInstrumentManager::GetSoundsForInstrument(FCInstrumentData const*, FCSoundmap const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x100818c60` | `FCInstrumentManager::GetRangeForInstrument(FCInstrumentData const*, RANGECHECK_LEVEL, int&, int&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x100818d0c` | `FCInstrumentManager::GetInstUUIDForStaff(StaffSpecBase const&, FinUString const&, bool, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x10081928c` | `FCInstrumentManager::IsUnknownInstrument(boost::uuids::uuid const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x10081936c` | `FCInstrumentManager::GetBlankStaffInstUUID()` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x100819398` | `FCInstrumentManager::IsInstrumentChangeAllowed(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x10081959c` | `FCInstrumentManager::GetSoundmapPriorities(std::__1::deque<SoundmapPriority*, std::__1::allocator<SoundmapPriority*>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1008133bc` | `FCInstrumentManager::GetInstance()` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x100813464` | `FCInstrumentManager::LoadSoundmaps()` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x100813f48` | `FCInstrumentManager::LoadInstrumentNames(FCInstrumentData&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x100814004` | `FCInstrumentManager::GetFamiliesForInstrument(FCInstrumentData const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x100814898` | `FCInstrumentManager::FCInstrumentManager()` | constructor | none | none | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x100814e30` | `FCInstrumentManager::OpenDatabase()` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x1008153cc` | `FCInstrumentManager::GetFilters()` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x1008158b4` | `FCInstrumentManager::~FCInstrumentManager()` | destructor | none | none | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x100815da4` | `FCInstrumentManager::DeleteGeneralMIDISoundmapPtr()` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x100815dcc` | `FCInstrumentManager::CloseDatabase()` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x100815ef8` | `FCInstrumentManager::GetDatabasePath(FinString const&, FinString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x100816048` | `FCInstrumentManager::StoreSoundmap(FCSoundmap*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x1008163fc` | `FCInstrumentManager::SetSoundmapPriorities(std::__1::deque<SoundmapPriority*, std::__1::allocator<SoundmapPriority*>> const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x100816788` | `FCInstrumentManager::StoreSounds(FCSoundmap*, FinString&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x1008168fc` | `FCInstrumentManager::StoreInstrumentSounds(FCSoundmap*, FinString&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x100816b98` | `FCInstrumentManager::StoreSoundGroups(FCSoundmap*, FinString&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x100816ee4` | `FCInstrumentManager::GetInstrumentIDs()` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x100817070` | `FCInstrumentManager::GetInstrumentByID(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x100817440` | `FCInstrumentManager::GetInstrumentByUUID(boost::uuids::uuid const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x1008174f8` | `FCInstrumentManager::GetInstrumentByUUID(FinString const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x100817608` | `FCInstrumentManager::GetUnknownStaffInstUUID()` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x100817634` | `FCInstrumentManager::GetInstrumentByName(FinString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x1008176bc` | `FCInstrumentManager::GetInstrumentByStaffNum(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x100817728` | `FCInstrumentManager::LoadScoreOrder(SqliteStatement&, FCScoreOrderData*&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x100817998` | `FCInstrumentManager::GetScoreOrders()` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x100817af4` | `FCInstrumentManager::GetFamilies(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x100817b2c` | `FCInstrumentManager::GetFamiliesByParent(FCInstrumentFamily const*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x100817d00` | `FCInstrumentManager::GetFamilyByID(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x1008180a4` | `FCInstrumentManager::GetInstrumentsForFamily(FCInstrumentFamily const*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x100818258` | `FCInstrumentManager::IsInstrumentInFilter(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x1008182f0` | `FCInstrumentManager::GetMIDISoundmap(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x1008183d4` | `FCInstrumentManager::GetSoundmapByID(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x10081841c` | `FCInstrumentManager::GetUsableSoundmaps()` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x100818518` | `FCInstrumentManager::HaveDeviceForSoundmap(FCSoundmap const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x100818654` | `FCInstrumentManager::GetSoundByID(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x10081869c` | `FCInstrumentManager::GetSoundByUUID(boost::uuids::uuid const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x10081874c` | `FCInstrumentManager::GetSoundByUUID(FinUString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x100818808` | `FCInstrumentManager::GetPreferredSoundForInstrument(FCInstrumentData const*, FCSoundmap const*, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x1008189cc` | `FCInstrumentManager::GetDefaultSoundInSoundmap(FCInstrumentData const*, FCSoundmap const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x100818ab0` | `FCInstrumentManager::GetSoundsForInstrument(FCInstrumentData const*, FCSoundmap const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x100818c60` | `FCInstrumentManager::GetRangeForInstrument(FCInstrumentData const*, RANGECHECK_LEVEL, int&, int&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x100818d0c` | `FCInstrumentManager::GetInstUUIDForStaff(StaffSpecBase const&, FinUString const&, bool, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x10081928c` | `FCInstrumentManager::IsUnknownInstrument(boost::uuids::uuid const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x10081936c` | `FCInstrumentManager::GetBlankStaffInstUUID()` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x100819398` | `FCInstrumentManager::IsInstrumentChangeAllowed(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x10081959c` | `FCInstrumentManager::GetSoundmapPriorities(std::__1::deque<SoundmapPriority*, std::__1::allocator<SoundmapPriority*>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
 
 <a id="header"></a>
 

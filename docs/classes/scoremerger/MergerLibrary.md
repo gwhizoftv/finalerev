@@ -1,10 +1,14 @@
 # `scoremerger::MergerLibrary`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 46, destructor 3, constructor 2, operator 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 248 bytes (allocation) | `operator new(248)` before its constructor |
 | Polymorphic | yes: vtable `0x10290eee8`, 2 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -58,57 +62,57 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1009f4b8c` | `scoremerger::MergerLibrary::MergerLibrary(scoremerger::ScoreMergerWrapper const&)` | constructor | none | `a1` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) |
-| `0x1009f4c2c` | `scoremerger::MergerLibrary::~MergerLibrary()` | destructor | none | none | [591](../../source-files/591-MergerLibrary.cpp.md) |
-| `0x1009f4c8c` | `scoremerger::MergerLibrary::operator=(scoremerger::MergerLibrary const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) |
-| `0x1009f4da8` | `scoremerger::MergerLibrary::reinitArray()` | method | `unknown_return_t` **slot** | none | [591](../../source-files/591-MergerLibrary.cpp.md) |
-| `0x1009f4e50` | `scoremerger::MergerLibrary::getTargetSlotFromSourceSlot(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) |
-| `0x1009f4ec4` | `scoremerger::MergerLibrary::getTargetStaffFromSourceStaff(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) |
-| `0x1009f4f34` | `scoremerger::MergerLibrary::getTargetStaffFromSourceSlot(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) |
-| `0x1009f4fa4` | `scoremerger::MergerLibrary::getSlotFromStaff(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) |
-| `0x1009f5030` | `scoremerger::MergerLibrary::getStaffFromSlot(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) |
-| `0x1009f50bc` | `scoremerger::MergerLibrary::shiftTargetSlots(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) |
-| `0x1009f512c` | `scoremerger::MergerLibrary::updateSourceStaffInDataBase(int, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) |
-| `0x1009f5294` | `scoremerger::MergerLibrary::updateTargetEnclosingGlobalGroups(UniversalInstrumentProperty*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) |
-| `0x1009f53a8` | `scoremerger::MergerLibrary::updateTargetNextGlobalGroupsOfSameFamily(UniversalInstrumentProperty*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) |
-| `0x1009f5574` | `scoremerger::MergerLibrary::insertSlotFromSourceToMerger(int, int, bool, scoremerger::MergerLibraryItem*&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) |
-| `0x1009f5ad8` | `scoremerger::MergerLibrary::appendLibraryItem(scoremerger::MergerLibraryItem const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) |
-| `0x1009f5e0c` | `scoremerger::MergerLibrary::getSourceMeasNum() const` | method | `unknown_return_t` **slot** | none | [591](../../source-files/591-MergerLibrary.cpp.md) |
-| `0x1009f5e48` | `scoremerger::MergerLibrary::getTargetMeasNum() const` | method | `unknown_return_t` **slot** | none | [591](../../source-files/591-MergerLibrary.cpp.md) |
-| `0x1009f5e84` | `scoremerger::MergerLibrary::getSourceFirstMeasureInMerger() const` | method | `unknown_return_t` **slot** | none | [591](../../source-files/591-MergerLibrary.cpp.md) |
-| `0x1009f5efc` | `scoremerger::MergerLibrary::getSourceLastMeasureInMerger() const` | method | `unknown_return_t` **slot** | none | [591](../../source-files/591-MergerLibrary.cpp.md) |
-| `0x1009f5f98` | `scoremerger::MergerLibrary::getSourceMeasureFromMerger(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) |
-| `0x1009f5fc4` | `scoremerger::MergerLibrary::getMergerMeasureNum()` | method | `unknown_return_t` **slot** | none | [591](../../source-files/591-MergerLibrary.cpp.md) |
-| `0x1009f602c` | `scoremerger::MergerLibrary::getMergerMeasureFromSource(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) |
-| `0x1009f6064` | `scoremerger::MergerLibrary::getMergerMeasureFromTarget(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) |
-| `0x1009f612c` | `scoremerger::MergerLibrary::getMergerSystemIDfromSource(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) |
-| `0x1009f6148` | `scoremerger::MergerLibrary::getFirstMeasFromMergerSystem(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) |
-| `0x1009f61c0` | `scoremerger::MergerLibrary::getSourceRegionInMerger() const` | method | `unknown_return_t` **slot** | none | [591](../../source-files/591-MergerLibrary.cpp.md) |
-| `0x1009f6210` | `scoremerger::MergerLibrary::getSourceRegionUntilEndInMerger() const` | method | `unknown_return_t` **slot** | none | [591](../../source-files/591-MergerLibrary.cpp.md) |
-| `0x1009f6280` | `scoremerger::MergerLibrary::getMergerSystemFromMeas(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) |
-| `0x1009f6350` | `scoremerger::MergerLibrary::getSourceFirstPageInMerger()` | method | `unknown_return_t` **slot** | none | [591](../../source-files/591-MergerLibrary.cpp.md) |
-| `0x1009f6360` | `scoremerger::MergerLibrary::getMergerPageFromSource(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) |
-| `0x1009f6380` | `scoremerger::MergerLibrary::getMergerPageFromTarget(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) |
-| `0x1009f63b8` | `scoremerger::MergerLibrary::getItemLibrarySize()` | method | `unknown_return_t` **slot** | none | [591](../../source-files/591-MergerLibrary.cpp.md) |
-| `0x1009f63d4` | `scoremerger::MergerLibrary::getLibraryItem(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) |
-| `0x1009f63e4` | `scoremerger::MergerLibrary::getLibraryItemFromSourceID(int, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) |
-| `0x1009f6434` | `scoremerger::MergerLibrary::getLibraryItemFromSourceID(int, unsigned int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) |
-| `0x1009f6498` | `scoremerger::MergerLibrary::getLibraryItemFromUniqueIDandType(long long, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) |
-| `0x1009f64e8` | `scoremerger::MergerLibrary::getLibraryItemFromTargetID(int, unsigned int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) |
-| `0x1009f654c` | `scoremerger::MergerLibrary::compareSourceAndTargetLibrary(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) |
-| `0x1009f6780` | `scoremerger::MergerLibrary::getTargetIDfromSourceID(int, unsigned int, int*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) |
-| `0x1009f67f8` | `scoremerger::MergerLibrary::retrieveAllMeasAssignmentsFromSource(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) |
-| `0x1009f69a8` | `scoremerger::MergerLibrary::retrieveMultipleInciRecordsFromSource(long long, int, int, unsigned int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) |
-| `0x1009f7178` | `scoremerger::MergerLibrary::retrieveExprStaffLists(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) |
-| `0x1009f7310` | `scoremerger::MergerLibrary::retrieveAllMultipleInciRecords(short, unsigned int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) |
-| `0x1009f75b0` | `scoremerger::MergerLibrary::linkSourceAndTargetItem(scoremerger::MergerLibraryItem*, short, bool, unsigned int, short*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) |
-| `0x1009f79a0` | `scoremerger::MergerLibrary::retrievePercussionMap(scoremerger::MergerLibraryItem&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) |
-| `0x1009f7b9c` | `scoremerger::MergerLibrary::retrieveRepeatTextAndEnclosure(scoremerger::MergerLibraryItem&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) |
-| `0x1009f7d18` | `scoremerger::MergerLibrary::retrieveScoreLibrary(short, unsigned int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) |
-| `0x1009f9a30` | `scoremerger::MergerLibrary::retrieveFullTextBlock(short, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) |
-| `0x1009f9b4c` | `scoremerger::MergerLibrary::guessInstrumentLinkage(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1009f4b8c` | `scoremerger::MergerLibrary::MergerLibrary(scoremerger::ScoreMergerWrapper const&)` | constructor | none | `a1` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f4c2c` | `scoremerger::MergerLibrary::~MergerLibrary()` | destructor | none | none | [591](../../source-files/591-MergerLibrary.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f4c8c` | `scoremerger::MergerLibrary::operator=(scoremerger::MergerLibrary const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f4da8` | `scoremerger::MergerLibrary::reinitArray()` | method | `unknown_return_t` **slot** | none | [591](../../source-files/591-MergerLibrary.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f4e50` | `scoremerger::MergerLibrary::getTargetSlotFromSourceSlot(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f4ec4` | `scoremerger::MergerLibrary::getTargetStaffFromSourceStaff(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f4f34` | `scoremerger::MergerLibrary::getTargetStaffFromSourceSlot(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f4fa4` | `scoremerger::MergerLibrary::getSlotFromStaff(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f5030` | `scoremerger::MergerLibrary::getStaffFromSlot(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f50bc` | `scoremerger::MergerLibrary::shiftTargetSlots(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f512c` | `scoremerger::MergerLibrary::updateSourceStaffInDataBase(int, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f5294` | `scoremerger::MergerLibrary::updateTargetEnclosingGlobalGroups(UniversalInstrumentProperty*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f53a8` | `scoremerger::MergerLibrary::updateTargetNextGlobalGroupsOfSameFamily(UniversalInstrumentProperty*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f5574` | `scoremerger::MergerLibrary::insertSlotFromSourceToMerger(int, int, bool, scoremerger::MergerLibraryItem*&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f5ad8` | `scoremerger::MergerLibrary::appendLibraryItem(scoremerger::MergerLibraryItem const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f5e0c` | `scoremerger::MergerLibrary::getSourceMeasNum() const` | method | `unknown_return_t` **slot** | none | [591](../../source-files/591-MergerLibrary.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f5e48` | `scoremerger::MergerLibrary::getTargetMeasNum() const` | method | `unknown_return_t` **slot** | none | [591](../../source-files/591-MergerLibrary.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f5e84` | `scoremerger::MergerLibrary::getSourceFirstMeasureInMerger() const` | method | `unknown_return_t` **slot** | none | [591](../../source-files/591-MergerLibrary.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f5efc` | `scoremerger::MergerLibrary::getSourceLastMeasureInMerger() const` | method | `unknown_return_t` **slot** | none | [591](../../source-files/591-MergerLibrary.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f5f98` | `scoremerger::MergerLibrary::getSourceMeasureFromMerger(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f5fc4` | `scoremerger::MergerLibrary::getMergerMeasureNum()` | method | `unknown_return_t` **slot** | none | [591](../../source-files/591-MergerLibrary.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f602c` | `scoremerger::MergerLibrary::getMergerMeasureFromSource(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f6064` | `scoremerger::MergerLibrary::getMergerMeasureFromTarget(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f612c` | `scoremerger::MergerLibrary::getMergerSystemIDfromSource(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f6148` | `scoremerger::MergerLibrary::getFirstMeasFromMergerSystem(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f61c0` | `scoremerger::MergerLibrary::getSourceRegionInMerger() const` | method | `unknown_return_t` **slot** | none | [591](../../source-files/591-MergerLibrary.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f6210` | `scoremerger::MergerLibrary::getSourceRegionUntilEndInMerger() const` | method | `unknown_return_t` **slot** | none | [591](../../source-files/591-MergerLibrary.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f6280` | `scoremerger::MergerLibrary::getMergerSystemFromMeas(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f6350` | `scoremerger::MergerLibrary::getSourceFirstPageInMerger()` | method | `unknown_return_t` **slot** | none | [591](../../source-files/591-MergerLibrary.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f6360` | `scoremerger::MergerLibrary::getMergerPageFromSource(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f6380` | `scoremerger::MergerLibrary::getMergerPageFromTarget(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f63b8` | `scoremerger::MergerLibrary::getItemLibrarySize()` | method | `unknown_return_t` **slot** | none | [591](../../source-files/591-MergerLibrary.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f63d4` | `scoremerger::MergerLibrary::getLibraryItem(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f63e4` | `scoremerger::MergerLibrary::getLibraryItemFromSourceID(int, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f6434` | `scoremerger::MergerLibrary::getLibraryItemFromSourceID(int, unsigned int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f6498` | `scoremerger::MergerLibrary::getLibraryItemFromUniqueIDandType(long long, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f64e8` | `scoremerger::MergerLibrary::getLibraryItemFromTargetID(int, unsigned int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f654c` | `scoremerger::MergerLibrary::compareSourceAndTargetLibrary(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f6780` | `scoremerger::MergerLibrary::getTargetIDfromSourceID(int, unsigned int, int*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f67f8` | `scoremerger::MergerLibrary::retrieveAllMeasAssignmentsFromSource(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f69a8` | `scoremerger::MergerLibrary::retrieveMultipleInciRecordsFromSource(long long, int, int, unsigned int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f7178` | `scoremerger::MergerLibrary::retrieveExprStaffLists(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f7310` | `scoremerger::MergerLibrary::retrieveAllMultipleInciRecords(short, unsigned int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f75b0` | `scoremerger::MergerLibrary::linkSourceAndTargetItem(scoremerger::MergerLibraryItem*, short, bool, unsigned int, short*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f79a0` | `scoremerger::MergerLibrary::retrievePercussionMap(scoremerger::MergerLibraryItem&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f7b9c` | `scoremerger::MergerLibrary::retrieveRepeatTextAndEnclosure(scoremerger::MergerLibraryItem&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f7d18` | `scoremerger::MergerLibrary::retrieveScoreLibrary(short, unsigned int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f9a30` | `scoremerger::MergerLibrary::retrieveFullTextBlock(short, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f9b4c` | `scoremerger::MergerLibrary::guessInstrumentLinkage(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [591](../../source-files/591-MergerLibrary.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:591` |
 
 <a id="header"></a>
 

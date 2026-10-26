@@ -1,10 +1,14 @@
 # `fcdlg::WizardChooseInstrumentsPage`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 40, destructor 3, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 400 bytes | |
 | Polymorphic | yes: vtable `0x102903920`, 85 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCWizardPage` (public) | typeinfo |
@@ -126,50 +130,50 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100858dcc` | `fcdlg::WizardChooseInstrumentsPage::WizardChooseInstrumentsPage(unsigned int, FinINIFile&)` | constructor | none | `a1`, `a2` **slots** | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) |
-| `0x100858ee8` | `fcdlg::WizardChooseInstrumentsPage::~WizardChooseInstrumentsPage()` | destructor | none | none | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) |
-| `0x100858f68` | `fcdlg::WizardChooseInstrumentsPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) |
-| `0x100858f6c` | `fcdlg::WizardChooseInstrumentsPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) |
-| `0x100859068` | `fcdlg::WizardChooseInstrumentsPage::OnSetupWizSaveEnsemble()` | method | `unknown_return_t` **slot** | none | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) |
-| `0x1008590c4` | `fcdlg::WizardChooseInstrumentsPage::OnSetupWizDeleteEnsemble()` | method | `unknown_return_t` **slot** | none | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) |
-| `0x10085931c` | `fcdlg::WizardChooseInstrumentsPage::OnSelchangeSetupWizEnsemble()` | method | `unknown_return_t` **slot** | none | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) |
-| `0x10085940c` | `fcdlg::WizardChooseInstrumentsPage::OnSetupRemovepart()` | method | `unknown_return_t` **slot** | none | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) |
-| `0x1008595bc` | `fcdlg::WizardChooseInstrumentsPage::OnSetupAddpart()` | method | `unknown_return_t` **slot** | none | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) |
-| `0x10085990c` | `fcdlg::WizardChooseInstrumentsPage::OnSetupMoveUpArrow()` | method | `unknown_return_t` **slot** | none | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) |
-| `0x100859ad0` | `fcdlg::WizardChooseInstrumentsPage::OnSetupMoveDownArrow()` | method | `unknown_return_t` **slot** | none | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) |
-| `0x100859c78` | `fcdlg::WizardChooseInstrumentsPage::OnSelchangeSetupGroupsList()` | method | `unknown_return_t` **slot** | none | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) |
-| `0x100859cd4` | `fcdlg::WizardChooseInstrumentsPage::OnSelchangeSetupPartsList()` | method | `unknown_return_t` **slot** | none | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) |
-| `0x100859d60` | `fcdlg::WizardChooseInstrumentsPage::OnSelchangeSetupScoreorder()` | method | `unknown_return_t` **slot** | none | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) |
-| `0x100859dec` | `fcdlg::WizardChooseInstrumentsPage::OnSelchangeSetupFilter()` | method | `unknown_return_t` **slot** | none | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) |
-| `0x100859e38` | `fcdlg::WizardChooseInstrumentsPage::BuildGroupList(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) |
-| `0x10085a0e4` | `fcdlg::WizardChooseInstrumentsPage::BuildPartsList(short, short, short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) |
-| `0x10085a4c4` | `fcdlg::WizardChooseInstrumentsPage::SetEnsembleDirty(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) |
-| `0x10085a4e8` | `fcdlg::WizardChooseInstrumentsPage::InsertPartIntoScore(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) |
-| `0x10085a628` | `fcdlg::WizardChooseInstrumentsPage::OnAddSpacing()` | method | `unknown_return_t` **slot** | none | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) |
-| `0x10085a73c` | `fcdlg::WizardChooseInstrumentsPage::DoesEnsembleNameExist(bool, std::__1::vector<FinUString, std::__1::allocator<FinUString>> const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) |
-| `0x10085a970` | `fcdlg::WizardChooseInstrumentsPage::SaveEnsembleAs(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) |
-| `0x10085ac1c` | `fcdlg::WizardChooseInstrumentsPage::WriteEnsembleData()` | method | `unknown_return_t` **slot** | none | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) |
-| `0x10085af24` | `fcdlg::WizardChooseInstrumentsPage::SetEnsemblePopupSelection(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) |
-| `0x10085afa8` | `fcdlg::WizardChooseInstrumentsPage::GetEnsembleInstruments(FinString&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) |
-| `0x10085b108` | `fcdlg::WizardChooseInstrumentsPage::SetSelectedPartsForEnsemble()` | method | `unknown_return_t` **slot** | none | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) |
-| `0x10085b414` | `fcdlg::WizardChooseInstrumentsPage::PromptEnsembleSave(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) |
-| `0x10085b4f0` | `fcdlg::WizardChooseInstrumentsPage::LoadEnsembleData()` | method | `unknown_return_t` **slot** | none | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) |
-| `0x10085bb08` | `fcdlg::WizardChooseInstrumentsPage::InsertPartInEnsemble(int, int&, int&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) |
-| `0x10085bb80` | `fcdlg::WizardChooseInstrumentsPage::SortScoreList()` | method | `unknown_return_t` **slot** | none | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) |
-| `0x10085bd64` | `fcdlg::WizardChooseInstrumentsPage::SetControlValues(bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) |
-| `0x10085bf90` | `fcdlg::WizardChooseInstrumentsPage::SetScoreOrder()` | method | `unknown_return_t` **slot** | none | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) |
-| `0x10085c00c` | `fcdlg::WizardChooseInstrumentsPage::BuildFilterPopup()` | method | `unknown_return_t` **slot** | none | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) |
-| `0x10085c12c` | `fcdlg::WizardChooseInstrumentsPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) |
-| `0x10085c158` | `fcdlg::WizardChooseInstrumentsPage::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) |
-| `0x10085c1d8` | `fcdlg::WizardChooseInstrumentsPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) |
-| `0x10085c2a4` | `fcdlg::WizardChooseInstrumentsPage::SaveInstrumentFilterAndUninitPopup()` | method | `unknown_return_t` **slot** | none | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) |
-| `0x10085c310` | `fcdlg::WizardChooseInstrumentsPage::OnWizardFinish()` | method | `unknown_return_t` **slot** | none | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) |
-| `0x10085c330` | `fcdlg::WizardChooseInstrumentsPage::OnCancel()` | method | `unknown_return_t` **slot** | none | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) |
-| `0x10085c338` | `fcdlg::WizardChooseInstrumentsPage::LoadScoreOrderPopup()` | method | `unknown_return_t` **slot** | none | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) |
-| `0x10085c42c` | `fcdlg::WizardChooseInstrumentsPage::EnableScoreListItems()` | method | `unknown_return_t` **slot** | none | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) |
-| `0x10085c574` | `fcdlg::WizardChooseInstrumentsPage::OnWizardNext()` | method | `unknown_return_t` **slot** | none | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100858dcc` | `fcdlg::WizardChooseInstrumentsPage::WizardChooseInstrumentsPage(unsigned int, FinINIFile&)` | constructor | none | `a1`, `a2` **slots** | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:511` |
+| `0x100858ee8` | `fcdlg::WizardChooseInstrumentsPage::~WizardChooseInstrumentsPage()` | destructor | none | none | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:511` |
+| `0x100858f68` | `fcdlg::WizardChooseInstrumentsPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:511` |
+| `0x100858f6c` | `fcdlg::WizardChooseInstrumentsPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:511` |
+| `0x100859068` | `fcdlg::WizardChooseInstrumentsPage::OnSetupWizSaveEnsemble()` | method | `unknown_return_t` **slot** | none | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:511` |
+| `0x1008590c4` | `fcdlg::WizardChooseInstrumentsPage::OnSetupWizDeleteEnsemble()` | method | `unknown_return_t` **slot** | none | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:511` |
+| `0x10085931c` | `fcdlg::WizardChooseInstrumentsPage::OnSelchangeSetupWizEnsemble()` | method | `unknown_return_t` **slot** | none | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:511` |
+| `0x10085940c` | `fcdlg::WizardChooseInstrumentsPage::OnSetupRemovepart()` | method | `unknown_return_t` **slot** | none | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:511` |
+| `0x1008595bc` | `fcdlg::WizardChooseInstrumentsPage::OnSetupAddpart()` | method | `unknown_return_t` **slot** | none | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:511` |
+| `0x10085990c` | `fcdlg::WizardChooseInstrumentsPage::OnSetupMoveUpArrow()` | method | `unknown_return_t` **slot** | none | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:511` |
+| `0x100859ad0` | `fcdlg::WizardChooseInstrumentsPage::OnSetupMoveDownArrow()` | method | `unknown_return_t` **slot** | none | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:511` |
+| `0x100859c78` | `fcdlg::WizardChooseInstrumentsPage::OnSelchangeSetupGroupsList()` | method | `unknown_return_t` **slot** | none | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:511` |
+| `0x100859cd4` | `fcdlg::WizardChooseInstrumentsPage::OnSelchangeSetupPartsList()` | method | `unknown_return_t` **slot** | none | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:511` |
+| `0x100859d60` | `fcdlg::WizardChooseInstrumentsPage::OnSelchangeSetupScoreorder()` | method | `unknown_return_t` **slot** | none | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:511` |
+| `0x100859dec` | `fcdlg::WizardChooseInstrumentsPage::OnSelchangeSetupFilter()` | method | `unknown_return_t` **slot** | none | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:511` |
+| `0x100859e38` | `fcdlg::WizardChooseInstrumentsPage::BuildGroupList(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:511` |
+| `0x10085a0e4` | `fcdlg::WizardChooseInstrumentsPage::BuildPartsList(short, short, short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:511` |
+| `0x10085a4c4` | `fcdlg::WizardChooseInstrumentsPage::SetEnsembleDirty(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:511` |
+| `0x10085a4e8` | `fcdlg::WizardChooseInstrumentsPage::InsertPartIntoScore(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:511` |
+| `0x10085a628` | `fcdlg::WizardChooseInstrumentsPage::OnAddSpacing()` | method | `unknown_return_t` **slot** | none | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:511` |
+| `0x10085a73c` | `fcdlg::WizardChooseInstrumentsPage::DoesEnsembleNameExist(bool, std::__1::vector<FinUString, std::__1::allocator<FinUString>> const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:511` |
+| `0x10085a970` | `fcdlg::WizardChooseInstrumentsPage::SaveEnsembleAs(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:511` |
+| `0x10085ac1c` | `fcdlg::WizardChooseInstrumentsPage::WriteEnsembleData()` | method | `unknown_return_t` **slot** | none | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:511` |
+| `0x10085af24` | `fcdlg::WizardChooseInstrumentsPage::SetEnsemblePopupSelection(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:511` |
+| `0x10085afa8` | `fcdlg::WizardChooseInstrumentsPage::GetEnsembleInstruments(FinString&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:511` |
+| `0x10085b108` | `fcdlg::WizardChooseInstrumentsPage::SetSelectedPartsForEnsemble()` | method | `unknown_return_t` **slot** | none | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:511` |
+| `0x10085b414` | `fcdlg::WizardChooseInstrumentsPage::PromptEnsembleSave(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:511` |
+| `0x10085b4f0` | `fcdlg::WizardChooseInstrumentsPage::LoadEnsembleData()` | method | `unknown_return_t` **slot** | none | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:511` |
+| `0x10085bb08` | `fcdlg::WizardChooseInstrumentsPage::InsertPartInEnsemble(int, int&, int&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:511` |
+| `0x10085bb80` | `fcdlg::WizardChooseInstrumentsPage::SortScoreList()` | method | `unknown_return_t` **slot** | none | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:511` |
+| `0x10085bd64` | `fcdlg::WizardChooseInstrumentsPage::SetControlValues(bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:511` |
+| `0x10085bf90` | `fcdlg::WizardChooseInstrumentsPage::SetScoreOrder()` | method | `unknown_return_t` **slot** | none | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:511` |
+| `0x10085c00c` | `fcdlg::WizardChooseInstrumentsPage::BuildFilterPopup()` | method | `unknown_return_t` **slot** | none | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:511` |
+| `0x10085c12c` | `fcdlg::WizardChooseInstrumentsPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:511` |
+| `0x10085c158` | `fcdlg::WizardChooseInstrumentsPage::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:511` |
+| `0x10085c1d8` | `fcdlg::WizardChooseInstrumentsPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:511` |
+| `0x10085c2a4` | `fcdlg::WizardChooseInstrumentsPage::SaveInstrumentFilterAndUninitPopup()` | method | `unknown_return_t` **slot** | none | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:511` |
+| `0x10085c310` | `fcdlg::WizardChooseInstrumentsPage::OnWizardFinish()` | method | `unknown_return_t` **slot** | none | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:511` |
+| `0x10085c330` | `fcdlg::WizardChooseInstrumentsPage::OnCancel()` | method | `unknown_return_t` **slot** | none | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:511` |
+| `0x10085c338` | `fcdlg::WizardChooseInstrumentsPage::LoadScoreOrderPopup()` | method | `unknown_return_t` **slot** | none | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:511` |
+| `0x10085c42c` | `fcdlg::WizardChooseInstrumentsPage::EnableScoreListItems()` | method | `unknown_return_t` **slot** | none | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:511` |
+| `0x10085c574` | `fcdlg::WizardChooseInstrumentsPage::OnWizardNext()` | method | `unknown_return_t` **slot** | none | [511](../../source-files/511-RealizedInstalledFontLegacy.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:511` |
 
 ## Static members
 

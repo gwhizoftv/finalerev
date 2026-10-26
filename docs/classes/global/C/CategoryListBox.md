@@ -1,10 +1,14 @@
 # `CategoryListBox`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 5 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 44 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -25,13 +29,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1002bf330` | `CategoryListBox::Init(EDLG, short, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [149](../../../source-files/149-CategoryDesignerDlg.cpp.md) |
-| `0x1002bf398` | `CategoryListBox::SetSelectionByID(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [149](../../../source-files/149-CategoryDesignerDlg.cpp.md) |
-| `0x1002bfaec` | `CategoryListBox::GetCurrentSelection(MarkingCategory&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [149](../../../source-files/149-CategoryDesignerDlg.cpp.md) |
-| `0x1002bfde0` | `CategoryListBox::GetSelectionID() const` | method | `unknown_return_t` **slot** | none | [149](../../../source-files/149-CategoryDesignerDlg.cpp.md) |
-| `0x1002bfe10` | `CategoryListBox::UpdateCategories()` | method | `unknown_return_t` **slot** | none | [149](../../../source-files/149-CategoryDesignerDlg.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1002bf330` | `CategoryListBox::Init(EDLG, short, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [149](../../../source-files/149-CategoryDesignerDlg.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:149` |
+| `0x1002bf398` | `CategoryListBox::SetSelectionByID(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [149](../../../source-files/149-CategoryDesignerDlg.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:149` |
+| `0x1002bfaec` | `CategoryListBox::GetCurrentSelection(MarkingCategory&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [149](../../../source-files/149-CategoryDesignerDlg.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:149` |
+| `0x1002bfde0` | `CategoryListBox::GetSelectionID() const` | method | `unknown_return_t` **slot** | none | [149](../../../source-files/149-CategoryDesignerDlg.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:149` |
+| `0x1002bfe10` | `CategoryListBox::UpdateCategories()` | method | `unknown_return_t` **slot** | none | [149](../../../source-files/149-CategoryDesignerDlg.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:149` |
 
 <a id="header"></a>
 

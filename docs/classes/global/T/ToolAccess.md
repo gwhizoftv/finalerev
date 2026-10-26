@@ -1,10 +1,14 @@
 # `ToolAccess`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 17, destructor 1, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 88 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -37,27 +41,27 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100008ee0` | `ToolAccess::~ToolAccess()` | destructor | none | none | [2](../../../source-files/002-findata.cpp.md) |
-| `0x10000b4bc` | `ToolAccess::ToolAccess()` | constructor | none | none | [2](../../../source-files/002-findata.cpp.md) |
-| `0x100087be8` | `ToolAccess::SetOpenedToolID(ftool::FINTOOLID)` | method | `unknown_return_t` **slot** | `a1` **slots** | [30](../../../source-files/030-MusicDocumentManager.cpp.md) |
-| `0x100087c00` | `ToolAccess::GetToolInfoMessage(ftool::FINTOOLID)` | method | `unknown_return_t` **slot** | `a1` **slots** | [30](../../../source-files/030-MusicDocumentManager.cpp.md) |
-| `0x100087c7c` | `ToolAccess::SetToolInfoInMessageBar()` | method | `unknown_return_t` **slot** | none | [30](../../../source-files/030-MusicDocumentManager.cpp.md) |
-| `0x100087cd4` | `ToolAccess::HidePalettesIfVisible()` | method | `unknown_return_t` **slot** | none | [30](../../../source-files/030-MusicDocumentManager.cpp.md) |
-| `0x100087ed0` | `ToolAccess::ShowPalettesIfVisible()` | method | `unknown_return_t` **slot** | none | [30](../../../source-files/030-MusicDocumentManager.cpp.md) |
-| `0x100087fd4` | `ToolAccess::ShouldPaletteBeShowing(NSWindow const*) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [30](../../../source-files/030-MusicDocumentManager.cpp.md) |
-| `0x1000880c8` | `ToolAccess::SetCurrentToolSetID(ToolSetID)` | method | `unknown_return_t` **slot** | `a1` **slots** | [30](../../../source-files/030-MusicDocumentManager.cpp.md) |
-| `0x100088124` | `ToolAccess::SetMainToolPaletteShowing(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [30](../../../source-files/030-MusicDocumentManager.cpp.md) |
-| `0x100088184` | `ToolAccess::SetSimpleEntryPaletteShowing(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [30](../../../source-files/030-MusicDocumentManager.cpp.md) |
-| `0x1000881e4` | `ToolAccess::SetSimpleEntryRestPaletteShowing(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [30](../../../source-files/030-MusicDocumentManager.cpp.md) |
-| `0x100088244` | `ToolAccess::SetSmartShapePaletteShowing(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [30](../../../source-files/030-MusicDocumentManager.cpp.md) |
-| `0x1000882a4` | `ToolAccess::SetSpecialToolPaletteShowing(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [30](../../../source-files/030-MusicDocumentManager.cpp.md) |
-| `0x100088304` | `ToolAccess::OpenCurrentTool(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [30](../../../source-files/030-MusicDocumentManager.cpp.md) |
-| `0x1000883a8` | `ToolAccess::CloseCurrentTool(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [30](../../../source-files/030-MusicDocumentManager.cpp.md) |
-| `0x1000883f4` | `ToolAccess::SetCurrentTool(ftool::FINTOOLID, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [30](../../../source-files/030-MusicDocumentManager.cpp.md) |
-| `0x1000885f8` | `ToolAccess::UseLargeToolIcons()` | method | `unknown_return_t` **slot** | none | [30](../../../source-files/030-MusicDocumentManager.cpp.md) |
-| `0x100088630` | `ToolAccess::SetUseLargeToolIcons(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [30](../../../source-files/030-MusicDocumentManager.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100008ee0` | `ToolAccess::~ToolAccess()` | destructor | none | none | [2](../../../source-files/002-findata.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x10000b4bc` | `ToolAccess::ToolAccess()` | constructor | none | none | [2](../../../source-files/002-findata.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100087be8` | `ToolAccess::SetOpenedToolID(ftool::FINTOOLID)` | method | `unknown_return_t` **slot** | `a1` **slots** | [30](../../../source-files/030-MusicDocumentManager.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:30` |
+| `0x100087c00` | `ToolAccess::GetToolInfoMessage(ftool::FINTOOLID)` | method | `unknown_return_t` **slot** | `a1` **slots** | [30](../../../source-files/030-MusicDocumentManager.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:30` |
+| `0x100087c7c` | `ToolAccess::SetToolInfoInMessageBar()` | method | `unknown_return_t` **slot** | none | [30](../../../source-files/030-MusicDocumentManager.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:30` |
+| `0x100087cd4` | `ToolAccess::HidePalettesIfVisible()` | method | `unknown_return_t` **slot** | none | [30](../../../source-files/030-MusicDocumentManager.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:30` |
+| `0x100087ed0` | `ToolAccess::ShowPalettesIfVisible()` | method | `unknown_return_t` **slot** | none | [30](../../../source-files/030-MusicDocumentManager.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:30` |
+| `0x100087fd4` | `ToolAccess::ShouldPaletteBeShowing(NSWindow const*) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [30](../../../source-files/030-MusicDocumentManager.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:30` |
+| `0x1000880c8` | `ToolAccess::SetCurrentToolSetID(ToolSetID)` | method | `unknown_return_t` **slot** | `a1` **slots** | [30](../../../source-files/030-MusicDocumentManager.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:30` |
+| `0x100088124` | `ToolAccess::SetMainToolPaletteShowing(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [30](../../../source-files/030-MusicDocumentManager.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:30` |
+| `0x100088184` | `ToolAccess::SetSimpleEntryPaletteShowing(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [30](../../../source-files/030-MusicDocumentManager.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:30` |
+| `0x1000881e4` | `ToolAccess::SetSimpleEntryRestPaletteShowing(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [30](../../../source-files/030-MusicDocumentManager.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:30` |
+| `0x100088244` | `ToolAccess::SetSmartShapePaletteShowing(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [30](../../../source-files/030-MusicDocumentManager.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:30` |
+| `0x1000882a4` | `ToolAccess::SetSpecialToolPaletteShowing(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [30](../../../source-files/030-MusicDocumentManager.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:30` |
+| `0x100088304` | `ToolAccess::OpenCurrentTool(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [30](../../../source-files/030-MusicDocumentManager.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:30` |
+| `0x1000883a8` | `ToolAccess::CloseCurrentTool(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [30](../../../source-files/030-MusicDocumentManager.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:30` |
+| `0x1000883f4` | `ToolAccess::SetCurrentTool(ftool::FINTOOLID, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [30](../../../source-files/030-MusicDocumentManager.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:30` |
+| `0x1000885f8` | `ToolAccess::UseLargeToolIcons()` | method | `unknown_return_t` **slot** | none | [30](../../../source-files/030-MusicDocumentManager.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:30` |
+| `0x100088630` | `ToolAccess::SetUseLargeToolIcons(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [30](../../../source-files/030-MusicDocumentManager.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:30` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `MachineID`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 6, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 16 bytes | |
 | Polymorphic | yes: vtable `0x1028db1c0`, 4 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -33,15 +37,15 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10013ab50` | `MachineID::~MachineID()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100252698` | `MachineID::Create(unsigned char const*, unsigned long)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [132](../../../source-files/132-VirtualInstrumentHost.cpp.md) |
-| `0x100252748` | `MachineID::EncodeData(std::__1::array<unsigned char, 5ul> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [132](../../../source-files/132-VirtualInstrumentHost.cpp.md) |
-| `0x1002527e4` | `MachineID::CreateDefault()` | method | `unknown_return_t` **slot** | none | [132](../../../source-files/132-VirtualInstrumentHost.cpp.md) |
-| `0x100252844` | `MachineID::GetRawData(unsigned char*, unsigned long) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [132](../../../source-files/132-VirtualInstrumentHost.cpp.md) |
-| `0x10025289c` | `MachineID::DecodeData(std::__1::array<unsigned char, 5ul>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [132](../../../source-files/132-VirtualInstrumentHost.cpp.md) |
-| `0x100252980` | `MachineID::ConformRawData(unsigned char const*, unsigned long)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [132](../../../source-files/132-VirtualInstrumentHost.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10013ab50` | `MachineID::~MachineID()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce), [TinyXML](../../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x100252698` | `MachineID::Create(unsigned char const*, unsigned long)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [132](../../../source-files/132-VirtualInstrumentHost.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:132` |
+| `0x100252748` | `MachineID::EncodeData(std::__1::array<unsigned char, 5ul> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [132](../../../source-files/132-VirtualInstrumentHost.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:132` |
+| `0x1002527e4` | `MachineID::CreateDefault()` | method | `unknown_return_t` **slot** | none | [132](../../../source-files/132-VirtualInstrumentHost.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:132` |
+| `0x100252844` | `MachineID::GetRawData(unsigned char*, unsigned long) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [132](../../../source-files/132-VirtualInstrumentHost.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:132` |
+| `0x10025289c` | `MachineID::DecodeData(std::__1::array<unsigned char, 5ul>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [132](../../../source-files/132-VirtualInstrumentHost.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:132` |
+| `0x100252980` | `MachineID::ConformRawData(unsigned char const*, unsigned long)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [132](../../../source-files/132-VirtualInstrumentHost.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:132` |
 
 <a id="header"></a>
 

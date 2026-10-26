@@ -1,10 +1,14 @@
 # `FrozenSplit`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 15, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 106 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -42,24 +46,24 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10036597c` | `FrozenSplit::GetFrozenSplitSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [201](../../../source-files/201-FrozenSplitMarkup.cpp.md) |
-| `0x1003659c0` | `FrozenSplit::SetPreSplitMeas(FrozenSplit&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [201](../../../source-files/201-FrozenSplitMarkup.cpp.md) |
-| `0x1003659ec` | `FrozenSplit::SetPreSplitWidth(FrozenSplit&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [201](../../../source-files/201-FrozenSplitMarkup.cpp.md) |
-| `0x100365a18` | `FrozenSplit::SetPostSplitMeas(FrozenSplit&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [201](../../../source-files/201-FrozenSplitMarkup.cpp.md) |
-| `0x100365a44` | `FrozenSplit::SetPostSplitStart(FrozenSplit&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [201](../../../source-files/201-FrozenSplitMarkup.cpp.md) |
-| `0x100365a70` | `FrozenSplit::SetPostSplitWidth(FrozenSplit&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [201](../../../source-files/201-FrozenSplitMarkup.cpp.md) |
-| `0x100365a9c` | `FrozenSplit::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [201](../../../source-files/201-FrozenSplitMarkup.cpp.md) |
-| `0x100365cd4` | `FrozenSplit::CreateFrozenSplit(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [201](../../../source-files/201-FrozenSplitMarkup.cpp.md) |
-| `0x100365dfc` | `FrozenSplit::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [201](../../../source-files/201-FrozenSplitMarkup.cpp.md) |
-| `0x100365e48` | `FrozenSplit::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [201](../../../source-files/201-FrozenSplitMarkup.cpp.md) |
-| `0x1006ea574` | `FrozenSplit::LoadFrozenSplit(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [410](../../../source-files/410-DRAWSTAV.CPP.md) |
-| `0x1006ea58c` | `FrozenSplit::FrozenSplit(short, short)` | constructor | none | `a1`, `a2` **slots** | [410](../../../source-files/410-DRAWSTAV.CPP.md) |
-| `0x1006ea5e4` | `FrozenSplit::LoadFrozenSplit(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [410](../../../source-files/410-DRAWSTAV.CPP.md) |
-| `0x1006ea608` | `FrozenSplit::SaveFrozenSplit(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [410](../../../source-files/410-DRAWSTAV.CPP.md) |
-| `0x1006ea628` | `FrozenSplit::SaveFrozenSplit(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [410](../../../source-files/410-DRAWSTAV.CPP.md) |
-| `0x1006ea63c` | `FrozenSplit::DeleteFrozenSplit(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [410](../../../source-files/410-DRAWSTAV.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10036597c` | `FrozenSplit::GetFrozenSplitSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [201](../../../source-files/201-FrozenSplitMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:201` |
+| `0x1003659c0` | `FrozenSplit::SetPreSplitMeas(FrozenSplit&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [201](../../../source-files/201-FrozenSplitMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:201` |
+| `0x1003659ec` | `FrozenSplit::SetPreSplitWidth(FrozenSplit&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [201](../../../source-files/201-FrozenSplitMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:201` |
+| `0x100365a18` | `FrozenSplit::SetPostSplitMeas(FrozenSplit&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [201](../../../source-files/201-FrozenSplitMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:201` |
+| `0x100365a44` | `FrozenSplit::SetPostSplitStart(FrozenSplit&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [201](../../../source-files/201-FrozenSplitMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:201` |
+| `0x100365a70` | `FrozenSplit::SetPostSplitWidth(FrozenSplit&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [201](../../../source-files/201-FrozenSplitMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:201` |
+| `0x100365a9c` | `FrozenSplit::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [201](../../../source-files/201-FrozenSplitMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:201` |
+| `0x100365cd4` | `FrozenSplit::CreateFrozenSplit(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [201](../../../source-files/201-FrozenSplitMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:201` |
+| `0x100365dfc` | `FrozenSplit::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [201](../../../source-files/201-FrozenSplitMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:201` |
+| `0x100365e48` | `FrozenSplit::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [201](../../../source-files/201-FrozenSplitMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:201` |
+| `0x1006ea574` | `FrozenSplit::LoadFrozenSplit(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [410](../../../source-files/410-DRAWSTAV.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:410` |
+| `0x1006ea58c` | `FrozenSplit::FrozenSplit(short, short)` | constructor | none | `a1`, `a2` **slots** | [410](../../../source-files/410-DRAWSTAV.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:410` |
+| `0x1006ea5e4` | `FrozenSplit::LoadFrozenSplit(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [410](../../../source-files/410-DRAWSTAV.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:410` |
+| `0x1006ea608` | `FrozenSplit::SaveFrozenSplit(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [410](../../../source-files/410-DRAWSTAV.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:410` |
+| `0x1006ea628` | `FrozenSplit::SaveFrozenSplit(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [410](../../../source-files/410-DRAWSTAV.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:410` |
+| `0x1006ea63c` | `FrozenSplit::DeleteFrozenSplit(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [410](../../../source-files/410-DRAWSTAV.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:410` |
 
 ## Static members
 

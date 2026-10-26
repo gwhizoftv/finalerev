@@ -1,10 +1,14 @@
 # `DynString`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 26, operator 13, constructor 6, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 26 bytes | |
 | Polymorphic | yes: vtable `0x1028dba50`, 2 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -33,52 +37,52 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100267c10` | `DynString::DynString()` | constructor | none | none | [140](../../../source-files/140-DynString.cpp.md) |
-| `0x100267c58` | `DynString::~DynString()` | destructor | none | none | [140](../../../source-files/140-DynString.cpp.md) |
-| `0x100267c90` | `DynString::DynString(DynString const&)` | constructor | none | `a1` **slots** | [140](../../../source-files/140-DynString.cpp.md) |
-| `0x100267d08` | `DynString::DynString(int)` | constructor | none | `a1` **slots** | [140](../../../source-files/140-DynString.cpp.md) |
-| `0x100267d78` | `DynString::getLength() const` | method | `unknown_return_t` **slot** | none | [140](../../../source-files/140-DynString.cpp.md) |
-| `0x100267d80` | `DynString::DynString(FinString const&)` | constructor | none | `a1` **slots** | [140](../../../source-files/140-DynString.cpp.md) |
-| `0x100267e88` | `DynString::operator=(DynString const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [140](../../../source-files/140-DynString.cpp.md) |
-| `0x100267f04` | `DynString::operator=(char const*)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [140](../../../source-files/140-DynString.cpp.md) |
-| `0x100267f8c` | `DynString::operator=(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [140](../../../source-files/140-DynString.cpp.md) |
-| `0x100267fa0` | `DynString::operator=(int)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [140](../../../source-files/140-DynString.cpp.md) |
-| `0x100267ff0` | `DynString::operator=(FinString const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [140](../../../source-files/140-DynString.cpp.md) |
-| `0x1002680b8` | `DynString::operator!() const` | operator | `unknown_return_t` **slot** | none | [140](../../../source-files/140-DynString.cpp.md) |
-| `0x1002680c8` | `DynString::operator==(DynString const&) const` | operator | `unknown_return_t` **slot** | `a1` **slots** | [140](../../../source-files/140-DynString.cpp.md) |
-| `0x1002680ec` | `DynString::operator==(char const*) const` | operator | `unknown_return_t` **slot** | `a1` **slots** | [140](../../../source-files/140-DynString.cpp.md) |
-| `0x10026810c` | `DynString::operator!=(char const*) const` | operator | `unknown_return_t` **slot** | `a1` **slots** | [140](../../../source-files/140-DynString.cpp.md) |
-| `0x10026812c` | `DynString::operator[](unsigned int)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [140](../../../source-files/140-DynString.cpp.md) |
-| `0x100268144` | `DynString::operator+(char const*)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [140](../../../source-files/140-DynString.cpp.md) |
-| `0x1002681b4` | `DynString::operator+=(DynString const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [140](../../../source-files/140-DynString.cpp.md) |
-| `0x10026827c` | `DynString::operator+=(char const*)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [140](../../../source-files/140-DynString.cpp.md) |
-| `0x1002684d0` | `DynString::getString()` | method | `unknown_return_t` **slot** | none | [140](../../../source-files/140-DynString.cpp.md) |
-| `0x1002684d8` | `DynString::getString() const` | method | `unknown_return_t` **slot** | none | [140](../../../source-files/140-DynString.cpp.md) |
-| `0x1002684e0` | `DynString::reinit(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [140](../../../source-files/140-DynString.cpp.md) |
-| `0x100268548` | `DynString::include(char const*) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [140](../../../source-files/140-DynString.cpp.md) |
-| `0x100268568` | `DynString::getEssentialLength() const` | method | `unknown_return_t` **slot** | none | [140](../../../source-files/140-DynString.cpp.md) |
-| `0x1002685fc` | `DynString::makeLowerCase()` | method | `unknown_return_t` **slot** | none | [140](../../../source-files/140-DynString.cpp.md) |
-| `0x10026864c` | `DynString::isShiftJIS(unsigned long) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [140](../../../source-files/140-DynString.cpp.md) |
-| `0x100268728` | `DynString::isShiftJIS() const` | method | `unknown_return_t` **slot** | none | [140](../../../source-files/140-DynString.cpp.md) |
-| `0x1002687c0` | `DynString::convertIdeographicSpacetoSpace()` | method | `unknown_return_t` **slot** | none | [140](../../../source-files/140-DynString.cpp.md) |
-| `0x10026881c` | `DynString::normalize(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [140](../../../source-files/140-DynString.cpp.md) |
-| `0x100268bb4` | `DynString::findExpressionAndReplace(DynString const&, DynString const&, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [140](../../../source-files/140-DynString.cpp.md) |
-| `0x100268e6c` | `DynString::makeRough()` | method | `unknown_return_t` **slot** | none | [140](../../../source-files/140-DynString.cpp.md) |
-| `0x100269188` | `DynString::getUnstyledString() const` | method | `unknown_return_t` **slot** | none | [140](../../../source-files/140-DynString.cpp.md) |
-| `0x100269360` | `DynString::makeRoughForDisplay()` | method | `unknown_return_t` **slot** | none | [140](../../../source-files/140-DynString.cpp.md) |
-| `0x1002694d4` | `DynString::removeSpaceDotsDashesAndMakeLowerCase(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [140](../../../source-files/140-DynString.cpp.md) |
-| `0x1002695e4` | `DynString::clearStartSpaces()` | method | `unknown_return_t` **slot** | none | [140](../../../source-files/140-DynString.cpp.md) |
-| `0x10026963c` | `DynString::extractFileNameInPath(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [140](../../../source-files/140-DynString.cpp.md) |
-| `0x100269748` | `DynString::replaceExpression(DynString const&, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [140](../../../source-files/140-DynString.cpp.md) |
-| `0x100269934` | `DynString::find(DynString const&, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [140](../../../source-files/140-DynString.cpp.md) |
-| `0x100269940` | `DynString::findKeyword(DynString const&, short, int*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [140](../../../source-files/140-DynString.cpp.md) |
-| `0x100269b40` | `DynString::getExpression(short, char) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [140](../../../source-files/140-DynString.cpp.md) |
-| `0x100269ce8` | `DynString::getSharpExpression(DynString const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [140](../../../source-files/140-DynString.cpp.md) |
-| `0x100269e40` | `DynString::getPositiveIntegerRange(int*, int*) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [140](../../../source-files/140-DynString.cpp.md) |
-| `0x100269efc` | `DynString::shortToString(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [140](../../../source-files/140-DynString.cpp.md) |
-| `0x100269f8c` | `DynString::GetFinString() const` | method | `unknown_return_t` **slot** | none | [140](../../../source-files/140-DynString.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100267c10` | `DynString::DynString()` | constructor | none | none | [140](../../../source-files/140-DynString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:140` |
+| `0x100267c58` | `DynString::~DynString()` | destructor | none | none | [140](../../../source-files/140-DynString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:140` |
+| `0x100267c90` | `DynString::DynString(DynString const&)` | constructor | none | `a1` **slots** | [140](../../../source-files/140-DynString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:140` |
+| `0x100267d08` | `DynString::DynString(int)` | constructor | none | `a1` **slots** | [140](../../../source-files/140-DynString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:140` |
+| `0x100267d78` | `DynString::getLength() const` | method | `unknown_return_t` **slot** | none | [140](../../../source-files/140-DynString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:140` |
+| `0x100267d80` | `DynString::DynString(FinString const&)` | constructor | none | `a1` **slots** | [140](../../../source-files/140-DynString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:140` |
+| `0x100267e88` | `DynString::operator=(DynString const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [140](../../../source-files/140-DynString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:140` |
+| `0x100267f04` | `DynString::operator=(char const*)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [140](../../../source-files/140-DynString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:140` |
+| `0x100267f8c` | `DynString::operator=(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [140](../../../source-files/140-DynString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:140` |
+| `0x100267fa0` | `DynString::operator=(int)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [140](../../../source-files/140-DynString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:140` |
+| `0x100267ff0` | `DynString::operator=(FinString const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [140](../../../source-files/140-DynString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:140` |
+| `0x1002680b8` | `DynString::operator!() const` | operator | `unknown_return_t` **slot** | none | [140](../../../source-files/140-DynString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:140` |
+| `0x1002680c8` | `DynString::operator==(DynString const&) const` | operator | `unknown_return_t` **slot** | `a1` **slots** | [140](../../../source-files/140-DynString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:140` |
+| `0x1002680ec` | `DynString::operator==(char const*) const` | operator | `unknown_return_t` **slot** | `a1` **slots** | [140](../../../source-files/140-DynString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:140` |
+| `0x10026810c` | `DynString::operator!=(char const*) const` | operator | `unknown_return_t` **slot** | `a1` **slots** | [140](../../../source-files/140-DynString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:140` |
+| `0x10026812c` | `DynString::operator[](unsigned int)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [140](../../../source-files/140-DynString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:140` |
+| `0x100268144` | `DynString::operator+(char const*)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [140](../../../source-files/140-DynString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:140` |
+| `0x1002681b4` | `DynString::operator+=(DynString const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [140](../../../source-files/140-DynString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:140` |
+| `0x10026827c` | `DynString::operator+=(char const*)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [140](../../../source-files/140-DynString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:140` |
+| `0x1002684d0` | `DynString::getString()` | method | `unknown_return_t` **slot** | none | [140](../../../source-files/140-DynString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:140` |
+| `0x1002684d8` | `DynString::getString() const` | method | `unknown_return_t` **slot** | none | [140](../../../source-files/140-DynString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:140` |
+| `0x1002684e0` | `DynString::reinit(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [140](../../../source-files/140-DynString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:140` |
+| `0x100268548` | `DynString::include(char const*) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [140](../../../source-files/140-DynString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:140` |
+| `0x100268568` | `DynString::getEssentialLength() const` | method | `unknown_return_t` **slot** | none | [140](../../../source-files/140-DynString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:140` |
+| `0x1002685fc` | `DynString::makeLowerCase()` | method | `unknown_return_t` **slot** | none | [140](../../../source-files/140-DynString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:140` |
+| `0x10026864c` | `DynString::isShiftJIS(unsigned long) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [140](../../../source-files/140-DynString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:140` |
+| `0x100268728` | `DynString::isShiftJIS() const` | method | `unknown_return_t` **slot** | none | [140](../../../source-files/140-DynString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:140` |
+| `0x1002687c0` | `DynString::convertIdeographicSpacetoSpace()` | method | `unknown_return_t` **slot** | none | [140](../../../source-files/140-DynString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:140` |
+| `0x10026881c` | `DynString::normalize(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [140](../../../source-files/140-DynString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:140` |
+| `0x100268bb4` | `DynString::findExpressionAndReplace(DynString const&, DynString const&, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [140](../../../source-files/140-DynString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:140` |
+| `0x100268e6c` | `DynString::makeRough()` | method | `unknown_return_t` **slot** | none | [140](../../../source-files/140-DynString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:140` |
+| `0x100269188` | `DynString::getUnstyledString() const` | method | `unknown_return_t` **slot** | none | [140](../../../source-files/140-DynString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:140` |
+| `0x100269360` | `DynString::makeRoughForDisplay()` | method | `unknown_return_t` **slot** | none | [140](../../../source-files/140-DynString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:140` |
+| `0x1002694d4` | `DynString::removeSpaceDotsDashesAndMakeLowerCase(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [140](../../../source-files/140-DynString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:140` |
+| `0x1002695e4` | `DynString::clearStartSpaces()` | method | `unknown_return_t` **slot** | none | [140](../../../source-files/140-DynString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:140` |
+| `0x10026963c` | `DynString::extractFileNameInPath(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [140](../../../source-files/140-DynString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:140` |
+| `0x100269748` | `DynString::replaceExpression(DynString const&, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [140](../../../source-files/140-DynString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:140` |
+| `0x100269934` | `DynString::find(DynString const&, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [140](../../../source-files/140-DynString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:140` |
+| `0x100269940` | `DynString::findKeyword(DynString const&, short, int*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [140](../../../source-files/140-DynString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:140` |
+| `0x100269b40` | `DynString::getExpression(short, char) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [140](../../../source-files/140-DynString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:140` |
+| `0x100269ce8` | `DynString::getSharpExpression(DynString const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [140](../../../source-files/140-DynString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:140` |
+| `0x100269e40` | `DynString::getPositiveIntegerRange(int*, int*) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [140](../../../source-files/140-DynString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:140` |
+| `0x100269efc` | `DynString::shortToString(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [140](../../../source-files/140-DynString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:140` |
+| `0x100269f8c` | `DynString::GetFinString() const` | method | `unknown_return_t` **slot** | none | [140](../../../source-files/140-DynString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:140` |
 
 ## Static members
 

@@ -1,10 +1,14 @@
 # `fcdlg::FCWordExtensionDlg`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 12, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028f5b70`, 78 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinaleDialog` (public) | typeinfo |
@@ -101,21 +105,21 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10017eaf8` | `fcdlg::FCWordExtensionDlg::~FCWordExtensionDlg()` | destructor | none | none | [87](../../source-files/087-FRETITEMSDIALOG.CPP.md) |
-| `0x100644360` | `fcdlg::FCWordExtensionDlg::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [366](../../source-files/366-LyricsOptionsPage.cpp.md) |
-| `0x100644364` | `fcdlg::FCWordExtensionDlg::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [366](../../source-files/366-LyricsOptionsPage.cpp.md) |
-| `0x100644400` | `fcdlg::FCWordExtensionDlg::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [366](../../source-files/366-LyricsOptionsPage.cpp.md) |
-| `0x10064442c` | `fcdlg::FCWordExtensionDlg::SaveGlobalConnectStyles()` | method | `unknown_return_t` **slot** | none | [366](../../source-files/366-LyricsOptionsPage.cpp.md) |
-| `0x10064451c` | `fcdlg::FCWordExtensionDlg::InstallSettings()` | method | `unknown_return_t` **slot** | none | [366](../../source-files/366-LyricsOptionsPage.cpp.md) |
-| `0x1006446d8` | `fcdlg::FCWordExtensionDlg::OnOK()` | method | `unknown_return_t` **slot** | none | [366](../../source-files/366-LyricsOptionsPage.cpp.md) |
-| `0x100644740` | `fcdlg::FCWordExtensionDlg::ExtractSettings()` | method | `unknown_return_t` **slot** | none | [366](../../source-files/366-LyricsOptionsPage.cpp.md) |
-| `0x10064489c` | `fcdlg::FCWordExtensionDlg::OnCancel()` | method | `unknown_return_t` **slot** | none | [366](../../source-files/366-LyricsOptionsPage.cpp.md) |
-| `0x100644904` | `fcdlg::FCWordExtensionDlg::RestoreGlobalConnectStyles()` | method | `unknown_return_t` **slot** | none | [366](../../source-files/366-LyricsOptionsPage.cpp.md) |
-| `0x1006449f0` | `fcdlg::FCWordExtensionDlg::OnClickSmartWextCB()` | method | `unknown_return_t` **slot** | none | [366](../../source-files/366-LyricsOptionsPage.cpp.md) |
-| `0x100644bcc` | `fcdlg::FCWordExtensionDlg::OnClickWextNoteheadRB()` | method | `unknown_return_t` **slot** | none | [366](../../source-files/366-LyricsOptionsPage.cpp.md) |
-| `0x100644c74` | `fcdlg::FCWordExtensionDlg::OnClickWextDurationRB()` | method | `unknown_return_t` **slot** | none | [366](../../source-files/366-LyricsOptionsPage.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10017eaf8` | `fcdlg::FCWordExtensionDlg::~FCWordExtensionDlg()` | destructor | none | none | [87](../../source-files/087-FRETITEMSDIALOG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:87` |
+| `0x100644360` | `fcdlg::FCWordExtensionDlg::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [366](../../source-files/366-LyricsOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:366` |
+| `0x100644364` | `fcdlg::FCWordExtensionDlg::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [366](../../source-files/366-LyricsOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:366` |
+| `0x100644400` | `fcdlg::FCWordExtensionDlg::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [366](../../source-files/366-LyricsOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:366` |
+| `0x10064442c` | `fcdlg::FCWordExtensionDlg::SaveGlobalConnectStyles()` | method | `unknown_return_t` **slot** | none | [366](../../source-files/366-LyricsOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:366` |
+| `0x10064451c` | `fcdlg::FCWordExtensionDlg::InstallSettings()` | method | `unknown_return_t` **slot** | none | [366](../../source-files/366-LyricsOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:366` |
+| `0x1006446d8` | `fcdlg::FCWordExtensionDlg::OnOK()` | method | `unknown_return_t` **slot** | none | [366](../../source-files/366-LyricsOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:366` |
+| `0x100644740` | `fcdlg::FCWordExtensionDlg::ExtractSettings()` | method | `unknown_return_t` **slot** | none | [366](../../source-files/366-LyricsOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:366` |
+| `0x10064489c` | `fcdlg::FCWordExtensionDlg::OnCancel()` | method | `unknown_return_t` **slot** | none | [366](../../source-files/366-LyricsOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:366` |
+| `0x100644904` | `fcdlg::FCWordExtensionDlg::RestoreGlobalConnectStyles()` | method | `unknown_return_t` **slot** | none | [366](../../source-files/366-LyricsOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:366` |
+| `0x1006449f0` | `fcdlg::FCWordExtensionDlg::OnClickSmartWextCB()` | method | `unknown_return_t` **slot** | none | [366](../../source-files/366-LyricsOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:366` |
+| `0x100644bcc` | `fcdlg::FCWordExtensionDlg::OnClickWextNoteheadRB()` | method | `unknown_return_t` **slot** | none | [366](../../source-files/366-LyricsOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:366` |
+| `0x100644c74` | `fcdlg::FCWordExtensionDlg::OnClickWextDurationRB()` | method | `unknown_return_t` **slot** | none | [366](../../source-files/366-LyricsOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:366` |
 
 <a id="header"></a>
 

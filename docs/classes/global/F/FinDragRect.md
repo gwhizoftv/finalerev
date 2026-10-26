@@ -1,10 +1,14 @@
 # `FinDragRect`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 6, destructor 2, constructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 245 bytes | |
 | Polymorphic | yes: vtable `0x1028e9f08`, 13 slots in its first group | decoded vtable |
 | Base classes | `FinDragger` (public) | typeinfo |
@@ -48,16 +52,16 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100161b00` | `FinDragRect::~FinDragRect()` | destructor | none | none | [78](../../../source-files/078-IMRKROTS.CPP.md) |
-| `0x10044a168` | `FinDragRect::FinDragRect(EHPOINT const&, bool)` | constructor | none | `a1`, `a2` **slots** | [254](../../../source-files/254-PanBehavior.cpp.md) |
-| `0x10044a25c` | `FinDragRect::UpdateStartDrag()` | method | `unknown_return_t` **slot** | none | [254](../../../source-files/254-PanBehavior.cpp.md) |
-| `0x10044a2b0` | `FinDragRect::DrawDragRect()` | method | `unknown_return_t` **slot** | none | [254](../../../source-files/254-PanBehavior.cpp.md) |
-| `0x10044a37c` | `FinDragRect::TrackMouse(EHPOINT const&, TConstrainCode, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [254](../../../source-files/254-PanBehavior.cpp.md) |
-| `0x10044a3e0` | `FinDragRect::UpdateTrackMouseCallback()` | method | `unknown_return_t` **slot** | none | [254](../../../source-files/254-PanBehavior.cpp.md) |
-| `0x10044a46c` | `FinDragRect::UpdateEndDrag()` | method | `unknown_return_t` **slot** | none | [254](../../../source-files/254-PanBehavior.cpp.md) |
-| `0x10044a4a4` | `FinDragRect::NeedsInitialBackgroundDrawn()` | method | `unknown_return_t` **slot** | none | [254](../../../source-files/254-PanBehavior.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100161b00` | `FinDragRect::~FinDragRect()` | destructor | none | none | [78](../../../source-files/078-IMRKROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:78` |
+| `0x10044a168` | `FinDragRect::FinDragRect(EHPOINT const&, bool)` | constructor | none | `a1`, `a2` **slots** | [254](../../../source-files/254-PanBehavior.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:254` |
+| `0x10044a25c` | `FinDragRect::UpdateStartDrag()` | method | `unknown_return_t` **slot** | none | [254](../../../source-files/254-PanBehavior.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:254` |
+| `0x10044a2b0` | `FinDragRect::DrawDragRect()` | method | `unknown_return_t` **slot** | none | [254](../../../source-files/254-PanBehavior.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:254` |
+| `0x10044a37c` | `FinDragRect::TrackMouse(EHPOINT const&, TConstrainCode, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [254](../../../source-files/254-PanBehavior.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:254` |
+| `0x10044a3e0` | `FinDragRect::UpdateTrackMouseCallback()` | method | `unknown_return_t` **slot** | none | [254](../../../source-files/254-PanBehavior.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:254` |
+| `0x10044a46c` | `FinDragRect::UpdateEndDrag()` | method | `unknown_return_t` **slot** | none | [254](../../../source-files/254-PanBehavior.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:254` |
+| `0x10044a4a4` | `FinDragRect::NeedsInitialBackgroundDrawn()` | method | `unknown_return_t` **slot** | none | [254](../../../source-files/254-PanBehavior.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:254` |
 
 <a id="header"></a>
 

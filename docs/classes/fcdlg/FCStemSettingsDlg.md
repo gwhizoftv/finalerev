@@ -1,10 +1,14 @@
 # `fcdlg::FCStemSettingsDlg`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 11, destructor 2, constructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 164 bytes | |
 | Polymorphic | yes: vtable `0x1028da050`, 75 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinaleDialog` (public) | typeinfo |
@@ -115,21 +119,21 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10017eaf8` | `fcdlg::FCStemSettingsDlg::~FCStemSettingsDlg()` | destructor | none | none | [87](../../source-files/087-FRETITEMSDIALOG.CPP.md) |
-| `0x100228a8c` | `fcdlg::FCStemSettingsDlg::FCStemSettingsDlg(EWND)` | constructor | none | `a1` **slots** | [127](../../source-files/127-TGF.CPP.md) |
-| `0x100228af4` | `fcdlg::FCStemSettingsDlg::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [127](../../source-files/127-TGF.CPP.md) |
-| `0x100228d54` | `fcdlg::FCStemSettingsDlg::OnSelchangeUnits()` | method | `unknown_return_t` **slot** | none | [127](../../source-files/127-TGF.CPP.md) |
-| `0x100228d84` | `fcdlg::FCStemSettingsDlg::Init(StaffSpec const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [127](../../source-files/127-TGF.CPP.md) |
-| `0x100228df4` | `fcdlg::FCStemSettingsDlg::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [127](../../source-files/127-TGF.CPP.md) |
-| `0x100228f4c` | `fcdlg::FCStemSettingsDlg::UpdateStartBitmaps()` | method | `unknown_return_t` **slot** | none | [127](../../source-files/127-TGF.CPP.md) |
-| `0x100228fd0` | `fcdlg::FCStemSettingsDlg::UpdateEditControls()` | method | `unknown_return_t` **slot** | none | [127](../../source-files/127-TGF.CPP.md) |
-| `0x10022908c` | `fcdlg::FCStemSettingsDlg::UpdateDependencies()` | method | `unknown_return_t` **slot** | none | [127](../../source-files/127-TGF.CPP.md) |
-| `0x1002291a8` | `fcdlg::FCStemSettingsDlg::OnOK()` | method | `unknown_return_t` **slot** | none | [127](../../source-files/127-TGF.CPP.md) |
-| `0x100229270` | `fcdlg::FCStemSettingsDlg::CaptureEditControls()` | method | `unknown_return_t` **slot** | none | [127](../../source-files/127-TGF.CPP.md) |
-| `0x1002293d4` | `fcdlg::FCStemSettingsDlg::OnCancel()` | method | `unknown_return_t` **slot** | none | [127](../../source-files/127-TGF.CPP.md) |
-| `0x100229438` | `fcdlg::FCStemSettingsDlg::GetStemSettings(StaffSpec&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [127](../../source-files/127-TGF.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10017eaf8` | `fcdlg::FCStemSettingsDlg::~FCStemSettingsDlg()` | destructor | none | none | [87](../../source-files/087-FRETITEMSDIALOG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:87` |
+| `0x100228a8c` | `fcdlg::FCStemSettingsDlg::FCStemSettingsDlg(EWND)` | constructor | none | `a1` **slots** | [127](../../source-files/127-TGF.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:127` |
+| `0x100228af4` | `fcdlg::FCStemSettingsDlg::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [127](../../source-files/127-TGF.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:127` |
+| `0x100228d54` | `fcdlg::FCStemSettingsDlg::OnSelchangeUnits()` | method | `unknown_return_t` **slot** | none | [127](../../source-files/127-TGF.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:127` |
+| `0x100228d84` | `fcdlg::FCStemSettingsDlg::Init(StaffSpec const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [127](../../source-files/127-TGF.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:127` |
+| `0x100228df4` | `fcdlg::FCStemSettingsDlg::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [127](../../source-files/127-TGF.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:127` |
+| `0x100228f4c` | `fcdlg::FCStemSettingsDlg::UpdateStartBitmaps()` | method | `unknown_return_t` **slot** | none | [127](../../source-files/127-TGF.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:127` |
+| `0x100228fd0` | `fcdlg::FCStemSettingsDlg::UpdateEditControls()` | method | `unknown_return_t` **slot** | none | [127](../../source-files/127-TGF.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:127` |
+| `0x10022908c` | `fcdlg::FCStemSettingsDlg::UpdateDependencies()` | method | `unknown_return_t` **slot** | none | [127](../../source-files/127-TGF.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:127` |
+| `0x1002291a8` | `fcdlg::FCStemSettingsDlg::OnOK()` | method | `unknown_return_t` **slot** | none | [127](../../source-files/127-TGF.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:127` |
+| `0x100229270` | `fcdlg::FCStemSettingsDlg::CaptureEditControls()` | method | `unknown_return_t` **slot** | none | [127](../../source-files/127-TGF.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:127` |
+| `0x1002293d4` | `fcdlg::FCStemSettingsDlg::OnCancel()` | method | `unknown_return_t` **slot** | none | [127](../../source-files/127-TGF.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:127` |
+| `0x100229438` | `fcdlg::FCStemSettingsDlg::GetStemSettings(StaffSpec&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [127](../../source-files/127-TGF.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:127` |
 
 <a id="header"></a>
 

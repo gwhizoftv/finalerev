@@ -1,10 +1,14 @@
 # `HP_OPTIONS`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 117, constructor 4, operator 3, destructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 106 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -63,132 +67,132 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1001ee460` | `HP_OPTIONS::HP_OPTIONS(unsigned short, unsigned short, short, short, short, short, short, short, short, unsigned short, short, short, short, short, short, unsigned short, unsigned short, short)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9`, `a10`, `a11`, `a12`, `a13`, `a14`, `a15`, `a16`, `a17`, `a18` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001ee4e0` | `HP_OPTIONS::~HP_OPTIONS()` | destructor | none | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001ee4e4` | `HP_OPTIONS::HP_OPTIONS()` | constructor | none | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001ee4f4` | `HP_OPTIONS::HP_OPTIONS(HP_OPTIONS const&)` | constructor | none | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001ee51c` | `HP_OPTIONS::operator==(HP_OPTIONS const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001ee648` | `HP_OPTIONS::operator!=(HP_OPTIONS const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001ee660` | `HP_OPTIONS::operator=(HP_OPTIONS const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001ee68c` | `HP_OPTIONS::Save() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001ee6a4` | `HP_OPTIONS::Load()` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001ee718` | `HP_OPTIONS::CopyOptionsWithoutAHPFlags(HP_OPTIONS const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001ee73c` | `HP_OPTIONS::StyleToIndexMap(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001ee768` | `HP_OPTIONS::ConvertAndSave()` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001ee88c` | `HP_OPTIONS::SetSelectedPreset(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001ee894` | `HP_OPTIONS::SetRhythmicFeel(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001ee89c` | `HP_OPTIONS::GetRhythmicFeel() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001ee8a4` | `HP_OPTIONS::SetRhythmicAccents(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001ee8ac` | `HP_OPTIONS::GetRhythmicAccents() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001ee8b4` | `HP_OPTIONS::SetRubato(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001ee8bc` | `HP_OPTIONS::GetRubato() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001ee8c4` | `HP_OPTIONS::SetReverb(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001ee8cc` | `HP_OPTIONS::GetReverb() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001ee8d4` | `HP_OPTIONS::GetSelectedPreset() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001ee8dc` | `HP_OPTIONS::SetSwing(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001ee8e4` | `HP_OPTIONS::GetSwing() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001ee8ec` | `HP_OPTIONS::IsStyleSwingable(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001ee944` | `HP_OPTIONS::IsInterpretAccRallText() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001ee950` | `HP_OPTIONS::SetInterpretAccRallText(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001ee970` | `HP_OPTIONS::IsInterpretFinalBars() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001ee97c` | `HP_OPTIONS::SetInterpretFinalBars(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001ee99c` | `HP_OPTIONS::IsInterpretFermatas() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001ee9a8` | `HP_OPTIONS::SetInterpretFermatas(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001ee9c8` | `HP_OPTIONS::IsInterpretGlissAndBends() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001ee9d4` | `HP_OPTIONS::SetInterpretGlissAndBends(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001ee9f4` | `HP_OPTIONS::IsInterpretHairpins() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001eea00` | `HP_OPTIONS::SetInterpretHairpins(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001eea20` | `HP_OPTIONS::IsInterpretOrnaments() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001eea2c` | `HP_OPTIONS::SetInterpretOrnaments(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001eea48` | `HP_OPTIONS::IsInterpretSlurs() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001eea54` | `HP_OPTIONS::SetInterpretSlurs(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001eea74` | `HP_OPTIONS::IsPedalMarkings() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001eea80` | `HP_OPTIONS::SetPedalMarkings(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001eeaa0` | `HP_OPTIONS::IsVienneseWaltzFeel() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001eeaac` | `HP_OPTIONS::SetVienneseWaltzFeel(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001eeacc` | `HP_OPTIONS::IsAdjustChordBalance() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001eead8` | `HP_OPTIONS::SetAdjustChordBalance(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001eeaf8` | `HP_OPTIONS::IsAdjustDottedEigth() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001eeb04` | `HP_OPTIONS::SetAdjustDottedEigth(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001eeb24` | `HP_OPTIONS::IsAutomaticExpressivo() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001eeb30` | `HP_OPTIONS::SetAutomaticEspressivo(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001eeb50` | `HP_OPTIONS::IsAdjustLonger() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001eeb5c` | `HP_OPTIONS::SetAdjustLonger(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001eeb7c` | `HP_OPTIONS::IsAutoDetectSolo() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001eeb88` | `HP_OPTIONS::SetAutoDetectSolo(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001eeba8` | `HP_OPTIONS::IsAutomaticPedaling() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001eebb4` | `HP_OPTIONS::SetAutomaticPedaling(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001eebd4` | `HP_OPTIONS::IsDetectAccompaniment() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001eebe0` | `HP_OPTIONS::SetDetectAccompaniment(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001eec00` | `HP_OPTIONS::IsExactDrumRolls() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001eec0c` | `HP_OPTIONS::SetExactDrumRolls(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001eec28` | `HP_OPTIONS::IsInterpretCadences() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001eec34` | `HP_OPTIONS::SetInterpretCadences(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001eec54` | `HP_OPTIONS::IsSoftenBasses() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001eec60` | `HP_OPTIONS::SetSoftenBasses(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001eec80` | `HP_OPTIONS::IsStrumChords() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001eec8c` | `HP_OPTIONS::SetStrumChords(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001eecac` | `HP_OPTIONS::IsBaroqueStyle() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001eecb8` | `HP_OPTIONS::SetBaroqueStyle(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001eecd8` | `HP_OPTIONS::IsEmphasizeShortSyncops() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001eece4` | `HP_OPTIONS::SetEmphasizeShortSyncops(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001eecf8` | `HP_OPTIONS::IsStringHarmonics() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001eed04` | `HP_OPTIONS::SetStringHarmonics(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001eed24` | `HP_OPTIONS::IsAHPClearAHPitems() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001eed30` | `HP_OPTIONS::SetAHPClearAHPitems(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001eed44` | `HP_OPTIONS::IsAHPClearTempos() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001eed50` | `HP_OPTIONS::SetAHPClearTempos(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001eed70` | `HP_OPTIONS::IsAHPClearAllContinuous() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001eed7c` | `HP_OPTIONS::SetAHPClearAllContinuous(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001eed9c` | `HP_OPTIONS::IsAHPClearVelocities() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001eeda8` | `HP_OPTIONS::SetAHPClearVelocities(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001eedc8` | `HP_OPTIONS::IsAHPClearStartStop() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001eedd4` | `HP_OPTIONS::SetAHPClearStartStop(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001eedf4` | `HP_OPTIONS::GetAutoPanning() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001eee00` | `HP_OPTIONS::SetAutoPanning(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001eee20` | `HP_OPTIONS::SetMood(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001eee28` | `HP_OPTIONS::GetMood() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001eee30` | `HP_OPTIONS::SetRawAHPFlag2(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001eee38` | `HP_OPTIONS::GetRawAHPFlag2() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001eee40` | `HP_OPTIONS::telerikLogPresetModified(HPOptionsEnum)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x100400e84` | `HP_OPTIONS::GetHPOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) |
-| `0x100400ec8` | `HP_OPTIONS::SetSelectedPreset(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) |
-| `0x100400f50` | `HP_OPTIONS::SetRhythmicFeel(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) |
-| `0x100400f80` | `HP_OPTIONS::SetRhythmicAccents(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) |
-| `0x100400fb0` | `HP_OPTIONS::SetRubato(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) |
-| `0x100400fe0` | `HP_OPTIONS::SetReverb(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) |
-| `0x100401010` | `HP_OPTIONS::SetSwing(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) |
-| `0x100401040` | `HP_OPTIONS::SetMood(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) |
-| `0x100401070` | `HP_OPTIONS::SetPedalMarkings(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) |
-| `0x100401078` | `HP_OPTIONS::SetInterpretSlurs(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) |
-| `0x100401080` | `HP_OPTIONS::SetInterpretHairpins(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) |
-| `0x100401088` | `HP_OPTIONS::SetInterpretGlissandiAndBends(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) |
-| `0x100401090` | `HP_OPTIONS::SetInterpretAccRallTexts(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) |
-| `0x100401098` | `HP_OPTIONS::SetInterpretFermatas(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) |
-| `0x1004010a0` | `HP_OPTIONS::SetInterpretFinalBars(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) |
-| `0x1004010a8` | `HP_OPTIONS::SetInterpretOrnaments(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) |
-| `0x1004010b0` | `HP_OPTIONS::SetEmphasizeShortSyncops(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) |
-| `0x1004010b8` | `HP_OPTIONS::SetAutomaticPedaling(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) |
-| `0x1004010c0` | `HP_OPTIONS::SetAutomaticPanning(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) |
-| `0x1004010c8` | `HP_OPTIONS::SetStringHarmonics(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) |
-| `0x1004010d0` | `HP_OPTIONS::SetAdjustDottedEighth(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) |
-| `0x1004010d8` | `HP_OPTIONS::SetAdjustLonger(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) |
-| `0x1004010e0` | `HP_OPTIONS::SetBaroqueStyle(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) |
-| `0x1004010e8` | `HP_OPTIONS::SetAutomaticEspressivo(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) |
-| `0x1004010f0` | `HP_OPTIONS::SetDetectAccompaniment(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) |
-| `0x1004010f8` | `HP_OPTIONS::SetAdjustChordBalance(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) |
-| `0x100401100` | `HP_OPTIONS::SetSoftenBasses(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) |
-| `0x100401108` | `HP_OPTIONS::SetAutoDetectSolo(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) |
-| `0x100401110` | `HP_OPTIONS::SetVienneseWaltzFeel(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) |
-| `0x100401118` | `HP_OPTIONS::SetInterpretCadences(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) |
-| `0x100401120` | `HP_OPTIONS::SetStrumChords(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) |
-| `0x100401128` | `HP_OPTIONS::SetExactDrumRolls(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) |
-| `0x100401130` | `HP_OPTIONS::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) |
-| `0x100401bf0` | `HP_OPTIONS::CreateHPOptions(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) |
-| `0x100401d40` | `HP_OPTIONS::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) |
-| `0x100401db8` | `HP_OPTIONS::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1001ee460` | `HP_OPTIONS::HP_OPTIONS(unsigned short, unsigned short, short, short, short, short, short, short, short, unsigned short, short, short, short, short, short, unsigned short, unsigned short, short)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9`, `a10`, `a11`, `a12`, `a13`, `a14`, `a15`, `a16`, `a17`, `a18` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001ee4e0` | `HP_OPTIONS::~HP_OPTIONS()` | destructor | none | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001ee4e4` | `HP_OPTIONS::HP_OPTIONS()` | constructor | none | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001ee4f4` | `HP_OPTIONS::HP_OPTIONS(HP_OPTIONS const&)` | constructor | none | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001ee51c` | `HP_OPTIONS::operator==(HP_OPTIONS const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001ee648` | `HP_OPTIONS::operator!=(HP_OPTIONS const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001ee660` | `HP_OPTIONS::operator=(HP_OPTIONS const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001ee68c` | `HP_OPTIONS::Save() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001ee6a4` | `HP_OPTIONS::Load()` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001ee718` | `HP_OPTIONS::CopyOptionsWithoutAHPFlags(HP_OPTIONS const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001ee73c` | `HP_OPTIONS::StyleToIndexMap(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001ee768` | `HP_OPTIONS::ConvertAndSave()` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001ee88c` | `HP_OPTIONS::SetSelectedPreset(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001ee894` | `HP_OPTIONS::SetRhythmicFeel(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001ee89c` | `HP_OPTIONS::GetRhythmicFeel() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001ee8a4` | `HP_OPTIONS::SetRhythmicAccents(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001ee8ac` | `HP_OPTIONS::GetRhythmicAccents() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001ee8b4` | `HP_OPTIONS::SetRubato(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001ee8bc` | `HP_OPTIONS::GetRubato() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001ee8c4` | `HP_OPTIONS::SetReverb(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001ee8cc` | `HP_OPTIONS::GetReverb() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001ee8d4` | `HP_OPTIONS::GetSelectedPreset() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001ee8dc` | `HP_OPTIONS::SetSwing(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001ee8e4` | `HP_OPTIONS::GetSwing() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001ee8ec` | `HP_OPTIONS::IsStyleSwingable(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001ee944` | `HP_OPTIONS::IsInterpretAccRallText() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001ee950` | `HP_OPTIONS::SetInterpretAccRallText(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001ee970` | `HP_OPTIONS::IsInterpretFinalBars() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001ee97c` | `HP_OPTIONS::SetInterpretFinalBars(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001ee99c` | `HP_OPTIONS::IsInterpretFermatas() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001ee9a8` | `HP_OPTIONS::SetInterpretFermatas(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001ee9c8` | `HP_OPTIONS::IsInterpretGlissAndBends() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001ee9d4` | `HP_OPTIONS::SetInterpretGlissAndBends(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001ee9f4` | `HP_OPTIONS::IsInterpretHairpins() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001eea00` | `HP_OPTIONS::SetInterpretHairpins(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001eea20` | `HP_OPTIONS::IsInterpretOrnaments() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001eea2c` | `HP_OPTIONS::SetInterpretOrnaments(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001eea48` | `HP_OPTIONS::IsInterpretSlurs() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001eea54` | `HP_OPTIONS::SetInterpretSlurs(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001eea74` | `HP_OPTIONS::IsPedalMarkings() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001eea80` | `HP_OPTIONS::SetPedalMarkings(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001eeaa0` | `HP_OPTIONS::IsVienneseWaltzFeel() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001eeaac` | `HP_OPTIONS::SetVienneseWaltzFeel(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001eeacc` | `HP_OPTIONS::IsAdjustChordBalance() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001eead8` | `HP_OPTIONS::SetAdjustChordBalance(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001eeaf8` | `HP_OPTIONS::IsAdjustDottedEigth() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001eeb04` | `HP_OPTIONS::SetAdjustDottedEigth(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001eeb24` | `HP_OPTIONS::IsAutomaticExpressivo() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001eeb30` | `HP_OPTIONS::SetAutomaticEspressivo(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001eeb50` | `HP_OPTIONS::IsAdjustLonger() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001eeb5c` | `HP_OPTIONS::SetAdjustLonger(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001eeb7c` | `HP_OPTIONS::IsAutoDetectSolo() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001eeb88` | `HP_OPTIONS::SetAutoDetectSolo(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001eeba8` | `HP_OPTIONS::IsAutomaticPedaling() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001eebb4` | `HP_OPTIONS::SetAutomaticPedaling(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001eebd4` | `HP_OPTIONS::IsDetectAccompaniment() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001eebe0` | `HP_OPTIONS::SetDetectAccompaniment(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001eec00` | `HP_OPTIONS::IsExactDrumRolls() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001eec0c` | `HP_OPTIONS::SetExactDrumRolls(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001eec28` | `HP_OPTIONS::IsInterpretCadences() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001eec34` | `HP_OPTIONS::SetInterpretCadences(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001eec54` | `HP_OPTIONS::IsSoftenBasses() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001eec60` | `HP_OPTIONS::SetSoftenBasses(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001eec80` | `HP_OPTIONS::IsStrumChords() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001eec8c` | `HP_OPTIONS::SetStrumChords(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001eecac` | `HP_OPTIONS::IsBaroqueStyle() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001eecb8` | `HP_OPTIONS::SetBaroqueStyle(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001eecd8` | `HP_OPTIONS::IsEmphasizeShortSyncops() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001eece4` | `HP_OPTIONS::SetEmphasizeShortSyncops(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001eecf8` | `HP_OPTIONS::IsStringHarmonics() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001eed04` | `HP_OPTIONS::SetStringHarmonics(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001eed24` | `HP_OPTIONS::IsAHPClearAHPitems() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001eed30` | `HP_OPTIONS::SetAHPClearAHPitems(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001eed44` | `HP_OPTIONS::IsAHPClearTempos() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001eed50` | `HP_OPTIONS::SetAHPClearTempos(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001eed70` | `HP_OPTIONS::IsAHPClearAllContinuous() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001eed7c` | `HP_OPTIONS::SetAHPClearAllContinuous(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001eed9c` | `HP_OPTIONS::IsAHPClearVelocities() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001eeda8` | `HP_OPTIONS::SetAHPClearVelocities(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001eedc8` | `HP_OPTIONS::IsAHPClearStartStop() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001eedd4` | `HP_OPTIONS::SetAHPClearStartStop(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001eedf4` | `HP_OPTIONS::GetAutoPanning() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001eee00` | `HP_OPTIONS::SetAutoPanning(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001eee20` | `HP_OPTIONS::SetMood(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001eee28` | `HP_OPTIONS::GetMood() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001eee30` | `HP_OPTIONS::SetRawAHPFlag2(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001eee38` | `HP_OPTIONS::GetRawAHPFlag2() const` | method | `unknown_return_t` **slot** | none | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001eee40` | `HP_OPTIONS::telerikLogPresetModified(HPOptionsEnum)` | method | `unknown_return_t` **slot** | `a1` **slots** | [113](../../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x100400e84` | `HP_OPTIONS::GetHPOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:229` |
+| `0x100400ec8` | `HP_OPTIONS::SetSelectedPreset(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:229` |
+| `0x100400f50` | `HP_OPTIONS::SetRhythmicFeel(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:229` |
+| `0x100400f80` | `HP_OPTIONS::SetRhythmicAccents(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:229` |
+| `0x100400fb0` | `HP_OPTIONS::SetRubato(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:229` |
+| `0x100400fe0` | `HP_OPTIONS::SetReverb(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:229` |
+| `0x100401010` | `HP_OPTIONS::SetSwing(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:229` |
+| `0x100401040` | `HP_OPTIONS::SetMood(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:229` |
+| `0x100401070` | `HP_OPTIONS::SetPedalMarkings(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:229` |
+| `0x100401078` | `HP_OPTIONS::SetInterpretSlurs(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:229` |
+| `0x100401080` | `HP_OPTIONS::SetInterpretHairpins(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:229` |
+| `0x100401088` | `HP_OPTIONS::SetInterpretGlissandiAndBends(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:229` |
+| `0x100401090` | `HP_OPTIONS::SetInterpretAccRallTexts(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:229` |
+| `0x100401098` | `HP_OPTIONS::SetInterpretFermatas(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:229` |
+| `0x1004010a0` | `HP_OPTIONS::SetInterpretFinalBars(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:229` |
+| `0x1004010a8` | `HP_OPTIONS::SetInterpretOrnaments(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:229` |
+| `0x1004010b0` | `HP_OPTIONS::SetEmphasizeShortSyncops(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:229` |
+| `0x1004010b8` | `HP_OPTIONS::SetAutomaticPedaling(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:229` |
+| `0x1004010c0` | `HP_OPTIONS::SetAutomaticPanning(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:229` |
+| `0x1004010c8` | `HP_OPTIONS::SetStringHarmonics(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:229` |
+| `0x1004010d0` | `HP_OPTIONS::SetAdjustDottedEighth(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:229` |
+| `0x1004010d8` | `HP_OPTIONS::SetAdjustLonger(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:229` |
+| `0x1004010e0` | `HP_OPTIONS::SetBaroqueStyle(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:229` |
+| `0x1004010e8` | `HP_OPTIONS::SetAutomaticEspressivo(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:229` |
+| `0x1004010f0` | `HP_OPTIONS::SetDetectAccompaniment(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:229` |
+| `0x1004010f8` | `HP_OPTIONS::SetAdjustChordBalance(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:229` |
+| `0x100401100` | `HP_OPTIONS::SetSoftenBasses(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:229` |
+| `0x100401108` | `HP_OPTIONS::SetAutoDetectSolo(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:229` |
+| `0x100401110` | `HP_OPTIONS::SetVienneseWaltzFeel(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:229` |
+| `0x100401118` | `HP_OPTIONS::SetInterpretCadences(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:229` |
+| `0x100401120` | `HP_OPTIONS::SetStrumChords(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:229` |
+| `0x100401128` | `HP_OPTIONS::SetExactDrumRolls(HP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:229` |
+| `0x100401130` | `HP_OPTIONS::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:229` |
+| `0x100401bf0` | `HP_OPTIONS::CreateHPOptions(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:229` |
+| `0x100401d40` | `HP_OPTIONS::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:229` |
+| `0x100401db8` | `HP_OPTIONS::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [229](../../../source-files/229-HPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:229` |
 
 ## Static members
 

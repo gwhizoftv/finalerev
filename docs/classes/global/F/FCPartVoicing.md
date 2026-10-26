@@ -1,10 +1,14 @@
 # `FCPartVoicing`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 36, constructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 106 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -37,46 +41,46 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10073ad24` | `FCPartVoicing::FCPartVoicing()` | constructor | none | none | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x10073ad30` | `FCPartVoicing::LoadPartVoicing(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x10073ad88` | `FCPartVoicing::FCPartVoicing(short)` | constructor | none | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x10073adec` | `FCPartVoicing::LoadPartVoicing(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x10073ae38` | `FCPartVoicing::SavePartVoicing(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x10073ae80` | `FCPartVoicing::GetVoicingEnabled() const` | method | `unknown_return_t` **slot** | none | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x10073ae8c` | `FCPartVoicing::SetVoicingEnabled(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x10073aeac` | `FCPartVoicing::GetVoicingType() const` | method | `unknown_return_t` **slot** | none | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x10073aeb8` | `FCPartVoicing::SetVoicingType(FCPartVoicing::VOICING_TYPE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x10073aecc` | `FCPartVoicing::GetSingleLayer() const` | method | `unknown_return_t` **slot** | none | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x10073aed4` | `FCPartVoicing::SetSingleLayer(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x10073aedc` | `FCPartVoicing::GetMultiLayer() const` | method | `unknown_return_t` **slot** | none | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x10073aee4` | `FCPartVoicing::SetMultiLayer(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x10073aeec` | `FCPartVoicing::GetRawSingleLayerNoteFlag(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x10073af48` | `FCPartVoicing::GetSingleVoiceType() const` | method | `unknown_return_t` **slot** | none | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x10073af60` | `FCPartVoicing::SetSingleVoiceType(FCPartVoicing::SINGLEVOICE_TYPE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x10073afac` | `FCPartVoicing::SetRawSingleLayerNoteFlag(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x10073b04c` | `FCPartVoicing::GetSingleLayerFromBottom() const` | method | `unknown_return_t` **slot** | none | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x10073b058` | `FCPartVoicing::SetSingleLayerFromBottom(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x10073b078` | `FCPartVoicing::GetSelectSingleNotePassages() const` | method | `unknown_return_t` **slot** | none | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x10073b084` | `FCPartVoicing::SetSelectSingleNotePassages(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x1008b9af0` | `FCPartVoicing::GetFCPartVoicingSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [534](../../../source-files/534-FCPartVoicingMarkup.cpp.md) |
-| `0x1008b9b34` | `FCPartVoicing::SetEnabled(FCPartVoicing&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [534](../../../source-files/534-FCPartVoicingMarkup.cpp.md) |
-| `0x1008b9b3c` | `FCPartVoicing::SetVoicingType(FCPartVoicing&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [534](../../../source-files/534-FCPartVoicingMarkup.cpp.md) |
-| `0x1008b9c18` | `FCPartVoicing::SetSingleVoiceType(FCPartVoicing&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [534](../../../source-files/534-FCPartVoicingMarkup.cpp.md) |
-| `0x1008b9cf4` | `FCPartVoicing::SetSelect1st(FCPartVoicing&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [534](../../../source-files/534-FCPartVoicingMarkup.cpp.md) |
-| `0x1008b9d00` | `FCPartVoicing::SetSelect2nd(FCPartVoicing&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [534](../../../source-files/534-FCPartVoicingMarkup.cpp.md) |
-| `0x1008b9d0c` | `FCPartVoicing::SetSelect3rd(FCPartVoicing&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [534](../../../source-files/534-FCPartVoicingMarkup.cpp.md) |
-| `0x1008b9d18` | `FCPartVoicing::SetSelect4th(FCPartVoicing&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [534](../../../source-files/534-FCPartVoicingMarkup.cpp.md) |
-| `0x1008b9d24` | `FCPartVoicing::SetSelect5th(FCPartVoicing&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [534](../../../source-files/534-FCPartVoicingMarkup.cpp.md) |
-| `0x1008b9d30` | `FCPartVoicing::SetSelectFromBottom(FCPartVoicing&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [534](../../../source-files/534-FCPartVoicingMarkup.cpp.md) |
-| `0x1008b9d38` | `FCPartVoicing::SetSelectSingleNote(FCPartVoicing&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [534](../../../source-files/534-FCPartVoicingMarkup.cpp.md) |
-| `0x1008b9d40` | `FCPartVoicing::SetSingleLayer(FCPartVoicing&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [534](../../../source-files/534-FCPartVoicingMarkup.cpp.md) |
-| `0x1008b9d70` | `FCPartVoicing::SetMultiLayer(FCPartVoicing&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [534](../../../source-files/534-FCPartVoicingMarkup.cpp.md) |
-| `0x1008b9da0` | `FCPartVoicing::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [534](../../../source-files/534-FCPartVoicingMarkup.cpp.md) |
-| `0x1008ba224` | `FCPartVoicing::CreateFCPartVoicing(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [534](../../../source-files/534-FCPartVoicingMarkup.cpp.md) |
-| `0x1008ba370` | `FCPartVoicing::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [534](../../../source-files/534-FCPartVoicingMarkup.cpp.md) |
-| `0x1008ba3d8` | `FCPartVoicing::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [534](../../../source-files/534-FCPartVoicingMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10073ad24` | `FCPartVoicing::FCPartVoicing()` | constructor | none | none | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x10073ad30` | `FCPartVoicing::LoadPartVoicing(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x10073ad88` | `FCPartVoicing::FCPartVoicing(short)` | constructor | none | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x10073adec` | `FCPartVoicing::LoadPartVoicing(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x10073ae38` | `FCPartVoicing::SavePartVoicing(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x10073ae80` | `FCPartVoicing::GetVoicingEnabled() const` | method | `unknown_return_t` **slot** | none | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x10073ae8c` | `FCPartVoicing::SetVoicingEnabled(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x10073aeac` | `FCPartVoicing::GetVoicingType() const` | method | `unknown_return_t` **slot** | none | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x10073aeb8` | `FCPartVoicing::SetVoicingType(FCPartVoicing::VOICING_TYPE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x10073aecc` | `FCPartVoicing::GetSingleLayer() const` | method | `unknown_return_t` **slot** | none | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x10073aed4` | `FCPartVoicing::SetSingleLayer(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x10073aedc` | `FCPartVoicing::GetMultiLayer() const` | method | `unknown_return_t` **slot** | none | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x10073aee4` | `FCPartVoicing::SetMultiLayer(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x10073aeec` | `FCPartVoicing::GetRawSingleLayerNoteFlag(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x10073af48` | `FCPartVoicing::GetSingleVoiceType() const` | method | `unknown_return_t` **slot** | none | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x10073af60` | `FCPartVoicing::SetSingleVoiceType(FCPartVoicing::SINGLEVOICE_TYPE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x10073afac` | `FCPartVoicing::SetRawSingleLayerNoteFlag(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x10073b04c` | `FCPartVoicing::GetSingleLayerFromBottom() const` | method | `unknown_return_t` **slot** | none | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x10073b058` | `FCPartVoicing::SetSingleLayerFromBottom(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x10073b078` | `FCPartVoicing::GetSelectSingleNotePassages() const` | method | `unknown_return_t` **slot** | none | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x10073b084` | `FCPartVoicing::SetSelectSingleNotePassages(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x1008b9af0` | `FCPartVoicing::GetFCPartVoicingSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [534](../../../source-files/534-FCPartVoicingMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:534` |
+| `0x1008b9b34` | `FCPartVoicing::SetEnabled(FCPartVoicing&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [534](../../../source-files/534-FCPartVoicingMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:534` |
+| `0x1008b9b3c` | `FCPartVoicing::SetVoicingType(FCPartVoicing&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [534](../../../source-files/534-FCPartVoicingMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:534` |
+| `0x1008b9c18` | `FCPartVoicing::SetSingleVoiceType(FCPartVoicing&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [534](../../../source-files/534-FCPartVoicingMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:534` |
+| `0x1008b9cf4` | `FCPartVoicing::SetSelect1st(FCPartVoicing&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [534](../../../source-files/534-FCPartVoicingMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:534` |
+| `0x1008b9d00` | `FCPartVoicing::SetSelect2nd(FCPartVoicing&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [534](../../../source-files/534-FCPartVoicingMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:534` |
+| `0x1008b9d0c` | `FCPartVoicing::SetSelect3rd(FCPartVoicing&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [534](../../../source-files/534-FCPartVoicingMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:534` |
+| `0x1008b9d18` | `FCPartVoicing::SetSelect4th(FCPartVoicing&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [534](../../../source-files/534-FCPartVoicingMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:534` |
+| `0x1008b9d24` | `FCPartVoicing::SetSelect5th(FCPartVoicing&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [534](../../../source-files/534-FCPartVoicingMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:534` |
+| `0x1008b9d30` | `FCPartVoicing::SetSelectFromBottom(FCPartVoicing&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [534](../../../source-files/534-FCPartVoicingMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:534` |
+| `0x1008b9d38` | `FCPartVoicing::SetSelectSingleNote(FCPartVoicing&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [534](../../../source-files/534-FCPartVoicingMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:534` |
+| `0x1008b9d40` | `FCPartVoicing::SetSingleLayer(FCPartVoicing&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [534](../../../source-files/534-FCPartVoicingMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:534` |
+| `0x1008b9d70` | `FCPartVoicing::SetMultiLayer(FCPartVoicing&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [534](../../../source-files/534-FCPartVoicingMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:534` |
+| `0x1008b9da0` | `FCPartVoicing::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [534](../../../source-files/534-FCPartVoicingMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:534` |
+| `0x1008ba224` | `FCPartVoicing::CreateFCPartVoicing(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [534](../../../source-files/534-FCPartVoicingMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:534` |
+| `0x1008ba370` | `FCPartVoicing::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [534](../../../source-files/534-FCPartVoicingMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:534` |
+| `0x1008ba3d8` | `FCPartVoicing::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [534](../../../source-files/534-FCPartVoicingMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:534` |
 
 ## Static members
 

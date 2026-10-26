@@ -1,10 +1,14 @@
 # `EDIT_TEXT_INFO`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 1, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 648 bytes (allocation) | `operator new(648)` before its constructor |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -31,10 +35,10 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100a83b8c` | `EDIT_TEXT_INFO::SetupEditTextPaint()` | method | `unknown_return_t` **slot** | none | [615](../../../source-files/615-TBROTS.CPP.md) |
-| `0x100a87bb0` | `EDIT_TEXT_INFO::EDIT_TEXT_INFO(short, short, unsigned short, short, short, bool)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [615](../../../source-files/615-TBROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100a83b8c` | `EDIT_TEXT_INFO::SetupEditTextPaint()` | method | `unknown_return_t` **slot** | none | [615](../../../source-files/615-TBROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:615` |
+| `0x100a87bb0` | `EDIT_TEXT_INFO::EDIT_TEXT_INFO(short, short, unsigned short, short, short, bool)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [615](../../../source-files/615-TBROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:615` |
 
 <a id="header"></a>
 

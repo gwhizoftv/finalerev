@@ -1,10 +1,14 @@
 # `ScoreManagerViewMac`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 13, destructor 3, constructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 40 bytes (allocation) | `operator new(40)` before its constructor |
 | Polymorphic | yes: vtable `0x1028fdc50`, 16 slots in its first group | decoded vtable |
 | Base classes | `ScoreManagerView` (public) | typeinfo |
@@ -39,23 +43,23 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1007683ac` | `ScoreManagerViewMac::ScoreManagerViewMac()` | constructor | none | none | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
-| `0x1007684ac` | `ScoreManagerViewMac::~ScoreManagerViewMac()` | destructor | none | none | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
-| `0x100768588` | `ScoreManagerViewMac::Initialize()` | method | `unknown_return_t` **slot** | none | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
-| `0x10076861c` | `ScoreManagerViewMac::SaveScoreManagerPosition() const` | method | `unknown_return_t` **slot** | none | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
-| `0x1007686cc` | `ScoreManagerViewMac::OnViewReady()` | method | `unknown_return_t` **slot** | none | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
-| `0x1007689c8` | `ScoreManagerViewMac::IsVisible() const` | method | `unknown_return_t` **slot** | none | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
-| `0x100768a64` | `ScoreManagerViewMac::SetVisible(bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
-| `0x100768b70` | `ScoreManagerViewMac::SetActiveTabIndex(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
-| `0x100768c30` | `ScoreManagerViewMac::GetActiveTabIndex() const` | method | `unknown_return_t` **slot** | none | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
-| `0x100768ccc` | `ScoreManagerViewMac::SetScoreManagerRect(EHRECT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
-| `0x100768cfc` | `ScoreManagerViewMac::GetScoreManagerRect() const` | method | `unknown_return_t` **slot** | none | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
-| `0x100768d3c` | `ScoreManagerViewMac::FileInfoView()` | method | `unknown_return_t` **slot** | none | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
-| `0x100768d3c` | `ScoreManagerViewMac::FileInfoView() const` | method | `unknown_return_t` **slot** | none | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
-| `0x100768d44` | `ScoreManagerViewMac::InstrumentsView()` | method | `unknown_return_t` **slot** | none | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
-| `0x100768d44` | `ScoreManagerViewMac::InstrumentsView() const` | method | `unknown_return_t` **slot** | none | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1007683ac` | `ScoreManagerViewMac::ScoreManagerViewMac()` | constructor | none | none | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
+| `0x1007684ac` | `ScoreManagerViewMac::~ScoreManagerViewMac()` | destructor | none | none | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
+| `0x100768588` | `ScoreManagerViewMac::Initialize()` | method | `unknown_return_t` **slot** | none | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
+| `0x10076861c` | `ScoreManagerViewMac::SaveScoreManagerPosition() const` | method | `unknown_return_t` **slot** | none | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
+| `0x1007686cc` | `ScoreManagerViewMac::OnViewReady()` | method | `unknown_return_t` **slot** | none | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
+| `0x1007689c8` | `ScoreManagerViewMac::IsVisible() const` | method | `unknown_return_t` **slot** | none | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
+| `0x100768a64` | `ScoreManagerViewMac::SetVisible(bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
+| `0x100768b70` | `ScoreManagerViewMac::SetActiveTabIndex(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
+| `0x100768c30` | `ScoreManagerViewMac::GetActiveTabIndex() const` | method | `unknown_return_t` **slot** | none | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
+| `0x100768ccc` | `ScoreManagerViewMac::SetScoreManagerRect(EHRECT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
+| `0x100768cfc` | `ScoreManagerViewMac::GetScoreManagerRect() const` | method | `unknown_return_t` **slot** | none | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
+| `0x100768d3c` | `ScoreManagerViewMac::FileInfoView()` | method | `unknown_return_t` **slot** | none | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
+| `0x100768d3c` | `ScoreManagerViewMac::FileInfoView() const` | method | `unknown_return_t` **slot** | none | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
+| `0x100768d44` | `ScoreManagerViewMac::InstrumentsView()` | method | `unknown_return_t` **slot** | none | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
+| `0x100768d44` | `ScoreManagerViewMac::InstrumentsView() const` | method | `unknown_return_t` **slot** | none | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
 
 <a id="header"></a>
 

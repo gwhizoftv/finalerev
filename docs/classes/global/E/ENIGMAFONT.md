@@ -1,10 +1,14 @@
 # `ENIGMAFONT`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 33, constructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 6 bytes (layout) | Objective-C type encoding ([record layout](../../../source-files/record-layouts.md#layout-ENIGMAFONT)) |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -35,42 +39,42 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10027246c` | `ENIGMAFONT::ENIGMAFONT(EFONTIDX)` | constructor | none | `a1` **slots** | [146](../../../source-files/146-EFONT.CPP.md) |
-| `0x10027250c` | `ENIGMAFONT::GetEnigmaFontSpec(EFONTIDX)` | method | `unknown_return_t` **slot** | `a1` **slots** | [146](../../../source-files/146-EFONT.CPP.md) |
-| `0x1002725a4` | `ENIGMAFONT::SetEnigmaFontSpec(EFONTIDX) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [146](../../../source-files/146-EFONT.CPP.md) |
-| `0x10027262c` | `ENIGMAFONT::ReadLibData(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [146](../../../source-files/146-EFONT.CPP.md) |
-| `0x1002726b0` | `ENIGMAFONT::WriteLibData(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [146](../../../source-files/146-EFONT.CPP.md) |
-| `0x100272728` | `ENIGMAFONT::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [146](../../../source-files/146-EFONT.CPP.md) |
-| `0x100272754` | `ENIGMAFONT::ReplaceFont(ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [146](../../../source-files/146-EFONT.CPP.md) |
-| `0x1002727f0` | `ENIGMAFONT::ScaleFont(ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [146](../../../source-files/146-EFONT.CPP.md) |
-| `0x1002728d0` | `ENIGMAFONT::GetEnigmaFontDescription(bool, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [146](../../../source-files/146-EFONT.CPP.md) |
-| `0x100272c44` | `ENIGMAFONT::GetEnigmaFontDescription(TEXT_STYLE_MASK const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [146](../../../source-files/146-EFONT.CPP.md) |
-| `0x1005f9e18` | `ENIGMAFONT::GetEnigmaFontSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) |
-| `0x1005f9e5c` | `ENIGMAFONT::SetFontID(ENIGMAFONT&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) |
-| `0x1005f9e88` | `ENIGMAFONT::SetSize(ENIGMAFONT&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) |
-| `0x1005f9eb4` | `ENIGMAFONT::SetEfx(ENIGMAFONT&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) |
-| `0x1005f9efc` | `ENIGMAFONT::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) |
-| `0x1005fa08c` | `ENIGMAFONT::CreateFromMarkup(MarkupElement const&, ENIGMAFONT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) |
-| `0x1005fa0b8` | `ENIGMAFONT::PopulateFromMarkup(MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) |
-| `0x1005fa0cc` | `ENIGMAFONT::EfxFromMarkup(MarkupElement const&, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) |
-| `0x1005fa100` | `ENIGMAFONT::AddFontChildElementsToMarkup(MarkupElement&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) |
-| `0x1005fa1f0` | `ENIGMAFONT::AddEfxElement(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, MarkupElement&, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) |
-| `0x1005fa3c0` | `ENIGMAFONT::AddFontChildElementsToMarkupIfMaskOn(MarkupElement&, ENIGMAFONT const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) |
-| `0x1005fa4c0` | `ENIGMAFONT::AddEfxElementIfMaskOn(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, MarkupElement&, unsigned short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) |
-| `0x1005fa6ac` | `ENIGMAFONT::CreateMarkupElement(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) |
-| `0x1005fa6f4` | `ENIGMAFONT::CreateMarkupElement(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) |
-| `0x1005fa754` | `ENIGMAFONT::AddToMarkup(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, MarkupElement&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) |
-| `0x1005fa7c8` | `ENIGMAFONT::AddToMarkup(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, MarkupElement&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) |
-| `0x1005fa898` | `ENIGMAFONT::GetEfxSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) |
-| `0x1005fa8dc` | `ENIGMAFONT::SetBold(unsigned short&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) |
-| `0x1005fa8fc` | `ENIGMAFONT::SetItalic(unsigned short&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) |
-| `0x1005fa91c` | `ENIGMAFONT::SetUnderline(unsigned short&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) |
-| `0x1005fa93c` | `ENIGMAFONT::SetStrikeout(unsigned short&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) |
-| `0x1005fa95c` | `ENIGMAFONT::SetAbsolute(unsigned short&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) |
-| `0x1005fa97c` | `ENIGMAFONT::SetHidden(unsigned short&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) |
-| `0x1005fa99c` | `ENIGMAFONT::CreateEfxMap()` | method | `unknown_return_t` **slot** | none | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10027246c` | `ENIGMAFONT::ENIGMAFONT(EFONTIDX)` | constructor | none | `a1` **slots** | [146](../../../source-files/146-EFONT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:146` |
+| `0x10027250c` | `ENIGMAFONT::GetEnigmaFontSpec(EFONTIDX)` | method | `unknown_return_t` **slot** | `a1` **slots** | [146](../../../source-files/146-EFONT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:146` |
+| `0x1002725a4` | `ENIGMAFONT::SetEnigmaFontSpec(EFONTIDX) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [146](../../../source-files/146-EFONT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:146` |
+| `0x10027262c` | `ENIGMAFONT::ReadLibData(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [146](../../../source-files/146-EFONT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:146` |
+| `0x1002726b0` | `ENIGMAFONT::WriteLibData(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [146](../../../source-files/146-EFONT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:146` |
+| `0x100272728` | `ENIGMAFONT::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [146](../../../source-files/146-EFONT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:146` |
+| `0x100272754` | `ENIGMAFONT::ReplaceFont(ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [146](../../../source-files/146-EFONT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:146` |
+| `0x1002727f0` | `ENIGMAFONT::ScaleFont(ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [146](../../../source-files/146-EFONT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:146` |
+| `0x1002728d0` | `ENIGMAFONT::GetEnigmaFontDescription(bool, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [146](../../../source-files/146-EFONT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:146` |
+| `0x100272c44` | `ENIGMAFONT::GetEnigmaFontDescription(TEXT_STYLE_MASK const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [146](../../../source-files/146-EFONT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:146` |
+| `0x1005f9e18` | `ENIGMAFONT::GetEnigmaFontSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:343` |
+| `0x1005f9e5c` | `ENIGMAFONT::SetFontID(ENIGMAFONT&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:343` |
+| `0x1005f9e88` | `ENIGMAFONT::SetSize(ENIGMAFONT&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:343` |
+| `0x1005f9eb4` | `ENIGMAFONT::SetEfx(ENIGMAFONT&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:343` |
+| `0x1005f9efc` | `ENIGMAFONT::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:343` |
+| `0x1005fa08c` | `ENIGMAFONT::CreateFromMarkup(MarkupElement const&, ENIGMAFONT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:343` |
+| `0x1005fa0b8` | `ENIGMAFONT::PopulateFromMarkup(MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:343` |
+| `0x1005fa0cc` | `ENIGMAFONT::EfxFromMarkup(MarkupElement const&, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:343` |
+| `0x1005fa100` | `ENIGMAFONT::AddFontChildElementsToMarkup(MarkupElement&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:343` |
+| `0x1005fa1f0` | `ENIGMAFONT::AddEfxElement(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, MarkupElement&, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:343` |
+| `0x1005fa3c0` | `ENIGMAFONT::AddFontChildElementsToMarkupIfMaskOn(MarkupElement&, ENIGMAFONT const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:343` |
+| `0x1005fa4c0` | `ENIGMAFONT::AddEfxElementIfMaskOn(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, MarkupElement&, unsigned short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:343` |
+| `0x1005fa6ac` | `ENIGMAFONT::CreateMarkupElement(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:343` |
+| `0x1005fa6f4` | `ENIGMAFONT::CreateMarkupElement(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:343` |
+| `0x1005fa754` | `ENIGMAFONT::AddToMarkup(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, MarkupElement&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:343` |
+| `0x1005fa7c8` | `ENIGMAFONT::AddToMarkup(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, MarkupElement&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:343` |
+| `0x1005fa898` | `ENIGMAFONT::GetEfxSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:343` |
+| `0x1005fa8dc` | `ENIGMAFONT::SetBold(unsigned short&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:343` |
+| `0x1005fa8fc` | `ENIGMAFONT::SetItalic(unsigned short&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:343` |
+| `0x1005fa91c` | `ENIGMAFONT::SetUnderline(unsigned short&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:343` |
+| `0x1005fa93c` | `ENIGMAFONT::SetStrikeout(unsigned short&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:343` |
+| `0x1005fa95c` | `ENIGMAFONT::SetAbsolute(unsigned short&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:343` |
+| `0x1005fa97c` | `ENIGMAFONT::SetHidden(unsigned short&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:343` |
+| `0x1005fa99c` | `ENIGMAFONT::CreateEfxMap()` | method | `unknown_return_t` **slot** | none | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:343` |
 
 ## Static members
 

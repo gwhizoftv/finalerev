@@ -1,10 +1,14 @@
 # `ExportGraphic`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 16, destructor 2, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 242 bytes | |
 | Polymorphic | yes: vtable `0x1028e1618`, 12 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -62,26 +66,26 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100310a70` | `ExportGraphic::Init(ERECT const*, ERECT const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [174](../../../source-files/174-EXPGRAF.CPP.md) |
-| `0x100310af0` | `ExportGraphic::ExportGraphic(ERECT*, ERECT*, ExportGraphicSettings const&)` | constructor | none | `a1`, `a2`, `a3` **slots** | [174](../../../source-files/174-EXPGRAF.CPP.md) |
-| `0x100310e38` | `ExportGraphic::IsError(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [174](../../../source-files/174-EXPGRAF.CPP.md) |
-| `0x100310e40` | `ExportGraphic::StartPage()` | method | `unknown_return_t` **slot** | none | [174](../../../source-files/174-EXPGRAF.CPP.md) |
-| `0x100310e48` | `ExportGraphic::DrawCurrentPage()` | method | `unknown_return_t` **slot** | none | [174](../../../source-files/174-EXPGRAF.CPP.md) |
-| `0x100310f40` | `ExportGraphic::EndPage()` | method | `unknown_return_t` **slot** | none | [174](../../../source-files/174-EXPGRAF.CPP.md) |
-| `0x100310f44` | `ExportGraphic::PagesLeft()` | method | `unknown_return_t` **slot** | none | [174](../../../source-files/174-EXPGRAF.CPP.md) |
-| `0x100310f80` | `ExportGraphic::Export(unsigned short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [174](../../../source-files/174-EXPGRAF.CPP.md) |
-| `0x1003113d4` | `ExportGraphic::doExport(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [174](../../../source-files/174-EXPGRAF.CPP.md) |
-| `0x100311acc` | `ExportGraphic::HandleStartPage()` | method | `unknown_return_t` **slot** | none | [174](../../../source-files/174-EXPGRAF.CPP.md) |
-| `0x100311b10` | `ExportGraphic::HandleDrawPage()` | method | `unknown_return_t` **slot** | none | [174](../../../source-files/174-EXPGRAF.CPP.md) |
-| `0x100311b9c` | `ExportGraphic::CopyCFName() const` | method | `unknown_return_t` **slot** | none | [174](../../../source-files/174-EXPGRAF.CPP.md) |
-| `0x100311ba4` | `ExportGraphic::getEnigmaFile(ENIGMAFILE&, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [174](../../../source-files/174-EXPGRAF.CPP.md) |
-| `0x100312064` | `ExportGraphic::GetExtension(EFILE_TYPE, char*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [174](../../../source-files/174-EXPGRAF.CPP.md) |
-| `0x100312170` | `ExportGraphic::CreateOffscreenBitmap(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [174](../../../source-files/174-EXPGRAF.CPP.md) |
-| `0x1003121f0` | `ExportGraphic::SetupOffscreenBitmap()` | method | `unknown_return_t` **slot** | none | [174](../../../source-files/174-EXPGRAF.CPP.md) |
-| `0x100312324` | `ExportGraphic::SetupScaledBoundRects()` | method | `unknown_return_t` **slot** | none | [174](../../../source-files/174-EXPGRAF.CPP.md) |
-| `0x100b098c4` | `ExportGraphic::~ExportGraphic()` | destructor | none | none | [635](../../../source-files/635-after-last-initializer.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100310a70` | `ExportGraphic::Init(ERECT const*, ERECT const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [174](../../../source-files/174-EXPGRAF.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:174` |
+| `0x100310af0` | `ExportGraphic::ExportGraphic(ERECT*, ERECT*, ExportGraphicSettings const&)` | constructor | none | `a1`, `a2`, `a3` **slots** | [174](../../../source-files/174-EXPGRAF.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:174` |
+| `0x100310e38` | `ExportGraphic::IsError(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [174](../../../source-files/174-EXPGRAF.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:174` |
+| `0x100310e40` | `ExportGraphic::StartPage()` | method | `unknown_return_t` **slot** | none | [174](../../../source-files/174-EXPGRAF.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:174` |
+| `0x100310e48` | `ExportGraphic::DrawCurrentPage()` | method | `unknown_return_t` **slot** | none | [174](../../../source-files/174-EXPGRAF.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:174` |
+| `0x100310f40` | `ExportGraphic::EndPage()` | method | `unknown_return_t` **slot** | none | [174](../../../source-files/174-EXPGRAF.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:174` |
+| `0x100310f44` | `ExportGraphic::PagesLeft()` | method | `unknown_return_t` **slot** | none | [174](../../../source-files/174-EXPGRAF.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:174` |
+| `0x100310f80` | `ExportGraphic::Export(unsigned short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [174](../../../source-files/174-EXPGRAF.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:174` |
+| `0x1003113d4` | `ExportGraphic::doExport(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [174](../../../source-files/174-EXPGRAF.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:174` |
+| `0x100311acc` | `ExportGraphic::HandleStartPage()` | method | `unknown_return_t` **slot** | none | [174](../../../source-files/174-EXPGRAF.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:174` |
+| `0x100311b10` | `ExportGraphic::HandleDrawPage()` | method | `unknown_return_t` **slot** | none | [174](../../../source-files/174-EXPGRAF.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:174` |
+| `0x100311b9c` | `ExportGraphic::CopyCFName() const` | method | `unknown_return_t` **slot** | none | [174](../../../source-files/174-EXPGRAF.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:174` |
+| `0x100311ba4` | `ExportGraphic::getEnigmaFile(ENIGMAFILE&, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [174](../../../source-files/174-EXPGRAF.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:174` |
+| `0x100312064` | `ExportGraphic::GetExtension(EFILE_TYPE, char*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [174](../../../source-files/174-EXPGRAF.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:174` |
+| `0x100312170` | `ExportGraphic::CreateOffscreenBitmap(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [174](../../../source-files/174-EXPGRAF.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:174` |
+| `0x1003121f0` | `ExportGraphic::SetupOffscreenBitmap()` | method | `unknown_return_t` **slot** | none | [174](../../../source-files/174-EXPGRAF.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:174` |
+| `0x100312324` | `ExportGraphic::SetupScaledBoundRects()` | method | `unknown_return_t` **slot** | none | [174](../../../source-files/174-EXPGRAF.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:174` |
+| `0x100b098c4` | `ExportGraphic::~ExportGraphic()` | destructor | none | none | [635](../../../source-files/635-after-last-initializer.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:635` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `egraf::GScaling`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 37, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 192 bytes | |
 | Polymorphic | yes: vtable `0x1028d9458`, 2 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -46,46 +50,46 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100200a24` | `egraf::GScaling::~GScaling()` | destructor | none | none | [118](../../source-files/118-GState.cpp.md) |
-| `0x1002010c8` | `egraf::GScaling::SetDeviceUpperLeft(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [118](../../source-files/118-GState.cpp.md) |
-| `0x1002010f8` | `egraf::GScaling::SetDeviceTop(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [118](../../source-files/118-GState.cpp.md) |
-| `0x100201128` | `egraf::GScaling::SetDeviceLeft(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [118](../../source-files/118-GState.cpp.md) |
-| `0x100201158` | `egraf::GScaling::SetPageTop(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [118](../../source-files/118-GState.cpp.md) |
-| `0x100201188` | `egraf::GScaling::SetEnigmaScalingXY_Double(double, double, bool, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [118](../../source-files/118-GState.cpp.md) |
-| `0x1002012f8` | `egraf::GScaling::SetFontScaling_Double(double, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [118](../../source-files/118-GState.cpp.md) |
-| `0x1002013f4` | `egraf::GScaling::GetCurGScaling()` | method | `unknown_return_t` **slot** | none | [118](../../source-files/118-GState.cpp.md) |
-| `0x100abcfa8` | `egraf::GScaling::SetHardConversionRatios(double, double)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100abd014` | `egraf::GScaling::Evpu32toHunit32_X(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100abd03c` | `egraf::GScaling::Efix32toHunit32_X(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100abd064` | `egraf::GScaling::EvpuDoubleToHunitDouble_X(double) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100abd070` | `egraf::GScaling::Hunit32toEvpu32_X(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100abd098` | `egraf::GScaling::Hunit32toEfix32_X(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100abd0c0` | `egraf::GScaling::HunitDoubleToEvpuDouble_X(double) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100abd0cc` | `egraf::GScaling::Evpu32toHunit32_Y(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100abd0f4` | `egraf::GScaling::Efix32toHunit32_Y(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100abd11c` | `egraf::GScaling::EvpuDoubleToHunitDouble_Y(double) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100abd128` | `egraf::GScaling::Hunit32toEvpu32_Y(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100abd150` | `egraf::GScaling::Hunit32toEfix32_Y(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100abd178` | `egraf::GScaling::HunitDoubleToEvpuDouble_Y(double) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100abd184` | `egraf::GScaling::Efix32toHfix32_X(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100abd1ac` | `egraf::GScaling::Hfix32toEfix32_X(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100abd1d4` | `egraf::GScaling::Efix32toHfix32_Y(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100abd1fc` | `egraf::GScaling::Hfix32toEfix32_Y(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100abd224` | `egraf::GScaling::EHPOINTtoEPOINT(EHPOINT const&, EPOINT&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100abd28c` | `egraf::GScaling::EPOINTtoEHPOINT(EPOINT const&, EHPOINT&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100abd2f4` | `egraf::GScaling::ERECTtoEHRECT(ERECT const&, EHRECT&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100abd3a4` | `egraf::GScaling::EHRECTtoERECT(EHRECT const&, ERECT&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100abd458` | `egraf::GScaling::ERECTtoD32RECT(ERECT const&, D32RECT&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100abd508` | `egraf::GScaling::D32RECTtoERECT(D32RECT const&, ERECT&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100abd5bc` | `egraf::GScaling::EvpuDoubleToHunitDouble(EDRECT const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100abd5f8` | `egraf::GScaling::HunitDoubleToEvpuDouble(EDRECT const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100abd634` | `egraf::GScaling::DunitDoubleToEvpuDouble(DunitDoubleRECT const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100abd698` | `egraf::GScaling::IsInVertClip(int, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100abd714` | `egraf::GScaling::IsInVertClipEfix32(int, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100abd790` | `egraf::GScaling::IsInHorzClip(int, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100abd810` | `egraf::GScaling::IsInHorzClipEfix32(int, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100200a24` | `egraf::GScaling::~GScaling()` | destructor | none | none | [118](../../source-files/118-GState.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:118` |
+| `0x1002010c8` | `egraf::GScaling::SetDeviceUpperLeft(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [118](../../source-files/118-GState.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:118` |
+| `0x1002010f8` | `egraf::GScaling::SetDeviceTop(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [118](../../source-files/118-GState.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:118` |
+| `0x100201128` | `egraf::GScaling::SetDeviceLeft(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [118](../../source-files/118-GState.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:118` |
+| `0x100201158` | `egraf::GScaling::SetPageTop(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [118](../../source-files/118-GState.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:118` |
+| `0x100201188` | `egraf::GScaling::SetEnigmaScalingXY_Double(double, double, bool, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [118](../../source-files/118-GState.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:118` |
+| `0x1002012f8` | `egraf::GScaling::SetFontScaling_Double(double, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [118](../../source-files/118-GState.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:118` |
+| `0x1002013f4` | `egraf::GScaling::GetCurGScaling()` | method | `unknown_return_t` **slot** | none | [118](../../source-files/118-GState.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:118` |
+| `0x100abcfa8` | `egraf::GScaling::SetHardConversionRatios(double, double)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abd014` | `egraf::GScaling::Evpu32toHunit32_X(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abd03c` | `egraf::GScaling::Efix32toHunit32_X(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abd064` | `egraf::GScaling::EvpuDoubleToHunitDouble_X(double) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abd070` | `egraf::GScaling::Hunit32toEvpu32_X(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abd098` | `egraf::GScaling::Hunit32toEfix32_X(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abd0c0` | `egraf::GScaling::HunitDoubleToEvpuDouble_X(double) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abd0cc` | `egraf::GScaling::Evpu32toHunit32_Y(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abd0f4` | `egraf::GScaling::Efix32toHunit32_Y(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abd11c` | `egraf::GScaling::EvpuDoubleToHunitDouble_Y(double) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abd128` | `egraf::GScaling::Hunit32toEvpu32_Y(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abd150` | `egraf::GScaling::Hunit32toEfix32_Y(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abd178` | `egraf::GScaling::HunitDoubleToEvpuDouble_Y(double) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abd184` | `egraf::GScaling::Efix32toHfix32_X(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abd1ac` | `egraf::GScaling::Hfix32toEfix32_X(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abd1d4` | `egraf::GScaling::Efix32toHfix32_Y(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abd1fc` | `egraf::GScaling::Hfix32toEfix32_Y(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abd224` | `egraf::GScaling::EHPOINTtoEPOINT(EHPOINT const&, EPOINT&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abd28c` | `egraf::GScaling::EPOINTtoEHPOINT(EPOINT const&, EHPOINT&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abd2f4` | `egraf::GScaling::ERECTtoEHRECT(ERECT const&, EHRECT&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abd3a4` | `egraf::GScaling::EHRECTtoERECT(EHRECT const&, ERECT&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abd458` | `egraf::GScaling::ERECTtoD32RECT(ERECT const&, D32RECT&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abd508` | `egraf::GScaling::D32RECTtoERECT(D32RECT const&, ERECT&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abd5bc` | `egraf::GScaling::EvpuDoubleToHunitDouble(EDRECT const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abd5f8` | `egraf::GScaling::HunitDoubleToEvpuDouble(EDRECT const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abd634` | `egraf::GScaling::DunitDoubleToEvpuDouble(DunitDoubleRECT const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abd698` | `egraf::GScaling::IsInVertClip(int, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abd714` | `egraf::GScaling::IsInVertClipEfix32(int, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abd790` | `egraf::GScaling::IsInHorzClip(int, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abd810` | `egraf::GScaling::IsInHorzClipEfix32(int, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
 
 <a id="header"></a>
 

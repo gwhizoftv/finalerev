@@ -1,10 +1,14 @@
 # `UpdateMusicTracker`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 5, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 60 bytes | |
 | Polymorphic | yes: vtable `0x10290b8b0`, 2 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -36,14 +40,14 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100957474` | `UpdateMusicTracker::~UpdateMusicTracker()` | destructor | none | none | [561](../../../source-files/561-SEROTS.CPP.md) |
-| `0x100a4450c` | `UpdateMusicTracker::AddUpdateMusicView(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [602](../../../source-files/602-SsLineStyleMarkup.cpp.md) |
-| `0x100a4451c` | `UpdateMusicTracker::AddUpdateMeasureStack(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [602](../../../source-files/602-SsLineStyleMarkup.cpp.md) |
-| `0x100a4456c` | `UpdateMusicTracker::AddESTAGE_update(StaffMeas)` | method | `unknown_return_t` **slot** | `a1` **slots** | [602](../../../source-files/602-SsLineStyleMarkup.cpp.md) |
-| `0x100a44598` | `UpdateMusicTracker::UpdateMusic()` | method | `unknown_return_t` **slot** | none | [602](../../../source-files/602-SsLineStyleMarkup.cpp.md) |
-| `0x100a445e8` | `UpdateMusicTracker::UpdateMusicPartial()` | method | `unknown_return_t` **slot** | none | [602](../../../source-files/602-SsLineStyleMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100957474` | `UpdateMusicTracker::~UpdateMusicTracker()` | destructor | none | none | [561](../../../source-files/561-SEROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:561` |
+| `0x100a4450c` | `UpdateMusicTracker::AddUpdateMusicView(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [602](../../../source-files/602-SsLineStyleMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:602` |
+| `0x100a4451c` | `UpdateMusicTracker::AddUpdateMeasureStack(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [602](../../../source-files/602-SsLineStyleMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:602` |
+| `0x100a4456c` | `UpdateMusicTracker::AddESTAGE_update(StaffMeas)` | method | `unknown_return_t` **slot** | `a1` **slots** | [602](../../../source-files/602-SsLineStyleMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:602` |
+| `0x100a44598` | `UpdateMusicTracker::UpdateMusic()` | method | `unknown_return_t` **slot** | none | [602](../../../source-files/602-SsLineStyleMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:602` |
+| `0x100a445e8` | `UpdateMusicTracker::UpdateMusicPartial()` | method | `unknown_return_t` **slot** | none | [602](../../../source-files/602-SsLineStyleMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:602` |
 
 <a id="header"></a>
 

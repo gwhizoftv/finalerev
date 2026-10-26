@@ -1,10 +1,14 @@
 # `DURALLOT`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 6 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 106 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -30,14 +34,14 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100364b04` | `DURALLOT::GetDurAllotSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [199](../../../source-files/199-DurAllotMarkup.cpp.md) |
-| `0x100364b48` | `DURALLOT::SetAllotment(DURALLOT&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [199](../../../source-files/199-DurAllotMarkup.cpp.md) |
-| `0x100364b74` | `DURALLOT::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [199](../../../source-files/199-DurAllotMarkup.cpp.md) |
-| `0x100364c50` | `DURALLOT::CreateDurAllot(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [199](../../../source-files/199-DurAllotMarkup.cpp.md) |
-| `0x100364d28` | `DURALLOT::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [199](../../../source-files/199-DurAllotMarkup.cpp.md) |
-| `0x100364d80` | `DURALLOT::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [199](../../../source-files/199-DurAllotMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100364b04` | `DURALLOT::GetDurAllotSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [199](../../../source-files/199-DurAllotMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:199` |
+| `0x100364b48` | `DURALLOT::SetAllotment(DURALLOT&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [199](../../../source-files/199-DurAllotMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:199` |
+| `0x100364b74` | `DURALLOT::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [199](../../../source-files/199-DurAllotMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:199` |
+| `0x100364c50` | `DURALLOT::CreateDurAllot(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [199](../../../source-files/199-DurAllotMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:199` |
+| `0x100364d28` | `DURALLOT::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [199](../../../source-files/199-DurAllotMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:199` |
+| `0x100364d80` | `DURALLOT::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [199](../../../source-files/199-DurAllotMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:199` |
 
 ## Static members
 

@@ -1,10 +1,14 @@
 # `fcdlg::FCMarkingDesignerPage`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 42, destructor 3, constructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 456 bytes | |
 | Polymorphic | yes: vtable `0x1029047e8`, 85 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinPropertyPage` (public) | typeinfo |
@@ -133,52 +137,52 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10087ebf8` | `fcdlg::FCMarkingDesignerPage::FCMarkingDesignerPage()` | constructor | none | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) |
-| `0x10087ed20` | `fcdlg::FCMarkingDesignerPage::~FCMarkingDesignerPage()` | destructor | none | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) |
-| `0x10087edb0` | `fcdlg::FCMarkingDesignerPage::InitPage(TextExpression&, ShapeExpression&, bool&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [522](../../source-files/522-ExpDesignerPage.cpp.md) |
-| `0x10087edbc` | `fcdlg::FCMarkingDesignerPage::UpdateFontControls(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [522](../../source-files/522-ExpDesignerPage.cpp.md) |
-| `0x10087f09c` | `fcdlg::FCMarkingDesignerPage::UpdateFontList(bool, TEXTSTYLE const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [522](../../source-files/522-ExpDesignerPage.cpp.md) |
-| `0x10087f4cc` | `fcdlg::FCMarkingDesignerPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [522](../../source-files/522-ExpDesignerPage.cpp.md) |
-| `0x10087f4d0` | `fcdlg::FCMarkingDesignerPage::OnMSG(unsigned int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [522](../../source-files/522-ExpDesignerPage.cpp.md) |
-| `0x10087f6c4` | `fcdlg::FCMarkingDesignerPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [522](../../source-files/522-ExpDesignerPage.cpp.md) |
-| `0x10087f8cc` | `fcdlg::FCMarkingDesignerPage::OnTextChange()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) |
-| `0x10087f908` | `fcdlg::FCMarkingDesignerPage::OnCategoryFontsCB()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) |
-| `0x10087f9a0` | `fcdlg::FCMarkingDesignerPage::OnFontChange()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) |
-| `0x10087fb38` | `fcdlg::FCMarkingDesignerPage::OnFontSizeChange()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) |
-| `0x10087fc78` | `fcdlg::FCMarkingDesignerPage::OnBoldCB()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) |
-| `0x10087fd28` | `fcdlg::FCMarkingDesignerPage::OnItalicCB()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) |
-| `0x10087fde4` | `fcdlg::FCMarkingDesignerPage::OnUnderlineCB()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) |
-| `0x10087fea0` | `fcdlg::FCMarkingDesignerPage::OnHiddenCB()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) |
-| `0x10087ff5c` | `fcdlg::FCMarkingDesignerPage::OnFixedSizeCB()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) |
-| `0x100880018` | `fcdlg::FCMarkingDesignerPage::OnDurationPopup()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) |
-| `0x1008809b8` | `fcdlg::FCMarkingDesignerPage::OnEnclSelchange()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) |
-| `0x100880a94` | `fcdlg::FCMarkingDesignerPage::OnEnclEdit()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) |
-| `0x100880b04` | `fcdlg::FCMarkingDesignerPage::OnCharSettings()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) |
-| `0x100880c18` | `fcdlg::FCMarkingDesignerPage::OnTextRadio()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) |
-| `0x100880ca8` | `fcdlg::FCMarkingDesignerPage::OnShapeRadio()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) |
-| `0x100880d44` | `fcdlg::FCMarkingDesignerPage::OnShapeSelect()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) |
-| `0x100880e14` | `fcdlg::FCMarkingDesignerPage::OnShapeEdit()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) |
-| `0x100880e9c` | `fcdlg::FCMarkingDesignerPage::OnShapeCreate()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) |
-| `0x100880f1c` | `fcdlg::FCMarkingDesignerPage::OnShapeChange()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) |
-| `0x100880f98` | `fcdlg::FCMarkingDesignerPage::OnAutoRehearsalCheckbox()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) |
-| `0x100881150` | `fcdlg::FCMarkingDesignerPage::OnAutoRehearsalStyleChange()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) |
-| `0x100881288` | `fcdlg::FCMarkingDesignerPage::OnWM_COMMAND_CATCH_ALL(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [522](../../source-files/522-ExpDesignerPage.cpp.md) |
-| `0x100881788` | `fcdlg::FCMarkingDesignerPage::OnMenuCommand(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [522](../../source-files/522-ExpDesignerPage.cpp.md) |
-| `0x1008818d4` | `fcdlg::FCMarkingDesignerPage::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) |
-| `0x100881dcc` | `fcdlg::FCMarkingDesignerPage::GetDescription()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) |
-| `0x100881e18` | `fcdlg::FCMarkingDesignerPage::InitCategoryFontControls()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) |
-| `0x10088212c` | `fcdlg::FCMarkingDesignerPage::ApplyStyle(TEXTSTYLE const&, TEXT_STYLE_MASK const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [522](../../source-files/522-ExpDesignerPage.cpp.md) |
-| `0x1008821c4` | `fcdlg::FCMarkingDesignerPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) |
-| `0x100882310` | `fcdlg::FCMarkingDesignerPage::ExtractSettings()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) |
-| `0x10088261c` | `fcdlg::FCMarkingDesignerPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) |
-| `0x1008829ac` | `fcdlg::FCMarkingDesignerPage::InstallSettings()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) |
-| `0x100882c20` | `fcdlg::FCMarkingDesignerPage::OnOK()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) |
-| `0x100882c34` | `fcdlg::FCMarkingDesignerPage::ExtractTempoData()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) |
-| `0x100882cb0` | `fcdlg::FCMarkingDesignerPage::SetExprTempo(unsigned short const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [522](../../source-files/522-ExpDesignerPage.cpp.md) |
-| `0x1008831e4` | `fcdlg::FCMarkingDesignerPage::TextExprEnclosureDialog()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) |
-| `0x1008833cc` | `fcdlg::FCMarkingDesignerPage::GetUseCategoryFonts()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10087ebf8` | `fcdlg::FCMarkingDesignerPage::FCMarkingDesignerPage()` | constructor | none | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:522` |
+| `0x10087ed20` | `fcdlg::FCMarkingDesignerPage::~FCMarkingDesignerPage()` | destructor | none | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:522` |
+| `0x10087edb0` | `fcdlg::FCMarkingDesignerPage::InitPage(TextExpression&, ShapeExpression&, bool&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [522](../../source-files/522-ExpDesignerPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:522` |
+| `0x10087edbc` | `fcdlg::FCMarkingDesignerPage::UpdateFontControls(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [522](../../source-files/522-ExpDesignerPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:522` |
+| `0x10087f09c` | `fcdlg::FCMarkingDesignerPage::UpdateFontList(bool, TEXTSTYLE const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [522](../../source-files/522-ExpDesignerPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:522` |
+| `0x10087f4cc` | `fcdlg::FCMarkingDesignerPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [522](../../source-files/522-ExpDesignerPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:522` |
+| `0x10087f4d0` | `fcdlg::FCMarkingDesignerPage::OnMSG(unsigned int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [522](../../source-files/522-ExpDesignerPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:522` |
+| `0x10087f6c4` | `fcdlg::FCMarkingDesignerPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [522](../../source-files/522-ExpDesignerPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:522` |
+| `0x10087f8cc` | `fcdlg::FCMarkingDesignerPage::OnTextChange()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:522` |
+| `0x10087f908` | `fcdlg::FCMarkingDesignerPage::OnCategoryFontsCB()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:522` |
+| `0x10087f9a0` | `fcdlg::FCMarkingDesignerPage::OnFontChange()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:522` |
+| `0x10087fb38` | `fcdlg::FCMarkingDesignerPage::OnFontSizeChange()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:522` |
+| `0x10087fc78` | `fcdlg::FCMarkingDesignerPage::OnBoldCB()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:522` |
+| `0x10087fd28` | `fcdlg::FCMarkingDesignerPage::OnItalicCB()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:522` |
+| `0x10087fde4` | `fcdlg::FCMarkingDesignerPage::OnUnderlineCB()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:522` |
+| `0x10087fea0` | `fcdlg::FCMarkingDesignerPage::OnHiddenCB()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:522` |
+| `0x10087ff5c` | `fcdlg::FCMarkingDesignerPage::OnFixedSizeCB()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:522` |
+| `0x100880018` | `fcdlg::FCMarkingDesignerPage::OnDurationPopup()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:522` |
+| `0x1008809b8` | `fcdlg::FCMarkingDesignerPage::OnEnclSelchange()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:522` |
+| `0x100880a94` | `fcdlg::FCMarkingDesignerPage::OnEnclEdit()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:522` |
+| `0x100880b04` | `fcdlg::FCMarkingDesignerPage::OnCharSettings()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:522` |
+| `0x100880c18` | `fcdlg::FCMarkingDesignerPage::OnTextRadio()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:522` |
+| `0x100880ca8` | `fcdlg::FCMarkingDesignerPage::OnShapeRadio()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:522` |
+| `0x100880d44` | `fcdlg::FCMarkingDesignerPage::OnShapeSelect()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:522` |
+| `0x100880e14` | `fcdlg::FCMarkingDesignerPage::OnShapeEdit()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:522` |
+| `0x100880e9c` | `fcdlg::FCMarkingDesignerPage::OnShapeCreate()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:522` |
+| `0x100880f1c` | `fcdlg::FCMarkingDesignerPage::OnShapeChange()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:522` |
+| `0x100880f98` | `fcdlg::FCMarkingDesignerPage::OnAutoRehearsalCheckbox()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:522` |
+| `0x100881150` | `fcdlg::FCMarkingDesignerPage::OnAutoRehearsalStyleChange()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:522` |
+| `0x100881288` | `fcdlg::FCMarkingDesignerPage::OnWM_COMMAND_CATCH_ALL(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [522](../../source-files/522-ExpDesignerPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:522` |
+| `0x100881788` | `fcdlg::FCMarkingDesignerPage::OnMenuCommand(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [522](../../source-files/522-ExpDesignerPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:522` |
+| `0x1008818d4` | `fcdlg::FCMarkingDesignerPage::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:522` |
+| `0x100881dcc` | `fcdlg::FCMarkingDesignerPage::GetDescription()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:522` |
+| `0x100881e18` | `fcdlg::FCMarkingDesignerPage::InitCategoryFontControls()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:522` |
+| `0x10088212c` | `fcdlg::FCMarkingDesignerPage::ApplyStyle(TEXTSTYLE const&, TEXT_STYLE_MASK const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [522](../../source-files/522-ExpDesignerPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:522` |
+| `0x1008821c4` | `fcdlg::FCMarkingDesignerPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:522` |
+| `0x100882310` | `fcdlg::FCMarkingDesignerPage::ExtractSettings()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:522` |
+| `0x10088261c` | `fcdlg::FCMarkingDesignerPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:522` |
+| `0x1008829ac` | `fcdlg::FCMarkingDesignerPage::InstallSettings()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:522` |
+| `0x100882c20` | `fcdlg::FCMarkingDesignerPage::OnOK()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:522` |
+| `0x100882c34` | `fcdlg::FCMarkingDesignerPage::ExtractTempoData()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:522` |
+| `0x100882cb0` | `fcdlg::FCMarkingDesignerPage::SetExprTempo(unsigned short const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [522](../../source-files/522-ExpDesignerPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:522` |
+| `0x1008831e4` | `fcdlg::FCMarkingDesignerPage::TextExprEnclosureDialog()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:522` |
+| `0x1008833cc` | `fcdlg::FCMarkingDesignerPage::GetUseCategoryFonts()` | method | `unknown_return_t` **slot** | none | [522](../../source-files/522-ExpDesignerPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:522` |
 
 <a id="header"></a>
 

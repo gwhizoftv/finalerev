@@ -1,10 +1,14 @@
 # `MeasTextAssign`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 47, constructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 136 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -40,57 +44,57 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100514e10` | `MeasTextAssign::GetMeasTextAssignSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) |
-| `0x100514e7c` | `MeasTextAssign::LoadMask(short, short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) |
-| `0x100514f28` | `MeasTextAssign::SetBlock(MeasTextAssign&, MeasTextAssign&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) |
-| `0x100514f60` | `MeasTextAssign::SetXdispEdu(MeasTextAssign&, MeasTextAssign&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) |
-| `0x100514f9c` | `MeasTextAssign::SetXdispEvpu(MeasTextAssign&, MeasTextAssign&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) |
-| `0x100514fd8` | `MeasTextAssign::SetYdisp(MeasTextAssign&, MeasTextAssign&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) |
-| `0x100515010` | `MeasTextAssign::SetPostIt(MeasTextAssign&, MeasTextAssign&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) |
-| `0x100515044` | `MeasTextAssign::SetHpos(MeasTextAssign&, MeasTextAssign&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) |
-| `0x1005150b4` | `MeasTextAssign::SetVpos(MeasTextAssign&, MeasTextAssign&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) |
-| `0x100515124` | `MeasTextAssign::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [303](../../../source-files/303-TextblokMarkup.cpp.md) |
-| `0x100515404` | `MeasTextAssign::CreateMeasTextAssign(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) |
-| `0x100515614` | `MeasTextAssign::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) |
-| `0x1005156b0` | `MeasTextAssign::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, short, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) |
-| `0x10077a09c` | `MeasTextAssign::IsTextInUse(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x10077b274` | `MeasTextAssign::MeasTextAssign()` | constructor | none | none | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x10077b280` | `MeasTextAssign::LoadMeasTextAssign(short, short, short, short*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x10077b2a8` | `MeasTextAssign::MeasTextAssign(short, short, short)` | constructor | none | `a1`, `a2`, `a3` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x10077b2f8` | `MeasTextAssign::LoadMeasTextAssignPart(short, short, short, short, short*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x10077b310` | `MeasTextAssign::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x10077b34c` | `MeasTextAssign::SaveMeasTextAssign(short, short, short, bool, LINK_ITEMS_TYPE) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x10077b368` | `MeasTextAssign::SaveMeasTextAssignPart(short, short, short, short, bool, LINK_ITEMS_TYPE) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x10077b504` | `MeasTextAssign::IsPostIt() const` | method | `unknown_return_t` **slot** | none | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x10077b510` | `MeasTextAssign::SetPostIt(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x10077b524` | `MeasTextAssign::SetLinkState(SET_LINK_STATE, short, short, short, LINK_ITEMS_TYPE)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x10077b63c` | `MeasTextAssign::CreateMeasTextAssign(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x10077b6f0` | `MeasTextAssign::SweepMeasTextAssign(short, short, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x10077b784` | `MeasTextAssign::SweepAllMeasTextAssign(short&, short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x10077b804` | `MeasTextAssign::SweepAllMeasTextAssignBack(short&, short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x10077b884` | `MeasTextAssign::CopyReplace(short, short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x10077b8a8` | `MeasTextAssign::MoveReplace(short, short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x10077b8cc` | `MeasTextAssign::Delete(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x10077b904` | `MeasTextAssign::Delete(short, short, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x10077ba44` | `MeasTextAssign::MoveOneMeasTextAssign(short, short, short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x10077bafc` | `MeasTextAssign::GetTextBlockID() const` | method | `unknown_return_t` **slot** | none | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x10077bb04` | `MeasTextAssign::SetTextBlockID(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x10077bb0c` | `MeasTextAssign::GetPosition(short&, short&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x10077bb20` | `MeasTextAssign::SetPosition(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x10077bb2c` | `MeasTextAssign::GetAlignHorz() const` | method | `unknown_return_t` **slot** | none | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x10077bb38` | `MeasTextAssign::SetAlignHorz(HRZALIGN)` | method | `unknown_return_t` **slot** | `a1` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x10077bb50` | `MeasTextAssign::GetAlignVert() const` | method | `unknown_return_t` **slot** | none | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x10077bb5c` | `MeasTextAssign::SetAlignVert(VRTALIGN)` | method | `unknown_return_t` **slot** | `a1` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x10077bb74` | `MeasTextAssign::GetLinkState(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x10077bc20` | `MeasTextAssign::Exist(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x10077bc38` | `MeasTextAssign::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x10077bcdc` | `MeasTextAssign::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x10077bd80` | `MeasTextAssign::FX_CreateEData(EDataID&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x10077be50` | `MeasTextAssign::FX_DeleteEData(EDataID const&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x10077be74` | `MeasTextAssign::FX_PreviousEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x10077bf00` | `MeasTextAssign::FX_NextEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100514e10` | `MeasTextAssign::GetMeasTextAssignSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:303` |
+| `0x100514e7c` | `MeasTextAssign::LoadMask(short, short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:303` |
+| `0x100514f28` | `MeasTextAssign::SetBlock(MeasTextAssign&, MeasTextAssign&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:303` |
+| `0x100514f60` | `MeasTextAssign::SetXdispEdu(MeasTextAssign&, MeasTextAssign&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:303` |
+| `0x100514f9c` | `MeasTextAssign::SetXdispEvpu(MeasTextAssign&, MeasTextAssign&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:303` |
+| `0x100514fd8` | `MeasTextAssign::SetYdisp(MeasTextAssign&, MeasTextAssign&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:303` |
+| `0x100515010` | `MeasTextAssign::SetPostIt(MeasTextAssign&, MeasTextAssign&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:303` |
+| `0x100515044` | `MeasTextAssign::SetHpos(MeasTextAssign&, MeasTextAssign&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:303` |
+| `0x1005150b4` | `MeasTextAssign::SetVpos(MeasTextAssign&, MeasTextAssign&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:303` |
+| `0x100515124` | `MeasTextAssign::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [303](../../../source-files/303-TextblokMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:303` |
+| `0x100515404` | `MeasTextAssign::CreateMeasTextAssign(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:303` |
+| `0x100515614` | `MeasTextAssign::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:303` |
+| `0x1005156b0` | `MeasTextAssign::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, short, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:303` |
+| `0x10077a09c` | `MeasTextAssign::IsTextInUse(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x10077b274` | `MeasTextAssign::MeasTextAssign()` | constructor | none | none | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x10077b280` | `MeasTextAssign::LoadMeasTextAssign(short, short, short, short*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x10077b2a8` | `MeasTextAssign::MeasTextAssign(short, short, short)` | constructor | none | `a1`, `a2`, `a3` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x10077b2f8` | `MeasTextAssign::LoadMeasTextAssignPart(short, short, short, short, short*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x10077b310` | `MeasTextAssign::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x10077b34c` | `MeasTextAssign::SaveMeasTextAssign(short, short, short, bool, LINK_ITEMS_TYPE) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x10077b368` | `MeasTextAssign::SaveMeasTextAssignPart(short, short, short, short, bool, LINK_ITEMS_TYPE) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x10077b504` | `MeasTextAssign::IsPostIt() const` | method | `unknown_return_t` **slot** | none | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x10077b510` | `MeasTextAssign::SetPostIt(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x10077b524` | `MeasTextAssign::SetLinkState(SET_LINK_STATE, short, short, short, LINK_ITEMS_TYPE)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x10077b63c` | `MeasTextAssign::CreateMeasTextAssign(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x10077b6f0` | `MeasTextAssign::SweepMeasTextAssign(short, short, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x10077b784` | `MeasTextAssign::SweepAllMeasTextAssign(short&, short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x10077b804` | `MeasTextAssign::SweepAllMeasTextAssignBack(short&, short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x10077b884` | `MeasTextAssign::CopyReplace(short, short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x10077b8a8` | `MeasTextAssign::MoveReplace(short, short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x10077b8cc` | `MeasTextAssign::Delete(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x10077b904` | `MeasTextAssign::Delete(short, short, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x10077ba44` | `MeasTextAssign::MoveOneMeasTextAssign(short, short, short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x10077bafc` | `MeasTextAssign::GetTextBlockID() const` | method | `unknown_return_t` **slot** | none | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x10077bb04` | `MeasTextAssign::SetTextBlockID(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x10077bb0c` | `MeasTextAssign::GetPosition(short&, short&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x10077bb20` | `MeasTextAssign::SetPosition(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x10077bb2c` | `MeasTextAssign::GetAlignHorz() const` | method | `unknown_return_t` **slot** | none | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x10077bb38` | `MeasTextAssign::SetAlignHorz(HRZALIGN)` | method | `unknown_return_t` **slot** | `a1` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x10077bb50` | `MeasTextAssign::GetAlignVert() const` | method | `unknown_return_t` **slot** | none | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x10077bb5c` | `MeasTextAssign::SetAlignVert(VRTALIGN)` | method | `unknown_return_t` **slot** | `a1` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x10077bb74` | `MeasTextAssign::GetLinkState(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x10077bc20` | `MeasTextAssign::Exist(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x10077bc38` | `MeasTextAssign::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x10077bcdc` | `MeasTextAssign::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x10077bd80` | `MeasTextAssign::FX_CreateEData(EDataID&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x10077be50` | `MeasTextAssign::FX_DeleteEData(EDataID const&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x10077be74` | `MeasTextAssign::FX_PreviousEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x10077bf00` | `MeasTextAssign::FX_NextEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
 
 ## Static members
 

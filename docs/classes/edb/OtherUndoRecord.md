@@ -1,10 +1,14 @@
 # `edb::OtherUndoRecord`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 7, destructor 3, constructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 96 bytes (allocation) | `operator new(96)` before its constructor |
 | Polymorphic | yes: vtable `0x1028e1910`, 2 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -42,18 +46,18 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10031acec` | `edb::OtherUndoRecord::finishCmpProc(FinStrictSmartPtr<edb::OtherUndoRecord> const*, FinStrictSmartPtr<edb::OtherUndoRecord> const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [175](../../source-files/175-edbUndo.CPP.md) |
-| `0x10031ae98` | `edb::OtherUndoRecord::logCmpProc(FinStrictSmartPtr<edb::OtherUndoRecord> const*, FinStrictSmartPtr<edb::OtherUndoRecord> const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [175](../../source-files/175-edbUndo.CPP.md) |
-| `0x10031aef4` | `edb::OtherUndoRecord::LogEditOther(edb::OtherUndoRecord const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [175](../../source-files/175-edbUndo.CPP.md) |
-| `0x10031b27c` | `edb::OtherUndoRecord::LogEditOther(UNDO_ACTION, edb::eOtherKey const&, bool, int, unsigned char const*, unsigned char const*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [175](../../source-files/175-edbUndo.CPP.md) |
-| `0x10031b560` | `edb::OtherUndoRecord::~OtherUndoRecord()` | destructor | none | none | [175](../../source-files/175-edbUndo.CPP.md) |
-| `0x10031b564` | `edb::OtherUndoRecord::UndoEdit(edb::eDocRec&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [175](../../source-files/175-edbUndo.CPP.md) |
-| `0x10031b690` | `edb::OtherUndoRecord::RedoEdit(edb::eDocRec&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [175](../../source-files/175-edbUndo.CPP.md) |
-| `0x10031b7b8` | `edb::OtherUndoRecord::ReverseUndoTransaction()` | method | `unknown_return_t` **slot** | none | [175](../../source-files/175-edbUndo.CPP.md) |
-| `0x10031b8e0` | `edb::OtherUndoRecord::OtherUndoRecord(edb::OtherUndoRecord const&)` | constructor | none | `a1` **slots** | [175](../../source-files/175-edbUndo.CPP.md) |
-| `0x10031f7c4` | `edb::OtherUndoRecord::OtherUndoRecord()` | constructor | none | none | [175](../../source-files/175-edbUndo.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10031acec` | `edb::OtherUndoRecord::finishCmpProc(FinStrictSmartPtr<edb::OtherUndoRecord> const*, FinStrictSmartPtr<edb::OtherUndoRecord> const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [175](../../source-files/175-edbUndo.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:175` |
+| `0x10031ae98` | `edb::OtherUndoRecord::logCmpProc(FinStrictSmartPtr<edb::OtherUndoRecord> const*, FinStrictSmartPtr<edb::OtherUndoRecord> const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [175](../../source-files/175-edbUndo.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:175` |
+| `0x10031aef4` | `edb::OtherUndoRecord::LogEditOther(edb::OtherUndoRecord const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [175](../../source-files/175-edbUndo.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:175` |
+| `0x10031b27c` | `edb::OtherUndoRecord::LogEditOther(UNDO_ACTION, edb::eOtherKey const&, bool, int, unsigned char const*, unsigned char const*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [175](../../source-files/175-edbUndo.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:175` |
+| `0x10031b560` | `edb::OtherUndoRecord::~OtherUndoRecord()` | destructor | none | none | [175](../../source-files/175-edbUndo.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:175` |
+| `0x10031b564` | `edb::OtherUndoRecord::UndoEdit(edb::eDocRec&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [175](../../source-files/175-edbUndo.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:175` |
+| `0x10031b690` | `edb::OtherUndoRecord::RedoEdit(edb::eDocRec&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [175](../../source-files/175-edbUndo.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:175` |
+| `0x10031b7b8` | `edb::OtherUndoRecord::ReverseUndoTransaction()` | method | `unknown_return_t` **slot** | none | [175](../../source-files/175-edbUndo.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:175` |
+| `0x10031b8e0` | `edb::OtherUndoRecord::OtherUndoRecord(edb::OtherUndoRecord const&)` | constructor | none | `a1` **slots** | [175](../../source-files/175-edbUndo.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:175` |
+| `0x10031f7c4` | `edb::OtherUndoRecord::OtherUndoRecord()` | constructor | none | none | [175](../../source-files/175-edbUndo.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:175` |
 
 <a id="header"></a>
 

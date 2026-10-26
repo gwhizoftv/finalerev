@@ -1,10 +1,14 @@
 # `PlaybackRouteMIDIHandler`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 9, constructor 2, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 208 bytes (allocation) | `operator new(208)` before its constructor |
 | Polymorphic | yes: vtable `0x1028ef698`, 25 slots in its first group | decoded vtable |
 | Base classes | `PlaybackRouteHandler` (public) | typeinfo |
@@ -56,19 +60,19 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100517654` | `PlaybackRouteMIDIHandler::PlaybackRouteMIDIHandler(FIN_PATCH const&, bool, short, int, bool)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x10051bb98` | `PlaybackRouteMIDIHandler::BuildBankList()` | method | `unknown_return_t` **slot** | none | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x10051bcf8` | `PlaybackRouteMIDIHandler::IsBankCompatible(BankSetupData const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x10051bd40` | `PlaybackRouteMIDIHandler::GetFinPatch(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x10051bd98` | `PlaybackRouteMIDIHandler::GetMIDISound(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x10051be08` | `PlaybackRouteMIDIHandler::GetPercussionMapName(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x10051bea0` | `PlaybackRouteMIDIHandler::GetPercussionMapFileName(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x10051bf0c` | `PlaybackRouteMIDIHandler::GetRouteName(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x10051bff4` | `PlaybackRouteMIDIHandler::FindMatchingRoute(FC_PlaySpec const&, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x10051c09c` | `PlaybackRouteMIDIHandler::~PlaybackRouteMIDIHandler()` | destructor | none | none | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x10051c0b4` | `PlaybackRouteMIDIHandler::GetBank() const` | method | `unknown_return_t` **slot** | none | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100517654` | `PlaybackRouteMIDIHandler::PlaybackRouteMIDIHandler(FIN_PATCH const&, bool, short, int, bool)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x10051bb98` | `PlaybackRouteMIDIHandler::BuildBankList()` | method | `unknown_return_t` **slot** | none | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x10051bcf8` | `PlaybackRouteMIDIHandler::IsBankCompatible(BankSetupData const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x10051bd40` | `PlaybackRouteMIDIHandler::GetFinPatch(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x10051bd98` | `PlaybackRouteMIDIHandler::GetMIDISound(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x10051be08` | `PlaybackRouteMIDIHandler::GetPercussionMapName(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x10051bea0` | `PlaybackRouteMIDIHandler::GetPercussionMapFileName(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x10051bf0c` | `PlaybackRouteMIDIHandler::GetRouteName(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x10051bff4` | `PlaybackRouteMIDIHandler::FindMatchingRoute(FC_PlaySpec const&, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x10051c09c` | `PlaybackRouteMIDIHandler::~PlaybackRouteMIDIHandler()` | destructor | none | none | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x10051c0b4` | `PlaybackRouteMIDIHandler::GetBank() const` | method | `unknown_return_t` **slot** | none | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `UsageTracking::UsageTrackingException`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | destructor 2, method 2, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 80 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -30,12 +34,12 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10013a9a4` | `UsageTracking::UsageTrackingException::UsageTrackingException()` | constructor | none | none | [72](../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10013a9b8` | `UsageTracking::UsageTrackingException::~UsageTrackingException()` | destructor | none | none | [72](../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10013aa3c` | `UsageTracking::UsageTrackingException::AssignDataRef(__CFData const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [72](../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10013aa48` | `UsageTracking::UsageTrackingException::GetDataRef() const` | method | `unknown_return_t` **slot** | none | [72](../../source-files/072-UsageTrackingPref.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10013a9a4` | `UsageTracking::UsageTrackingException::UsageTrackingException()` | constructor | none | none | [72](../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `debug-map:UsageTrackingException.cpp; range-inference:72` |
+| `0x10013a9b8` | `UsageTracking::UsageTrackingException::~UsageTrackingException()` | destructor | none | none | [72](../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `debug-map:UsageTrackingException.cpp; range-inference:72` |
+| `0x10013aa3c` | `UsageTracking::UsageTrackingException::AssignDataRef(__CFData const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [72](../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `debug-map:UsageTrackingException.cpp; range-inference:72` |
+| `0x10013aa48` | `UsageTracking::UsageTrackingException::GetDataRef() const` | method | `unknown_return_t` **slot** | none | [72](../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `debug-map:UsageTrackingException.cpp; range-inference:72` |
 
 <a id="header"></a>
 

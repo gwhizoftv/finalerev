@@ -1,10 +1,14 @@
 # `NoteRestOptions`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 33, constructor 2, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 32 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -54,43 +58,43 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1002abd78` | `NoteRestOptions::GetDrop8thRest() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002abd80` | `NoteRestOptions::SetDrop8thRest(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002abd88` | `NoteRestOptions::GetDrop16thRest() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002abd90` | `NoteRestOptions::SetDrop16thRest(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002abd98` | `NoteRestOptions::GetDrop32ndRest() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002abda0` | `NoteRestOptions::SetDrop32ndRest(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002abda8` | `NoteRestOptions::GetDrop64thRest() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002abdb0` | `NoteRestOptions::SetDrop64thRest(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002abdb8` | `NoteRestOptions::GetDrop128thRest() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002abdc0` | `NoteRestOptions::SetDrop128thRest(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x10098d6c0` | `NoteRestOptions::NoteRestOptions(NoteRestOptions const&)` | constructor | none | `a1` **slots** | [573](../../../source-files/573-NoteRestOptions.cpp.md) |
-| `0x10098d744` | `NoteRestOptions::operator=(NoteRestOptions const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [573](../../../source-files/573-NoteRestOptions.cpp.md) |
-| `0x10098d7b0` | `NoteRestOptions::GetNoteRestOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [573](../../../source-files/573-NoteRestOptions.cpp.md) |
-| `0x10098d7f4` | `NoteRestOptions::SetDoShapeNotes(NoteRestOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [573](../../../source-files/573-NoteRestOptions.cpp.md) |
-| `0x10098d800` | `NoteRestOptions::SetDoCrossStaff(NoteRestOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [573](../../../source-files/573-NoteRestOptions.cpp.md) |
-| `0x10098d80c` | `NoteRestOptions::SetDrop64thRest(NoteRestOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [573](../../../source-files/573-NoteRestOptions.cpp.md) |
-| `0x10098d838` | `NoteRestOptions::SetDrop128thRest(NoteRestOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [573](../../../source-files/573-NoteRestOptions.cpp.md) |
-| `0x10098d864` | `NoteRestOptions::SetScaleManualPositioning(NoteRestOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [573](../../../source-files/573-NoteRestOptions.cpp.md) |
-| `0x10098d870` | `NoteRestOptions::SetDrop8thRest(NoteRestOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [573](../../../source-files/573-NoteRestOptions.cpp.md) |
-| `0x10098d89c` | `NoteRestOptions::SetDrop16thRest(NoteRestOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [573](../../../source-files/573-NoteRestOptions.cpp.md) |
-| `0x10098d8c8` | `NoteRestOptions::SetDrop32ndRest(NoteRestOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [573](../../../source-files/573-NoteRestOptions.cpp.md) |
-| `0x10098d8f4` | `NoteRestOptions::SetDrawOutline(NoteRestOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [573](../../../source-files/573-NoteRestOptions.cpp.md) |
-| `0x10098d900` | `NoteRestOptions::SetNoteColor(NoteRestOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [573](../../../source-files/573-NoteRestOptions.cpp.md) |
-| `0x10098d92c` | `NoteRestOptions::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [573](../../../source-files/573-NoteRestOptions.cpp.md) |
-| `0x10098dd08` | `NoteRestOptions::CreateNoteRestOptions(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [573](../../../source-files/573-NoteRestOptions.cpp.md) |
-| `0x10098deec` | `NoteRestOptions::Load()` | method | `unknown_return_t` **slot** | none | [573](../../../source-files/573-NoteRestOptions.cpp.md) |
-| `0x10098df7c` | `NoteRestOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [573](../../../source-files/573-NoteRestOptions.cpp.md) |
-| `0x10098e04c` | `NoteRestOptions::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [573](../../../source-files/573-NoteRestOptions.cpp.md) |
-| `0x10098e484` | `NoteRestOptions::InitializeLibIOList() const` | method | `unknown_return_t` **slot** | none | [573](../../../source-files/573-NoteRestOptions.cpp.md) |
-| `0x10098e8e8` | `NoteRestOptions::Reset()` | method | `unknown_return_t` **slot** | none | [573](../../../source-files/573-NoteRestOptions.cpp.md) |
-| `0x10098e938` | `NoteRestOptions::Save() const` | method | `unknown_return_t` **slot** | none | [573](../../../source-files/573-NoteRestOptions.cpp.md) |
-| `0x10098e988` | `NoteRestOptions::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [573](../../../source-files/573-NoteRestOptions.cpp.md) |
-| `0x10098ea14` | `NoteRestOptions::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [573](../../../source-files/573-NoteRestOptions.cpp.md) |
-| `0x10098eaa0` | `NoteRestOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [573](../../../source-files/573-NoteRestOptions.cpp.md) |
-| `0x10098ebec` | `NoteRestOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [573](../../../source-files/573-NoteRestOptions.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1002abd78` | `NoteRestOptions::GetDrop8thRest() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002abd80` | `NoteRestOptions::SetDrop8thRest(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002abd88` | `NoteRestOptions::GetDrop16thRest() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002abd90` | `NoteRestOptions::SetDrop16thRest(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002abd98` | `NoteRestOptions::GetDrop32ndRest() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002abda0` | `NoteRestOptions::SetDrop32ndRest(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002abda8` | `NoteRestOptions::GetDrop64thRest() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002abdb0` | `NoteRestOptions::SetDrop64thRest(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002abdb8` | `NoteRestOptions::GetDrop128thRest() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002abdc0` | `NoteRestOptions::SetDrop128thRest(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x10098d6c0` | `NoteRestOptions::NoteRestOptions(NoteRestOptions const&)` | constructor | none | `a1` **slots** | [573](../../../source-files/573-NoteRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:573` |
+| `0x10098d744` | `NoteRestOptions::operator=(NoteRestOptions const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [573](../../../source-files/573-NoteRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:573` |
+| `0x10098d7b0` | `NoteRestOptions::GetNoteRestOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [573](../../../source-files/573-NoteRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:573` |
+| `0x10098d7f4` | `NoteRestOptions::SetDoShapeNotes(NoteRestOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [573](../../../source-files/573-NoteRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:573` |
+| `0x10098d800` | `NoteRestOptions::SetDoCrossStaff(NoteRestOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [573](../../../source-files/573-NoteRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:573` |
+| `0x10098d80c` | `NoteRestOptions::SetDrop64thRest(NoteRestOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [573](../../../source-files/573-NoteRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:573` |
+| `0x10098d838` | `NoteRestOptions::SetDrop128thRest(NoteRestOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [573](../../../source-files/573-NoteRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:573` |
+| `0x10098d864` | `NoteRestOptions::SetScaleManualPositioning(NoteRestOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [573](../../../source-files/573-NoteRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:573` |
+| `0x10098d870` | `NoteRestOptions::SetDrop8thRest(NoteRestOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [573](../../../source-files/573-NoteRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:573` |
+| `0x10098d89c` | `NoteRestOptions::SetDrop16thRest(NoteRestOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [573](../../../source-files/573-NoteRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:573` |
+| `0x10098d8c8` | `NoteRestOptions::SetDrop32ndRest(NoteRestOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [573](../../../source-files/573-NoteRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:573` |
+| `0x10098d8f4` | `NoteRestOptions::SetDrawOutline(NoteRestOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [573](../../../source-files/573-NoteRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:573` |
+| `0x10098d900` | `NoteRestOptions::SetNoteColor(NoteRestOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [573](../../../source-files/573-NoteRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:573` |
+| `0x10098d92c` | `NoteRestOptions::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [573](../../../source-files/573-NoteRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:573` |
+| `0x10098dd08` | `NoteRestOptions::CreateNoteRestOptions(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [573](../../../source-files/573-NoteRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:573` |
+| `0x10098deec` | `NoteRestOptions::Load()` | method | `unknown_return_t` **slot** | none | [573](../../../source-files/573-NoteRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:573` |
+| `0x10098df7c` | `NoteRestOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [573](../../../source-files/573-NoteRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:573` |
+| `0x10098e04c` | `NoteRestOptions::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [573](../../../source-files/573-NoteRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:573` |
+| `0x10098e484` | `NoteRestOptions::InitializeLibIOList() const` | method | `unknown_return_t` **slot** | none | [573](../../../source-files/573-NoteRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:573` |
+| `0x10098e8e8` | `NoteRestOptions::Reset()` | method | `unknown_return_t` **slot** | none | [573](../../../source-files/573-NoteRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:573` |
+| `0x10098e938` | `NoteRestOptions::Save() const` | method | `unknown_return_t` **slot** | none | [573](../../../source-files/573-NoteRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:573` |
+| `0x10098e988` | `NoteRestOptions::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [573](../../../source-files/573-NoteRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:573` |
+| `0x10098ea14` | `NoteRestOptions::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [573](../../../source-files/573-NoteRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:573` |
+| `0x10098eaa0` | `NoteRestOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [573](../../../source-files/573-NoteRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:573` |
+| `0x10098ebec` | `NoteRestOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [573](../../../source-files/573-NoteRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:573` |
 
 ## Static members
 

@@ -1,10 +1,14 @@
 # `ETextBlock`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 74, constructor 3 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 108 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -58,85 +62,85 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100512030` | `ETextBlock::GetTextBlockSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) |
-| `0x100512074` | `ETextBlock::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) |
-| `0x1005120bc` | `ETextBlock::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) |
-| `0x10051264c` | `ETextBlock::GetMarkupFromTextTag(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) |
-| `0x1005126f8` | `ETextBlock::CreateTagMap()` | method | `unknown_return_t` **slot** | none | [303](../../../source-files/303-TextblokMarkup.cpp.md) |
-| `0x100512a0c` | `ETextBlock::SetTextID(ETextBlock&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) |
-| `0x100512a44` | `ETextBlock::SetWidth(ETextBlock&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) |
-| `0x100512a70` | `ETextBlock::SetHeight(ETextBlock&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) |
-| `0x100512a9c` | `ETextBlock::SetShapeID(ETextBlock&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) |
-| `0x100512ac8` | `ETextBlock::SetLineSpacingEvpu(ETextBlock&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) |
-| `0x100512af4` | `ETextBlock::SetLineSpacingPercent(ETextBlock&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) |
-| `0x100512b28` | `ETextBlock::SetXAdd(ETextBlock&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) |
-| `0x100512b54` | `ETextBlock::SetYAdd(ETextBlock&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) |
-| `0x100512b80` | `ETextBlock::SetJustify(ETextBlock&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) |
-| `0x100512be0` | `ETextBlock::SetNewPos36(ETextBlock&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) |
-| `0x100512be8` | `ETextBlock::SetUseRightPos(ETextBlock&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) |
-| `0x100512bf0` | `ETextBlock::SetShowBorderOrShape(ETextBlock&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) |
-| `0x100512bf8` | `ETextBlock::SetNoExpandSingleWord(ETextBlock&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) |
-| `0x100512c00` | `ETextBlock::SetWordWrap(ETextBlock&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) |
-| `0x100512c08` | `ETextBlock::SetInset(ETextBlock&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) |
-| `0x100512c38` | `ETextBlock::SetStdLine(ETextBlock&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) |
-| `0x100512c68` | `ETextBlock::SetRoundCorners(ETextBlock&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) |
-| `0x100512c70` | `ETextBlock::SetCornerRadius(ETextBlock&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) |
-| `0x100512c9c` | `ETextBlock::SetTextTag(ETextBlock&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) |
-| `0x100512d3c` | `ETextBlock::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [303](../../../source-files/303-TextblokMarkup.cpp.md) |
-| `0x10051340c` | `ETextBlock::CreateETextBlock(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) |
-| `0x100779240` | `ETextBlock::ClearETextBlock()` | method | `unknown_return_t` **slot** | none | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x100779250` | `ETextBlock::ETextBlock()` | constructor | none | none | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x100779280` | `ETextBlock::ETextBlock(char const*)` | constructor | none | `a1` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x100779290` | `ETextBlock::LoadETextBlock(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x1007792f8` | `ETextBlock::ETextBlock(short)` | constructor | none | `a1` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x100779328` | `ETextBlock::SetStandardLayout()` | method | `unknown_return_t` **slot** | none | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x100779450` | `ETextBlock::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x1007794d4` | `ETextBlock::SaveETextBlock(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x10077952c` | `ETextBlock::GetNewTextBlockID()` | method | `unknown_return_t` **slot** | none | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x100779554` | `ETextBlock::SetJustify(JUSTIFY)` | method | `unknown_return_t` **slot** | `a1` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x100779564` | `ETextBlock::SetTextTag(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x1007795a0` | `ETextBlock::GetJustify() const` | method | `unknown_return_t` **slot** | none | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x1007795ac` | `ETextBlock::IsNewPositioning() const` | method | `unknown_return_t` **slot** | none | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x1007795b8` | `ETextBlock::SetPositioning(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x1007795d8` | `ETextBlock::UseRightPagePos() const` | method | `unknown_return_t` **slot** | none | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x1007795e4` | `ETextBlock::SetRightPagePos(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x100779604` | `ETextBlock::GetShowBorderOrShape() const` | method | `unknown_return_t` **slot** | none | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x100779610` | `ETextBlock::SetShowBorderOrShape(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x100779630` | `ETextBlock::GetExpandSingleWord() const` | method | `unknown_return_t` **slot** | none | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x100779640` | `ETextBlock::SetExpandSingleWord(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x100779660` | `ETextBlock::GetWordWrap() const` | method | `unknown_return_t` **slot** | none | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x10077966c` | `ETextBlock::SetWordWrap(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x10077968c` | `ETextBlock::GetLineSpacingIsPercent() const` | method | `unknown_return_t` **slot** | none | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x100779698` | `ETextBlock::SetLineSpacingIsPercent(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x1007796b8` | `ETextBlock::GetRoundCorners() const` | method | `unknown_return_t` **slot** | none | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x1007796c4` | `ETextBlock::SetRoundCorners(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x1007796e4` | `ETextBlock::CopyETextBlock() const` | method | `unknown_return_t` **slot** | none | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x10077977c` | `ETextBlock::GetTextTag() const` | method | `unknown_return_t` **slot** | none | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x10077979c` | `ETextBlock::IsCustomFrame() const` | method | `unknown_return_t` **slot** | none | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x1007797c4` | `ETextBlock::DoesRawTextBlockExist() const` | method | `unknown_return_t` **slot** | none | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x100779818` | `ETextBlock::DeepDiff(ETextBlock const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x100779a5c` | `ETextBlock::IsFrameDifferent(ETextBlock const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x100779b10` | `ETextBlock::OldToNewTextTag(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x100779bf0` | `ETextBlock::NewToOldTextTag(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x100779c60` | `ETextBlock::DeleteTextBlock(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x100779cec` | `ETextBlock::ExistTextBlock(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x100779cfc` | `ETextBlock::CopyTextBlock(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x100779db4` | `ETextBlock::Sweep(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x100779e14` | `ETextBlock::SweepBack(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x100779e74` | `ETextBlock::IsTextInUse(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x10077a1ac` | `ETextBlock::ReplaceShapes(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x10077a248` | `ETextBlock::SearchShapes(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x10077a2ac` | `ETextBlock::ModifyShapes(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x10077a348` | `ETextBlock::DeleteShapes(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) |
-| `0x100893450` | `ETextBlock::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x100897f7c` | `ETextBlock::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x10089be08` | `ETextBlock::FX_CreateEData(EDataID&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x10089eb5c` | `ETextBlock::FX_PreviousEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x1008a07e8` | `ETextBlock::FX_NextEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x1009bcf1c` | `ETextBlock::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) |
-| `0x1009bd304` | `ETextBlock::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100512030` | `ETextBlock::GetTextBlockSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:303` |
+| `0x100512074` | `ETextBlock::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:303` |
+| `0x1005120bc` | `ETextBlock::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:303` |
+| `0x10051264c` | `ETextBlock::GetMarkupFromTextTag(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:303` |
+| `0x1005126f8` | `ETextBlock::CreateTagMap()` | method | `unknown_return_t` **slot** | none | [303](../../../source-files/303-TextblokMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:303` |
+| `0x100512a0c` | `ETextBlock::SetTextID(ETextBlock&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:303` |
+| `0x100512a44` | `ETextBlock::SetWidth(ETextBlock&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:303` |
+| `0x100512a70` | `ETextBlock::SetHeight(ETextBlock&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:303` |
+| `0x100512a9c` | `ETextBlock::SetShapeID(ETextBlock&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:303` |
+| `0x100512ac8` | `ETextBlock::SetLineSpacingEvpu(ETextBlock&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:303` |
+| `0x100512af4` | `ETextBlock::SetLineSpacingPercent(ETextBlock&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:303` |
+| `0x100512b28` | `ETextBlock::SetXAdd(ETextBlock&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:303` |
+| `0x100512b54` | `ETextBlock::SetYAdd(ETextBlock&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:303` |
+| `0x100512b80` | `ETextBlock::SetJustify(ETextBlock&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:303` |
+| `0x100512be0` | `ETextBlock::SetNewPos36(ETextBlock&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:303` |
+| `0x100512be8` | `ETextBlock::SetUseRightPos(ETextBlock&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:303` |
+| `0x100512bf0` | `ETextBlock::SetShowBorderOrShape(ETextBlock&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:303` |
+| `0x100512bf8` | `ETextBlock::SetNoExpandSingleWord(ETextBlock&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:303` |
+| `0x100512c00` | `ETextBlock::SetWordWrap(ETextBlock&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:303` |
+| `0x100512c08` | `ETextBlock::SetInset(ETextBlock&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:303` |
+| `0x100512c38` | `ETextBlock::SetStdLine(ETextBlock&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:303` |
+| `0x100512c68` | `ETextBlock::SetRoundCorners(ETextBlock&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:303` |
+| `0x100512c70` | `ETextBlock::SetCornerRadius(ETextBlock&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:303` |
+| `0x100512c9c` | `ETextBlock::SetTextTag(ETextBlock&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:303` |
+| `0x100512d3c` | `ETextBlock::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [303](../../../source-files/303-TextblokMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:303` |
+| `0x10051340c` | `ETextBlock::CreateETextBlock(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [303](../../../source-files/303-TextblokMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:303` |
+| `0x100779240` | `ETextBlock::ClearETextBlock()` | method | `unknown_return_t` **slot** | none | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x100779250` | `ETextBlock::ETextBlock()` | constructor | none | none | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x100779280` | `ETextBlock::ETextBlock(char const*)` | constructor | none | `a1` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x100779290` | `ETextBlock::LoadETextBlock(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x1007792f8` | `ETextBlock::ETextBlock(short)` | constructor | none | `a1` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x100779328` | `ETextBlock::SetStandardLayout()` | method | `unknown_return_t` **slot** | none | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x100779450` | `ETextBlock::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x1007794d4` | `ETextBlock::SaveETextBlock(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x10077952c` | `ETextBlock::GetNewTextBlockID()` | method | `unknown_return_t` **slot** | none | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x100779554` | `ETextBlock::SetJustify(JUSTIFY)` | method | `unknown_return_t` **slot** | `a1` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x100779564` | `ETextBlock::SetTextTag(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x1007795a0` | `ETextBlock::GetJustify() const` | method | `unknown_return_t` **slot** | none | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x1007795ac` | `ETextBlock::IsNewPositioning() const` | method | `unknown_return_t` **slot** | none | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x1007795b8` | `ETextBlock::SetPositioning(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x1007795d8` | `ETextBlock::UseRightPagePos() const` | method | `unknown_return_t` **slot** | none | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x1007795e4` | `ETextBlock::SetRightPagePos(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x100779604` | `ETextBlock::GetShowBorderOrShape() const` | method | `unknown_return_t` **slot** | none | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x100779610` | `ETextBlock::SetShowBorderOrShape(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x100779630` | `ETextBlock::GetExpandSingleWord() const` | method | `unknown_return_t` **slot** | none | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x100779640` | `ETextBlock::SetExpandSingleWord(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x100779660` | `ETextBlock::GetWordWrap() const` | method | `unknown_return_t` **slot** | none | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x10077966c` | `ETextBlock::SetWordWrap(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x10077968c` | `ETextBlock::GetLineSpacingIsPercent() const` | method | `unknown_return_t` **slot** | none | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x100779698` | `ETextBlock::SetLineSpacingIsPercent(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x1007796b8` | `ETextBlock::GetRoundCorners() const` | method | `unknown_return_t` **slot** | none | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x1007796c4` | `ETextBlock::SetRoundCorners(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x1007796e4` | `ETextBlock::CopyETextBlock() const` | method | `unknown_return_t` **slot** | none | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x10077977c` | `ETextBlock::GetTextTag() const` | method | `unknown_return_t` **slot** | none | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x10077979c` | `ETextBlock::IsCustomFrame() const` | method | `unknown_return_t` **slot** | none | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x1007797c4` | `ETextBlock::DoesRawTextBlockExist() const` | method | `unknown_return_t` **slot** | none | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x100779818` | `ETextBlock::DeepDiff(ETextBlock const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x100779a5c` | `ETextBlock::IsFrameDifferent(ETextBlock const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x100779b10` | `ETextBlock::OldToNewTextTag(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x100779bf0` | `ETextBlock::NewToOldTextTag(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x100779c60` | `ETextBlock::DeleteTextBlock(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x100779cec` | `ETextBlock::ExistTextBlock(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x100779cfc` | `ETextBlock::CopyTextBlock(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x100779db4` | `ETextBlock::Sweep(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x100779e14` | `ETextBlock::SweepBack(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x100779e74` | `ETextBlock::IsTextInUse(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x10077a1ac` | `ETextBlock::ReplaceShapes(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x10077a248` | `ETextBlock::SearchShapes(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x10077a2ac` | `ETextBlock::ModifyShapes(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x10077a348` | `ETextBlock::DeleteShapes(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [453](../../../source-files/453-TEXTBLOK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:453` |
+| `0x100893450` | `ETextBlock::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x100897f7c` | `ETextBlock::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x10089be08` | `ETextBlock::FX_CreateEData(EDataID&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x10089eb5c` | `ETextBlock::FX_PreviousEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x1008a07e8` | `ETextBlock::FX_NextEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x1009bcf1c` | `ETextBlock::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:584` |
+| `0x1009bd304` | `ETextBlock::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:584` |
 
 ## Static members
 

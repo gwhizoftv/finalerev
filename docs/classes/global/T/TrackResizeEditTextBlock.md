@@ -1,10 +1,14 @@
 # `TrackResizeEditTextBlock`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 3, destructor 2, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 256 bytes | |
 | Polymorphic | yes: vtable `0x1028fb430`, 13 slots in its first group | decoded vtable |
 | Base classes | `FinObjectDragger` (public) | typeinfo |
@@ -42,13 +46,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100241ef0` | `TrackResizeEditTextBlock::~TrackResizeEditTextBlock()` | destructor | none | none | [129](../../../source-files/129-SMRTROTS.CPP.md) |
-| `0x1007027f4` | `TrackResizeEditTextBlock::TrackResizeEditTextBlock(ECNTL)` | constructor | none | `a1` **slots** | [418](../../../source-files/418-EDTEXT.CPP.md) |
-| `0x1007028b0` | `TrackResizeEditTextBlock::DrawInitialBackground(EDC)` | method | `unknown_return_t` **slot** | `a1` **slots** | [418](../../../source-files/418-EDTEXT.CPP.md) |
-| `0x100702914` | `TrackResizeEditTextBlock::UpdateEndDrag()` | method | `unknown_return_t` **slot** | none | [418](../../../source-files/418-EDTEXT.CPP.md) |
-| `0x1007029dc` | `TrackResizeEditTextBlock::UpdateTrackMouseCallback()` | method | `unknown_return_t` **slot** | none | [418](../../../source-files/418-EDTEXT.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100241ef0` | `TrackResizeEditTextBlock::~TrackResizeEditTextBlock()` | destructor | none | none | [129](../../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x1007027f4` | `TrackResizeEditTextBlock::TrackResizeEditTextBlock(ECNTL)` | constructor | none | `a1` **slots** | [418](../../../source-files/418-EDTEXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:418` |
+| `0x1007028b0` | `TrackResizeEditTextBlock::DrawInitialBackground(EDC)` | method | `unknown_return_t` **slot** | `a1` **slots** | [418](../../../source-files/418-EDTEXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:418` |
+| `0x100702914` | `TrackResizeEditTextBlock::UpdateEndDrag()` | method | `unknown_return_t` **slot** | none | [418](../../../source-files/418-EDTEXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:418` |
+| `0x1007029dc` | `TrackResizeEditTextBlock::UpdateTrackMouseCallback()` | method | `unknown_return_t` **slot** | none | [418](../../../source-files/418-EDTEXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:418` |
 
 <a id="header"></a>
 

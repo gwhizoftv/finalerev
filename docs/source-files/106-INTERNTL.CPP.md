@@ -1,5 +1,7 @@
 # INTERNTL.CPP
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 106 of 635 · previous: [MKCHSTUP.CPP](105-MKCHSTUP.CPP.md) · next: [FINEXMAN.CPP](107-FINEXMAN.CPP.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 4 (4 names) |
 | Static initializer | `__GLOBAL__sub_I_INTERNTL.CPP` at `0x1001d4630`, 68 bytes |
 | Types | static initializer 1, C++ function 3 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 4 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 3, file-local 1 |
 | Main owners | (unqualified) 4 |
 | Cold parts at the end of the code | 0 (0 bytes) |
@@ -22,12 +26,12 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x1001d4560` | 52 | C++ function | hidden | `DecimalToLocal(FinUString&)` | — | 1. `FinUString&` (layout: [FinUString](record-layouts.md#layout-FinUString)) |
-| `0x1001d4594` | 76 | C++ function | hidden | `DecimalToLocal(char*)` | — | 1. `char*` |
-| `0x1001d45e0` | 80 | C++ function | hidden | `LocalToDecimal(char*)` | — | 1. `char*` |
-| `0x1001d4630` | 68 | static initializer | file-local | `__GLOBAL__sub_I_INTERNTL.CPP` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1001d4560` | 52 | C++ function | hidden | `DecimalToLocal(FinUString&)` | — | 1. `FinUString&` (layout: [FinUString](record-layouts.md#layout-FinUString)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:106` |
+| `0x1001d4594` | 76 | C++ function | hidden | `DecimalToLocal(char*)` | — | 1. `char*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:106` |
+| `0x1001d45e0` | 80 | C++ function | hidden | `LocalToDecimal(char*)` | — | 1. `char*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:106` |
+| `0x1001d4630` | 68 | static initializer | file-local | `__GLOBAL__sub_I_INTERNTL.CPP` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:106` |
 
 ## Data in binary order
 

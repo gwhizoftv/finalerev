@@ -1,10 +1,14 @@
 # `NetworkConnection`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 4, destructor 2, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 25 bytes | |
 | Polymorphic | yes: vtable `0x102902f80`, 2 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -33,14 +37,14 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10082d9c8` | `NetworkConnection::NetworkConnection(char const*)` | constructor | none | `a1` **slots** | [498](../../../source-files/498-AudioFileSignalProcessor.cpp.md) |
-| `0x10082da20` | `NetworkConnection::~NetworkConnection()` | destructor | none | none | [498](../../../source-files/498-AudioFileSignalProcessor.cpp.md) |
-| `0x10082da90` | `NetworkConnection::Open(int, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [498](../../../source-files/498-AudioFileSignalProcessor.cpp.md) |
-| `0x10082db50` | `NetworkConnection::Close()` | method | `unknown_return_t` **slot** | none | [498](../../../source-files/498-AudioFileSignalProcessor.cpp.md) |
-| `0x10082db94` | `NetworkConnection::Send(int&, char const*, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [498](../../../source-files/498-AudioFileSignalProcessor.cpp.md) |
-| `0x10082dc48` | `NetworkConnection::Receive(int&, char*, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [498](../../../source-files/498-AudioFileSignalProcessor.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10082d9c8` | `NetworkConnection::NetworkConnection(char const*)` | constructor | none | `a1` **slots** | [498](../../../source-files/498-AudioFileSignalProcessor.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:498` |
+| `0x10082da20` | `NetworkConnection::~NetworkConnection()` | destructor | none | none | [498](../../../source-files/498-AudioFileSignalProcessor.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:498` |
+| `0x10082da90` | `NetworkConnection::Open(int, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [498](../../../source-files/498-AudioFileSignalProcessor.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:498` |
+| `0x10082db50` | `NetworkConnection::Close()` | method | `unknown_return_t` **slot** | none | [498](../../../source-files/498-AudioFileSignalProcessor.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:498` |
+| `0x10082db94` | `NetworkConnection::Send(int&, char const*, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [498](../../../source-files/498-AudioFileSignalProcessor.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:498` |
+| `0x10082dc48` | `NetworkConnection::Receive(int&, char*, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [498](../../../source-files/498-AudioFileSignalProcessor.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:498` |
 
 <a id="header"></a>
 

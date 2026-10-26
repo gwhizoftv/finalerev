@@ -1,10 +1,14 @@
 # `escrb::HyperScribeLayerDrawing`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 3, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 32 bytes | |
 | Polymorphic | yes: vtable `0x1028d9a08`, 4 slots in its first group | decoded vtable |
 | Base classes | `OverlayDrawing` (public) | typeinfo |
@@ -35,12 +39,12 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100209e48` | `escrb::HyperScribeLayerDrawing::GetInstance()` | method | `unknown_return_t` **slot** | none | [119](../../source-files/119-HYROTS.CPP.md) |
-| `0x10020b36c` | `escrb::HyperScribeLayerDrawing::~HyperScribeLayerDrawing()` | destructor | none | none | [119](../../source-files/119-HYROTS.CPP.md) |
-| `0x10020b3ec` | `escrb::HyperScribeLayerDrawing::DrawOverlayObject(MusView*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [119](../../source-files/119-HYROTS.CPP.md) |
-| `0x10020f410` | `escrb::HyperScribeLayerDrawing::AddScribeRecord(escrb::SCRBRECORD const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [119](../../source-files/119-HYROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100209e48` | `escrb::HyperScribeLayerDrawing::GetInstance()` | method | `unknown_return_t` **slot** | none | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
+| `0x10020b36c` | `escrb::HyperScribeLayerDrawing::~HyperScribeLayerDrawing()` | destructor | none | none | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
+| `0x10020b3ec` | `escrb::HyperScribeLayerDrawing::DrawOverlayObject(MusView*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
+| `0x10020f410` | `escrb::HyperScribeLayerDrawing::AddScribeRecord(escrb::SCRBRECORD const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
 
 <a id="header"></a>
 

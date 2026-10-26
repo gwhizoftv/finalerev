@@ -1,10 +1,14 @@
 # `MacOSXFileHelper`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | destructor 3, method 2, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 184 bytes | |
 | Polymorphic | yes: vtable `0x1028fe190`, 9 slots in its first group | decoded vtable |
 | Base classes | `MemoryBufferHelperBase` (public) | typeinfo |
@@ -39,12 +43,12 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100784e68` | `MacOSXFileHelper::MacOSXFileHelper(FinUString const&, FinUString const&)` | constructor | none | `a1`, `a2` **slots** | [456](../../../source-files/456-LyricOnPageEdit.cpp.md) |
-| `0x100785048` | `MacOSXFileHelper::~MacOSXFileHelper()` | destructor | none | none | [456](../../../source-files/456-LyricOnPageEdit.cpp.md) |
-| `0x1007850c0` | `MacOSXFileHelper::Commit(MemoryBufferHelperBase::LogData&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [456](../../../source-files/456-LyricOnPageEdit.cpp.md) |
-| `0x1007852bc` | `MacOSXFileHelper::Flush()` | method | `unknown_return_t` **slot** | none | [456](../../../source-files/456-LyricOnPageEdit.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100784e68` | `MacOSXFileHelper::MacOSXFileHelper(FinUString const&, FinUString const&)` | constructor | none | `a1`, `a2` **slots** | [456](../../../source-files/456-LyricOnPageEdit.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:456` |
+| `0x100785048` | `MacOSXFileHelper::~MacOSXFileHelper()` | destructor | none | none | [456](../../../source-files/456-LyricOnPageEdit.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:456` |
+| `0x1007850c0` | `MacOSXFileHelper::Commit(MemoryBufferHelperBase::LogData&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [456](../../../source-files/456-LyricOnPageEdit.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:456` |
+| `0x1007852bc` | `MacOSXFileHelper::Flush()` | method | `unknown_return_t` **slot** | none | [456](../../../source-files/456-LyricOnPageEdit.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:456` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `ENCODETEXT_DATA`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 21, constructor 2, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028dd438`, 37 slots in its first group | decoded vtable |
 | Base classes | `ENCODETEXT_DATA_BASE` (public) | typeinfo |
@@ -60,31 +64,31 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10029e338` | `ENCODETEXT_DATA::ENCODETEXT_DATA()` | constructor | none | none | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x10029e7d0` | `ENCODETEXT_DATA::EncodeEUniChar32(TEXT_ENCODING, TextType, TextContext, short, unsigned int&, bool*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002a15fc` | `ENCODETEXT_DATA::~ENCODETEXT_DATA()` | destructor | none | none | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002a17bc` | `ENCODETEXT_DATA::EncodeFileInfoStrings(TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002a1890` | `ENCODETEXT_DATA::EncodeFileInfoString(TEXT_ENCODING, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002a1c80` | `ENCODETEXT_DATA::GetEFontIDForFileInfoString(TEXT_ENCODING, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002a2374` | `ENCODETEXT_DATA::PrepareForEncodeText(TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002a50f8` | `ENCODETEXT_DATA::EncodeTextExpressions(TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002a53f0` | `ENCODETEXT_DATA::EncodeShapeExpressionText(TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002a56dc` | `ENCODETEXT_DATA::EncodeRepeatText(TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002a5a9c` | `ENCODETEXT_DATA::EncodePlaybackRouteNames(TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002a5dc8` | `ENCODETEXT_DATA::EncodeStaffStyleNames(TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002a5e58` | `ENCODETEXT_DATA::EncodeDrumLibraryNames(TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002a6134` | `ENCODETEXT_DATA::EncodeStaffListNames(TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002a6968` | `ENCODETEXT_DATA::EncodeFileInfoHeader(EnigmaFileHeader&, TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002a696c` | `ENCODETEXT_DATA::EncodeShapeText(TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002a7ac8` | `ENCODETEXT_DATA::EncodeMeasureNumbers(TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002a8ad0` | `ENCODETEXT_DATA::EncodeKeySymList(TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002a8dbc` | `ENCODETEXT_DATA::EncodeFretInstNames(TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002a8dc0` | `ENCODETEXT_DATA::EncodeFretStyleNames(TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002a9020` | `ENCODETEXT_DATA::EncodeFretGroupNames(TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002ac2f4` | `ENCODETEXT_DATA::EncodeMarkingCategoryNames(TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002ac5f8` | `ENCODETEXT_DATA::EncodeLyricPunctuationString(TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10029e338` | `ENCODETEXT_DATA::ENCODETEXT_DATA()` | constructor | none | none | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x10029e7d0` | `ENCODETEXT_DATA::EncodeEUniChar32(TEXT_ENCODING, TextType, TextContext, short, unsigned int&, bool*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002a15fc` | `ENCODETEXT_DATA::~ENCODETEXT_DATA()` | destructor | none | none | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002a17bc` | `ENCODETEXT_DATA::EncodeFileInfoStrings(TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002a1890` | `ENCODETEXT_DATA::EncodeFileInfoString(TEXT_ENCODING, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002a1c80` | `ENCODETEXT_DATA::GetEFontIDForFileInfoString(TEXT_ENCODING, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002a2374` | `ENCODETEXT_DATA::PrepareForEncodeText(TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002a50f8` | `ENCODETEXT_DATA::EncodeTextExpressions(TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002a53f0` | `ENCODETEXT_DATA::EncodeShapeExpressionText(TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002a56dc` | `ENCODETEXT_DATA::EncodeRepeatText(TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002a5a9c` | `ENCODETEXT_DATA::EncodePlaybackRouteNames(TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002a5dc8` | `ENCODETEXT_DATA::EncodeStaffStyleNames(TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002a5e58` | `ENCODETEXT_DATA::EncodeDrumLibraryNames(TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002a6134` | `ENCODETEXT_DATA::EncodeStaffListNames(TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002a6968` | `ENCODETEXT_DATA::EncodeFileInfoHeader(EnigmaFileHeader&, TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002a696c` | `ENCODETEXT_DATA::EncodeShapeText(TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002a7ac8` | `ENCODETEXT_DATA::EncodeMeasureNumbers(TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002a8ad0` | `ENCODETEXT_DATA::EncodeKeySymList(TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002a8dbc` | `ENCODETEXT_DATA::EncodeFretInstNames(TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002a8dc0` | `ENCODETEXT_DATA::EncodeFretStyleNames(TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002a9020` | `ENCODETEXT_DATA::EncodeFretGroupNames(TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002ac2f4` | `ENCODETEXT_DATA::EncodeMarkingCategoryNames(TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002ac5f8` | `ENCODETEXT_DATA::EncodeLyricPunctuationString(TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
 
 <a id="header"></a>
 

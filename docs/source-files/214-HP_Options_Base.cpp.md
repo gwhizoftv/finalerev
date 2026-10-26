@@ -1,5 +1,7 @@
 # HP_Options_Base.cpp
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 214 of 635 · previous: [MappingsMarkup.cpp](213-MappingsMarkup.cpp.md) · next: [MarkingsListMarkup.cpp](215-MarkingsListMarkup.cpp.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 36 (36 names) |
 | Static initializer | `__GLOBAL__sub_I_HP_Options_Base.cpp` at `0x1003a51e0`, 540 bytes |
 | Types | static initializer 1, constructor 2, destructor 3, method 22, Objective-C method 8 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 36 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 27, file-local 9 |
 | Main owners | `fcdlg::FCHPOptionsPage_Base` 27, `HP_Options_Tab_Controller` 8, (unqualified) 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
@@ -24,44 +28,44 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x1003a374c` | 424 | constructor | hidden | `fcdlg::FCHPOptionsPage_Base::FCHPOptionsPage_Base()` | none (constructor) | none |
-| `0x1003a38f4` | 4 | constructor | hidden | `fcdlg::FCHPOptionsPage_Base::FCHPOptionsPage_Base()` | none (constructor) | none |
-| `0x1003a38f8` | 140 | destructor | hidden | `fcdlg::FCHPOptionsPage_Base::~FCHPOptionsPage_Base()` | none (destructor) | none |
-| `0x1003a3984` | 4 | destructor | hidden | `fcdlg::FCHPOptionsPage_Base::~FCHPOptionsPage_Base()` | none (destructor) | none |
-| `0x1003a3988` | 20 | destructor | hidden | `fcdlg::FCHPOptionsPage_Base::~FCHPOptionsPage_Base()` | none (destructor) | none |
-| `0x1003a399c` | 4 | method | hidden | `fcdlg::FCHPOptionsPage_Base::DoDataExchange(void*)` | — | 1. `void*` |
-| `0x1003a39a0` | 176 | method | hidden | `fcdlg::FCHPOptionsPage_Base::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
-| `0x1003a3a50` | 736 | method | hidden | `fcdlg::FCHPOptionsPage_Base::OnDuplicateSet()` | — | none |
-| `0x1003a3d30` | 132 | method | hidden | `fcdlg::FCHPOptionsPage_Base::OnDeleteSet()` | — | none |
-| `0x1003a3db4` | 132 | method | hidden | `fcdlg::FCHPOptionsPage_Base::OnDefault()` | — | none |
-| `0x1003a3e38` | 204 | method | hidden | `fcdlg::FCHPOptionsPage_Base::PrefSetSelectionChanged()` | — | none |
-| `0x1003a3f04` | 316 | method | hidden | `fcdlg::FCHPOptionsPage_Base::OnNameChange()` | — | none |
-| `0x1003a4040` | 88 | method | hidden | `fcdlg::FCHPOptionsPage_Base::OnLock()` | — | none |
-| `0x1003a4098` | 316 | method | hidden | `fcdlg::FCHPOptionsPage_Base::OnAttachToFile()` | — | none |
-| `0x1003a41d4` | 104 | method | hidden | `fcdlg::FCHPOptionsPage_Base::OnInitDialog()` | — | none |
-| `0x1003a423c` | 340 | method | hidden | `fcdlg::FCHPOptionsPage_Base::OnKillActive()` | — | none |
-| `0x1003a4390` | 136 | method | hidden | `fcdlg::FCHPOptionsPage_Base::OnOK()` | — | none |
-| `0x1003a4418` | 492 | method | hidden | `fcdlg::FCHPOptionsPage_Base::OnSetActive()` | — | none |
-| `0x1003a4604` | 736 | method | hidden | `fcdlg::FCHPOptionsPage_Base::SetupPrefSetPopup()` | — | none |
-| `0x1003a48e4` | 1,048 | method | hidden | `fcdlg::FCHPOptionsPage_Base::SetupDialog()` | — | none |
-| `0x1003a4cfc` | 4 | method | hidden | `fcdlg::FCHPOptionsPage_Base::LoadSettings()` | — | none |
-| `0x1003a4d00` | 156 | method | hidden | `fcdlg::FCHPOptionsPage_Base::SetupLock(bool)` | — | 1. `bool` |
-| `0x1003a4d9c` | 240 | method | hidden | `fcdlg::FCHPOptionsPage_Base::SaveCurrentPrefSet()` | — | none |
-| `0x1003a4e8c` | 36 | method | hidden | `fcdlg::FCHPOptionsPage_Base::ValModfied(bool)` | — | 1. `bool` |
-| `0x1003a4eb0` | 240 | method | hidden | `fcdlg::FCHPOptionsPage_Base::SetupPrefSetName()` | — | none |
-| `0x1003a4fa0` | 72 | method | hidden | `fcdlg::FCHPOptionsPage_Base::DeleteAttachedSet()` | — | none |
-| `0x1003a4fe8` | 344 | method | hidden | `fcdlg::FCHPOptionsPage_Base::CheckForDetach()` | — | none |
-| `0x1003a5140` | 52 | Objective-C method | file-local | `-[HP_Options_Tab_Controller initWithNibName:bundle:]` | `id` | initWithNibName: `id`<br>bundle: `id` |
-| `0x1003a5174` | 16 | Objective-C method | file-local | `-[HP_Options_Tab_Controller SetPrefs:]` | `void` | SetPrefs: `void *` |
-| `0x1003a5184` | 4 | Objective-C method | file-local | `-[HP_Options_Tab_Controller LockPref:]` | `void` | LockPref: `bool` |
-| `0x1003a5188` | 16 | Objective-C method | file-local | `-[HP_Options_Tab_Controller SetParent:]` | `void` | SetParent: `void *` |
-| `0x1003a5198` | 4 | Objective-C method | file-local | `-[HP_Options_Tab_Controller UpdatePref]` | `void` | none |
-| `0x1003a519c` | 12 | Objective-C method | file-local | `-[HP_Options_Tab_Controller ButtonClicked:]` | `void` | ButtonClicked: `id` |
-| `0x1003a51a8` | 12 | Objective-C method | file-local | `-[HP_Options_Tab_Controller controlTextDidChange:]` | `void` | controlTextDidChange: `id` |
-| `0x1003a51b4` | 44 | Objective-C method | file-local | `-[HP_Options_Tab_Controller OnValueChanged]` | `void` | none |
-| `0x1003a51e0` | 540 | static initializer | file-local | `__GLOBAL__sub_I_HP_Options_Base.cpp` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1003a374c` | 424 | constructor | hidden | `fcdlg::FCHPOptionsPage_Base::FCHPOptionsPage_Base()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:214` |
+| `0x1003a38f4` | 4 | constructor | hidden | `fcdlg::FCHPOptionsPage_Base::FCHPOptionsPage_Base()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:214` |
+| `0x1003a38f8` | 140 | destructor | hidden | `fcdlg::FCHPOptionsPage_Base::~FCHPOptionsPage_Base()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:214` |
+| `0x1003a3984` | 4 | destructor | hidden | `fcdlg::FCHPOptionsPage_Base::~FCHPOptionsPage_Base()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:214` |
+| `0x1003a3988` | 20 | destructor | hidden | `fcdlg::FCHPOptionsPage_Base::~FCHPOptionsPage_Base()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:214` |
+| `0x1003a399c` | 4 | method | hidden | `fcdlg::FCHPOptionsPage_Base::DoDataExchange(void*)` | — | 1. `void*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:214` |
+| `0x1003a39a0` | 176 | method | hidden | `fcdlg::FCHPOptionsPage_Base::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:214` |
+| `0x1003a3a50` | 736 | method | hidden | `fcdlg::FCHPOptionsPage_Base::OnDuplicateSet()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:214` |
+| `0x1003a3d30` | 132 | method | hidden | `fcdlg::FCHPOptionsPage_Base::OnDeleteSet()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:214` |
+| `0x1003a3db4` | 132 | method | hidden | `fcdlg::FCHPOptionsPage_Base::OnDefault()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:214` |
+| `0x1003a3e38` | 204 | method | hidden | `fcdlg::FCHPOptionsPage_Base::PrefSetSelectionChanged()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:214` |
+| `0x1003a3f04` | 316 | method | hidden | `fcdlg::FCHPOptionsPage_Base::OnNameChange()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:214` |
+| `0x1003a4040` | 88 | method | hidden | `fcdlg::FCHPOptionsPage_Base::OnLock()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:214` |
+| `0x1003a4098` | 316 | method | hidden | `fcdlg::FCHPOptionsPage_Base::OnAttachToFile()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:214` |
+| `0x1003a41d4` | 104 | method | hidden | `fcdlg::FCHPOptionsPage_Base::OnInitDialog()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:214` |
+| `0x1003a423c` | 340 | method | hidden | `fcdlg::FCHPOptionsPage_Base::OnKillActive()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:214` |
+| `0x1003a4390` | 136 | method | hidden | `fcdlg::FCHPOptionsPage_Base::OnOK()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:214` |
+| `0x1003a4418` | 492 | method | hidden | `fcdlg::FCHPOptionsPage_Base::OnSetActive()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:214` |
+| `0x1003a4604` | 736 | method | hidden | `fcdlg::FCHPOptionsPage_Base::SetupPrefSetPopup()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:214` |
+| `0x1003a48e4` | 1,048 | method | hidden | `fcdlg::FCHPOptionsPage_Base::SetupDialog()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:214` |
+| `0x1003a4cfc` | 4 | method | hidden | `fcdlg::FCHPOptionsPage_Base::LoadSettings()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:214` |
+| `0x1003a4d00` | 156 | method | hidden | `fcdlg::FCHPOptionsPage_Base::SetupLock(bool)` | — | 1. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:214` |
+| `0x1003a4d9c` | 240 | method | hidden | `fcdlg::FCHPOptionsPage_Base::SaveCurrentPrefSet()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:214` |
+| `0x1003a4e8c` | 36 | method | hidden | `fcdlg::FCHPOptionsPage_Base::ValModfied(bool)` | — | 1. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:214` |
+| `0x1003a4eb0` | 240 | method | hidden | `fcdlg::FCHPOptionsPage_Base::SetupPrefSetName()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:214` |
+| `0x1003a4fa0` | 72 | method | hidden | `fcdlg::FCHPOptionsPage_Base::DeleteAttachedSet()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:214` |
+| `0x1003a4fe8` | 344 | method | hidden | `fcdlg::FCHPOptionsPage_Base::CheckForDetach()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:214` |
+| `0x1003a5140` | 52 | Objective-C method | file-local | `-[HP_Options_Tab_Controller initWithNibName:bundle:]` | `id` | initWithNibName: `id`<br>bundle: `id` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:214` |
+| `0x1003a5174` | 16 | Objective-C method | file-local | `-[HP_Options_Tab_Controller SetPrefs:]` | `void` | SetPrefs: `void *` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:214` |
+| `0x1003a5184` | 4 | Objective-C method | file-local | `-[HP_Options_Tab_Controller LockPref:]` | `void` | LockPref: `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:214` |
+| `0x1003a5188` | 16 | Objective-C method | file-local | `-[HP_Options_Tab_Controller SetParent:]` | `void` | SetParent: `void *` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:214` |
+| `0x1003a5198` | 4 | Objective-C method | file-local | `-[HP_Options_Tab_Controller UpdatePref]` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:214` |
+| `0x1003a519c` | 12 | Objective-C method | file-local | `-[HP_Options_Tab_Controller ButtonClicked:]` | `void` | ButtonClicked: `id` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:214` |
+| `0x1003a51a8` | 12 | Objective-C method | file-local | `-[HP_Options_Tab_Controller controlTextDidChange:]` | `void` | controlTextDidChange: `id` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:214` |
+| `0x1003a51b4` | 44 | Objective-C method | file-local | `-[HP_Options_Tab_Controller OnValueChanged]` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:214` |
+| `0x1003a51e0` | 540 | static initializer | file-local | `__GLOBAL__sub_I_HP_Options_Base.cpp` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:214` |
 
 ## Data in binary order
 

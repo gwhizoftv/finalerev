@@ -1,10 +1,14 @@
 # `PercussionNoteInfo`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 34, operator 3, constructor 3 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 24 bytes (exact) | `std::vector<PercussionNoteInfo>` holds `SIZE_MAX / 24` |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -47,48 +51,48 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1002acdf8` | `PercussionNoteInfo::GetClosedNoteHead() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002ace00` | `PercussionNoteInfo::SetClosedNoteHead(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002ace08` | `PercussionNoteInfo::GetHalfNoteHead() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002ace10` | `PercussionNoteInfo::SetHalfNoteHead(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002ace18` | `PercussionNoteInfo::GetWholeNoteHead() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002ace20` | `PercussionNoteInfo::SetWholeNoteHead(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002ace28` | `PercussionNoteInfo::GetDWholeNoteHead() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002ace30` | `PercussionNoteInfo::SetDblWholeNoteHead(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1003cabb0` | `PercussionNoteInfo::operator=(PercussionNoteInfo const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) |
-| `0x1003cbeec` | `PercussionNoteInfo::PercussionNoteInfo(unsigned short, short, unsigned int, unsigned int, unsigned int, unsigned int)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) |
-| `0x1003cbf2c` | `PercussionNoteInfo::PercussionNoteInfo(PercussionNoteInfo const&)` | constructor | none | `a1` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) |
-| `0x1003cbf4c` | `PercussionNoteInfo::PercussionNoteInfo(PercussionNoteInfo_2010v56 const&)` | constructor | none | `a1` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) |
-| `0x1003cc07c` | `PercussionNoteInfo::operator=(PercussionNoteInfo_2010v56 const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) |
-| `0x1003cc0d0` | `PercussionNoteInfo::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [222](../../../source-files/222-DRUMMAP.CPP.md) |
-| `0x1003cc134` | `PercussionNoteInfo::operator==(PercussionNoteInfo const&) const` | operator | `unknown_return_t` **slot** | `a1` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) |
-| `0x1003cc1e0` | `PercussionNoteInfo::LoadPercussionNoteInfo(unsigned short, short, short*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) |
-| `0x1003cc2f8` | `PercussionNoteInfo::SavePercussionNoteInfo(unsigned short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) |
-| `0x1003cc38c` | `PercussionNoteInfo::CreatePercussionNoteInfo(unsigned short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) |
-| `0x1003cc3f4` | `PercussionNoteInfo::Exist(unsigned short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) |
-| `0x1003cc450` | `PercussionNoteInfo::Sweep(unsigned short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) |
-| `0x1003cc518` | `PercussionNoteInfo::SweepBack(unsigned short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) |
-| `0x1003cc5dc` | `PercussionNoteInfo::Delete(unsigned short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) |
-| `0x1003cc63c` | `PercussionNoteInfo::DeleteAll(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) |
-| `0x1003cc650` | `PercussionNoteInfo::FX_LoadEData(EDataID const&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) |
-| `0x1003cc7e4` | `PercussionNoteInfo::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) |
-| `0x1003cc8fc` | `PercussionNoteInfo::FX_CreateEData(EDataID&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) |
-| `0x1003cca24` | `PercussionNoteInfo::FX_DeleteEData(EDataID const&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) |
-| `0x1003cca44` | `PercussionNoteInfo::FX_PreviousEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) |
-| `0x1003ccac0` | `PercussionNoteInfo::FX_NextEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) |
-| `0x10085d3f0` | `PercussionNoteInfo::GetPercussionNoteInfoSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [513](../../../source-files/513-PercussionNoteInfoMarkup.cpp.md) |
-| `0x10085d434` | `PercussionNoteInfo::SetPercNoteType(PercussionNoteInfo&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [513](../../../source-files/513-PercussionNoteInfoMarkup.cpp.md) |
-| `0x10085d46c` | `PercussionNoteInfo::SetHarmLev(PercussionNoteInfo&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [513](../../../source-files/513-PercussionNoteInfoMarkup.cpp.md) |
-| `0x10085d498` | `PercussionNoteInfo::SetClosedNotehead(PercussionNoteInfo&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [513](../../../source-files/513-PercussionNoteInfoMarkup.cpp.md) |
-| `0x10085d4c4` | `PercussionNoteInfo::SetHalfNotehead(PercussionNoteInfo&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [513](../../../source-files/513-PercussionNoteInfoMarkup.cpp.md) |
-| `0x10085d4f0` | `PercussionNoteInfo::SetWholeNotehead(PercussionNoteInfo&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [513](../../../source-files/513-PercussionNoteInfoMarkup.cpp.md) |
-| `0x10085d51c` | `PercussionNoteInfo::SetDwholeNotehead(PercussionNoteInfo&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [513](../../../source-files/513-PercussionNoteInfoMarkup.cpp.md) |
-| `0x10085d548` | `PercussionNoteInfo::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [513](../../../source-files/513-PercussionNoteInfoMarkup.cpp.md) |
-| `0x10085d7d4` | `PercussionNoteInfo::CreatePercussionNoteInfo(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [513](../../../source-files/513-PercussionNoteInfoMarkup.cpp.md) |
-| `0x10085d8ec` | `PercussionNoteInfo::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [513](../../../source-files/513-PercussionNoteInfoMarkup.cpp.md) |
-| `0x10085d970` | `PercussionNoteInfo::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [513](../../../source-files/513-PercussionNoteInfoMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1002acdf8` | `PercussionNoteInfo::GetClosedNoteHead() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002ace00` | `PercussionNoteInfo::SetClosedNoteHead(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002ace08` | `PercussionNoteInfo::GetHalfNoteHead() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002ace10` | `PercussionNoteInfo::SetHalfNoteHead(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002ace18` | `PercussionNoteInfo::GetWholeNoteHead() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002ace20` | `PercussionNoteInfo::SetWholeNoteHead(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002ace28` | `PercussionNoteInfo::GetDWholeNoteHead() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002ace30` | `PercussionNoteInfo::SetDblWholeNoteHead(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1003cabb0` | `PercussionNoteInfo::operator=(PercussionNoteInfo const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:222` |
+| `0x1003cbeec` | `PercussionNoteInfo::PercussionNoteInfo(unsigned short, short, unsigned int, unsigned int, unsigned int, unsigned int)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:222` |
+| `0x1003cbf2c` | `PercussionNoteInfo::PercussionNoteInfo(PercussionNoteInfo const&)` | constructor | none | `a1` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:222` |
+| `0x1003cbf4c` | `PercussionNoteInfo::PercussionNoteInfo(PercussionNoteInfo_2010v56 const&)` | constructor | none | `a1` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:222` |
+| `0x1003cc07c` | `PercussionNoteInfo::operator=(PercussionNoteInfo_2010v56 const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:222` |
+| `0x1003cc0d0` | `PercussionNoteInfo::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [222](../../../source-files/222-DRUMMAP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:222` |
+| `0x1003cc134` | `PercussionNoteInfo::operator==(PercussionNoteInfo const&) const` | operator | `unknown_return_t` **slot** | `a1` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:222` |
+| `0x1003cc1e0` | `PercussionNoteInfo::LoadPercussionNoteInfo(unsigned short, short, short*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:222` |
+| `0x1003cc2f8` | `PercussionNoteInfo::SavePercussionNoteInfo(unsigned short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:222` |
+| `0x1003cc38c` | `PercussionNoteInfo::CreatePercussionNoteInfo(unsigned short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:222` |
+| `0x1003cc3f4` | `PercussionNoteInfo::Exist(unsigned short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:222` |
+| `0x1003cc450` | `PercussionNoteInfo::Sweep(unsigned short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:222` |
+| `0x1003cc518` | `PercussionNoteInfo::SweepBack(unsigned short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:222` |
+| `0x1003cc5dc` | `PercussionNoteInfo::Delete(unsigned short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:222` |
+| `0x1003cc63c` | `PercussionNoteInfo::DeleteAll(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:222` |
+| `0x1003cc650` | `PercussionNoteInfo::FX_LoadEData(EDataID const&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:222` |
+| `0x1003cc7e4` | `PercussionNoteInfo::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:222` |
+| `0x1003cc8fc` | `PercussionNoteInfo::FX_CreateEData(EDataID&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:222` |
+| `0x1003cca24` | `PercussionNoteInfo::FX_DeleteEData(EDataID const&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:222` |
+| `0x1003cca44` | `PercussionNoteInfo::FX_PreviousEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:222` |
+| `0x1003ccac0` | `PercussionNoteInfo::FX_NextEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:222` |
+| `0x10085d3f0` | `PercussionNoteInfo::GetPercussionNoteInfoSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [513](../../../source-files/513-PercussionNoteInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:513` |
+| `0x10085d434` | `PercussionNoteInfo::SetPercNoteType(PercussionNoteInfo&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [513](../../../source-files/513-PercussionNoteInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:513` |
+| `0x10085d46c` | `PercussionNoteInfo::SetHarmLev(PercussionNoteInfo&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [513](../../../source-files/513-PercussionNoteInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:513` |
+| `0x10085d498` | `PercussionNoteInfo::SetClosedNotehead(PercussionNoteInfo&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [513](../../../source-files/513-PercussionNoteInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:513` |
+| `0x10085d4c4` | `PercussionNoteInfo::SetHalfNotehead(PercussionNoteInfo&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [513](../../../source-files/513-PercussionNoteInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:513` |
+| `0x10085d4f0` | `PercussionNoteInfo::SetWholeNotehead(PercussionNoteInfo&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [513](../../../source-files/513-PercussionNoteInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:513` |
+| `0x10085d51c` | `PercussionNoteInfo::SetDwholeNotehead(PercussionNoteInfo&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [513](../../../source-files/513-PercussionNoteInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:513` |
+| `0x10085d548` | `PercussionNoteInfo::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [513](../../../source-files/513-PercussionNoteInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:513` |
+| `0x10085d7d4` | `PercussionNoteInfo::CreatePercussionNoteInfo(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [513](../../../source-files/513-PercussionNoteInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:513` |
+| `0x10085d8ec` | `PercussionNoteInfo::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [513](../../../source-files/513-PercussionNoteInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:513` |
+| `0x10085d970` | `PercussionNoteInfo::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [513](../../../source-files/513-PercussionNoteInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:513` |
 
 ## Static members
 

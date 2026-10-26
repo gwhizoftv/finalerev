@@ -1,10 +1,14 @@
 # `eplay::FinPriorityQueue`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 11, destructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 36 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -27,20 +31,20 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1009b3ef4` | `eplay::FinPriorityQueue::GetPQ()` | method | `unknown_return_t` **slot** | none | [583](../../source-files/583-PQUEUE.CPP.md) |
-| `0x1009b3f70` | `eplay::FinPriorityQueue::~FinPriorityQueue()` | destructor | none | none | [583](../../source-files/583-PQUEUE.CPP.md) |
-| `0x1009b3fb0` | `eplay::FinPriorityQueue::WaitForPQSemaphore()` | method | `unknown_return_t` **slot** | none | [583](../../source-files/583-PQUEUE.CPP.md) |
-| `0x1009b4004` | `eplay::FinPriorityQueue::NewPQ()` | method | `unknown_return_t` **slot** | none | [583](../../source-files/583-PQUEUE.CPP.md) |
-| `0x1009b4044` | `eplay::FinPriorityQueue::FreePQ()` | method | `unknown_return_t` **slot** | none | [583](../../source-files/583-PQUEUE.CPP.md) |
-| `0x1009b4084` | `eplay::FinPriorityQueue::PQGetSize()` | method | `unknown_return_t` **slot** | none | [583](../../source-files/583-PQUEUE.CPP.md) |
-| `0x1009b40cc` | `eplay::FinPriorityQueue::IsPQFull()` | method | `unknown_return_t` **slot** | none | [583](../../source-files/583-PQUEUE.CPP.md) |
-| `0x1009b4130` | `eplay::FinPriorityQueue::PQInsert(eplay::PQPLAYPACKET&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [583](../../source-files/583-PQUEUE.CPP.md) |
-| `0x1009b4398` | `eplay::FinPriorityQueue::siftup(eplay::PQPLAYPACKET*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [583](../../source-files/583-PQUEUE.CPP.md) |
-| `0x1009b44c8` | `eplay::FinPriorityQueue::PQExtract(int, eplay::PQPLAYPACKET*, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [583](../../source-files/583-PQUEUE.CPP.md) |
-| `0x1009b4634` | `eplay::FinPriorityQueue::siftdown(eplay::PQPLAYPACKET*, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [583](../../source-files/583-PQUEUE.CPP.md) |
-| `0x1009b47d8` | `eplay::FinPriorityQueue::FindInPlay(int, unsigned char, unsigned char, unsigned char, unsigned char, eplay::PLINK_DATA const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [583](../../source-files/583-PQUEUE.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1009b3ef4` | `eplay::FinPriorityQueue::GetPQ()` | method | `unknown_return_t` **slot** | none | [583](../../source-files/583-PQUEUE.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:583` |
+| `0x1009b3f70` | `eplay::FinPriorityQueue::~FinPriorityQueue()` | destructor | none | none | [583](../../source-files/583-PQUEUE.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:583` |
+| `0x1009b3fb0` | `eplay::FinPriorityQueue::WaitForPQSemaphore()` | method | `unknown_return_t` **slot** | none | [583](../../source-files/583-PQUEUE.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:583` |
+| `0x1009b4004` | `eplay::FinPriorityQueue::NewPQ()` | method | `unknown_return_t` **slot** | none | [583](../../source-files/583-PQUEUE.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:583` |
+| `0x1009b4044` | `eplay::FinPriorityQueue::FreePQ()` | method | `unknown_return_t` **slot** | none | [583](../../source-files/583-PQUEUE.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:583` |
+| `0x1009b4084` | `eplay::FinPriorityQueue::PQGetSize()` | method | `unknown_return_t` **slot** | none | [583](../../source-files/583-PQUEUE.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:583` |
+| `0x1009b40cc` | `eplay::FinPriorityQueue::IsPQFull()` | method | `unknown_return_t` **slot** | none | [583](../../source-files/583-PQUEUE.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:583` |
+| `0x1009b4130` | `eplay::FinPriorityQueue::PQInsert(eplay::PQPLAYPACKET&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [583](../../source-files/583-PQUEUE.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:583` |
+| `0x1009b4398` | `eplay::FinPriorityQueue::siftup(eplay::PQPLAYPACKET*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [583](../../source-files/583-PQUEUE.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:583` |
+| `0x1009b44c8` | `eplay::FinPriorityQueue::PQExtract(int, eplay::PQPLAYPACKET*, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [583](../../source-files/583-PQUEUE.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:583` |
+| `0x1009b4634` | `eplay::FinPriorityQueue::siftdown(eplay::PQPLAYPACKET*, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [583](../../source-files/583-PQUEUE.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:583` |
+| `0x1009b47d8` | `eplay::FinPriorityQueue::FindInPlay(int, unsigned char, unsigned char, unsigned char, unsigned char, eplay::PLINK_DATA const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [583](../../source-files/583-PQUEUE.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:583` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `CM_PREF`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 7, constructor 3, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 40 bytes (allocation) | `operator new(40)` before its constructor |
 | Polymorphic | yes: vtable `0x1028d2a48`, 10 slots in its first group | decoded vtable |
 | Base classes | `MIDI_PREF` (public) | typeinfo |
@@ -33,18 +37,18 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10012400c` | `CM_PREF::CM_PREF()` | constructor | none | none | [68](../../../source-files/068-GRAPHICS.CPP.md) |
-| `0x10012402c` | `CM_PREF::CM_PREF(CM_PREF const&)` | constructor | none | `a1` **slots** | [68](../../../source-files/068-GRAPHICS.CPP.md) |
-| `0x100124088` | `CM_PREF::~CM_PREF()` | destructor | none | none | [68](../../../source-files/068-GRAPHICS.CPP.md) |
-| `0x1001240a0` | `CM_PREF::MergeAvailableDevices()` | method | `unknown_return_t` **slot** | none | [68](../../../source-files/068-GRAPHICS.CPP.md) |
-| `0x1001241c8` | `CM_PREF::MergeAvailableDevice(CAMIDIEndpoints::EndpointInfo&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [68](../../../source-files/068-GRAPHICS.CPP.md) |
-| `0x100124690` | `CM_PREF::AddDevicePrefFromEndpointInfo(CAMIDIEndpoints::EndpointInfo&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [68](../../../source-files/068-GRAPHICS.CPP.md) |
-| `0x100124810` | `CM_PREF::CanStripDevice(MIDI_PREF_DEV_INFO*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [68](../../../source-files/068-GRAPHICS.CPP.md) |
-| `0x100124870` | `CM_PREF::UsePrefResource(MIDI_PREF_RES**)` | method | `unknown_return_t` **slot** | `a1` **slots** | [68](../../../source-files/068-GRAPHICS.CPP.md) |
-| `0x1001248a8` | `CM_PREF::CopyPrefs(MIDI_PREF const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [68](../../../source-files/068-GRAPHICS.CPP.md) |
-| `0x1001248d4` | `CM_PREF::GetMIDISystemID() const` | method | `unknown_return_t` **slot** | none | [68](../../../source-files/068-GRAPHICS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10012400c` | `CM_PREF::CM_PREF()` | constructor | none | none | [68](../../../source-files/068-GRAPHICS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:68` |
+| `0x10012402c` | `CM_PREF::CM_PREF(CM_PREF const&)` | constructor | none | `a1` **slots** | [68](../../../source-files/068-GRAPHICS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:68` |
+| `0x100124088` | `CM_PREF::~CM_PREF()` | destructor | none | none | [68](../../../source-files/068-GRAPHICS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:68` |
+| `0x1001240a0` | `CM_PREF::MergeAvailableDevices()` | method | `unknown_return_t` **slot** | none | [68](../../../source-files/068-GRAPHICS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:68` |
+| `0x1001241c8` | `CM_PREF::MergeAvailableDevice(CAMIDIEndpoints::EndpointInfo&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [68](../../../source-files/068-GRAPHICS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:68` |
+| `0x100124690` | `CM_PREF::AddDevicePrefFromEndpointInfo(CAMIDIEndpoints::EndpointInfo&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [68](../../../source-files/068-GRAPHICS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:68` |
+| `0x100124810` | `CM_PREF::CanStripDevice(MIDI_PREF_DEV_INFO*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [68](../../../source-files/068-GRAPHICS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:68` |
+| `0x100124870` | `CM_PREF::UsePrefResource(MIDI_PREF_RES**)` | method | `unknown_return_t` **slot** | `a1` **slots** | [68](../../../source-files/068-GRAPHICS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:68` |
+| `0x1001248a8` | `CM_PREF::CopyPrefs(MIDI_PREF const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [68](../../../source-files/068-GRAPHICS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:68` |
+| `0x1001248d4` | `CM_PREF::GetMIDISystemID() const` | method | `unknown_return_t` **slot** | none | [68](../../../source-files/068-GRAPHICS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:68` |
 
 <a id="header"></a>
 

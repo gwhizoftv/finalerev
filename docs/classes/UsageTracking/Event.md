@@ -1,10 +1,14 @@
 # `UsageTracking::Event`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | constructor 6, method 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 88 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -30,12 +34,12 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10013c180` | `UsageTracking::Event::Event(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | constructor | none | `a1`, `a2`, `a3` **slots** | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) |
-| `0x10013c20c` | `UsageTracking::Event::Event(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, double)` | constructor | none | `a1`, `a2`, `a3` **slots** | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) |
-| `0x10013c2f0` | `UsageTracking::Event::Event(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | constructor | none | `a1`, `a2` **slots** | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) |
-| `0x10013c350` | `UsageTracking::Event::ToString() const` | method | `unknown_return_t` **slot** | none | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10013c180` | `UsageTracking::Event::Event(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | constructor | none | `a1`, `a2`, `a3` **slots** | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `debug-map:Event.cpp; range-inference:73` |
+| `0x10013c20c` | `UsageTracking::Event::Event(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, double)` | constructor | none | `a1`, `a2`, `a3` **slots** | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `debug-map:Event.cpp; range-inference:73` |
+| `0x10013c2f0` | `UsageTracking::Event::Event(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | constructor | none | `a1`, `a2` **slots** | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `debug-map:Event.cpp; range-inference:73` |
+| `0x10013c350` | `UsageTracking::Event::ToString() const` | method | `unknown_return_t` **slot** | none | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `debug-map:Event.cpp; range-inference:73` |
 
 <a id="header"></a>
 

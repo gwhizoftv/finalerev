@@ -1,10 +1,14 @@
 # `LAYERATTS`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 20, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 106 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -31,29 +35,29 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10042bcc8` | `LAYERATTS::LoadLayerAttributes(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [241](../../../source-files/241-LAYERS.CPP.md) |
-| `0x10042bfa8` | `LAYERATTS::LAYERATTS(short)` | constructor | none | `a1` **slots** | [241](../../../source-files/241-LAYERS.CPP.md) |
-| `0x10042bfe8` | `LAYERATTS::SaveLayerAttributes(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [241](../../../source-files/241-LAYERS.CPP.md) |
-| `0x10042bffc` | `LAYERATTS::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [241](../../../source-files/241-LAYERS.CPP.md) |
-| `0x10042c09c` | `LAYERATTS::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [241](../../../source-files/241-LAYERS.CPP.md) |
-| `0x10067b388` | `LAYERATTS::GetLayerAttsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [383](../../../source-files/383-LayerAttsMarkup.cpp.md) |
-| `0x10067b6c4` | `LAYERATTS::SetRestOffset(LAYERATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [383](../../../source-files/383-LayerAttsMarkup.cpp.md) |
-| `0x10067b6f0` | `LAYERATTS::SetIgnoreHiddenLayers(LAYERATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [383](../../../source-files/383-LayerAttsMarkup.cpp.md) |
-| `0x10067b700` | `LAYERATTS::SetHideLayer(LAYERATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [383](../../../source-files/383-LayerAttsMarkup.cpp.md) |
-| `0x10067b710` | `LAYERATTS::SetFreezeTiesWithStems(LAYERATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [383](../../../source-files/383-LayerAttsMarkup.cpp.md) |
-| `0x10067b720` | `LAYERATTS::SetFloatLayer(LAYERATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [383](../../../source-files/383-LayerAttsMarkup.cpp.md) |
-| `0x10067b730` | `LAYERATTS::SetUseRestOffset(LAYERATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [383](../../../source-files/383-LayerAttsMarkup.cpp.md) |
-| `0x10067b740` | `LAYERATTS::SetFreezeDirUp(LAYERATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [383](../../../source-files/383-LayerAttsMarkup.cpp.md) |
-| `0x10067b750` | `LAYERATTS::SetFreezeStems(LAYERATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [383](../../../source-files/383-LayerAttsMarkup.cpp.md) |
-| `0x10067b760` | `LAYERATTS::SetDoPlayback(LAYERATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [383](../../../source-files/383-LayerAttsMarkup.cpp.md) |
-| `0x10067b770` | `LAYERATTS::SetUseInSpacing(LAYERATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [383](../../../source-files/383-LayerAttsMarkup.cpp.md) |
-| `0x10067b780` | `LAYERATTS::SetIgnoreLayersWithHiddenNotes(LAYERATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [383](../../../source-files/383-LayerAttsMarkup.cpp.md) |
-| `0x10067b790` | `LAYERATTS::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [383](../../../source-files/383-LayerAttsMarkup.cpp.md) |
-| `0x10067bbc0` | `LAYERATTS::CreateLayerAtts(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [383](../../../source-files/383-LayerAttsMarkup.cpp.md) |
-| `0x10067bcb8` | `LAYERATTS::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [383](../../../source-files/383-LayerAttsMarkup.cpp.md) |
-| `0x10067bd00` | `LAYERATTS::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [383](../../../source-files/383-LayerAttsMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10042bcc8` | `LAYERATTS::LoadLayerAttributes(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [241](../../../source-files/241-LAYERS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:241` |
+| `0x10042bfa8` | `LAYERATTS::LAYERATTS(short)` | constructor | none | `a1` **slots** | [241](../../../source-files/241-LAYERS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:241` |
+| `0x10042bfe8` | `LAYERATTS::SaveLayerAttributes(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [241](../../../source-files/241-LAYERS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:241` |
+| `0x10042bffc` | `LAYERATTS::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [241](../../../source-files/241-LAYERS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:241` |
+| `0x10042c09c` | `LAYERATTS::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [241](../../../source-files/241-LAYERS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:241` |
+| `0x10067b388` | `LAYERATTS::GetLayerAttsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [383](../../../source-files/383-LayerAttsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:383` |
+| `0x10067b6c4` | `LAYERATTS::SetRestOffset(LAYERATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [383](../../../source-files/383-LayerAttsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:383` |
+| `0x10067b6f0` | `LAYERATTS::SetIgnoreHiddenLayers(LAYERATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [383](../../../source-files/383-LayerAttsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:383` |
+| `0x10067b700` | `LAYERATTS::SetHideLayer(LAYERATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [383](../../../source-files/383-LayerAttsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:383` |
+| `0x10067b710` | `LAYERATTS::SetFreezeTiesWithStems(LAYERATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [383](../../../source-files/383-LayerAttsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:383` |
+| `0x10067b720` | `LAYERATTS::SetFloatLayer(LAYERATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [383](../../../source-files/383-LayerAttsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:383` |
+| `0x10067b730` | `LAYERATTS::SetUseRestOffset(LAYERATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [383](../../../source-files/383-LayerAttsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:383` |
+| `0x10067b740` | `LAYERATTS::SetFreezeDirUp(LAYERATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [383](../../../source-files/383-LayerAttsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:383` |
+| `0x10067b750` | `LAYERATTS::SetFreezeStems(LAYERATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [383](../../../source-files/383-LayerAttsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:383` |
+| `0x10067b760` | `LAYERATTS::SetDoPlayback(LAYERATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [383](../../../source-files/383-LayerAttsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:383` |
+| `0x10067b770` | `LAYERATTS::SetUseInSpacing(LAYERATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [383](../../../source-files/383-LayerAttsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:383` |
+| `0x10067b780` | `LAYERATTS::SetIgnoreLayersWithHiddenNotes(LAYERATTS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [383](../../../source-files/383-LayerAttsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:383` |
+| `0x10067b790` | `LAYERATTS::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [383](../../../source-files/383-LayerAttsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:383` |
+| `0x10067bbc0` | `LAYERATTS::CreateLayerAtts(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [383](../../../source-files/383-LayerAttsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:383` |
+| `0x10067bcb8` | `LAYERATTS::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [383](../../../source-files/383-LayerAttsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:383` |
+| `0x10067bd00` | `LAYERATTS::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [383](../../../source-files/383-LayerAttsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:383` |
 
 ## Static members
 

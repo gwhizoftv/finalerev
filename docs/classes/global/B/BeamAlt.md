@@ -1,10 +1,14 @@
 # `BeamAlt`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 41, constructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 136 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -50,50 +54,50 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1003351ec` | `BeamAlt::LoadMask(BeamAlt&, short, int, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x1003352b8` | `BeamAlt::GetBeamAltSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x100335324` | `BeamAlt::SetXAdd(BeamAlt&, BeamAlt&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x100335368` | `BeamAlt::SetYAdd(BeamAlt&, BeamAlt&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x1003353ac` | `BeamAlt::SetSxAdd(BeamAlt&, BeamAlt&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x1003353f0` | `BeamAlt::SetSyAdd(BeamAlt&, BeamAlt&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x100335434` | `BeamAlt::SetDura(BeamAlt&, BeamAlt&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x100335468` | `BeamAlt::SetStyle(BeamAlt&, BeamAlt&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x1003354c0` | `BeamAlt::SetBeamWidth(BeamAlt&, BeamAlt&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x1003354f4` | `BeamAlt::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x1003357d4` | `BeamAlt::CreateBeamAlt(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x100335960` | `BeamAlt::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x100335a0c` | `BeamAlt::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, int, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x100560e98` | `BeamAlt::BeamAlt()` | constructor | none | none | [309](../../../source-files/309-BeamAlt.cpp.md) |
-| `0x100560f70` | `BeamAlt::GetLinkState(short, int, short, short, BeamAltUnlinkableItems)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [309](../../../source-files/309-BeamAlt.cpp.md) |
-| `0x100560f78` | `BeamAlt::GetLinkState(short, int, short, short, BeamAltUnlinkableItems, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [309](../../../source-files/309-BeamAlt.cpp.md) |
-| `0x100561074` | `BeamAlt::IsValidTag(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [309](../../../source-files/309-BeamAlt.cpp.md) |
-| `0x100561084` | `BeamAlt::SetLinkState(short, int, short, SET_LINK_STATE, BeamAltUnlinkableItems)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [309](../../../source-files/309-BeamAlt.cpp.md) |
-| `0x100561238` | `BeamAlt::SaveBeamAltPart(short, int, short, short, bool, BeamAltUnlinkableItems) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [309](../../../source-files/309-BeamAlt.cpp.md) |
-| `0x100561484` | `BeamAlt::Clear()` | method | `unknown_return_t` **slot** | none | [309](../../../source-files/309-BeamAlt.cpp.md) |
-| `0x10056154c` | `BeamAlt::IsDefault(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [309](../../../source-files/309-BeamAlt.cpp.md) |
-| `0x10056160c` | `BeamAlt::ValidateAgainstGlobalStyle()` | method | `unknown_return_t` **slot** | none | [309](../../../source-files/309-BeamAlt.cpp.md) |
-| `0x1005616f8` | `BeamAlt::LoadBeamAlt(short, int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [309](../../../source-files/309-BeamAlt.cpp.md) |
-| `0x10056170c` | `BeamAlt::LoadBeamAltPart(short, int, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [309](../../../source-files/309-BeamAlt.cpp.md) |
-| `0x1005617a0` | `BeamAlt::SaveBeamAlt(short, int, short, bool, BeamAltUnlinkableItems) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [309](../../../source-files/309-BeamAlt.cpp.md) |
-| `0x1005617bc` | `BeamAlt::CreateBeamAlt(short, int, bool, BeamAltUnlinkableItems) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [309](../../../source-files/309-BeamAlt.cpp.md) |
-| `0x1005617d4` | `BeamAlt::CreateBeamAltPart(short, int, short, bool, BeamAltUnlinkableItems) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [309](../../../source-files/309-BeamAlt.cpp.md) |
-| `0x10056192c` | `BeamAlt::SweepAll(short, int&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [309](../../../source-files/309-BeamAlt.cpp.md) |
-| `0x1005619e4` | `BeamAlt::SweepBackAll(short, int&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [309](../../../source-files/309-BeamAlt.cpp.md) |
-| `0x100561a9c` | `BeamAlt::Exists(short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [309](../../../source-files/309-BeamAlt.cpp.md) |
-| `0x100561ac4` | `BeamAlt::Exists(short, int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [309](../../../source-files/309-BeamAlt.cpp.md) |
-| `0x100561afc` | `BeamAlt::Delete(short, int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [309](../../../source-files/309-BeamAlt.cpp.md) |
-| `0x100561b90` | `BeamAlt::Delete(short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [309](../../../source-files/309-BeamAlt.cpp.md) |
-| `0x100561bb0` | `BeamAlt::FX_LoadEData(unsigned int, EDataID const&, void*, int const&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [309](../../../source-files/309-BeamAlt.cpp.md) |
-| `0x100561cd8` | `BeamAlt::FX_SaveEData(unsigned int, EDataID&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [309](../../../source-files/309-BeamAlt.cpp.md) |
-| `0x100561ddc` | `BeamAlt::FX_CreateEData(unsigned int, EDataID&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [309](../../../source-files/309-BeamAlt.cpp.md) |
-| `0x100561e38` | `BeamAlt::FX_DeleteEData(unsigned int, EDataID const&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [309](../../../source-files/309-BeamAlt.cpp.md) |
-| `0x100561eb8` | `BeamAlt::FX_PreviousEData(unsigned int, EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [309](../../../source-files/309-BeamAlt.cpp.md) |
-| `0x100561f6c` | `BeamAlt::FX_NextEData(unsigned int, EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [309](../../../source-files/309-BeamAlt.cpp.md) |
-| `0x1009c1c18` | `BeamAlt::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) |
-| `0x1009c1da4` | `BeamAlt::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) |
-| `0x1009c1f10` | `BeamAlt::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [584](../../../source-files/584-LibPacket.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1003351ec` | `BeamAlt::LoadMask(BeamAlt&, short, int, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x1003352b8` | `BeamAlt::GetBeamAltSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x100335324` | `BeamAlt::SetXAdd(BeamAlt&, BeamAlt&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x100335368` | `BeamAlt::SetYAdd(BeamAlt&, BeamAlt&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x1003353ac` | `BeamAlt::SetSxAdd(BeamAlt&, BeamAlt&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x1003353f0` | `BeamAlt::SetSyAdd(BeamAlt&, BeamAlt&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x100335434` | `BeamAlt::SetDura(BeamAlt&, BeamAlt&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x100335468` | `BeamAlt::SetStyle(BeamAlt&, BeamAlt&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x1003354c0` | `BeamAlt::SetBeamWidth(BeamAlt&, BeamAlt&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x1003354f4` | `BeamAlt::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x1003357d4` | `BeamAlt::CreateBeamAlt(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x100335960` | `BeamAlt::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x100335a0c` | `BeamAlt::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, int, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x100560e98` | `BeamAlt::BeamAlt()` | constructor | none | none | [309](../../../source-files/309-BeamAlt.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:309` |
+| `0x100560f70` | `BeamAlt::GetLinkState(short, int, short, short, BeamAltUnlinkableItems)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [309](../../../source-files/309-BeamAlt.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:309` |
+| `0x100560f78` | `BeamAlt::GetLinkState(short, int, short, short, BeamAltUnlinkableItems, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [309](../../../source-files/309-BeamAlt.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:309` |
+| `0x100561074` | `BeamAlt::IsValidTag(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [309](../../../source-files/309-BeamAlt.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:309` |
+| `0x100561084` | `BeamAlt::SetLinkState(short, int, short, SET_LINK_STATE, BeamAltUnlinkableItems)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [309](../../../source-files/309-BeamAlt.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:309` |
+| `0x100561238` | `BeamAlt::SaveBeamAltPart(short, int, short, short, bool, BeamAltUnlinkableItems) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [309](../../../source-files/309-BeamAlt.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:309` |
+| `0x100561484` | `BeamAlt::Clear()` | method | `unknown_return_t` **slot** | none | [309](../../../source-files/309-BeamAlt.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:309` |
+| `0x10056154c` | `BeamAlt::IsDefault(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [309](../../../source-files/309-BeamAlt.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:309` |
+| `0x10056160c` | `BeamAlt::ValidateAgainstGlobalStyle()` | method | `unknown_return_t` **slot** | none | [309](../../../source-files/309-BeamAlt.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:309` |
+| `0x1005616f8` | `BeamAlt::LoadBeamAlt(short, int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [309](../../../source-files/309-BeamAlt.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:309` |
+| `0x10056170c` | `BeamAlt::LoadBeamAltPart(short, int, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [309](../../../source-files/309-BeamAlt.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:309` |
+| `0x1005617a0` | `BeamAlt::SaveBeamAlt(short, int, short, bool, BeamAltUnlinkableItems) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [309](../../../source-files/309-BeamAlt.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:309` |
+| `0x1005617bc` | `BeamAlt::CreateBeamAlt(short, int, bool, BeamAltUnlinkableItems) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [309](../../../source-files/309-BeamAlt.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:309` |
+| `0x1005617d4` | `BeamAlt::CreateBeamAltPart(short, int, short, bool, BeamAltUnlinkableItems) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [309](../../../source-files/309-BeamAlt.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:309` |
+| `0x10056192c` | `BeamAlt::SweepAll(short, int&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [309](../../../source-files/309-BeamAlt.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:309` |
+| `0x1005619e4` | `BeamAlt::SweepBackAll(short, int&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [309](../../../source-files/309-BeamAlt.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:309` |
+| `0x100561a9c` | `BeamAlt::Exists(short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [309](../../../source-files/309-BeamAlt.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:309` |
+| `0x100561ac4` | `BeamAlt::Exists(short, int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [309](../../../source-files/309-BeamAlt.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:309` |
+| `0x100561afc` | `BeamAlt::Delete(short, int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [309](../../../source-files/309-BeamAlt.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:309` |
+| `0x100561b90` | `BeamAlt::Delete(short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [309](../../../source-files/309-BeamAlt.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:309` |
+| `0x100561bb0` | `BeamAlt::FX_LoadEData(unsigned int, EDataID const&, void*, int const&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [309](../../../source-files/309-BeamAlt.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:309` |
+| `0x100561cd8` | `BeamAlt::FX_SaveEData(unsigned int, EDataID&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [309](../../../source-files/309-BeamAlt.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:309` |
+| `0x100561ddc` | `BeamAlt::FX_CreateEData(unsigned int, EDataID&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [309](../../../source-files/309-BeamAlt.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:309` |
+| `0x100561e38` | `BeamAlt::FX_DeleteEData(unsigned int, EDataID const&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [309](../../../source-files/309-BeamAlt.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:309` |
+| `0x100561eb8` | `BeamAlt::FX_PreviousEData(unsigned int, EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [309](../../../source-files/309-BeamAlt.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:309` |
+| `0x100561f6c` | `BeamAlt::FX_NextEData(unsigned int, EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [309](../../../source-files/309-BeamAlt.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:309` |
+| `0x1009c1c18` | `BeamAlt::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:584` |
+| `0x1009c1da4` | `BeamAlt::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:584` |
+| `0x1009c1f10` | `BeamAlt::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [584](../../../source-files/584-LibPacket.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:584` |
 
 ## Static members
 

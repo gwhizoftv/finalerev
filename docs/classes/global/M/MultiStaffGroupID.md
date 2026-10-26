@@ -1,10 +1,14 @@
 # `MultiStaffGroupID`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 9 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 2 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -29,17 +33,17 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100271e24` | `MultiStaffGroupID::GetMultiStaffGroupIDSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [145](../../../source-files/145-MultiStaffGroupIDMarkup.cpp.md) |
-| `0x100271e68` | `MultiStaffGroupID::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [145](../../../source-files/145-MultiStaffGroupIDMarkup.cpp.md) |
-| `0x100271f1c` | `MultiStaffGroupID::SetStaffGroupID(MultiStaffGroupID&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [145](../../../source-files/145-MultiStaffGroupIDMarkup.cpp.md) |
-| `0x100271f7c` | `MultiStaffGroupID::CreateMultiStaffGroupID(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [145](../../../source-files/145-MultiStaffGroupIDMarkup.cpp.md) |
-| `0x100272070` | `MultiStaffGroupID::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [145](../../../source-files/145-MultiStaffGroupIDMarkup.cpp.md) |
-| `0x1002720bc` | `MultiStaffGroupID::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [145](../../../source-files/145-MultiStaffGroupIDMarkup.cpp.md) |
-| `0x1002e5d34` | `MultiStaffGroupID::Delete(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [159](../../../source-files/159-CHRDPROC.CPP.md) |
-| `0x1002e6a44` | `MultiStaffGroupID::LoadMultiStaffGroupID(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [159](../../../source-files/159-CHRDPROC.CPP.md) |
-| `0x1002e6a5c` | `MultiStaffGroupID::SaveMultiStaffGroupID(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [159](../../../source-files/159-CHRDPROC.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100271e24` | `MultiStaffGroupID::GetMultiStaffGroupIDSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [145](../../../source-files/145-MultiStaffGroupIDMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:145` |
+| `0x100271e68` | `MultiStaffGroupID::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [145](../../../source-files/145-MultiStaffGroupIDMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:145` |
+| `0x100271f1c` | `MultiStaffGroupID::SetStaffGroupID(MultiStaffGroupID&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [145](../../../source-files/145-MultiStaffGroupIDMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:145` |
+| `0x100271f7c` | `MultiStaffGroupID::CreateMultiStaffGroupID(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [145](../../../source-files/145-MultiStaffGroupIDMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:145` |
+| `0x100272070` | `MultiStaffGroupID::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [145](../../../source-files/145-MultiStaffGroupIDMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:145` |
+| `0x1002720bc` | `MultiStaffGroupID::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [145](../../../source-files/145-MultiStaffGroupIDMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:145` |
+| `0x1002e5d34` | `MultiStaffGroupID::Delete(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [159](../../../source-files/159-CHRDPROC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:159` |
+| `0x1002e6a44` | `MultiStaffGroupID::LoadMultiStaffGroupID(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [159](../../../source-files/159-CHRDPROC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:159` |
+| `0x1002e6a5c` | `MultiStaffGroupID::SaveMultiStaffGroupID(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [159](../../../source-files/159-CHRDPROC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:159` |
 
 ## Static members
 

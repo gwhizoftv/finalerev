@@ -1,10 +1,14 @@
 # `NamedPlaybackRoute`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 20, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 30 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -24,29 +28,29 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100a540fc` | `NamedPlaybackRoute::LoadAllPatches(FIN_PATCH*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [605](../../../source-files/605-CLRMIDIM.CPP.md) |
-| `0x100a547c8` | `NamedPlaybackRoute::Exists(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [605](../../../source-files/605-CLRMIDIM.CPP.md) |
-| `0x100a54da4` | `NamedPlaybackRoute::UpdateForNewPlayerOnBank(short, FinUString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [605](../../../source-files/605-CLRMIDIM.CPP.md) |
-| `0x100a54ef4` | `NamedPlaybackRoute::SetSoundUUIDForSoftSynth()` | method | `unknown_return_t` **slot** | none | [605](../../../source-files/605-CLRMIDIM.CPP.md) |
-| `0x100a54f74` | `NamedPlaybackRoute::SavePlaybackRoute(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [605](../../../source-files/605-CLRMIDIM.CPP.md) |
-| `0x100a55078` | `NamedPlaybackRoute::Delete(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [605](../../../source-files/605-CLRMIDIM.CPP.md) |
-| `0x100a5524c` | `NamedPlaybackRoute::LoadPlaybackRoute(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [605](../../../source-files/605-CLRMIDIM.CPP.md) |
-| `0x100a552d4` | `NamedPlaybackRoute::SetFinPatch(FIN_PATCH const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [605](../../../source-files/605-CLRMIDIM.CPP.md) |
-| `0x100a552e8` | `NamedPlaybackRoute::FindAndDeleteUnused(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [605](../../../source-files/605-CLRMIDIM.CPP.md) |
-| `0x100a554c4` | `NamedPlaybackRoute::UnloadUnusedBanks(bool*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [605](../../../source-files/605-CLRMIDIM.CPP.md) |
-| `0x100a5550c` | `NamedPlaybackRoute::DeleteUnused(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [605](../../../source-files/605-CLRMIDIM.CPP.md) |
-| `0x100a55534` | `NamedPlaybackRoute::DeleteAll()` | method | `unknown_return_t` **slot** | none | [605](../../../source-files/605-CLRMIDIM.CPP.md) |
-| `0x100a555e4` | `NamedPlaybackRoute::NextAvailableVirtChannel(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [605](../../../source-files/605-CLRMIDIM.CPP.md) |
-| `0x100a556ec` | `NamedPlaybackRoute::IsVirtChannelInUse(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [605](../../../source-files/605-CLRMIDIM.CPP.md) |
-| `0x100a55820` | `NamedPlaybackRoute::SetSoundUUID(boost::uuids::uuid)` | method | `unknown_return_t` **slot** | `a1` **slots** | [605](../../../source-files/605-CLRMIDIM.CPP.md) |
-| `0x100a55828` | `NamedPlaybackRoute::GetSoundUUID() const` | method | `unknown_return_t` **slot** | none | [605](../../../source-files/605-CLRMIDIM.CPP.md) |
-| `0x100a55834` | `NamedPlaybackRoute::GetSoundUUIDString() const` | method | `unknown_return_t` **slot** | none | [605](../../../source-files/605-CLRMIDIM.CPP.md) |
-| `0x100a5583c` | `NamedPlaybackRoute::GetPluginInfo(short, FinUString&, ComplexID&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [605](../../../source-files/605-CLRMIDIM.CPP.md) |
-| `0x100a55a9c` | `NamedPlaybackRoute::FindByChannel(short, short*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [605](../../../source-files/605-CLRMIDIM.CPP.md) |
-| `0x100a55d14` | `NamedPlaybackRoute::GetNextAvailPlaybackRoute()` | method | `unknown_return_t` **slot** | none | [605](../../../source-files/605-CLRMIDIM.CPP.md) |
-| `0x100a577d0` | `NamedPlaybackRoute::NamedPlaybackRoute(short)` | constructor | none | `a1` **slots** | [605](../../../source-files/605-CLRMIDIM.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100a540fc` | `NamedPlaybackRoute::LoadAllPatches(FIN_PATCH*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [605](../../../source-files/605-CLRMIDIM.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:605` |
+| `0x100a547c8` | `NamedPlaybackRoute::Exists(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [605](../../../source-files/605-CLRMIDIM.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:605` |
+| `0x100a54da4` | `NamedPlaybackRoute::UpdateForNewPlayerOnBank(short, FinUString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [605](../../../source-files/605-CLRMIDIM.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:605` |
+| `0x100a54ef4` | `NamedPlaybackRoute::SetSoundUUIDForSoftSynth()` | method | `unknown_return_t` **slot** | none | [605](../../../source-files/605-CLRMIDIM.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:605` |
+| `0x100a54f74` | `NamedPlaybackRoute::SavePlaybackRoute(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [605](../../../source-files/605-CLRMIDIM.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:605` |
+| `0x100a55078` | `NamedPlaybackRoute::Delete(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [605](../../../source-files/605-CLRMIDIM.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:605` |
+| `0x100a5524c` | `NamedPlaybackRoute::LoadPlaybackRoute(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [605](../../../source-files/605-CLRMIDIM.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:605` |
+| `0x100a552d4` | `NamedPlaybackRoute::SetFinPatch(FIN_PATCH const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [605](../../../source-files/605-CLRMIDIM.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:605` |
+| `0x100a552e8` | `NamedPlaybackRoute::FindAndDeleteUnused(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [605](../../../source-files/605-CLRMIDIM.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:605` |
+| `0x100a554c4` | `NamedPlaybackRoute::UnloadUnusedBanks(bool*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [605](../../../source-files/605-CLRMIDIM.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:605` |
+| `0x100a5550c` | `NamedPlaybackRoute::DeleteUnused(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [605](../../../source-files/605-CLRMIDIM.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:605` |
+| `0x100a55534` | `NamedPlaybackRoute::DeleteAll()` | method | `unknown_return_t` **slot** | none | [605](../../../source-files/605-CLRMIDIM.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:605` |
+| `0x100a555e4` | `NamedPlaybackRoute::NextAvailableVirtChannel(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [605](../../../source-files/605-CLRMIDIM.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:605` |
+| `0x100a556ec` | `NamedPlaybackRoute::IsVirtChannelInUse(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [605](../../../source-files/605-CLRMIDIM.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:605` |
+| `0x100a55820` | `NamedPlaybackRoute::SetSoundUUID(boost::uuids::uuid)` | method | `unknown_return_t` **slot** | `a1` **slots** | [605](../../../source-files/605-CLRMIDIM.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:605` |
+| `0x100a55828` | `NamedPlaybackRoute::GetSoundUUID() const` | method | `unknown_return_t` **slot** | none | [605](../../../source-files/605-CLRMIDIM.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:605` |
+| `0x100a55834` | `NamedPlaybackRoute::GetSoundUUIDString() const` | method | `unknown_return_t` **slot** | none | [605](../../../source-files/605-CLRMIDIM.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:605` |
+| `0x100a5583c` | `NamedPlaybackRoute::GetPluginInfo(short, FinUString&, ComplexID&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [605](../../../source-files/605-CLRMIDIM.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:605` |
+| `0x100a55a9c` | `NamedPlaybackRoute::FindByChannel(short, short*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [605](../../../source-files/605-CLRMIDIM.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:605` |
+| `0x100a55d14` | `NamedPlaybackRoute::GetNextAvailPlaybackRoute()` | method | `unknown_return_t` **slot** | none | [605](../../../source-files/605-CLRMIDIM.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:605` |
+| `0x100a577d0` | `NamedPlaybackRoute::NamedPlaybackRoute(short)` | constructor | none | `a1` **slots** | [605](../../../source-files/605-CLRMIDIM.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:605` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `KEYFORMAT`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 7 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 106 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -33,15 +37,15 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10026c8f8` | `KEYFORMAT::GetKeyFormatSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [143](../../../source-files/143-KeyFormatMarkup.cpp.md) |
-| `0x10026ca80` | `KEYFORMAT::SetSemitones(KEYFORMAT&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [143](../../../source-files/143-KeyFormatMarkup.cpp.md) |
-| `0x10026caac` | `KEYFORMAT::SetScaleTones(KEYFORMAT&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [143](../../../source-files/143-KeyFormatMarkup.cpp.md) |
-| `0x10026cad8` | `KEYFORMAT::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [143](../../../source-files/143-KeyFormatMarkup.cpp.md) |
-| `0x10026cc14` | `KEYFORMAT::CreateKeyFormat(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [143](../../../source-files/143-KeyFormatMarkup.cpp.md) |
-| `0x10026cd20` | `KEYFORMAT::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [143](../../../source-files/143-KeyFormatMarkup.cpp.md) |
-| `0x10026cd78` | `KEYFORMAT::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [143](../../../source-files/143-KeyFormatMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10026c8f8` | `KEYFORMAT::GetKeyFormatSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [143](../../../source-files/143-KeyFormatMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:143` |
+| `0x10026ca80` | `KEYFORMAT::SetSemitones(KEYFORMAT&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [143](../../../source-files/143-KeyFormatMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:143` |
+| `0x10026caac` | `KEYFORMAT::SetScaleTones(KEYFORMAT&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [143](../../../source-files/143-KeyFormatMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:143` |
+| `0x10026cad8` | `KEYFORMAT::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [143](../../../source-files/143-KeyFormatMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:143` |
+| `0x10026cc14` | `KEYFORMAT::CreateKeyFormat(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [143](../../../source-files/143-KeyFormatMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:143` |
+| `0x10026cd20` | `KEYFORMAT::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [143](../../../source-files/143-KeyFormatMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:143` |
+| `0x10026cd78` | `KEYFORMAT::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [143](../../../source-files/143-KeyFormatMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:143` |
 
 ## Static members
 

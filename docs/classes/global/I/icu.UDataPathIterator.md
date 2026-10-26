@@ -1,10 +1,14 @@
 # `icu::UDataPathIterator`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | constructor 2, destructor 2, method 1 |
+| Origin | [ICU](../../../THIRD-PARTY.md#icu) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -18,11 +22,11 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10012de70` | `icu::UDataPathIterator::UDataPathIterator(char const*, char const*, char const*, char const*, signed char, UErrorCode*)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10012e1b0` | `icu::UDataPathIterator::next(UErrorCode*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100130010` | `icu::UDataPathIterator::~UDataPathIterator()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10012de70` | `icu::UDataPathIterator::UDataPathIterator(char const*, char const*, char const*, char const*, signed char, UErrorCode*)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x10012e1b0` | `icu::UDataPathIterator::next(UErrorCode*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x100130010` | `icu::UDataPathIterator::~UDataPathIterator()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
 
 <a id="header"></a>
 

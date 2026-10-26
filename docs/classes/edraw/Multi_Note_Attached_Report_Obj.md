@@ -1,10 +1,14 @@
 # `edraw::Multi_Note_Attached_Report_Obj`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 2, destructor 2, operator 1, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x102908f70`, 18 slots in its first group | decoded vtable |
 | Base classes | `edraw::MultiPoint_Report_Obj` (public) | typeinfo |
@@ -41,13 +45,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10092b780` | `edraw::Multi_Note_Attached_Report_Obj::ReportObjEquivalent(edraw::Report_Object const*) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) |
-| `0x10092b838` | `edraw::Multi_Note_Attached_Report_Obj::operator=(edraw::Multi_Note_Attached_Report_Obj const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) |
-| `0x1009390a8` | `edraw::Multi_Note_Attached_Report_Obj::IsTypeInLineage(ReportObjectType) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) |
-| `0x10093a50c` | `edraw::Multi_Note_Attached_Report_Obj::Multi_Note_Attached_Report_Obj(edraw::Multi_Note_Attached_Report_Obj const&)` | constructor | none | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) |
-| `0x100b098c4` | `edraw::Multi_Note_Attached_Report_Obj::~Multi_Note_Attached_Report_Obj()` | destructor | none | none | [635](../../source-files/635-after-last-initializer.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10092b780` | `edraw::Multi_Note_Attached_Report_Obj::ReportObjEquivalent(edraw::Report_Object const*) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
+| `0x10092b838` | `edraw::Multi_Note_Attached_Report_Obj::operator=(edraw::Multi_Note_Attached_Report_Obj const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
+| `0x1009390a8` | `edraw::Multi_Note_Attached_Report_Obj::IsTypeInLineage(ReportObjectType) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
+| `0x10093a50c` | `edraw::Multi_Note_Attached_Report_Obj::Multi_Note_Attached_Report_Obj(edraw::Multi_Note_Attached_Report_Obj const&)` | constructor | none | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
+| `0x100b098c4` | `edraw::Multi_Note_Attached_Report_Obj::~Multi_Note_Attached_Report_Obj()` | destructor | none | none | [635](../../source-files/635-after-last-initializer.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:635` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `TEXTSTYLE`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 6, constructor 2, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 38 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -29,16 +33,16 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1006f5be8` | `TEXTSTYLE::is_hyphen(unsigned short const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [414](../../../source-files/414-FSTKeyMarkup.cpp.md) |
-| `0x10074b74c` | `TEXTSTYLE::TEXTSTYLE(TEXTSTYLE const&)` | constructor | none | `a1` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) |
-| `0x10074b794` | `TEXTSTYLE::operator=(TEXTSTYLE const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) |
-| `0x10074b8d4` | `TEXTSTYLE::InitTextStyle(ENIGMAFONT const&, ECOLOR const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) |
-| `0x1008f8808` | `TEXTSTYLE::proc_caret(char const*, bool, INSERTINFO*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [546](../../../source-files/546-PROCARAT.CPP.md) |
-| `0x1008f8820` | `TEXTSTYLE::proc_caret(unsigned short*, bool, INSERTINFO*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [546](../../../source-files/546-PROCARAT.CPP.md) |
-| `0x1008f8838` | `TEXTSTYLE::proc_caret(unsigned short const*, bool, INSERTINFO*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [546](../../../source-files/546-PROCARAT.CPP.md) |
-| `0x1008f8850` | `TEXTSTYLE::CalcIsTwobyteFont() const` | method | `unknown_return_t` **slot** | none | [546](../../../source-files/546-PROCARAT.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1006f5be8` | `TEXTSTYLE::is_hyphen(unsigned short const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [414](../../../source-files/414-FSTKeyMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:414` |
+| `0x10074b74c` | `TEXTSTYLE::TEXTSTYLE(TEXTSTYLE const&)` | constructor | none | `a1` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:439` |
+| `0x10074b794` | `TEXTSTYLE::operator=(TEXTSTYLE const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:439` |
+| `0x10074b8d4` | `TEXTSTYLE::InitTextStyle(ENIGMAFONT const&, ECOLOR const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:439` |
+| `0x1008f8808` | `TEXTSTYLE::proc_caret(char const*, bool, INSERTINFO*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [546](../../../source-files/546-PROCARAT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:546` |
+| `0x1008f8820` | `TEXTSTYLE::proc_caret(unsigned short*, bool, INSERTINFO*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [546](../../../source-files/546-PROCARAT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:546` |
+| `0x1008f8838` | `TEXTSTYLE::proc_caret(unsigned short const*, bool, INSERTINFO*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [546](../../../source-files/546-PROCARAT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:546` |
+| `0x1008f8850` | `TEXTSTYLE::CalcIsTwobyteFont() const` | method | `unknown_return_t` **slot** | none | [546](../../../source-files/546-PROCARAT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:546` |
 
 <a id="header"></a>
 

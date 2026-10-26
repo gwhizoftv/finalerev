@@ -1,10 +1,14 @@
 # `fcdlg::FCMusicSpacingPage`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 13, destructor 3, constructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 104 bytes | |
 | Polymorphic | yes: vtable `0x1028e3a30`, 86 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinOptionPropertyPage` (public) | typeinfo |
@@ -115,23 +119,23 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10034e750` | `fcdlg::FCMusicSpacingPage::FCMusicSpacingPage()` | constructor | none | none | [192](../../source-files/192-PercNoteTypeMenu.cpp.md) |
-| `0x10034e82c` | `fcdlg::FCMusicSpacingPage::LoadMusicSpacingSettings()` | method | `unknown_return_t` **slot** | none | [192](../../source-files/192-PercNoteTypeMenu.cpp.md) |
-| `0x10034e974` | `fcdlg::FCMusicSpacingPage::~FCMusicSpacingPage()` | destructor | none | none | [192](../../source-files/192-PercNoteTypeMenu.cpp.md) |
-| `0x10034e9c4` | `fcdlg::FCMusicSpacingPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [192](../../source-files/192-PercNoteTypeMenu.cpp.md) |
-| `0x10034e9c8` | `fcdlg::FCMusicSpacingPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [192](../../source-files/192-PercNoteTypeMenu.cpp.md) |
-| `0x10034ea50` | `fcdlg::FCMusicSpacingPage::OnSpacingWidthsBtn()` | method | `unknown_return_t` **slot** | none | [192](../../source-files/192-PercNoteTypeMenu.cpp.md) |
-| `0x10034eb0c` | `fcdlg::FCMusicSpacingPage::OnChangePositioning()` | method | `unknown_return_t` **slot** | none | [192](../../source-files/192-PercNoteTypeMenu.cpp.md) |
-| `0x10034ebbc` | `fcdlg::FCMusicSpacingPage::OnChangeGracePositioning()` | method | `unknown_return_t` **slot** | none | [192](../../source-files/192-PercNoteTypeMenu.cpp.md) |
-| `0x10034ec64` | `fcdlg::FCMusicSpacingPage::OnOK()` | method | `unknown_return_t` **slot** | none | [192](../../source-files/192-PercNoteTypeMenu.cpp.md) |
-| `0x10034ec68` | `fcdlg::FCMusicSpacingPage::SaveSettings()` | method | `unknown_return_t` **slot** | none | [192](../../source-files/192-PercNoteTypeMenu.cpp.md) |
-| `0x10034ed98` | `fcdlg::FCMusicSpacingPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [192](../../source-files/192-PercNoteTypeMenu.cpp.md) |
-| `0x10034edbc` | `fcdlg::FCMusicSpacingPage::InstallSettings()` | method | `unknown_return_t` **slot** | none | [192](../../source-files/192-PercNoteTypeMenu.cpp.md) |
-| `0x10034f104` | `fcdlg::FCMusicSpacingPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [192](../../source-files/192-PercNoteTypeMenu.cpp.md) |
-| `0x10034f11c` | `fcdlg::FCMusicSpacingPage::ExtractSettings()` | method | `unknown_return_t` **slot** | none | [192](../../source-files/192-PercNoteTypeMenu.cpp.md) |
-| `0x10034f4d8` | `fcdlg::FCMusicSpacingPage::LoadSettings()` | method | `unknown_return_t` **slot** | none | [192](../../source-files/192-PercNoteTypeMenu.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10034e750` | `fcdlg::FCMusicSpacingPage::FCMusicSpacingPage()` | constructor | none | none | [192](../../source-files/192-PercNoteTypeMenu.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:192` |
+| `0x10034e82c` | `fcdlg::FCMusicSpacingPage::LoadMusicSpacingSettings()` | method | `unknown_return_t` **slot** | none | [192](../../source-files/192-PercNoteTypeMenu.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:192` |
+| `0x10034e974` | `fcdlg::FCMusicSpacingPage::~FCMusicSpacingPage()` | destructor | none | none | [192](../../source-files/192-PercNoteTypeMenu.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:192` |
+| `0x10034e9c4` | `fcdlg::FCMusicSpacingPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [192](../../source-files/192-PercNoteTypeMenu.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:192` |
+| `0x10034e9c8` | `fcdlg::FCMusicSpacingPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [192](../../source-files/192-PercNoteTypeMenu.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:192` |
+| `0x10034ea50` | `fcdlg::FCMusicSpacingPage::OnSpacingWidthsBtn()` | method | `unknown_return_t` **slot** | none | [192](../../source-files/192-PercNoteTypeMenu.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:192` |
+| `0x10034eb0c` | `fcdlg::FCMusicSpacingPage::OnChangePositioning()` | method | `unknown_return_t` **slot** | none | [192](../../source-files/192-PercNoteTypeMenu.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:192` |
+| `0x10034ebbc` | `fcdlg::FCMusicSpacingPage::OnChangeGracePositioning()` | method | `unknown_return_t` **slot** | none | [192](../../source-files/192-PercNoteTypeMenu.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:192` |
+| `0x10034ec64` | `fcdlg::FCMusicSpacingPage::OnOK()` | method | `unknown_return_t` **slot** | none | [192](../../source-files/192-PercNoteTypeMenu.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:192` |
+| `0x10034ec68` | `fcdlg::FCMusicSpacingPage::SaveSettings()` | method | `unknown_return_t` **slot** | none | [192](../../source-files/192-PercNoteTypeMenu.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:192` |
+| `0x10034ed98` | `fcdlg::FCMusicSpacingPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [192](../../source-files/192-PercNoteTypeMenu.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:192` |
+| `0x10034edbc` | `fcdlg::FCMusicSpacingPage::InstallSettings()` | method | `unknown_return_t` **slot** | none | [192](../../source-files/192-PercNoteTypeMenu.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:192` |
+| `0x10034f104` | `fcdlg::FCMusicSpacingPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [192](../../source-files/192-PercNoteTypeMenu.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:192` |
+| `0x10034f11c` | `fcdlg::FCMusicSpacingPage::ExtractSettings()` | method | `unknown_return_t` **slot** | none | [192](../../source-files/192-PercNoteTypeMenu.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:192` |
+| `0x10034f4d8` | `fcdlg::FCMusicSpacingPage::LoadSettings()` | method | `unknown_return_t` **slot** | none | [192](../../source-files/192-PercNoteTypeMenu.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:192` |
 
 <a id="header"></a>
 

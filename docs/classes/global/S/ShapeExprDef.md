@@ -1,10 +1,14 @@
 # `ShapeExprDef`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 59, constructor 6, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 106 bytes | |
 | Polymorphic | yes: vtable `0x1028dff10`, 5 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -74,72 +78,72 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10013ab50` | `ShapeExprDef::~ShapeExprDef()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x1002db3a8` | `ShapeExprDef::ShapeExprDef()` | constructor | none | none | [155](../../../source-files/155-ShapeExpr.cpp.md) |
-| `0x1002db3d4` | `ShapeExprDef::ShapeExprDef(unsigned short)` | constructor | none | `a1` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) |
-| `0x1002db43c` | `ShapeExprDef::ShapeExprDef(char const*)` | constructor | none | `a1` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) |
-| `0x1002db460` | `ShapeExprDef::ShapeExprDef(ShapeExprDef_Pre2K4a3 const&)` | constructor | none | `a1` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) |
-| `0x1002db4a0` | `ShapeExprDef::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [155](../../../source-files/155-ShapeExpr.cpp.md) |
-| `0x1002db540` | `ShapeExprDef::LoadShapeExpression(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) |
-| `0x1002db574` | `ShapeExprDef::SaveShapeExpression(unsigned short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) |
-| `0x1002db588` | `ShapeExprDef::SetPlaybackType(eplay::PP_TYPE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) |
-| `0x1002db5e8` | `ShapeExprDef::IsPlaybackTypeForTimeChanged() const` | method | `unknown_return_t` **slot** | none | [155](../../../source-files/155-ShapeExpr.cpp.md) |
-| `0x1002db610` | `ShapeExprDef::Exist(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) |
-| `0x1002db620` | `ShapeExprDef::Delete(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) |
-| `0x1002db634` | `ShapeExprDef::Sweep(unsigned short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) |
-| `0x1002db690` | `ShapeExprDef::SweepBack(unsigned short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) |
-| `0x1002db6ec` | `ShapeExprDef::GetNewShapeExpressionCmper()` | method | `unknown_return_t` **slot** | none | [155](../../../source-files/155-ShapeExpr.cpp.md) |
-| `0x1002db700` | `ShapeExprDef::GetMeasExprAlign() const` | method | `unknown_return_t` **slot** | none | [155](../../../source-files/155-ShapeExpr.cpp.md) |
-| `0x1002db738` | `ShapeExprDef::SetMeasExprAlign(MeasExprAlign const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) |
-| `0x1002db770` | `ShapeExprDef::DrawShapeExpression(short, short, int, int, double, EGraphicsPath*, HORZ_EXPR_ALIGN) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) |
-| `0x1002dba94` | `ShapeExprDef::ClearManualPosIfDifferent(ShapeExprDef const&, ShapeExprDef const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) |
-| `0x1002dbbcc` | `ShapeExprDef::GetCategoryID() const` | method | `unknown_return_t` **slot** | none | [155](../../../source-files/155-ShapeExpr.cpp.md) |
-| `0x1002dbbe4` | `ShapeExprDef::SetCategoryID(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) |
-| `0x1002dbcf8` | `ShapeExprDef::ReplaceLibAssign(unsigned short, unsigned short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) |
-| `0x1002dbdbc` | `ShapeExprDef::ModifyLibAssign(unsigned short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) |
-| `0x1002dbe58` | `ShapeExprDef::CanDeleteLibAssign()` | method | `unknown_return_t` **slot** | none | [155](../../../source-files/155-ShapeExpr.cpp.md) |
-| `0x1002dbe60` | `ShapeExprDef::DeleteLibAssign(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) |
-| `0x1002dbf28` | `ShapeExprDef::SearchLibAssign(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) |
-| `0x1002dbfd8` | `ShapeExprDef::ReplaceShapes(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) |
-| `0x1002dc08c` | `ShapeExprDef::SearchShapes(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) |
-| `0x1002dc0e0` | `ShapeExprDef::ModifyShapes(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) |
-| `0x1002dc194` | `ShapeExprDef::DeleteShapes(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) |
-| `0x1002dd138` | `ShapeExprDef::SetExprPlaySettings(ExprPlay const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) |
-| `0x10048df24` | `ShapeExprDef::GetShapeExprDefSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [272](../../../source-files/272-ShapeExprDefMarkup.cpp.md) |
-| `0x10048df68` | `ShapeExprDef::SetShapeDef(ShapeExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [272](../../../source-files/272-ShapeExprDefMarkup.cpp.md) |
-| `0x10048dfa0` | `ShapeExprDef::SetCategoryID(ShapeExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [272](../../../source-files/272-ShapeExprDefMarkup.cpp.md) |
-| `0x10048dfe4` | `ShapeExprDef::SetValue(ShapeExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [272](../../../source-files/272-ShapeExprDefMarkup.cpp.md) |
-| `0x10048e010` | `ShapeExprDef::SetExecShape(ShapeExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [272](../../../source-files/272-ShapeExprDefMarkup.cpp.md) |
-| `0x10048e048` | `ShapeExprDef::SetAuxdata1(ShapeExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [272](../../../source-files/272-ShapeExprDefMarkup.cpp.md) |
-| `0x10048e074` | `ShapeExprDef::SetPlayPass(ShapeExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [272](../../../source-files/272-ShapeExprDefMarkup.cpp.md) |
-| `0x10048e0a0` | `ShapeExprDef::SetBreakMmRest(ShapeExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [272](../../../source-files/272-ShapeExprDefMarkup.cpp.md) |
-| `0x10048e0b0` | `ShapeExprDef::SetUseAuxData(ShapeExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [272](../../../source-files/272-ShapeExprDefMarkup.cpp.md) |
-| `0x10048e0c0` | `ShapeExprDef::SetMasterShape(ShapeExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [272](../../../source-files/272-ShapeExprDefMarkup.cpp.md) |
-| `0x10048e0d0` | `ShapeExprDef::SetNoPrint(ShapeExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [272](../../../source-files/272-ShapeExprDefMarkup.cpp.md) |
-| `0x10048e0e0` | `ShapeExprDef::SetBracket(ShapeExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [272](../../../source-files/272-ShapeExprDefMarkup.cpp.md) |
-| `0x10048e0f0` | `ShapeExprDef::SetNoHorzStretch(ShapeExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [272](../../../source-files/272-ShapeExprDefMarkup.cpp.md) |
-| `0x10048e100` | `ShapeExprDef::SetPlayType(ShapeExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [272](../../../source-files/272-ShapeExprDefMarkup.cpp.md) |
-| `0x10048e160` | `ShapeExprDef::SetHorzMeasExprAlign(ShapeExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [272](../../../source-files/272-ShapeExprDefMarkup.cpp.md) |
-| `0x10048e1b8` | `ShapeExprDef::SetHorzExprAlign(ShapeExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [272](../../../source-files/272-ShapeExprDefMarkup.cpp.md) |
-| `0x10048e210` | `ShapeExprDef::SetMeasXAdjust(ShapeExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [272](../../../source-files/272-ShapeExprDefMarkup.cpp.md) |
-| `0x10048e23c` | `ShapeExprDef::SetVertMeasExprAlign(ShapeExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [272](../../../source-files/272-ShapeExprDefMarkup.cpp.md) |
-| `0x10048e294` | `ShapeExprDef::SetYAdjustBaseline(ShapeExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [272](../../../source-files/272-ShapeExprDefMarkup.cpp.md) |
-| `0x10048e2c0` | `ShapeExprDef::SetYAdjustEntry(ShapeExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [272](../../../source-files/272-ShapeExprDefMarkup.cpp.md) |
-| `0x10048e2ec` | `ShapeExprDef::SetUseCategoryFonts(ShapeExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [272](../../../source-files/272-ShapeExprDefMarkup.cpp.md) |
-| `0x10048e2fc` | `ShapeExprDef::SetUseCategoryPos(ShapeExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [272](../../../source-files/272-ShapeExprDefMarkup.cpp.md) |
-| `0x10048e30c` | `ShapeExprDef::SetDescStr(ShapeExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [272](../../../source-files/272-ShapeExprDefMarkup.cpp.md) |
-| `0x10048e364` | `ShapeExprDef::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [272](../../../source-files/272-ShapeExprDefMarkup.cpp.md) |
-| `0x10048eb30` | `ShapeExprDef::CreateShapeExprDef(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [272](../../../source-files/272-ShapeExprDefMarkup.cpp.md) |
-| `0x10048ed6c` | `ShapeExprDef::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [272](../../../source-files/272-ShapeExprDefMarkup.cpp.md) |
-| `0x10048ee0c` | `ShapeExprDef::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short, FinUString const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [272](../../../source-files/272-ShapeExprDefMarkup.cpp.md) |
-| `0x100893ce8` | `ShapeExprDef::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x100898160` | `ShapeExprDef::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x10089be70` | `ShapeExprDef::FX_CreateEData(EDataID&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x10089ebc8` | `ShapeExprDef::FX_PreviousEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x1008a08cc` | `ShapeExprDef::FX_NextEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x1009bdea8` | `ShapeExprDef::WriteLibBlock(unsigned short, LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10013ab50` | `ShapeExprDef::~ShapeExprDef()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce), [TinyXML](../../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x1002db3a8` | `ShapeExprDef::ShapeExprDef()` | constructor | none | none | [155](../../../source-files/155-ShapeExpr.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:155` |
+| `0x1002db3d4` | `ShapeExprDef::ShapeExprDef(unsigned short)` | constructor | none | `a1` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:155` |
+| `0x1002db43c` | `ShapeExprDef::ShapeExprDef(char const*)` | constructor | none | `a1` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:155` |
+| `0x1002db460` | `ShapeExprDef::ShapeExprDef(ShapeExprDef_Pre2K4a3 const&)` | constructor | none | `a1` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:155` |
+| `0x1002db4a0` | `ShapeExprDef::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [155](../../../source-files/155-ShapeExpr.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:155` |
+| `0x1002db540` | `ShapeExprDef::LoadShapeExpression(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:155` |
+| `0x1002db574` | `ShapeExprDef::SaveShapeExpression(unsigned short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:155` |
+| `0x1002db588` | `ShapeExprDef::SetPlaybackType(eplay::PP_TYPE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:155` |
+| `0x1002db5e8` | `ShapeExprDef::IsPlaybackTypeForTimeChanged() const` | method | `unknown_return_t` **slot** | none | [155](../../../source-files/155-ShapeExpr.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:155` |
+| `0x1002db610` | `ShapeExprDef::Exist(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:155` |
+| `0x1002db620` | `ShapeExprDef::Delete(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:155` |
+| `0x1002db634` | `ShapeExprDef::Sweep(unsigned short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:155` |
+| `0x1002db690` | `ShapeExprDef::SweepBack(unsigned short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:155` |
+| `0x1002db6ec` | `ShapeExprDef::GetNewShapeExpressionCmper()` | method | `unknown_return_t` **slot** | none | [155](../../../source-files/155-ShapeExpr.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:155` |
+| `0x1002db700` | `ShapeExprDef::GetMeasExprAlign() const` | method | `unknown_return_t` **slot** | none | [155](../../../source-files/155-ShapeExpr.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:155` |
+| `0x1002db738` | `ShapeExprDef::SetMeasExprAlign(MeasExprAlign const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:155` |
+| `0x1002db770` | `ShapeExprDef::DrawShapeExpression(short, short, int, int, double, EGraphicsPath*, HORZ_EXPR_ALIGN) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:155` |
+| `0x1002dba94` | `ShapeExprDef::ClearManualPosIfDifferent(ShapeExprDef const&, ShapeExprDef const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:155` |
+| `0x1002dbbcc` | `ShapeExprDef::GetCategoryID() const` | method | `unknown_return_t` **slot** | none | [155](../../../source-files/155-ShapeExpr.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:155` |
+| `0x1002dbbe4` | `ShapeExprDef::SetCategoryID(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:155` |
+| `0x1002dbcf8` | `ShapeExprDef::ReplaceLibAssign(unsigned short, unsigned short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:155` |
+| `0x1002dbdbc` | `ShapeExprDef::ModifyLibAssign(unsigned short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:155` |
+| `0x1002dbe58` | `ShapeExprDef::CanDeleteLibAssign()` | method | `unknown_return_t` **slot** | none | [155](../../../source-files/155-ShapeExpr.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:155` |
+| `0x1002dbe60` | `ShapeExprDef::DeleteLibAssign(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:155` |
+| `0x1002dbf28` | `ShapeExprDef::SearchLibAssign(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:155` |
+| `0x1002dbfd8` | `ShapeExprDef::ReplaceShapes(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:155` |
+| `0x1002dc08c` | `ShapeExprDef::SearchShapes(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:155` |
+| `0x1002dc0e0` | `ShapeExprDef::ModifyShapes(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:155` |
+| `0x1002dc194` | `ShapeExprDef::DeleteShapes(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:155` |
+| `0x1002dd138` | `ShapeExprDef::SetExprPlaySettings(ExprPlay const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:155` |
+| `0x10048df24` | `ShapeExprDef::GetShapeExprDefSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [272](../../../source-files/272-ShapeExprDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:272` |
+| `0x10048df68` | `ShapeExprDef::SetShapeDef(ShapeExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [272](../../../source-files/272-ShapeExprDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:272` |
+| `0x10048dfa0` | `ShapeExprDef::SetCategoryID(ShapeExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [272](../../../source-files/272-ShapeExprDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:272` |
+| `0x10048dfe4` | `ShapeExprDef::SetValue(ShapeExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [272](../../../source-files/272-ShapeExprDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:272` |
+| `0x10048e010` | `ShapeExprDef::SetExecShape(ShapeExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [272](../../../source-files/272-ShapeExprDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:272` |
+| `0x10048e048` | `ShapeExprDef::SetAuxdata1(ShapeExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [272](../../../source-files/272-ShapeExprDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:272` |
+| `0x10048e074` | `ShapeExprDef::SetPlayPass(ShapeExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [272](../../../source-files/272-ShapeExprDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:272` |
+| `0x10048e0a0` | `ShapeExprDef::SetBreakMmRest(ShapeExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [272](../../../source-files/272-ShapeExprDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:272` |
+| `0x10048e0b0` | `ShapeExprDef::SetUseAuxData(ShapeExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [272](../../../source-files/272-ShapeExprDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:272` |
+| `0x10048e0c0` | `ShapeExprDef::SetMasterShape(ShapeExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [272](../../../source-files/272-ShapeExprDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:272` |
+| `0x10048e0d0` | `ShapeExprDef::SetNoPrint(ShapeExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [272](../../../source-files/272-ShapeExprDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:272` |
+| `0x10048e0e0` | `ShapeExprDef::SetBracket(ShapeExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [272](../../../source-files/272-ShapeExprDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:272` |
+| `0x10048e0f0` | `ShapeExprDef::SetNoHorzStretch(ShapeExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [272](../../../source-files/272-ShapeExprDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:272` |
+| `0x10048e100` | `ShapeExprDef::SetPlayType(ShapeExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [272](../../../source-files/272-ShapeExprDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:272` |
+| `0x10048e160` | `ShapeExprDef::SetHorzMeasExprAlign(ShapeExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [272](../../../source-files/272-ShapeExprDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:272` |
+| `0x10048e1b8` | `ShapeExprDef::SetHorzExprAlign(ShapeExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [272](../../../source-files/272-ShapeExprDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:272` |
+| `0x10048e210` | `ShapeExprDef::SetMeasXAdjust(ShapeExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [272](../../../source-files/272-ShapeExprDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:272` |
+| `0x10048e23c` | `ShapeExprDef::SetVertMeasExprAlign(ShapeExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [272](../../../source-files/272-ShapeExprDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:272` |
+| `0x10048e294` | `ShapeExprDef::SetYAdjustBaseline(ShapeExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [272](../../../source-files/272-ShapeExprDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:272` |
+| `0x10048e2c0` | `ShapeExprDef::SetYAdjustEntry(ShapeExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [272](../../../source-files/272-ShapeExprDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:272` |
+| `0x10048e2ec` | `ShapeExprDef::SetUseCategoryFonts(ShapeExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [272](../../../source-files/272-ShapeExprDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:272` |
+| `0x10048e2fc` | `ShapeExprDef::SetUseCategoryPos(ShapeExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [272](../../../source-files/272-ShapeExprDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:272` |
+| `0x10048e30c` | `ShapeExprDef::SetDescStr(ShapeExprDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [272](../../../source-files/272-ShapeExprDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:272` |
+| `0x10048e364` | `ShapeExprDef::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [272](../../../source-files/272-ShapeExprDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:272` |
+| `0x10048eb30` | `ShapeExprDef::CreateShapeExprDef(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [272](../../../source-files/272-ShapeExprDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:272` |
+| `0x10048ed6c` | `ShapeExprDef::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [272](../../../source-files/272-ShapeExprDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:272` |
+| `0x10048ee0c` | `ShapeExprDef::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short, FinUString const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [272](../../../source-files/272-ShapeExprDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:272` |
+| `0x100893ce8` | `ShapeExprDef::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x100898160` | `ShapeExprDef::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x10089be70` | `ShapeExprDef::FX_CreateEData(EDataID&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x10089ebc8` | `ShapeExprDef::FX_PreviousEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x1008a08cc` | `ShapeExprDef::FX_NextEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x1009bdea8` | `ShapeExprDef::WriteLibBlock(unsigned short, LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:584` |
 
 ## Static members
 

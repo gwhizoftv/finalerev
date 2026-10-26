@@ -1,10 +1,14 @@
 # `egraf::GState`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 9, destructor 2, constructor 2, operator 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 32 bytes | |
 | Polymorphic | yes: vtable `0x1028d9438`, 2 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -36,20 +40,20 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1002009e4` | `egraf::GState::~GState()` | destructor | none | none | [118](../../source-files/118-GState.cpp.md) |
-| `0x100200a28` | `egraf::GState::GState(egraf::GState const&)` | constructor | none | `a1` **slots** | [118](../../source-files/118-GState.cpp.md) |
-| `0x100200b0c` | `egraf::GState::operator=(egraf::GState const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [118](../../source-files/118-GState.cpp.md) |
-| `0x100200bd8` | `egraf::GState::GetGraphicsContext()` | method | `unknown_return_t` **slot** | none | [118](../../source-files/118-GState.cpp.md) |
-| `0x100200bf4` | `egraf::GState::SetOutputState(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [118](../../source-files/118-GState.cpp.md) |
-| `0x100200c78` | `egraf::GState::ResetGraphicsContext()` | method | `unknown_return_t` **slot** | none | [118](../../source-files/118-GState.cpp.md) |
-| `0x100200c9c` | `egraf::GState::SetupEnigmaDraw(EDC, double, unsigned short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [118](../../source-files/118-GState.cpp.md) |
-| `0x100200de8` | `egraf::GState::SetupEnigmaDraw(double, unsigned short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [118](../../source-files/118-GState.cpp.md) |
-| `0x100200ec0` | `egraf::GState::PushState()` | method | `unknown_return_t` **slot** | none | [118](../../source-files/118-GState.cpp.md) |
-| `0x100200f80` | `egraf::GState::FinishEnigmaDraw()` | method | `unknown_return_t` **slot** | none | [118](../../source-files/118-GState.cpp.md) |
-| `0x100200ff0` | `egraf::GState::PopState()` | method | `unknown_return_t` **slot** | none | [118](../../source-files/118-GState.cpp.md) |
-| `0x1002010b8` | `egraf::GState::GetCurGState()` | method | `unknown_return_t` **slot** | none | [118](../../source-files/118-GState.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1002009e4` | `egraf::GState::~GState()` | destructor | none | none | [118](../../source-files/118-GState.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:118` |
+| `0x100200a28` | `egraf::GState::GState(egraf::GState const&)` | constructor | none | `a1` **slots** | [118](../../source-files/118-GState.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:118` |
+| `0x100200b0c` | `egraf::GState::operator=(egraf::GState const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [118](../../source-files/118-GState.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:118` |
+| `0x100200bd8` | `egraf::GState::GetGraphicsContext()` | method | `unknown_return_t` **slot** | none | [118](../../source-files/118-GState.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:118` |
+| `0x100200bf4` | `egraf::GState::SetOutputState(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [118](../../source-files/118-GState.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:118` |
+| `0x100200c78` | `egraf::GState::ResetGraphicsContext()` | method | `unknown_return_t` **slot** | none | [118](../../source-files/118-GState.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:118` |
+| `0x100200c9c` | `egraf::GState::SetupEnigmaDraw(EDC, double, unsigned short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [118](../../source-files/118-GState.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:118` |
+| `0x100200de8` | `egraf::GState::SetupEnigmaDraw(double, unsigned short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [118](../../source-files/118-GState.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:118` |
+| `0x100200ec0` | `egraf::GState::PushState()` | method | `unknown_return_t` **slot** | none | [118](../../source-files/118-GState.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:118` |
+| `0x100200f80` | `egraf::GState::FinishEnigmaDraw()` | method | `unknown_return_t` **slot** | none | [118](../../source-files/118-GState.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:118` |
+| `0x100200ff0` | `egraf::GState::PopState()` | method | `unknown_return_t` **slot** | none | [118](../../source-files/118-GState.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:118` |
+| `0x1002010b8` | `egraf::GState::GetCurGState()` | method | `unknown_return_t` **slot** | none | [118](../../source-files/118-GState.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:118` |
 
 <a id="header"></a>
 

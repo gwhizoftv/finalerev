@@ -1,5 +1,7 @@
 # JuceAudioRecordingMech.cpp
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 135 of 635 · previous: [UniversalString.cpp](134-UniversalString.cpp.md) · next: [RECORD.CPP](136-RECORD.CPP.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 13 (13 names) |
 | Static initializer | `__GLOBAL__sub_I_JuceAudioRecordingMech.cpp` at `0x10025e394`, 52 bytes |
 | Types | static initializer 1, destructor 2, method 9, library 1 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 13 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 11, file-local 2 |
 | Main owners | `JuceAudioRecordingMech` 11, `std::__1::unique_ptr<JuceAudioRecordingMech, std::__1::default_delete<JuceAudioRecordingMech>>` 1, (unqualified) 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
@@ -22,21 +26,21 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x10025e0a0` | 48 | method | hidden | `JuceAudioRecordingMech::DeleteCurrentRecordFile()` | — | none |
-| `0x10025e0d0` | 60 | destructor | hidden | `JuceAudioRecordingMech::~JuceAudioRecordingMech()` | none (destructor) | none |
-| `0x10025e10c` | 60 | destructor | hidden | `JuceAudioRecordingMech::~JuceAudioRecordingMech()` | none (destructor) | none |
-| `0x10025e148` | 40 | method | hidden | `JuceAudioRecordingMech::UpdateToCurrentAudioDeviceSettings()` | — | none |
-| `0x10025e170` | 64 | method | hidden | `JuceAudioRecordingMech::Initialize()` | — | none |
-| `0x10025e1b0` | 104 | method | hidden | `JuceAudioRecordingMech::SetRecordFile(juce::File const&)` | — | 1. `juce::File const&` |
-| `0x10025e218` | 68 | method | hidden | `JuceAudioRecordingMech::EndRecording()` | — | none |
-| `0x10025e25c` | 48 | method | hidden | `JuceAudioRecordingMech::StartRecording()` | — | none |
-| `0x10025e28c` | 36 | method | hidden | `JuceAudioRecordingMech::UpdateBuffer(juce::AudioBuffer<float> const&)` | — | 1. `juce::AudioBuffer<float> const&` |
-| `0x10025e2b0` | 56 | library | file-local | `std::__1::unique_ptr<JuceAudioRecordingMech, std::__1::default_delete<JuceAudioRecordingMech>>::~unique_ptr()` | — | none |
-| `0x10025e2e8` | 140 | method | hidden | `JuceAudioRecordingMech::GetInstance()` | — | none |
-| `0x10025e374` | 32 | method | hidden | `JuceAudioRecordingMech::DestroyInstance()` | — | none |
-| `0x10025e394` | 52 | static initializer | file-local | `__GLOBAL__sub_I_JuceAudioRecordingMech.cpp` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10025e0a0` | 48 | method | hidden | `JuceAudioRecordingMech::DeleteCurrentRecordFile()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:135` |
+| `0x10025e0d0` | 60 | destructor | hidden | `JuceAudioRecordingMech::~JuceAudioRecordingMech()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:135` |
+| `0x10025e10c` | 60 | destructor | hidden | `JuceAudioRecordingMech::~JuceAudioRecordingMech()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:135` |
+| `0x10025e148` | 40 | method | hidden | `JuceAudioRecordingMech::UpdateToCurrentAudioDeviceSettings()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:135` |
+| `0x10025e170` | 64 | method | hidden | `JuceAudioRecordingMech::Initialize()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:135` |
+| `0x10025e1b0` | 104 | method | hidden | `JuceAudioRecordingMech::SetRecordFile(juce::File const&)` | — | 1. `juce::File const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:135` |
+| `0x10025e218` | 68 | method | hidden | `JuceAudioRecordingMech::EndRecording()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:135` |
+| `0x10025e25c` | 48 | method | hidden | `JuceAudioRecordingMech::StartRecording()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:135` |
+| `0x10025e28c` | 36 | method | hidden | `JuceAudioRecordingMech::UpdateBuffer(juce::AudioBuffer<float> const&)` | — | 1. `juce::AudioBuffer<float> const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:135` |
+| `0x10025e2b0` | 56 | library | file-local | `std::__1::unique_ptr<JuceAudioRecordingMech, std::__1::default_delete<JuceAudioRecordingMech>>::~unique_ptr()` | — | none | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x10025e2e8` | 140 | method | hidden | `JuceAudioRecordingMech::GetInstance()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:135` |
+| `0x10025e374` | 32 | method | hidden | `JuceAudioRecordingMech::DestroyInstance()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:135` |
+| `0x10025e394` | 52 | static initializer | file-local | `__GLOBAL__sub_I_JuceAudioRecordingMech.cpp` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:135` |
 
 ## Data in binary order
 

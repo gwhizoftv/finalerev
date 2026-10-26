@@ -1,10 +1,14 @@
 # `ftool::SingleKeyPressHandler`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 4, destructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 209 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -30,13 +34,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100160210` | `ftool::SingleKeyPressHandler::NotifyKeyUp(TM_KEYDOWN_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [78](../../source-files/078-IMRKROTS.CPP.md) |
-| `0x100160610` | `ftool::SingleKeyPressHandler::ScheduleCheckForKey(ftool::ArticulationTool*, std::__1::shared_ptr<ftool::SingleKeyPressHandler>, TM_KEYDOWN_DATA const&, std::__1::function<void (TM_KEYDOWN_DATA&)>, std::__1::function<void ()>)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [78](../../source-files/078-IMRKROTS.CPP.md) |
-| `0x1001667cc` | `ftool::SingleKeyPressHandler::runThread()` | method | `unknown_return_t` **slot** | none | [78](../../source-files/078-IMRKROTS.CPP.md) |
-| `0x100166cd4` | `ftool::SingleKeyPressHandler::RunCallback()` | method | `unknown_return_t` **slot** | none | [78](../../source-files/078-IMRKROTS.CPP.md) |
-| `0x100168c50` | `ftool::SingleKeyPressHandler::~SingleKeyPressHandler()` | destructor | none | none | [78](../../source-files/078-IMRKROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100160210` | `ftool::SingleKeyPressHandler::NotifyKeyUp(TM_KEYDOWN_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [78](../../source-files/078-IMRKROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:78` |
+| `0x100160610` | `ftool::SingleKeyPressHandler::ScheduleCheckForKey(ftool::ArticulationTool*, std::__1::shared_ptr<ftool::SingleKeyPressHandler>, TM_KEYDOWN_DATA const&, std::__1::function<void (TM_KEYDOWN_DATA&)>, std::__1::function<void ()>)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [78](../../source-files/078-IMRKROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:78` |
+| `0x1001667cc` | `ftool::SingleKeyPressHandler::runThread()` | method | `unknown_return_t` **slot** | none | [78](../../source-files/078-IMRKROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:78` |
+| `0x100166cd4` | `ftool::SingleKeyPressHandler::RunCallback()` | method | `unknown_return_t` **slot** | none | [78](../../source-files/078-IMRKROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:78` |
+| `0x100168c50` | `ftool::SingleKeyPressHandler::~SingleKeyPressHandler()` | destructor | none | none | [78](../../source-files/078-IMRKROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:78` |
 
 <a id="header"></a>
 

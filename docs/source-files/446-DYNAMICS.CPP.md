@@ -1,5 +1,7 @@
 # DYNAMICS.CPP
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 446 of 635 · previous: [AudioBufferUtility.cpp](445-AudioBufferUtility.cpp.md) · next: [CrossChordMarkup.cpp](447-CrossChordMarkup.cpp.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 101 (105 names) |
 | Static initializer | `__GLOBAL__sub_I_DYNAMICS.CPP` at `0x1007744d8`, 632 bytes |
 | Types | static initializer 1, constructor 2, destructor 10, method 22, operator 3, namespace function 51, C function 5, template instantiation 3, library 4 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 107 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 79, file-local 22 |
 | Main owners | `ftool::expr_tool` 36, `edlg` 15, `ftool::expr_tool::OnScoreShapeStuff` 7, (unqualified) 6, `FCPercMIDIMapMenu` 5 |
 | Cold parts at the end of the code | 6 (332 bytes) |
@@ -22,122 +26,122 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x10076a934` | 332 | namespace function | hidden | `edlg::PositionMeasureNumberDialog(EWND, MeasNumbRegion const&, short, int&, int&, ENIGMAFONT const&, MN_TYPE, bool, HRZALIGN&, JUSTIFY&)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `MeasNumbRegion const&`<br>3. `short`<br>4. `int&`<br>5. `int&`<br>6. `ENIGMAFONT const&` (layout: [ENIGMAFONT](record-layouts.md#layout-ENIGMAFONT))<br>7. `MN_TYPE`<br>8. `bool`<br>9. `HRZALIGN&`<br>10. `JUSTIFY&` |
-| `0x10076aa80` | 880 | namespace function | file-local | `edlg::PositionMeasureNumberBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
-| `0x10076adf0` | 636 | namespace function | hidden | `edlg::DefaultPositionStaffNameDialog(EWND, bool)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `bool` |
-| `0x10076b06c` | 540 | namespace function | file-local | `edlg::doPositionStaffNameDialog(EWND, bool, NAMEPOS&, short, short, int)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `bool`<br>3. `NAMEPOS&`<br>4. `short`<br>5. `short`<br>6. `int` |
-| `0x10076b288` | 56 | namespace function | hidden | `edlg::PositionStaffNameDialog(EWND, bool, NAMEPOS&, short, short)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `bool`<br>3. `NAMEPOS&`<br>4. `short`<br>5. `short` |
-| `0x10076b2c0` | 516 | method | hidden | `edlg::STAFFNAMESTUFF::RefreshStaffNameDisplay(EDLG)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG)) |
-| `0x10076b4c4` | 92 | namespace function | file-local | `edlg::GetPopupJustify(EDLG)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG)) |
-| `0x10076b520` | 1,552 | namespace function | hidden | `edlg::PositionGroupNameDialog(EWND, short, bool, StaffGroup*)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `short`<br>3. `bool`<br>4. `StaffGroup*` |
-| `0x10076bb30` | 1,032 | namespace function | file-local | `edlg::PositionGroupNameBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
-| `0x10076bf38` | 68 | destructor | hidden | `edlg::GROUPNAMESTUFF::~GROUPNAMESTUFF()` | none (destructor) | none |
-| `0x10076bf7c` | 640 | method | hidden | `edlg::GROUPNAMESTUFF::RefreshGroupNameDisplay(EDLG)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG)) |
-| `0x10076c1fc` | 304 | namespace function | hidden | `edlg::PositionSmartShapeTextDialog(EWND, SSLINESTYLE_TEXT, SSLINESTYLE&)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `SSLINESTYLE_TEXT`<br>3. `SSLINESTYLE&` |
-| `0x10076c32c` | 664 | namespace function | file-local | `edlg::PositionSmartShapeTextBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
-| `0x10076c5c4` | 216 | method | hidden | `edlg::XYPOSSTUFF::InitXYPOSDlg(EDLG)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG)) |
-| `0x10076c69c` | 64 | namespace function | file-local | `edlg::XYPOSFrameProc(ECNTL, unsigned int, long, long, void*)` | — | 1. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
-| `0x10076c6dc` | 296 | method | hidden | `edlg::XYPOSSTUFF::XYPOSFrameProc(ECNTL, unsigned int, long, long)` | — | 1. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL))<br>2. `unsigned int`<br>3. `long`<br>4. `long` |
-| `0x10076c804` | 1,700 | method | hidden | `edlg::XYPOSSTUFF::PaintXYPOSFrame(ECNTL)` | — | 1. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL)) |
-| `0x10076cea8` | 300 | namespace function | file-local | `edlg::Track_XY_drag(ECNTL, EHPOINT const&, EHPOINT const&, int, int, int, int, int, int, EHRECT const&, void*, short)` | — | 1. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL))<br>2. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT))<br>3. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT))<br>4. `int`<br>5. `int`<br>6. `int`<br>7. `int`<br>8. `int`<br>9. `int`<br>10. `EHRECT const&` (layout: [EHRECT](record-layouts.md#layout-EHRECT))<br>11. `void*`<br>12. `short` |
-| `0x10076cfd4` | 88 | namespace function | file-local | `edlg::SetPopupJustify(EDLG, JUSTIFY)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `JUSTIFY` |
-| `0x10076d02c` | 240 | namespace function | file-local | `edlg::SynchJustifyToAlignment(EDLG)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG)) |
-| `0x10076d11c` | 1,032 | namespace function | file-local | `edlg::PositionStaffNameBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
-| `0x10076d524` | 52 | destructor | hidden | `edlg::STAFFNAMESTUFF::~STAFFNAMESTUFF()` | none (destructor) | none |
-| `0x10076d558` | 52 | destructor | hidden | `edlg::STAFFNAMESTUFF::~STAFFNAMESTUFF()` | none (destructor) | none |
-| `0x10076d58c` | 156 | constructor | hidden | `edlg::GROUPNAMESTUFF::GROUPNAMESTUFF()` | none (constructor) | none |
-| `0x10076d628` | 68 | destructor | hidden | `edlg::GROUPNAMESTUFF::~GROUPNAMESTUFF()` | none (destructor) | none |
-| `0x10076d66c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
-| `0x10076d67c` | 16 | method | hidden | `FCPercMIDIMapMenu::Set(int, bool)` | — | 1. `int`<br>2. `bool` |
-| `0x10076d68c` | 296 | method | hidden | `FCPercMIDIMapMenu::SetByPercMap(int, unsigned short, bool)` | — | 1. `int`<br>2. `unsigned short`<br>3. `bool` |
-| `0x10076d7b4` | 32 | method | hidden | `FCPercMIDIMapMenu::GetPercMapIndex()` | — | none |
-| `0x10076d7d4` | 4 | destructor | hidden | `FCPercMIDIMapMenu::~FCPercMIDIMapMenu()` | none (destructor) | none |
-| `0x10076d7d8` | 20 | destructor | hidden | `FCPercMIDIMapMenu::~FCPercMIDIMapMenu()` | none (destructor) | none |
-| `0x10076d7ec` | 12 | namespace function | hidden | `ftool::expr_tool::SetMasterDragOverrideDown(bool)` | — | 1. `bool` |
-| `0x10076d7f8` | 12 | namespace function | hidden | `ftool::expr_tool::GetAttachExpressionToActiveLayer()` | — | none |
-| `0x10076d804` | 12 | namespace function | hidden | `ftool::expr_tool::SetAttachExpressionToActiveLayer(bool)` | — | 1. `bool` |
-| `0x10076d810` | 1,768 | namespace function | hidden | `ftool::expr_tool::NewExpression(TM_MOUSECLICK_DATA const&, short, short, int, int)` | — | 1. `TM_MOUSECLICK_DATA const&` (layout: [TM_MOUSECLICK_DATA](record-layouts.md#layout-TM_MOUSECLICK_DATA))<br>2. `short`<br>3. `short`<br>4. `int`<br>5. `int` |
-| `0x10076def8` | 44 | namespace function | hidden | `ftool::expr_tool::ClearExprSelection(bool)` | — | 1. `bool` |
-| `0x10076df24` | 1,876 | namespace function | hidden | `ftool::expr_tool::NewExpression(int, int, int, edraw::IMTRACKER const&, unsigned short, bool, bool, int, int, ftool::expr_tool::ExprKeyInfo&, bool)` | — | 1. `int`<br>2. `int`<br>3. `int`<br>4. `edraw::IMTRACKER const&`<br>5. `unsigned short`<br>6. `bool`<br>7. `bool`<br>8. `int`<br>9. `int`<br>10. `ftool::expr_tool::ExprKeyInfo&`<br>11. `bool` |
-| `0x10076e678` | 292 | namespace function | hidden | `ftool::expr_tool::CopyMeasExprToAllOtherSlots(MeasExprAssign const&, unsigned short, short, short)` | — | 1. `MeasExprAssign const&`<br>2. `unsigned short`<br>3. `short`<br>4. `short` |
-| `0x10076e79c` | 444 | namespace function | hidden | `ftool::expr_tool::CopyMeasExprToInst(MeasExprAssign, short, short)` | — | 1. `MeasExprAssign`<br>2. `short`<br>3. `short` |
-| `0x10076e958` | 4 | namespace function | hidden | `ftool::expr_tool::NextExprSelection(ftool::expr_tool::ExprSelection*, bool, bool)` | — | 1. `ftool::expr_tool::ExprSelection*`<br>2. `bool`<br>3. `bool` |
-| `0x10076e95c` | 424 | method | hidden | `ftool::expr_tool::ExprSelection::GetMasterExpressionPtr(bool) const` | — | 1. `bool`<br>qualifier `const` |
-| `0x10076eb04` | 52 | namespace function | hidden | `ftool::expr_tool::DrawExpressionAttachmentLines(UpdateRectList*, bool)` | — | 1. `UpdateRectList*`<br>2. `bool` |
-| `0x10076eb38` | 528 | method | hidden | `ftool::expr_tool::OnScoreShapeStuff::UpdateExpression(bool, UpdateRectList*, ftool::expr_tool::ExprSelection*)` | — | 1. `bool`<br>2. `UpdateRectList*`<br>3. `ftool::expr_tool::ExprSelection*` |
-| `0x10076ed48` | 972 | method | hidden | `ftool::expr_tool::FinaleBuildOnScoreShapeStuffFromSelTest::run(TestResult&)` | — | 1. `TestResult&` |
-| `0x10076f114` | 3,728 | namespace function | hidden | `ftool::expr_tool::MoveExpressionSelection(int, int, bool, bool, UpdateRectList*)` | — | 1. `int`<br>2. `int`<br>3. `bool`<br>4. `bool`<br>5. `UpdateRectList*` |
-| `0x10076ffa4` | 68 | method | hidden | `ftool::expr_tool::ExprSelection::AllowReattach() const` | — | none<br>qualifier `const` |
-| `0x10076ffe8` | 376 | method | hidden | `ftool::expr_tool::ExprSelection::IsGroupMaster() const` | — | none<br>qualifier `const` |
-| `0x100770160` | 80 | namespace function | hidden | `ftool::expr_tool::MoveOffscreenExpressions()` | — | none |
-| `0x1007701b0` | 1,064 | namespace function | file-local | `ftool::expr_tool::MoveSingleOffscreenExpression(ftool::expr_tool::ExprSelection const&)` | — | 1. `ftool::expr_tool::ExprSelection const&` |
-| `0x1007705d8` | 416 | namespace function | hidden | `ftool::expr_tool::DeleteExprFromAllReports(unsigned short, short, unsigned short, short)` | — | 1. `unsigned short`<br>2. `short`<br>3. `unsigned short`<br>4. `short` |
-| `0x100770778` | 1,216 | namespace function | hidden | `ftool::expr_tool::DeleteExpression()` | — | none |
-| `0x100770c38` | 44 | namespace function | hidden | `ftool::expr_tool::SelectCompanionMeasureExpressions(bool, FinVector<EOBJID>*)` | — | 1. `bool`<br>2. `FinVector<EOBJID>*` |
-| `0x100770c64` | 4 | namespace function | hidden | `ftool::expr_tool::GetExprSelection(short)` | — | 1. `short` |
-| `0x100770c68` | 132 | operator | hidden | `FinVector<ftool::expr_tool::ExprDeletePair>::operator[](int)` | — | 1. `int` |
-| `0x100770cec` | 240 | template instantiation | hidden | `FinVector<ftool::expr_tool::ExprAddStruct>::AddItem(ftool::expr_tool::ExprAddStruct const&)`<br>also `FinVector<ftool::expr_tool::ExprDeletePair>::AddItem(ftool::expr_tool::ExprDeletePair const&)` | — | 1. `ftool::expr_tool::ExprAddStruct const&` |
-| `0x100770ddc` | 64 | destructor | hidden | `FinVector<ftool::expr_tool::ExprDeletePair>::~FinVector()` | none (destructor) | none |
-| `0x100770e1c` | 320 | namespace function | hidden | `ftool::expr_tool::SelectCompanionMeasureExpressions(SELTABLE&, bool, FinVector<EOBJID>*)` | — | 1. `SELTABLE&`<br>2. `bool`<br>3. `FinVector<EOBJID>*` |
-| `0x100770f5c` | 168 | namespace function | hidden | `ftool::expr_tool::DeselectSlaveExpressions()` | — | none |
-| `0x100771004` | 2,372 | namespace function | file-local | `ftool::expr_tool::AddNewExpression(unsigned short, edraw::IMTRACKER const&, bool, bool, int, int, int, bool, int, int, ftool::expr_tool::ExprKeyInfo&, short, MeasExprAssign&, bool, bool)` | — | 1. `unsigned short`<br>2. `edraw::IMTRACKER const&`<br>3. `bool`<br>4. `bool`<br>5. `int`<br>6. `int`<br>7. `int`<br>8. `bool`<br>9. `int`<br>10. `int`<br>11. `ftool::expr_tool::ExprKeyInfo&`<br>12. `short`<br>13. `MeasExprAssign&`<br>14. `bool`<br>15. `bool` |
-| `0x100771948` | 132 | operator | hidden | `FinVector<ftool::expr_tool::ExprAddStruct>::operator[](int)` | — | 1. `int` |
-| `0x1007719cc` | 64 | destructor | hidden | `FinVector<ftool::expr_tool::ExprAddStruct>::~FinVector()` | none (destructor) | none |
-| `0x100771a0c` | 336 | namespace function | hidden | `ftool::expr_tool::AssignExprMetaTool(unsigned short, SelectionDialogItem const*)` | — | 1. `unsigned short`<br>2. `SelectionDialogItem const*` |
-| `0x100771b5c` | 1,848 | namespace function | hidden | `ftool::expr_tool::EditExpression(ftool::expr_tool::ExprSelection const&, bool, bool)` | — | 1. `ftool::expr_tool::ExprSelection const&`<br>2. `bool`<br>3. `bool` |
-| `0x100772294` | 1,608 | namespace function | hidden | `ftool::expr_tool::EditExpressionObject(unsigned short, bool&, short)` | — | 1. `unsigned short`<br>2. `bool&`<br>3. `short` |
-| `0x1007728dc` | 420 | namespace function | hidden | `ftool::expr_tool::EditRehearsalMarkStart(ftool::expr_tool::ExprSelection const&)` | — | 1. `ftool::expr_tool::ExprSelection const&` |
-| `0x100772a80` | 100 | method | hidden | `ftool::expr_tool::OnScoreShapeStuff::ExitEditShape()` | — | none |
-| `0x100772ae4` | 228 | method | hidden | `ftool::expr_tool::OnScoreShapeStuff::MoveOnScoreShape(int, int)` | — | 1. `int`<br>2. `int` |
-| `0x100772bc8` | 412 | method | hidden | `ftool::expr_tool::OnScoreShapeStuff::OnScoreShapeKeyDownEvent(TM_KEYDOWN_DATA const&)` | — | 1. `TM_KEYDOWN_DATA const&` |
-| `0x100772d64` | 272 | method | hidden | `ftool::expr_tool::OnScoreShapeStuff::AdjustOnScoreShape(int, int)` | — | 1. `int`<br>2. `int` |
-| `0x100772e74` | 144 | method | hidden | `ftool::expr_tool::OnScoreShapeStuff::SaveOnScoreShape()` | — | none |
-| `0x100772f04` | 372 | method | hidden | `ftool::expr_tool::OnScoreShapeStuff::OnScoreShapeMouseClickEvent(TM_MOUSECLICK_DATA const&)` | — | 1. `TM_MOUSECLICK_DATA const&` (layout: [TM_MOUSECLICK_DATA](record-layouts.md#layout-TM_MOUSECLICK_DATA)) |
-| `0x100773078` | 248 | namespace function | file-local | `ftool::expr_tool::DyShapeDragUpdate(ShapeDragStage, EPOINT const&)` | — | 1. `ShapeDragStage`<br>2. `EPOINT const&` |
-| `0x100773170` | 132 | method | hidden | `BEAT_AUX_INFO::GetAttachPoints(unsigned short, short, short, bool)` | — | 1. `unsigned short`<br>2. `short`<br>3. `short`<br>4. `bool` |
-| `0x1007731f4` | 220 | method | hidden | `ftool::expr_tool::ExprSelection::Update(short, short, short, short)` | — | 1. `short`<br>2. `short`<br>3. `short`<br>4. `short` |
-| `0x1007732d0` | 272 | method | hidden | `ftool::expr_tool::ExprSelection::IsMasterSelected() const` | — | none<br>qualifier `const` |
-| `0x1007733e0` | 4 | namespace function | hidden | `ftool::expr_tool::AddExprSelection(short)` | — | 1. `short` |
-| `0x1007733e4` | 16 | namespace function | hidden | `ftool::expr_tool::NextExprSelection(bool, bool)` | — | 1. `bool`<br>2. `bool` |
-| `0x1007733f4` | 4 | namespace function | hidden | `ftool::expr_tool::ExprSelectionHitTest(EHPOINT const&, bool)` | — | 1. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT))<br>2. `bool` |
-| `0x1007733f8` | 1,704 | namespace function | hidden | `ftool::expr_tool::DoDragApplyExpr(TM_MOUSECLICK_DATA const&, EHRECT const&)` | — | 1. `TM_MOUSECLICK_DATA const&` (layout: [TM_MOUSECLICK_DATA](record-layouts.md#layout-TM_MOUSECLICK_DATA))<br>2. `EHRECT const&` (layout: [EHRECT](record-layouts.md#layout-EHRECT)) |
-| `0x100773aa0` | 276 | namespace function | hidden | `ftool::expr_tool::CopyMeasExprToPriorSlots(MeasExprAssign const&, unsigned short, short, short, bool)` | — | 1. `MeasExprAssign const&`<br>2. `unsigned short`<br>3. `short`<br>4. `short`<br>5. `bool` |
-| `0x100773bb4` | 280 | namespace function | hidden | `ftool::expr_tool::CopyMeasExprToNextSlots(MeasExprAssign const&, unsigned short, short, short, bool)` | — | 1. `MeasExprAssign const&`<br>2. `unsigned short`<br>3. `short`<br>4. `short`<br>5. `bool` |
-| `0x100773ccc` | 92 | namespace function | hidden | `ftool::expr_tool::GetExpressionAttachmentLine()` | — | none |
-| `0x100773d28` | 56 | namespace function | hidden | `ftool::expr_tool::ExprSelectionShiftSelect(DeprecatedSelectionHandle&, bool)` | — | 1. `DeprecatedSelectionHandle&`<br>2. `bool` |
-| `0x100773d60` | 124 | namespace function | hidden | `ftool::expr_tool::ExprSelectionDragSelectHandles(EWND, TM_MOUSECLICK_DATA const&, EHRECT&, bool&, ECNTL)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `TM_MOUSECLICK_DATA const&` (layout: [TM_MOUSECLICK_DATA](record-layouts.md#layout-TM_MOUSECLICK_DATA))<br>3. `EHRECT&` (layout: [EHRECT](record-layouts.md#layout-EHRECT))<br>4. `bool&`<br>5. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL)) |
-| `0x100773ddc` | 100 | namespace function | hidden | `ftool::expr_tool::DrawExpressionAttachmentLine(short, short, short, UpdateRectList*, bool, bool)` | — | 1. `short`<br>2. `short`<br>3. `short`<br>4. `UpdateRectList*`<br>5. `bool`<br>6. `bool` |
-| `0x100773e40` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` | — | 1. `char const*` |
-| `0x100773e88` | 44 | library | file-local | `std::length_error::length_error(char const*)` | — | 1. `char const*` |
-| `0x100773eb4` | 108 | constructor | hidden | `ftool::expr_tool::FinaleBuildOnScoreShapeStuffFromSelTest::FinaleBuildOnScoreShapeStuffFromSelTest()` | none (constructor) | none |
-| `0x100773f20` | 436 | namespace function | file-local | `ftool::expr_tool::UpdateMeasExprAssign(MeasExprAssign&, short, short, short, short, AttachmentPoint const&, bool)` | — | 1. `MeasExprAssign&`<br>2. `short`<br>3. `short`<br>4. `short`<br>5. `short`<br>6. `AttachmentPoint const&`<br>7. `bool` |
-| `0x1007740d4` | 328 | operator | hidden | `FinVector<edraw::Expression_Object>::operator[](int) const` | — | 1. `int`<br>qualifier `const` |
-| `0x10077421c` | 196 | template instantiation | hidden | `FinVector<edraw::ENTREPORT>::DeleteItem(int)` | — | 1. `int` |
-| `0x1007742e0` | 64 | destructor | hidden | `FinVector<ftool::expr_tool::ExprDeletePair>::~FinVector()` | none (destructor) | none |
-| `0x100774320` | 12 | template instantiation | hidden | `FinVector<ftool::expr_tool::ExprAddStruct>::SetSize(int)`<br>also `FinVector<ftool::expr_tool::ExprDeletePair>::SetSize(int)` | — | 1. `int` |
-| `0x10077432c` | 44 | library | hidden | `std::__1::vector<ftool::expr_tool::ExprAddStruct, std::__1::allocator<ftool::expr_tool::ExprAddStruct>>::resize(unsigned long)`<br>also `std::__1::vector<ftool::expr_tool::ExprDeletePair, std::__1::allocator<ftool::expr_tool::ExprDeletePair>>::resize(unsigned long)` | — | 1. `unsigned long` |
-| `0x100774358` | 272 | library | hidden | `std::__1::vector<ftool::expr_tool::ExprAddStruct, std::__1::allocator<ftool::expr_tool::ExprAddStruct>>::__append(unsigned long)`<br>also `std::__1::vector<ftool::expr_tool::ExprDeletePair, std::__1::allocator<ftool::expr_tool::ExprDeletePair>>::__append(unsigned long)` | — | 1. `unsigned long` |
-| `0x100774468` | 64 | destructor | hidden | `FinVector<ftool::expr_tool::ExprAddStruct>::~FinVector()` | none (destructor) | none |
-| `0x1007744a8` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
-| `0x1007744b8` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
-| `0x1007744c8` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
-| `0x1007744d0` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
-| `0x1007744d8` | 632 | static initializer | file-local | `__GLOBAL__sub_I_DYNAMICS.CPP` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10076a934` | 332 | namespace function | hidden | `edlg::PositionMeasureNumberDialog(EWND, MeasNumbRegion const&, short, int&, int&, ENIGMAFONT const&, MN_TYPE, bool, HRZALIGN&, JUSTIFY&)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `MeasNumbRegion const&`<br>3. `short`<br>4. `int&`<br>5. `int&`<br>6. `ENIGMAFONT const&` (layout: [ENIGMAFONT](record-layouts.md#layout-ENIGMAFONT))<br>7. `MN_TYPE`<br>8. `bool`<br>9. `HRZALIGN&`<br>10. `JUSTIFY&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x10076aa80` | 880 | namespace function | file-local | `edlg::PositionMeasureNumberBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x10076adf0` | 636 | namespace function | hidden | `edlg::DefaultPositionStaffNameDialog(EWND, bool)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x10076b06c` | 540 | namespace function | file-local | `edlg::doPositionStaffNameDialog(EWND, bool, NAMEPOS&, short, short, int)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `bool`<br>3. `NAMEPOS&`<br>4. `short`<br>5. `short`<br>6. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x10076b288` | 56 | namespace function | hidden | `edlg::PositionStaffNameDialog(EWND, bool, NAMEPOS&, short, short)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `bool`<br>3. `NAMEPOS&`<br>4. `short`<br>5. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x10076b2c0` | 516 | method | hidden | `edlg::STAFFNAMESTUFF::RefreshStaffNameDisplay(EDLG)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x10076b4c4` | 92 | namespace function | file-local | `edlg::GetPopupJustify(EDLG)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x10076b520` | 1,552 | namespace function | hidden | `edlg::PositionGroupNameDialog(EWND, short, bool, StaffGroup*)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `short`<br>3. `bool`<br>4. `StaffGroup*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x10076bb30` | 1,032 | namespace function | file-local | `edlg::PositionGroupNameBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x10076bf38` | 68 | destructor | hidden | `edlg::GROUPNAMESTUFF::~GROUPNAMESTUFF()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x10076bf7c` | 640 | method | hidden | `edlg::GROUPNAMESTUFF::RefreshGroupNameDisplay(EDLG)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x10076c1fc` | 304 | namespace function | hidden | `edlg::PositionSmartShapeTextDialog(EWND, SSLINESTYLE_TEXT, SSLINESTYLE&)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `SSLINESTYLE_TEXT`<br>3. `SSLINESTYLE&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x10076c32c` | 664 | namespace function | file-local | `edlg::PositionSmartShapeTextBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x10076c5c4` | 216 | method | hidden | `edlg::XYPOSSTUFF::InitXYPOSDlg(EDLG)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x10076c69c` | 64 | namespace function | file-local | `edlg::XYPOSFrameProc(ECNTL, unsigned int, long, long, void*)` | — | 1. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x10076c6dc` | 296 | method | hidden | `edlg::XYPOSSTUFF::XYPOSFrameProc(ECNTL, unsigned int, long, long)` | — | 1. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL))<br>2. `unsigned int`<br>3. `long`<br>4. `long` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x10076c804` | 1,700 | method | hidden | `edlg::XYPOSSTUFF::PaintXYPOSFrame(ECNTL)` | — | 1. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x10076cea8` | 300 | namespace function | file-local | `edlg::Track_XY_drag(ECNTL, EHPOINT const&, EHPOINT const&, int, int, int, int, int, int, EHRECT const&, void*, short)` | — | 1. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL))<br>2. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT))<br>3. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT))<br>4. `int`<br>5. `int`<br>6. `int`<br>7. `int`<br>8. `int`<br>9. `int`<br>10. `EHRECT const&` (layout: [EHRECT](record-layouts.md#layout-EHRECT))<br>11. `void*`<br>12. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x10076cfd4` | 88 | namespace function | file-local | `edlg::SetPopupJustify(EDLG, JUSTIFY)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `JUSTIFY` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x10076d02c` | 240 | namespace function | file-local | `edlg::SynchJustifyToAlignment(EDLG)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x10076d11c` | 1,032 | namespace function | file-local | `edlg::PositionStaffNameBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x10076d524` | 52 | destructor | hidden | `edlg::STAFFNAMESTUFF::~STAFFNAMESTUFF()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x10076d558` | 52 | destructor | hidden | `edlg::STAFFNAMESTUFF::~STAFFNAMESTUFF()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x10076d58c` | 156 | constructor | hidden | `edlg::GROUPNAMESTUFF::GROUPNAMESTUFF()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x10076d628` | 68 | destructor | hidden | `edlg::GROUPNAMESTUFF::~GROUPNAMESTUFF()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x10076d66c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x10076d67c` | 16 | method | hidden | `FCPercMIDIMapMenu::Set(int, bool)` | — | 1. `int`<br>2. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x10076d68c` | 296 | method | hidden | `FCPercMIDIMapMenu::SetByPercMap(int, unsigned short, bool)` | — | 1. `int`<br>2. `unsigned short`<br>3. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x10076d7b4` | 32 | method | hidden | `FCPercMIDIMapMenu::GetPercMapIndex()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x10076d7d4` | 4 | destructor | hidden | `FCPercMIDIMapMenu::~FCPercMIDIMapMenu()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x10076d7d8` | 20 | destructor | hidden | `FCPercMIDIMapMenu::~FCPercMIDIMapMenu()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x10076d7ec` | 12 | namespace function | hidden | `ftool::expr_tool::SetMasterDragOverrideDown(bool)` | — | 1. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x10076d7f8` | 12 | namespace function | hidden | `ftool::expr_tool::GetAttachExpressionToActiveLayer()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x10076d804` | 12 | namespace function | hidden | `ftool::expr_tool::SetAttachExpressionToActiveLayer(bool)` | — | 1. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x10076d810` | 1,768 | namespace function | hidden | `ftool::expr_tool::NewExpression(TM_MOUSECLICK_DATA const&, short, short, int, int)` | — | 1. `TM_MOUSECLICK_DATA const&` (layout: [TM_MOUSECLICK_DATA](record-layouts.md#layout-TM_MOUSECLICK_DATA))<br>2. `short`<br>3. `short`<br>4. `int`<br>5. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x10076def8` | 44 | namespace function | hidden | `ftool::expr_tool::ClearExprSelection(bool)` | — | 1. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x10076df24` | 1,876 | namespace function | hidden | `ftool::expr_tool::NewExpression(int, int, int, edraw::IMTRACKER const&, unsigned short, bool, bool, int, int, ftool::expr_tool::ExprKeyInfo&, bool)` | — | 1. `int`<br>2. `int`<br>3. `int`<br>4. `edraw::IMTRACKER const&`<br>5. `unsigned short`<br>6. `bool`<br>7. `bool`<br>8. `int`<br>9. `int`<br>10. `ftool::expr_tool::ExprKeyInfo&`<br>11. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x10076e678` | 292 | namespace function | hidden | `ftool::expr_tool::CopyMeasExprToAllOtherSlots(MeasExprAssign const&, unsigned short, short, short)` | — | 1. `MeasExprAssign const&`<br>2. `unsigned short`<br>3. `short`<br>4. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x10076e79c` | 444 | namespace function | hidden | `ftool::expr_tool::CopyMeasExprToInst(MeasExprAssign, short, short)` | — | 1. `MeasExprAssign`<br>2. `short`<br>3. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x10076e958` | 4 | namespace function | hidden | `ftool::expr_tool::NextExprSelection(ftool::expr_tool::ExprSelection*, bool, bool)` | — | 1. `ftool::expr_tool::ExprSelection*`<br>2. `bool`<br>3. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x10076e95c` | 424 | method | hidden | `ftool::expr_tool::ExprSelection::GetMasterExpressionPtr(bool) const` | — | 1. `bool`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x10076eb04` | 52 | namespace function | hidden | `ftool::expr_tool::DrawExpressionAttachmentLines(UpdateRectList*, bool)` | — | 1. `UpdateRectList*`<br>2. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x10076eb38` | 528 | method | hidden | `ftool::expr_tool::OnScoreShapeStuff::UpdateExpression(bool, UpdateRectList*, ftool::expr_tool::ExprSelection*)` | — | 1. `bool`<br>2. `UpdateRectList*`<br>3. `ftool::expr_tool::ExprSelection*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x10076ed48` | 972 | method | hidden | `ftool::expr_tool::FinaleBuildOnScoreShapeStuffFromSelTest::run(TestResult&)` | — | 1. `TestResult&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x10076f114` | 3,728 | namespace function | hidden | `ftool::expr_tool::MoveExpressionSelection(int, int, bool, bool, UpdateRectList*)` | — | 1. `int`<br>2. `int`<br>3. `bool`<br>4. `bool`<br>5. `UpdateRectList*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x10076ffa4` | 68 | method | hidden | `ftool::expr_tool::ExprSelection::AllowReattach() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x10076ffe8` | 376 | method | hidden | `ftool::expr_tool::ExprSelection::IsGroupMaster() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x100770160` | 80 | namespace function | hidden | `ftool::expr_tool::MoveOffscreenExpressions()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x1007701b0` | 1,064 | namespace function | file-local | `ftool::expr_tool::MoveSingleOffscreenExpression(ftool::expr_tool::ExprSelection const&)` | — | 1. `ftool::expr_tool::ExprSelection const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x1007705d8` | 416 | namespace function | hidden | `ftool::expr_tool::DeleteExprFromAllReports(unsigned short, short, unsigned short, short)` | — | 1. `unsigned short`<br>2. `short`<br>3. `unsigned short`<br>4. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x100770778` | 1,216 | namespace function | hidden | `ftool::expr_tool::DeleteExpression()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x100770c38` | 44 | namespace function | hidden | `ftool::expr_tool::SelectCompanionMeasureExpressions(bool, FinVector<EOBJID>*)` | — | 1. `bool`<br>2. `FinVector<EOBJID>*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x100770c64` | 4 | namespace function | hidden | `ftool::expr_tool::GetExprSelection(short)` | — | 1. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x100770c68` | 132 | operator | hidden | `FinVector<ftool::expr_tool::ExprDeletePair>::operator[](int)` | — | 1. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x100770cec` | 240 | template instantiation | hidden | `FinVector<ftool::expr_tool::ExprAddStruct>::AddItem(ftool::expr_tool::ExprAddStruct const&)`<br>also `FinVector<ftool::expr_tool::ExprDeletePair>::AddItem(ftool::expr_tool::ExprDeletePair const&)` | — | 1. `ftool::expr_tool::ExprAddStruct const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x100770ddc` | 64 | destructor | hidden | `FinVector<ftool::expr_tool::ExprDeletePair>::~FinVector()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x100770e1c` | 320 | namespace function | hidden | `ftool::expr_tool::SelectCompanionMeasureExpressions(SELTABLE&, bool, FinVector<EOBJID>*)` | — | 1. `SELTABLE&`<br>2. `bool`<br>3. `FinVector<EOBJID>*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x100770f5c` | 168 | namespace function | hidden | `ftool::expr_tool::DeselectSlaveExpressions()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x100771004` | 2,372 | namespace function | file-local | `ftool::expr_tool::AddNewExpression(unsigned short, edraw::IMTRACKER const&, bool, bool, int, int, int, bool, int, int, ftool::expr_tool::ExprKeyInfo&, short, MeasExprAssign&, bool, bool)` | — | 1. `unsigned short`<br>2. `edraw::IMTRACKER const&`<br>3. `bool`<br>4. `bool`<br>5. `int`<br>6. `int`<br>7. `int`<br>8. `bool`<br>9. `int`<br>10. `int`<br>11. `ftool::expr_tool::ExprKeyInfo&`<br>12. `short`<br>13. `MeasExprAssign&`<br>14. `bool`<br>15. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x100771948` | 132 | operator | hidden | `FinVector<ftool::expr_tool::ExprAddStruct>::operator[](int)` | — | 1. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x1007719cc` | 64 | destructor | hidden | `FinVector<ftool::expr_tool::ExprAddStruct>::~FinVector()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x100771a0c` | 336 | namespace function | hidden | `ftool::expr_tool::AssignExprMetaTool(unsigned short, SelectionDialogItem const*)` | — | 1. `unsigned short`<br>2. `SelectionDialogItem const*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x100771b5c` | 1,848 | namespace function | hidden | `ftool::expr_tool::EditExpression(ftool::expr_tool::ExprSelection const&, bool, bool)` | — | 1. `ftool::expr_tool::ExprSelection const&`<br>2. `bool`<br>3. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x100772294` | 1,608 | namespace function | hidden | `ftool::expr_tool::EditExpressionObject(unsigned short, bool&, short)` | — | 1. `unsigned short`<br>2. `bool&`<br>3. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x1007728dc` | 420 | namespace function | hidden | `ftool::expr_tool::EditRehearsalMarkStart(ftool::expr_tool::ExprSelection const&)` | — | 1. `ftool::expr_tool::ExprSelection const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x100772a80` | 100 | method | hidden | `ftool::expr_tool::OnScoreShapeStuff::ExitEditShape()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x100772ae4` | 228 | method | hidden | `ftool::expr_tool::OnScoreShapeStuff::MoveOnScoreShape(int, int)` | — | 1. `int`<br>2. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x100772bc8` | 412 | method | hidden | `ftool::expr_tool::OnScoreShapeStuff::OnScoreShapeKeyDownEvent(TM_KEYDOWN_DATA const&)` | — | 1. `TM_KEYDOWN_DATA const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x100772d64` | 272 | method | hidden | `ftool::expr_tool::OnScoreShapeStuff::AdjustOnScoreShape(int, int)` | — | 1. `int`<br>2. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x100772e74` | 144 | method | hidden | `ftool::expr_tool::OnScoreShapeStuff::SaveOnScoreShape()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x100772f04` | 372 | method | hidden | `ftool::expr_tool::OnScoreShapeStuff::OnScoreShapeMouseClickEvent(TM_MOUSECLICK_DATA const&)` | — | 1. `TM_MOUSECLICK_DATA const&` (layout: [TM_MOUSECLICK_DATA](record-layouts.md#layout-TM_MOUSECLICK_DATA)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x100773078` | 248 | namespace function | file-local | `ftool::expr_tool::DyShapeDragUpdate(ShapeDragStage, EPOINT const&)` | — | 1. `ShapeDragStage`<br>2. `EPOINT const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x100773170` | 132 | method | hidden | `BEAT_AUX_INFO::GetAttachPoints(unsigned short, short, short, bool)` | — | 1. `unsigned short`<br>2. `short`<br>3. `short`<br>4. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x1007731f4` | 220 | method | hidden | `ftool::expr_tool::ExprSelection::Update(short, short, short, short)` | — | 1. `short`<br>2. `short`<br>3. `short`<br>4. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x1007732d0` | 272 | method | hidden | `ftool::expr_tool::ExprSelection::IsMasterSelected() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x1007733e0` | 4 | namespace function | hidden | `ftool::expr_tool::AddExprSelection(short)` | — | 1. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x1007733e4` | 16 | namespace function | hidden | `ftool::expr_tool::NextExprSelection(bool, bool)` | — | 1. `bool`<br>2. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x1007733f4` | 4 | namespace function | hidden | `ftool::expr_tool::ExprSelectionHitTest(EHPOINT const&, bool)` | — | 1. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT))<br>2. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x1007733f8` | 1,704 | namespace function | hidden | `ftool::expr_tool::DoDragApplyExpr(TM_MOUSECLICK_DATA const&, EHRECT const&)` | — | 1. `TM_MOUSECLICK_DATA const&` (layout: [TM_MOUSECLICK_DATA](record-layouts.md#layout-TM_MOUSECLICK_DATA))<br>2. `EHRECT const&` (layout: [EHRECT](record-layouts.md#layout-EHRECT)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x100773aa0` | 276 | namespace function | hidden | `ftool::expr_tool::CopyMeasExprToPriorSlots(MeasExprAssign const&, unsigned short, short, short, bool)` | — | 1. `MeasExprAssign const&`<br>2. `unsigned short`<br>3. `short`<br>4. `short`<br>5. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x100773bb4` | 280 | namespace function | hidden | `ftool::expr_tool::CopyMeasExprToNextSlots(MeasExprAssign const&, unsigned short, short, short, bool)` | — | 1. `MeasExprAssign const&`<br>2. `unsigned short`<br>3. `short`<br>4. `short`<br>5. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x100773ccc` | 92 | namespace function | hidden | `ftool::expr_tool::GetExpressionAttachmentLine()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x100773d28` | 56 | namespace function | hidden | `ftool::expr_tool::ExprSelectionShiftSelect(DeprecatedSelectionHandle&, bool)` | — | 1. `DeprecatedSelectionHandle&`<br>2. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x100773d60` | 124 | namespace function | hidden | `ftool::expr_tool::ExprSelectionDragSelectHandles(EWND, TM_MOUSECLICK_DATA const&, EHRECT&, bool&, ECNTL)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `TM_MOUSECLICK_DATA const&` (layout: [TM_MOUSECLICK_DATA](record-layouts.md#layout-TM_MOUSECLICK_DATA))<br>3. `EHRECT&` (layout: [EHRECT](record-layouts.md#layout-EHRECT))<br>4. `bool&`<br>5. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x100773ddc` | 100 | namespace function | hidden | `ftool::expr_tool::DrawExpressionAttachmentLine(short, short, short, UpdateRectList*, bool, bool)` | — | 1. `short`<br>2. `short`<br>3. `short`<br>4. `UpdateRectList*`<br>5. `bool`<br>6. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x100773e40` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` | — | 1. `char const*` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100773e88` | 44 | library | file-local | `std::length_error::length_error(char const*)` | — | 1. `char const*` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100773eb4` | 108 | constructor | hidden | `ftool::expr_tool::FinaleBuildOnScoreShapeStuffFromSelTest::FinaleBuildOnScoreShapeStuffFromSelTest()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x100773f20` | 436 | namespace function | file-local | `ftool::expr_tool::UpdateMeasExprAssign(MeasExprAssign&, short, short, short, short, AttachmentPoint const&, bool)` | — | 1. `MeasExprAssign&`<br>2. `short`<br>3. `short`<br>4. `short`<br>5. `short`<br>6. `AttachmentPoint const&`<br>7. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x1007740d4` | 328 | operator | hidden | `FinVector<edraw::Expression_Object>::operator[](int) const` | — | 1. `int`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x10077421c` | 196 | template instantiation | hidden | `FinVector<edraw::ENTREPORT>::DeleteItem(int)` | — | 1. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x1007742e0` | 64 | destructor | hidden | `FinVector<ftool::expr_tool::ExprDeletePair>::~FinVector()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x100774320` | 12 | template instantiation | hidden | `FinVector<ftool::expr_tool::ExprAddStruct>::SetSize(int)`<br>also `FinVector<ftool::expr_tool::ExprDeletePair>::SetSize(int)` | — | 1. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x10077432c` | 44 | library | hidden | `std::__1::vector<ftool::expr_tool::ExprAddStruct, std::__1::allocator<ftool::expr_tool::ExprAddStruct>>::resize(unsigned long)`<br>also `std::__1::vector<ftool::expr_tool::ExprDeletePair, std::__1::allocator<ftool::expr_tool::ExprDeletePair>>::resize(unsigned long)` | — | 1. `unsigned long` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100774358` | 272 | library | hidden | `std::__1::vector<ftool::expr_tool::ExprAddStruct, std::__1::allocator<ftool::expr_tool::ExprAddStruct>>::__append(unsigned long)`<br>also `std::__1::vector<ftool::expr_tool::ExprDeletePair, std::__1::allocator<ftool::expr_tool::ExprDeletePair>>::__append(unsigned long)` | — | 1. `unsigned long` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100774468` | 64 | destructor | hidden | `FinVector<ftool::expr_tool::ExprAddStruct>::~FinVector()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x1007744a8` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x1007744b8` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x1007744c8` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x1007744d0` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x1007744d8` | 632 | static initializer | file-local | `__GLOBAL__sub_I_DYNAMICS.CPP` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:446` |
 
 ## Cold parts at the end of the code
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol and parent function |
-| --- | ---: | --- | --- | --- |
-| `0x100b18434` | 52 | cold clone | file-local | `edlg::DefaultPositionStaffNameDialog(EWND, bool) (.cold.1)`<br>part of `0x10076adf0` |
-| `0x100b18468` | 52 | cold clone | file-local | `edlg::PositionGroupNameDialog(EWND, short, bool, StaffGroup*) (.cold.1)`<br>part of `0x10076b520` |
-| `0x100b1849c` | 36 | cold clone | file-local | `ftool::expr_tool::OnScoreShapeStuff::UpdateExpression(bool, UpdateRectList*, ftool::expr_tool::ExprSelection*) (.cold.1)`<br>part of `0x10076eb38` |
-| `0x100b184c0` | 120 | cold clone | file-local | `ftool::expr_tool::ExprSelection::IsGroupMaster() const (.cold.1)`<br>part of `0x10076ffe8` |
-| `0x100b18538` | 36 | cold clone | file-local | `ftool::expr_tool::AddNewExpression(unsigned short, edraw::IMTRACKER const&, bool, bool, int, int, int, bool, int, int, ftool::expr_tool::ExprKeyInfo&, short, MeasExprAssign&, bool, bool) (.cold.1)`<br>part of `0x100771004` |
-| `0x100b1855c` | 36 | cold clone | file-local | `ftool::expr_tool::AddNewExpression(unsigned short, edraw::IMTRACKER const&, bool, bool, int, int, int, bool, int, int, ftool::expr_tool::ExprKeyInfo&, short, MeasExprAssign&, bool, bool) (.cold.2)`<br>part of `0x100771004` |
+| Address | Size | Type | Linkage | Symbol and parent function | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100b18434` | 52 | cold clone | file-local | `edlg::DefaultPositionStaffNameDialog(EWND, bool) (.cold.1)`<br>part of `0x10076adf0` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10076adf0; range-inference:446` |
+| `0x100b18468` | 52 | cold clone | file-local | `edlg::PositionGroupNameDialog(EWND, short, bool, StaffGroup*) (.cold.1)`<br>part of `0x10076b520` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10076b520; range-inference:446` |
+| `0x100b1849c` | 36 | cold clone | file-local | `ftool::expr_tool::OnScoreShapeStuff::UpdateExpression(bool, UpdateRectList*, ftool::expr_tool::ExprSelection*) (.cold.1)`<br>part of `0x10076eb38` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10076eb38; range-inference:446` |
+| `0x100b184c0` | 120 | cold clone | file-local | `ftool::expr_tool::ExprSelection::IsGroupMaster() const (.cold.1)`<br>part of `0x10076ffe8` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10076ffe8; range-inference:446` |
+| `0x100b18538` | 36 | cold clone | file-local | `ftool::expr_tool::AddNewExpression(unsigned short, edraw::IMTRACKER const&, bool, bool, int, int, int, bool, int, int, ftool::expr_tool::ExprKeyInfo&, short, MeasExprAssign&, bool, bool) (.cold.1)`<br>part of `0x100771004` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100771004; range-inference:446` |
+| `0x100b1855c` | 36 | cold clone | file-local | `ftool::expr_tool::AddNewExpression(unsigned short, edraw::IMTRACKER const&, bool, bool, int, int, int, bool, int, int, ftool::expr_tool::ExprKeyInfo&, short, MeasExprAssign&, bool, bool) (.cold.2)`<br>part of `0x100771004` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100771004; range-inference:446` |
 
 ## Data in binary order
 

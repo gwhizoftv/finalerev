@@ -1,10 +1,14 @@
 # `edlg::MSATT_DATA`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class or namespace | qualified function 11 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 20 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -26,19 +30,19 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10085fad0` | `edlg::MSATT_DATA::FlagToPosIndex(MSPEC const&)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [514](../../source-files/514-MSATTDLG.CPP.md) |
-| `0x10085fb10` | `edlg::MSATT_DATA::FlagsToShowKeyIndex(MSPEC const&)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [514](../../source-files/514-MSATTDLG.CPP.md) |
-| `0x10085fb34` | `edlg::MSATT_DATA::FlagsToShowTimeIndex(MSPEC const&)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [514](../../source-files/514-MSATTDLG.CPP.md) |
-| `0x10085fb58` | `edlg::MSATT_DATA::StyleToBarlineID(MSPEC const&)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [514](../../source-files/514-MSATTDLG.CPP.md) |
-| `0x10085fbc4` | `edlg::MSATT_DATA::StyleToLeftBarlineID(MSPEC const&)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [514](../../source-files/514-MSATTDLG.CPP.md) |
-| `0x10085fc34` | `edlg::MSATT_DATA::PosIndexToFlag(short, MSPEC&)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [514](../../source-files/514-MSATTDLG.CPP.md) |
-| `0x10085fc7c` | `edlg::MSATT_DATA::ShowKeyIndexToFlags(short, MSPEC&)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [514](../../source-files/514-MSATTDLG.CPP.md) |
-| `0x10085fcec` | `edlg::MSATT_DATA::ShowTimeIndexToFlags(short, MSPEC&)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [514](../../source-files/514-MSATTDLG.CPP.md) |
-| `0x10085fd5c` | `edlg::MSATT_DATA::BarlineIDToStyle(short, MSPEC&)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [514](../../source-files/514-MSATTDLG.CPP.md) |
-| `0x10085fdd4` | `edlg::MSATT_DATA::LeftBarlineIDToStyle(short, MSPEC&)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [514](../../source-files/514-MSATTDLG.CPP.md) |
-| `0x10085fe4c` | `edlg::MSATT_DATA::IsSpecialBarline(short)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [514](../../source-files/514-MSATTDLG.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10085fad0` | `edlg::MSATT_DATA::FlagToPosIndex(MSPEC const&)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [514](../../source-files/514-MSATTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:514` |
+| `0x10085fb10` | `edlg::MSATT_DATA::FlagsToShowKeyIndex(MSPEC const&)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [514](../../source-files/514-MSATTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:514` |
+| `0x10085fb34` | `edlg::MSATT_DATA::FlagsToShowTimeIndex(MSPEC const&)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [514](../../source-files/514-MSATTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:514` |
+| `0x10085fb58` | `edlg::MSATT_DATA::StyleToBarlineID(MSPEC const&)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [514](../../source-files/514-MSATTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:514` |
+| `0x10085fbc4` | `edlg::MSATT_DATA::StyleToLeftBarlineID(MSPEC const&)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [514](../../source-files/514-MSATTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:514` |
+| `0x10085fc34` | `edlg::MSATT_DATA::PosIndexToFlag(short, MSPEC&)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [514](../../source-files/514-MSATTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:514` |
+| `0x10085fc7c` | `edlg::MSATT_DATA::ShowKeyIndexToFlags(short, MSPEC&)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [514](../../source-files/514-MSATTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:514` |
+| `0x10085fcec` | `edlg::MSATT_DATA::ShowTimeIndexToFlags(short, MSPEC&)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [514](../../source-files/514-MSATTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:514` |
+| `0x10085fd5c` | `edlg::MSATT_DATA::BarlineIDToStyle(short, MSPEC&)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [514](../../source-files/514-MSATTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:514` |
+| `0x10085fdd4` | `edlg::MSATT_DATA::LeftBarlineIDToStyle(short, MSPEC&)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [514](../../source-files/514-MSATTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:514` |
+| `0x10085fe4c` | `edlg::MSATT_DATA::IsSpecialBarline(short)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [514](../../source-files/514-MSATTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:514` |
 
 <a id="header"></a>
 

@@ -1,5 +1,7 @@
 # EdbPlay.CPP
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 327 of 635 · previous: [MarkupTagMap.cpp](326-MarkupTagMap.cpp.md) · next: [ScoreManagerController.cpp](328-ScoreManagerController.cpp.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 15 (15 names) |
 | Static initializer | `__GLOBAL__sub_I_EdbPlay.CPP` at `0x1005bc870`, 640 bytes |
 | Types | static initializer 1, constructor 1, destructor 2, method 5, namespace function 4, library 2 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 15 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 14, file-local 1 |
 | Main owners | `eplay::FinPlayList` 5, `eplay` 4, `FinalePlayListTest` 2, `std::__1::__tree<std::__1::__value_type<eplay::FinPlayKey, eplay::FinPlayback>, std::__1::__map_value_compare<eplay::FinPlayKey, std::__1::__value_type<eplay::FinPlayKey, eplay::FinPlayback>, std::__1::less<eplay::FinPlayKey>, true>, std::__1::allocator<std::__1::__value_type<eplay::FinPlayKey, eplay::FinPlayback>>>` 2, `eplay::PLAYFILE` 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
@@ -22,23 +26,23 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x1005ba338` | 56 | destructor | hidden | `eplay::FinPlayList::~FinPlayList()` | none (destructor) | none |
-| `0x1005ba370` | 64 | namespace function | hidden | `eplay::InitPlayList()` | — | none |
-| `0x1005ba3b0` | 64 | namespace function | hidden | `eplay::ClosePlayList()` | — | none |
-| `0x1005ba3f0` | 20 | namespace function | hidden | `eplay::LogPacketToPlayList(eplay::PLAYPACKET const&, bool)` | — | 1. `eplay::PLAYPACKET const&`<br>2. `bool` |
-| `0x1005ba404` | 428 | method | hidden | `eplay::FinPlayList::LogPacketToPlayList(eplay::PLAYPACKET const&, bool)` | — | 1. `eplay::PLAYPACKET const&`<br>2. `bool` |
-| `0x1005ba5b0` | 16 | namespace function | hidden | `eplay::DeletePacketFromPlayList(eplay::PLAYPACKET const&)` | — | 1. `eplay::PLAYPACKET const&` |
-| `0x1005ba5c0` | 412 | method | hidden | `eplay::FinPlayList::DeletePacketFromPlayList(eplay::PLAYPACKET const&)` | — | 1. `eplay::PLAYPACKET const&` |
-| `0x1005ba75c` | 104 | method | hidden | `eplay::FinPlayList::GetNextPlayRecord(std::__1::__map_const_iterator<std::__1::__tree_const_iterator<std::__1::__value_type<eplay::FinPlayKey, eplay::FinPlayback>, std::__1::__tree_node<std::__1::__value_type<eplay::FinPlayKey, eplay::FinPlayback>, void*>*, long>>&, eplay::FinPlayback&) const` | — | 1. `std::__1::__map_const_iterator<std::__1::__tree_const_iterator<std::__1::__value_type<eplay::FinPlayKey, eplay::FinPlayback>, std::__1::__tree_node<std::__1::__value_type<eplay::FinPlayKey, eplay::FinPlayback>, void*>*, long>>&`<br>2. `eplay::FinPlayback&`<br>qualifier `const` |
-| `0x1005ba7c4` | 1,304 | method | hidden | `eplay::PLAYFILE::LoadPlayFileFromPlayList()` | — | none |
-| `0x1005bacdc` | 6,588 | method | hidden | `FinalePlayListTest::run(TestResult&)` | — | 1. `TestResult&` |
-| `0x1005bc698` | 56 | destructor | hidden | `eplay::FinPlayList::~FinPlayList()` | none (destructor) | none |
-| `0x1005bc6d0` | 108 | constructor | hidden | `FinalePlayListTest::FinalePlayListTest()` | none (constructor) | none |
-| `0x1005bc73c` | 148 | library | hidden | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<eplay::FinPlayKey, eplay::FinPlayback>, std::__1::__tree_node<std::__1::__value_type<eplay::FinPlayKey, eplay::FinPlayback>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<eplay::FinPlayKey, eplay::FinPlayback>, std::__1::__map_value_compare<eplay::FinPlayKey, std::__1::__value_type<eplay::FinPlayKey, eplay::FinPlayback>, std::__1::less<eplay::FinPlayKey>, true>, std::__1::allocator<std::__1::__value_type<eplay::FinPlayKey, eplay::FinPlayback>>>::__emplace_unique_key_args<eplay::FinPlayKey, std::__1::pair<eplay::FinPlayKey, eplay::FinPlayback>>(eplay::FinPlayKey const&, std::__1::pair<eplay::FinPlayKey, eplay::FinPlayback>&&)` | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<eplay::FinPlayKey, eplay::FinPlayback>, std::__1::__tree_node<std::__1::__value_type<eplay::FinPlayKey, eplay::FinPlayback>, void*>*, long>, bool>` | 1. `eplay::FinPlayKey const&`<br>2. `std::__1::pair<eplay::FinPlayKey, eplay::FinPlayback>&&` |
-| `0x1005bc7d0` | 160 | library | hidden | `std::__1::__tree_node_base<void*>*& std::__1::__tree<std::__1::__value_type<eplay::FinPlayKey, eplay::FinPlayback>, std::__1::__map_value_compare<eplay::FinPlayKey, std::__1::__value_type<eplay::FinPlayKey, eplay::FinPlayback>, std::__1::less<eplay::FinPlayKey>, true>, std::__1::allocator<std::__1::__value_type<eplay::FinPlayKey, eplay::FinPlayback>>>::__find_equal<eplay::FinPlayKey>(std::__1::__tree_end_node<std::__1::__tree_node_base<void*>*>*&, eplay::FinPlayKey const&)` | `std::__1::__tree_node_base<void*>*&` | 1. `std::__1::__tree_end_node<std::__1::__tree_node_base<void*>*>*&`<br>2. `eplay::FinPlayKey const&` |
-| `0x1005bc870` | 640 | static initializer | file-local | `__GLOBAL__sub_I_EdbPlay.CPP` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1005ba338` | 56 | destructor | hidden | `eplay::FinPlayList::~FinPlayList()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:327` |
+| `0x1005ba370` | 64 | namespace function | hidden | `eplay::InitPlayList()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:327` |
+| `0x1005ba3b0` | 64 | namespace function | hidden | `eplay::ClosePlayList()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:327` |
+| `0x1005ba3f0` | 20 | namespace function | hidden | `eplay::LogPacketToPlayList(eplay::PLAYPACKET const&, bool)` | — | 1. `eplay::PLAYPACKET const&`<br>2. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:327` |
+| `0x1005ba404` | 428 | method | hidden | `eplay::FinPlayList::LogPacketToPlayList(eplay::PLAYPACKET const&, bool)` | — | 1. `eplay::PLAYPACKET const&`<br>2. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:327` |
+| `0x1005ba5b0` | 16 | namespace function | hidden | `eplay::DeletePacketFromPlayList(eplay::PLAYPACKET const&)` | — | 1. `eplay::PLAYPACKET const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:327` |
+| `0x1005ba5c0` | 412 | method | hidden | `eplay::FinPlayList::DeletePacketFromPlayList(eplay::PLAYPACKET const&)` | — | 1. `eplay::PLAYPACKET const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:327` |
+| `0x1005ba75c` | 104 | method | hidden | `eplay::FinPlayList::GetNextPlayRecord(std::__1::__map_const_iterator<std::__1::__tree_const_iterator<std::__1::__value_type<eplay::FinPlayKey, eplay::FinPlayback>, std::__1::__tree_node<std::__1::__value_type<eplay::FinPlayKey, eplay::FinPlayback>, void*>*, long>>&, eplay::FinPlayback&) const` | — | 1. `std::__1::__map_const_iterator<std::__1::__tree_const_iterator<std::__1::__value_type<eplay::FinPlayKey, eplay::FinPlayback>, std::__1::__tree_node<std::__1::__value_type<eplay::FinPlayKey, eplay::FinPlayback>, void*>*, long>>&`<br>2. `eplay::FinPlayback&`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:327` |
+| `0x1005ba7c4` | 1,304 | method | hidden | `eplay::PLAYFILE::LoadPlayFileFromPlayList()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:327` |
+| `0x1005bacdc` | 6,588 | method | hidden | `FinalePlayListTest::run(TestResult&)` | — | 1. `TestResult&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:327` |
+| `0x1005bc698` | 56 | destructor | hidden | `eplay::FinPlayList::~FinPlayList()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:327` |
+| `0x1005bc6d0` | 108 | constructor | hidden | `FinalePlayListTest::FinalePlayListTest()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:327` |
+| `0x1005bc73c` | 148 | library | hidden | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<eplay::FinPlayKey, eplay::FinPlayback>, std::__1::__tree_node<std::__1::__value_type<eplay::FinPlayKey, eplay::FinPlayback>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<eplay::FinPlayKey, eplay::FinPlayback>, std::__1::__map_value_compare<eplay::FinPlayKey, std::__1::__value_type<eplay::FinPlayKey, eplay::FinPlayback>, std::__1::less<eplay::FinPlayKey>, true>, std::__1::allocator<std::__1::__value_type<eplay::FinPlayKey, eplay::FinPlayback>>>::__emplace_unique_key_args<eplay::FinPlayKey, std::__1::pair<eplay::FinPlayKey, eplay::FinPlayback>>(eplay::FinPlayKey const&, std::__1::pair<eplay::FinPlayKey, eplay::FinPlayback>&&)` | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<eplay::FinPlayKey, eplay::FinPlayback>, std::__1::__tree_node<std::__1::__value_type<eplay::FinPlayKey, eplay::FinPlayback>, void*>*, long>, bool>` | 1. `eplay::FinPlayKey const&`<br>2. `std::__1::pair<eplay::FinPlayKey, eplay::FinPlayback>&&` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1005bc7d0` | 160 | library | hidden | `std::__1::__tree_node_base<void*>*& std::__1::__tree<std::__1::__value_type<eplay::FinPlayKey, eplay::FinPlayback>, std::__1::__map_value_compare<eplay::FinPlayKey, std::__1::__value_type<eplay::FinPlayKey, eplay::FinPlayback>, std::__1::less<eplay::FinPlayKey>, true>, std::__1::allocator<std::__1::__value_type<eplay::FinPlayKey, eplay::FinPlayback>>>::__find_equal<eplay::FinPlayKey>(std::__1::__tree_end_node<std::__1::__tree_node_base<void*>*>*&, eplay::FinPlayKey const&)` | `std::__1::__tree_node_base<void*>*&` | 1. `std::__1::__tree_end_node<std::__1::__tree_node_base<void*>*>*&`<br>2. `eplay::FinPlayKey const&` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1005bc870` | 640 | static initializer | file-local | `__GLOBAL__sub_I_EdbPlay.CPP` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:327` |
 
 ## Data in binary order
 

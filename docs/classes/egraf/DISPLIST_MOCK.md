@@ -1,10 +1,14 @@
 # `egraf::DISPLIST_MOCK`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 10, destructor 3 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 352 bytes | |
 | Polymorphic | yes: vtable `0x10290c050`, 5 slots in its first group | decoded vtable |
 | Base classes | `egraf::DISPLIST` (public) | typeinfo |
@@ -37,19 +41,19 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100969bc8` | `egraf::DISPLIST_MOCK::GetPageDrawCount(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [563](../../source-files/563-EESEARCH.CPP.md) |
-| `0x10096bf9c` | `egraf::DISPLIST_MOCK::GetStaffSystemDrawCount(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [563](../../source-files/563-EESEARCH.CPP.md) |
-| `0x10096c010` | `egraf::DISPLIST_MOCK::GetMeasDrawCount(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [563](../../source-files/563-EESEARCH.CPP.md) |
-| `0x10096c084` | `egraf::DISPLIST_MOCK::GetStaffMeasDrawCount(StaffMeas const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [563](../../source-files/563-EESEARCH.CPP.md) |
-| `0x10096c0dc` | `egraf::DISPLIST_MOCK::GetPageBounds(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [563](../../source-files/563-EESEARCH.CPP.md) |
-| `0x10096c14c` | `egraf::DISPLIST_MOCK::GetStaffSystemBounds(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [563](../../source-files/563-EESEARCH.CPP.md) |
-| `0x10096c1bc` | `egraf::DISPLIST_MOCK::GetMeasBounds(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [563](../../source-files/563-EESEARCH.CPP.md) |
-| `0x10096c22c` | `egraf::DISPLIST_MOCK::GetStaffMeasBounds(StaffMeas const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [563](../../source-files/563-EESEARCH.CPP.md) |
-| `0x10096f988` | `egraf::DISPLIST_MOCK::AddStaffMeasLayerMarkerIdx(egraf::StaffMeasLayerMarkerIdx const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [563](../../source-files/563-EESEARCH.CPP.md) |
-| `0x100975650` | `egraf::DISPLIST_MOCK::~DISPLIST_MOCK()` | destructor | none | none | [563](../../source-files/563-EESEARCH.CPP.md) |
-| `0x100975700` | `egraf::DISPLIST_MOCK::ShouldProcessMarker(PlayDisplayListContext const&, egraf::DLDATA const*, egraf::DLDATAPTR const*, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [563](../../source-files/563-EESEARCH.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100969bc8` | `egraf::DISPLIST_MOCK::GetPageDrawCount(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [563](../../source-files/563-EESEARCH.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:563` |
+| `0x10096bf9c` | `egraf::DISPLIST_MOCK::GetStaffSystemDrawCount(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [563](../../source-files/563-EESEARCH.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:563` |
+| `0x10096c010` | `egraf::DISPLIST_MOCK::GetMeasDrawCount(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [563](../../source-files/563-EESEARCH.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:563` |
+| `0x10096c084` | `egraf::DISPLIST_MOCK::GetStaffMeasDrawCount(StaffMeas const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [563](../../source-files/563-EESEARCH.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:563` |
+| `0x10096c0dc` | `egraf::DISPLIST_MOCK::GetPageBounds(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [563](../../source-files/563-EESEARCH.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:563` |
+| `0x10096c14c` | `egraf::DISPLIST_MOCK::GetStaffSystemBounds(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [563](../../source-files/563-EESEARCH.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:563` |
+| `0x10096c1bc` | `egraf::DISPLIST_MOCK::GetMeasBounds(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [563](../../source-files/563-EESEARCH.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:563` |
+| `0x10096c22c` | `egraf::DISPLIST_MOCK::GetStaffMeasBounds(StaffMeas const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [563](../../source-files/563-EESEARCH.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:563` |
+| `0x10096f988` | `egraf::DISPLIST_MOCK::AddStaffMeasLayerMarkerIdx(egraf::StaffMeasLayerMarkerIdx const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [563](../../source-files/563-EESEARCH.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:563` |
+| `0x100975650` | `egraf::DISPLIST_MOCK::~DISPLIST_MOCK()` | destructor | none | none | [563](../../source-files/563-EESEARCH.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:563` |
+| `0x100975700` | `egraf::DISPLIST_MOCK::ShouldProcessMarker(PlayDisplayListContext const&, egraf::DLDATA const*, egraf::DLDATAPTR const*, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [563](../../source-files/563-EESEARCH.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:563` |
 
 <a id="header"></a>
 

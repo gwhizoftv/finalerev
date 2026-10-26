@@ -1,10 +1,14 @@
 # `ShapeDesignerControl`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 26, destructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 114 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -31,35 +35,35 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1001f1dbc` | `ShapeDesignerControl::DoBoundRectDragUpdate(ShapeDragStage, EPOINT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [114](../../../source-files/114-SHDESDLG.CPP.md) |
-| `0x1001f1e1c` | `ShapeDesignerControl::UpdateShDesEditFrame(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [114](../../../source-files/114-SHDESDLG.CPP.md) |
-| `0x1001f32b4` | `ShapeDesignerControl::~ShapeDesignerControl()` | destructor | none | none | [114](../../../source-files/114-SHDESDLG.CPP.md) |
-| `0x1001f335c` | `ShapeDesignerControl::Init(EDLG, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [114](../../../source-files/114-SHDESDLG.CPP.md) |
-| `0x1001f3434` | `ShapeDesignerControl::PostInit()` | method | `unknown_return_t` **slot** | none | [114](../../../source-files/114-SHDESDLG.CPP.md) |
-| `0x1001f3494` | `ShapeDesignerControl::DoKeyDown(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [114](../../../source-files/114-SHDESDLG.CPP.md) |
-| `0x1001f38a8` | `ShapeDesignerControl::DoClick(EHPOINT&, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [114](../../../source-files/114-SHDESDLG.CPP.md) |
-| `0x1001f3b24` | `ShapeDesignerControl::ProcessGrabber(EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [114](../../../source-files/114-SHDESDLG.CPP.md) |
-| `0x1001f3bdc` | `ShapeDesignerControl::ProcessShapeSelectClick(bool, bool, EHPOINT const&, bool, EGraphicsPath&, void (*)(ShapeDragStage, EPOINT const&))` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [114](../../../source-files/114-SHDESDLG.CPP.md) |
-| `0x1001f4ab4` | `ShapeDesignerControl::ProcessCurveToolClick(bool, EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [114](../../../source-files/114-SHDESDLG.CPP.md) |
-| `0x1001f4d98` | `ShapeDesignerControl::ProcessEllipseOrRectToolClick(bool, EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [114](../../../source-files/114-SHDESDLG.CPP.md) |
-| `0x1001f531c` | `ShapeDesignerControl::ProcessObjectToolClick(bool, EHPOINT const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [114](../../../source-files/114-SHDESDLG.CPP.md) |
-| `0x1001f5790` | `ShapeDesignerControl::Draw()` | method | `unknown_return_t` **slot** | none | [114](../../../source-files/114-SHDESDLG.CPP.md) |
-| `0x1001f579c` | `ShapeDesignerControl::DrawShDesGrid(EDC&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [114](../../../source-files/114-SHDESDLG.CPP.md) |
-| `0x1001f5998` | `ShapeDesignerControl::ViewPercentChanged(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [114](../../../source-files/114-SHDESDLG.CPP.md) |
-| `0x1001f5a9c` | `ShapeDesignerControl::TellRulersMeasurementUnitChanged()` | method | `unknown_return_t` **slot** | none | [114](../../../source-files/114-SHDESDLG.CPP.md) |
-| `0x1001f5b48` | `ShapeDesignerControl::UpdateShapeDesignerCaretPos(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [114](../../../source-files/114-SHDESDLG.CPP.md) |
-| `0x1001f5c28` | `ShapeDesignerControl::Message_WM_SETCURSOR(long, long, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [114](../../../source-files/114-SHDESDLG.CPP.md) |
-| `0x1001f5cdc` | `ShapeDesignerControl::Message_WM_CHAR(long, long, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [114](../../../source-files/114-SHDESDLG.CPP.md) |
-| `0x1001f5ffc` | `ShapeDesignerControl::Message_WM_COMMAND(long, long, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [114](../../../source-files/114-SHDESDLG.CPP.md) |
-| `0x1001f6174` | `ShapeDesignerControl::HasOpenEditText()` | method | `unknown_return_t` **slot** | none | [114](../../../source-files/114-SHDESDLG.CPP.md) |
-| `0x1001f61a4` | `ShapeDesignerControl::InsertText(__CFAttributedString const*, CFRange&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [114](../../../source-files/114-SHDESDLG.CPP.md) |
-| `0x1001f6278` | `ShapeDesignerControl::InsertText(__CFString const*, CFRange&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [114](../../../source-files/114-SHDESDLG.CPP.md) |
-| `0x1001f64f4` | `ShapeDesignerControl::UnmarkText(CFRange&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [114](../../../source-files/114-SHDESDLG.CPP.md) |
-| `0x1001f64fc` | `ShapeDesignerControl::SelectedRange(CFRange&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [114](../../../source-files/114-SHDESDLG.CPP.md) |
-| `0x1001f6514` | `ShapeDesignerControl::FirstRectForCharacterRange(CFRange&, CFRange*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [114](../../../source-files/114-SHDESDLG.CPP.md) |
-| `0x1001f65a0` | `ShapeDesignerControl::CharacterIndexForPoint(EHPOINT)` | method | `unknown_return_t` **slot** | `a1` **slots** | [114](../../../source-files/114-SHDESDLG.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1001f1dbc` | `ShapeDesignerControl::DoBoundRectDragUpdate(ShapeDragStage, EPOINT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [114](../../../source-files/114-SHDESDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:114` |
+| `0x1001f1e1c` | `ShapeDesignerControl::UpdateShDesEditFrame(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [114](../../../source-files/114-SHDESDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:114` |
+| `0x1001f32b4` | `ShapeDesignerControl::~ShapeDesignerControl()` | destructor | none | none | [114](../../../source-files/114-SHDESDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:114` |
+| `0x1001f335c` | `ShapeDesignerControl::Init(EDLG, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [114](../../../source-files/114-SHDESDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:114` |
+| `0x1001f3434` | `ShapeDesignerControl::PostInit()` | method | `unknown_return_t` **slot** | none | [114](../../../source-files/114-SHDESDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:114` |
+| `0x1001f3494` | `ShapeDesignerControl::DoKeyDown(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [114](../../../source-files/114-SHDESDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:114` |
+| `0x1001f38a8` | `ShapeDesignerControl::DoClick(EHPOINT&, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [114](../../../source-files/114-SHDESDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:114` |
+| `0x1001f3b24` | `ShapeDesignerControl::ProcessGrabber(EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [114](../../../source-files/114-SHDESDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:114` |
+| `0x1001f3bdc` | `ShapeDesignerControl::ProcessShapeSelectClick(bool, bool, EHPOINT const&, bool, EGraphicsPath&, void (*)(ShapeDragStage, EPOINT const&))` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [114](../../../source-files/114-SHDESDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:114` |
+| `0x1001f4ab4` | `ShapeDesignerControl::ProcessCurveToolClick(bool, EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [114](../../../source-files/114-SHDESDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:114` |
+| `0x1001f4d98` | `ShapeDesignerControl::ProcessEllipseOrRectToolClick(bool, EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [114](../../../source-files/114-SHDESDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:114` |
+| `0x1001f531c` | `ShapeDesignerControl::ProcessObjectToolClick(bool, EHPOINT const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [114](../../../source-files/114-SHDESDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:114` |
+| `0x1001f5790` | `ShapeDesignerControl::Draw()` | method | `unknown_return_t` **slot** | none | [114](../../../source-files/114-SHDESDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:114` |
+| `0x1001f579c` | `ShapeDesignerControl::DrawShDesGrid(EDC&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [114](../../../source-files/114-SHDESDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:114` |
+| `0x1001f5998` | `ShapeDesignerControl::ViewPercentChanged(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [114](../../../source-files/114-SHDESDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:114` |
+| `0x1001f5a9c` | `ShapeDesignerControl::TellRulersMeasurementUnitChanged()` | method | `unknown_return_t` **slot** | none | [114](../../../source-files/114-SHDESDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:114` |
+| `0x1001f5b48` | `ShapeDesignerControl::UpdateShapeDesignerCaretPos(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [114](../../../source-files/114-SHDESDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:114` |
+| `0x1001f5c28` | `ShapeDesignerControl::Message_WM_SETCURSOR(long, long, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [114](../../../source-files/114-SHDESDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:114` |
+| `0x1001f5cdc` | `ShapeDesignerControl::Message_WM_CHAR(long, long, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [114](../../../source-files/114-SHDESDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:114` |
+| `0x1001f5ffc` | `ShapeDesignerControl::Message_WM_COMMAND(long, long, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [114](../../../source-files/114-SHDESDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:114` |
+| `0x1001f6174` | `ShapeDesignerControl::HasOpenEditText()` | method | `unknown_return_t` **slot** | none | [114](../../../source-files/114-SHDESDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:114` |
+| `0x1001f61a4` | `ShapeDesignerControl::InsertText(__CFAttributedString const*, CFRange&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [114](../../../source-files/114-SHDESDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:114` |
+| `0x1001f6278` | `ShapeDesignerControl::InsertText(__CFString const*, CFRange&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [114](../../../source-files/114-SHDESDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:114` |
+| `0x1001f64f4` | `ShapeDesignerControl::UnmarkText(CFRange&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [114](../../../source-files/114-SHDESDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:114` |
+| `0x1001f64fc` | `ShapeDesignerControl::SelectedRange(CFRange&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [114](../../../source-files/114-SHDESDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:114` |
+| `0x1001f6514` | `ShapeDesignerControl::FirstRectForCharacterRange(CFRange&, CFRange*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [114](../../../source-files/114-SHDESDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:114` |
+| `0x1001f65a0` | `ShapeDesignerControl::CharacterIndexForPoint(EHPOINT)` | method | `unknown_return_t` **slot** | `a1` **slots** | [114](../../../source-files/114-SHDESDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:114` |
 
 <a id="header"></a>
 

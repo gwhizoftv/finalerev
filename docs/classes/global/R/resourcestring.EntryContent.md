@@ -1,10 +1,14 @@
 # `resourcestring::EntryContent`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 6, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028e82a8`, 2 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -25,15 +29,15 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1004072d0` | `resourcestring::EntryContent::~EntryContent()` | destructor | none | none | [233](../../../source-files/233-NoteAlter.cpp.md) |
-| `0x1004073e0` | `resourcestring::EntryContent::AddContentWithKeyAndId(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [233](../../../source-files/233-NoteAlter.cpp.md) |
-| `0x10040797c` | `resourcestring::EntryContent::AddContent(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [233](../../../source-files/233-NoteAlter.cpp.md) |
-| `0x100878d9c` | `resourcestring::EntryContent::getEnumerationKeyByRank(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [519](../../../source-files/519-ResourceStringHolder.cpp.md) |
-| `0x100878e2c` | `resourcestring::EntryContent::getEnumerationRankByKey(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [519](../../../source-files/519-ResourceStringHolder.cpp.md) |
-| `0x10087944c` | `resourcestring::EntryContent::getEnumerationIdByKey(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [519](../../../source-files/519-ResourceStringHolder.cpp.md) |
-| `0x100879564` | `resourcestring::EntryContent::getEnumerationKeyById(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [519](../../../source-files/519-ResourceStringHolder.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1004072d0` | `resourcestring::EntryContent::~EntryContent()` | destructor | none | none | [233](../../../source-files/233-NoteAlter.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:233` |
+| `0x1004073e0` | `resourcestring::EntryContent::AddContentWithKeyAndId(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [233](../../../source-files/233-NoteAlter.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:233` |
+| `0x10040797c` | `resourcestring::EntryContent::AddContent(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [233](../../../source-files/233-NoteAlter.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:233` |
+| `0x100878d9c` | `resourcestring::EntryContent::getEnumerationKeyByRank(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [519](../../../source-files/519-ResourceStringHolder.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:519` |
+| `0x100878e2c` | `resourcestring::EntryContent::getEnumerationRankByKey(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [519](../../../source-files/519-ResourceStringHolder.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:519` |
+| `0x10087944c` | `resourcestring::EntryContent::getEnumerationIdByKey(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [519](../../../source-files/519-ResourceStringHolder.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:519` |
+| `0x100879564` | `resourcestring::EntryContent::getEnumerationKeyById(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [519](../../../source-files/519-ResourceStringHolder.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:519` |
 
 <a id="header"></a>
 

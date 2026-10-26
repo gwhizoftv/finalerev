@@ -406,8 +406,9 @@ For the minimal operation sequence, use a new copy of the stock default:
    capture. Switch View → Scroll View, verify unpaginated display, Save As a
    separate view copy and capture. Restore Page View and close only the owned
    document without saving; verify the empty document inventory and heap control.
-5. Decode all copies with `scripts/fixture-decode.swift`, compiled against the
-   current `app/Sources/MusxKit/*.swift`. It constructs `MusxFile` and its XML
+5. Decode all copies with `archive/swift/tools/fixture-decode.swift`, compiled
+   against `archive/swift/Sources/MusxKit/*.swift` (archived in issue #40).
+   It constructs `MusxFile` and its XML
    inspection tree and uses the existing codec/model. Compare ordered trees
    using `canonical`/`differences` and ZIP payloads using `containers` from
    `scripts/finale-fixtures.py`; ignore only attribute order and indentation,

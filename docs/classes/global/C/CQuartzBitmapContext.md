@@ -1,10 +1,14 @@
 # `CQuartzBitmapContext`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | constructor 3, destructor 3 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 48 bytes (allocation) | `operator new(48)` before its constructor |
 | Polymorphic | yes: vtable `0x1028d1eb8`, 2 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -35,11 +39,11 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1000f94b0` | `CQuartzBitmapContext::CQuartzBitmapContext(unsigned long, unsigned long, double, CGImageAlphaInfo, bool)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [60](../../../source-files/060-GlobalDocState.cpp.md) |
-| `0x1000f9580` | `CQuartzBitmapContext::CQuartzBitmapContext(void*, unsigned long, unsigned long, double, unsigned long, unsigned long, CGColorSpace*, bool, CGImageAlphaInfo, bool)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9`, `a10` **slots** | [60](../../../source-files/060-GlobalDocState.cpp.md) |
-| `0x1000f9624` | `CQuartzBitmapContext::~CQuartzBitmapContext()` | destructor | none | none | [60](../../../source-files/060-GlobalDocState.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1000f94b0` | `CQuartzBitmapContext::CQuartzBitmapContext(unsigned long, unsigned long, double, CGImageAlphaInfo, bool)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [60](../../../source-files/060-GlobalDocState.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:60` |
+| `0x1000f9580` | `CQuartzBitmapContext::CQuartzBitmapContext(void*, unsigned long, unsigned long, double, unsigned long, unsigned long, CGColorSpace*, bool, CGImageAlphaInfo, bool)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9`, `a10` **slots** | [60](../../../source-files/060-GlobalDocState.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:60` |
+| `0x1000f9624` | `CQuartzBitmapContext::~CQuartzBitmapContext()` | destructor | none | none | [60](../../../source-files/060-GlobalDocState.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:60` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `edraw::HiddenStaffLine`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 52 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -29,9 +33,9 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100511110` | `edraw::HiddenStaffLine::HiddenStaffLine(short, short, int, int, int)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [302](../../source-files/302-DRAWLINS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100511110` | `edraw::HiddenStaffLine::HiddenStaffLine(short, short, int, int, int)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [302](../../source-files/302-DRAWLINS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:302` |
 
 <a id="header"></a>
 

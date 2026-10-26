@@ -1,5 +1,7 @@
 # FinaleLaunchDialog.cpp
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 471 of 635 · previous: [PercussionConversion.CPP](470-PercussionConversion.CPP.md) · next: [MetaClefMarkup.cpp](472-MetaClefMarkup.cpp.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 19 (19 names) |
 | Static initializer | `__GLOBAL__sub_I_FinaleLaunchDialog.cpp` at `0x1007ca148`, 540 bytes |
 | Types | static initializer 1, constructor 1, destructor 2, method 15 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 19 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 18, file-local 1 |
 | Main owners | `fcdlg::FinaleLaunchDialog` 18, (unqualified) 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
@@ -22,27 +26,27 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x1007c97c0` | 116 | constructor | hidden | `fcdlg::FinaleLaunchDialog::FinaleLaunchDialog(EWND)` | none (constructor) | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
-| `0x1007c9834` | 256 | method | hidden | `fcdlg::FinaleLaunchDialog::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
-| `0x1007c9934` | 180 | method | hidden | `fcdlg::FinaleLaunchDialog::On_RECENT_POPUP_Click()` | — | none |
-| `0x1007c99e8` | 100 | method | hidden | `fcdlg::FinaleLaunchDialog::On_SHAREMUSIC_Click()` | — | none |
-| `0x1007c9a4c` | 92 | method | hidden | `fcdlg::FinaleLaunchDialog::On_VIDEOS_Click()` | — | none |
-| `0x1007c9aa8` | 92 | method | hidden | `fcdlg::FinaleLaunchDialog::On_USERMANUALTOC_Click()` | — | none |
-| `0x1007c9b04` | 92 | method | hidden | `fcdlg::FinaleLaunchDialog::On_TUTORIAL_Click()` | — | none |
-| `0x1007c9b60` | 268 | method | hidden | `fcdlg::FinaleLaunchDialog::On_TOOLTIPS_PREVIOUS_Click()` | — | none |
-| `0x1007c9c6c` | 268 | method | hidden | `fcdlg::FinaleLaunchDialog::On_TOOLTIPS_NEXT_Click()` | — | none |
-| `0x1007c9d78` | 4 | destructor | hidden | `fcdlg::FinaleLaunchDialog::~FinaleLaunchDialog()` | none (destructor) | none |
-| `0x1007c9d7c` | 20 | destructor | hidden | `fcdlg::FinaleLaunchDialog::~FinaleLaunchDialog()` | none (destructor) | none |
-| `0x1007c9d90` | 180 | method | hidden | `fcdlg::FinaleLaunchDialog::OnInitDialog()` | — | none |
-| `0x1007c9e44` | 308 | method | hidden | `fcdlg::FinaleLaunchDialog::InitTipOfDay()` | — | none |
-| `0x1007c9f78` | 92 | method | hidden | `fcdlg::FinaleLaunchDialog::InitRecentFilesEntries()` | — | none |
-| `0x1007c9fd4` | 112 | method | hidden | `fcdlg::FinaleLaunchDialog::DoFinaleLaunchDialog()` | — | none |
-| `0x1007ca044` | 72 | method | hidden | `fcdlg::FinaleLaunchDialog::DoFinaleLaunchDialogAction(fcdlg::FinaleLaunchDialog::LAUNCH_ACTION_CHOICE)` | — | 1. `fcdlg::FinaleLaunchDialog::LAUNCH_ACTION_CHOICE` |
-| `0x1007ca08c` | 88 | method | hidden | `fcdlg::FinaleLaunchDialog::FLD_DoDefaultDoc()` | — | none |
-| `0x1007ca0e4` | 100 | method | hidden | `fcdlg::FinaleLaunchDialog::FLD_DoOpenRecent()` | — | none |
-| `0x1007ca148` | 540 | static initializer | file-local | `__GLOBAL__sub_I_FinaleLaunchDialog.cpp` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1007c97c0` | 116 | constructor | hidden | `fcdlg::FinaleLaunchDialog::FinaleLaunchDialog(EWND)` | none (constructor) | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:471` |
+| `0x1007c9834` | 256 | method | hidden | `fcdlg::FinaleLaunchDialog::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:471` |
+| `0x1007c9934` | 180 | method | hidden | `fcdlg::FinaleLaunchDialog::On_RECENT_POPUP_Click()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:471` |
+| `0x1007c99e8` | 100 | method | hidden | `fcdlg::FinaleLaunchDialog::On_SHAREMUSIC_Click()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:471` |
+| `0x1007c9a4c` | 92 | method | hidden | `fcdlg::FinaleLaunchDialog::On_VIDEOS_Click()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:471` |
+| `0x1007c9aa8` | 92 | method | hidden | `fcdlg::FinaleLaunchDialog::On_USERMANUALTOC_Click()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:471` |
+| `0x1007c9b04` | 92 | method | hidden | `fcdlg::FinaleLaunchDialog::On_TUTORIAL_Click()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:471` |
+| `0x1007c9b60` | 268 | method | hidden | `fcdlg::FinaleLaunchDialog::On_TOOLTIPS_PREVIOUS_Click()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:471` |
+| `0x1007c9c6c` | 268 | method | hidden | `fcdlg::FinaleLaunchDialog::On_TOOLTIPS_NEXT_Click()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:471` |
+| `0x1007c9d78` | 4 | destructor | hidden | `fcdlg::FinaleLaunchDialog::~FinaleLaunchDialog()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:471` |
+| `0x1007c9d7c` | 20 | destructor | hidden | `fcdlg::FinaleLaunchDialog::~FinaleLaunchDialog()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:471` |
+| `0x1007c9d90` | 180 | method | hidden | `fcdlg::FinaleLaunchDialog::OnInitDialog()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:471` |
+| `0x1007c9e44` | 308 | method | hidden | `fcdlg::FinaleLaunchDialog::InitTipOfDay()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:471` |
+| `0x1007c9f78` | 92 | method | hidden | `fcdlg::FinaleLaunchDialog::InitRecentFilesEntries()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:471` |
+| `0x1007c9fd4` | 112 | method | hidden | `fcdlg::FinaleLaunchDialog::DoFinaleLaunchDialog()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:471` |
+| `0x1007ca044` | 72 | method | hidden | `fcdlg::FinaleLaunchDialog::DoFinaleLaunchDialogAction(fcdlg::FinaleLaunchDialog::LAUNCH_ACTION_CHOICE)` | — | 1. `fcdlg::FinaleLaunchDialog::LAUNCH_ACTION_CHOICE` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:471` |
+| `0x1007ca08c` | 88 | method | hidden | `fcdlg::FinaleLaunchDialog::FLD_DoDefaultDoc()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:471` |
+| `0x1007ca0e4` | 100 | method | hidden | `fcdlg::FinaleLaunchDialog::FLD_DoOpenRecent()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:471` |
+| `0x1007ca148` | 540 | static initializer | file-local | `__GLOBAL__sub_I_FinaleLaunchDialog.cpp` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:471` |
 
 ## Data in binary order
 

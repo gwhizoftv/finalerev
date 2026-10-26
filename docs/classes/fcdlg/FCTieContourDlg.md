@@ -1,10 +1,14 @@
 # `fcdlg::FCTieContourDlg`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 13, constructor 2, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 234 bytes | |
 | Polymorphic | yes: vtable `0x102902468`, 75 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinaleDialog` (public) | typeinfo |
@@ -120,23 +124,23 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10081dab0` | `fcdlg::FCTieContourDlg::FCTieContourDlg(fcdlg::TieContourData const&, EWND)` | constructor | none | `a1`, `a2` **slots** | [494](../../source-files/494-PBCNTLS.CPP.md) |
-| `0x10081db2c` | `fcdlg::FCTieContourDlg::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [494](../../source-files/494-PBCNTLS.CPP.md) |
-| `0x10081db30` | `fcdlg::FCTieContourDlg::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [494](../../source-files/494-PBCNTLS.CPP.md) |
-| `0x10081dc28` | `fcdlg::FCTieContourDlg::OnReset()` | method | `unknown_return_t` **slot** | none | [494](../../source-files/494-PBCNTLS.CPP.md) |
-| `0x10081dcd8` | `fcdlg::FCTieContourDlg::OnChangeStylePopup()` | method | `unknown_return_t` **slot** | none | [494](../../source-files/494-PBCNTLS.CPP.md) |
-| `0x10081dff8` | `fcdlg::FCTieContourDlg::OnAvoidStaffLinesChk()` | method | `unknown_return_t` **slot** | none | [494](../../source-files/494-PBCNTLS.CPP.md) |
-| `0x10081e068` | `fcdlg::FCTieContourDlg::OnChangeUseInset()` | method | `unknown_return_t` **slot** | none | [494](../../source-files/494-PBCNTLS.CPP.md) |
-| `0x10081e0d0` | `fcdlg::FCTieContourDlg::SetPictureItem(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [494](../../source-files/494-PBCNTLS.CPP.md) |
-| `0x10081e1c4` | `fcdlg::FCTieContourDlg::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [494](../../source-files/494-PBCNTLS.CPP.md) |
-| `0x10081e1dc` | `fcdlg::FCTieContourDlg::InstallSettings()` | method | `unknown_return_t` **slot** | none | [494](../../source-files/494-PBCNTLS.CPP.md) |
-| `0x10081e56c` | `fcdlg::FCTieContourDlg::OnOK()` | method | `unknown_return_t` **slot** | none | [494](../../source-files/494-PBCNTLS.CPP.md) |
-| `0x10081e5e0` | `fcdlg::FCTieContourDlg::ExtractSettings()` | method | `unknown_return_t` **slot** | none | [494](../../source-files/494-PBCNTLS.CPP.md) |
-| `0x10081e8fc` | `fcdlg::FCTieContourDlg::CheckDataRange()` | method | `unknown_return_t` **slot** | none | [494](../../source-files/494-PBCNTLS.CPP.md) |
-| `0x10081e978` | `fcdlg::FCTieContourDlg::enableInsetControls()` | method | `unknown_return_t` **slot** | none | [494](../../source-files/494-PBCNTLS.CPP.md) |
-| `0x10081edc4` | `fcdlg::FCTieContourDlg::~FCTieContourDlg()` | destructor | none | none | [494](../../source-files/494-PBCNTLS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10081dab0` | `fcdlg::FCTieContourDlg::FCTieContourDlg(fcdlg::TieContourData const&, EWND)` | constructor | none | `a1`, `a2` **slots** | [494](../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x10081db2c` | `fcdlg::FCTieContourDlg::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [494](../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x10081db30` | `fcdlg::FCTieContourDlg::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [494](../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x10081dc28` | `fcdlg::FCTieContourDlg::OnReset()` | method | `unknown_return_t` **slot** | none | [494](../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x10081dcd8` | `fcdlg::FCTieContourDlg::OnChangeStylePopup()` | method | `unknown_return_t` **slot** | none | [494](../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x10081dff8` | `fcdlg::FCTieContourDlg::OnAvoidStaffLinesChk()` | method | `unknown_return_t` **slot** | none | [494](../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x10081e068` | `fcdlg::FCTieContourDlg::OnChangeUseInset()` | method | `unknown_return_t` **slot** | none | [494](../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x10081e0d0` | `fcdlg::FCTieContourDlg::SetPictureItem(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [494](../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x10081e1c4` | `fcdlg::FCTieContourDlg::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [494](../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x10081e1dc` | `fcdlg::FCTieContourDlg::InstallSettings()` | method | `unknown_return_t` **slot** | none | [494](../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x10081e56c` | `fcdlg::FCTieContourDlg::OnOK()` | method | `unknown_return_t` **slot** | none | [494](../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x10081e5e0` | `fcdlg::FCTieContourDlg::ExtractSettings()` | method | `unknown_return_t` **slot** | none | [494](../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x10081e8fc` | `fcdlg::FCTieContourDlg::CheckDataRange()` | method | `unknown_return_t` **slot** | none | [494](../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x10081e978` | `fcdlg::FCTieContourDlg::enableInsetControls()` | method | `unknown_return_t` **slot** | none | [494](../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x10081edc4` | `fcdlg::FCTieContourDlg::~FCTieContourDlg()` | destructor | none | none | [494](../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:494` |
 
 <a id="header"></a>
 

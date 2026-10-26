@@ -1,10 +1,14 @@
 # `MarkupFile`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class or namespace | qualified function 5 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 16 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -25,13 +29,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10074b3e0` | `MarkupFile::GetEnigmaFile(ENIGMAFILE const&, FinUString const&, ENIGMAFILE&)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) |
-| `0x10074b4bc` | `MarkupFile::GetFullPathAsPosixUTF8(ENIGMAFILE const&)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) |
-| `0x10074b514` | `MarkupFile::GetUTF8Path(ENIGMAFILE const&)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) |
-| `0x10074b5cc` | `MarkupFile::InitializeMarkupFolder(ENIGMAFILE&)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) |
-| `0x10074b6dc` | `MarkupFile::N4MCrypt(unsigned char*, int, unsigned int)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10074b3e0` | `MarkupFile::GetEnigmaFile(ENIGMAFILE const&, FinUString const&, ENIGMAFILE&)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:439` |
+| `0x10074b4bc` | `MarkupFile::GetFullPathAsPosixUTF8(ENIGMAFILE const&)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:439` |
+| `0x10074b514` | `MarkupFile::GetUTF8Path(ENIGMAFILE const&)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:439` |
+| `0x10074b5cc` | `MarkupFile::InitializeMarkupFolder(ENIGMAFILE&)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:439` |
+| `0x10074b6dc` | `MarkupFile::N4MCrypt(unsigned char*, int, unsigned int)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:439` |
 
 <a id="header"></a>
 

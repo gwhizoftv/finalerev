@@ -1,10 +1,14 @@
 # `egraf::EGraphicsContextHardNull`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 37, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028c1f78`, 78 slots in its first group | decoded vtable |
 | Base classes | `egraf::EGraphicsContextHard` (public) | typeinfo |
@@ -101,46 +105,46 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100008df8` | `egraf::EGraphicsContextHardNull::~EGraphicsContextHardNull()` | destructor | none | none | [2](../../source-files/002-findata.cpp.md) |
-| `0x1000090d0` | `egraf::EGraphicsContextHardNull::ResetGraphicsContext()` | method | `unknown_return_t` **slot** | none | [2](../../source-files/002-findata.cpp.md) |
-| `0x1000090d8` | `egraf::EGraphicsContextHardNull::ResetHardPen()` | method | `unknown_return_t` **slot** | none | [2](../../source-files/002-findata.cpp.md) |
-| `0x1000090dc` | `egraf::EGraphicsContextHardNull::IsHardPenRealized(EPEN const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x1000090e4` | `egraf::EGraphicsContextHardNull::RealizeHardPen(EPEN const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100009124` | `egraf::EGraphicsContextHardNull::SetupEnigmaPaint(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x10000912c` | `egraf::EGraphicsContextHardNull::SetupEnigmaPaint(EDC, double)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x10000913c` | `egraf::EGraphicsContextHardNull::FinishEnigmaPaint()` | method | `unknown_return_t` **slot** | none | [2](../../source-files/002-findata.cpp.md) |
-| `0x100009140` | `egraf::EGraphicsContextHardNull::SetupEnigmaPrint(double, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100009148` | `egraf::EGraphicsContextHardNull::SetupEnigmaPrint(EDC, double, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100009150` | `egraf::EGraphicsContextHardNull::FinishEnigmaPrint()` | method | `unknown_return_t` **slot** | none | [2](../../source-files/002-findata.cpp.md) |
-| `0x100009154` | `egraf::EGraphicsContextHardNull::GetDrawContext()` | method | `unknown_return_t` **slot** | none | [2](../../source-files/002-findata.cpp.md) |
-| `0x100009170` | `egraf::EGraphicsContextHardNull::ReleaseDrawContext(EDC)` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100009174` | `egraf::EGraphicsContextHardNull::HasValidDrawContext() const` | method | `unknown_return_t` **slot** | none | [2](../../source-files/002-findata.cpp.md) |
-| `0x10000917c` | `egraf::EGraphicsContextHardNull::EGCH_CurveTo(DPOINT const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100009244` | `egraf::EGraphicsContextHardNull::EGCH_Bezier(DPOINT const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x10000930c` | `egraf::EGraphicsContextHardNull::EGCH_SingleChar(std::__1::shared_ptr<ICharGlyphInfo> const&, double, double, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100009314` | `egraf::EGraphicsContextHardNull::EGCH_SingleCharWidth(std::__1::shared_ptr<ICharGlyphInfo> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x10000931c` | `egraf::EGraphicsContextHardNull::EGCH_GetColor() const` | method | `unknown_return_t` **slot** | none | [2](../../source-files/002-findata.cpp.md) |
-| `0x10000932c` | `egraf::EGraphicsContextHardNull::EGCH_SetClip(ERECT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100009330` | `egraf::EGraphicsContextHardNull::EGCH_RestoreClip()` | method | `unknown_return_t` **slot** | none | [2](../../source-files/002-findata.cpp.md) |
-| `0x100009334` | `egraf::EGraphicsContextHardNull::DoSetHardColor(ECOLOR const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100009338` | `egraf::EGraphicsContextHardNull::DoEllipse(double, double, double, double, bool, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x10000933c` | `egraf::EGraphicsContextHardNull::DoRectangle(EDRECT const&, bool, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100009340` | `egraf::EGraphicsContextHardNull::DoPolygon(FinVector<DPOINT> const&, bool, short, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100009348` | `egraf::EGraphicsContextHardNull::DoRoundedPolygon(FinVector<DPOINT> const&, bool, short, double, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100009350` | `egraf::EGraphicsContextHardNull::DoBeam(double, double, double, double, EPEN_VMODE, EPEN_VMODE, double, double)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100009354` | `egraf::EGraphicsContextHardNull::DoLine(double, double, double, double, EPEN_VMODE)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100009358` | `egraf::EGraphicsContextHardNull::DoPolyLine(FinVector<DPOINT> const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100009360` | `egraf::EGraphicsContextHardNull::DoPolyCurve(ePolyCurve const&, bool, bool, short, EDRECT*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100009368` | `egraf::EGraphicsContextHardNull::DoSlur(FSlur const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x10000936c` | `egraf::EGraphicsContextHardNull::DoCurveTo(DPOINT const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100009370` | `egraf::EGraphicsContextHardNull::DoBezier(DPOINT const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100009374` | `egraf::EGraphicsContextHardNull::DoSingleChar(unsigned int, bool, double, double, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x10000937c` | `egraf::EGraphicsContextHardNull::DoSetClip(ERECT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100009380` | `egraf::EGraphicsContextHardNull::DoRestoreClip()` | method | `unknown_return_t` **slot** | none | [2](../../source-files/002-findata.cpp.md) |
-| `0x100009384` | `egraf::EGraphicsContextHardNull::GetHardPenAttributes(int*, double*, double*, double*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100009388` | `egraf::EGraphicsContextHardNull::DoDrawPaper(EHRECT const&, ERECT const&, EHRECT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [2](../../source-files/002-findata.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100008df8` | `egraf::EGraphicsContextHardNull::~EGraphicsContextHardNull()` | destructor | none | none | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x1000090d0` | `egraf::EGraphicsContextHardNull::ResetGraphicsContext()` | method | `unknown_return_t` **slot** | none | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x1000090d8` | `egraf::EGraphicsContextHardNull::ResetHardPen()` | method | `unknown_return_t` **slot** | none | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x1000090dc` | `egraf::EGraphicsContextHardNull::IsHardPenRealized(EPEN const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x1000090e4` | `egraf::EGraphicsContextHardNull::RealizeHardPen(EPEN const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100009124` | `egraf::EGraphicsContextHardNull::SetupEnigmaPaint(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x10000912c` | `egraf::EGraphicsContextHardNull::SetupEnigmaPaint(EDC, double)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x10000913c` | `egraf::EGraphicsContextHardNull::FinishEnigmaPaint()` | method | `unknown_return_t` **slot** | none | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100009140` | `egraf::EGraphicsContextHardNull::SetupEnigmaPrint(double, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100009148` | `egraf::EGraphicsContextHardNull::SetupEnigmaPrint(EDC, double, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100009150` | `egraf::EGraphicsContextHardNull::FinishEnigmaPrint()` | method | `unknown_return_t` **slot** | none | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100009154` | `egraf::EGraphicsContextHardNull::GetDrawContext()` | method | `unknown_return_t` **slot** | none | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100009170` | `egraf::EGraphicsContextHardNull::ReleaseDrawContext(EDC)` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100009174` | `egraf::EGraphicsContextHardNull::HasValidDrawContext() const` | method | `unknown_return_t` **slot** | none | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x10000917c` | `egraf::EGraphicsContextHardNull::EGCH_CurveTo(DPOINT const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100009244` | `egraf::EGraphicsContextHardNull::EGCH_Bezier(DPOINT const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x10000930c` | `egraf::EGraphicsContextHardNull::EGCH_SingleChar(std::__1::shared_ptr<ICharGlyphInfo> const&, double, double, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100009314` | `egraf::EGraphicsContextHardNull::EGCH_SingleCharWidth(std::__1::shared_ptr<ICharGlyphInfo> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x10000931c` | `egraf::EGraphicsContextHardNull::EGCH_GetColor() const` | method | `unknown_return_t` **slot** | none | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x10000932c` | `egraf::EGraphicsContextHardNull::EGCH_SetClip(ERECT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100009330` | `egraf::EGraphicsContextHardNull::EGCH_RestoreClip()` | method | `unknown_return_t` **slot** | none | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100009334` | `egraf::EGraphicsContextHardNull::DoSetHardColor(ECOLOR const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100009338` | `egraf::EGraphicsContextHardNull::DoEllipse(double, double, double, double, bool, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x10000933c` | `egraf::EGraphicsContextHardNull::DoRectangle(EDRECT const&, bool, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100009340` | `egraf::EGraphicsContextHardNull::DoPolygon(FinVector<DPOINT> const&, bool, short, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100009348` | `egraf::EGraphicsContextHardNull::DoRoundedPolygon(FinVector<DPOINT> const&, bool, short, double, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100009350` | `egraf::EGraphicsContextHardNull::DoBeam(double, double, double, double, EPEN_VMODE, EPEN_VMODE, double, double)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100009354` | `egraf::EGraphicsContextHardNull::DoLine(double, double, double, double, EPEN_VMODE)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100009358` | `egraf::EGraphicsContextHardNull::DoPolyLine(FinVector<DPOINT> const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100009360` | `egraf::EGraphicsContextHardNull::DoPolyCurve(ePolyCurve const&, bool, bool, short, EDRECT*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100009368` | `egraf::EGraphicsContextHardNull::DoSlur(FSlur const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x10000936c` | `egraf::EGraphicsContextHardNull::DoCurveTo(DPOINT const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100009370` | `egraf::EGraphicsContextHardNull::DoBezier(DPOINT const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100009374` | `egraf::EGraphicsContextHardNull::DoSingleChar(unsigned int, bool, double, double, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x10000937c` | `egraf::EGraphicsContextHardNull::DoSetClip(ERECT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100009380` | `egraf::EGraphicsContextHardNull::DoRestoreClip()` | method | `unknown_return_t` **slot** | none | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100009384` | `egraf::EGraphicsContextHardNull::GetHardPenAttributes(int*, double*, double*, double*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100009388` | `egraf::EGraphicsContextHardNull::DoDrawPaper(EHRECT const&, ERECT const&, EHRECT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `PlaybackRouteSoundHandler`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 20, destructor 2, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 296 bytes | |
 | Polymorphic | yes: vtable `0x1028ef5c8`, 24 slots in its first group | decoded vtable |
 | Base classes | `PlaybackRouteVirtInstPluginHandler` (public) | typeinfo |
@@ -53,30 +57,30 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1005175ec` | `PlaybackRouteSoundHandler::PlaybackRouteSoundHandler(FCSound const*, short, bool)` | constructor | none | `a1`, `a2`, `a3` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x10051aad8` | `PlaybackRouteSoundHandler::LoadSoundIntoPlayer(NamedPlaybackRoute const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x10051aba4` | `PlaybackRouteSoundHandler::LoadEnsemblePresetIntoPlayer(ComplexID const&, FinString const&, unsigned int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x10051ac88` | `PlaybackRouteSoundHandler::LoadSoundIntoPlayer(ComplexID const&, int, FinString const&, short, short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x10051adc0` | `PlaybackRouteSoundHandler::UnloadSoundFromPlayer(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x10051ae7c` | `PlaybackRouteSoundHandler::IsSoundAnAriaEnsemble() const` | method | `unknown_return_t` **slot** | none | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x10051ae9c` | `PlaybackRouteSoundHandler::FindMatchingRoute(FC_PlaySpec const&, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x10051aeac` | `PlaybackRouteSoundHandler::SetupStaffOrStylePlaybackRoute(short, bool, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x10051af88` | `PlaybackRouteSoundHandler::UpdatePlaybackRoute(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x10051b0c0` | `PlaybackRouteSoundHandler::SetupSlotAndChannel(int, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x10051b3bc` | `PlaybackRouteSoundHandler::GetMaxNumChannels() const` | method | `unknown_return_t` **slot** | none | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x10051b3e4` | `PlaybackRouteSoundHandler::GetPluginID() const` | method | `unknown_return_t` **slot** | none | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x10051b448` | `PlaybackRouteSoundHandler::IsEnsembleRoute() const` | method | `unknown_return_t` **slot** | none | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x10051b464` | `PlaybackRouteSoundHandler::GetFinPatch(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x10051b490` | `PlaybackRouteSoundHandler::GetSampleFileName() const` | method | `unknown_return_t` **slot** | none | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x10051b4b0` | `PlaybackRouteSoundHandler::GetPercussionMapName(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x10051b4c8` | `PlaybackRouteSoundHandler::GetPercussionMapFileName(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x10051b4e8` | `PlaybackRouteSoundHandler::GetSoundUUID() const` | method | `unknown_return_t` **slot** | none | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x10051b504` | `PlaybackRouteSoundHandler::GetNeedNewRoute(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x10051b5a8` | `PlaybackRouteSoundHandler::UpdateExistingPlaybackRoute(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x10051b914` | `PlaybackRouteSoundHandler::UpdatePlaybackRouteWithSound(NamedPlaybackRoute&, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x10051c02c` | `PlaybackRouteSoundHandler::~PlaybackRouteSoundHandler()` | destructor | none | none | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1005175ec` | `PlaybackRouteSoundHandler::PlaybackRouteSoundHandler(FCSound const*, short, bool)` | constructor | none | `a1`, `a2`, `a3` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x10051aad8` | `PlaybackRouteSoundHandler::LoadSoundIntoPlayer(NamedPlaybackRoute const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x10051aba4` | `PlaybackRouteSoundHandler::LoadEnsemblePresetIntoPlayer(ComplexID const&, FinString const&, unsigned int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x10051ac88` | `PlaybackRouteSoundHandler::LoadSoundIntoPlayer(ComplexID const&, int, FinString const&, short, short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x10051adc0` | `PlaybackRouteSoundHandler::UnloadSoundFromPlayer(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x10051ae7c` | `PlaybackRouteSoundHandler::IsSoundAnAriaEnsemble() const` | method | `unknown_return_t` **slot** | none | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x10051ae9c` | `PlaybackRouteSoundHandler::FindMatchingRoute(FC_PlaySpec const&, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x10051aeac` | `PlaybackRouteSoundHandler::SetupStaffOrStylePlaybackRoute(short, bool, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x10051af88` | `PlaybackRouteSoundHandler::UpdatePlaybackRoute(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x10051b0c0` | `PlaybackRouteSoundHandler::SetupSlotAndChannel(int, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x10051b3bc` | `PlaybackRouteSoundHandler::GetMaxNumChannels() const` | method | `unknown_return_t` **slot** | none | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x10051b3e4` | `PlaybackRouteSoundHandler::GetPluginID() const` | method | `unknown_return_t` **slot** | none | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x10051b448` | `PlaybackRouteSoundHandler::IsEnsembleRoute() const` | method | `unknown_return_t` **slot** | none | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x10051b464` | `PlaybackRouteSoundHandler::GetFinPatch(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x10051b490` | `PlaybackRouteSoundHandler::GetSampleFileName() const` | method | `unknown_return_t` **slot** | none | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x10051b4b0` | `PlaybackRouteSoundHandler::GetPercussionMapName(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x10051b4c8` | `PlaybackRouteSoundHandler::GetPercussionMapFileName(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x10051b4e8` | `PlaybackRouteSoundHandler::GetSoundUUID() const` | method | `unknown_return_t` **slot** | none | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x10051b504` | `PlaybackRouteSoundHandler::GetNeedNewRoute(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x10051b5a8` | `PlaybackRouteSoundHandler::UpdateExistingPlaybackRoute(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x10051b914` | `PlaybackRouteSoundHandler::UpdatePlaybackRouteWithSound(NamedPlaybackRoute&, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x10051c02c` | `PlaybackRouteSoundHandler::~PlaybackRouteSoundHandler()` | destructor | none | none | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
 
 <a id="header"></a>
 

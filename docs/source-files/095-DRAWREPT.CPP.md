@@ -1,5 +1,7 @@
 # DRAWREPT.CPP
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 95 of 635 · previous: [ClefEnumMarkup.cpp](094-ClefEnumMarkup.cpp.md) · next: [StaffOptions.cpp](096-StaffOptions.cpp.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 37 (37 names) |
 | Static initializer | `__GLOBAL__sub_I_DRAWREPT.CPP` at `0x1001bccbc`, 592 bytes |
 | Types | static initializer 1, constructor 4, destructor 5, method 12, namespace function 5, C++ function 2, C function 8 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 42 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 27, file-local 10 |
 | Main owners | `fcdlg::FCFolderOptionsPage` 17, (unqualified) 11, `edraw` 5, `fcdlg::FOLDEROPTIONSDATA` 2, `fcdlg::SAVE_FOLDER_STUFF` 2 |
 | Cold parts at the end of the code | 5 (344 bytes) |
@@ -22,57 +26,57 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x1001b912c` | 12 | C++ function | hidden | `GetUseOnlineHelp()` | — | none |
-| `0x1001b9138` | 12 | C++ function | hidden | `SetUseOnlineHelp(bool)` | — | 1. `bool` |
-| `0x1001b9144` | 132 | constructor | hidden | `fcdlg::FCFolderOptionsPage::FCFolderOptionsPage()` | none (constructor) | none |
-| `0x1001b91c8` | 472 | method | hidden | `fcdlg::FCFolderOptionsPage::LoadFolderOptionsSettings()` | — | none |
-| `0x1001b93a0` | 4 | constructor | hidden | `fcdlg::FCFolderOptionsPage::FCFolderOptionsPage()` | none (constructor) | none |
-| `0x1001b93a4` | 60 | destructor | hidden | `fcdlg::FCFolderOptionsPage::~FCFolderOptionsPage()` | none (destructor) | none |
-| `0x1001b93e0` | 4 | destructor | hidden | `fcdlg::FCFolderOptionsPage::~FCFolderOptionsPage()` | none (destructor) | none |
-| `0x1001b93e4` | 20 | destructor | hidden | `fcdlg::FCFolderOptionsPage::~FCFolderOptionsPage()` | none (destructor) | none |
-| `0x1001b93f8` | 4 | method | hidden | `fcdlg::FCFolderOptionsPage::DoDataExchange(void*)` | — | 1. `void*` |
-| `0x1001b93fc` | 192 | method | hidden | `fcdlg::FCFolderOptionsPage::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
-| `0x1001b94bc` | 1,004 | method | hidden | `fcdlg::FCFolderOptionsPage::OnButtonClicked(unsigned int)` | — | 1. `unsigned int` |
-| `0x1001b98a8` | 548 | method | hidden | `fcdlg::FCFolderOptionsPage::EnableDependentItems()` | — | none |
-| `0x1001b9acc` | 788 | method | hidden | `fcdlg::FCFolderOptionsPage::OnCheckboxClicked(unsigned int)` | — | 1. `unsigned int` |
-| `0x1001b9de0` | 620 | method | hidden | `fcdlg::FCFolderOptionsPage::OnKillActive()` | — | none |
-| `0x1001ba04c` | 484 | method | hidden | `fcdlg::FCFolderOptionsPage::OnOK()` | — | none |
-| `0x1001ba230` | 420 | method | hidden | `fcdlg::FCFolderOptionsPage::OnSetActive()` | — | none |
-| `0x1001ba3d4` | 1,756 | method | hidden | `fcdlg::FCFolderOptionsPage::SetDlgFullPaths()` | — | none |
-| `0x1001baab0` | 8 | method | hidden | `fcdlg::FCFolderOptionsPage::OnInitDialog()` | — | none |
-| `0x1001baab8` | 4 | method | hidden | `fcdlg::FCFolderOptionsPage::LoadSettings()` | — | none |
-| `0x1001baabc` | 120 | constructor | hidden | `fcdlg::FOLDEROPTIONSDATA::FOLDEROPTIONSDATA()` | none (constructor) | none |
-| `0x1001bab34` | 120 | destructor | hidden | `fcdlg::FOLDEROPTIONSDATA::~FOLDEROPTIONSDATA()` | none (destructor) | none |
-| `0x1001babac` | 96 | constructor | hidden | `fcdlg::SAVE_FOLDER_STUFF::SAVE_FOLDER_STUFF(FolderSpec&, bool&)` | none (constructor) | 1. `FolderSpec&`<br>2. `bool&` |
-| `0x1001bac0c` | 88 | destructor | hidden | `fcdlg::SAVE_FOLDER_STUFF::~SAVE_FOLDER_STUFF()` | none (destructor) | none |
-| `0x1001bac64` | 484 | namespace function | hidden | `edraw::DrawRepeats(short, IU_TRACK_TYPE, short, short, short, MSPEC const&, MSPEC const&, int, int, int, int, bool, int, int, double, double, unsigned short, short, edraw::IMTREPORT*, EOBJID)` | — | 1. `short`<br>2. `IU_TRACK_TYPE`<br>3. `short`<br>4. `short`<br>5. `short`<br>6. `MSPEC const&` (layout: [MSPEC](record-layouts.md#layout-MSPEC))<br>7. `MSPEC const&` (layout: [MSPEC](record-layouts.md#layout-MSPEC))<br>8. `int`<br>9. `int`<br>10. `int`<br>11. `int`<br>12. `bool`<br>13. `int`<br>14. `int`<br>15. `double`<br>16. `double`<br>17. `unsigned short`<br>18. `short`<br>19. `edraw::IMTREPORT*`<br>20. `EOBJID` |
-| `0x1001bae48` | 3,144 | namespace function | hidden | `edraw::DrawFrontEndingBracket(short, IU_TRACK_TYPE, short, short, int, int, int, int, bool, int, int, double, double, unsigned short, short, edraw::IMTREPORT*, EOBJID)` | — | 1. `short`<br>2. `IU_TRACK_TYPE`<br>3. `short`<br>4. `short`<br>5. `int`<br>6. `int`<br>7. `int`<br>8. `int`<br>9. `bool`<br>10. `int`<br>11. `int`<br>12. `double`<br>13. `double`<br>14. `unsigned short`<br>15. `short`<br>16. `edraw::IMTREPORT*`<br>17. `EOBJID` |
-| `0x1001bba90` | 2,244 | namespace function | hidden | `edraw::DrawBackEndingBracket(short, IU_TRACK_TYPE, short, short, int, int, int, int, bool, int, int, double, double, unsigned short, short, edraw::IMTREPORT*, EOBJID)` | — | 1. `short`<br>2. `IU_TRACK_TYPE`<br>3. `short`<br>4. `short`<br>5. `int`<br>6. `int`<br>7. `int`<br>8. `int`<br>9. `bool`<br>10. `int`<br>11. `int`<br>12. `double`<br>13. `double`<br>14. `unsigned short`<br>15. `short`<br>16. `edraw::IMTREPORT*`<br>17. `EOBJID` |
-| `0x1001bc354` | 520 | namespace function | hidden | `edraw::DrawTextRepeats(IU_TRACK_TYPE, short, short, short, int, int, int, bool, int, int, double, double, unsigned short, short, edraw::IMTREPORT*, EOBJID)` | — | 1. `IU_TRACK_TYPE`<br>2. `short`<br>3. `short`<br>4. `short`<br>5. `int`<br>6. `int`<br>7. `int`<br>8. `bool`<br>9. `int`<br>10. `int`<br>11. `double`<br>12. `double`<br>13. `unsigned short`<br>14. `short`<br>15. `edraw::IMTREPORT*`<br>16. `EOBJID` |
-| `0x1001bc55c` | 1,796 | namespace function | file-local | `edraw::DrawTextRepeat(IU_TRACK_TYPE, short, short, int, int, int, bool, int, int, double, double, short, StaffSpec const&, unsigned short, short, edraw::IMTREPORT*, EOBJID)` | — | 1. `IU_TRACK_TYPE`<br>2. `short`<br>3. `short`<br>4. `int`<br>5. `int`<br>6. `int`<br>7. `bool`<br>8. `int`<br>9. `int`<br>10. `double`<br>11. `double`<br>12. `short`<br>13. `StaffSpec const&`<br>14. `unsigned short`<br>15. `short`<br>16. `edraw::IMTREPORT*`<br>17. `EOBJID` |
-| `0x1001bcc60` | 12 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
-| `0x1001bcc6c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
-| `0x1001bcc7c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
-| `0x1001bcc8c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
-| `0x1001bcc9c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_4` | — | — |
-| `0x1001bcca4` | 8 | C function | file-local | `_OUTLINED_FUNCTION_5` | — | — |
-| `0x1001bccac` | 8 | C function | file-local | `_OUTLINED_FUNCTION_6` | — | — |
-| `0x1001bccb4` | 8 | C function | file-local | `_OUTLINED_FUNCTION_7` | — | — |
-| `0x1001bccbc` | 592 | static initializer | file-local | `__GLOBAL__sub_I_DRAWREPT.CPP` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1001b912c` | 12 | C++ function | hidden | `GetUseOnlineHelp()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:95` |
+| `0x1001b9138` | 12 | C++ function | hidden | `SetUseOnlineHelp(bool)` | — | 1. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:95` |
+| `0x1001b9144` | 132 | constructor | hidden | `fcdlg::FCFolderOptionsPage::FCFolderOptionsPage()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:95` |
+| `0x1001b91c8` | 472 | method | hidden | `fcdlg::FCFolderOptionsPage::LoadFolderOptionsSettings()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:95` |
+| `0x1001b93a0` | 4 | constructor | hidden | `fcdlg::FCFolderOptionsPage::FCFolderOptionsPage()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:95` |
+| `0x1001b93a4` | 60 | destructor | hidden | `fcdlg::FCFolderOptionsPage::~FCFolderOptionsPage()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:95` |
+| `0x1001b93e0` | 4 | destructor | hidden | `fcdlg::FCFolderOptionsPage::~FCFolderOptionsPage()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:95` |
+| `0x1001b93e4` | 20 | destructor | hidden | `fcdlg::FCFolderOptionsPage::~FCFolderOptionsPage()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:95` |
+| `0x1001b93f8` | 4 | method | hidden | `fcdlg::FCFolderOptionsPage::DoDataExchange(void*)` | — | 1. `void*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:95` |
+| `0x1001b93fc` | 192 | method | hidden | `fcdlg::FCFolderOptionsPage::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:95` |
+| `0x1001b94bc` | 1,004 | method | hidden | `fcdlg::FCFolderOptionsPage::OnButtonClicked(unsigned int)` | — | 1. `unsigned int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:95` |
+| `0x1001b98a8` | 548 | method | hidden | `fcdlg::FCFolderOptionsPage::EnableDependentItems()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:95` |
+| `0x1001b9acc` | 788 | method | hidden | `fcdlg::FCFolderOptionsPage::OnCheckboxClicked(unsigned int)` | — | 1. `unsigned int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:95` |
+| `0x1001b9de0` | 620 | method | hidden | `fcdlg::FCFolderOptionsPage::OnKillActive()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:95` |
+| `0x1001ba04c` | 484 | method | hidden | `fcdlg::FCFolderOptionsPage::OnOK()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:95` |
+| `0x1001ba230` | 420 | method | hidden | `fcdlg::FCFolderOptionsPage::OnSetActive()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:95` |
+| `0x1001ba3d4` | 1,756 | method | hidden | `fcdlg::FCFolderOptionsPage::SetDlgFullPaths()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:95` |
+| `0x1001baab0` | 8 | method | hidden | `fcdlg::FCFolderOptionsPage::OnInitDialog()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:95` |
+| `0x1001baab8` | 4 | method | hidden | `fcdlg::FCFolderOptionsPage::LoadSettings()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:95` |
+| `0x1001baabc` | 120 | constructor | hidden | `fcdlg::FOLDEROPTIONSDATA::FOLDEROPTIONSDATA()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:95` |
+| `0x1001bab34` | 120 | destructor | hidden | `fcdlg::FOLDEROPTIONSDATA::~FOLDEROPTIONSDATA()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:95` |
+| `0x1001babac` | 96 | constructor | hidden | `fcdlg::SAVE_FOLDER_STUFF::SAVE_FOLDER_STUFF(FolderSpec&, bool&)` | none (constructor) | 1. `FolderSpec&`<br>2. `bool&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:95` |
+| `0x1001bac0c` | 88 | destructor | hidden | `fcdlg::SAVE_FOLDER_STUFF::~SAVE_FOLDER_STUFF()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:95` |
+| `0x1001bac64` | 484 | namespace function | hidden | `edraw::DrawRepeats(short, IU_TRACK_TYPE, short, short, short, MSPEC const&, MSPEC const&, int, int, int, int, bool, int, int, double, double, unsigned short, short, edraw::IMTREPORT*, EOBJID)` | — | 1. `short`<br>2. `IU_TRACK_TYPE`<br>3. `short`<br>4. `short`<br>5. `short`<br>6. `MSPEC const&` (layout: [MSPEC](record-layouts.md#layout-MSPEC))<br>7. `MSPEC const&` (layout: [MSPEC](record-layouts.md#layout-MSPEC))<br>8. `int`<br>9. `int`<br>10. `int`<br>11. `int`<br>12. `bool`<br>13. `int`<br>14. `int`<br>15. `double`<br>16. `double`<br>17. `unsigned short`<br>18. `short`<br>19. `edraw::IMTREPORT*`<br>20. `EOBJID` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:95` |
+| `0x1001bae48` | 3,144 | namespace function | hidden | `edraw::DrawFrontEndingBracket(short, IU_TRACK_TYPE, short, short, int, int, int, int, bool, int, int, double, double, unsigned short, short, edraw::IMTREPORT*, EOBJID)` | — | 1. `short`<br>2. `IU_TRACK_TYPE`<br>3. `short`<br>4. `short`<br>5. `int`<br>6. `int`<br>7. `int`<br>8. `int`<br>9. `bool`<br>10. `int`<br>11. `int`<br>12. `double`<br>13. `double`<br>14. `unsigned short`<br>15. `short`<br>16. `edraw::IMTREPORT*`<br>17. `EOBJID` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:95` |
+| `0x1001bba90` | 2,244 | namespace function | hidden | `edraw::DrawBackEndingBracket(short, IU_TRACK_TYPE, short, short, int, int, int, int, bool, int, int, double, double, unsigned short, short, edraw::IMTREPORT*, EOBJID)` | — | 1. `short`<br>2. `IU_TRACK_TYPE`<br>3. `short`<br>4. `short`<br>5. `int`<br>6. `int`<br>7. `int`<br>8. `int`<br>9. `bool`<br>10. `int`<br>11. `int`<br>12. `double`<br>13. `double`<br>14. `unsigned short`<br>15. `short`<br>16. `edraw::IMTREPORT*`<br>17. `EOBJID` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:95` |
+| `0x1001bc354` | 520 | namespace function | hidden | `edraw::DrawTextRepeats(IU_TRACK_TYPE, short, short, short, int, int, int, bool, int, int, double, double, unsigned short, short, edraw::IMTREPORT*, EOBJID)` | — | 1. `IU_TRACK_TYPE`<br>2. `short`<br>3. `short`<br>4. `short`<br>5. `int`<br>6. `int`<br>7. `int`<br>8. `bool`<br>9. `int`<br>10. `int`<br>11. `double`<br>12. `double`<br>13. `unsigned short`<br>14. `short`<br>15. `edraw::IMTREPORT*`<br>16. `EOBJID` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:95` |
+| `0x1001bc55c` | 1,796 | namespace function | file-local | `edraw::DrawTextRepeat(IU_TRACK_TYPE, short, short, int, int, int, bool, int, int, double, double, short, StaffSpec const&, unsigned short, short, edraw::IMTREPORT*, EOBJID)` | — | 1. `IU_TRACK_TYPE`<br>2. `short`<br>3. `short`<br>4. `int`<br>5. `int`<br>6. `int`<br>7. `bool`<br>8. `int`<br>9. `int`<br>10. `double`<br>11. `double`<br>12. `short`<br>13. `StaffSpec const&`<br>14. `unsigned short`<br>15. `short`<br>16. `edraw::IMTREPORT*`<br>17. `EOBJID` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:95` |
+| `0x1001bcc60` | 12 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:95` |
+| `0x1001bcc6c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:95` |
+| `0x1001bcc7c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:95` |
+| `0x1001bcc8c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:95` |
+| `0x1001bcc9c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_4` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:95` |
+| `0x1001bcca4` | 8 | C function | file-local | `_OUTLINED_FUNCTION_5` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:95` |
+| `0x1001bccac` | 8 | C function | file-local | `_OUTLINED_FUNCTION_6` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:95` |
+| `0x1001bccb4` | 8 | C function | file-local | `_OUTLINED_FUNCTION_7` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:95` |
+| `0x1001bccbc` | 592 | static initializer | file-local | `__GLOBAL__sub_I_DRAWREPT.CPP` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:95` |
 
 ## Cold parts at the end of the code
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol and parent function |
-| --- | ---: | --- | --- | --- |
-| `0x100b09d44` | 80 | cold clone | file-local | `edraw::DrawFrontEndingBracket(short, IU_TRACK_TYPE, short, short, int, int, int, int, bool, int, int, double, double, unsigned short, short, edraw::IMTREPORT*, EOBJID) (.cold.1)`<br>part of `0x1001bae48` |
-| `0x100b09d94` | 52 | cold clone | file-local | `edraw::DrawFrontEndingBracket(short, IU_TRACK_TYPE, short, short, int, int, int, int, bool, int, int, double, double, unsigned short, short, edraw::IMTREPORT*, EOBJID) (.cold.2)`<br>part of `0x1001bae48` |
-| `0x100b09dc8` | 80 | cold clone | file-local | `edraw::DrawBackEndingBracket(short, IU_TRACK_TYPE, short, short, int, int, int, int, bool, int, int, double, double, unsigned short, short, edraw::IMTREPORT*, EOBJID) (.cold.1)`<br>part of `0x1001bba90` |
-| `0x100b09e18` | 52 | cold clone | file-local | `edraw::DrawBackEndingBracket(short, IU_TRACK_TYPE, short, short, int, int, int, int, bool, int, int, double, double, unsigned short, short, edraw::IMTREPORT*, EOBJID) (.cold.2)`<br>part of `0x1001bba90` |
-| `0x100b09e4c` | 80 | cold clone | file-local | `edraw::DrawTextRepeat(IU_TRACK_TYPE, short, short, int, int, int, bool, int, int, double, double, short, StaffSpec const&, unsigned short, short, edraw::IMTREPORT*, EOBJID) (.cold.1)`<br>part of `0x1001bc55c` |
+| Address | Size | Type | Linkage | Symbol and parent function | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100b09d44` | 80 | cold clone | file-local | `edraw::DrawFrontEndingBracket(short, IU_TRACK_TYPE, short, short, int, int, int, int, bool, int, int, double, double, unsigned short, short, edraw::IMTREPORT*, EOBJID) (.cold.1)`<br>part of `0x1001bae48` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1001bae48; range-inference:95` |
+| `0x100b09d94` | 52 | cold clone | file-local | `edraw::DrawFrontEndingBracket(short, IU_TRACK_TYPE, short, short, int, int, int, int, bool, int, int, double, double, unsigned short, short, edraw::IMTREPORT*, EOBJID) (.cold.2)`<br>part of `0x1001bae48` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1001bae48; range-inference:95` |
+| `0x100b09dc8` | 80 | cold clone | file-local | `edraw::DrawBackEndingBracket(short, IU_TRACK_TYPE, short, short, int, int, int, int, bool, int, int, double, double, unsigned short, short, edraw::IMTREPORT*, EOBJID) (.cold.1)`<br>part of `0x1001bba90` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1001bba90; range-inference:95` |
+| `0x100b09e18` | 52 | cold clone | file-local | `edraw::DrawBackEndingBracket(short, IU_TRACK_TYPE, short, short, int, int, int, int, bool, int, int, double, double, unsigned short, short, edraw::IMTREPORT*, EOBJID) (.cold.2)`<br>part of `0x1001bba90` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1001bba90; range-inference:95` |
+| `0x100b09e4c` | 80 | cold clone | file-local | `edraw::DrawTextRepeat(IU_TRACK_TYPE, short, short, int, int, int, bool, int, int, double, double, short, StaffSpec const&, unsigned short, short, edraw::IMTREPORT*, EOBJID) (.cold.1)`<br>part of `0x1001bc55c` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1001bc55c; range-inference:95` |
 
 ## Data in binary order
 

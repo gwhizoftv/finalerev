@@ -1,10 +1,14 @@
 # `ShapeExpression`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 10, constructor 6, destructor 2, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 288 bytes (allocation) | `operator new(288)` before its constructor |
 | Polymorphic | yes: vtable `0x1028dff48`, 6 slots in its first group | decoded vtable |
 | Base classes | `ShapeExprDef` (public) | typeinfo |
@@ -35,23 +39,23 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1002dc298` | `ShapeExpression::ShapeExpression()` | constructor | none | none | [155](../../../source-files/155-ShapeExpr.cpp.md) |
-| `0x1002dc368` | `ShapeExpression::ShapeExpression(unsigned short)` | constructor | none | `a1` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) |
-| `0x1002dc46c` | `ShapeExpression::ShapeExpression(ShapeExpression const&)` | constructor | none | `a1` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) |
-| `0x1002dc524` | `ShapeExpression::operator=(ShapeExpression const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) |
-| `0x1002dc5a8` | `ShapeExpression::LoadShapeExpression(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) |
-| `0x1002dc790` | `ShapeExpression::~ShapeExpression()` | destructor | none | none | [155](../../../source-files/155-ShapeExpr.cpp.md) |
-| `0x1002dc7d0` | `ShapeExpression::SaveShapeExpression(unsigned short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) |
-| `0x1002dc8ec` | `ShapeExpression::SaveShapeExpressionThis() const` | method | `unknown_return_t` **slot** | none | [155](../../../source-files/155-ShapeExpr.cpp.md) |
-| `0x1002dc900` | `ShapeExpression::IsEquivalent(ShapeExpression const&, ShapeExpression const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) |
-| `0x1002dcb68` | `ShapeExpression::DeleteShallow(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) |
-| `0x1002dcba4` | `ShapeExpression::Delete(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) |
-| `0x1002dcc78` | `ShapeExpression::DuplicateShapeExpression(unsigned short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) |
-| `0x1002dcdac` | `ShapeExpression::DeleteLibraryElementAndClose(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) |
-| `0x1002dce48` | `ShapeExpression::SwapShapeExpression(unsigned short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) |
-| `0x1002dd1e4` | `ShapeExpression::SetExprPlaySettings(ExprPlay const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1002dc298` | `ShapeExpression::ShapeExpression()` | constructor | none | none | [155](../../../source-files/155-ShapeExpr.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:155` |
+| `0x1002dc368` | `ShapeExpression::ShapeExpression(unsigned short)` | constructor | none | `a1` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:155` |
+| `0x1002dc46c` | `ShapeExpression::ShapeExpression(ShapeExpression const&)` | constructor | none | `a1` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:155` |
+| `0x1002dc524` | `ShapeExpression::operator=(ShapeExpression const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:155` |
+| `0x1002dc5a8` | `ShapeExpression::LoadShapeExpression(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:155` |
+| `0x1002dc790` | `ShapeExpression::~ShapeExpression()` | destructor | none | none | [155](../../../source-files/155-ShapeExpr.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:155` |
+| `0x1002dc7d0` | `ShapeExpression::SaveShapeExpression(unsigned short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:155` |
+| `0x1002dc8ec` | `ShapeExpression::SaveShapeExpressionThis() const` | method | `unknown_return_t` **slot** | none | [155](../../../source-files/155-ShapeExpr.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:155` |
+| `0x1002dc900` | `ShapeExpression::IsEquivalent(ShapeExpression const&, ShapeExpression const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:155` |
+| `0x1002dcb68` | `ShapeExpression::DeleteShallow(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:155` |
+| `0x1002dcba4` | `ShapeExpression::Delete(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:155` |
+| `0x1002dcc78` | `ShapeExpression::DuplicateShapeExpression(unsigned short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:155` |
+| `0x1002dcdac` | `ShapeExpression::DeleteLibraryElementAndClose(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:155` |
+| `0x1002dce48` | `ShapeExpression::SwapShapeExpression(unsigned short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:155` |
+| `0x1002dd1e4` | `ShapeExpression::SetExprPlaySettings(ExprPlay const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [155](../../../source-files/155-ShapeExpr.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:155` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `SmartShapeList`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 7, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028f78e0`, 3 slots in its first group | decoded vtable |
 | Base classes | `FinVector<SS_LIST_ELEM>` (public) | typeinfo |
@@ -26,16 +30,16 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100464dac` | `SmartShapeList::CreateSSysSmartShapeList(edraw::SSYSDISPINFO const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) |
-| `0x100464dc4` | `SmartShapeList::CreateSSysSmartShapeListExt(edraw::SSYSDISPINFO const&, short, short, bool, bool (*)(edraw::SSYSDISPINFO const&, SmartShapeList&, short, short, unsigned short, unsigned short, void*), void*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) |
-| `0x1004653e0` | `SmartShapeList::SelectDisplayListObjects() const` | method | `unknown_return_t` **slot** | none | [263](../../../source-files/263-MergerReportDialog.cpp.md) |
-| `0x10046548c` | `SmartShapeList::SelectSlurAvoidingDisplayListObjects() const` | method | `unknown_return_t` **slot** | none | [263](../../../source-files/263-MergerReportDialog.cpp.md) |
-| `0x100465694` | `SmartShapeList::DeleteFromReportTables(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) |
-| `0x10046637c` | `SmartShapeList::DrawSmartShapeList(unsigned short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) |
-| `0x100668978` | `SmartShapeList::~SmartShapeList()` | destructor | none | none | [376](../../../source-files/376-STROTS.CPP.md) |
-| `0x10095eca4` | `SmartShapeList::CreateSmartShapeList(edraw::IMTRACKER const&, MSPEC const&, short, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [563](../../../source-files/563-EESEARCH.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100464dac` | `SmartShapeList::CreateSSysSmartShapeList(edraw::SSYSDISPINFO const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:263` |
+| `0x100464dc4` | `SmartShapeList::CreateSSysSmartShapeListExt(edraw::SSYSDISPINFO const&, short, short, bool, bool (*)(edraw::SSYSDISPINFO const&, SmartShapeList&, short, short, unsigned short, unsigned short, void*), void*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:263` |
+| `0x1004653e0` | `SmartShapeList::SelectDisplayListObjects() const` | method | `unknown_return_t` **slot** | none | [263](../../../source-files/263-MergerReportDialog.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:263` |
+| `0x10046548c` | `SmartShapeList::SelectSlurAvoidingDisplayListObjects() const` | method | `unknown_return_t` **slot** | none | [263](../../../source-files/263-MergerReportDialog.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:263` |
+| `0x100465694` | `SmartShapeList::DeleteFromReportTables(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:263` |
+| `0x10046637c` | `SmartShapeList::DrawSmartShapeList(unsigned short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:263` |
+| `0x100668978` | `SmartShapeList::~SmartShapeList()` | destructor | none | none | [376](../../../source-files/376-STROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:376` |
+| `0x10095eca4` | `SmartShapeList::CreateSmartShapeList(edraw::IMTRACKER const&, MSPEC const&, short, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [563](../../../source-files/563-EESEARCH.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:563` |
 
 <a id="header"></a>
 

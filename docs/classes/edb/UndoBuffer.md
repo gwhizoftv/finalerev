@@ -1,10 +1,14 @@
 # `edb::UndoBuffer`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | destructor 2, method 1, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028e2208`, 3 slots in its first group | decoded vtable |
 | Base classes | `FinVector<unsigned char>` (public) | typeinfo |
@@ -26,11 +30,11 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1002811f4` | `edb::UndoBuffer::~UndoBuffer()` | destructor | none | none | [147](../../source-files/147-MarkupMaps.cpp.md) |
-| `0x10031b99c` | `edb::UndoBuffer::IsBlank() const` | method | `unknown_return_t` **slot** | none | [175](../../source-files/175-edbUndo.CPP.md) |
-| `0x100320874` | `edb::UndoBuffer::UndoBuffer(unsigned char const*, int)` | constructor | none | `a1`, `a2` **slots** | [175](../../source-files/175-edbUndo.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1002811f4` | `edb::UndoBuffer::~UndoBuffer()` | destructor | none | none | [147](../../source-files/147-MarkupMaps.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:147` |
+| `0x10031b99c` | `edb::UndoBuffer::IsBlank() const` | method | `unknown_return_t` **slot** | none | [175](../../source-files/175-edbUndo.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:175` |
+| `0x100320874` | `edb::UndoBuffer::UndoBuffer(unsigned char const*, int)` | constructor | none | `a1`, `a2` **slots** | [175](../../source-files/175-edbUndo.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:175` |
 
 <a id="header"></a>
 

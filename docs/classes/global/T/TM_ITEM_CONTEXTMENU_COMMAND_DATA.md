@@ -1,10 +1,14 @@
 # `TM_ITEM_CONTEXTMENU_COMMAND_DATA`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | destructor 2, method 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028f4c18`, 3 slots in its first group | decoded vtable |
 | Base classes | `TM_DATA` (public) | typeinfo |
@@ -26,10 +30,10 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10061d2a0` | `TM_ITEM_CONTEXTMENU_COMMAND_DATA::~TM_ITEM_CONTEXTMENU_COMMAND_DATA()` | destructor | none | none | [357](../../../source-files/357-MSROTS.CPP.md) |
-| `0x100624970` | `TM_ITEM_CONTEXTMENU_COMMAND_DATA::Clone() const` | method | `unknown_return_t` **slot** | none | [357](../../../source-files/357-MSROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10061d2a0` | `TM_ITEM_CONTEXTMENU_COMMAND_DATA::~TM_ITEM_CONTEXTMENU_COMMAND_DATA()` | destructor | none | none | [357](../../../source-files/357-MSROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:357` |
+| `0x100624970` | `TM_ITEM_CONTEXTMENU_COMMAND_DATA::Clone() const` | method | `unknown_return_t` **slot** | none | [357](../../../source-files/357-MSROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:357` |
 
 <a id="header"></a>
 

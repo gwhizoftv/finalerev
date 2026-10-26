@@ -1,10 +1,14 @@
 # `fcdlg::FCExtractPartsController`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 17, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 384 bytes (allocation) | `operator new(384)` before its constructor |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -37,26 +41,26 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1008b204c` | `fcdlg::FCExtractPartsController::Init()` | method | `unknown_return_t` **slot** | none | [532](../../source-files/532-ExtractParts.cpp.md) |
-| `0x1008b217c` | `fcdlg::FCExtractPartsController::OpenPartFiles() const` | method | `unknown_return_t` **slot** | none | [532](../../source-files/532-ExtractParts.cpp.md) |
-| `0x1008b22d0` | `fcdlg::FCExtractPartsController::DoOK()` | method | `unknown_return_t` **slot** | none | [532](../../source-files/532-ExtractParts.cpp.md) |
-| `0x1008b2494` | `fcdlg::FCExtractPartsController::DoExtpartsGenerate()` | method | `unknown_return_t` **slot** | none | [532](../../source-files/532-ExtractParts.cpp.md) |
-| `0x1008b24ec` | `fcdlg::FCExtractPartsController::DoExtpartsManageParts()` | method | `unknown_return_t` **slot** | none | [532](../../source-files/532-ExtractParts.cpp.md) |
-| `0x1008b2580` | `fcdlg::FCExtractPartsController::DoExtpartsSaveIn()` | method | `unknown_return_t` **slot** | none | [532](../../source-files/532-ExtractParts.cpp.md) |
-| `0x1008b2f48` | `fcdlg::FCExtractPartsController::FCExtractPartsController(fcdlg::FCExtractPartsDlg&)` | constructor | none | `a1` **slots** | [532](../../source-files/532-ExtractParts.cpp.md) |
-| `0x1008b3054` | `fcdlg::FCExtractPartsController::InitLinkedPartsControls()` | method | `unknown_return_t` **slot** | none | [532](../../source-files/532-ExtractParts.cpp.md) |
-| `0x1008b30dc` | `fcdlg::FCExtractPartsController::SetFileNameEditText()` | method | `unknown_return_t` **slot** | none | [532](../../source-files/532-ExtractParts.cpp.md) |
-| `0x1008b318c` | `fcdlg::FCExtractPartsController::GeneratePartFiles()` | method | `unknown_return_t` **slot** | none | [532](../../source-files/532-ExtractParts.cpp.md) |
-| `0x1008b333c` | `fcdlg::FCExtractPartsController::GetNameFromScore(FinString)` | method | `unknown_return_t` **slot** | `a1` **slots** | [532](../../source-files/532-ExtractParts.cpp.md) |
-| `0x1008b3728` | `fcdlg::FCExtractPartsController::GetFileNameEditText()` | method | `unknown_return_t` **slot** | none | [532](../../source-files/532-ExtractParts.cpp.md) |
-| `0x1008b3830` | `fcdlg::FCExtractPartsController::GeneratePartFile()` | method | `unknown_return_t` **slot** | none | [532](../../source-files/532-ExtractParts.cpp.md) |
-| `0x1008b3a48` | `fcdlg::FCExtractPartsController::SetStaffAttributes() const` | method | `unknown_return_t` **slot** | none | [532](../../source-files/532-ExtractParts.cpp.md) |
-| `0x1008b3afc` | `fcdlg::FCExtractPartsController::SavePartFile()` | method | `unknown_return_t` **slot** | none | [532](../../source-files/532-ExtractParts.cpp.md) |
-| `0x1008b4048` | `fcdlg::FCExtractPartsController::GetPartFileName()` | method | `unknown_return_t` **slot** | none | [532](../../source-files/532-ExtractParts.cpp.md) |
-| `0x1008b47c8` | `fcdlg::FCExtractPartsController::GetPartFirstStaffNum(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [532](../../source-files/532-ExtractParts.cpp.md) |
-| `0x1008b49e4` | `fcdlg::FCExtractPartsController::GetPartFirstSlotNum(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [532](../../source-files/532-ExtractParts.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1008b204c` | `fcdlg::FCExtractPartsController::Init()` | method | `unknown_return_t` **slot** | none | [532](../../source-files/532-ExtractParts.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:532` |
+| `0x1008b217c` | `fcdlg::FCExtractPartsController::OpenPartFiles() const` | method | `unknown_return_t` **slot** | none | [532](../../source-files/532-ExtractParts.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:532` |
+| `0x1008b22d0` | `fcdlg::FCExtractPartsController::DoOK()` | method | `unknown_return_t` **slot** | none | [532](../../source-files/532-ExtractParts.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:532` |
+| `0x1008b2494` | `fcdlg::FCExtractPartsController::DoExtpartsGenerate()` | method | `unknown_return_t` **slot** | none | [532](../../source-files/532-ExtractParts.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:532` |
+| `0x1008b24ec` | `fcdlg::FCExtractPartsController::DoExtpartsManageParts()` | method | `unknown_return_t` **slot** | none | [532](../../source-files/532-ExtractParts.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:532` |
+| `0x1008b2580` | `fcdlg::FCExtractPartsController::DoExtpartsSaveIn()` | method | `unknown_return_t` **slot** | none | [532](../../source-files/532-ExtractParts.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:532` |
+| `0x1008b2f48` | `fcdlg::FCExtractPartsController::FCExtractPartsController(fcdlg::FCExtractPartsDlg&)` | constructor | none | `a1` **slots** | [532](../../source-files/532-ExtractParts.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:532` |
+| `0x1008b3054` | `fcdlg::FCExtractPartsController::InitLinkedPartsControls()` | method | `unknown_return_t` **slot** | none | [532](../../source-files/532-ExtractParts.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:532` |
+| `0x1008b30dc` | `fcdlg::FCExtractPartsController::SetFileNameEditText()` | method | `unknown_return_t` **slot** | none | [532](../../source-files/532-ExtractParts.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:532` |
+| `0x1008b318c` | `fcdlg::FCExtractPartsController::GeneratePartFiles()` | method | `unknown_return_t` **slot** | none | [532](../../source-files/532-ExtractParts.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:532` |
+| `0x1008b333c` | `fcdlg::FCExtractPartsController::GetNameFromScore(FinString)` | method | `unknown_return_t` **slot** | `a1` **slots** | [532](../../source-files/532-ExtractParts.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:532` |
+| `0x1008b3728` | `fcdlg::FCExtractPartsController::GetFileNameEditText()` | method | `unknown_return_t` **slot** | none | [532](../../source-files/532-ExtractParts.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:532` |
+| `0x1008b3830` | `fcdlg::FCExtractPartsController::GeneratePartFile()` | method | `unknown_return_t` **slot** | none | [532](../../source-files/532-ExtractParts.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:532` |
+| `0x1008b3a48` | `fcdlg::FCExtractPartsController::SetStaffAttributes() const` | method | `unknown_return_t` **slot** | none | [532](../../source-files/532-ExtractParts.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:532` |
+| `0x1008b3afc` | `fcdlg::FCExtractPartsController::SavePartFile()` | method | `unknown_return_t` **slot** | none | [532](../../source-files/532-ExtractParts.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:532` |
+| `0x1008b4048` | `fcdlg::FCExtractPartsController::GetPartFileName()` | method | `unknown_return_t` **slot** | none | [532](../../source-files/532-ExtractParts.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:532` |
+| `0x1008b47c8` | `fcdlg::FCExtractPartsController::GetPartFirstStaffNum(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [532](../../source-files/532-ExtractParts.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:532` |
+| `0x1008b49e4` | `fcdlg::FCExtractPartsController::GetPartFirstSlotNum(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [532](../../source-files/532-ExtractParts.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:532` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `CLEFDEF`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 29, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 24 bytes (layout) | Objective-C type encoding ([record layout](../../../source-files/record-layouts.md#layout-CLEFDEF)) |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -46,38 +50,38 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100303134` | `CLEFDEF::Load(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [171](../../../source-files/171-HPPreferencesMarkup.cpp.md) |
-| `0x100303168` | `CLEFDEF::Save(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [171](../../../source-files/171-HPPreferencesMarkup.cpp.md) |
-| `0x100303180` | `CLEFDEF::SetToDefault(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [171](../../../source-files/171-HPPreferencesMarkup.cpp.md) |
-| `0x100303284` | `CLEFDEF::SetToSMuFLDefault(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [171](../../../source-files/171-HPPreferencesMarkup.cpp.md) |
-| `0x1003033d0` | `CLEFDEF::SetToLegacyDefault(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [171](../../../source-files/171-HPPreferencesMarkup.cpp.md) |
-| `0x10030351c` | `CLEFDEF::CreateDefaultTabClefShape(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [171](../../../source-files/171-HPPreferencesMarkup.cpp.md) |
-| `0x100303880` | `CLEFDEF::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [171](../../../source-files/171-HPPreferencesMarkup.cpp.md) |
-| `0x1003038d4` | `CLEFDEF::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [171](../../../source-files/171-HPPreferencesMarkup.cpp.md) |
-| `0x100303a38` | `CLEFDEF::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [171](../../../source-files/171-HPPreferencesMarkup.cpp.md) |
-| `0x100303b74` | `CLEFDEF::ReplaceShapes(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [171](../../../source-files/171-HPPreferencesMarkup.cpp.md) |
-| `0x100303ca0` | `CLEFDEF::SearchShapes(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [171](../../../source-files/171-HPPreferencesMarkup.cpp.md) |
-| `0x100303dac` | `CLEFDEF::ModifyShapes(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [171](../../../source-files/171-HPPreferencesMarkup.cpp.md) |
-| `0x100303ed8` | `CLEFDEF::DeleteShapes(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [171](../../../source-files/171-HPPreferencesMarkup.cpp.md) |
-| `0x100304004` | `CLEFDEF::LoadClefDefList(CLEFDEF*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [171](../../../source-files/171-HPPreferencesMarkup.cpp.md) |
-| `0x1003040b0` | `CLEFDEF::SaveClefDefList(CLEFDEF const*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [171](../../../source-files/171-HPPreferencesMarkup.cpp.md) |
-| `0x100304110` | `CLEFDEF::operator=(CLEFDEF_PreFin2012b34 const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [171](../../../source-files/171-HPPreferencesMarkup.cpp.md) |
-| `0x100304158` | `CLEFDEF::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [171](../../../source-files/171-HPPreferencesMarkup.cpp.md) |
-| `0x1003044c8` | `CLEFDEF::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [171](../../../source-files/171-HPPreferencesMarkup.cpp.md) |
-| `0x1006bf024` | `CLEFDEF::GetClefDefSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) |
-| `0x1006bf068` | `CLEFDEF::SetAdjust(CLEFDEF*, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) |
-| `0x1006bf094` | `CLEFDEF::SetClefChar(CLEFDEF*, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) |
-| `0x1006bf0c0` | `CLEFDEF::SetClefYDisp(CLEFDEF*, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) |
-| `0x1006bf0ec` | `CLEFDEF::SetBaseAdjust(CLEFDEF*, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) |
-| `0x1006bf118` | `CLEFDEF::SetShapeID(CLEFDEF*, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) |
-| `0x1006bf144` | `CLEFDEF::SetFont(CLEFDEF*, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) |
-| `0x1006bf14c` | `CLEFDEF::SetIsShape(CLEFDEF*, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) |
-| `0x1006bf15c` | `CLEFDEF::SetUseOwnFont(CLEFDEF*, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) |
-| `0x1006bf16c` | `CLEFDEF::SetScaleToStaffHeight(CLEFDEF*, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) |
-| `0x1006bf17c` | `CLEFDEF::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [401](../../../source-files/401-ClefOptions.cpp.md) |
-| `0x1006bf504` | `CLEFDEF::AddToMarkup(MarkupElement&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100303134` | `CLEFDEF::Load(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [171](../../../source-files/171-HPPreferencesMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:171` |
+| `0x100303168` | `CLEFDEF::Save(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [171](../../../source-files/171-HPPreferencesMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:171` |
+| `0x100303180` | `CLEFDEF::SetToDefault(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [171](../../../source-files/171-HPPreferencesMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:171` |
+| `0x100303284` | `CLEFDEF::SetToSMuFLDefault(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [171](../../../source-files/171-HPPreferencesMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:171` |
+| `0x1003033d0` | `CLEFDEF::SetToLegacyDefault(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [171](../../../source-files/171-HPPreferencesMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:171` |
+| `0x10030351c` | `CLEFDEF::CreateDefaultTabClefShape(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [171](../../../source-files/171-HPPreferencesMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:171` |
+| `0x100303880` | `CLEFDEF::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [171](../../../source-files/171-HPPreferencesMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:171` |
+| `0x1003038d4` | `CLEFDEF::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [171](../../../source-files/171-HPPreferencesMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:171` |
+| `0x100303a38` | `CLEFDEF::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [171](../../../source-files/171-HPPreferencesMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:171` |
+| `0x100303b74` | `CLEFDEF::ReplaceShapes(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [171](../../../source-files/171-HPPreferencesMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:171` |
+| `0x100303ca0` | `CLEFDEF::SearchShapes(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [171](../../../source-files/171-HPPreferencesMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:171` |
+| `0x100303dac` | `CLEFDEF::ModifyShapes(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [171](../../../source-files/171-HPPreferencesMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:171` |
+| `0x100303ed8` | `CLEFDEF::DeleteShapes(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [171](../../../source-files/171-HPPreferencesMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:171` |
+| `0x100304004` | `CLEFDEF::LoadClefDefList(CLEFDEF*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [171](../../../source-files/171-HPPreferencesMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:171` |
+| `0x1003040b0` | `CLEFDEF::SaveClefDefList(CLEFDEF const*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [171](../../../source-files/171-HPPreferencesMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:171` |
+| `0x100304110` | `CLEFDEF::operator=(CLEFDEF_PreFin2012b34 const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [171](../../../source-files/171-HPPreferencesMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:171` |
+| `0x100304158` | `CLEFDEF::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [171](../../../source-files/171-HPPreferencesMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:171` |
+| `0x1003044c8` | `CLEFDEF::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [171](../../../source-files/171-HPPreferencesMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:171` |
+| `0x1006bf024` | `CLEFDEF::GetClefDefSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:401` |
+| `0x1006bf068` | `CLEFDEF::SetAdjust(CLEFDEF*, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:401` |
+| `0x1006bf094` | `CLEFDEF::SetClefChar(CLEFDEF*, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:401` |
+| `0x1006bf0c0` | `CLEFDEF::SetClefYDisp(CLEFDEF*, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:401` |
+| `0x1006bf0ec` | `CLEFDEF::SetBaseAdjust(CLEFDEF*, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:401` |
+| `0x1006bf118` | `CLEFDEF::SetShapeID(CLEFDEF*, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:401` |
+| `0x1006bf144` | `CLEFDEF::SetFont(CLEFDEF*, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:401` |
+| `0x1006bf14c` | `CLEFDEF::SetIsShape(CLEFDEF*, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:401` |
+| `0x1006bf15c` | `CLEFDEF::SetUseOwnFont(CLEFDEF*, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:401` |
+| `0x1006bf16c` | `CLEFDEF::SetScaleToStaffHeight(CLEFDEF*, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:401` |
+| `0x1006bf17c` | `CLEFDEF::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [401](../../../source-files/401-ClefOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:401` |
+| `0x1006bf504` | `CLEFDEF::AddToMarkup(MarkupElement&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:401` |
 
 ## Static members
 

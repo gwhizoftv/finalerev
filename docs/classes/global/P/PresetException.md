@@ -1,10 +1,14 @@
 # `PresetException`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | constructor 2, destructor 2, method 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028ffd20`, 3 slots in its first group | decoded vtable |
 | Base classes | `std::runtime_error` (public) | typeinfo |
@@ -26,11 +30,11 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1007a6bf8` | `PresetException::PresetException(char const*, ENIGMA_ERROR)` | constructor | none | `a1`, `a2` **slots** | [462](../../../source-files/462-NotationMetadataMarkup.cpp.md) |
-| `0x1007a6bfc` | `PresetException::~PresetException()` | destructor | none | none | [462](../../../source-files/462-NotationMetadataMarkup.cpp.md) |
-| `0x1007a6ef8` | `PresetException::what() const` | method | `unknown_return_t` **slot** | none | [462](../../../source-files/462-NotationMetadataMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1007a6bf8` | `PresetException::PresetException(char const*, ENIGMA_ERROR)` | constructor | none | `a1`, `a2` **slots** | [462](../../../source-files/462-NotationMetadataMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:462` |
+| `0x1007a6bfc` | `PresetException::~PresetException()` | destructor | none | none | [462](../../../source-files/462-NotationMetadataMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:462` |
+| `0x1007a6ef8` | `PresetException::what() const` | method | `unknown_return_t` **slot** | none | [462](../../../source-files/462-NotationMetadataMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:462` |
 
 <a id="header"></a>
 

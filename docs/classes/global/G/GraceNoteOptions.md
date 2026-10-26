@@ -1,10 +1,14 @@
 # `GraceNoteOptions`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 19, constructor 1, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 32 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -35,29 +39,29 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1005abdcc` | `GraceNoteOptions::GraceNoteOptions(GraceNoteOptions const&)` | constructor | none | `a1` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) |
-| `0x1005abdf8` | `GraceNoteOptions::operator=(GraceNoteOptions const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) |
-| `0x1005abe1c` | `GraceNoteOptions::GetGraceNoteOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) |
-| `0x1005abe60` | `GraceNoteOptions::SetTabGracePerc(GraceNoteOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) |
-| `0x1005abe8c` | `GraceNoteOptions::SetGracePerc(GraceNoteOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) |
-| `0x1005abeb8` | `GraceNoteOptions::SetPlaybackDuration(GraceNoteOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) |
-| `0x1005abee4` | `GraceNoteOptions::SetGraceBackup(GraceNoteOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) |
-| `0x1005abf10` | `GraceNoteOptions::SetSlashFlaggedGraceNotes(GraceNoteOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) |
-| `0x1005abf1c` | `GraceNoteOptions::SetGraceSlashWidth(GraceNoteOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) |
-| `0x1005abf48` | `GraceNoteOptions::Load()` | method | `unknown_return_t` **slot** | none | [325](../../../source-files/325-GraceNoteOptions.cpp.md) |
-| `0x1005abf8c` | `GraceNoteOptions::Reset()` | method | `unknown_return_t` **slot** | none | [325](../../../source-files/325-GraceNoteOptions.cpp.md) |
-| `0x1005abff8` | `GraceNoteOptions::Save() const` | method | `unknown_return_t` **slot** | none | [325](../../../source-files/325-GraceNoteOptions.cpp.md) |
-| `0x1005ac044` | `GraceNoteOptions::InitializeLibIOList() const` | method | `unknown_return_t` **slot** | none | [325](../../../source-files/325-GraceNoteOptions.cpp.md) |
-| `0x1005ac1a8` | `GraceNoteOptions::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) |
-| `0x1005ac234` | `GraceNoteOptions::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) |
-| `0x1005ac2c0` | `GraceNoteOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) |
-| `0x1005ac3ac` | `GraceNoteOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) |
-| `0x1005ac4d4` | `GraceNoteOptions::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [325](../../../source-files/325-GraceNoteOptions.cpp.md) |
-| `0x1005ac760` | `GraceNoteOptions::CreateGraceNoteOptions(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) |
-| `0x1005ac93c` | `GraceNoteOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) |
-| `0x1005aca0c` | `GraceNoteOptions::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1005abdcc` | `GraceNoteOptions::GraceNoteOptions(GraceNoteOptions const&)` | constructor | none | `a1` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:325` |
+| `0x1005abdf8` | `GraceNoteOptions::operator=(GraceNoteOptions const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:325` |
+| `0x1005abe1c` | `GraceNoteOptions::GetGraceNoteOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:325` |
+| `0x1005abe60` | `GraceNoteOptions::SetTabGracePerc(GraceNoteOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:325` |
+| `0x1005abe8c` | `GraceNoteOptions::SetGracePerc(GraceNoteOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:325` |
+| `0x1005abeb8` | `GraceNoteOptions::SetPlaybackDuration(GraceNoteOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:325` |
+| `0x1005abee4` | `GraceNoteOptions::SetGraceBackup(GraceNoteOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:325` |
+| `0x1005abf10` | `GraceNoteOptions::SetSlashFlaggedGraceNotes(GraceNoteOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:325` |
+| `0x1005abf1c` | `GraceNoteOptions::SetGraceSlashWidth(GraceNoteOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:325` |
+| `0x1005abf48` | `GraceNoteOptions::Load()` | method | `unknown_return_t` **slot** | none | [325](../../../source-files/325-GraceNoteOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:325` |
+| `0x1005abf8c` | `GraceNoteOptions::Reset()` | method | `unknown_return_t` **slot** | none | [325](../../../source-files/325-GraceNoteOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:325` |
+| `0x1005abff8` | `GraceNoteOptions::Save() const` | method | `unknown_return_t` **slot** | none | [325](../../../source-files/325-GraceNoteOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:325` |
+| `0x1005ac044` | `GraceNoteOptions::InitializeLibIOList() const` | method | `unknown_return_t` **slot** | none | [325](../../../source-files/325-GraceNoteOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:325` |
+| `0x1005ac1a8` | `GraceNoteOptions::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:325` |
+| `0x1005ac234` | `GraceNoteOptions::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:325` |
+| `0x1005ac2c0` | `GraceNoteOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:325` |
+| `0x1005ac3ac` | `GraceNoteOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:325` |
+| `0x1005ac4d4` | `GraceNoteOptions::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [325](../../../source-files/325-GraceNoteOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:325` |
+| `0x1005ac760` | `GraceNoteOptions::CreateGraceNoteOptions(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:325` |
+| `0x1005ac93c` | `GraceNoteOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:325` |
+| `0x1005aca0c` | `GraceNoteOptions::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:325` |
 
 ## Static members
 

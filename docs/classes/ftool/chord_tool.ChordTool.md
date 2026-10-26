@@ -1,10 +1,14 @@
 # `ftool::chord_tool::ChordTool`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 31, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x10290c6f8`, 73 slots in its first group | decoded vtable |
 | Base classes | `ftool::FinaleTool` (public) | typeinfo |
@@ -96,40 +100,40 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10013ab50` | `ftool::chord_tool::ChordTool::~ChordTool()` | destructor | none | none | [72](../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100926eac` | `ftool::chord_tool::ChordTool::HasOpenEditText() const` | method | `unknown_return_t` **slot** | none | [558](../../source-files/558-ChordKeydown.cpp.md) |
-| `0x100926ecc` | `ftool::chord_tool::ChordTool::InsertText(__CFAttributedString const*, CFRange&, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [558](../../source-files/558-ChordKeydown.cpp.md) |
-| `0x100926f44` | `ftool::chord_tool::ChordTool::InsertText(__CFString const*, CFRange&, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [558](../../source-files/558-ChordKeydown.cpp.md) |
-| `0x10099fad8` | `ftool::chord_tool::ChordTool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [578](../../source-files/578-CHROTS.CPP.md) |
-| `0x1009a01e4` | `ftool::chord_tool::ChordTool::DoActivateAppHandler()` | method | `unknown_return_t` **slot** | none | [578](../../source-files/578-CHROTS.CPP.md) |
-| `0x1009a021c` | `ftool::chord_tool::ChordTool::DoKeyDownHandler(TM_KEYDOWN_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [578](../../source-files/578-CHROTS.CPP.md) |
-| `0x1009a0224` | `ftool::chord_tool::ChordTool::DoKeyDownSearchHandler(TM_KEYDOWN_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [578](../../source-files/578-CHROTS.CPP.md) |
-| `0x1009a022c` | `ftool::chord_tool::ChordTool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [578](../../source-files/578-CHROTS.CPP.md) |
-| `0x1009a0248` | `ftool::chord_tool::ChordTool::DoBaselineTrackPrepareHandler()` | method | `unknown_return_t` **slot** | none | [578](../../source-files/578-CHROTS.CPP.md) |
-| `0x1009a025c` | `ftool::chord_tool::ChordTool::DoBaselineTrackDoneHandler()` | method | `unknown_return_t` **slot** | none | [578](../../source-files/578-CHROTS.CPP.md) |
-| `0x1009a026c` | `ftool::chord_tool::ChordTool::DoRightMouseUpHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [578](../../source-files/578-CHROTS.CPP.md) |
-| `0x1009a0274` | `ftool::chord_tool::ChordTool::DoPostUpdateHandler()` | method | `unknown_return_t` **slot** | none | [578](../../source-files/578-CHROTS.CPP.md) |
-| `0x1009a028c` | `ftool::chord_tool::ChordTool::DoMenuHandler(TM_MENU_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [578](../../source-files/578-CHROTS.CPP.md) |
-| `0x1009a0294` | `ftool::chord_tool::ChordTool::DoSelectItemHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [578](../../source-files/578-CHROTS.CPP.md) |
-| `0x1009a02c8` | `ftool::chord_tool::ChordTool::DoDragItemPrepareHandler(TM_ITEM_DRAG_BEGIN_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [578](../../source-files/578-CHROTS.CPP.md) |
-| `0x1009a0664` | `ftool::chord_tool::ChordTool::DoDragItemHandler(TM_ITEM_DRAG_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [578](../../source-files/578-CHROTS.CPP.md) |
-| `0x1009a066c` | `ftool::chord_tool::ChordTool::DoDragItemDoneHandler(TM_ITEM_DRAG_END_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [578](../../source-files/578-CHROTS.CPP.md) |
-| `0x1009a0698` | `ftool::chord_tool::ChordTool::DoNudgeItemHandler(TM_ITEM_NUDGE_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [578](../../source-files/578-CHROTS.CPP.md) |
-| `0x1009a06fc` | `ftool::chord_tool::ChordTool::DoItemContextMenuDisplayHandler(TM_ITEM_CONTEXTMENU_DISPLAY_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [578](../../source-files/578-CHROTS.CPP.md) |
-| `0x1009a0794` | `ftool::chord_tool::ChordTool::DoItemContextMenuCommandHandler(TM_ITEM_CONTEXTMENU_COMMAND_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [578](../../source-files/578-CHROTS.CPP.md) |
-| `0x1009a081c` | `ftool::chord_tool::ChordTool::DoDeleteHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [578](../../source-files/578-CHROTS.CPP.md) |
-| `0x1009a0b48` | `ftool::chord_tool::ChordTool::DoClearHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [578](../../source-files/578-CHROTS.CPP.md) |
-| `0x1009a0d30` | `ftool::chord_tool::ChordTool::DoUpdateDoneHandler()` | method | `unknown_return_t` **slot** | none | [578](../../source-files/578-CHROTS.CPP.md) |
-| `0x1009a0dbc` | `ftool::chord_tool::ChordTool::DoScrollHandler(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [578](../../source-files/578-CHROTS.CPP.md) |
-| `0x1009a0df8` | `ftool::chord_tool::ChordTool::DoToolExitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [578](../../source-files/578-CHROTS.CPP.md) |
-| `0x1009a0ef0` | `ftool::chord_tool::ChordTool::DoLayerChangeDoneHandler(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [578](../../source-files/578-CHROTS.CPP.md) |
-| `0x1009a0f0c` | `ftool::chord_tool::ChordTool::DoTimerEventHandler(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [578](../../source-files/578-CHROTS.CPP.md) |
-| `0x1009a0f24` | `ftool::chord_tool::ChordTool::DoAdjustMenusHandler(EMENU const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [578](../../source-files/578-CHROTS.CPP.md) |
-| `0x1009a0f54` | `ftool::chord_tool::ChordTool::DoMenuGetStateHandler(TM_MENU_GET_STATE_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [578](../../source-files/578-CHROTS.CPP.md) |
-| `0x1009a0f60` | `ftool::chord_tool::ChordTool::DoSetCursorHandler(EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [578](../../source-files/578-CHROTS.CPP.md) |
-| `0x1009a0f68` | `ftool::chord_tool::ChordTool::DoMouseExitedWindowHandler()` | method | `unknown_return_t` **slot** | none | [578](../../source-files/578-CHROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10013ab50` | `ftool::chord_tool::ChordTool::~ChordTool()` | destructor | none | none | [72](../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../THIRD-PARTY.md#finale), [JUCE](../../THIRD-PARTY.md#juce), [TinyXML](../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x100926eac` | `ftool::chord_tool::ChordTool::HasOpenEditText() const` | method | `unknown_return_t` **slot** | none | [558](../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:558` |
+| `0x100926ecc` | `ftool::chord_tool::ChordTool::InsertText(__CFAttributedString const*, CFRange&, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [558](../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:558` |
+| `0x100926f44` | `ftool::chord_tool::ChordTool::InsertText(__CFString const*, CFRange&, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [558](../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:558` |
+| `0x10099fad8` | `ftool::chord_tool::ChordTool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [578](../../source-files/578-CHROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:578` |
+| `0x1009a01e4` | `ftool::chord_tool::ChordTool::DoActivateAppHandler()` | method | `unknown_return_t` **slot** | none | [578](../../source-files/578-CHROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:578` |
+| `0x1009a021c` | `ftool::chord_tool::ChordTool::DoKeyDownHandler(TM_KEYDOWN_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [578](../../source-files/578-CHROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:578` |
+| `0x1009a0224` | `ftool::chord_tool::ChordTool::DoKeyDownSearchHandler(TM_KEYDOWN_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [578](../../source-files/578-CHROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:578` |
+| `0x1009a022c` | `ftool::chord_tool::ChordTool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [578](../../source-files/578-CHROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:578` |
+| `0x1009a0248` | `ftool::chord_tool::ChordTool::DoBaselineTrackPrepareHandler()` | method | `unknown_return_t` **slot** | none | [578](../../source-files/578-CHROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:578` |
+| `0x1009a025c` | `ftool::chord_tool::ChordTool::DoBaselineTrackDoneHandler()` | method | `unknown_return_t` **slot** | none | [578](../../source-files/578-CHROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:578` |
+| `0x1009a026c` | `ftool::chord_tool::ChordTool::DoRightMouseUpHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [578](../../source-files/578-CHROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:578` |
+| `0x1009a0274` | `ftool::chord_tool::ChordTool::DoPostUpdateHandler()` | method | `unknown_return_t` **slot** | none | [578](../../source-files/578-CHROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:578` |
+| `0x1009a028c` | `ftool::chord_tool::ChordTool::DoMenuHandler(TM_MENU_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [578](../../source-files/578-CHROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:578` |
+| `0x1009a0294` | `ftool::chord_tool::ChordTool::DoSelectItemHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [578](../../source-files/578-CHROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:578` |
+| `0x1009a02c8` | `ftool::chord_tool::ChordTool::DoDragItemPrepareHandler(TM_ITEM_DRAG_BEGIN_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [578](../../source-files/578-CHROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:578` |
+| `0x1009a0664` | `ftool::chord_tool::ChordTool::DoDragItemHandler(TM_ITEM_DRAG_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [578](../../source-files/578-CHROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:578` |
+| `0x1009a066c` | `ftool::chord_tool::ChordTool::DoDragItemDoneHandler(TM_ITEM_DRAG_END_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [578](../../source-files/578-CHROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:578` |
+| `0x1009a0698` | `ftool::chord_tool::ChordTool::DoNudgeItemHandler(TM_ITEM_NUDGE_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [578](../../source-files/578-CHROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:578` |
+| `0x1009a06fc` | `ftool::chord_tool::ChordTool::DoItemContextMenuDisplayHandler(TM_ITEM_CONTEXTMENU_DISPLAY_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [578](../../source-files/578-CHROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:578` |
+| `0x1009a0794` | `ftool::chord_tool::ChordTool::DoItemContextMenuCommandHandler(TM_ITEM_CONTEXTMENU_COMMAND_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [578](../../source-files/578-CHROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:578` |
+| `0x1009a081c` | `ftool::chord_tool::ChordTool::DoDeleteHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [578](../../source-files/578-CHROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:578` |
+| `0x1009a0b48` | `ftool::chord_tool::ChordTool::DoClearHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [578](../../source-files/578-CHROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:578` |
+| `0x1009a0d30` | `ftool::chord_tool::ChordTool::DoUpdateDoneHandler()` | method | `unknown_return_t` **slot** | none | [578](../../source-files/578-CHROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:578` |
+| `0x1009a0dbc` | `ftool::chord_tool::ChordTool::DoScrollHandler(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [578](../../source-files/578-CHROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:578` |
+| `0x1009a0df8` | `ftool::chord_tool::ChordTool::DoToolExitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [578](../../source-files/578-CHROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:578` |
+| `0x1009a0ef0` | `ftool::chord_tool::ChordTool::DoLayerChangeDoneHandler(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [578](../../source-files/578-CHROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:578` |
+| `0x1009a0f0c` | `ftool::chord_tool::ChordTool::DoTimerEventHandler(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [578](../../source-files/578-CHROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:578` |
+| `0x1009a0f24` | `ftool::chord_tool::ChordTool::DoAdjustMenusHandler(EMENU const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [578](../../source-files/578-CHROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:578` |
+| `0x1009a0f54` | `ftool::chord_tool::ChordTool::DoMenuGetStateHandler(TM_MENU_GET_STATE_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [578](../../source-files/578-CHROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:578` |
+| `0x1009a0f60` | `ftool::chord_tool::ChordTool::DoSetCursorHandler(EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [578](../../source-files/578-CHROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:578` |
+| `0x1009a0f68` | `ftool::chord_tool::ChordTool::DoMouseExitedWindowHandler()` | method | `unknown_return_t` **slot** | none | [578](../../source-files/578-CHROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:578` |
 
 ## Static members
 

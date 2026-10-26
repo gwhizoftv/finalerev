@@ -1,10 +1,14 @@
 # `edraw::IMTREPORT`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 12, constructor 3, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 632 bytes (exact) | `std::vector<edraw::IMTREPORT>` holds `SIZE_MAX / 632` |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -32,23 +36,23 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1003695a4` | `edraw::IMTREPORT::IterateAllMeasEntryReports(std::__1::vector<edraw::EPageMgr*, std::__1::allocator<edraw::EPageMgr*>> const&, bool (*)(edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool, void*), void*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [204](../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x100369674` | `edraw::IMTREPORT::IterateMeasEntryReports(short, short, short, short, bool, bool, bool, bool (*)(edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool, void*), void*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9` **slots** | [204](../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x1003697f0` | `edraw::IMTREPORT::IsValidEntryReport(edraw::ENTREPORT const&, short, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [204](../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x10036984c` | `edraw::IMTREPORT::IterateMeasEntryReports(short, short, short, short, bool, bool, bool, bool (*)(edraw::ENTREPORT&, edraw::IMTREPORT&, short, short, bool, void*), void*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9` **slots** | [204](../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x1003699c8` | `edraw::IMTREPORT::IterateMeasEntryReports(short, short, short, short, bool, bool, bool, IterateEntryRptFunctor&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8` **slots** | [204](../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x100369b64` | `edraw::IMTREPORT::IterateMeasEntryReportsConst(short, short, short, short, bool, bool, bool, std::__1::function<bool (edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)>&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8` **slots** | [204](../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x100369d24` | `edraw::IMTREPORT::FindEntryReportConst(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [204](../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x100369d2c` | `edraw::IMTREPORT::FindEntryReport(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [204](../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x100369d34` | `edraw::IMTREPORT::GetEntryEDUsInMeasure(ATTACH_POINT_LIST&, edraw::IMTREPORT const*, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [204](../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x100369d88` | `edraw::IMTREPORT::GetEntryEDUsInMeasure(ATTACH_POINT_LIST&, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [204](../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x10036b0cc` | `edraw::IMTREPORT::IMTREPORT(edraw::IMTREPORT const&)` | constructor | none | `a1` **slots** | [204](../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x10036b14c` | `edraw::IMTREPORT::BuildOffScreenIMT(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [204](../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x10036b428` | `edraw::IMTREPORT::ShouldIterateMeasEntryReportsInRegularIMTTable(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [204](../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x1007f641c` | `edraw::IMTREPORT::~IMTREPORT()` | destructor | none | none | [482](../../source-files/482-EPageMgr.cpp.md) |
-| `0x1007f6784` | `edraw::IMTREPORT::IMTREPORT()` | constructor | none | none | [482](../../source-files/482-EPageMgr.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1003695a4` | `edraw::IMTREPORT::IterateAllMeasEntryReports(std::__1::vector<edraw::EPageMgr*, std::__1::allocator<edraw::EPageMgr*>> const&, bool (*)(edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool, void*), void*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [204](../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x100369674` | `edraw::IMTREPORT::IterateMeasEntryReports(short, short, short, short, bool, bool, bool, bool (*)(edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool, void*), void*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9` **slots** | [204](../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x1003697f0` | `edraw::IMTREPORT::IsValidEntryReport(edraw::ENTREPORT const&, short, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [204](../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036984c` | `edraw::IMTREPORT::IterateMeasEntryReports(short, short, short, short, bool, bool, bool, bool (*)(edraw::ENTREPORT&, edraw::IMTREPORT&, short, short, bool, void*), void*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9` **slots** | [204](../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x1003699c8` | `edraw::IMTREPORT::IterateMeasEntryReports(short, short, short, short, bool, bool, bool, IterateEntryRptFunctor&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8` **slots** | [204](../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x100369b64` | `edraw::IMTREPORT::IterateMeasEntryReportsConst(short, short, short, short, bool, bool, bool, std::__1::function<bool (edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)>&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8` **slots** | [204](../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x100369d24` | `edraw::IMTREPORT::FindEntryReportConst(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [204](../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x100369d2c` | `edraw::IMTREPORT::FindEntryReport(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [204](../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x100369d34` | `edraw::IMTREPORT::GetEntryEDUsInMeasure(ATTACH_POINT_LIST&, edraw::IMTREPORT const*, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [204](../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x100369d88` | `edraw::IMTREPORT::GetEntryEDUsInMeasure(ATTACH_POINT_LIST&, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [204](../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036b0cc` | `edraw::IMTREPORT::IMTREPORT(edraw::IMTREPORT const&)` | constructor | none | `a1` **slots** | [204](../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036b14c` | `edraw::IMTREPORT::BuildOffScreenIMT(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [204](../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036b428` | `edraw::IMTREPORT::ShouldIterateMeasEntryReportsInRegularIMTTable(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [204](../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x1007f641c` | `edraw::IMTREPORT::~IMTREPORT()` | destructor | none | none | [482](../../source-files/482-EPageMgr.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:482` |
+| `0x1007f6784` | `edraw::IMTREPORT::IMTREPORT()` | constructor | none | none | [482](../../source-files/482-EPageMgr.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:482` |
 
 <a id="header"></a>
 

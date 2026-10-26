@@ -1,10 +1,14 @@
 # `FCCommandShortcut`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 4, constructor 3, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 12 bytes (exact) | `std::vector<FCCommandShortcut>` holds `SIZE_MAX / 12` |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -29,15 +33,15 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10030afb8` | `FCCommandShortcut::FCCommandShortcut(TM_KEYDOWN_DATA const&)` | constructor | none | `a1` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) |
-| `0x10030b01c` | `FCCommandShortcut::GetVirtualKeyFromKeyCode(char)` | method | `unknown_return_t` **slot** | `a1` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) |
-| `0x10030b044` | `FCCommandShortcut::FCCommandShortcut(FCCommandShortcut const&)` | constructor | none | `a1` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) |
-| `0x10030b070` | `FCCommandShortcut::operator=(FCCommandShortcut const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) |
-| `0x10030b0b8` | `FCCommandShortcut::KeystrokeString(FinUString&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) |
-| `0x10030b570` | `FCCommandShortcut::GetKeyCodeFromVirtualKey(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) |
-| `0x10030d604` | `FCCommandShortcut::MacSetMenuItemKeyShort(EMENU, unsigned short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10030afb8` | `FCCommandShortcut::FCCommandShortcut(TM_KEYDOWN_DATA const&)` | constructor | none | `a1` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:172` |
+| `0x10030b01c` | `FCCommandShortcut::GetVirtualKeyFromKeyCode(char)` | method | `unknown_return_t` **slot** | `a1` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:172` |
+| `0x10030b044` | `FCCommandShortcut::FCCommandShortcut(FCCommandShortcut const&)` | constructor | none | `a1` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:172` |
+| `0x10030b070` | `FCCommandShortcut::operator=(FCCommandShortcut const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:172` |
+| `0x10030b0b8` | `FCCommandShortcut::KeystrokeString(FinUString&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:172` |
+| `0x10030b570` | `FCCommandShortcut::GetKeyCodeFromVirtualKey(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:172` |
+| `0x10030d604` | `FCCommandShortcut::MacSetMenuItemKeyShort(EMENU, unsigned short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:172` |
 
 <a id="header"></a>
 

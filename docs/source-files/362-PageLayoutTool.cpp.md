@@ -1,5 +1,7 @@
 # PageLayoutTool.cpp
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 362 of 635 · previous: [ApplyHumanPlayback.cpp](361-ApplyHumanPlayback.cpp.md) · next: [PlogueEngineGoverness.cpp](363-PlogueEngineGoverness.cpp.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 82 (83 names) |
 | Static initializer | `__GLOBAL__sub_I_PageLayoutTool.cpp` at `0x100634bc4`, 572 bytes |
 | Types | static initializer 1, constructor 4, destructor 1, method 24, operator 3, namespace function 1, C++ function 38, C function 8, library 2 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 114 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 60, file-local 22 |
 | Main owners | (unqualified) 47, `ftool::PageLayoutTool` 14, `SpeedyTgraf` 10, `PAGESPEC_AUXDATA` 3, `LayoutDragger` 2 |
 | Cold parts at the end of the code | 32 (1,152 bytes) |
@@ -22,129 +26,129 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x10062d3a0` | 32 | constructor | hidden | `SpeedyTgraf::SpeedyTgraf()` | none (constructor) | none |
-| `0x10062d3c0` | 32 | constructor | hidden | `SpeedyTgraf::SpeedyTgraf(char const*)` | none (constructor) | 1. `char const*` |
-| `0x10062d3e0` | 56 | destructor | hidden | `SpeedyTgraf::~SpeedyTgraf()` | none (destructor) | none |
-| `0x10062d418` | 52 | method | hidden | `SpeedyTgraf::Reset()` | — | none |
-| `0x10062d44c` | 1,664 | method | hidden | `SpeedyTgraf::DrawTopLayer(short, short, short, double)` | — | 1. `short`<br>2. `short`<br>3. `short`<br>4. `double` |
-| `0x10062dacc` | 1,376 | C++ function | file-local | `PrepSpeedyTgrafForDrawing(TGRAF&, short, short, short, bool, EKeySig&, TIMESIG&)` | — | 1. `TGRAF&`<br>2. `short`<br>3. `short`<br>4. `short`<br>5. `bool`<br>6. `EKeySig&`<br>7. `TIMESIG&` (layout: [TIMESIG](record-layouts.md#layout-TIMESIG)) |
-| `0x10062e02c` | 1,328 | method | hidden | `SpeedyTgraf::DrawOtherLayers(short, short, short, double, EHRECT const&)` | — | 1. `short`<br>2. `short`<br>3. `short`<br>4. `double`<br>5. `EHRECT const&` (layout: [EHRECT](record-layouts.md#layout-EHRECT)) |
-| `0x10062e55c` | 900 | method | hidden | `SpeedyTgraf::LoadLayers(short, short, EKeySig const&, EKeySig const&, TIMESIG const&, double, bool)` | — | 1. `short`<br>2. `short`<br>3. `EKeySig const&`<br>4. `EKeySig const&`<br>5. `TIMESIG const&` (layout: [TIMESIG](record-layouts.md#layout-TIMESIG))<br>6. `double`<br>7. `bool` |
-| `0x10062e8e0` | 324 | method | hidden | `SpeedyTgraf::GetCurrentSpeedyEntry()` | — | none |
-| `0x10062ea24` | 236 | method | hidden | `SpeedyTgraf::GetCurrentSpeedyNote()` | — | none |
-| `0x10062eb10` | 452 | method | hidden | `SpeedyTgraf::GetLastSpeedyEntry()` | — | none |
-| `0x10062ecd4` | 168 | constructor | hidden | `STGRAF::STGRAF(char const*)` | none (constructor) | 1. `char const*` |
-| `0x10062ed7c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
-| `0x10062ed8c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
-| `0x10062ed9c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
-| `0x10062eda4` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
-| `0x10062edac` | 12 | C++ function | hidden | `GetSysEditDlgShowing()` | — | none |
-| `0x10062edb8` | 12 | C++ function | hidden | `SetSysEditDlgShowing(bool)` | — | 1. `bool` |
-| `0x10062edc4` | 12 | C++ function | hidden | `GetPageEditDlgShowing()` | — | none |
-| `0x10062edd0` | 12 | C++ function | hidden | `SetPageEditDlgShowing(bool)` | — | 1. `bool` |
-| `0x10062eddc` | 44 | C++ function | hidden | `GetUpdatePageFormatForScore()` | — | none |
-| `0x10062ee08` | 12 | C++ function | hidden | `SetUpdatePageFormatForScore(bool)` | — | 1. `bool` |
-| `0x10062ee14` | 12 | C++ function | hidden | `GetModeIsPageLayout()` | — | none |
-| `0x10062ee20` | 40 | library | file-local | `std::__1::map<short, int, std::__1::less<short>, std::__1::allocator<std::__1::pair<short const, int>>>::~map()` | — | none |
-| `0x10062ee48` | 192 | C++ function | hidden | `SetPageLayoutSystems(short, short, short, int, bool)` | — | 1. `short`<br>2. `short`<br>3. `short`<br>4. `int`<br>5. `bool` |
-| `0x10062ef08` | 84 | C++ function | hidden | `GetNextSysOffset(short)` | — | 1. `short` |
-| `0x10062ef5c` | 356 | method | hidden | `ftool::PageLayoutTool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` | — | 1. `ftool::TOOL_INIT_MODE` |
-| `0x10062f0c0` | 412 | C++ function | file-local | `UpdatePageLayoutHandles(bool)` | — | 1. `bool` |
-| `0x10062f25c` | 12 | C++ function | hidden | `SetAdjustSystemStart(short)` | — | 1. `short` |
-| `0x10062f268` | 12 | C++ function | hidden | `SetAdjustSystemEnd(short)` | — | 1. `short` |
-| `0x10062f274` | 1,552 | method | hidden | `ftool::PageLayoutTool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` | — | 1. `TM_MOUSECLICK_DATA const&` (layout: [TM_MOUSECLICK_DATA](record-layouts.md#layout-TM_MOUSECLICK_DATA)) |
-| `0x10062f884` | 8 | method | hidden | `ftool::PageLayoutTool::DoMenuHandler(TM_MENU_DATA const&)` | — | 1. `TM_MENU_DATA const&` |
-| `0x10062f88c` | 3,736 | C++ function | file-local | `PL_MenuCommand(TM_MENU_DATA const&)` | — | 1. `TM_MENU_DATA const&` |
-| `0x100630724` | 384 | method | hidden | `ftool::PageLayoutTool::DoToolExitHandler(ftool::TOOL_INIT_MODE)` | — | 1. `ftool::TOOL_INIT_MODE` |
-| `0x1006308a4` | 48 | method | hidden | `ftool::PageLayoutTool::DoUpdateDoneHandler()` | — | none |
-| `0x1006308d4` | 1,008 | method | hidden | `ftool::PageLayoutTool::DoKeyDownHandler(TM_KEYDOWN_DATA const&)` | — | 1. `TM_KEYDOWN_DATA const&` |
-| `0x100630cc4` | 1,128 | method | hidden | `ftool::PageLayoutTool::DoRightMouseUpHandler(TM_MOUSECLICK_DATA const&)` | — | 1. `TM_MOUSECLICK_DATA const&` (layout: [TM_MOUSECLICK_DATA](record-layouts.md#layout-TM_MOUSECLICK_DATA)) |
-| `0x10063112c` | 1,296 | method | hidden | `ftool::PageLayoutTool::DoAdjustMenusHandler(EMENU const&)` | — | 1. `EMENU const&` (layout: [EMENU](record-layouts.md#layout-EMENU)) |
-| `0x10063163c` | 40 | method | hidden | `ftool::PageLayoutTool::DoMenuGetStateHandler(TM_MENU_GET_STATE_DATA&)` | — | 1. `TM_MENU_GET_STATE_DATA&` |
-| `0x100631664` | 20 | method | hidden | `ftool::PageLayoutTool::DoAltToolInitHandler()` | — | none |
-| `0x100631678` | 16 | method | hidden | `ftool::PageLayoutTool::DoAltToolExitHandler()` | — | none |
-| `0x100631688` | 156 | method | hidden | `ftool::PageLayoutTool::DoViewPercChangeDoneHandler(short)` | — | 1. `short` |
-| `0x100631724` | 24 | method | hidden | `ftool::PageLayoutTool::DoUndoDoneHandler(edb::DocUndoInfo const&)` | — | 1. `edb::DocUndoInfo const&` |
-| `0x10063173c` | 60 | namespace function | file-local | `ftool::UpdatePageLayoutDialogs()` | — | none |
-| `0x100631778` | 24 | method | hidden | `ftool::PageLayoutTool::DoUnitsChangedHandler()` | — | none |
-| `0x100631790` | 1,104 | method | hidden | `LayoutDragger::UpdateTrackMouseCallback()` | — | none |
-| `0x100631be0` | 2,524 | C++ function | file-local | `AlterPageLayoutSel(int, int, bool, short)` | — | 1. `int`<br>2. `int`<br>3. `bool`<br>4. `short` |
-| `0x1006325bc` | 248 | C++ function | file-local | `DrawRectSysMove(EDC, EHRECT const&)` | — | 1. `EDC` (layout: [EDC](record-layouts.md#layout-EDC))<br>2. `EHRECT const&` (layout: [EHRECT](record-layouts.md#layout-EHRECT)) |
-| `0x1006326b4` | 888 | C++ function | file-local | `MoveSystemRect(int, int, short)` | — | 1. `int`<br>2. `int`<br>3. `short` |
-| `0x100632a2c` | 1,312 | C++ function | hidden | `SpaceSystemsEvenly(short, short, short, bool, bool, bool, bool)` | — | 1. `short`<br>2. `short`<br>3. `short`<br>4. `bool`<br>5. `bool`<br>6. `bool`<br>7. `bool` |
-| `0x100632f4c` | 1,964 | C++ function | hidden | `InsertSystems()` | — | none |
-| `0x1006336f8` | 416 | C++ function | hidden | `SpaceSystemsEvenlyDlg()` | — | none |
-| `0x100633898` | 568 | C++ function | hidden | `SetNumberSystemsPerPage(short, short, short, bool)` | — | 1. `short`<br>2. `short`<br>3. `short`<br>4. `bool` |
-| `0x100633ad0` | 1,484 | C++ function | hidden | `DeleteSystems(short, short, bool, bool)` | — | 1. `short`<br>2. `short`<br>3. `bool`<br>4. `bool` |
-| `0x10063409c` | 12 | C++ function | hidden | `GetAdjustSystemStart()` | — | none |
-| `0x1006340a8` | 360 | C++ function | hidden | `UpdateSelectedSystemHandles(bool)` | — | 1. `bool` |
-| `0x100634210` | 12 | C++ function | hidden | `GetAdjustSystemEnd()` | — | none |
-| `0x10063421c` | 200 | C++ function | file-local | `GetLastSystemForPage(short, short)` | — | 1. `short`<br>2. `short` |
-| `0x1006342e4` | 12 | C++ function | hidden | `GetAdjustPageStart()` | — | none |
-| `0x1006342f0` | 12 | C++ function | hidden | `SetAdjustPageStart(short)` | — | 1. `short` |
-| `0x1006342fc` | 12 | C++ function | hidden | `GetAdjustPageEnd()` | — | none |
-| `0x100634308` | 12 | C++ function | hidden | `SetAdjustPageEnd(short)` | — | 1. `short` |
-| `0x100634314` | 12 | C++ function | hidden | `GetAdjustPageMode()` | — | none |
-| `0x100634320` | 12 | C++ function | hidden | `SetAdjustPageMode(int)` | — | 1. `int` |
-| `0x10063432c` | 12 | C++ function | hidden | `GetApplyChangesToDefaultPageFormat()` | — | none |
-| `0x100634338` | 12 | C++ function | hidden | `SetApplyChangesToDefaultPageFormat(bool)` | — | 1. `bool` |
-| `0x100634344` | 144 | C++ function | file-local | `IsPageBreakSelected()` | — | none |
-| `0x1006343d4` | 156 | C++ function | file-local | `AddSystemToSelectedRange(short, bool, bool)` | — | 1. `short`<br>2. `bool`<br>3. `bool` |
-| `0x100634470` | 272 | C++ function | file-local | `UpdateSelectedRange()` | — | none |
-| `0x100634580` | 184 | constructor | hidden | `LayoutDragger::LayoutDragger(ECNTL, PAGELAYOUT_ON_SCORE_STUFF*)` | none (constructor) | 1. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL))<br>2. `PAGELAYOUT_ON_SCORE_STUFF*` |
-| `0x100634638` | 856 | C++ function | file-local | `RemoveManualPositioning()` | — | none |
-| `0x100634990` | 60 | method | hidden | `PAGESPEC_AUXDATA::Clone() const` | — | none<br>qualifier `const` |
-| `0x1006349cc` | 84 | operator | hidden | `PAGESPEC_AUXDATA::operator=(SelectionHandleAuxData const&)` | — | 1. `SelectionHandleAuxData const&` |
-| `0x100634a20` | 20 | operator | hidden | `PAGESPEC_AUXDATA::operator=(PAGESPEC_AUXDATA const&)`<br>also `STAFFSYSTEM_AUXDATA::operator=(STAFFSYSTEM_AUXDATA const&)` | — | 1. `PAGESPEC_AUXDATA const&` |
-| `0x100634a34` | 60 | method | hidden | `STAFFSYSTEM_AUXDATA::Clone() const` | — | none<br>qualifier `const` |
-| `0x100634a70` | 84 | operator | hidden | `STAFFSYSTEM_AUXDATA::operator=(SelectionHandleAuxData const&)` | — | 1. `SelectionHandleAuxData const&` |
-| `0x100634ac4` | 208 | library | hidden | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<short, int>, std::__1::__tree_node<std::__1::__value_type<short, int>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<short, int>, std::__1::__map_value_compare<short, std::__1::__value_type<short, int>, std::__1::less<short>, true>, std::__1::allocator<std::__1::__value_type<short, int>>>::__emplace_unique_key_args<short, std::__1::pair<short, int>>(short const&, std::__1::pair<short, int>&&)` | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<short, int>, std::__1::__tree_node<std::__1::__value_type<short, int>, void*>*, long>, bool>` | 1. `short const&`<br>2. `std::__1::pair<short, int>&&` |
-| `0x100634b94` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
-| `0x100634ba4` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
-| `0x100634bb4` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
-| `0x100634bbc` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
-| `0x100634bc4` | 572 | static initializer | file-local | `__GLOBAL__sub_I_PageLayoutTool.cpp` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10062d3a0` | 32 | constructor | hidden | `SpeedyTgraf::SpeedyTgraf()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x10062d3c0` | 32 | constructor | hidden | `SpeedyTgraf::SpeedyTgraf(char const*)` | none (constructor) | 1. `char const*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x10062d3e0` | 56 | destructor | hidden | `SpeedyTgraf::~SpeedyTgraf()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x10062d418` | 52 | method | hidden | `SpeedyTgraf::Reset()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x10062d44c` | 1,664 | method | hidden | `SpeedyTgraf::DrawTopLayer(short, short, short, double)` | — | 1. `short`<br>2. `short`<br>3. `short`<br>4. `double` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x10062dacc` | 1,376 | C++ function | file-local | `PrepSpeedyTgrafForDrawing(TGRAF&, short, short, short, bool, EKeySig&, TIMESIG&)` | — | 1. `TGRAF&`<br>2. `short`<br>3. `short`<br>4. `short`<br>5. `bool`<br>6. `EKeySig&`<br>7. `TIMESIG&` (layout: [TIMESIG](record-layouts.md#layout-TIMESIG)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x10062e02c` | 1,328 | method | hidden | `SpeedyTgraf::DrawOtherLayers(short, short, short, double, EHRECT const&)` | — | 1. `short`<br>2. `short`<br>3. `short`<br>4. `double`<br>5. `EHRECT const&` (layout: [EHRECT](record-layouts.md#layout-EHRECT)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x10062e55c` | 900 | method | hidden | `SpeedyTgraf::LoadLayers(short, short, EKeySig const&, EKeySig const&, TIMESIG const&, double, bool)` | — | 1. `short`<br>2. `short`<br>3. `EKeySig const&`<br>4. `EKeySig const&`<br>5. `TIMESIG const&` (layout: [TIMESIG](record-layouts.md#layout-TIMESIG))<br>6. `double`<br>7. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x10062e8e0` | 324 | method | hidden | `SpeedyTgraf::GetCurrentSpeedyEntry()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x10062ea24` | 236 | method | hidden | `SpeedyTgraf::GetCurrentSpeedyNote()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x10062eb10` | 452 | method | hidden | `SpeedyTgraf::GetLastSpeedyEntry()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x10062ecd4` | 168 | constructor | hidden | `STGRAF::STGRAF(char const*)` | none (constructor) | 1. `char const*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x10062ed7c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x10062ed8c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x10062ed9c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x10062eda4` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x10062edac` | 12 | C++ function | hidden | `GetSysEditDlgShowing()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x10062edb8` | 12 | C++ function | hidden | `SetSysEditDlgShowing(bool)` | — | 1. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x10062edc4` | 12 | C++ function | hidden | `GetPageEditDlgShowing()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x10062edd0` | 12 | C++ function | hidden | `SetPageEditDlgShowing(bool)` | — | 1. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x10062eddc` | 44 | C++ function | hidden | `GetUpdatePageFormatForScore()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x10062ee08` | 12 | C++ function | hidden | `SetUpdatePageFormatForScore(bool)` | — | 1. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x10062ee14` | 12 | C++ function | hidden | `GetModeIsPageLayout()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x10062ee20` | 40 | library | file-local | `std::__1::map<short, int, std::__1::less<short>, std::__1::allocator<std::__1::pair<short const, int>>>::~map()` | — | none | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x10062ee48` | 192 | C++ function | hidden | `SetPageLayoutSystems(short, short, short, int, bool)` | — | 1. `short`<br>2. `short`<br>3. `short`<br>4. `int`<br>5. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x10062ef08` | 84 | C++ function | hidden | `GetNextSysOffset(short)` | — | 1. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x10062ef5c` | 356 | method | hidden | `ftool::PageLayoutTool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` | — | 1. `ftool::TOOL_INIT_MODE` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x10062f0c0` | 412 | C++ function | file-local | `UpdatePageLayoutHandles(bool)` | — | 1. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x10062f25c` | 12 | C++ function | hidden | `SetAdjustSystemStart(short)` | — | 1. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x10062f268` | 12 | C++ function | hidden | `SetAdjustSystemEnd(short)` | — | 1. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x10062f274` | 1,552 | method | hidden | `ftool::PageLayoutTool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` | — | 1. `TM_MOUSECLICK_DATA const&` (layout: [TM_MOUSECLICK_DATA](record-layouts.md#layout-TM_MOUSECLICK_DATA)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x10062f884` | 8 | method | hidden | `ftool::PageLayoutTool::DoMenuHandler(TM_MENU_DATA const&)` | — | 1. `TM_MENU_DATA const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x10062f88c` | 3,736 | C++ function | file-local | `PL_MenuCommand(TM_MENU_DATA const&)` | — | 1. `TM_MENU_DATA const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x100630724` | 384 | method | hidden | `ftool::PageLayoutTool::DoToolExitHandler(ftool::TOOL_INIT_MODE)` | — | 1. `ftool::TOOL_INIT_MODE` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x1006308a4` | 48 | method | hidden | `ftool::PageLayoutTool::DoUpdateDoneHandler()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x1006308d4` | 1,008 | method | hidden | `ftool::PageLayoutTool::DoKeyDownHandler(TM_KEYDOWN_DATA const&)` | — | 1. `TM_KEYDOWN_DATA const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x100630cc4` | 1,128 | method | hidden | `ftool::PageLayoutTool::DoRightMouseUpHandler(TM_MOUSECLICK_DATA const&)` | — | 1. `TM_MOUSECLICK_DATA const&` (layout: [TM_MOUSECLICK_DATA](record-layouts.md#layout-TM_MOUSECLICK_DATA)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x10063112c` | 1,296 | method | hidden | `ftool::PageLayoutTool::DoAdjustMenusHandler(EMENU const&)` | — | 1. `EMENU const&` (layout: [EMENU](record-layouts.md#layout-EMENU)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x10063163c` | 40 | method | hidden | `ftool::PageLayoutTool::DoMenuGetStateHandler(TM_MENU_GET_STATE_DATA&)` | — | 1. `TM_MENU_GET_STATE_DATA&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x100631664` | 20 | method | hidden | `ftool::PageLayoutTool::DoAltToolInitHandler()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x100631678` | 16 | method | hidden | `ftool::PageLayoutTool::DoAltToolExitHandler()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x100631688` | 156 | method | hidden | `ftool::PageLayoutTool::DoViewPercChangeDoneHandler(short)` | — | 1. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x100631724` | 24 | method | hidden | `ftool::PageLayoutTool::DoUndoDoneHandler(edb::DocUndoInfo const&)` | — | 1. `edb::DocUndoInfo const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x10063173c` | 60 | namespace function | file-local | `ftool::UpdatePageLayoutDialogs()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x100631778` | 24 | method | hidden | `ftool::PageLayoutTool::DoUnitsChangedHandler()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x100631790` | 1,104 | method | hidden | `LayoutDragger::UpdateTrackMouseCallback()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x100631be0` | 2,524 | C++ function | file-local | `AlterPageLayoutSel(int, int, bool, short)` | — | 1. `int`<br>2. `int`<br>3. `bool`<br>4. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x1006325bc` | 248 | C++ function | file-local | `DrawRectSysMove(EDC, EHRECT const&)` | — | 1. `EDC` (layout: [EDC](record-layouts.md#layout-EDC))<br>2. `EHRECT const&` (layout: [EHRECT](record-layouts.md#layout-EHRECT)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x1006326b4` | 888 | C++ function | file-local | `MoveSystemRect(int, int, short)` | — | 1. `int`<br>2. `int`<br>3. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x100632a2c` | 1,312 | C++ function | hidden | `SpaceSystemsEvenly(short, short, short, bool, bool, bool, bool)` | — | 1. `short`<br>2. `short`<br>3. `short`<br>4. `bool`<br>5. `bool`<br>6. `bool`<br>7. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x100632f4c` | 1,964 | C++ function | hidden | `InsertSystems()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x1006336f8` | 416 | C++ function | hidden | `SpaceSystemsEvenlyDlg()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x100633898` | 568 | C++ function | hidden | `SetNumberSystemsPerPage(short, short, short, bool)` | — | 1. `short`<br>2. `short`<br>3. `short`<br>4. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x100633ad0` | 1,484 | C++ function | hidden | `DeleteSystems(short, short, bool, bool)` | — | 1. `short`<br>2. `short`<br>3. `bool`<br>4. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x10063409c` | 12 | C++ function | hidden | `GetAdjustSystemStart()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x1006340a8` | 360 | C++ function | hidden | `UpdateSelectedSystemHandles(bool)` | — | 1. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x100634210` | 12 | C++ function | hidden | `GetAdjustSystemEnd()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x10063421c` | 200 | C++ function | file-local | `GetLastSystemForPage(short, short)` | — | 1. `short`<br>2. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x1006342e4` | 12 | C++ function | hidden | `GetAdjustPageStart()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x1006342f0` | 12 | C++ function | hidden | `SetAdjustPageStart(short)` | — | 1. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x1006342fc` | 12 | C++ function | hidden | `GetAdjustPageEnd()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x100634308` | 12 | C++ function | hidden | `SetAdjustPageEnd(short)` | — | 1. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x100634314` | 12 | C++ function | hidden | `GetAdjustPageMode()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x100634320` | 12 | C++ function | hidden | `SetAdjustPageMode(int)` | — | 1. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x10063432c` | 12 | C++ function | hidden | `GetApplyChangesToDefaultPageFormat()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x100634338` | 12 | C++ function | hidden | `SetApplyChangesToDefaultPageFormat(bool)` | — | 1. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x100634344` | 144 | C++ function | file-local | `IsPageBreakSelected()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x1006343d4` | 156 | C++ function | file-local | `AddSystemToSelectedRange(short, bool, bool)` | — | 1. `short`<br>2. `bool`<br>3. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x100634470` | 272 | C++ function | file-local | `UpdateSelectedRange()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x100634580` | 184 | constructor | hidden | `LayoutDragger::LayoutDragger(ECNTL, PAGELAYOUT_ON_SCORE_STUFF*)` | none (constructor) | 1. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL))<br>2. `PAGELAYOUT_ON_SCORE_STUFF*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x100634638` | 856 | C++ function | file-local | `RemoveManualPositioning()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x100634990` | 60 | method | hidden | `PAGESPEC_AUXDATA::Clone() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x1006349cc` | 84 | operator | hidden | `PAGESPEC_AUXDATA::operator=(SelectionHandleAuxData const&)` | — | 1. `SelectionHandleAuxData const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x100634a20` | 20 | operator | hidden | `PAGESPEC_AUXDATA::operator=(PAGESPEC_AUXDATA const&)`<br>also `STAFFSYSTEM_AUXDATA::operator=(STAFFSYSTEM_AUXDATA const&)` | — | 1. `PAGESPEC_AUXDATA const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x100634a34` | 60 | method | hidden | `STAFFSYSTEM_AUXDATA::Clone() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x100634a70` | 84 | operator | hidden | `STAFFSYSTEM_AUXDATA::operator=(SelectionHandleAuxData const&)` | — | 1. `SelectionHandleAuxData const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x100634ac4` | 208 | library | hidden | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<short, int>, std::__1::__tree_node<std::__1::__value_type<short, int>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<short, int>, std::__1::__map_value_compare<short, std::__1::__value_type<short, int>, std::__1::less<short>, true>, std::__1::allocator<std::__1::__value_type<short, int>>>::__emplace_unique_key_args<short, std::__1::pair<short, int>>(short const&, std::__1::pair<short, int>&&)` | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<short, int>, std::__1::__tree_node<std::__1::__value_type<short, int>, void*>*, long>, bool>` | 1. `short const&`<br>2. `std::__1::pair<short, int>&&` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100634b94` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x100634ba4` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x100634bb4` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x100634bbc` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
+| `0x100634bc4` | 572 | static initializer | file-local | `__GLOBAL__sub_I_PageLayoutTool.cpp` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:362` |
 
 ## Cold parts at the end of the code
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol and parent function |
-| --- | ---: | --- | --- | --- |
-| `0x100b15698` | 36 | cold clone | file-local | `SpeedyTgraf::DrawTopLayer(short, short, short, double) (.cold.1)`<br>part of `0x10062d44c` |
-| `0x100b156bc` | 36 | cold clone | file-local | `SpeedyTgraf::DrawTopLayer(short, short, short, double) (.cold.2)`<br>part of `0x10062d44c` |
-| `0x100b156e0` | 36 | cold clone | file-local | `PrepSpeedyTgrafForDrawing(TGRAF&, short, short, short, bool, EKeySig&, TIMESIG&) (.cold.1)`<br>part of `0x10062dacc` |
-| `0x100b15704` | 36 | cold clone | file-local | `SpeedyTgraf::DrawOtherLayers(short, short, short, double, EHRECT const&) (.cold.1)`<br>part of `0x10062e02c` |
-| `0x100b15728` | 36 | cold clone | file-local | `SpeedyTgraf::DrawOtherLayers(short, short, short, double, EHRECT const&) (.cold.2)`<br>part of `0x10062e02c` |
-| `0x100b1574c` | 36 | cold clone | file-local | `SpeedyTgraf::LoadLayers(short, short, EKeySig const&, EKeySig const&, TIMESIG const&, double, bool) (.cold.1)`<br>part of `0x10062e55c` |
-| `0x100b15770` | 36 | cold clone | file-local | `SpeedyTgraf::GetCurrentSpeedyEntry() (.cold.1)`<br>part of `0x10062e8e0` |
-| `0x100b15794` | 36 | cold clone | file-local | `SpeedyTgraf::GetCurrentSpeedyEntry() (.cold.2)`<br>part of `0x10062e8e0` |
-| `0x100b157b8` | 36 | cold clone | file-local | `SpeedyTgraf::GetCurrentSpeedyNote() (.cold.1)`<br>part of `0x10062ea24` |
-| `0x100b157dc` | 36 | cold clone | file-local | `SpeedyTgraf::GetLastSpeedyEntry() (.cold.1)`<br>part of `0x10062eb10` |
-| `0x100b15800` | 36 | cold clone | file-local | `SpeedyTgraf::GetLastSpeedyEntry() (.cold.2)`<br>part of `0x10062eb10` |
-| `0x100b15824` | 36 | cold clone | file-local | `SpeedyTgraf::GetLastSpeedyEntry() (.cold.3)`<br>part of `0x10062eb10` |
-| `0x100b15848` | 36 | cold clone | file-local | `ftool::PageLayoutTool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&) (.cold.1)`<br>part of `0x10062f274` |
-| `0x100b1586c` | 36 | cold clone | file-local | `PL_MenuCommand(TM_MENU_DATA const&) (.cold.1)`<br>part of `0x10062f88c` |
-| `0x100b15890` | 36 | cold clone | file-local | `PL_MenuCommand(TM_MENU_DATA const&) (.cold.2)`<br>part of `0x10062f88c` |
-| `0x100b158b4` | 36 | cold clone | file-local | `PL_MenuCommand(TM_MENU_DATA const&) (.cold.3)`<br>part of `0x10062f88c` |
-| `0x100b158d8` | 36 | cold clone | file-local | `PL_MenuCommand(TM_MENU_DATA const&) (.cold.4)`<br>part of `0x10062f88c` |
-| `0x100b158fc` | 36 | cold clone | file-local | `PL_MenuCommand(TM_MENU_DATA const&) (.cold.5)`<br>part of `0x10062f88c` |
-| `0x100b15920` | 36 | cold clone | file-local | `PL_MenuCommand(TM_MENU_DATA const&) (.cold.6)`<br>part of `0x10062f88c` |
-| `0x100b15944` | 36 | cold clone | file-local | `PL_MenuCommand(TM_MENU_DATA const&) (.cold.7)`<br>part of `0x10062f88c` |
-| `0x100b15968` | 36 | cold clone | file-local | `PL_MenuCommand(TM_MENU_DATA const&) (.cold.8)`<br>part of `0x10062f88c` |
-| `0x100b1598c` | 36 | cold clone | file-local | `ftool::PageLayoutTool::DoRightMouseUpHandler(TM_MOUSECLICK_DATA const&) (.cold.1)`<br>part of `0x100630cc4` |
-| `0x100b159b0` | 36 | cold clone | file-local | `ftool::PageLayoutTool::DoAdjustMenusHandler(EMENU const&) (.cold.1)`<br>part of `0x10063112c` |
-| `0x100b159d4` | 36 | cold clone | file-local | `ftool::PageLayoutTool::DoViewPercChangeDoneHandler(short) (.cold.1)`<br>part of `0x100631688` |
-| `0x100b159f8` | 36 | cold clone | file-local | `AlterPageLayoutSel(int, int, bool, short) (.cold.1)`<br>part of `0x100631be0` |
-| `0x100b15a1c` | 36 | cold clone | file-local | `AlterPageLayoutSel(int, int, bool, short) (.cold.2)`<br>part of `0x100631be0` |
-| `0x100b15a40` | 36 | cold clone | file-local | `AlterPageLayoutSel(int, int, bool, short) (.cold.3)`<br>part of `0x100631be0` |
-| `0x100b15a64` | 36 | cold clone | file-local | `MoveSystemRect(int, int, short) (.cold.1)`<br>part of `0x1006326b4` |
-| `0x100b15a88` | 36 | cold clone | file-local | `SpaceSystemsEvenly(short, short, short, bool, bool, bool, bool) (.cold.1)`<br>part of `0x100632a2c` |
-| `0x100b15aac` | 36 | cold clone | file-local | `InsertSystems() (.cold.1)`<br>part of `0x100632f4c` |
-| `0x100b15ad0` | 36 | cold clone | file-local | `LayoutDragger::LayoutDragger(ECNTL, PAGELAYOUT_ON_SCORE_STUFF*) (.cold.1)`<br>part of `0x100634580` |
-| `0x100b15af4` | 36 | cold clone | file-local | `RemoveManualPositioning() (.cold.1)`<br>part of `0x100634638` |
+| Address | Size | Type | Linkage | Symbol and parent function | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100b15698` | 36 | cold clone | file-local | `SpeedyTgraf::DrawTopLayer(short, short, short, double) (.cold.1)`<br>part of `0x10062d44c` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10062d44c; range-inference:362` |
+| `0x100b156bc` | 36 | cold clone | file-local | `SpeedyTgraf::DrawTopLayer(short, short, short, double) (.cold.2)`<br>part of `0x10062d44c` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10062d44c; range-inference:362` |
+| `0x100b156e0` | 36 | cold clone | file-local | `PrepSpeedyTgrafForDrawing(TGRAF&, short, short, short, bool, EKeySig&, TIMESIG&) (.cold.1)`<br>part of `0x10062dacc` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10062dacc; range-inference:362` |
+| `0x100b15704` | 36 | cold clone | file-local | `SpeedyTgraf::DrawOtherLayers(short, short, short, double, EHRECT const&) (.cold.1)`<br>part of `0x10062e02c` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10062e02c; range-inference:362` |
+| `0x100b15728` | 36 | cold clone | file-local | `SpeedyTgraf::DrawOtherLayers(short, short, short, double, EHRECT const&) (.cold.2)`<br>part of `0x10062e02c` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10062e02c; range-inference:362` |
+| `0x100b1574c` | 36 | cold clone | file-local | `SpeedyTgraf::LoadLayers(short, short, EKeySig const&, EKeySig const&, TIMESIG const&, double, bool) (.cold.1)`<br>part of `0x10062e55c` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10062e55c; range-inference:362` |
+| `0x100b15770` | 36 | cold clone | file-local | `SpeedyTgraf::GetCurrentSpeedyEntry() (.cold.1)`<br>part of `0x10062e8e0` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10062e8e0; range-inference:362` |
+| `0x100b15794` | 36 | cold clone | file-local | `SpeedyTgraf::GetCurrentSpeedyEntry() (.cold.2)`<br>part of `0x10062e8e0` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10062e8e0; range-inference:362` |
+| `0x100b157b8` | 36 | cold clone | file-local | `SpeedyTgraf::GetCurrentSpeedyNote() (.cold.1)`<br>part of `0x10062ea24` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10062ea24; range-inference:362` |
+| `0x100b157dc` | 36 | cold clone | file-local | `SpeedyTgraf::GetLastSpeedyEntry() (.cold.1)`<br>part of `0x10062eb10` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10062eb10; range-inference:362` |
+| `0x100b15800` | 36 | cold clone | file-local | `SpeedyTgraf::GetLastSpeedyEntry() (.cold.2)`<br>part of `0x10062eb10` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10062eb10; range-inference:362` |
+| `0x100b15824` | 36 | cold clone | file-local | `SpeedyTgraf::GetLastSpeedyEntry() (.cold.3)`<br>part of `0x10062eb10` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10062eb10; range-inference:362` |
+| `0x100b15848` | 36 | cold clone | file-local | `ftool::PageLayoutTool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&) (.cold.1)`<br>part of `0x10062f274` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10062f274; range-inference:362` |
+| `0x100b1586c` | 36 | cold clone | file-local | `PL_MenuCommand(TM_MENU_DATA const&) (.cold.1)`<br>part of `0x10062f88c` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10062f88c; range-inference:362` |
+| `0x100b15890` | 36 | cold clone | file-local | `PL_MenuCommand(TM_MENU_DATA const&) (.cold.2)`<br>part of `0x10062f88c` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10062f88c; range-inference:362` |
+| `0x100b158b4` | 36 | cold clone | file-local | `PL_MenuCommand(TM_MENU_DATA const&) (.cold.3)`<br>part of `0x10062f88c` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10062f88c; range-inference:362` |
+| `0x100b158d8` | 36 | cold clone | file-local | `PL_MenuCommand(TM_MENU_DATA const&) (.cold.4)`<br>part of `0x10062f88c` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10062f88c; range-inference:362` |
+| `0x100b158fc` | 36 | cold clone | file-local | `PL_MenuCommand(TM_MENU_DATA const&) (.cold.5)`<br>part of `0x10062f88c` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10062f88c; range-inference:362` |
+| `0x100b15920` | 36 | cold clone | file-local | `PL_MenuCommand(TM_MENU_DATA const&) (.cold.6)`<br>part of `0x10062f88c` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10062f88c; range-inference:362` |
+| `0x100b15944` | 36 | cold clone | file-local | `PL_MenuCommand(TM_MENU_DATA const&) (.cold.7)`<br>part of `0x10062f88c` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10062f88c; range-inference:362` |
+| `0x100b15968` | 36 | cold clone | file-local | `PL_MenuCommand(TM_MENU_DATA const&) (.cold.8)`<br>part of `0x10062f88c` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10062f88c; range-inference:362` |
+| `0x100b1598c` | 36 | cold clone | file-local | `ftool::PageLayoutTool::DoRightMouseUpHandler(TM_MOUSECLICK_DATA const&) (.cold.1)`<br>part of `0x100630cc4` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100630cc4; range-inference:362` |
+| `0x100b159b0` | 36 | cold clone | file-local | `ftool::PageLayoutTool::DoAdjustMenusHandler(EMENU const&) (.cold.1)`<br>part of `0x10063112c` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10063112c; range-inference:362` |
+| `0x100b159d4` | 36 | cold clone | file-local | `ftool::PageLayoutTool::DoViewPercChangeDoneHandler(short) (.cold.1)`<br>part of `0x100631688` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100631688; range-inference:362` |
+| `0x100b159f8` | 36 | cold clone | file-local | `AlterPageLayoutSel(int, int, bool, short) (.cold.1)`<br>part of `0x100631be0` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100631be0; range-inference:362` |
+| `0x100b15a1c` | 36 | cold clone | file-local | `AlterPageLayoutSel(int, int, bool, short) (.cold.2)`<br>part of `0x100631be0` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100631be0; range-inference:362` |
+| `0x100b15a40` | 36 | cold clone | file-local | `AlterPageLayoutSel(int, int, bool, short) (.cold.3)`<br>part of `0x100631be0` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100631be0; range-inference:362` |
+| `0x100b15a64` | 36 | cold clone | file-local | `MoveSystemRect(int, int, short) (.cold.1)`<br>part of `0x1006326b4` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1006326b4; range-inference:362` |
+| `0x100b15a88` | 36 | cold clone | file-local | `SpaceSystemsEvenly(short, short, short, bool, bool, bool, bool) (.cold.1)`<br>part of `0x100632a2c` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100632a2c; range-inference:362` |
+| `0x100b15aac` | 36 | cold clone | file-local | `InsertSystems() (.cold.1)`<br>part of `0x100632f4c` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100632f4c; range-inference:362` |
+| `0x100b15ad0` | 36 | cold clone | file-local | `LayoutDragger::LayoutDragger(ECNTL, PAGELAYOUT_ON_SCORE_STUFF*) (.cold.1)`<br>part of `0x100634580` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100634580; range-inference:362` |
+| `0x100b15af4` | 36 | cold clone | file-local | `RemoveManualPositioning() (.cold.1)`<br>part of `0x100634638` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100634638; range-inference:362` |
 
 ## Data in binary order
 

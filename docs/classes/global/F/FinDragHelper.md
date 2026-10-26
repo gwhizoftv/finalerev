@@ -1,10 +1,14 @@
 # `FinDragHelper`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | destructor 2, method 1, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 112 bytes (at most) | `operator new(112)` before its constructor (smallest of 112, 120, 128, 208: larger ones allocate derived objects) |
 | Polymorphic | yes: vtable `0x1028e8c98`, 4 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -35,11 +39,11 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10017a180` | `FinDragHelper::UpdateStartDrag()` | method | `unknown_return_t` **slot** | none | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x1007bf1d4` | `FinDragHelper::FinDragHelper()` | constructor | none | none | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) |
-| `0x100b098c4` | `FinDragHelper::~FinDragHelper()` | destructor | none | none | [635](../../../source-files/635-after-last-initializer.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10017a180` | `FinDragHelper::UpdateStartDrag()` | method | `unknown_return_t` **slot** | none | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce) | `juce-corroborated-definition; range-inference:84; folded/shared-origins` |
+| `0x1007bf1d4` | `FinDragHelper::FinDragHelper()` | constructor | none | none | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:468` |
+| `0x100b098c4` | `FinDragHelper::~FinDragHelper()` | destructor | none | none | [635](../../../source-files/635-after-last-initializer.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:635` |
 
 <a id="header"></a>
 

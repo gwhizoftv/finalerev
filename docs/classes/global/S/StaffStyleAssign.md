@@ -1,10 +1,14 @@
 # `StaffStyleAssign`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 22 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 24 bytes (exact) | `std::vector<StaffStyleAssign>` holds `SIZE_MAX / 24` |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -43,30 +47,30 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100363fe0` | `StaffStyleAssign::GetStaffStyleAssignSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [198](../../../source-files/198-StaffStyleAssignMarkup.cpp.md) |
-| `0x100364024` | `StaffStyleAssign::SetStyle(StaffStyleAssign&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [198](../../../source-files/198-StaffStyleAssignMarkup.cpp.md) |
-| `0x10036405c` | `StaffStyleAssign::SetStartMeas(StaffStyleAssign&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [198](../../../source-files/198-StaffStyleAssignMarkup.cpp.md) |
-| `0x100364094` | `StaffStyleAssign::SetEndEdu(StaffStyleAssign&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [198](../../../source-files/198-StaffStyleAssignMarkup.cpp.md) |
-| `0x1003640cc` | `StaffStyleAssign::SetStartEdu(StaffStyleAssign&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [198](../../../source-files/198-StaffStyleAssignMarkup.cpp.md) |
-| `0x1003640f8` | `StaffStyleAssign::SetEndMeas(StaffStyleAssign&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [198](../../../source-files/198-StaffStyleAssignMarkup.cpp.md) |
-| `0x100364124` | `StaffStyleAssign::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [198](../../../source-files/198-StaffStyleAssignMarkup.cpp.md) |
-| `0x10036435c` | `StaffStyleAssign::CreateStaffStyleAssign(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [198](../../../source-files/198-StaffStyleAssignMarkup.cpp.md) |
-| `0x1003644d8` | `StaffStyleAssign::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [198](../../../source-files/198-StaffStyleAssignMarkup.cpp.md) |
-| `0x100364584` | `StaffStyleAssign::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [198](../../../source-files/198-StaffStyleAssignMarkup.cpp.md) |
-| `0x10082f9e8` | `StaffStyleAssign::IsStyleInUse(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [499](../../../source-files/499-STFSTYLE.CPP.md) |
-| `0x1008303a0` | `StaffStyleAssign::DuplicateStyleAssignments(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [499](../../../source-files/499-STFSTYLE.CPP.md) |
-| `0x100832dd8` | `StaffStyleAssign::GetFirstStyleAssign(short, short&, short&, int&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [499](../../../source-files/499-STFSTYLE.CPP.md) |
-| `0x100832fb4` | `StaffStyleAssign::Sweep(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [499](../../../source-files/499-STFSTYLE.CPP.md) |
-| `0x1008361f0` | `StaffStyleAssign::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [499](../../../source-files/499-STFSTYLE.CPP.md) |
-| `0x10083623c` | `StaffStyleAssign::LoadStaffStyleAssign(short, short, short, short*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [499](../../../source-files/499-STFSTYLE.CPP.md) |
-| `0x1008362a8` | `StaffStyleAssign::SaveStaffStyleAssign(short, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [499](../../../source-files/499-STFSTYLE.CPP.md) |
-| `0x10083630c` | `StaffStyleAssign::Exist(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [499](../../../source-files/499-STFSTYLE.CPP.md) |
-| `0x100836334` | `StaffStyleAssign::ExistPart(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [499](../../../source-files/499-STFSTYLE.CPP.md) |
-| `0x100836544` | `StaffStyleAssign::RangeCompareProc(StaffStyleAssign const*, StaffStyleAssign const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [499](../../../source-files/499-STFSTYLE.CPP.md) |
-| `0x1008365b0` | `StaffStyleAssign::StyleCompareProc(StaffStyleAssign const*, StaffStyleAssign const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [499](../../../source-files/499-STFSTYLE.CPP.md) |
-| `0x100836614` | `StaffStyleAssign::IsSharedWithScore(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [499](../../../source-files/499-STFSTYLE.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100363fe0` | `StaffStyleAssign::GetStaffStyleAssignSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [198](../../../source-files/198-StaffStyleAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:198` |
+| `0x100364024` | `StaffStyleAssign::SetStyle(StaffStyleAssign&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [198](../../../source-files/198-StaffStyleAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:198` |
+| `0x10036405c` | `StaffStyleAssign::SetStartMeas(StaffStyleAssign&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [198](../../../source-files/198-StaffStyleAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:198` |
+| `0x100364094` | `StaffStyleAssign::SetEndEdu(StaffStyleAssign&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [198](../../../source-files/198-StaffStyleAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:198` |
+| `0x1003640cc` | `StaffStyleAssign::SetStartEdu(StaffStyleAssign&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [198](../../../source-files/198-StaffStyleAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:198` |
+| `0x1003640f8` | `StaffStyleAssign::SetEndMeas(StaffStyleAssign&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [198](../../../source-files/198-StaffStyleAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:198` |
+| `0x100364124` | `StaffStyleAssign::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [198](../../../source-files/198-StaffStyleAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:198` |
+| `0x10036435c` | `StaffStyleAssign::CreateStaffStyleAssign(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [198](../../../source-files/198-StaffStyleAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:198` |
+| `0x1003644d8` | `StaffStyleAssign::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [198](../../../source-files/198-StaffStyleAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:198` |
+| `0x100364584` | `StaffStyleAssign::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [198](../../../source-files/198-StaffStyleAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:198` |
+| `0x10082f9e8` | `StaffStyleAssign::IsStyleInUse(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [499](../../../source-files/499-STFSTYLE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:499` |
+| `0x1008303a0` | `StaffStyleAssign::DuplicateStyleAssignments(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [499](../../../source-files/499-STFSTYLE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:499` |
+| `0x100832dd8` | `StaffStyleAssign::GetFirstStyleAssign(short, short&, short&, int&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [499](../../../source-files/499-STFSTYLE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:499` |
+| `0x100832fb4` | `StaffStyleAssign::Sweep(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [499](../../../source-files/499-STFSTYLE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:499` |
+| `0x1008361f0` | `StaffStyleAssign::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [499](../../../source-files/499-STFSTYLE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:499` |
+| `0x10083623c` | `StaffStyleAssign::LoadStaffStyleAssign(short, short, short, short*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [499](../../../source-files/499-STFSTYLE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:499` |
+| `0x1008362a8` | `StaffStyleAssign::SaveStaffStyleAssign(short, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [499](../../../source-files/499-STFSTYLE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:499` |
+| `0x10083630c` | `StaffStyleAssign::Exist(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [499](../../../source-files/499-STFSTYLE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:499` |
+| `0x100836334` | `StaffStyleAssign::ExistPart(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [499](../../../source-files/499-STFSTYLE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:499` |
+| `0x100836544` | `StaffStyleAssign::RangeCompareProc(StaffStyleAssign const*, StaffStyleAssign const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [499](../../../source-files/499-STFSTYLE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:499` |
+| `0x1008365b0` | `StaffStyleAssign::StyleCompareProc(StaffStyleAssign const*, StaffStyleAssign const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [499](../../../source-files/499-STFSTYLE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:499` |
+| `0x100836614` | `StaffStyleAssign::IsSharedWithScore(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [499](../../../source-files/499-STFSTYLE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:499` |
 
 ## Static members
 

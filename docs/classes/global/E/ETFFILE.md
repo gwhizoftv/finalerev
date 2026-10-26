@@ -1,10 +1,14 @@
 # `ETFFILE`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 3, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028e8fb0`, 15 slots in its first group | decoded vtable |
 | Base classes | `ENIGMAFILE` (public) | typeinfo |
@@ -38,12 +42,12 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1000d38f8` | `ETFFILE::WriteETFString(char const*, int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [47](../../../source-files/047-FloatWindowHandler.cpp.md) |
-| `0x1001ed3a8` | `ETFFILE::WhichOtherFormat(short, unsigned short, short, FinVersion const&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [112](../../../source-files/112-ETFFMTS.CPP.md) |
-| `0x1001edf90` | `ETFFILE::WhichDetailFormat(short, short, FinVersion const&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [112](../../../source-files/112-ETFFMTS.CPP.md) |
-| `0x100339350` | `ETFFILE::~ETFFILE()` | destructor | none | none | [185](../../../source-files/185-MIDIFILE.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1000d38f8` | `ETFFILE::WriteETFString(char const*, int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [47](../../../source-files/047-FloatWindowHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:47` |
+| `0x1001ed3a8` | `ETFFILE::WhichOtherFormat(short, unsigned short, short, FinVersion const&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [112](../../../source-files/112-ETFFMTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:112` |
+| `0x1001edf90` | `ETFFILE::WhichDetailFormat(short, short, FinVersion const&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [112](../../../source-files/112-ETFFMTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:112` |
+| `0x100339350` | `ETFFILE::~ETFFILE()` | destructor | none | none | [185](../../../source-files/185-MIDIFILE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:185` |
 
 <a id="header"></a>
 

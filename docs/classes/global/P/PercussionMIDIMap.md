@@ -1,10 +1,14 @@
 # `PercussionMIDIMap`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 5, constructor 2, operator 1, destructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 3,440 bytes (exact) | `std::vector<PercussionMIDIMap>` holds `SIZE_MAX / 3440` |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -27,17 +31,17 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10091fa44` | `PercussionMIDIMap::GetMIDINoteForPercNoteType(unsigned short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [556](../../../source-files/556-PercNotation.cpp.md) |
-| `0x10091fc44` | `PercussionMIDIMap::GetMIDINoteForPercNoteType(unsigned short, bool, bool&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [556](../../../source-files/556-PercNotation.cpp.md) |
-| `0x10091fea4` | `PercussionMIDIMap::Clear()` | method | `unknown_return_t` **slot** | none | [556](../../../source-files/556-PercNotation.cpp.md) |
-| `0x10091ff14` | `PercussionMIDIMap::AddMIDIMapItem(PercussionMIDIMapItem, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [556](../../../source-files/556-PercNotation.cpp.md) |
-| `0x100920070` | `PercussionMIDIMap::GetNoteNameForPercNoteType(unsigned short, FinUString&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [556](../../../source-files/556-PercNotation.cpp.md) |
-| `0x1009c99a0` | `PercussionMIDIMap::operator==(PercussionMIDIMap const&) const` | operator | `unknown_return_t` **slot** | `a1` **slots** | [585](../../../source-files/585-ScoreManagerDlgMac.mm.md) |
-| `0x1009c9ac0` | `PercussionMIDIMap::PercussionMIDIMap(PercussionMIDIMap const&)` | constructor | none | `a1` **slots** | [585](../../../source-files/585-ScoreManagerDlgMac.mm.md) |
-| `0x1009c9d6c` | `PercussionMIDIMap::~PercussionMIDIMap()` | destructor | none | none | [585](../../../source-files/585-ScoreManagerDlgMac.mm.md) |
-| `0x1009c9dbc` | `PercussionMIDIMap::PercussionMIDIMap()` | constructor | none | none | [585](../../../source-files/585-ScoreManagerDlgMac.mm.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10091fa44` | `PercussionMIDIMap::GetMIDINoteForPercNoteType(unsigned short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [556](../../../source-files/556-PercNotation.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:556` |
+| `0x10091fc44` | `PercussionMIDIMap::GetMIDINoteForPercNoteType(unsigned short, bool, bool&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [556](../../../source-files/556-PercNotation.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:556` |
+| `0x10091fea4` | `PercussionMIDIMap::Clear()` | method | `unknown_return_t` **slot** | none | [556](../../../source-files/556-PercNotation.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:556` |
+| `0x10091ff14` | `PercussionMIDIMap::AddMIDIMapItem(PercussionMIDIMapItem, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [556](../../../source-files/556-PercNotation.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:556` |
+| `0x100920070` | `PercussionMIDIMap::GetNoteNameForPercNoteType(unsigned short, FinUString&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [556](../../../source-files/556-PercNotation.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:556` |
+| `0x1009c99a0` | `PercussionMIDIMap::operator==(PercussionMIDIMap const&) const` | operator | `unknown_return_t` **slot** | `a1` **slots** | [585](../../../source-files/585-ScoreManagerDlgMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:585` |
+| `0x1009c9ac0` | `PercussionMIDIMap::PercussionMIDIMap(PercussionMIDIMap const&)` | constructor | none | `a1` **slots** | [585](../../../source-files/585-ScoreManagerDlgMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:585` |
+| `0x1009c9d6c` | `PercussionMIDIMap::~PercussionMIDIMap()` | destructor | none | none | [585](../../../source-files/585-ScoreManagerDlgMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:585` |
+| `0x1009c9dbc` | `PercussionMIDIMap::PercussionMIDIMap()` | constructor | none | none | [585](../../../source-files/585-ScoreManagerDlgMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:585` |
 
 <a id="header"></a>
 

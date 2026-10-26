@@ -1,10 +1,14 @@
 # `edb::TextTagRecord`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 4, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 56 bytes (exact) | `std::vector<edb::TextTagRecord>` holds `SIZE_MAX / 56` |
 | Polymorphic | yes: vtable `0x1028f1250`, 6 slots in its first group | decoded vtable |
 | Base classes | `edb::eDatabaseObject` (public) | typeinfo |
@@ -29,13 +33,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10056a1ec` | `edb::TextTagRecord::~TextTagRecord()` | destructor | none | none | [313](../../source-files/313-LyricMouse.cpp.md) |
-| `0x10056b114` | `edb::TextTagRecord::GetObjectSize() const` | method | `unknown_return_t` **slot** | none | [313](../../source-files/313-LyricMouse.cpp.md) |
-| `0x10056b1c4` | `edb::TextTagRecord::GetObjectCount() const` | method | `unknown_return_t` **slot** | none | [313](../../source-files/313-LyricMouse.cpp.md) |
-| `0x10056b274` | `edb::TextTagRecord::GetObjectSlack() const` | method | `unknown_return_t` **slot** | none | [313](../../source-files/313-LyricMouse.cpp.md) |
-| `0x10056b328` | `edb::TextTagRecord::GetRecordCount() const` | method | `unknown_return_t` **slot** | none | [313](../../source-files/313-LyricMouse.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10056a1ec` | `edb::TextTagRecord::~TextTagRecord()` | destructor | none | none | [313](../../source-files/313-LyricMouse.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:313` |
+| `0x10056b114` | `edb::TextTagRecord::GetObjectSize() const` | method | `unknown_return_t` **slot** | none | [313](../../source-files/313-LyricMouse.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:313` |
+| `0x10056b1c4` | `edb::TextTagRecord::GetObjectCount() const` | method | `unknown_return_t` **slot** | none | [313](../../source-files/313-LyricMouse.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:313` |
+| `0x10056b274` | `edb::TextTagRecord::GetObjectSlack() const` | method | `unknown_return_t` **slot** | none | [313](../../source-files/313-LyricMouse.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:313` |
+| `0x10056b328` | `edb::TextTagRecord::GetRecordCount() const` | method | `unknown_return_t` **slot** | none | [313](../../source-files/313-LyricMouse.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:313` |
 
 <a id="header"></a>
 

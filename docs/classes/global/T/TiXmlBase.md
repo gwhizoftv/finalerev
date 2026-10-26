@@ -1,10 +1,14 @@
 # `TiXmlBase`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 9 |
+| Origin | [TinyXML](../../../THIRD-PARTY.md#tinyxml) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 24 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | none | typeinfo |
@@ -25,17 +29,17 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1004dd068` | `TiXmlBase::EncodeString(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [287](../../../source-files/287-FRETEDITDLG.CPP.md) |
-| `0x100726288` | `TiXmlBase::ConvertUTF32ToUTF8(unsigned long, char*, int*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [429](../../../source-files/429-JuceAudioRecorder.cpp.md) |
-| `0x1007264b0` | `TiXmlBase::SkipWhiteSpace(char const*, TiXmlEncoding)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [429](../../../source-files/429-JuceAudioRecorder.cpp.md) |
-| `0x1007265d4` | `TiXmlBase::StreamWhiteSpace(std::__1::basic_istream<char, std::__1::char_traits<char>>*, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [429](../../../source-files/429-JuceAudioRecorder.cpp.md) |
-| `0x1007266b4` | `TiXmlBase::StreamTo(std::__1::basic_istream<char, std::__1::char_traits<char>>*, int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [429](../../../source-files/429-JuceAudioRecorder.cpp.md) |
-| `0x10072674c` | `TiXmlBase::ReadName(char const*, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>*, TiXmlEncoding)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [429](../../../source-files/429-JuceAudioRecorder.cpp.md) |
-| `0x100726830` | `TiXmlBase::GetEntity(char const*, char*, int*, TiXmlEncoding)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [429](../../../source-files/429-JuceAudioRecorder.cpp.md) |
-| `0x100726a38` | `TiXmlBase::StringEqual(char const*, char const*, bool, TiXmlEncoding)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [429](../../../source-files/429-JuceAudioRecorder.cpp.md) |
-| `0x100726adc` | `TiXmlBase::ReadText(char const*, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>*, bool, char const*, bool, TiXmlEncoding)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [429](../../../source-files/429-JuceAudioRecorder.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1004dd068` | `TiXmlBase::EncodeString(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [287](../../../source-files/287-FRETEDITDLG.CPP.md) | [TinyXML](../../../THIRD-PARTY.md#tinyxml) | `tinyxml-corroborated-definition` |
+| `0x100726288` | `TiXmlBase::ConvertUTF32ToUTF8(unsigned long, char*, int*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [429](../../../source-files/429-JuceAudioRecorder.cpp.md) | [TinyXML](../../../THIRD-PARTY.md#tinyxml) | `tinyxml-corroborated-definition` |
+| `0x1007264b0` | `TiXmlBase::SkipWhiteSpace(char const*, TiXmlEncoding)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [429](../../../source-files/429-JuceAudioRecorder.cpp.md) | [TinyXML](../../../THIRD-PARTY.md#tinyxml) | `tinyxml-corroborated-definition` |
+| `0x1007265d4` | `TiXmlBase::StreamWhiteSpace(std::__1::basic_istream<char, std::__1::char_traits<char>>*, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [429](../../../source-files/429-JuceAudioRecorder.cpp.md) | [TinyXML](../../../THIRD-PARTY.md#tinyxml) | `tinyxml-corroborated-definition` |
+| `0x1007266b4` | `TiXmlBase::StreamTo(std::__1::basic_istream<char, std::__1::char_traits<char>>*, int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [429](../../../source-files/429-JuceAudioRecorder.cpp.md) | [TinyXML](../../../THIRD-PARTY.md#tinyxml) | `tinyxml-corroborated-definition` |
+| `0x10072674c` | `TiXmlBase::ReadName(char const*, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>*, TiXmlEncoding)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [429](../../../source-files/429-JuceAudioRecorder.cpp.md) | [TinyXML](../../../THIRD-PARTY.md#tinyxml) | `tinyxml-corroborated-definition` |
+| `0x100726830` | `TiXmlBase::GetEntity(char const*, char*, int*, TiXmlEncoding)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [429](../../../source-files/429-JuceAudioRecorder.cpp.md) | [TinyXML](../../../THIRD-PARTY.md#tinyxml) | `tinyxml-corroborated-definition` |
+| `0x100726a38` | `TiXmlBase::StringEqual(char const*, char const*, bool, TiXmlEncoding)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [429](../../../source-files/429-JuceAudioRecorder.cpp.md) | [TinyXML](../../../THIRD-PARTY.md#tinyxml) | `tinyxml-corroborated-definition` |
+| `0x100726adc` | `TiXmlBase::ReadText(char const*, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>*, bool, char const*, bool, TiXmlEncoding)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [429](../../../source-files/429-JuceAudioRecorder.cpp.md) | [TinyXML](../../../THIRD-PARTY.md#tinyxml) | `tinyxml-corroborated-definition` |
 
 ## Static members
 

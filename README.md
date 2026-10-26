@@ -10,35 +10,45 @@ automatically. [docs/TOOLING.md](docs/TOOLING.md) records versions, hashes and
 what lives outside the repository; [docs/SETUP.md](docs/SETUP.md) explains the
 setup.
 
-## App
+## Native development
 
-`app/` is a Swift package. It contains:
+The development direction is **C++ and Objective-C**, with Objective-C++
+available where the languages meet. **CMake + Ninja** provide command-line
+builds with Apple's Clang/macOS SDK; CMake can also generate an Xcode project.
+The application source tree, targets, and architecture will be decided through
+coord. There is no replacement application yet.
 
-- **`MusxKit`**, a read-only `.musx` library;
-- **`FinaleRev`**, a SwiftUI viewer that opens a `.musx` file, draws a
-  structural score and allows in-memory pitch edits with undo. Nothing is
-  saved.
-- **`musx-inventory`**, a tool that lists, for each format segment, which
-  elements the app reads and which it ignores.
+Install the build tools with `brew install cmake ninja`, then run:
 
 ```bash
-swift test --package-path app
-swift run --package-path app FinaleRev path/to/score.musx
-swift run --package-path app musx-inventory path/to/score.musx
-swift run --package-path app musx-inventory --tuplets path/to/score.musx
+cmake --preset debug
+cmake --build --preset debug
+ctest --preset debug --no-tests=error
 ```
 
-[docs/ROADMAP.md](docs/ROADMAP.md) maps every segment of the format to its
-status and next step. The [package and model decision](docs/SETUP.md#21-package-decision-for-tuplets-issue-13)
-keeps Swift with attributed MIT references and no external runtime dependencies.
-`--tuplets` exposes raw definitions and their active entry contexts as JSON;
-effective tuplet timing remains future work. Source reuse notices are in
-[THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+`release` and `xcode` presets are also available. The initial target is a small
+C++/Objective-C/Objective-C++ compile, link, and execution check. Run
+`sh scripts/check.sh` to include the analysis-tooling checks. It does not build
+the Swift archive. See
+[the current setup direction](docs/SETUP.md#2-decide-the-new-app-language).
+
+## Archived Swift prototype
+
+[archive/swift/](archive/swift/README.md) preserves the SwiftUI viewer,
+`MusxKit`, `musx-inventory`, tests, and investigation decoder as reference
+code. Its README gives build/run commands; `sh scripts/check.sh --with-swift-archive`
+also builds and tests the package and compiles the decoder.
+
+[docs/ROADMAP.md](docs/ROADMAP.md) records the archived prototype's format
+coverage and unfinished work. The viewer supports structural display and
+in-memory pitch edits with undo; it cannot save. Source reuse notices remain
+in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 
 ## Next step
 
 The [score structure guide](docs/SCORE-STRUCTURE.md) maps Finale's binary symbols from pages and staves to signatures, measures, notes and editing tools.
 The [source-file reference](docs/SOURCE-FILES.md) lists, in binary order, the source files Finale's binary names and the functions each one holds.
+The [component inventory](docs/THIRD-PARTY.md) records function origins, imported symbols and bundled binaries with version and license evidence.
 The [call graph](docs/call-graphs/graphml/README.md) records every call site found in the LLVM disassembly as GraphML, with shared comparison tables.
 The [class pages](docs/CLASSES.md) give each class as a draft C++ header, with slots for the names and types the binary does not record; `python3 scripts/source_files.py --headers OUTDIR` extracts them as compilable files.
 The [EnigmaXML field map](docs/ENIGMAXML-FIELDS.md) ties each tag Finale reads to the class, offset, width and conversion its setter stores, cross-checked against the writer.
@@ -48,4 +58,4 @@ The [glossary](docs/GLOSSARY.md) explains the abbreviations, prefixes, units and
 can import, edit and create Finale `.musx` files. Legacy `.mus` is out of scope
 for now. [The issue #10 results](docs/PROCESS-RESULTS.md) record the executed
 corpus, codec, static-analysis and write experiments, including failed cases
-and remaining acceptance checks. The app remains read-only.
+and remaining acceptance checks. The archived app remains read-only.

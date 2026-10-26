@@ -1,10 +1,14 @@
 # `PanBehavior`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 6, destructor 2, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 41 bytes | |
 | Polymorphic | yes: vtable `0x1028ea028`, 7 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -44,16 +48,16 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10013ab50` | `PanBehavior::~PanBehavior()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10044a528` | `PanBehavior::PanBehavior(float)` | constructor | none | `a1` **slots** | [254](../../../source-files/254-PanBehavior.cpp.md) |
-| `0x10044a578` | `PanBehavior::Calculate()` | method | `unknown_return_t` **slot** | none | [254](../../../source-files/254-PanBehavior.cpp.md) |
-| `0x10044a684` | `PanBehavior::SetPan(float)` | method | `unknown_return_t` **slot** | `a1` **slots** | [254](../../../source-files/254-PanBehavior.cpp.md) |
-| `0x10044a6c0` | `PanBehavior::SetPanMode(PanMode)` | method | `unknown_return_t` **slot** | `a1` **slots** | [254](../../../source-files/254-PanBehavior.cpp.md) |
-| `0x10044a6d8` | `PanBehavior::ApplyPanToBuffer(ahLibFConv::ahAudioBuffer&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [254](../../../source-files/254-PanBehavior.cpp.md) |
-| `0x10044a888` | `PanBehavior::ApplyPanToBuffer(juce::AudioBuffer<float>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [254](../../../source-files/254-PanBehavior.cpp.md) |
-| `0x1009d8d9c` | `PanBehavior::GetPan()` | method | `unknown_return_t` **slot** | none | [587](../../../source-files/587-AudioFileSchema.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10013ab50` | `PanBehavior::~PanBehavior()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce), [TinyXML](../../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x10044a528` | `PanBehavior::PanBehavior(float)` | constructor | none | `a1` **slots** | [254](../../../source-files/254-PanBehavior.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:254` |
+| `0x10044a578` | `PanBehavior::Calculate()` | method | `unknown_return_t` **slot** | none | [254](../../../source-files/254-PanBehavior.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:254` |
+| `0x10044a684` | `PanBehavior::SetPan(float)` | method | `unknown_return_t` **slot** | `a1` **slots** | [254](../../../source-files/254-PanBehavior.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:254` |
+| `0x10044a6c0` | `PanBehavior::SetPanMode(PanMode)` | method | `unknown_return_t` **slot** | `a1` **slots** | [254](../../../source-files/254-PanBehavior.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:254` |
+| `0x10044a6d8` | `PanBehavior::ApplyPanToBuffer(ahLibFConv::ahAudioBuffer&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [254](../../../source-files/254-PanBehavior.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:254` |
+| `0x10044a888` | `PanBehavior::ApplyPanToBuffer(juce::AudioBuffer<float>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [254](../../../source-files/254-PanBehavior.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:254` |
+| `0x1009d8d9c` | `PanBehavior::GetPan()` | method | `unknown_return_t` **slot** | none | [587](../../../source-files/587-AudioFileSchema.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:587` |
 
 <a id="header"></a>
 

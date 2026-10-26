@@ -1,10 +1,14 @@
 # `FC_PlaySpecDataSaver`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 3, constructor 1, destructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 584 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -56,13 +60,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100329fc8` | `FC_PlaySpecDataSaver::ReadData()` | method | `unknown_return_t` **slot** | none | [176](../../../source-files/176-PlaySpecHandler.cpp.md) |
-| `0x10032a264` | `FC_PlaySpecDataSaver::ExtractPlaySpecData(FC_PlaySpec const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [176](../../../source-files/176-PlaySpecHandler.cpp.md) |
-| `0x10032a670` | `FC_PlaySpecDataSaver::RestoreData(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [176](../../../source-files/176-PlaySpecHandler.cpp.md) |
-| `0x10032fa08` | `FC_PlaySpecDataSaver::FC_PlaySpecDataSaver()` | constructor | none | none | [180](../../../source-files/180-HumanPlaybackWrapper.cpp.md) |
-| `0x10033016c` | `FC_PlaySpecDataSaver::~FC_PlaySpecDataSaver()` | destructor | none | none | [180](../../../source-files/180-HumanPlaybackWrapper.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100329fc8` | `FC_PlaySpecDataSaver::ReadData()` | method | `unknown_return_t` **slot** | none | [176](../../../source-files/176-PlaySpecHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:176` |
+| `0x10032a264` | `FC_PlaySpecDataSaver::ExtractPlaySpecData(FC_PlaySpec const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [176](../../../source-files/176-PlaySpecHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:176` |
+| `0x10032a670` | `FC_PlaySpecDataSaver::RestoreData(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [176](../../../source-files/176-PlaySpecHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:176` |
+| `0x10032fa08` | `FC_PlaySpecDataSaver::FC_PlaySpecDataSaver()` | constructor | none | none | [180](../../../source-files/180-HumanPlaybackWrapper.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:180` |
+| `0x10033016c` | `FC_PlaySpecDataSaver::~FC_PlaySpecDataSaver()` | destructor | none | none | [180](../../../source-files/180-HumanPlaybackWrapper.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:180` |
 
 <a id="header"></a>
 

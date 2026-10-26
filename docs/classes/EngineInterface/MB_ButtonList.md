@@ -1,10 +1,14 @@
 # `EngineInterface::MB_ButtonList`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 4, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 24 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -26,13 +30,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100090b20` | `EngineInterface::MB_ButtonList::MB_ButtonList()` | constructor | none | none | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x100090b2c` | `EngineInterface::MB_ButtonList::AddButton(EngineInterface::MB_ButtonRole)` | method | `unknown_return_t` **slot** | `a1` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x100090b84` | `EngineInterface::MB_ButtonList::AddButton(EngineInterface::MB_Button)` | method | `unknown_return_t` **slot** | `a1` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x100090ca8` | `EngineInterface::MB_ButtonList::GetSize() const` | method | `unknown_return_t` **slot** | none | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x100090cb8` | `EngineInterface::MB_ButtonList::GetButtonAtIdx(unsigned int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100090b20` | `EngineInterface::MB_ButtonList::MB_ButtonList()` | constructor | none | none | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x100090b2c` | `EngineInterface::MB_ButtonList::AddButton(EngineInterface::MB_ButtonRole)` | method | `unknown_return_t` **slot** | `a1` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x100090b84` | `EngineInterface::MB_ButtonList::AddButton(EngineInterface::MB_Button)` | method | `unknown_return_t` **slot** | `a1` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x100090ca8` | `EngineInterface::MB_ButtonList::GetSize() const` | method | `unknown_return_t` **slot** | none | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x100090cb8` | `EngineInterface::MB_ButtonList::GetButtonAtIdx(unsigned int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
 
 <a id="header"></a>
 

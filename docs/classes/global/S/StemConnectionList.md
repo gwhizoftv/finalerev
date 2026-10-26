@@ -1,10 +1,14 @@
 # `StemConnectionList`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 12 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 1,792 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -26,20 +30,20 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100428f2c` | `StemConnectionList::DuplicateStemConnection(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [240](../../../source-files/240-SMSTMDLG.CPP.md) |
-| `0x10070f378` | `StemConnectionList::GetStemConnection(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) |
-| `0x10070f384` | `StemConnectionList::CountDefinedStemConnections() const` | method | `unknown_return_t` **slot** | none | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) |
-| `0x10070f3b8` | `StemConnectionList::DeleteStemConnection(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) |
-| `0x10070f40c` | `StemConnectionList::DeleteAllStemConnections()` | method | `unknown_return_t` **slot** | none | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) |
-| `0x10070f424` | `StemConnectionList::SwapStemConnections(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) |
-| `0x10070f484` | `StemConnectionList::CopyStemConnection(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) |
-| `0x10070f4d4` | `StemConnectionList::ResetStemConnections()` | method | `unknown_return_t` **slot** | none | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) |
-| `0x10070f50c` | `StemConnectionList::ResetStemConnection(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) |
-| `0x10070f52c` | `StemConnectionList::SetStemConnection(int, short, unsigned int, short, short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) |
-| `0x10070f560` | `StemConnectionList::GetStemConnection(int, STEMCONNECT&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) |
-| `0x10070f594` | `StemConnectionList::SetStemConnection(int, STEMCONNECT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100428f2c` | `StemConnectionList::DuplicateStemConnection(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [240](../../../source-files/240-SMSTMDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:240` |
+| `0x10070f378` | `StemConnectionList::GetStemConnection(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:424` |
+| `0x10070f384` | `StemConnectionList::CountDefinedStemConnections() const` | method | `unknown_return_t` **slot** | none | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:424` |
+| `0x10070f3b8` | `StemConnectionList::DeleteStemConnection(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:424` |
+| `0x10070f40c` | `StemConnectionList::DeleteAllStemConnections()` | method | `unknown_return_t` **slot** | none | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:424` |
+| `0x10070f424` | `StemConnectionList::SwapStemConnections(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:424` |
+| `0x10070f484` | `StemConnectionList::CopyStemConnection(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:424` |
+| `0x10070f4d4` | `StemConnectionList::ResetStemConnections()` | method | `unknown_return_t` **slot** | none | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:424` |
+| `0x10070f50c` | `StemConnectionList::ResetStemConnection(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:424` |
+| `0x10070f52c` | `StemConnectionList::SetStemConnection(int, short, unsigned int, short, short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:424` |
+| `0x10070f560` | `StemConnectionList::GetStemConnection(int, STEMCONNECT&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:424` |
+| `0x10070f594` | `StemConnectionList::SetStemConnection(int, STEMCONNECT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:424` |
 
 <a id="header"></a>
 

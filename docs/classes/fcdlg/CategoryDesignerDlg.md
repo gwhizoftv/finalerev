@@ -1,10 +1,14 @@
 # `fcdlg::CategoryDesignerDlg`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 20, destructor 3, constructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 620 bytes | |
 | Polymorphic | yes: vtable `0x1028def20`, 75 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinaleDialog` (public) | typeinfo |
@@ -126,30 +130,30 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1002bdd10` | `fcdlg::CategoryDesignerDlg::CategoryDesignerDlg(EWND)` | constructor | none | `a1` **slots** | [149](../../source-files/149-CategoryDesignerDlg.cpp.md) |
-| `0x1002bdeb0` | `fcdlg::CategoryDesignerDlg::~CategoryDesignerDlg()` | destructor | none | none | [149](../../source-files/149-CategoryDesignerDlg.cpp.md) |
-| `0x1002bdf74` | `fcdlg::CategoryDesignerDlg::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [149](../../source-files/149-CategoryDesignerDlg.cpp.md) |
-| `0x1002be090` | `fcdlg::CategoryDesignerDlg::OnCategoryListSelchange()` | method | `unknown_return_t` **slot** | none | [149](../../source-files/149-CategoryDesignerDlg.cpp.md) |
-| `0x1002be0d4` | `fcdlg::CategoryDesignerDlg::OnDuplicatePressed()` | method | `unknown_return_t` **slot** | none | [149](../../source-files/149-CategoryDesignerDlg.cpp.md) |
-| `0x1002be3d8` | `fcdlg::CategoryDesignerDlg::OnRenamePressed()` | method | `unknown_return_t` **slot** | none | [149](../../source-files/149-CategoryDesignerDlg.cpp.md) |
-| `0x1002be5a4` | `fcdlg::CategoryDesignerDlg::OnDeletePressed()` | method | `unknown_return_t` **slot** | none | [149](../../source-files/149-CategoryDesignerDlg.cpp.md) |
-| `0x1002be86c` | `fcdlg::CategoryDesignerDlg::OnStaffListSelchange()` | method | `unknown_return_t` **slot** | none | [149](../../source-files/149-CategoryDesignerDlg.cpp.md) |
-| `0x1002bea34` | `fcdlg::CategoryDesignerDlg::OnEditStaffList()` | method | `unknown_return_t` **slot** | none | [149](../../source-files/149-CategoryDesignerDlg.cpp.md) |
-| `0x1002beb20` | `fcdlg::CategoryDesignerDlg::OnVertAlignPopupSelchange()` | method | `unknown_return_t` **slot** | none | [149](../../source-files/149-CategoryDesignerDlg.cpp.md) |
-| `0x1002bec3c` | `fcdlg::CategoryDesignerDlg::UpdateExampleBitmaps()` | method | `unknown_return_t` **slot** | none | [149](../../source-files/149-CategoryDesignerDlg.cpp.md) |
-| `0x1002becf0` | `fcdlg::CategoryDesignerDlg::UpdateFontControls()` | method | `unknown_return_t` **slot** | none | [149](../../source-files/149-CategoryDesignerDlg.cpp.md) |
-| `0x1002befa0` | `fcdlg::CategoryDesignerDlg::OnFontControlsChanged()` | method | `unknown_return_t` **slot** | none | [149](../../source-files/149-CategoryDesignerDlg.cpp.md) |
-| `0x1002bf104` | `fcdlg::CategoryDesignerDlg::OnFontSizeChanged()` | method | `unknown_return_t` **slot** | none | [149](../../source-files/149-CategoryDesignerDlg.cpp.md) |
-| `0x1002bf200` | `fcdlg::CategoryDesignerDlg::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [149](../../source-files/149-CategoryDesignerDlg.cpp.md) |
-| `0x1002bf414` | `fcdlg::CategoryDesignerDlg::InitFontControls()` | method | `unknown_return_t` **slot** | none | [149](../../source-files/149-CategoryDesignerDlg.cpp.md) |
-| `0x1002bf4b8` | `fcdlg::CategoryDesignerDlg::InitPositioningPopups()` | method | `unknown_return_t` **slot** | none | [149](../../source-files/149-CategoryDesignerDlg.cpp.md) |
-| `0x1002bf5f8` | `fcdlg::CategoryDesignerDlg::UpdateControls()` | method | `unknown_return_t` **slot** | none | [149](../../source-files/149-CategoryDesignerDlg.cpp.md) |
-| `0x1002bf934` | `fcdlg::CategoryDesignerDlg::OnOK()` | method | `unknown_return_t` **slot** | none | [149](../../source-files/149-CategoryDesignerDlg.cpp.md) |
-| `0x1002bf9bc` | `fcdlg::CategoryDesignerDlg::UpdateCatPositioning()` | method | `unknown_return_t` **slot** | none | [149](../../source-files/149-CategoryDesignerDlg.cpp.md) |
-| `0x1002bfa80` | `fcdlg::CategoryDesignerDlg::OnCancel()` | method | `unknown_return_t` **slot** | none | [149](../../source-files/149-CategoryDesignerDlg.cpp.md) |
-| `0x1002bfae8` | `fcdlg::CategoryDesignerDlg::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [149](../../source-files/149-CategoryDesignerDlg.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1002bdd10` | `fcdlg::CategoryDesignerDlg::CategoryDesignerDlg(EWND)` | constructor | none | `a1` **slots** | [149](../../source-files/149-CategoryDesignerDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:149` |
+| `0x1002bdeb0` | `fcdlg::CategoryDesignerDlg::~CategoryDesignerDlg()` | destructor | none | none | [149](../../source-files/149-CategoryDesignerDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:149` |
+| `0x1002bdf74` | `fcdlg::CategoryDesignerDlg::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [149](../../source-files/149-CategoryDesignerDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:149` |
+| `0x1002be090` | `fcdlg::CategoryDesignerDlg::OnCategoryListSelchange()` | method | `unknown_return_t` **slot** | none | [149](../../source-files/149-CategoryDesignerDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:149` |
+| `0x1002be0d4` | `fcdlg::CategoryDesignerDlg::OnDuplicatePressed()` | method | `unknown_return_t` **slot** | none | [149](../../source-files/149-CategoryDesignerDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:149` |
+| `0x1002be3d8` | `fcdlg::CategoryDesignerDlg::OnRenamePressed()` | method | `unknown_return_t` **slot** | none | [149](../../source-files/149-CategoryDesignerDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:149` |
+| `0x1002be5a4` | `fcdlg::CategoryDesignerDlg::OnDeletePressed()` | method | `unknown_return_t` **slot** | none | [149](../../source-files/149-CategoryDesignerDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:149` |
+| `0x1002be86c` | `fcdlg::CategoryDesignerDlg::OnStaffListSelchange()` | method | `unknown_return_t` **slot** | none | [149](../../source-files/149-CategoryDesignerDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:149` |
+| `0x1002bea34` | `fcdlg::CategoryDesignerDlg::OnEditStaffList()` | method | `unknown_return_t` **slot** | none | [149](../../source-files/149-CategoryDesignerDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:149` |
+| `0x1002beb20` | `fcdlg::CategoryDesignerDlg::OnVertAlignPopupSelchange()` | method | `unknown_return_t` **slot** | none | [149](../../source-files/149-CategoryDesignerDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:149` |
+| `0x1002bec3c` | `fcdlg::CategoryDesignerDlg::UpdateExampleBitmaps()` | method | `unknown_return_t` **slot** | none | [149](../../source-files/149-CategoryDesignerDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:149` |
+| `0x1002becf0` | `fcdlg::CategoryDesignerDlg::UpdateFontControls()` | method | `unknown_return_t` **slot** | none | [149](../../source-files/149-CategoryDesignerDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:149` |
+| `0x1002befa0` | `fcdlg::CategoryDesignerDlg::OnFontControlsChanged()` | method | `unknown_return_t` **slot** | none | [149](../../source-files/149-CategoryDesignerDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:149` |
+| `0x1002bf104` | `fcdlg::CategoryDesignerDlg::OnFontSizeChanged()` | method | `unknown_return_t` **slot** | none | [149](../../source-files/149-CategoryDesignerDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:149` |
+| `0x1002bf200` | `fcdlg::CategoryDesignerDlg::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [149](../../source-files/149-CategoryDesignerDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:149` |
+| `0x1002bf414` | `fcdlg::CategoryDesignerDlg::InitFontControls()` | method | `unknown_return_t` **slot** | none | [149](../../source-files/149-CategoryDesignerDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:149` |
+| `0x1002bf4b8` | `fcdlg::CategoryDesignerDlg::InitPositioningPopups()` | method | `unknown_return_t` **slot** | none | [149](../../source-files/149-CategoryDesignerDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:149` |
+| `0x1002bf5f8` | `fcdlg::CategoryDesignerDlg::UpdateControls()` | method | `unknown_return_t` **slot** | none | [149](../../source-files/149-CategoryDesignerDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:149` |
+| `0x1002bf934` | `fcdlg::CategoryDesignerDlg::OnOK()` | method | `unknown_return_t` **slot** | none | [149](../../source-files/149-CategoryDesignerDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:149` |
+| `0x1002bf9bc` | `fcdlg::CategoryDesignerDlg::UpdateCatPositioning()` | method | `unknown_return_t` **slot** | none | [149](../../source-files/149-CategoryDesignerDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:149` |
+| `0x1002bfa80` | `fcdlg::CategoryDesignerDlg::OnCancel()` | method | `unknown_return_t` **slot** | none | [149](../../source-files/149-CategoryDesignerDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:149` |
+| `0x1002bfae8` | `fcdlg::CategoryDesignerDlg::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [149](../../source-files/149-CategoryDesignerDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:149` |
 
 <a id="header"></a>
 

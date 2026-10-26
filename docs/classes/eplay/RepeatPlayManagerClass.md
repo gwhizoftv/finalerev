@@ -1,10 +1,14 @@
 # `eplay::RepeatPlayManagerClass`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 10, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 56 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -27,19 +31,19 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100008f6c` | `eplay::RepeatPlayManagerClass::~RepeatPlayManagerClass()` | destructor | none | none | [2](../../source-files/002-findata.cpp.md) |
-| `0x1007f7e68` | `eplay::RepeatPlayManagerClass::FindRepeatPlayRecord(short, short, int, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [483](../../source-files/483-INITRPTS.CPP.md) |
-| `0x1007f7f44` | `eplay::RepeatPlayManagerClass::IncrementPassCount(short, short, int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [483](../../source-files/483-INITRPTS.CPP.md) |
-| `0x1007f81a4` | `eplay::RepeatPlayManagerClass::Init()` | method | `unknown_return_t` **slot** | none | [483](../../source-files/483-INITRPTS.CPP.md) |
-| `0x1007f81dc` | `eplay::RepeatPlayManagerClass::LoadRepeatMap()` | method | `unknown_return_t` **slot** | none | [483](../../source-files/483-INITRPTS.CPP.md) |
-| `0x1007f84d0` | `eplay::RepeatPlayManagerClass::UpdateGraphicRepeatTargets()` | method | `unknown_return_t` **slot** | none | [483](../../source-files/483-INITRPTS.CPP.md) |
-| `0x1007f8644` | `eplay::RepeatPlayManagerClass::Chase(MeasPoint const&, int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [483](../../source-files/483-INITRPTS.CPP.md) |
-| `0x1008d1390` | `eplay::RepeatPlayManagerClass::NextPlayMeasure(short, MeasPoint const&, short&, bool*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [539](../../source-files/539-NEXTPLME.CPP.md) |
-| `0x1008d19c8` | `eplay::RepeatPlayManagerClass::IncrementMeasurePass(short, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [539](../../source-files/539-NEXTPLME.CPP.md) |
-| `0x1008d1a5c` | `eplay::RepeatPlayManagerClass::FindRepeatMark(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [539](../../source-files/539-NEXTPLME.CPP.md) |
-| `0x1008d1b98` | `eplay::RepeatPlayManagerClass::DecrementMeasurePass(short, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [539](../../source-files/539-NEXTPLME.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100008f6c` | `eplay::RepeatPlayManagerClass::~RepeatPlayManagerClass()` | destructor | none | none | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x1007f7e68` | `eplay::RepeatPlayManagerClass::FindRepeatPlayRecord(short, short, int, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [483](../../source-files/483-INITRPTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:483` |
+| `0x1007f7f44` | `eplay::RepeatPlayManagerClass::IncrementPassCount(short, short, int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [483](../../source-files/483-INITRPTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:483` |
+| `0x1007f81a4` | `eplay::RepeatPlayManagerClass::Init()` | method | `unknown_return_t` **slot** | none | [483](../../source-files/483-INITRPTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:483` |
+| `0x1007f81dc` | `eplay::RepeatPlayManagerClass::LoadRepeatMap()` | method | `unknown_return_t` **slot** | none | [483](../../source-files/483-INITRPTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:483` |
+| `0x1007f84d0` | `eplay::RepeatPlayManagerClass::UpdateGraphicRepeatTargets()` | method | `unknown_return_t` **slot** | none | [483](../../source-files/483-INITRPTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:483` |
+| `0x1007f8644` | `eplay::RepeatPlayManagerClass::Chase(MeasPoint const&, int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [483](../../source-files/483-INITRPTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:483` |
+| `0x1008d1390` | `eplay::RepeatPlayManagerClass::NextPlayMeasure(short, MeasPoint const&, short&, bool*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [539](../../source-files/539-NEXTPLME.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:539` |
+| `0x1008d19c8` | `eplay::RepeatPlayManagerClass::IncrementMeasurePass(short, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [539](../../source-files/539-NEXTPLME.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:539` |
+| `0x1008d1a5c` | `eplay::RepeatPlayManagerClass::FindRepeatMark(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [539](../../source-files/539-NEXTPLME.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:539` |
+| `0x1008d1b98` | `eplay::RepeatPlayManagerClass::DecrementMeasurePass(short, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [539](../../source-files/539-NEXTPLME.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:539` |
 
 <a id="header"></a>
 

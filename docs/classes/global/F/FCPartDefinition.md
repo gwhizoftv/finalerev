@@ -1,10 +1,14 @@
 # `FCPartDefinition`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 54, operator 1, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 14 bytes (layout) | Objective-C type encoding ([record layout](../../../source-files/record-layouts.md#layout-FCPartDefinition)) |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -45,64 +49,64 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10063ec60` | `FCPartDefinition::GetPartDefSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [364](../../../source-files/364-FCPartDefinitionMarkup.cpp.md) |
-| `0x10063eca4` | `FCPartDefinition::SetPartNameID(FCPartDefinition&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [364](../../../source-files/364-FCPartDefinitionMarkup.cpp.md) |
-| `0x10063ecdc` | `FCPartDefinition::SetPartOrder(FCPartDefinition&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [364](../../../source-files/364-FCPartDefinitionMarkup.cpp.md) |
-| `0x10063ed14` | `FCPartDefinition::SetNumCopies(FCPartDefinition&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [364](../../../source-files/364-FCPartDefinitionMarkup.cpp.md) |
-| `0x10063ed4c` | `FCPartDefinition::SetDoPrint(FCPartDefinition&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [364](../../../source-files/364-FCPartDefinitionMarkup.cpp.md) |
-| `0x10063ed5c` | `FCPartDefinition::SetDoExtract(FCPartDefinition&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [364](../../../source-files/364-FCPartDefinitionMarkup.cpp.md) |
-| `0x10063ed6c` | `FCPartDefinition::SetApplyFormat(FCPartDefinition&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [364](../../../source-files/364-FCPartDefinitionMarkup.cpp.md) |
-| `0x10063ed7c` | `FCPartDefinition::SetNeedsRecalc(FCPartDefinition&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [364](../../../source-files/364-FCPartDefinitionMarkup.cpp.md) |
-| `0x10063ed84` | `FCPartDefinition::SetNeedsSpacing(FCPartDefinition&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [364](../../../source-files/364-FCPartDefinitionMarkup.cpp.md) |
-| `0x10063ed94` | `FCPartDefinition::SetIsNewPart(FCPartDefinition&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [364](../../../source-files/364-FCPartDefinitionMarkup.cpp.md) |
-| `0x10063eda4` | `FCPartDefinition::SetIsModified(FCPartDefinition&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [364](../../../source-files/364-FCPartDefinitionMarkup.cpp.md) |
-| `0x10063edb4` | `FCPartDefinition::SetNameIsDefault(FCPartDefinition&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [364](../../../source-files/364-FCPartDefinitionMarkup.cpp.md) |
-| `0x10063edc4` | `FCPartDefinition::SetUseAsSMPInst(FCPartDefinition&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [364](../../../source-files/364-FCPartDefinitionMarkup.cpp.md) |
-| `0x10063edd4` | `FCPartDefinition::SetUnlinkInstruments(FCPartDefinition&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [364](../../../source-files/364-FCPartDefinitionMarkup.cpp.md) |
-| `0x10063ede4` | `FCPartDefinition::SetSmartMusicInst(FCPartDefinition&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [364](../../../source-files/364-FCPartDefinitionMarkup.cpp.md) |
-| `0x10063ee10` | `FCPartDefinition::SetDefaultNameStaff(FCPartDefinition&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [364](../../../source-files/364-FCPartDefinitionMarkup.cpp.md) |
-| `0x10063ee3c` | `FCPartDefinition::SetDefaultNameGroup(FCPartDefinition&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [364](../../../source-files/364-FCPartDefinitionMarkup.cpp.md) |
-| `0x10063ee6c` | `FCPartDefinition::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [364](../../../source-files/364-FCPartDefinitionMarkup.cpp.md) |
-| `0x10063f440` | `FCPartDefinition::CreateFCPartDefinition(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [364](../../../source-files/364-FCPartDefinitionMarkup.cpp.md) |
-| `0x10063f588` | `FCPartDefinition::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [364](../../../source-files/364-FCPartDefinitionMarkup.cpp.md) |
-| `0x10063f5e4` | `FCPartDefinition::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [364](../../../source-files/364-FCPartDefinitionMarkup.cpp.md) |
-| `0x10073122c` | `FCPartDefinition::GetEnablePartNameInsertExpansion()` | method | `unknown_return_t` **slot** | none | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x100731238` | `FCPartDefinition::SetEnablePartNameInsertExpansion(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x100731244` | `FCPartDefinition::InitializeNewPart()` | method | `unknown_return_t` **slot** | none | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x1007312a4` | `FCPartDefinition::SavePartDefinition()` | method | `unknown_return_t` **slot** | none | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x1007312dc` | `FCPartDefinition::InitializeScorePart(FinUString const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x1007314a0` | `FCPartDefinition::LoadPartDefinition(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x1007314e0` | `FCPartDefinition::InitScorePartNameStyle(ETextBlock const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x100731694` | `FCPartDefinition::operator=(FCPartDefinition const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x1007316c0` | `FCPartDefinition::GetPartName(bool, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x10073198c` | `FCPartDefinition::GetPartNameID(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x1007319a8` | `FCPartDefinition::GetDefaultPartNameStaffCmper() const` | method | `unknown_return_t` **slot** | none | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x1007319b8` | `FCPartDefinition::GetDefaultPartNameGroupCmper() const` | method | `unknown_return_t` **slot** | none | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x1007319cc` | `FCPartDefinition::GetPartName_old(bool, unsigned int, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x100731f74` | `FCPartDefinition::SetRawNeedsUpdateLayout(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x100731f94` | `FCPartDefinition::SetNeedsUpdateLayout(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x100731fe8` | `FCPartDefinition::SavePartDefinition(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x100732020` | `FCPartDefinition::Exist(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x100732030` | `FCPartDefinition::Sweep(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x100732098` | `FCPartDefinition::Delete(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x10073251c` | `FCPartDefinition::DeleteAll()` | method | `unknown_return_t` **slot** | none | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x100732b94` | `FCPartDefinition::GetCurrentEnigmaPartOrder()` | method | `unknown_return_t` **slot** | none | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x100732bd4` | `FCPartDefinition::SetCurrentEnigmaPartByOrder(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x100732dc0` | `FCPartDefinition::CountParts()` | method | `unknown_return_t` **slot** | none | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x100732dfc` | `FCPartDefinition::GetMaxPartID()` | method | `unknown_return_t` **slot** | none | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x100732e34` | `FCPartDefinition::ChangePartNameID(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x100732f0c` | `FCPartDefinition::GetScoreNameW(FinUString&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x100732fe4` | `FCPartDefinition::SetScoreNameW(FinUString const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x100733134` | `FCPartDefinition::IsTextInUse(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x1007331f4` | `FCPartDefinition::UpdateLayoutForPart(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x10073369c` | `FCPartDefinition::GetDefaultPartNameID() const` | method | `unknown_return_t` **slot** | none | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x100733770` | `FCPartDefinition::GetUnlinkInstruments() const` | method | `unknown_return_t` **slot** | none | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x10073378c` | `FCPartDefinition::SetUnlinkInstruments(bool, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x1007337bc` | `FCPartDefinition::LinkInstrumentsForPartsWithStaves(std::__1::deque<short, std::__1::allocator<short>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x100733920` | `FCPartDefinition::GetCurrentPartInstrumentsUnlinked()` | method | `unknown_return_t` **slot** | none | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
-| `0x10073b11c` | `FCPartDefinition::FCPartDefinition(short)` | constructor | none | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10063ec60` | `FCPartDefinition::GetPartDefSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [364](../../../source-files/364-FCPartDefinitionMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:364` |
+| `0x10063eca4` | `FCPartDefinition::SetPartNameID(FCPartDefinition&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [364](../../../source-files/364-FCPartDefinitionMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:364` |
+| `0x10063ecdc` | `FCPartDefinition::SetPartOrder(FCPartDefinition&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [364](../../../source-files/364-FCPartDefinitionMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:364` |
+| `0x10063ed14` | `FCPartDefinition::SetNumCopies(FCPartDefinition&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [364](../../../source-files/364-FCPartDefinitionMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:364` |
+| `0x10063ed4c` | `FCPartDefinition::SetDoPrint(FCPartDefinition&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [364](../../../source-files/364-FCPartDefinitionMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:364` |
+| `0x10063ed5c` | `FCPartDefinition::SetDoExtract(FCPartDefinition&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [364](../../../source-files/364-FCPartDefinitionMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:364` |
+| `0x10063ed6c` | `FCPartDefinition::SetApplyFormat(FCPartDefinition&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [364](../../../source-files/364-FCPartDefinitionMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:364` |
+| `0x10063ed7c` | `FCPartDefinition::SetNeedsRecalc(FCPartDefinition&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [364](../../../source-files/364-FCPartDefinitionMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:364` |
+| `0x10063ed84` | `FCPartDefinition::SetNeedsSpacing(FCPartDefinition&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [364](../../../source-files/364-FCPartDefinitionMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:364` |
+| `0x10063ed94` | `FCPartDefinition::SetIsNewPart(FCPartDefinition&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [364](../../../source-files/364-FCPartDefinitionMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:364` |
+| `0x10063eda4` | `FCPartDefinition::SetIsModified(FCPartDefinition&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [364](../../../source-files/364-FCPartDefinitionMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:364` |
+| `0x10063edb4` | `FCPartDefinition::SetNameIsDefault(FCPartDefinition&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [364](../../../source-files/364-FCPartDefinitionMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:364` |
+| `0x10063edc4` | `FCPartDefinition::SetUseAsSMPInst(FCPartDefinition&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [364](../../../source-files/364-FCPartDefinitionMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:364` |
+| `0x10063edd4` | `FCPartDefinition::SetUnlinkInstruments(FCPartDefinition&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [364](../../../source-files/364-FCPartDefinitionMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:364` |
+| `0x10063ede4` | `FCPartDefinition::SetSmartMusicInst(FCPartDefinition&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [364](../../../source-files/364-FCPartDefinitionMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:364` |
+| `0x10063ee10` | `FCPartDefinition::SetDefaultNameStaff(FCPartDefinition&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [364](../../../source-files/364-FCPartDefinitionMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:364` |
+| `0x10063ee3c` | `FCPartDefinition::SetDefaultNameGroup(FCPartDefinition&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [364](../../../source-files/364-FCPartDefinitionMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:364` |
+| `0x10063ee6c` | `FCPartDefinition::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [364](../../../source-files/364-FCPartDefinitionMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:364` |
+| `0x10063f440` | `FCPartDefinition::CreateFCPartDefinition(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [364](../../../source-files/364-FCPartDefinitionMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:364` |
+| `0x10063f588` | `FCPartDefinition::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [364](../../../source-files/364-FCPartDefinitionMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:364` |
+| `0x10063f5e4` | `FCPartDefinition::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [364](../../../source-files/364-FCPartDefinitionMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:364` |
+| `0x10073122c` | `FCPartDefinition::GetEnablePartNameInsertExpansion()` | method | `unknown_return_t` **slot** | none | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x100731238` | `FCPartDefinition::SetEnablePartNameInsertExpansion(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x100731244` | `FCPartDefinition::InitializeNewPart()` | method | `unknown_return_t` **slot** | none | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x1007312a4` | `FCPartDefinition::SavePartDefinition()` | method | `unknown_return_t` **slot** | none | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x1007312dc` | `FCPartDefinition::InitializeScorePart(FinUString const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x1007314a0` | `FCPartDefinition::LoadPartDefinition(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x1007314e0` | `FCPartDefinition::InitScorePartNameStyle(ETextBlock const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x100731694` | `FCPartDefinition::operator=(FCPartDefinition const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x1007316c0` | `FCPartDefinition::GetPartName(bool, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x10073198c` | `FCPartDefinition::GetPartNameID(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x1007319a8` | `FCPartDefinition::GetDefaultPartNameStaffCmper() const` | method | `unknown_return_t` **slot** | none | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x1007319b8` | `FCPartDefinition::GetDefaultPartNameGroupCmper() const` | method | `unknown_return_t` **slot** | none | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x1007319cc` | `FCPartDefinition::GetPartName_old(bool, unsigned int, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x100731f74` | `FCPartDefinition::SetRawNeedsUpdateLayout(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x100731f94` | `FCPartDefinition::SetNeedsUpdateLayout(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x100731fe8` | `FCPartDefinition::SavePartDefinition(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x100732020` | `FCPartDefinition::Exist(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x100732030` | `FCPartDefinition::Sweep(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x100732098` | `FCPartDefinition::Delete(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x10073251c` | `FCPartDefinition::DeleteAll()` | method | `unknown_return_t` **slot** | none | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x100732b94` | `FCPartDefinition::GetCurrentEnigmaPartOrder()` | method | `unknown_return_t` **slot** | none | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x100732bd4` | `FCPartDefinition::SetCurrentEnigmaPartByOrder(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x100732dc0` | `FCPartDefinition::CountParts()` | method | `unknown_return_t` **slot** | none | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x100732dfc` | `FCPartDefinition::GetMaxPartID()` | method | `unknown_return_t` **slot** | none | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x100732e34` | `FCPartDefinition::ChangePartNameID(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x100732f0c` | `FCPartDefinition::GetScoreNameW(FinUString&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x100732fe4` | `FCPartDefinition::SetScoreNameW(FinUString const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x100733134` | `FCPartDefinition::IsTextInUse(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x1007331f4` | `FCPartDefinition::UpdateLayoutForPart(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x10073369c` | `FCPartDefinition::GetDefaultPartNameID() const` | method | `unknown_return_t` **slot** | none | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x100733770` | `FCPartDefinition::GetUnlinkInstruments() const` | method | `unknown_return_t` **slot** | none | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x10073378c` | `FCPartDefinition::SetUnlinkInstruments(bool, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x1007337bc` | `FCPartDefinition::LinkInstrumentsForPartsWithStaves(std::__1::deque<short, std::__1::allocator<short>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x100733920` | `FCPartDefinition::GetCurrentPartInstrumentsUnlinked()` | method | `unknown_return_t` **slot** | none | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
+| `0x10073b11c` | `FCPartDefinition::FCPartDefinition(short)` | constructor | none | `a1` **slots** | [431](../../../source-files/431-FCPartDefinition.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:431` |
 
 ## Static members
 

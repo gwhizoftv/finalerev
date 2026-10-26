@@ -1,10 +1,14 @@
 # `edb::UndoTransaction`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 10, destructor 3, constructor 2, operator 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 304 bytes (exact) | `std::vector<edb::UndoTransaction>` holds `SIZE_MAX / 304` |
 | Polymorphic | yes: vtable `0x1028e18d0`, 6 slots in its first group | decoded vtable |
 | Base classes | `edb::eDatabaseObject` (public) | typeinfo |
@@ -29,22 +33,22 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100317518` | `edb::UndoTransaction::StartEdit(unsigned int, int, ftool::FINTOOLID, edb::UndoData const*, unsigned short const*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [175](../../source-files/175-edbUndo.CPP.md) |
-| `0x10031757c` | `edb::UndoTransaction::EndEdit()` | method | `unknown_return_t` **slot** | none | [175](../../source-files/175-edbUndo.CPP.md) |
-| `0x100317970` | `edb::UndoTransaction::operator=(edb::UndoTransaction const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [175](../../source-files/175-edbUndo.CPP.md) |
-| `0x1003185b0` | `edb::UndoTransaction::UndoEdit(edb::eDocRec&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [175](../../source-files/175-edbUndo.CPP.md) |
-| `0x10031870c` | `edb::UndoTransaction::RedoEdit(edb::eDocRec&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [175](../../source-files/175-edbUndo.CPP.md) |
-| `0x100318b08` | `edb::UndoTransaction::MergeUndoTransaction(edb::UndoTransaction const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [175](../../source-files/175-edbUndo.CPP.md) |
-| `0x100318d8c` | `edb::UndoTransaction::ReverseUndoTransaction()` | method | `unknown_return_t` **slot** | none | [175](../../source-files/175-edbUndo.CPP.md) |
-| `0x100319200` | `edb::UndoTransaction::UndoTransaction()` | constructor | none | none | [175](../../source-files/175-edbUndo.CPP.md) |
-| `0x100319350` | `edb::UndoTransaction::~UndoTransaction()` | destructor | none | none | [175](../../source-files/175-edbUndo.CPP.md) |
-| `0x100319458` | `edb::UndoTransaction::UndoTransaction(edb::UndoTransaction const&)` | constructor | none | `a1` **slots** | [175](../../source-files/175-edbUndo.CPP.md) |
-| `0x10031a8c8` | `edb::UndoTransaction::GetObjectSize() const` | method | `unknown_return_t` **slot** | none | [175](../../source-files/175-edbUndo.CPP.md) |
-| `0x10031a9a4` | `edb::UndoTransaction::GetObjectCount() const` | method | `unknown_return_t` **slot** | none | [175](../../source-files/175-edbUndo.CPP.md) |
-| `0x10031aa44` | `edb::UndoTransaction::GetObjectSlack() const` | method | `unknown_return_t` **slot** | none | [175](../../source-files/175-edbUndo.CPP.md) |
-| `0x10031ab28` | `edb::UndoTransaction::GetRecordCount() const` | method | `unknown_return_t` **slot** | none | [175](../../source-files/175-edbUndo.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100317518` | `edb::UndoTransaction::StartEdit(unsigned int, int, ftool::FINTOOLID, edb::UndoData const*, unsigned short const*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [175](../../source-files/175-edbUndo.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:175` |
+| `0x10031757c` | `edb::UndoTransaction::EndEdit()` | method | `unknown_return_t` **slot** | none | [175](../../source-files/175-edbUndo.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:175` |
+| `0x100317970` | `edb::UndoTransaction::operator=(edb::UndoTransaction const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [175](../../source-files/175-edbUndo.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:175` |
+| `0x1003185b0` | `edb::UndoTransaction::UndoEdit(edb::eDocRec&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [175](../../source-files/175-edbUndo.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:175` |
+| `0x10031870c` | `edb::UndoTransaction::RedoEdit(edb::eDocRec&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [175](../../source-files/175-edbUndo.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:175` |
+| `0x100318b08` | `edb::UndoTransaction::MergeUndoTransaction(edb::UndoTransaction const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [175](../../source-files/175-edbUndo.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:175` |
+| `0x100318d8c` | `edb::UndoTransaction::ReverseUndoTransaction()` | method | `unknown_return_t` **slot** | none | [175](../../source-files/175-edbUndo.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:175` |
+| `0x100319200` | `edb::UndoTransaction::UndoTransaction()` | constructor | none | none | [175](../../source-files/175-edbUndo.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:175` |
+| `0x100319350` | `edb::UndoTransaction::~UndoTransaction()` | destructor | none | none | [175](../../source-files/175-edbUndo.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:175` |
+| `0x100319458` | `edb::UndoTransaction::UndoTransaction(edb::UndoTransaction const&)` | constructor | none | `a1` **slots** | [175](../../source-files/175-edbUndo.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:175` |
+| `0x10031a8c8` | `edb::UndoTransaction::GetObjectSize() const` | method | `unknown_return_t` **slot** | none | [175](../../source-files/175-edbUndo.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:175` |
+| `0x10031a9a4` | `edb::UndoTransaction::GetObjectCount() const` | method | `unknown_return_t` **slot** | none | [175](../../source-files/175-edbUndo.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:175` |
+| `0x10031aa44` | `edb::UndoTransaction::GetObjectSlack() const` | method | `unknown_return_t` **slot** | none | [175](../../source-files/175-edbUndo.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:175` |
+| `0x10031ab28` | `edb::UndoTransaction::GetRecordCount() const` | method | `unknown_return_t` **slot** | none | [175](../../source-files/175-edbUndo.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:175` |
 
 <a id="header"></a>
 

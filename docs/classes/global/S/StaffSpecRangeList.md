@@ -1,10 +1,14 @@
 # `StaffSpecRangeList`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 2, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x10290b8e0`, 3 slots in its first group | decoded vtable |
 | Base classes | `FinVector<StaffSpecRange>` (public) | typeinfo |
@@ -26,11 +30,11 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1005e513c` | `StaffSpecRangeList::LoadStaffSpecRangeList(StaffSpec const&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [338](../../../source-files/338-HyperContDataDlg.cpp.md) |
-| `0x1005e92f4` | `StaffSpecRangeList::LoadStaffSpecRangeList(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [338](../../../source-files/338-HyperContDataDlg.cpp.md) |
-| `0x100958824` | `StaffSpecRangeList::~StaffSpecRangeList()` | destructor | none | none | [561](../../../source-files/561-SEROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1005e513c` | `StaffSpecRangeList::LoadStaffSpecRangeList(StaffSpec const&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [338](../../../source-files/338-HyperContDataDlg.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:338` |
+| `0x1005e92f4` | `StaffSpecRangeList::LoadStaffSpecRangeList(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [338](../../../source-files/338-HyperContDataDlg.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:338` |
+| `0x100958824` | `StaffSpecRangeList::~StaffSpecRangeList()` | destructor | none | none | [561](../../../source-files/561-SEROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:561` |
 
 <a id="header"></a>
 

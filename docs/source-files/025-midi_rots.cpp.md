@@ -1,5 +1,7 @@
 # midi_rots.cpp
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 25 of 635 · previous: [MDSYS.CPP](024-MDSYS.CPP.md) · next: [MCPreferences.mm](026-MCPreferences.mm.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 104 (104 names) |
 | Static initializer | `__GLOBAL__sub_I_midi_rots.cpp` at `0x1000660bc`, 1,884 bytes |
 | Types | static initializer 1, constructor 3, destructor 11, method 16, operator 4, namespace function 1, C++ function 28, C function 6, Objective-C method 13, block 1, thunk 4, library 16 |
+| Origins (including cold parts) | [Boost](../THIRD-PARTY.md#boost) 16, [Finale](../THIRD-PARTY.md#finale) 96 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 63, file-local 41 |
 | Main owners | (unqualified) 35, `ftool::MIDITool` 12, `boost::wrapexcept<boost::bad_rational>` 10, `FCListenDlgController` 7, `FCOutlineView` 6 |
 | Cold parts at the end of the code | 8 (320 bytes) |
@@ -24,127 +28,127 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x10005b2d8` | 52 | Objective-C method | file-local | `-[FCListenDlgController initWithWindow:]` | `id` | initWithWindow: `id` |
-| `0x10005b30c` | 52 | Objective-C method | file-local | `-[FCListenDlgController initWithWindowNibName:]` | `id` | initWithWindowNibName: `id` |
-| `0x10005b340` | 272 | Objective-C method | file-local | `-[FCListenDlgController windowDidLoad]` | `void` | none |
-| `0x10005b450` | 16 | Objective-C method | file-local | `-[FCListenDlgController setListenData:]` | `void` | setListenData: `struct NOTE_LISTEN_DATA *` (layout: [NOTE_LISTEN_DATA](record-layouts.md#layout-NOTE_LISTEN_DATA)) |
-| `0x10005b460` | 152 | Objective-C method | file-local | `-[FCListenDlgController dealloc]` | `void` | none |
-| `0x10005b4f8` | 68 | Objective-C method | file-local | `-[FCListenDlgController onCancel:]` | `void` | onCancel: `id` |
-| `0x10005b53c` | 184 | Objective-C method | file-local | `-[FCListenDlgController onCallbackTimer:]` | `void` | onCallbackTimer: `id` |
-| `0x10005b5f4` | 8 | Objective-C method | file-local | `-[FCOutlineView wantsPeriodicDraggingUpdates]` | `bool` | none |
-| `0x10005b5fc` | 484 | Objective-C method | file-local | `-[FCOutlineView draggingEntered:]` | `unsigned long long` | draggingEntered: `id` |
-| `0x10005b7e0` | 484 | Objective-C method | file-local | `-[FCOutlineView draggingUpdated:]` | `unsigned long long` | draggingUpdated: `id` |
-| `0x10005b9c4` | 196 | Objective-C method | file-local | `-[FCOutlineView dragImageForRowsWithIndexes:tableColumns:event:offset:]` | `id` | dragImageForRowsWithIndexes: `id`<br>tableColumns: `id`<br>event: `id`<br>offset: `struct CGPoint *` (layout: [CGPoint](record-layouts.md#layout-CGPoint)) |
-| `0x10005ba88` | 492 | Objective-C method | file-local | `-[FCOutlineView drawBackgroundInClipRect:]` | `void` | drawBackgroundInClipRect: `struct CGRect` (layout: [CGRect](record-layouts.md#layout-CGRect)) |
-| `0x10005bc74` | 184 | Objective-C method | file-local | `-[FCOutlineView reloadData]` | `void` | none |
-| `0x10005bd2c` | 8 | method | hidden | `ftool::ZoomTool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` | — | 1. `ftool::TOOL_INIT_MODE` |
-| `0x10005bd34` | 8 | method | hidden | `ftool::ZoomTool::DoToolExitHandler(ftool::TOOL_INIT_MODE)` | — | 1. `ftool::TOOL_INIT_MODE` |
-| `0x10005bd3c` | 308 | method | hidden | `ftool::ZoomTool::DoSetCursorHandler(EHPOINT const&)` | — | 1. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT)) |
-| `0x10005be70` | 640 | method | hidden | `ftool::ZoomTool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` | — | 1. `TM_MOUSECLICK_DATA const&` (layout: [TM_MOUSECLICK_DATA](record-layouts.md#layout-TM_MOUSECLICK_DATA)) |
-| `0x10005c0f0` | 4 | destructor | hidden | `ftool::ZoomTool::~ZoomTool()` | none (destructor) | none |
-| `0x10005c0f4` | 4 | destructor | hidden | `ftool::ZoomTool::~ZoomTool()` | none (destructor) | none |
-| `0x10005c0f8` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
-| `0x10005c108` | 12 | C++ function | hidden | `GetMidiToolAction()` | — | none |
-| `0x10005c114` | 20 | C++ function | hidden | `SetMidiToolAction(int)` | — | 1. `int` |
-| `0x10005c128` | 276 | method | hidden | `ftool::MIDITool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` | — | 1. `ftool::TOOL_INIT_MODE` |
-| `0x10005c23c` | 84 | block | file-local | `invocation function for block in ftool::MIDITool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` | `invocation function for block in` | 1. `ftool::TOOL_INIT_MODE` |
-| `0x10005c290` | 88 | method | hidden | `ftool::MIDITool::DoToolExitHandler(ftool::TOOL_INIT_MODE)` | — | 1. `ftool::TOOL_INIT_MODE` |
-| `0x10005c2e8` | 568 | method | hidden | `ftool::MIDITool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` | — | 1. `TM_MOUSECLICK_DATA const&` (layout: [TM_MOUSECLICK_DATA](record-layouts.md#layout-TM_MOUSECLICK_DATA)) |
-| `0x10005c520` | 1,052 | namespace function | hidden | `ftool::CopyDraggedMIDIData(FINMUSICPOINT&)` | — | 1. `FINMUSICPOINT&` (layout: [FINMUSICPOINT](record-layouts.md#layout-FINMUSICPOINT)) |
-| `0x10005c93c` | 360 | C++ function | file-local | `DisplayMidiMessage()` | — | none |
-| `0x10005caa4` | 376 | method | hidden | `ftool::MIDITool::DoKeyDownHandler(TM_KEYDOWN_DATA const&)` | — | 1. `TM_KEYDOWN_DATA const&` |
-| `0x10005cc1c` | 24 | method | hidden | `ftool::MIDITool::DoSelectAllHandler()` | — | none |
-| `0x10005cc34` | 88 | method | hidden | `ftool::MIDITool::DoMenuHandler(TM_MENU_DATA const&)` | — | 1. `TM_MENU_DATA const&` |
-| `0x10005cc8c` | 5,040 | C++ function | file-local | `MIDICommand(TM_MENU_DATA const&)` | — | 1. `TM_MENU_DATA const&` |
-| `0x10005e03c` | 76 | method | hidden | `ftool::MIDITool::DoAdjustMenusHandler(EMENU const&)` | — | 1. `EMENU const&` (layout: [EMENU](record-layouts.md#layout-EMENU)) |
-| `0x10005e088` | 1,320 | C++ function | file-local | `AdjustMIDIToolMenu(EMENU, bool)` | — | 1. `EMENU` (layout: [EMENU](record-layouts.md#layout-EMENU))<br>2. `bool` |
-| `0x10005e5b0` | 24 | method | hidden | `ftool::MIDITool::DoPostUpdateHandler()` | — | none |
-| `0x10005e5c8` | 28 | method | hidden | `ftool::MIDITool::DoLayerChangeDoneHandler(short)` | — | 1. `short` |
-| `0x10005e5e4` | 15,072 | C++ function | hidden | `DrawUserPanes(bool, bool, bool, bool)` | — | 1. `bool`<br>2. `bool`<br>3. `bool`<br>4. `bool` |
-| `0x1000620c4` | 68 | C++ function | file-local | `SetMidiHardDisps()` | — | none |
-| `0x100062108` | 132 | C++ function | hidden | `MidiYAxisUserItemProc(EDLG, short, EHRECT)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `EHRECT` (layout: [EHRECT](record-layouts.md#layout-EHRECT)) |
-| `0x10006218c` | 132 | C++ function | hidden | `MidiXAxisUserItemProc(EDLG, short, EHRECT)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `EHRECT` (layout: [EHRECT](record-layouts.md#layout-EHRECT)) |
-| `0x100062210` | 132 | C++ function | hidden | `MidiNotateUserItemProc(EDLG, short, EHRECT)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `EHRECT` (layout: [EHRECT](record-layouts.md#layout-EHRECT)) |
-| `0x100062294` | 132 | C++ function | hidden | `MidiDisplayUserItemProc(EDLG, short, EHRECT)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `EHRECT` (layout: [EHRECT](record-layouts.md#layout-EHRECT)) |
-| `0x100062318` | 528 | C++ function | hidden | `EditTempoStaff()` | — | none |
-| `0x100062528` | 468 | C++ function | file-local | `MIDICommandEditType(int, bool)` | — | 1. `int`<br>2. `bool` |
-| `0x1000626fc` | 812 | C++ function | file-local | `midi_window(FINMUSICPOINT const&, short, short, short)` | — | 1. `FINMUSICPOINT const&` (layout: [FINMUSICPOINT](record-layouts.md#layout-FINMUSICPOINT))<br>2. `short`<br>3. `short`<br>4. `short` |
-| `0x100062a28` | 4 | destructor | hidden | `ftool::MIDITool::~MIDITool()` | none (destructor) | none |
-| `0x100062a2c` | 4 | destructor | hidden | `ftool::MIDITool::~MIDITool()` | none (destructor) | none |
-| `0x100062a30` | 184 | constructor | hidden | `PROGRESSDATA::PROGRESSDATA()` | none (constructor) | none |
-| `0x100062ae8` | 84 | method | hidden | `PROGRESSDATA::Clear()` | — | none |
-| `0x100062b3c` | 64 | destructor | hidden | `PROGRESSDATA::~PROGRESSDATA()` | none (destructor) | none |
-| `0x100062b7c` | 1,052 | C++ function | file-local | `InvalMidi(int, int)` | — | 1. `int`<br>2. `int` |
-| `0x100062f98` | 300 | library | hidden | `boost::rational<int>::normalize()` | — | none |
-| `0x1000630c4` | 92 | library | hidden | `void boost::throw_exception<boost::bad_rational>(boost::bad_rational const&, boost::source_location const&)` | `void` | 1. `boost::bad_rational const&`<br>2. `boost::source_location const&` |
-| `0x100063120` | 4 | library | hidden | `boost::bad_rational::~bad_rational()` | — | none |
-| `0x100063124` | 128 | library | hidden | `int boost::integer::gcd<int>(int const&, int const&)` | `int` | 1. `int const&`<br>2. `int const&` |
-| `0x1000631a4` | 100 | library | hidden | `boost::wrapexcept<boost::bad_rational>::wrapexcept(boost::bad_rational const&, boost::source_location const&)` | — | 1. `boost::bad_rational const&`<br>2. `boost::source_location const&` |
-| `0x100063208` | 64 | library | hidden | `boost::wrapexcept<boost::bad_rational>::~wrapexcept()` | — | none |
-| `0x100063248` | 244 | library | hidden | `boost::wrapexcept<boost::bad_rational>::clone() const` | — | none<br>qualifier `const` |
-| `0x10006333c` | 80 | library | hidden | `boost::wrapexcept<boost::bad_rational>::rethrow() const` | — | none<br>qualifier `const` |
-| `0x10006338c` | 64 | library | hidden | `boost::wrapexcept<boost::bad_rational>::~wrapexcept()` | — | none |
-| `0x1000633cc` | 56 | thunk | hidden | `non-virtual thunk to boost::wrapexcept<boost::bad_rational>::~wrapexcept()` | `non-virtual thunk to` | none |
-| `0x100063404` | 68 | thunk | hidden | `non-virtual thunk to boost::wrapexcept<boost::bad_rational>::~wrapexcept()` | `non-virtual thunk to` | none |
-| `0x100063448` | 52 | thunk | hidden | `non-virtual thunk to boost::wrapexcept<boost::bad_rational>::~wrapexcept()` | `non-virtual thunk to` | none |
-| `0x10006347c` | 68 | thunk | hidden | `non-virtual thunk to boost::wrapexcept<boost::bad_rational>::~wrapexcept()` | `non-virtual thunk to` | none |
-| `0x1000634c0` | 20 | library | hidden | `boost::bad_rational::~bad_rational()` | — | none |
-| `0x1000634d4` | 188 | library | hidden | `boost::wrapexcept<boost::bad_rational>::wrapexcept(boost::wrapexcept<boost::bad_rational> const&)` | — | 1. `boost::wrapexcept<boost::bad_rational> const&` |
-| `0x100063590` | 184 | library | hidden | `int boost::integer::gcd_detail::mixed_binary_gcd<int>(int, int)` | `int` | 1. `int`<br>2. `int` |
-| `0x100063648` | 120 | constructor | hidden | `STGRAF::STGRAF(short, short, short)` | none (constructor) | 1. `short`<br>2. `short`<br>3. `short` |
-| `0x1000636c0` | 16 | library | hidden | `std::__1::__shared_ptr_emplace<MusicGlobalsRec, std::__1::allocator<MusicGlobalsRec>>::~__shared_ptr_emplace()` | — | none |
-| `0x1000636d0` | 32 | library | hidden | `std::__1::__shared_ptr_emplace<MusicGlobalsRec, std::__1::allocator<MusicGlobalsRec>>::~__shared_ptr_emplace()` | — | none |
-| `0x1000636f0` | 8 | library | hidden | `std::__1::__shared_ptr_emplace<MusicGlobalsRec, std::__1::allocator<MusicGlobalsRec>>::__on_zero_shared()` | — | none |
-| `0x1000636f8` | 4 | library | hidden | `std::__1::__shared_ptr_emplace<MusicGlobalsRec, std::__1::allocator<MusicGlobalsRec>>::__on_zero_shared_weak()` | — | none |
-| `0x1000636fc` | 4 | destructor | hidden | `MEASURESELECTION::~MEASURESELECTION()` | none (destructor) | none |
-| `0x100063700` | 4 | destructor | hidden | `MEASURESELECTION::~MEASURESELECTION()` | none (destructor) | none |
-| `0x100063704` | 64 | method | hidden | `MEASURESELECTION::Clone() const` | — | none<br>qualifier `const` |
-| `0x100063744` | 92 | operator | hidden | `MEASURESELECTION::operator=(SelectionHandleAuxData const&)` | — | 1. `SelectionHandleAuxData const&` |
-| `0x1000637a0` | 28 | operator | hidden | `MEASURESELECTION::operator=(MEASURESELECTION const&)` | — | 1. `MEASURESELECTION const&` |
-| `0x1000637bc` | 4 | destructor | hidden | `NoteSelectStuff::~NoteSelectStuff()` | none (destructor) | none |
-| `0x1000637c0` | 176 | C++ function | file-local | `DrawBankData(EPAINTSTRUCT const*, EHRECT*)` | — | 1. `EPAINTSTRUCT const*`<br>2. `EHRECT*` (layout: [EHRECT](record-layouts.md#layout-EHRECT)) |
-| `0x100063870` | 4 | destructor | hidden | `NoteSelectStuff::~NoteSelectStuff()` | none (destructor) | none |
-| `0x100063874` | 112 | method | hidden | `NoteSelectStuff::Clone() const` | — | none<br>qualifier `const` |
-| `0x1000638e4` | 140 | operator | hidden | `NoteSelectStuff::operator=(SelectionHandleAuxData const&)` | — | 1. `SelectionHandleAuxData const&` |
-| `0x100063970` | 76 | operator | hidden | `NoteSelectStuff::operator=(NoteSelectStuff const&)` | — | 1. `NoteSelectStuff const&` |
-| `0x1000639bc` | 180 | constructor | hidden | `egraf::GrafGlobals::GrafGlobals()` | none (constructor) | none |
-| `0x100063a70` | 4 | destructor | hidden | `egraf::EScaleSaver::~EScaleSaver()` | none (destructor) | none |
-| `0x100063a74` | 100 | destructor | hidden | `egraf::GrafGlobals::~GrafGlobals()` | none (destructor) | none |
-| `0x100063ad8` | 784 | C++ function | file-local | `CheckMidiTool()` | — | none |
-| `0x100063de8` | 6,640 | C++ function | file-local | `MidiWndBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
-| `0x1000657d8` | 204 | C++ function | file-local | `SetDlgInstAndMeas(short, short)` | — | 1. `short`<br>2. `short` |
-| `0x1000658a4` | 416 | C++ function | file-local | `MEditToSels(int, MIDIEDITSLICE*)` | — | 1. `int`<br>2. `MIDIEDITSLICE*` |
-| `0x100065a44` | 196 | C++ function | file-local | `ResetMidiInst(short, short)` | — | 1. `short`<br>2. `short` |
-| `0x100065b08` | 160 | C++ function | file-local | `InvalInstMeas(short, short)` | — | 1. `short`<br>2. `short` |
-| `0x100065ba8` | 156 | C++ function | file-local | `MIDIWindowCanUndo()` | — | none |
-| `0x100065c44` | 156 | C++ function | file-local | `MIDIWindowCanRedo()` | — | none |
-| `0x100065ce0` | 420 | C++ function | file-local | `TrackExpressionDrag(EWND, EHPOINT const&, EHPOINT const&, int, int, int, int, int, int, EHRECT const&, void*, short)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT))<br>3. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT))<br>4. `int`<br>5. `int`<br>6. `int`<br>7. `int`<br>8. `int`<br>9. `int`<br>10. `EHRECT const&` (layout: [EHRECT](record-layouts.md#layout-EHRECT))<br>11. `void*`<br>12. `short` |
-| `0x100065e84` | 272 | C++ function | file-local | `HiliteDiffMidiEdit(int, int, MIDIEDITSLICE const&)` | — | 1. `int`<br>2. `int`<br>3. `MIDIEDITSLICE const&` |
-| `0x100065f94` | 112 | C++ function | file-local | `DeleteMidiEdit(MIDIEDITSLICE*, short)` | — | 1. `MIDIEDITSLICE*`<br>2. `short` |
-| `0x100066004` | 80 | C++ function | file-local | `IsInMidiEdit(MIDIEDITSLICE const*, short)` | — | 1. `MIDIEDITSLICE const*`<br>2. `short` |
-| `0x100066054` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
-| `0x100066064` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
-| `0x100066074` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
-| `0x10006607c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
-| `0x100066084` | 56 | C function | file-local | `___cxx_global_array_dtor` | — | — |
-| `0x1000660bc` | 1,884 | static initializer | file-local | `__GLOBAL__sub_I_midi_rots.cpp` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10005b2d8` | 52 | Objective-C method | file-local | `-[FCListenDlgController initWithWindow:]` | `id` | initWithWindow: `id` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x10005b30c` | 52 | Objective-C method | file-local | `-[FCListenDlgController initWithWindowNibName:]` | `id` | initWithWindowNibName: `id` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x10005b340` | 272 | Objective-C method | file-local | `-[FCListenDlgController windowDidLoad]` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x10005b450` | 16 | Objective-C method | file-local | `-[FCListenDlgController setListenData:]` | `void` | setListenData: `struct NOTE_LISTEN_DATA *` (layout: [NOTE_LISTEN_DATA](record-layouts.md#layout-NOTE_LISTEN_DATA)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x10005b460` | 152 | Objective-C method | file-local | `-[FCListenDlgController dealloc]` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x10005b4f8` | 68 | Objective-C method | file-local | `-[FCListenDlgController onCancel:]` | `void` | onCancel: `id` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x10005b53c` | 184 | Objective-C method | file-local | `-[FCListenDlgController onCallbackTimer:]` | `void` | onCallbackTimer: `id` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x10005b5f4` | 8 | Objective-C method | file-local | `-[FCOutlineView wantsPeriodicDraggingUpdates]` | `bool` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x10005b5fc` | 484 | Objective-C method | file-local | `-[FCOutlineView draggingEntered:]` | `unsigned long long` | draggingEntered: `id` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x10005b7e0` | 484 | Objective-C method | file-local | `-[FCOutlineView draggingUpdated:]` | `unsigned long long` | draggingUpdated: `id` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x10005b9c4` | 196 | Objective-C method | file-local | `-[FCOutlineView dragImageForRowsWithIndexes:tableColumns:event:offset:]` | `id` | dragImageForRowsWithIndexes: `id`<br>tableColumns: `id`<br>event: `id`<br>offset: `struct CGPoint *` (layout: [CGPoint](record-layouts.md#layout-CGPoint)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x10005ba88` | 492 | Objective-C method | file-local | `-[FCOutlineView drawBackgroundInClipRect:]` | `void` | drawBackgroundInClipRect: `struct CGRect` (layout: [CGRect](record-layouts.md#layout-CGRect)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x10005bc74` | 184 | Objective-C method | file-local | `-[FCOutlineView reloadData]` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x10005bd2c` | 8 | method | hidden | `ftool::ZoomTool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` | — | 1. `ftool::TOOL_INIT_MODE` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x10005bd34` | 8 | method | hidden | `ftool::ZoomTool::DoToolExitHandler(ftool::TOOL_INIT_MODE)` | — | 1. `ftool::TOOL_INIT_MODE` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x10005bd3c` | 308 | method | hidden | `ftool::ZoomTool::DoSetCursorHandler(EHPOINT const&)` | — | 1. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x10005be70` | 640 | method | hidden | `ftool::ZoomTool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` | — | 1. `TM_MOUSECLICK_DATA const&` (layout: [TM_MOUSECLICK_DATA](record-layouts.md#layout-TM_MOUSECLICK_DATA)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x10005c0f0` | 4 | destructor | hidden | `ftool::ZoomTool::~ZoomTool()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x10005c0f4` | 4 | destructor | hidden | `ftool::ZoomTool::~ZoomTool()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x10005c0f8` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x10005c108` | 12 | C++ function | hidden | `GetMidiToolAction()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x10005c114` | 20 | C++ function | hidden | `SetMidiToolAction(int)` | — | 1. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x10005c128` | 276 | method | hidden | `ftool::MIDITool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` | — | 1. `ftool::TOOL_INIT_MODE` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x10005c23c` | 84 | block | file-local | `invocation function for block in ftool::MIDITool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` | `invocation function for block in` | 1. `ftool::TOOL_INIT_MODE` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x10005c290` | 88 | method | hidden | `ftool::MIDITool::DoToolExitHandler(ftool::TOOL_INIT_MODE)` | — | 1. `ftool::TOOL_INIT_MODE` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x10005c2e8` | 568 | method | hidden | `ftool::MIDITool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` | — | 1. `TM_MOUSECLICK_DATA const&` (layout: [TM_MOUSECLICK_DATA](record-layouts.md#layout-TM_MOUSECLICK_DATA)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x10005c520` | 1,052 | namespace function | hidden | `ftool::CopyDraggedMIDIData(FINMUSICPOINT&)` | — | 1. `FINMUSICPOINT&` (layout: [FINMUSICPOINT](record-layouts.md#layout-FINMUSICPOINT)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x10005c93c` | 360 | C++ function | file-local | `DisplayMidiMessage()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x10005caa4` | 376 | method | hidden | `ftool::MIDITool::DoKeyDownHandler(TM_KEYDOWN_DATA const&)` | — | 1. `TM_KEYDOWN_DATA const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x10005cc1c` | 24 | method | hidden | `ftool::MIDITool::DoSelectAllHandler()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x10005cc34` | 88 | method | hidden | `ftool::MIDITool::DoMenuHandler(TM_MENU_DATA const&)` | — | 1. `TM_MENU_DATA const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x10005cc8c` | 5,040 | C++ function | file-local | `MIDICommand(TM_MENU_DATA const&)` | — | 1. `TM_MENU_DATA const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x10005e03c` | 76 | method | hidden | `ftool::MIDITool::DoAdjustMenusHandler(EMENU const&)` | — | 1. `EMENU const&` (layout: [EMENU](record-layouts.md#layout-EMENU)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x10005e088` | 1,320 | C++ function | file-local | `AdjustMIDIToolMenu(EMENU, bool)` | — | 1. `EMENU` (layout: [EMENU](record-layouts.md#layout-EMENU))<br>2. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x10005e5b0` | 24 | method | hidden | `ftool::MIDITool::DoPostUpdateHandler()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x10005e5c8` | 28 | method | hidden | `ftool::MIDITool::DoLayerChangeDoneHandler(short)` | — | 1. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x10005e5e4` | 15,072 | C++ function | hidden | `DrawUserPanes(bool, bool, bool, bool)` | — | 1. `bool`<br>2. `bool`<br>3. `bool`<br>4. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x1000620c4` | 68 | C++ function | file-local | `SetMidiHardDisps()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x100062108` | 132 | C++ function | hidden | `MidiYAxisUserItemProc(EDLG, short, EHRECT)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `EHRECT` (layout: [EHRECT](record-layouts.md#layout-EHRECT)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x10006218c` | 132 | C++ function | hidden | `MidiXAxisUserItemProc(EDLG, short, EHRECT)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `EHRECT` (layout: [EHRECT](record-layouts.md#layout-EHRECT)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x100062210` | 132 | C++ function | hidden | `MidiNotateUserItemProc(EDLG, short, EHRECT)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `EHRECT` (layout: [EHRECT](record-layouts.md#layout-EHRECT)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x100062294` | 132 | C++ function | hidden | `MidiDisplayUserItemProc(EDLG, short, EHRECT)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `EHRECT` (layout: [EHRECT](record-layouts.md#layout-EHRECT)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x100062318` | 528 | C++ function | hidden | `EditTempoStaff()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x100062528` | 468 | C++ function | file-local | `MIDICommandEditType(int, bool)` | — | 1. `int`<br>2. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x1000626fc` | 812 | C++ function | file-local | `midi_window(FINMUSICPOINT const&, short, short, short)` | — | 1. `FINMUSICPOINT const&` (layout: [FINMUSICPOINT](record-layouts.md#layout-FINMUSICPOINT))<br>2. `short`<br>3. `short`<br>4. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x100062a28` | 4 | destructor | hidden | `ftool::MIDITool::~MIDITool()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x100062a2c` | 4 | destructor | hidden | `ftool::MIDITool::~MIDITool()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x100062a30` | 184 | constructor | hidden | `PROGRESSDATA::PROGRESSDATA()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x100062ae8` | 84 | method | hidden | `PROGRESSDATA::Clear()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x100062b3c` | 64 | destructor | hidden | `PROGRESSDATA::~PROGRESSDATA()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x100062b7c` | 1,052 | C++ function | file-local | `InvalMidi(int, int)` | — | 1. `int`<br>2. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x100062f98` | 300 | library | hidden | `boost::rational<int>::normalize()` | — | none | [Boost](../THIRD-PARTY.md#boost) | `boost-corroborated-definition` |
+| `0x1000630c4` | 92 | library | hidden | `void boost::throw_exception<boost::bad_rational>(boost::bad_rational const&, boost::source_location const&)` | `void` | 1. `boost::bad_rational const&`<br>2. `boost::source_location const&` | [Boost](../THIRD-PARTY.md#boost) | `boost-corroborated-definition` |
+| `0x100063120` | 4 | library | hidden | `boost::bad_rational::~bad_rational()` | — | none | [Boost](../THIRD-PARTY.md#boost) | `boost-corroborated-definition` |
+| `0x100063124` | 128 | library | hidden | `int boost::integer::gcd<int>(int const&, int const&)` | `int` | 1. `int const&`<br>2. `int const&` | [Boost](../THIRD-PARTY.md#boost) | `boost-corroborated-definition` |
+| `0x1000631a4` | 100 | library | hidden | `boost::wrapexcept<boost::bad_rational>::wrapexcept(boost::bad_rational const&, boost::source_location const&)` | — | 1. `boost::bad_rational const&`<br>2. `boost::source_location const&` | [Boost](../THIRD-PARTY.md#boost) | `boost-corroborated-definition` |
+| `0x100063208` | 64 | library | hidden | `boost::wrapexcept<boost::bad_rational>::~wrapexcept()` | — | none | [Boost](../THIRD-PARTY.md#boost) | `boost-corroborated-definition` |
+| `0x100063248` | 244 | library | hidden | `boost::wrapexcept<boost::bad_rational>::clone() const` | — | none<br>qualifier `const` | [Boost](../THIRD-PARTY.md#boost) | `boost-corroborated-definition` |
+| `0x10006333c` | 80 | library | hidden | `boost::wrapexcept<boost::bad_rational>::rethrow() const` | — | none<br>qualifier `const` | [Boost](../THIRD-PARTY.md#boost) | `boost-corroborated-definition` |
+| `0x10006338c` | 64 | library | hidden | `boost::wrapexcept<boost::bad_rational>::~wrapexcept()` | — | none | [Boost](../THIRD-PARTY.md#boost) | `boost-corroborated-definition` |
+| `0x1000633cc` | 56 | thunk | hidden | `non-virtual thunk to boost::wrapexcept<boost::bad_rational>::~wrapexcept()` | `non-virtual thunk to` | none | [Boost](../THIRD-PARTY.md#boost) | `boost-corroborated-definition` |
+| `0x100063404` | 68 | thunk | hidden | `non-virtual thunk to boost::wrapexcept<boost::bad_rational>::~wrapexcept()` | `non-virtual thunk to` | none | [Boost](../THIRD-PARTY.md#boost) | `boost-corroborated-definition` |
+| `0x100063448` | 52 | thunk | hidden | `non-virtual thunk to boost::wrapexcept<boost::bad_rational>::~wrapexcept()` | `non-virtual thunk to` | none | [Boost](../THIRD-PARTY.md#boost) | `boost-corroborated-definition` |
+| `0x10006347c` | 68 | thunk | hidden | `non-virtual thunk to boost::wrapexcept<boost::bad_rational>::~wrapexcept()` | `non-virtual thunk to` | none | [Boost](../THIRD-PARTY.md#boost) | `boost-corroborated-definition` |
+| `0x1000634c0` | 20 | library | hidden | `boost::bad_rational::~bad_rational()` | — | none | [Boost](../THIRD-PARTY.md#boost) | `boost-corroborated-definition` |
+| `0x1000634d4` | 188 | library | hidden | `boost::wrapexcept<boost::bad_rational>::wrapexcept(boost::wrapexcept<boost::bad_rational> const&)` | — | 1. `boost::wrapexcept<boost::bad_rational> const&` | [Boost](../THIRD-PARTY.md#boost) | `boost-corroborated-definition` |
+| `0x100063590` | 184 | library | hidden | `int boost::integer::gcd_detail::mixed_binary_gcd<int>(int, int)` | `int` | 1. `int`<br>2. `int` | [Boost](../THIRD-PARTY.md#boost) | `boost-corroborated-definition` |
+| `0x100063648` | 120 | constructor | hidden | `STGRAF::STGRAF(short, short, short)` | none (constructor) | 1. `short`<br>2. `short`<br>3. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x1000636c0` | 16 | library | hidden | `std::__1::__shared_ptr_emplace<MusicGlobalsRec, std::__1::allocator<MusicGlobalsRec>>::~__shared_ptr_emplace()` | — | none | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1000636d0` | 32 | library | hidden | `std::__1::__shared_ptr_emplace<MusicGlobalsRec, std::__1::allocator<MusicGlobalsRec>>::~__shared_ptr_emplace()` | — | none | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1000636f0` | 8 | library | hidden | `std::__1::__shared_ptr_emplace<MusicGlobalsRec, std::__1::allocator<MusicGlobalsRec>>::__on_zero_shared()` | — | none | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1000636f8` | 4 | library | hidden | `std::__1::__shared_ptr_emplace<MusicGlobalsRec, std::__1::allocator<MusicGlobalsRec>>::__on_zero_shared_weak()` | — | none | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1000636fc` | 4 | destructor | hidden | `MEASURESELECTION::~MEASURESELECTION()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x100063700` | 4 | destructor | hidden | `MEASURESELECTION::~MEASURESELECTION()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x100063704` | 64 | method | hidden | `MEASURESELECTION::Clone() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x100063744` | 92 | operator | hidden | `MEASURESELECTION::operator=(SelectionHandleAuxData const&)` | — | 1. `SelectionHandleAuxData const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x1000637a0` | 28 | operator | hidden | `MEASURESELECTION::operator=(MEASURESELECTION const&)` | — | 1. `MEASURESELECTION const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x1000637bc` | 4 | destructor | hidden | `NoteSelectStuff::~NoteSelectStuff()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x1000637c0` | 176 | C++ function | file-local | `DrawBankData(EPAINTSTRUCT const*, EHRECT*)` | — | 1. `EPAINTSTRUCT const*`<br>2. `EHRECT*` (layout: [EHRECT](record-layouts.md#layout-EHRECT)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x100063870` | 4 | destructor | hidden | `NoteSelectStuff::~NoteSelectStuff()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x100063874` | 112 | method | hidden | `NoteSelectStuff::Clone() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x1000638e4` | 140 | operator | hidden | `NoteSelectStuff::operator=(SelectionHandleAuxData const&)` | — | 1. `SelectionHandleAuxData const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x100063970` | 76 | operator | hidden | `NoteSelectStuff::operator=(NoteSelectStuff const&)` | — | 1. `NoteSelectStuff const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x1000639bc` | 180 | constructor | hidden | `egraf::GrafGlobals::GrafGlobals()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x100063a70` | 4 | destructor | hidden | `egraf::EScaleSaver::~EScaleSaver()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x100063a74` | 100 | destructor | hidden | `egraf::GrafGlobals::~GrafGlobals()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x100063ad8` | 784 | C++ function | file-local | `CheckMidiTool()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x100063de8` | 6,640 | C++ function | file-local | `MidiWndBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x1000657d8` | 204 | C++ function | file-local | `SetDlgInstAndMeas(short, short)` | — | 1. `short`<br>2. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x1000658a4` | 416 | C++ function | file-local | `MEditToSels(int, MIDIEDITSLICE*)` | — | 1. `int`<br>2. `MIDIEDITSLICE*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x100065a44` | 196 | C++ function | file-local | `ResetMidiInst(short, short)` | — | 1. `short`<br>2. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x100065b08` | 160 | C++ function | file-local | `InvalInstMeas(short, short)` | — | 1. `short`<br>2. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x100065ba8` | 156 | C++ function | file-local | `MIDIWindowCanUndo()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x100065c44` | 156 | C++ function | file-local | `MIDIWindowCanRedo()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x100065ce0` | 420 | C++ function | file-local | `TrackExpressionDrag(EWND, EHPOINT const&, EHPOINT const&, int, int, int, int, int, int, EHRECT const&, void*, short)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT))<br>3. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT))<br>4. `int`<br>5. `int`<br>6. `int`<br>7. `int`<br>8. `int`<br>9. `int`<br>10. `EHRECT const&` (layout: [EHRECT](record-layouts.md#layout-EHRECT))<br>11. `void*`<br>12. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x100065e84` | 272 | C++ function | file-local | `HiliteDiffMidiEdit(int, int, MIDIEDITSLICE const&)` | — | 1. `int`<br>2. `int`<br>3. `MIDIEDITSLICE const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x100065f94` | 112 | C++ function | file-local | `DeleteMidiEdit(MIDIEDITSLICE*, short)` | — | 1. `MIDIEDITSLICE*`<br>2. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x100066004` | 80 | C++ function | file-local | `IsInMidiEdit(MIDIEDITSLICE const*, short)` | — | 1. `MIDIEDITSLICE const*`<br>2. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x100066054` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x100066064` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x100066074` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x10006607c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x100066084` | 56 | C function | file-local | `___cxx_global_array_dtor` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x1000660bc` | 1,884 | static initializer | file-local | `__GLOBAL__sub_I_midi_rots.cpp` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:25` |
 
 ## Cold parts at the end of the code
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol and parent function |
-| --- | ---: | --- | --- | --- |
-| `0x100b07160` | 52 | cold clone | file-local | `ftool::ZoomTool::DoSetCursorHandler(EHPOINT const&) (.cold.1)`<br>part of `0x10005bd3c` |
-| `0x100b07194` | 52 | cold clone | file-local | `ftool::ZoomTool::DoSetCursorHandler(EHPOINT const&) (.cold.2)`<br>part of `0x10005bd3c` |
-| `0x100b071c8` | 36 | cold clone | file-local | `DrawUserPanes(bool, bool, bool, bool) (.cold.1)`<br>part of `0x10005e5e4` |
-| `0x100b071ec` | 36 | cold clone | file-local | `DrawUserPanes(bool, bool, bool, bool) (.cold.2)`<br>part of `0x10005e5e4` |
-| `0x100b07210` | 36 | cold clone | file-local | `DrawUserPanes(bool, bool, bool, bool) (.cold.3)`<br>part of `0x10005e5e4` |
-| `0x100b07234` | 36 | cold clone | file-local | `EditTempoStaff() (.cold.1)`<br>part of `0x100062318` |
-| `0x100b07258` | 36 | cold clone | file-local | `MidiWndBoxProc(EDLG, unsigned int, long, long, void*) (.cold.1)`<br>part of `0x100063de8` |
-| `0x100b0727c` | 36 | cold clone | file-local | `MidiWndBoxProc(EDLG, unsigned int, long, long, void*) (.cold.2)`<br>part of `0x100063de8` |
+| Address | Size | Type | Linkage | Symbol and parent function | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100b07160` | 52 | cold clone | file-local | `ftool::ZoomTool::DoSetCursorHandler(EHPOINT const&) (.cold.1)`<br>part of `0x10005bd3c` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10005bd3c; range-inference:25` |
+| `0x100b07194` | 52 | cold clone | file-local | `ftool::ZoomTool::DoSetCursorHandler(EHPOINT const&) (.cold.2)`<br>part of `0x10005bd3c` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10005bd3c; range-inference:25` |
+| `0x100b071c8` | 36 | cold clone | file-local | `DrawUserPanes(bool, bool, bool, bool) (.cold.1)`<br>part of `0x10005e5e4` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10005e5e4; range-inference:25` |
+| `0x100b071ec` | 36 | cold clone | file-local | `DrawUserPanes(bool, bool, bool, bool) (.cold.2)`<br>part of `0x10005e5e4` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10005e5e4; range-inference:25` |
+| `0x100b07210` | 36 | cold clone | file-local | `DrawUserPanes(bool, bool, bool, bool) (.cold.3)`<br>part of `0x10005e5e4` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10005e5e4; range-inference:25` |
+| `0x100b07234` | 36 | cold clone | file-local | `EditTempoStaff() (.cold.1)`<br>part of `0x100062318` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100062318; range-inference:25` |
+| `0x100b07258` | 36 | cold clone | file-local | `MidiWndBoxProc(EDLG, unsigned int, long, long, void*) (.cold.1)`<br>part of `0x100063de8` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100063de8; range-inference:25` |
+| `0x100b0727c` | 36 | cold clone | file-local | `MidiWndBoxProc(EDLG, unsigned int, long, long, void*) (.cold.2)`<br>part of `0x100063de8` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100063de8; range-inference:25` |
 
 ## Data in binary order
 

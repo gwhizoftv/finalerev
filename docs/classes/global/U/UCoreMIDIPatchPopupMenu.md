@@ -1,10 +1,14 @@
 # `UCoreMIDIPatchPopupMenu`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 12, destructor 3, constructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 168 bytes | |
 | Polymorphic | yes: vtable `0x1028ce678`, 4 slots in its first group | decoded vtable |
 | Base classes | `UCoreMIDIPopupMenu` (public) | typeinfo |
@@ -56,22 +60,22 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10004a428` | `UCoreMIDIPatchPopupMenu::UCoreMIDIPatchPopupMenu()` | constructor | none | none | [18](../../../source-files/018-CMSERVC.cpp.md) |
-| `0x10004a50c` | `UCoreMIDIPatchPopupMenu::~UCoreMIDIPatchPopupMenu()` | destructor | none | none | [18](../../../source-files/018-CMSERVC.cpp.md) |
-| `0x10004a5c8` | `UCoreMIDIPatchPopupMenu::Init(EDLG, short, short, short, UMidiPatchGroup*, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [18](../../../source-files/018-CMSERVC.cpp.md) |
-| `0x10004a608` | `UCoreMIDIPatchPopupMenu::SetDeviceInfo(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [18](../../../source-files/018-CMSERVC.cpp.md) |
-| `0x10004a6b0` | `UCoreMIDIPatchPopupMenu::SetByFinPatch(FIN_PATCH const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [18](../../../source-files/018-CMSERVC.cpp.md) |
-| `0x10004a9e4` | `UCoreMIDIPatchPopupMenu::SetByMenuInfo(EMENU, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [18](../../../source-files/018-CMSERVC.cpp.md) |
-| `0x10004aeec` | `UCoreMIDIPatchPopupMenu::SetCurFinPatchName(__CFString const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [18](../../../source-files/018-CMSERVC.cpp.md) |
-| `0x10004b088` | `UCoreMIDIPatchPopupMenu::AllowEnablingOfDlgControl() const` | method | `unknown_return_t` **slot** | none | [18](../../../source-files/018-CMSERVC.cpp.md) |
-| `0x10004b110` | `UCoreMIDIPatchPopupMenu::CopyCurFinPatchName()` | method | `unknown_return_t` **slot** | none | [18](../../../source-files/018-CMSERVC.cpp.md) |
-| `0x10004b128` | `UCoreMIDIPatchPopupMenu::GetFinPatch(FIN_PATCH&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [18](../../../source-files/018-CMSERVC.cpp.md) |
-| `0x10004b224` | `UCoreMIDIPatchPopupMenu::SetDeviceInfo(short, int, ComplexID, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [18](../../../source-files/018-CMSERVC.cpp.md) |
-| `0x10004c444` | `UCoreMIDIPatchPopupMenu::NeedsRebuild(short, int, ComplexID, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [18](../../../source-files/018-CMSERVC.cpp.md) |
-| `0x10004c4d4` | `UCoreMIDIPatchPopupMenu::UpdateCommandStatus(EHICommand const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [18](../../../source-files/018-CMSERVC.cpp.md) |
-| `0x10004c574` | `UCoreMIDIPatchPopupMenu::ProcessCommand(EHICommand const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [18](../../../source-files/018-CMSERVC.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10004a428` | `UCoreMIDIPatchPopupMenu::UCoreMIDIPatchPopupMenu()` | constructor | none | none | [18](../../../source-files/018-CMSERVC.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:18` |
+| `0x10004a50c` | `UCoreMIDIPatchPopupMenu::~UCoreMIDIPatchPopupMenu()` | destructor | none | none | [18](../../../source-files/018-CMSERVC.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:18` |
+| `0x10004a5c8` | `UCoreMIDIPatchPopupMenu::Init(EDLG, short, short, short, UMidiPatchGroup*, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [18](../../../source-files/018-CMSERVC.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:18` |
+| `0x10004a608` | `UCoreMIDIPatchPopupMenu::SetDeviceInfo(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [18](../../../source-files/018-CMSERVC.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:18` |
+| `0x10004a6b0` | `UCoreMIDIPatchPopupMenu::SetByFinPatch(FIN_PATCH const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [18](../../../source-files/018-CMSERVC.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:18` |
+| `0x10004a9e4` | `UCoreMIDIPatchPopupMenu::SetByMenuInfo(EMENU, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [18](../../../source-files/018-CMSERVC.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:18` |
+| `0x10004aeec` | `UCoreMIDIPatchPopupMenu::SetCurFinPatchName(__CFString const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [18](../../../source-files/018-CMSERVC.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:18` |
+| `0x10004b088` | `UCoreMIDIPatchPopupMenu::AllowEnablingOfDlgControl() const` | method | `unknown_return_t` **slot** | none | [18](../../../source-files/018-CMSERVC.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:18` |
+| `0x10004b110` | `UCoreMIDIPatchPopupMenu::CopyCurFinPatchName()` | method | `unknown_return_t` **slot** | none | [18](../../../source-files/018-CMSERVC.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:18` |
+| `0x10004b128` | `UCoreMIDIPatchPopupMenu::GetFinPatch(FIN_PATCH&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [18](../../../source-files/018-CMSERVC.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:18` |
+| `0x10004b224` | `UCoreMIDIPatchPopupMenu::SetDeviceInfo(short, int, ComplexID, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [18](../../../source-files/018-CMSERVC.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:18` |
+| `0x10004c444` | `UCoreMIDIPatchPopupMenu::NeedsRebuild(short, int, ComplexID, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [18](../../../source-files/018-CMSERVC.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:18` |
+| `0x10004c4d4` | `UCoreMIDIPatchPopupMenu::UpdateCommandStatus(EHICommand const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [18](../../../source-files/018-CMSERVC.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:18` |
+| `0x10004c574` | `UCoreMIDIPatchPopupMenu::ProcessCommand(EHICommand const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [18](../../../source-files/018-CMSERVC.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:18` |
 
 <a id="header"></a>
 

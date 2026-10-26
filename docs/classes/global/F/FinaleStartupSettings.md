@@ -1,10 +1,14 @@
 # `FinaleStartupSettings`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class or namespace | qualified function 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 24 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -25,9 +29,9 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100365114` | `FinaleStartupSettings::setToDefault()` | qualified function | `unknown_return_t` **slot** | none | [200](../../../source-files/200-HP_Options_Ornaments.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100365114` | `FinaleStartupSettings::setToDefault()` | qualified function | `unknown_return_t` **slot** | none | [200](../../../source-files/200-HP_Options_Ornaments.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:200` |
 
 <a id="header"></a>
 

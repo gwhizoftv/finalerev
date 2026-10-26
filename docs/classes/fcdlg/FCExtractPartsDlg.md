@@ -1,10 +1,14 @@
 # `fcdlg::FCExtractPartsDlg`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 4, destructor 3, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1029060e8`, 75 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinaleDialog` (public) | typeinfo |
@@ -98,14 +102,14 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1008b1e4c` | `fcdlg::FCExtractPartsDlg::~FCExtractPartsDlg()` | destructor | none | none | [532](../../source-files/532-ExtractParts.cpp.md) |
-| `0x1008b1e50` | `fcdlg::FCExtractPartsDlg::FCExtractPartsDlg(EWND)` | constructor | none | `a1` **slots** | [532](../../source-files/532-ExtractParts.cpp.md) |
-| `0x1008b1f68` | `fcdlg::FCExtractPartsDlg::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [532](../../source-files/532-ExtractParts.cpp.md) |
-| `0x1008b1f6c` | `fcdlg::FCExtractPartsDlg::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [532](../../source-files/532-ExtractParts.cpp.md) |
-| `0x1008b2030` | `fcdlg::FCExtractPartsDlg::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [532](../../source-files/532-ExtractParts.cpp.md) |
-| `0x1008b2264` | `fcdlg::FCExtractPartsDlg::OnOK()` | method | `unknown_return_t` **slot** | none | [532](../../source-files/532-ExtractParts.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1008b1e4c` | `fcdlg::FCExtractPartsDlg::~FCExtractPartsDlg()` | destructor | none | none | [532](../../source-files/532-ExtractParts.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:532` |
+| `0x1008b1e50` | `fcdlg::FCExtractPartsDlg::FCExtractPartsDlg(EWND)` | constructor | none | `a1` **slots** | [532](../../source-files/532-ExtractParts.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:532` |
+| `0x1008b1f68` | `fcdlg::FCExtractPartsDlg::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [532](../../source-files/532-ExtractParts.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:532` |
+| `0x1008b1f6c` | `fcdlg::FCExtractPartsDlg::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [532](../../source-files/532-ExtractParts.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:532` |
+| `0x1008b2030` | `fcdlg::FCExtractPartsDlg::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [532](../../source-files/532-ExtractParts.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:532` |
+| `0x1008b2264` | `fcdlg::FCExtractPartsDlg::OnOK()` | method | `unknown_return_t` **slot** | none | [532](../../source-files/532-ExtractParts.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:532` |
 
 <a id="header"></a>
 

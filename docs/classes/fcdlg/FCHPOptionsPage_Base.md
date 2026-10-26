@@ -1,10 +1,14 @@
 # `fcdlg::FCHPOptionsPage_Base`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 22, destructor 3, constructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 290 bytes | |
 | Polymorphic | yes: vtable `0x1028e61f8`, 86 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinOptionPropertyPage` (public) | typeinfo |
@@ -125,32 +129,32 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1003a374c` | `fcdlg::FCHPOptionsPage_Base::FCHPOptionsPage_Base()` | constructor | none | none | [214](../../source-files/214-HP_Options_Base.cpp.md) |
-| `0x1003a38f8` | `fcdlg::FCHPOptionsPage_Base::~FCHPOptionsPage_Base()` | destructor | none | none | [214](../../source-files/214-HP_Options_Base.cpp.md) |
-| `0x1003a399c` | `fcdlg::FCHPOptionsPage_Base::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [214](../../source-files/214-HP_Options_Base.cpp.md) |
-| `0x1003a39a0` | `fcdlg::FCHPOptionsPage_Base::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [214](../../source-files/214-HP_Options_Base.cpp.md) |
-| `0x1003a3a50` | `fcdlg::FCHPOptionsPage_Base::OnDuplicateSet()` | method | `unknown_return_t` **slot** | none | [214](../../source-files/214-HP_Options_Base.cpp.md) |
-| `0x1003a3d30` | `fcdlg::FCHPOptionsPage_Base::OnDeleteSet()` | method | `unknown_return_t` **slot** | none | [214](../../source-files/214-HP_Options_Base.cpp.md) |
-| `0x1003a3db4` | `fcdlg::FCHPOptionsPage_Base::OnDefault()` | method | `unknown_return_t` **slot** | none | [214](../../source-files/214-HP_Options_Base.cpp.md) |
-| `0x1003a3e38` | `fcdlg::FCHPOptionsPage_Base::PrefSetSelectionChanged()` | method | `unknown_return_t` **slot** | none | [214](../../source-files/214-HP_Options_Base.cpp.md) |
-| `0x1003a3f04` | `fcdlg::FCHPOptionsPage_Base::OnNameChange()` | method | `unknown_return_t` **slot** | none | [214](../../source-files/214-HP_Options_Base.cpp.md) |
-| `0x1003a4040` | `fcdlg::FCHPOptionsPage_Base::OnLock()` | method | `unknown_return_t` **slot** | none | [214](../../source-files/214-HP_Options_Base.cpp.md) |
-| `0x1003a4098` | `fcdlg::FCHPOptionsPage_Base::OnAttachToFile()` | method | `unknown_return_t` **slot** | none | [214](../../source-files/214-HP_Options_Base.cpp.md) |
-| `0x1003a41d4` | `fcdlg::FCHPOptionsPage_Base::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [214](../../source-files/214-HP_Options_Base.cpp.md) |
-| `0x1003a423c` | `fcdlg::FCHPOptionsPage_Base::OnKillActive()` | method | `unknown_return_t` **slot** | none | [214](../../source-files/214-HP_Options_Base.cpp.md) |
-| `0x1003a4390` | `fcdlg::FCHPOptionsPage_Base::OnOK()` | method | `unknown_return_t` **slot** | none | [214](../../source-files/214-HP_Options_Base.cpp.md) |
-| `0x1003a4418` | `fcdlg::FCHPOptionsPage_Base::OnSetActive()` | method | `unknown_return_t` **slot** | none | [214](../../source-files/214-HP_Options_Base.cpp.md) |
-| `0x1003a4604` | `fcdlg::FCHPOptionsPage_Base::SetupPrefSetPopup()` | method | `unknown_return_t` **slot** | none | [214](../../source-files/214-HP_Options_Base.cpp.md) |
-| `0x1003a48e4` | `fcdlg::FCHPOptionsPage_Base::SetupDialog()` | method | `unknown_return_t` **slot** | none | [214](../../source-files/214-HP_Options_Base.cpp.md) |
-| `0x1003a4cfc` | `fcdlg::FCHPOptionsPage_Base::LoadSettings()` | method | `unknown_return_t` **slot** | none | [214](../../source-files/214-HP_Options_Base.cpp.md) |
-| `0x1003a4d00` | `fcdlg::FCHPOptionsPage_Base::SetupLock(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [214](../../source-files/214-HP_Options_Base.cpp.md) |
-| `0x1003a4d9c` | `fcdlg::FCHPOptionsPage_Base::SaveCurrentPrefSet()` | method | `unknown_return_t` **slot** | none | [214](../../source-files/214-HP_Options_Base.cpp.md) |
-| `0x1003a4e8c` | `fcdlg::FCHPOptionsPage_Base::ValModfied(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [214](../../source-files/214-HP_Options_Base.cpp.md) |
-| `0x1003a4eb0` | `fcdlg::FCHPOptionsPage_Base::SetupPrefSetName()` | method | `unknown_return_t` **slot** | none | [214](../../source-files/214-HP_Options_Base.cpp.md) |
-| `0x1003a4fa0` | `fcdlg::FCHPOptionsPage_Base::DeleteAttachedSet()` | method | `unknown_return_t` **slot** | none | [214](../../source-files/214-HP_Options_Base.cpp.md) |
-| `0x1003a4fe8` | `fcdlg::FCHPOptionsPage_Base::CheckForDetach()` | method | `unknown_return_t` **slot** | none | [214](../../source-files/214-HP_Options_Base.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1003a374c` | `fcdlg::FCHPOptionsPage_Base::FCHPOptionsPage_Base()` | constructor | none | none | [214](../../source-files/214-HP_Options_Base.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:214` |
+| `0x1003a38f8` | `fcdlg::FCHPOptionsPage_Base::~FCHPOptionsPage_Base()` | destructor | none | none | [214](../../source-files/214-HP_Options_Base.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:214` |
+| `0x1003a399c` | `fcdlg::FCHPOptionsPage_Base::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [214](../../source-files/214-HP_Options_Base.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:214` |
+| `0x1003a39a0` | `fcdlg::FCHPOptionsPage_Base::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [214](../../source-files/214-HP_Options_Base.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:214` |
+| `0x1003a3a50` | `fcdlg::FCHPOptionsPage_Base::OnDuplicateSet()` | method | `unknown_return_t` **slot** | none | [214](../../source-files/214-HP_Options_Base.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:214` |
+| `0x1003a3d30` | `fcdlg::FCHPOptionsPage_Base::OnDeleteSet()` | method | `unknown_return_t` **slot** | none | [214](../../source-files/214-HP_Options_Base.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:214` |
+| `0x1003a3db4` | `fcdlg::FCHPOptionsPage_Base::OnDefault()` | method | `unknown_return_t` **slot** | none | [214](../../source-files/214-HP_Options_Base.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:214` |
+| `0x1003a3e38` | `fcdlg::FCHPOptionsPage_Base::PrefSetSelectionChanged()` | method | `unknown_return_t` **slot** | none | [214](../../source-files/214-HP_Options_Base.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:214` |
+| `0x1003a3f04` | `fcdlg::FCHPOptionsPage_Base::OnNameChange()` | method | `unknown_return_t` **slot** | none | [214](../../source-files/214-HP_Options_Base.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:214` |
+| `0x1003a4040` | `fcdlg::FCHPOptionsPage_Base::OnLock()` | method | `unknown_return_t` **slot** | none | [214](../../source-files/214-HP_Options_Base.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:214` |
+| `0x1003a4098` | `fcdlg::FCHPOptionsPage_Base::OnAttachToFile()` | method | `unknown_return_t` **slot** | none | [214](../../source-files/214-HP_Options_Base.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:214` |
+| `0x1003a41d4` | `fcdlg::FCHPOptionsPage_Base::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [214](../../source-files/214-HP_Options_Base.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:214` |
+| `0x1003a423c` | `fcdlg::FCHPOptionsPage_Base::OnKillActive()` | method | `unknown_return_t` **slot** | none | [214](../../source-files/214-HP_Options_Base.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:214` |
+| `0x1003a4390` | `fcdlg::FCHPOptionsPage_Base::OnOK()` | method | `unknown_return_t` **slot** | none | [214](../../source-files/214-HP_Options_Base.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:214` |
+| `0x1003a4418` | `fcdlg::FCHPOptionsPage_Base::OnSetActive()` | method | `unknown_return_t` **slot** | none | [214](../../source-files/214-HP_Options_Base.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:214` |
+| `0x1003a4604` | `fcdlg::FCHPOptionsPage_Base::SetupPrefSetPopup()` | method | `unknown_return_t` **slot** | none | [214](../../source-files/214-HP_Options_Base.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:214` |
+| `0x1003a48e4` | `fcdlg::FCHPOptionsPage_Base::SetupDialog()` | method | `unknown_return_t` **slot** | none | [214](../../source-files/214-HP_Options_Base.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:214` |
+| `0x1003a4cfc` | `fcdlg::FCHPOptionsPage_Base::LoadSettings()` | method | `unknown_return_t` **slot** | none | [214](../../source-files/214-HP_Options_Base.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:214` |
+| `0x1003a4d00` | `fcdlg::FCHPOptionsPage_Base::SetupLock(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [214](../../source-files/214-HP_Options_Base.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:214` |
+| `0x1003a4d9c` | `fcdlg::FCHPOptionsPage_Base::SaveCurrentPrefSet()` | method | `unknown_return_t` **slot** | none | [214](../../source-files/214-HP_Options_Base.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:214` |
+| `0x1003a4e8c` | `fcdlg::FCHPOptionsPage_Base::ValModfied(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [214](../../source-files/214-HP_Options_Base.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:214` |
+| `0x1003a4eb0` | `fcdlg::FCHPOptionsPage_Base::SetupPrefSetName()` | method | `unknown_return_t` **slot** | none | [214](../../source-files/214-HP_Options_Base.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:214` |
+| `0x1003a4fa0` | `fcdlg::FCHPOptionsPage_Base::DeleteAttachedSet()` | method | `unknown_return_t` **slot** | none | [214](../../source-files/214-HP_Options_Base.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:214` |
+| `0x1003a4fe8` | `fcdlg::FCHPOptionsPage_Base::CheckForDetach()` | method | `unknown_return_t` **slot** | none | [214](../../source-files/214-HP_Options_Base.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:214` |
 
 <a id="header"></a>
 

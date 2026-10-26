@@ -1,5 +1,7 @@
 # MDSYS.CPP
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 24 of 635 · previous: [EXITAPP.CPP](023-EXITAPP.CPP.md) · next: [midi_rots.cpp](025-midi_rots.cpp.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 54 (54 names) |
 | Static initializer | `__GLOBAL__sub_I_MDSYS.CPP` at `0x10005b284`, 84 bytes |
 | Types | static initializer 1, constructor 1, destructor 7, method 24, C++ function 7, Objective-C method 9, template instantiation 1, library 4 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 54 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 42, file-local 12 |
 | Main owners | `MIDI_SYS` 27, (unqualified) 8, `MacCxxPopupMenuCommandableProxy` 5, `MacCxxProxy` 3, `MIDI_DEV_LIST` 3 |
 | Cold parts at the end of the code | 0 (0 bytes) |
@@ -24,62 +28,62 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x100059750` | 372 | C++ function | hidden | `LoadObjectFromNibNamed(NSString*, objc_class*)` | — | 1. `NSString*`<br>2. `objc_class*` |
-| `0x1000598c4` | 40 | C++ function | hidden | `CreateImage(NSString*)` | — | 1. `NSString*` |
-| `0x1000598ec` | 112 | C++ function | hidden | `CreateImage(NSString*, NSBundle*)` | — | 1. `NSString*`<br>2. `NSBundle*` |
-| `0x10005995c` | 20 | C++ function | hidden | `CFRangeToNSRange(CFRange&)` | — | 1. `CFRange&` |
-| `0x100059970` | 20 | C++ function | hidden | `NSRangeToCFRange(_NSRange&)` | — | 1. `_NSRange&` (layout: [_NSRange](record-layouts.md#layout-_NSRange)) |
-| `0x100059984` | 36 | C++ function | hidden | `EHRECTToNSRect(EHRECT const&)` | — | 1. `EHRECT const&` (layout: [EHRECT](record-layouts.md#layout-EHRECT)) |
-| `0x1000599a8` | 60 | Objective-C method | file-local | `-[MacCxxProxy init]` | `id` | none |
-| `0x1000599e4` | 8 | Objective-C method | file-local | `-[MacCxxProxy target]` | `void *` | none |
-| `0x1000599ec` | 8 | Objective-C method | file-local | `-[MacCxxProxy setTarget:]` | `void` | setTarget: `void *` |
-| `0x1000599f4` | 68 | Objective-C method | file-local | `-[MacCxxPopupMenuCommandableProxy init]` | `id` | none |
-| `0x100059a38` | 80 | Objective-C method | file-local | `-[MacCxxPopupMenuCommandableProxy dealloc]` | `void` | none |
-| `0x100059a88` | 296 | Objective-C method | file-local | `-[MacCxxPopupMenuCommandableProxy onMenuCommand:]` | `void` | onMenuCommand: `id` |
-| `0x100059bb0` | 16 | Objective-C method | file-local | `-[MacCxxPopupMenuCommandableProxy menuContainer]` | `id` | none |
-| `0x100059bc0` | 12 | Objective-C method | file-local | `-[MacCxxPopupMenuCommandableProxy setMenuContainer:]` | `void` | setMenuContainer: `id` |
-| `0x100059bcc` | 40 | Objective-C method | file-local | `-[FinMessageBoxWithSuppressionDelegate alertShowHelp:]` | `bool` | alertShowHelp: `id` |
-| `0x100059bf4` | 12 | C++ function | hidden | `SetNextMidiMillisecondInterval(int)` | — | 1. `int` |
-| `0x100059c00` | 152 | constructor | hidden | `MIDI_SYS::MIDI_SYS()` | none (constructor) | none |
-| `0x100059c98` | 64 | destructor | hidden | `MIDI_SYS::~MIDI_SYS()` | none (destructor) | none |
-| `0x100059cd8` | 64 | destructor | hidden | `MIDI_SYS::~MIDI_SYS()` | none (destructor) | none |
-| `0x100059d18` | 64 | destructor | hidden | `MIDI_SYS::~MIDI_SYS()` | none (destructor) | none |
-| `0x100059d58` | 104 | method | hidden | `MIDI_SYS::Dispose()` | — | none |
-| `0x100059dc0` | 220 | method | hidden | `MIDI_SYS::Deactivate()` | — | none |
-| `0x100059e9c` | 148 | method | hidden | `MIDI_SYS::IMIDI_SYS()` | — | none |
-| `0x100059f30` | 8 | method | hidden | `MIDI_SYS::AddUnknownDeviceFromPref(MIDI_PREF_DEV_INFO*)` | — | 1. `MIDI_PREF_DEV_INFO*` |
-| `0x100059f38` | 1,696 | method | hidden | `MIDI_SYS::ReceivePacket(emidi::MIDIPACKET&)` | — | 1. `emidi::MIDIPACKET&` |
-| `0x10005a5d8` | 324 | method | hidden | `MIDI_SYS::GetMIDITime()` | — | none |
-| `0x10005a71c` | 184 | method | hidden | `MIDI_SYS::TransmitPacketNow(emidi::MIDIPACKET const&)` | — | 1. `emidi::MIDIPACKET const&` |
-| `0x10005a7d4` | 196 | method | hidden | `MIDI_SYS::AllNotesOff(bool, bool)` | — | 1. `bool`<br>2. `bool` |
-| `0x10005a898` | 192 | method | hidden | `MIDI_SYS::DoBackgroundTasks()` | — | none |
-| `0x10005a958` | 160 | method | hidden | `MIDI_SYS::SetMIDITimer(int)` | — | 1. `int` |
-| `0x10005a9f8` | 180 | method | hidden | `MIDI_SYS::StartMIDI(bool)` | — | 1. `bool` |
-| `0x10005aaac` | 280 | method | hidden | `MIDI_SYS::Activate()` | — | none |
-| `0x10005abc4` | 136 | method | hidden | `MIDI_SYS::StopMIDI()` | — | none |
-| `0x10005ac4c` | 88 | method | hidden | `MIDI_SYS::Reset()` | — | none |
-| `0x10005aca4` | 372 | method | hidden | `MIDI_SYS::GetFirstDeviceIDForVirtChan(short, short*, int*, ComplexID*, short*)` | — | 1. `short`<br>2. `short*`<br>3. `int*`<br>4. `ComplexID*` (layout: [ComplexID](record-layouts.md#layout-ComplexID))<br>5. `short*` |
-| `0x10005ae18` | 180 | method | hidden | `MIDI_SYS::GetCountOfDevicesForVirtChannel(short)` | — | 1. `short` |
-| `0x10005aecc` | 172 | method | hidden | `MIDI_SYS::VirtChanMapsToDeviceID(short, int, short*)` | — | 1. `short`<br>2. `int`<br>3. `short*` |
-| `0x10005af78` | 236 | method | hidden | `MIDI_SYS::GetVirtualChannel(short*, short, int, short)` | — | 1. `short*`<br>2. `short`<br>3. `int`<br>4. `short` |
-| `0x10005b064` | 4 | method | hidden | `MIDI_SYS::ResetOutputState()` | — | none |
-| `0x10005b068` | 8 | method | hidden | `MIDI_SYS::Engage()` | — | none |
-| `0x10005b070` | 4 | method | hidden | `MIDI_SYS::Disengage()` | — | none |
-| `0x10005b074` | 8 | method | hidden | `MIDI_SYS::OKToSend()` | — | none |
-| `0x10005b07c` | 4 | method | hidden | `MIDI_SYS::CheckDeviceConnections(CHECKDEVICE_ALERT_TYPE)` | — | 1. `CHECKDEVICE_ALERT_TYPE` |
-| `0x10005b080` | 4 | destructor | hidden | `MIDI_OUT_DEV_LIST::~MIDI_OUT_DEV_LIST()` | none (destructor) | none |
-| `0x10005b084` | 20 | destructor | hidden | `MIDI_OUT_DEV_LIST::~MIDI_OUT_DEV_LIST()` | none (destructor) | none |
-| `0x10005b098` | 12 | template instantiation | hidden | `FinVector<FINOBJECT*>::SetSize(int)` | — | 1. `int` |
-| `0x10005b0a4` | 24 | method | hidden | `MIDI_DEV_LIST::DisposeObject(FINOBJECT*)` | — | 1. `FINOBJECT*` |
-| `0x10005b0bc` | 4 | destructor | hidden | `MIDI_DEV_LIST::~MIDI_DEV_LIST()` | none (destructor) | none |
-| `0x10005b0c0` | 20 | destructor | hidden | `MIDI_DEV_LIST::~MIDI_DEV_LIST()` | none (destructor) | none |
-| `0x10005b0d4` | 44 | library | hidden | `std::__1::vector<FINOBJECT*, std::__1::allocator<FINOBJECT*>>::resize(unsigned long)` | — | 1. `unsigned long` |
-| `0x10005b100` | 272 | library | hidden | `std::__1::vector<FINOBJECT*, std::__1::allocator<FINOBJECT*>>::__append(unsigned long)` | — | 1. `unsigned long` |
-| `0x10005b210` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` | — | 1. `char const*` |
-| `0x10005b258` | 44 | library | file-local | `std::length_error::length_error(char const*)` | — | 1. `char const*` |
-| `0x10005b284` | 84 | static initializer | file-local | `__GLOBAL__sub_I_MDSYS.CPP` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x100059750` | 372 | C++ function | hidden | `LoadObjectFromNibNamed(NSString*, objc_class*)` | — | 1. `NSString*`<br>2. `objc_class*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x1000598c4` | 40 | C++ function | hidden | `CreateImage(NSString*)` | — | 1. `NSString*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x1000598ec` | 112 | C++ function | hidden | `CreateImage(NSString*, NSBundle*)` | — | 1. `NSString*`<br>2. `NSBundle*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x10005995c` | 20 | C++ function | hidden | `CFRangeToNSRange(CFRange&)` | — | 1. `CFRange&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x100059970` | 20 | C++ function | hidden | `NSRangeToCFRange(_NSRange&)` | — | 1. `_NSRange&` (layout: [_NSRange](record-layouts.md#layout-_NSRange)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x100059984` | 36 | C++ function | hidden | `EHRECTToNSRect(EHRECT const&)` | — | 1. `EHRECT const&` (layout: [EHRECT](record-layouts.md#layout-EHRECT)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x1000599a8` | 60 | Objective-C method | file-local | `-[MacCxxProxy init]` | `id` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x1000599e4` | 8 | Objective-C method | file-local | `-[MacCxxProxy target]` | `void *` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x1000599ec` | 8 | Objective-C method | file-local | `-[MacCxxProxy setTarget:]` | `void` | setTarget: `void *` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x1000599f4` | 68 | Objective-C method | file-local | `-[MacCxxPopupMenuCommandableProxy init]` | `id` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x100059a38` | 80 | Objective-C method | file-local | `-[MacCxxPopupMenuCommandableProxy dealloc]` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x100059a88` | 296 | Objective-C method | file-local | `-[MacCxxPopupMenuCommandableProxy onMenuCommand:]` | `void` | onMenuCommand: `id` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x100059bb0` | 16 | Objective-C method | file-local | `-[MacCxxPopupMenuCommandableProxy menuContainer]` | `id` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x100059bc0` | 12 | Objective-C method | file-local | `-[MacCxxPopupMenuCommandableProxy setMenuContainer:]` | `void` | setMenuContainer: `id` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x100059bcc` | 40 | Objective-C method | file-local | `-[FinMessageBoxWithSuppressionDelegate alertShowHelp:]` | `bool` | alertShowHelp: `id` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x100059bf4` | 12 | C++ function | hidden | `SetNextMidiMillisecondInterval(int)` | — | 1. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x100059c00` | 152 | constructor | hidden | `MIDI_SYS::MIDI_SYS()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x100059c98` | 64 | destructor | hidden | `MIDI_SYS::~MIDI_SYS()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x100059cd8` | 64 | destructor | hidden | `MIDI_SYS::~MIDI_SYS()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x100059d18` | 64 | destructor | hidden | `MIDI_SYS::~MIDI_SYS()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x100059d58` | 104 | method | hidden | `MIDI_SYS::Dispose()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x100059dc0` | 220 | method | hidden | `MIDI_SYS::Deactivate()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x100059e9c` | 148 | method | hidden | `MIDI_SYS::IMIDI_SYS()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x100059f30` | 8 | method | hidden | `MIDI_SYS::AddUnknownDeviceFromPref(MIDI_PREF_DEV_INFO*)` | — | 1. `MIDI_PREF_DEV_INFO*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x100059f38` | 1,696 | method | hidden | `MIDI_SYS::ReceivePacket(emidi::MIDIPACKET&)` | — | 1. `emidi::MIDIPACKET&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x10005a5d8` | 324 | method | hidden | `MIDI_SYS::GetMIDITime()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x10005a71c` | 184 | method | hidden | `MIDI_SYS::TransmitPacketNow(emidi::MIDIPACKET const&)` | — | 1. `emidi::MIDIPACKET const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x10005a7d4` | 196 | method | hidden | `MIDI_SYS::AllNotesOff(bool, bool)` | — | 1. `bool`<br>2. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x10005a898` | 192 | method | hidden | `MIDI_SYS::DoBackgroundTasks()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x10005a958` | 160 | method | hidden | `MIDI_SYS::SetMIDITimer(int)` | — | 1. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x10005a9f8` | 180 | method | hidden | `MIDI_SYS::StartMIDI(bool)` | — | 1. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x10005aaac` | 280 | method | hidden | `MIDI_SYS::Activate()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x10005abc4` | 136 | method | hidden | `MIDI_SYS::StopMIDI()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x10005ac4c` | 88 | method | hidden | `MIDI_SYS::Reset()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x10005aca4` | 372 | method | hidden | `MIDI_SYS::GetFirstDeviceIDForVirtChan(short, short*, int*, ComplexID*, short*)` | — | 1. `short`<br>2. `short*`<br>3. `int*`<br>4. `ComplexID*` (layout: [ComplexID](record-layouts.md#layout-ComplexID))<br>5. `short*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x10005ae18` | 180 | method | hidden | `MIDI_SYS::GetCountOfDevicesForVirtChannel(short)` | — | 1. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x10005aecc` | 172 | method | hidden | `MIDI_SYS::VirtChanMapsToDeviceID(short, int, short*)` | — | 1. `short`<br>2. `int`<br>3. `short*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x10005af78` | 236 | method | hidden | `MIDI_SYS::GetVirtualChannel(short*, short, int, short)` | — | 1. `short*`<br>2. `short`<br>3. `int`<br>4. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x10005b064` | 4 | method | hidden | `MIDI_SYS::ResetOutputState()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x10005b068` | 8 | method | hidden | `MIDI_SYS::Engage()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x10005b070` | 4 | method | hidden | `MIDI_SYS::Disengage()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x10005b074` | 8 | method | hidden | `MIDI_SYS::OKToSend()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x10005b07c` | 4 | method | hidden | `MIDI_SYS::CheckDeviceConnections(CHECKDEVICE_ALERT_TYPE)` | — | 1. `CHECKDEVICE_ALERT_TYPE` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x10005b080` | 4 | destructor | hidden | `MIDI_OUT_DEV_LIST::~MIDI_OUT_DEV_LIST()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x10005b084` | 20 | destructor | hidden | `MIDI_OUT_DEV_LIST::~MIDI_OUT_DEV_LIST()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x10005b098` | 12 | template instantiation | hidden | `FinVector<FINOBJECT*>::SetSize(int)` | — | 1. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x10005b0a4` | 24 | method | hidden | `MIDI_DEV_LIST::DisposeObject(FINOBJECT*)` | — | 1. `FINOBJECT*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x10005b0bc` | 4 | destructor | hidden | `MIDI_DEV_LIST::~MIDI_DEV_LIST()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x10005b0c0` | 20 | destructor | hidden | `MIDI_DEV_LIST::~MIDI_DEV_LIST()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:24` |
+| `0x10005b0d4` | 44 | library | hidden | `std::__1::vector<FINOBJECT*, std::__1::allocator<FINOBJECT*>>::resize(unsigned long)` | — | 1. `unsigned long` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x10005b100` | 272 | library | hidden | `std::__1::vector<FINOBJECT*, std::__1::allocator<FINOBJECT*>>::__append(unsigned long)` | — | 1. `unsigned long` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x10005b210` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` | — | 1. `char const*` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x10005b258` | 44 | library | file-local | `std::length_error::length_error(char const*)` | — | 1. `char const*` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x10005b284` | 84 | static initializer | file-local | `__GLOBAL__sub_I_MDSYS.CPP` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:24` |
 
 ## Data in binary order
 

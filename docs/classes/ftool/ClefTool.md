@@ -1,10 +1,14 @@
 # `ftool::ClefTool`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 15, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028e5a70`, 73 slots in its first group | decoded vtable |
 | Base classes | `ftool::EditSelectTool` (public) | typeinfo |
@@ -96,24 +100,24 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10013ab50` | `ftool::ClefTool::~ClefTool()` | destructor | none | none | [72](../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x1003879ec` | `ftool::ClefTool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [210](../../source-files/210-CLEFROTS.CPP.md) |
-| `0x100387f24` | `ftool::ClefTool::DoToolExitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [210](../../source-files/210-CLEFROTS.CPP.md) |
-| `0x100387f6c` | `ftool::ClefTool::DoUpdateDoneHandler()` | method | `unknown_return_t` **slot** | none | [210](../../source-files/210-CLEFROTS.CPP.md) |
-| `0x100387f90` | `ftool::ClefTool::DoPreUpdateHandler(ftool::UPDATE_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [210](../../source-files/210-CLEFROTS.CPP.md) |
-| `0x100388004` | `ftool::ClefTool::DoPostUpdateHandler()` | method | `unknown_return_t` **slot** | none | [210](../../source-files/210-CLEFROTS.CPP.md) |
-| `0x1003880ac` | `ftool::ClefTool::DoScrollHandler(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [210](../../source-files/210-CLEFROTS.CPP.md) |
-| `0x1003880cc` | `ftool::ClefTool::DoRegionChangePrepareHandler()` | method | `unknown_return_t` **slot** | none | [210](../../source-files/210-CLEFROTS.CPP.md) |
-| `0x100388120` | `ftool::ClefTool::DoRegionChangeDoneHandler()` | method | `unknown_return_t` **slot** | none | [210](../../source-files/210-CLEFROTS.CPP.md) |
-| `0x1003881b4` | `ftool::ClefTool::DoSelectItemHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [210](../../source-files/210-CLEFROTS.CPP.md) |
-| `0x10038843c` | `ftool::ClefTool::DoItemContextMenuDisplayHandler(TM_ITEM_CONTEXTMENU_DISPLAY_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [210](../../source-files/210-CLEFROTS.CPP.md) |
-| `0x1003885a4` | `ftool::ClefTool::DoItemContextMenuCommandHandler(TM_ITEM_CONTEXTMENU_COMMAND_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [210](../../source-files/210-CLEFROTS.CPP.md) |
-| `0x10038874c` | `ftool::ClefTool::DoMenuHandler(TM_MENU_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [210](../../source-files/210-CLEFROTS.CPP.md) |
-| `0x100388800` | `ftool::ClefTool::DoKeyDownHandler(TM_KEYDOWN_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [210](../../source-files/210-CLEFROTS.CPP.md) |
-| `0x10038afa0` | `ftool::ClefTool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [210](../../source-files/210-CLEFROTS.CPP.md) |
-| `0x10038b7a4` | `ftool::ClefTool::DoRightMouseUpHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [210](../../source-files/210-CLEFROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10013ab50` | `ftool::ClefTool::~ClefTool()` | destructor | none | none | [72](../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../THIRD-PARTY.md#finale), [JUCE](../../THIRD-PARTY.md#juce), [TinyXML](../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x1003879ec` | `ftool::ClefTool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [210](../../source-files/210-CLEFROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:210` |
+| `0x100387f24` | `ftool::ClefTool::DoToolExitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [210](../../source-files/210-CLEFROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:210` |
+| `0x100387f6c` | `ftool::ClefTool::DoUpdateDoneHandler()` | method | `unknown_return_t` **slot** | none | [210](../../source-files/210-CLEFROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:210` |
+| `0x100387f90` | `ftool::ClefTool::DoPreUpdateHandler(ftool::UPDATE_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [210](../../source-files/210-CLEFROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:210` |
+| `0x100388004` | `ftool::ClefTool::DoPostUpdateHandler()` | method | `unknown_return_t` **slot** | none | [210](../../source-files/210-CLEFROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:210` |
+| `0x1003880ac` | `ftool::ClefTool::DoScrollHandler(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [210](../../source-files/210-CLEFROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:210` |
+| `0x1003880cc` | `ftool::ClefTool::DoRegionChangePrepareHandler()` | method | `unknown_return_t` **slot** | none | [210](../../source-files/210-CLEFROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:210` |
+| `0x100388120` | `ftool::ClefTool::DoRegionChangeDoneHandler()` | method | `unknown_return_t` **slot** | none | [210](../../source-files/210-CLEFROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:210` |
+| `0x1003881b4` | `ftool::ClefTool::DoSelectItemHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [210](../../source-files/210-CLEFROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:210` |
+| `0x10038843c` | `ftool::ClefTool::DoItemContextMenuDisplayHandler(TM_ITEM_CONTEXTMENU_DISPLAY_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [210](../../source-files/210-CLEFROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:210` |
+| `0x1003885a4` | `ftool::ClefTool::DoItemContextMenuCommandHandler(TM_ITEM_CONTEXTMENU_COMMAND_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [210](../../source-files/210-CLEFROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:210` |
+| `0x10038874c` | `ftool::ClefTool::DoMenuHandler(TM_MENU_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [210](../../source-files/210-CLEFROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:210` |
+| `0x100388800` | `ftool::ClefTool::DoKeyDownHandler(TM_KEYDOWN_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [210](../../source-files/210-CLEFROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:210` |
+| `0x10038afa0` | `ftool::ClefTool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [210](../../source-files/210-CLEFROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:210` |
+| `0x10038b7a4` | `ftool::ClefTool::DoRightMouseUpHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [210](../../source-files/210-CLEFROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:210` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `ahLibFConv::ahMutex`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 3, constructor 2, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 48 bytes (allocation) | `operator new(48)` before its constructor |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -24,13 +28,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1005ea900` | `ahLibFConv::ahMutex::ahMutex()` | constructor | none | none | [338](../../../source-files/338-HyperContDataDlg.cpp.md) |
-| `0x1005ea9d0` | `ahLibFConv::ahMutex::~ahMutex()` | destructor | none | none | [338](../../../source-files/338-HyperContDataDlg.cpp.md) |
-| `0x1005eaa1c` | `ahLibFConv::ahMutex::Unlock()` | method | `unknown_return_t` **slot** | none | [338](../../../source-files/338-HyperContDataDlg.cpp.md) |
-| `0x1005eaa94` | `ahLibFConv::ahMutex::TryLock()` | method | `unknown_return_t` **slot** | none | [338](../../../source-files/338-HyperContDataDlg.cpp.md) |
-| `0x1005eab04` | `ahLibFConv::ahMutex::Lock()` | method | `unknown_return_t` **slot** | none | [338](../../../source-files/338-HyperContDataDlg.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1005ea900` | `ahLibFConv::ahMutex::ahMutex()` | constructor | none | none | [338](../../../source-files/338-HyperContDataDlg.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:338` |
+| `0x1005ea9d0` | `ahLibFConv::ahMutex::~ahMutex()` | destructor | none | none | [338](../../../source-files/338-HyperContDataDlg.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:338` |
+| `0x1005eaa1c` | `ahLibFConv::ahMutex::Unlock()` | method | `unknown_return_t` **slot** | none | [338](../../../source-files/338-HyperContDataDlg.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:338` |
+| `0x1005eaa94` | `ahLibFConv::ahMutex::TryLock()` | method | `unknown_return_t` **slot** | none | [338](../../../source-files/338-HyperContDataDlg.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:338` |
+| `0x1005eab04` | `ahLibFConv::ahMutex::Lock()` | method | `unknown_return_t` **slot** | none | [338](../../../source-files/338-HyperContDataDlg.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:338` |
 
 <a id="header"></a>
 

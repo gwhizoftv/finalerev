@@ -1,10 +1,14 @@
 # `humanplayback::HP_DataFetcher_Shape`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | constructor 2, method 2, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028f8610`, 4 slots in its first group | decoded vtable |
 | Base classes | `humanplayback::HP_DataFetcher_Shape_Base` (public) | typeinfo |
@@ -27,12 +31,12 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1006857b4` | `humanplayback::HP_DataFetcher_Shape::HP_DataFetcher_Shape()` | constructor | none | none | [387](../../source-files/387-MeasNumbIndivPosMarkup.cpp.md) |
-| `0x10068588c` | `humanplayback::HP_DataFetcher_Shape::LoadGraphicsPath(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [387](../../source-files/387-MeasNumbIndivPosMarkup.cpp.md) |
-| `0x100685900` | `humanplayback::HP_DataFetcher_Shape::ShapeIncludesSymbol(unsigned short, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [387](../../source-files/387-MeasNumbIndivPosMarkup.cpp.md) |
-| `0x100685b10` | `humanplayback::HP_DataFetcher_Shape::~HP_DataFetcher_Shape()` | destructor | none | none | [387](../../source-files/387-MeasNumbIndivPosMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1006857b4` | `humanplayback::HP_DataFetcher_Shape::HP_DataFetcher_Shape()` | constructor | none | none | [387](../../source-files/387-MeasNumbIndivPosMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:387` |
+| `0x10068588c` | `humanplayback::HP_DataFetcher_Shape::LoadGraphicsPath(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [387](../../source-files/387-MeasNumbIndivPosMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:387` |
+| `0x100685900` | `humanplayback::HP_DataFetcher_Shape::ShapeIncludesSymbol(unsigned short, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [387](../../source-files/387-MeasNumbIndivPosMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:387` |
+| `0x100685b10` | `humanplayback::HP_DataFetcher_Shape::~HP_DataFetcher_Shape()` | destructor | none | none | [387](../../source-files/387-MeasNumbIndivPosMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:387` |
 
 <a id="header"></a>
 

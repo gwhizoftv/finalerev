@@ -1,10 +1,14 @@
 # `ftool::chord_tool::ChordAnalysisNoteList`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 3, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x102910038`, 3 slots in its first group | decoded vtable |
 | Base classes | `FinVector<ENOTE>` (public) | typeinfo |
@@ -26,12 +30,12 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100a63a5c` | `ftool::chord_tool::ChordAnalysisNoteList::GetChordNotes(FINREGION const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a63e2c` | `ftool::chord_tool::ChordAnalysisNoteList::KillDups()` | method | `unknown_return_t` **slot** | none | [606](../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a63fb4` | `ftool::chord_tool::ChordAnalysisNoteList::CmpProc(ENOTE const*, ENOTE const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [606](../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a65cc8` | `ftool::chord_tool::ChordAnalysisNoteList::~ChordAnalysisNoteList()` | destructor | none | none | [606](../../source-files/606-TextRepeatAssign.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100a63a5c` | `ftool::chord_tool::ChordAnalysisNoteList::GetChordNotes(FINREGION const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a63e2c` | `ftool::chord_tool::ChordAnalysisNoteList::KillDups()` | method | `unknown_return_t` **slot** | none | [606](../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a63fb4` | `ftool::chord_tool::ChordAnalysisNoteList::CmpProc(ENOTE const*, ENOTE const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [606](../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a65cc8` | `ftool::chord_tool::ChordAnalysisNoteList::~ChordAnalysisNoteList()` | destructor | none | none | [606](../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:606` |
 
 <a id="header"></a>
 

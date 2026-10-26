@@ -1,5 +1,7 @@
 # DRAWPAGE.CPP
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 296 of 635 · previous: [REGDATA.cpp](295-REGDATA.cpp.md) · next: [ProgramOptionsDlg.cpp](297-ProgramOptionsDlg.cpp.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 156 (156 names) |
 | Static initializer | `__GLOBAL__sub_I_DRAWPAGE.CPP` at `0x100505994`, 580 bytes |
 | Types | static initializer 1, constructor 6, destructor 15, method 87, namespace function 2, C++ function 1, C function 7, Objective-C method 10, template instantiation 10, library 17 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 163 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 133, file-local 23 |
 | Main owners | `UDlgTable` 40, `FCTreeControl` 31, `fcdlg::FCNewOptionsPage` 16, `FCChangeNoteSizeDlgController` 10, `edraw::EPageMgr` 10 |
 | Cold parts at the end of the code | 7 (372 bytes) |
@@ -24,178 +28,178 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x1004fcd48` | 172 | constructor | hidden | `fcdlg::FCNewOptionsPage::FCNewOptionsPage()` | none (constructor) | none |
-| `0x1004fcdf4` | 192 | method | hidden | `fcdlg::FCNewOptionsPage::LoadNewOptionsSettings()` | — | none |
-| `0x1004fceb4` | 4 | constructor | hidden | `fcdlg::FCNewOptionsPage::FCNewOptionsPage()` | none (constructor) | none |
-| `0x1004fceb8` | 88 | destructor | hidden | `fcdlg::FCNewOptionsPage::~FCNewOptionsPage()` | none (destructor) | none |
-| `0x1004fcf10` | 4 | destructor | hidden | `fcdlg::FCNewOptionsPage::~FCNewOptionsPage()` | none (destructor) | none |
-| `0x1004fcf14` | 20 | destructor | hidden | `fcdlg::FCNewOptionsPage::~FCNewOptionsPage()` | none (destructor) | none |
-| `0x1004fcf28` | 4 | method | hidden | `fcdlg::FCNewOptionsPage::DoDataExchange(void*)` | — | 1. `void*` |
-| `0x1004fcf2c` | 104 | method | hidden | `fcdlg::FCNewOptionsPage::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
-| `0x1004fcf94` | 144 | method | hidden | `fcdlg::FCNewOptionsPage::OnRadioClicked(unsigned int)` | — | 1. `unsigned int` |
-| `0x1004fd024` | 508 | method | hidden | `fcdlg::FCNewOptionsPage::OnKillActive()` | — | none |
-| `0x1004fd220` | 48 | method | hidden | `fcdlg::FCNewOptionsPage::GetPageViewSubstyleFromIndex(int)` | — | 1. `int` |
-| `0x1004fd250` | 200 | method | hidden | `fcdlg::FCNewOptionsPage::OnOK()` | — | none |
-| `0x1004fd318` | 716 | method | hidden | `fcdlg::FCNewOptionsPage::OnSetActive()` | — | none |
-| `0x1004fd5e4` | 8 | method | hidden | `fcdlg::FCNewOptionsPage::OnInitDialog()` | — | none |
-| `0x1004fd5ec` | 4 | method | hidden | `fcdlg::FCNewOptionsPage::LoadSettings()` | — | none |
-| `0x1004fd5f0` | 32 | method | hidden | `fcdlg::FCNewOptionsPage::OnValueModified()` | — | none |
-| `0x1004fd610` | 84 | constructor | hidden | `fcdlg::NEWOPTIONSDATA::NEWOPTIONSDATA()` | none (constructor) | none |
-| `0x1004fd664` | 168 | C++ function | hidden | `FinDlgTableItemDataCallback(UDlgTable*, int, int, bool)` | — | 1. `UDlgTable*` (layout: [UDlgTable](record-layouts.md#layout-UDlgTable))<br>2. `int`<br>3. `int`<br>4. `bool` |
-| `0x1004fd70c` | 212 | method | hidden | `UDlgTable::SetAllCheckboxes(bool)` | — | 1. `bool` |
-| `0x1004fd7e0` | 88 | method | hidden | `UDlgTable::GetCellChecked(int, int) const` | — | 1. `int`<br>2. `int`<br>qualifier `const` |
-| `0x1004fd838` | 244 | method | hidden | `UDlgTable::UpdateCheckAllCB(short)` | — | 1. `short` |
-| `0x1004fd92c` | 92 | constructor | hidden | `UDlgTable::UDlgTable()` | none (constructor) | none |
-| `0x1004fd988` | 92 | constructor | hidden | `UDlgTable::UDlgTable()` | none (constructor) | none |
-| `0x1004fd9e4` | 4 | destructor | hidden | `UDlgTable::~UDlgTable()` | none (destructor) | none |
-| `0x1004fd9e8` | 4 | destructor | hidden | `UDlgTable::~UDlgTable()` | none (destructor) | none |
-| `0x1004fd9ec` | 4 | destructor | hidden | `UDlgTable::~UDlgTable()` | none (destructor) | none |
-| `0x1004fd9f0` | 4 | method | hidden | `UDlgTable::SetResizeColumns(bool)` | — | 1. `bool` |
-| `0x1004fd9f4` | 88 | method | hidden | `UDlgTable::SetEditCells(short, bool) const` | — | 1. `short`<br>2. `bool`<br>qualifier `const` |
-| `0x1004fda4c` | 492 | method | hidden | `UDlgTable::OnInitDialog(EDLG, short, bool)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `bool` |
-| `0x1004fdc38` | 60 | method | hidden | `UDlgTable::GetRowCount() const` | — | none<br>qualifier `const` |
-| `0x1004fdc74` | 72 | method | hidden | `UDlgTable::GetCellText(UTableCell const&, FinString&) const` | — | 1. `UTableCell const&` (layout: [UTableCell](record-layouts.md#layout-UTableCell))<br>2. `FinString&` (layout: [FinString](record-layouts.md#layout-FinString))<br>qualifier `const` |
-| `0x1004fdcbc` | 192 | method | hidden | `UDlgTable::GetCellText(UTableCell const&, FinUString&) const` | — | 1. `UTableCell const&` (layout: [UTableCell](record-layouts.md#layout-UTableCell))<br>2. `FinUString&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>qualifier `const` |
-| `0x1004fdd7c` | 212 | method | hidden | `UDlgTable::GetCellText(UTableCell const&, icu::UnicodeString&) const` | — | 1. `UTableCell const&` (layout: [UTableCell](record-layouts.md#layout-UTableCell))<br>2. `icu::UnicodeString&`<br>qualifier `const` |
-| `0x1004fde50` | 236 | method | hidden | `UDlgTable::SetCellText(UTableCell const&, FinString const&, bool, bool, int, bool)` | — | 1. `UTableCell const&` (layout: [UTableCell](record-layouts.md#layout-UTableCell))<br>2. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString))<br>3. `bool`<br>4. `bool`<br>5. `int`<br>6. `bool` |
-| `0x1004fdf3c` | 152 | method | hidden | `UDlgTable::SetCellText(UTableCell const&, FinUString const&, bool, bool, int)` | — | 1. `UTableCell const&` (layout: [UTableCell](record-layouts.md#layout-UTableCell))<br>2. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>3. `bool`<br>4. `bool`<br>5. `int` |
-| `0x1004fdfd4` | 152 | method | hidden | `UDlgTable::SetCellText(UTableCell const&, char const*, bool, bool, int)` | — | 1. `UTableCell const&` (layout: [UTableCell](record-layouts.md#layout-UTableCell))<br>2. `char const*`<br>3. `bool`<br>4. `bool`<br>5. `int` |
-| `0x1004fe06c` | 152 | method | hidden | `UDlgTable::SetCellText(UTableCell const&, icu::UnicodeString const&, bool, bool, int)` | — | 1. `UTableCell const&` (layout: [UTableCell](record-layouts.md#layout-UTableCell))<br>2. `icu::UnicodeString const&`<br>3. `bool`<br>4. `bool`<br>5. `int` |
-| `0x1004fe104` | 192 | method | hidden | `UDlgTable::SetCellText(UTableCell const&, __CFString const*, bool, bool, int)` | — | 1. `UTableCell const&` (layout: [UTableCell](record-layouts.md#layout-UTableCell))<br>2. `__CFString const*`<br>3. `bool`<br>4. `bool`<br>5. `int` |
-| `0x1004fe1c4` | 88 | method | hidden | `UDlgTable::SetCellItalic(UTableCell const&, bool)` | — | 1. `UTableCell const&` (layout: [UTableCell](record-layouts.md#layout-UTableCell))<br>2. `bool` |
-| `0x1004fe21c` | 108 | method | hidden | `UDlgTable::SetCellCheckbox(int, int, bool)` | — | 1. `int`<br>2. `int`<br>3. `bool` |
-| `0x1004fe288` | 228 | method | hidden | `UDlgTable::AddAllCheckbox(short, short)` | — | 1. `short`<br>2. `short` |
-| `0x1004fe36c` | 144 | method | hidden | `UDlgTable::AppendRow(short)` | — | 1. `short` |
-| `0x1004fe3fc` | 88 | method | hidden | `UDlgTable::SetColumnWidth(short, short)` | — | 1. `short`<br>2. `short` |
-| `0x1004fe454` | 124 | method | hidden | `UDlgTable::SetColumnTitleText(short, char const*)` | — | 1. `short`<br>2. `char const*` |
-| `0x1004fe4d0` | 64 | method | hidden | `UDlgTable::SetHeaderRowHeight(unsigned short)` | — | 1. `unsigned short` |
-| `0x1004fe510` | 144 | method | hidden | `UDlgTable::SetColumnTitleText(short, int)` | — | 1. `short`<br>2. `int` |
-| `0x1004fe5a0` | 80 | method | hidden | `UDlgTable::SetRowHeight(short) const` | — | 1. `short`<br>qualifier `const` |
-| `0x1004fe5f0` | 68 | method | hidden | `UDlgTable::DeleteRow(short, bool)` | — | 1. `short`<br>2. `bool` |
-| `0x1004fe634` | 48 | method | hidden | `UDlgTable::DeleteAllRows()` | — | none |
-| `0x1004fe664` | 64 | method | hidden | `UDlgTable::GetSelectionCount() const` | — | none<br>qualifier `const` |
-| `0x1004fe6a4` | 68 | method | hidden | `UDlgTable::GetSelection() const` | — | none<br>qualifier `const` |
-| `0x1004fe6e8` | 64 | method | hidden | `UDlgTable::SetSelection(short, bool, bool, bool)` | — | 1. `short`<br>2. `bool`<br>3. `bool`<br>4. `bool` |
-| `0x1004fe728` | 60 | method | hidden | `UDlgTable::SetSelectRows()` | — | none |
-| `0x1004fe764` | 4 | method | hidden | `UDlgTable::SetHaveCheckboxes()` | — | none |
-| `0x1004fe768` | 88 | method | hidden | `UDlgTable::SetCellUserData(UTableCell const&, void*, int)` | — | 1. `UTableCell const&` (layout: [UTableCell](record-layouts.md#layout-UTableCell))<br>2. `void*`<br>3. `int` |
-| `0x1004fe7c0` | 88 | method | hidden | `UDlgTable::GetCellUserData(UTableCell const&, void*, int*) const` | — | 1. `UTableCell const&` (layout: [UTableCell](record-layouts.md#layout-UTableCell))<br>2. `void*`<br>3. `int*`<br>qualifier `const` |
-| `0x1004fe818` | 16 | method | hidden | `UDlgTable::CalcInitialSize(short&, short&) const` | — | 1. `short&`<br>2. `short&`<br>qualifier `const` |
-| `0x1004fe828` | 160 | method | hidden | `UDlgTable::CanEditSubItem(int, int)` | — | 1. `int`<br>2. `int` |
-| `0x1004fe8c8` | 4 | method | hidden | `FCTreeControl::SetInitialOptions()` | — | none |
-| `0x1004fe8cc` | 520 | method | hidden | `FCTreeControl::InsertItemAtEnd(FCTreeControlItem&, FinUString const&, long, bool, bool)` | — | 1. `FCTreeControlItem&` (layout: [FCTreeControlItem](record-layouts.md#layout-FCTreeControlItem))<br>2. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>3. `long`<br>4. `bool`<br>5. `bool` |
-| `0x1004fead4` | 128 | template instantiation | hidden | `FinVector<Column1Data>::FindItem(Column1Data const&, Column1Data*) const` | — | 1. `Column1Data const&`<br>2. `Column1Data*`<br>qualifier `const` |
-| `0x1004feb54` | 404 | template instantiation | hidden | `FinVector<Column1Data>::AddItem(Column1Data const&)` | — | 1. `Column1Data const&` |
-| `0x1004fece8` | 120 | method | hidden | `FCTreeControl::GetColumn1Data(FCTreeControlItem const&, long*) const` | — | 1. `FCTreeControlItem const&` (layout: [FCTreeControlItem](record-layouts.md#layout-FCTreeControlItem))<br>2. `long*`<br>qualifier `const` |
-| `0x1004fed60` | 188 | method | hidden | `FCTreeControl::SetColumn1Data(FCTreeControlItem&, long&)` | — | 1. `FCTreeControlItem&` (layout: [FCTreeControlItem](record-layouts.md#layout-FCTreeControlItem))<br>2. `long&` |
-| `0x1004fee1c` | 104 | method | hidden | `FCTreeControl::IsParentItem(FCTreeControlItem&, short) const` | — | 1. `FCTreeControlItem&` (layout: [FCTreeControlItem](record-layouts.md#layout-FCTreeControlItem))<br>2. `short`<br>qualifier `const` |
-| `0x1004fee84` | 108 | method | hidden | `FCTreeControl::GetNextItem(FCTreeControlItem&, int&, bool) const` | — | 1. `FCTreeControlItem&` (layout: [FCTreeControlItem](record-layouts.md#layout-FCTreeControlItem))<br>2. `int&`<br>3. `bool`<br>qualifier `const` |
-| `0x1004feef0` | 104 | method | hidden | `FCTreeControl::ExpandGroup(FCTreeControlItem&, short, bool)` | — | 1. `FCTreeControlItem&` (layout: [FCTreeControlItem](record-layouts.md#layout-FCTreeControlItem))<br>2. `short`<br>3. `bool` |
-| `0x1004fef58` | 92 | method | hidden | `FCTreeControl::IsGroupExpanded(FCTreeControlItem&, short) const` | — | 1. `FCTreeControlItem&` (layout: [FCTreeControlItem](record-layouts.md#layout-FCTreeControlItem))<br>2. `short`<br>qualifier `const` |
-| `0x1004fefb4` | 540 | method | hidden | `FCTreeControl::SaveExpandedGroupState()` | — | none |
-| `0x1004ff1d0` | 64 | method | hidden | `FCTreeControl::GetItemData(FCTreeControlItem const&, bool&) const` | — | 1. `FCTreeControlItem const&` (layout: [FCTreeControlItem](record-layouts.md#layout-FCTreeControlItem))<br>2. `bool&`<br>qualifier `const` |
-| `0x1004ff210` | 424 | method | hidden | `FCTreeControl::RestoreExpandedGroups()` | — | none |
-| `0x1004ff3b8` | 272 | method | hidden | `FCTreeControl::ExpandAllGroups()` | — | none |
-| `0x1004ff4c8` | 52 | method | hidden | `FCTreeControl::SelectFirstItem()` | — | none |
-| `0x1004ff4fc` | 144 | method | hidden | `FCTreeControl::GetSelection(FCTreeControlItem&, UTableCell&) const` | — | 1. `FCTreeControlItem&` (layout: [FCTreeControlItem](record-layouts.md#layout-FCTreeControlItem))<br>2. `UTableCell&` (layout: [UTableCell](record-layouts.md#layout-UTableCell))<br>qualifier `const` |
-| `0x1004ff58c` | 144 | method | hidden | `FCTreeControl::IsSelectionHighest() const` | — | none<br>qualifier `const` |
-| `0x1004ff61c` | 144 | method | hidden | `FCTreeControl::IsSelectionLowest() const` | — | none<br>qualifier `const` |
-| `0x1004ff6ac` | 128 | method | hidden | `FCTreeControl::MoveSelectedItem(bool)` | — | 1. `bool` |
-| `0x1004ff72c` | 3,092 | method | hidden | `FCTreeControl::MoveDataBrowserItem(FCTreeControlItem const&, UTableCell const&, bool)` | — | 1. `FCTreeControlItem const&` (layout: [FCTreeControlItem](record-layouts.md#layout-FCTreeControlItem))<br>2. `UTableCell const&` (layout: [UTableCell](record-layouts.md#layout-UTableCell))<br>3. `bool` |
-| `0x100500340` | 436 | template instantiation | hidden | `FinVector<FCTreeControlItemToInsert>::AddItem(FCTreeControlItemToInsert const&)` | — | 1. `FCTreeControlItemToInsert const&` |
-| `0x1005004f4` | 52 | destructor | hidden | `FCTreeControlItemToInsert::~FCTreeControlItemToInsert()` | none (destructor) | none |
-| `0x100500528` | 140 | template instantiation | hidden | `FinVector<FCTreeControlItemToInsert>::GetItem(int, FCTreeControlItemToInsert&) const` | — | 1. `int`<br>2. `FCTreeControlItemToInsert&`<br>qualifier `const` |
-| `0x1005005b4` | 140 | template instantiation | hidden | `FinVector<FCTreeControlItemToInsert>::PutItem(int, FCTreeControlItemToInsert const&)` | — | 1. `int`<br>2. `FCTreeControlItemToInsert const&` |
-| `0x100500640` | 52 | destructor | hidden | `FinVector<FCTreeControlItemToInsert>::~FinVector()` | none (destructor) | none |
-| `0x100500674` | 156 | method | hidden | `FCTreeControl::CopyItemAcrossTrees(FCTreeControl*)` | — | 1. `FCTreeControl*` |
-| `0x100500710` | 172 | method | hidden | `FCTreeControl::CopyAndInsertSelectedItem(FCTreeControl*, FCTreeControlItem&, FCTreeControlItem&, short)` | — | 1. `FCTreeControl*`<br>2. `FCTreeControlItem&` (layout: [FCTreeControlItem](record-layouts.md#layout-FCTreeControlItem))<br>3. `FCTreeControlItem&` (layout: [FCTreeControlItem](record-layouts.md#layout-FCTreeControlItem))<br>4. `short` |
-| `0x1005007bc` | 456 | method | hidden | `FCTreeControl::CopyAndInsertItem(FCTreeControl*, FCTreeControlItem&, UTableCell&, FCTreeControlItem&, FCTreeControlItem&)` | — | 1. `FCTreeControl*`<br>2. `FCTreeControlItem&` (layout: [FCTreeControlItem](record-layouts.md#layout-FCTreeControlItem))<br>3. `UTableCell&` (layout: [UTableCell](record-layouts.md#layout-UTableCell))<br>4. `FCTreeControlItem&` (layout: [FCTreeControlItem](record-layouts.md#layout-FCTreeControlItem))<br>5. `FCTreeControlItem&` (layout: [FCTreeControlItem](record-layouts.md#layout-FCTreeControlItem)) |
-| `0x100500984` | 376 | method | hidden | `FCTreeControl::DeleteSelectedItem(bool)` | — | 1. `bool` |
-| `0x100500afc` | 440 | method | hidden | `FCTreeControl::DeleteItemAndChildren(FCTreeControlItem&, int&)` | — | 1. `FCTreeControlItem&` (layout: [FCTreeControlItem](record-layouts.md#layout-FCTreeControlItem))<br>2. `int&` |
-| `0x100500cb4` | 108 | method | hidden | `FCTreeControl::FindItem(FCTreeControlItem&, bool (*)(FCTreeControl const&, FCTreeControlItem const&, void*), void*) const` | — | 1. `FCTreeControlItem&` (layout: [FCTreeControlItem](record-layouts.md#layout-FCTreeControlItem))<br>2. `bool (*)(FCTreeControl const&, FCTreeControlItem const&, void*)` (layout: [FCTreeControlItem](record-layouts.md#layout-FCTreeControlItem))<br>3. `void*`<br>qualifier `const` |
-| `0x100500d20` | 200 | method | hidden | `FCTreeControl::MoveItemData(FCTreeControlItem&, FCTreeControlItem&) const` | — | 1. `FCTreeControlItem&` (layout: [FCTreeControlItem](record-layouts.md#layout-FCTreeControlItem))<br>2. `FCTreeControlItem&` (layout: [FCTreeControlItem](record-layouts.md#layout-FCTreeControlItem))<br>qualifier `const` |
-| `0x100500de8` | 112 | template instantiation | hidden | `FinVector<Column1Data>::DeleteItem(int)` | — | 1. `int` |
-| `0x100500e58` | 4 | method | hidden | `FCTreeControl::SetItemData(FCTreeControlItem&, long&)` | — | 1. `FCTreeControlItem&` (layout: [FCTreeControlItem](record-layouts.md#layout-FCTreeControlItem))<br>2. `long&` |
-| `0x100500e5c` | 88 | method | hidden | `FCTreeControl::DeleteRow(short, bool)` | — | 1. `short`<br>2. `bool` |
-| `0x100500eb4` | 48 | method | hidden | `FCTreeControl::DeleteAll()` | — | none |
-| `0x100500ee4` | 4 | destructor | hidden | `FCTreeControl::~FCTreeControl()` | none (destructor) | none |
-| `0x100500ee8` | 20 | destructor | hidden | `FCTreeControl::~FCTreeControl()` | none (destructor) | none |
-| `0x100500efc` | 52 | destructor | hidden | `FCTreeControlItemToInsert::~FCTreeControlItemToInsert()` | none (destructor) | none |
-| `0x100500f30` | 80 | destructor | hidden | `FCTreeControl::~FCTreeControl()` | none (destructor) | none |
-| `0x100500f80` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` | — | 1. `char const*` |
-| `0x100500fc8` | 44 | library | file-local | `std::length_error::length_error(char const*)` | — | 1. `char const*` |
-| `0x100500ff4` | 64 | destructor | hidden | `FinVector<Column1Data>::~FinVector()` | none (destructor) | none |
-| `0x100501034` | 64 | destructor | hidden | `FinVector<Column1Data>::~FinVector()` | none (destructor) | none |
-| `0x100501074` | 12 | template instantiation | hidden | `FinVector<Column1Data>::SetSize(int)` | — | 1. `int` |
-| `0x100501080` | 60 | library | hidden | `std::__1::vector<Column1Data, std::__1::allocator<Column1Data>>::resize(unsigned long)` | — | 1. `unsigned long` |
-| `0x1005010bc` | 460 | library | hidden | `std::__1::vector<Column1Data, std::__1::allocator<Column1Data>>::__append(unsigned long)` | — | 1. `unsigned long` |
-| `0x100501288` | 120 | library | hidden | `std::__1::__split_buffer<Column1Data, std::__1::allocator<Column1Data>&>::__split_buffer(unsigned long, unsigned long, std::__1::allocator<Column1Data>&)` | — | 1. `unsigned long`<br>2. `unsigned long`<br>3. `std::__1::allocator<Column1Data>&` |
-| `0x100501300` | 52 | destructor | hidden | `FinVector<FCTreeControlItemToInsert>::~FinVector()` | none (destructor) | none |
-| `0x100501334` | 12 | template instantiation | hidden | `FinVector<FCTreeControlItemToInsert>::SetSize(int)` | — | 1. `int` |
-| `0x100501340` | 148 | library | hidden | `std::__1::vector<FCTreeControlItemToInsert, std::__1::allocator<FCTreeControlItemToInsert>>::resize(unsigned long)` | — | 1. `unsigned long` |
-| `0x1005013d4` | 284 | library | hidden | `std::__1::vector<FCTreeControlItemToInsert, std::__1::allocator<FCTreeControlItemToInsert>>::__append(unsigned long)` | — | 1. `unsigned long` |
-| `0x1005014f0` | 184 | library | hidden | `std::__1::vector<FCTreeControlItemToInsert, std::__1::allocator<FCTreeControlItemToInsert>>::__construct_at_end(unsigned long)` | — | 1. `unsigned long` |
-| `0x1005015a8` | 184 | library | hidden | `std::__1::__split_buffer<FCTreeControlItemToInsert, std::__1::allocator<FCTreeControlItemToInsert>&>::__construct_at_end(unsigned long)` | — | 1. `unsigned long` |
-| `0x100501660` | 232 | library | hidden | `std::__1::vector<FCTreeControlItemToInsert, std::__1::allocator<FCTreeControlItemToInsert>>::__swap_out_circular_buffer(std::__1::__split_buffer<FCTreeControlItemToInsert, std::__1::allocator<FCTreeControlItemToInsert>&>&)` | — | 1. `std::__1::__split_buffer<FCTreeControlItemToInsert, std::__1::allocator<FCTreeControlItemToInsert>&>&` |
-| `0x100501748` | 124 | library | hidden | `std::__1::__split_buffer<FCTreeControlItemToInsert, std::__1::allocator<FCTreeControlItemToInsert>&>::__split_buffer(unsigned long, unsigned long, std::__1::allocator<FCTreeControlItemToInsert>&)` | — | 1. `unsigned long`<br>2. `unsigned long`<br>3. `std::__1::allocator<FCTreeControlItemToInsert>&` |
-| `0x1005017c4` | 52 | Objective-C method | file-local | `-[FCChangeNoteSizeDlgController initWithWindow:]` | `id` | initWithWindow: `id` |
-| `0x1005017f8` | 516 | Objective-C method | file-local | `-[FCChangeNoteSizeDlgController windowDidLoad]` | `void` | none |
-| `0x1005019fc` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` |
-| `0x100501a98` | 16 | Objective-C method | file-local | `-[FCChangeNoteSizeDlgController setPercentage:]` | `void` | setPercentage: `short *` |
-| `0x100501aa8` | 148 | Objective-C method | file-local | `-[FCChangeNoteSizeDlgController dealloc]` | `void` | none |
-| `0x100501b3c` | 16 | Objective-C method | file-local | `-[FCChangeNoteSizeDlgController onCancel:]` | `void` | onCancel: `id` |
-| `0x100501b4c` | 480 | Objective-C method | file-local | `-[FCChangeNoteSizeDlgController onOK:]` | `void` | onOK: `id` |
-| `0x100501d2c` | 12 | Objective-C method | file-local | `-[FCChangeNoteSizeDlgController onHelp:]` | `void` | onHelp: `id` |
-| `0x100501d38` | 240 | Objective-C method | file-local | `-[FCChangeNoteSizeDlgController controlTextDidChange:]` | `void` | controlTextDidChange: `id` |
-| `0x100501e28` | 16 | Objective-C method | file-local | `-[FCChangeNoteSizeDlgController lastValidPercentageValue]` | `id` | none |
-| `0x100501e38` | 12 | Objective-C method | file-local | `-[FCChangeNoteSizeDlgController setLastValidPercentageValue:]` | `void` | setLastValidPercentageValue: `id` |
-| `0x100501e44` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
-| `0x100501e54` | 24 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
-| `0x100501e6c` | 12 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
-| `0x100501e78` | 240 | method | hidden | `edraw::EPageMgr::DrawPage(short, PartExtractMode, ERECT const*, bool, RECALC_MODE, EPAGERANGE const*, bool)` | — | 1. `short`<br>2. `PartExtractMode`<br>3. `ERECT const*`<br>4. `bool`<br>5. `RECALC_MODE`<br>6. `EPAGERANGE const*` (layout: [EPAGERANGE](record-layouts.md#layout-EPAGERANGE))<br>7. `bool` |
-| `0x100501f68` | 792 | method | hidden | `edraw::EPageMgr::DrawPage(short, PartExtractMode, ERECT const*, EHRECT const&, bool, RECALC_MODE, EPAGERANGE const*, bool)` | — | 1. `short`<br>2. `PartExtractMode`<br>3. `ERECT const*`<br>4. `EHRECT const&` (layout: [EHRECT](record-layouts.md#layout-EHRECT))<br>5. `bool`<br>6. `RECALC_MODE`<br>7. `EPAGERANGE const*` (layout: [EPAGERANGE](record-layouts.md#layout-EPAGERANGE))<br>8. `bool` |
-| `0x100502280` | 396 | method | hidden | `edraw::EPageMgr::GoToPage(short, short&, short&, PartExtractMode, EHRECT const&, PAGELAYOUT_STUFF&, EPAGERANGE const*, bool)` | — | 1. `short`<br>2. `short&`<br>3. `short&`<br>4. `PartExtractMode`<br>5. `EHRECT const&` (layout: [EHRECT](record-layouts.md#layout-EHRECT))<br>6. `PAGELAYOUT_STUFF&`<br>7. `EPAGERANGE const*` (layout: [EPAGERANGE](record-layouts.md#layout-EPAGERANGE))<br>8. `bool` |
-| `0x10050240c` | 4,348 | method | hidden | `edraw::EPageMgr::DoDrawPage(short, short&, short&, PartExtractMode, ERECT const*, EHRECT const&, bool, RECALC_MODE, PAGELAYOUT_STUFF&, EPAGERANGE const*, bool, Efix32BoundRect&)` | — | 1. `short`<br>2. `short&`<br>3. `short&`<br>4. `PartExtractMode`<br>5. `ERECT const*`<br>6. `EHRECT const&` (layout: [EHRECT](record-layouts.md#layout-EHRECT))<br>7. `bool`<br>8. `RECALC_MODE`<br>9. `PAGELAYOUT_STUFF&`<br>10. `EPAGERANGE const*` (layout: [EPAGERANGE](record-layouts.md#layout-EPAGERANGE))<br>11. `bool`<br>12. `Efix32BoundRect&` |
-| `0x100503508` | 880 | method | hidden | `edraw::EPageMgr::DrawPageInit(short, short&, short, ERECT const*, bool, ERECT&, ERECT&, EPAGERANGE const*, bool) const` | — | 1. `short`<br>2. `short&`<br>3. `short`<br>4. `ERECT const*`<br>5. `bool`<br>6. `ERECT&`<br>7. `ERECT&`<br>8. `EPAGERANGE const*` (layout: [EPAGERANGE](record-layouts.md#layout-EPAGERANGE))<br>9. `bool`<br>qualifier `const` |
-| `0x100503878` | 568 | method | hidden | `edraw::EPageMgr::DrawPageEdges(ERECT const&, EHRECT const&) const` | — | 1. `ERECT const&`<br>2. `EHRECT const&` (layout: [EHRECT](record-layouts.md#layout-EHRECT))<br>qualifier `const` |
-| `0x100503ab0` | 296 | template instantiation | hidden | `FinVector<edraw::StaffSystemInfo>::AddItem(edraw::StaffSystemInfo const&)` | — | 1. `edraw::StaffSystemInfo const&` |
-| `0x100503bd8` | 1,892 | method | hidden | `edraw::StaffSystemInfo::DrawStaffSystemInit(short, short&, int, int&, ERECT const&, ERECT&, PartExtractMode, RECALC_MODE, bool)` | — | 1. `short`<br>2. `short&`<br>3. `int`<br>4. `int&`<br>5. `ERECT const&`<br>6. `ERECT&`<br>7. `PartExtractMode`<br>8. `RECALC_MODE`<br>9. `bool` |
-| `0x10050433c` | 188 | template instantiation | hidden | `FinVector<edraw::StaffSystemInfo>::DeleteItem(int)` | — | 1. `int` |
-| `0x1005043f8` | 1,484 | method | hidden | `edraw::StaffSystemInfo::DrawSystemRectsAndAddStaffHandles(ERECT const&, EHRECT const&) const` | — | 1. `ERECT const&`<br>2. `EHRECT const&` (layout: [EHRECT](record-layouts.md#layout-EHRECT))<br>qualifier `const` |
-| `0x1005049c4` | 72 | method | hidden | `edraw::EPageMgr::DrawPageItems(ERECT const&, ERECT const&)` | — | 1. `ERECT const&`<br>2. `ERECT const&` |
-| `0x100504a0c` | 12 | namespace function | hidden | `edraw::GetDrawFlags()` | — | none |
-| `0x100504a18` | 2,236 | method | hidden | `edraw::FinaleInitPageLayoutHandleTest::run(TestResult&)` | — | 1. `TestResult&` |
-| `0x1005052d4` | 320 | method | hidden | `edraw::EPageMgr::DrawPageBasedTextBlocks(ERECT const&, ERECT const&)` | — | 1. `ERECT const&`<br>2. `ERECT const&` |
-| `0x100505414` | 144 | method | hidden | `edraw::EPageMgr::DrawPageBasedGraphics(ERECT const&, ERECT const&)` | — | 1. `ERECT const&`<br>2. `ERECT const&` |
-| `0x1005054a4` | 628 | method | hidden | `edraw::EPageMgr::DrawPageBasedOssias(short, ERECT const&)` | — | 1. `short`<br>2. `ERECT const&` |
-| `0x100505718` | 20 | namespace function | hidden | `edraw::SetDrawFlags(unsigned short)` | — | 1. `unsigned short` |
-| `0x10050572c` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` | — | 1. `char const*` |
-| `0x100505774` | 44 | library | file-local | `std::length_error::length_error(char const*)` | — | 1. `char const*` |
-| `0x1005057a0` | 108 | constructor | hidden | `edraw::FinaleInitPageLayoutHandleTest::FinaleInitPageLayoutHandleTest()` | none (constructor) | none |
-| `0x10050580c` | 144 | library | hidden | `std::__1::vector<edraw::StaffSystemInfo, std::__1::allocator<edraw::StaffSystemInfo>>::__swap_out_circular_buffer(std::__1::__split_buffer<edraw::StaffSystemInfo, std::__1::allocator<edraw::StaffSystemInfo>&>&)` | — | 1. `std::__1::__split_buffer<edraw::StaffSystemInfo, std::__1::allocator<edraw::StaffSystemInfo>&>&` |
-| `0x10050589c` | 124 | library | hidden | `std::__1::__split_buffer<edraw::StaffSystemInfo, std::__1::allocator<edraw::StaffSystemInfo>&>::__split_buffer(unsigned long, unsigned long, std::__1::allocator<edraw::StaffSystemInfo>&)` | — | 1. `unsigned long`<br>2. `unsigned long`<br>3. `std::__1::allocator<edraw::StaffSystemInfo>&` |
-| `0x100505918` | 76 | library | hidden | `std::__1::__split_buffer<edraw::StaffSystemInfo, std::__1::allocator<edraw::StaffSystemInfo>&>::~__split_buffer()` | — | none |
-| `0x100505964` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
-| `0x100505974` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
-| `0x100505984` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
-| `0x10050598c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
-| `0x100505994` | 580 | static initializer | file-local | `__GLOBAL__sub_I_DRAWPAGE.CPP` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1004fcd48` | 172 | constructor | hidden | `fcdlg::FCNewOptionsPage::FCNewOptionsPage()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fcdf4` | 192 | method | hidden | `fcdlg::FCNewOptionsPage::LoadNewOptionsSettings()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fceb4` | 4 | constructor | hidden | `fcdlg::FCNewOptionsPage::FCNewOptionsPage()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fceb8` | 88 | destructor | hidden | `fcdlg::FCNewOptionsPage::~FCNewOptionsPage()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fcf10` | 4 | destructor | hidden | `fcdlg::FCNewOptionsPage::~FCNewOptionsPage()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fcf14` | 20 | destructor | hidden | `fcdlg::FCNewOptionsPage::~FCNewOptionsPage()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fcf28` | 4 | method | hidden | `fcdlg::FCNewOptionsPage::DoDataExchange(void*)` | — | 1. `void*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fcf2c` | 104 | method | hidden | `fcdlg::FCNewOptionsPage::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fcf94` | 144 | method | hidden | `fcdlg::FCNewOptionsPage::OnRadioClicked(unsigned int)` | — | 1. `unsigned int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fd024` | 508 | method | hidden | `fcdlg::FCNewOptionsPage::OnKillActive()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fd220` | 48 | method | hidden | `fcdlg::FCNewOptionsPage::GetPageViewSubstyleFromIndex(int)` | — | 1. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fd250` | 200 | method | hidden | `fcdlg::FCNewOptionsPage::OnOK()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fd318` | 716 | method | hidden | `fcdlg::FCNewOptionsPage::OnSetActive()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fd5e4` | 8 | method | hidden | `fcdlg::FCNewOptionsPage::OnInitDialog()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fd5ec` | 4 | method | hidden | `fcdlg::FCNewOptionsPage::LoadSettings()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fd5f0` | 32 | method | hidden | `fcdlg::FCNewOptionsPage::OnValueModified()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fd610` | 84 | constructor | hidden | `fcdlg::NEWOPTIONSDATA::NEWOPTIONSDATA()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fd664` | 168 | C++ function | hidden | `FinDlgTableItemDataCallback(UDlgTable*, int, int, bool)` | — | 1. `UDlgTable*` (layout: [UDlgTable](record-layouts.md#layout-UDlgTable))<br>2. `int`<br>3. `int`<br>4. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fd70c` | 212 | method | hidden | `UDlgTable::SetAllCheckboxes(bool)` | — | 1. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fd7e0` | 88 | method | hidden | `UDlgTable::GetCellChecked(int, int) const` | — | 1. `int`<br>2. `int`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fd838` | 244 | method | hidden | `UDlgTable::UpdateCheckAllCB(short)` | — | 1. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fd92c` | 92 | constructor | hidden | `UDlgTable::UDlgTable()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fd988` | 92 | constructor | hidden | `UDlgTable::UDlgTable()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fd9e4` | 4 | destructor | hidden | `UDlgTable::~UDlgTable()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fd9e8` | 4 | destructor | hidden | `UDlgTable::~UDlgTable()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fd9ec` | 4 | destructor | hidden | `UDlgTable::~UDlgTable()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fd9f0` | 4 | method | hidden | `UDlgTable::SetResizeColumns(bool)` | — | 1. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fd9f4` | 88 | method | hidden | `UDlgTable::SetEditCells(short, bool) const` | — | 1. `short`<br>2. `bool`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fda4c` | 492 | method | hidden | `UDlgTable::OnInitDialog(EDLG, short, bool)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fdc38` | 60 | method | hidden | `UDlgTable::GetRowCount() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fdc74` | 72 | method | hidden | `UDlgTable::GetCellText(UTableCell const&, FinString&) const` | — | 1. `UTableCell const&` (layout: [UTableCell](record-layouts.md#layout-UTableCell))<br>2. `FinString&` (layout: [FinString](record-layouts.md#layout-FinString))<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fdcbc` | 192 | method | hidden | `UDlgTable::GetCellText(UTableCell const&, FinUString&) const` | — | 1. `UTableCell const&` (layout: [UTableCell](record-layouts.md#layout-UTableCell))<br>2. `FinUString&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fdd7c` | 212 | method | hidden | `UDlgTable::GetCellText(UTableCell const&, icu::UnicodeString&) const` | — | 1. `UTableCell const&` (layout: [UTableCell](record-layouts.md#layout-UTableCell))<br>2. `icu::UnicodeString&`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fde50` | 236 | method | hidden | `UDlgTable::SetCellText(UTableCell const&, FinString const&, bool, bool, int, bool)` | — | 1. `UTableCell const&` (layout: [UTableCell](record-layouts.md#layout-UTableCell))<br>2. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString))<br>3. `bool`<br>4. `bool`<br>5. `int`<br>6. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fdf3c` | 152 | method | hidden | `UDlgTable::SetCellText(UTableCell const&, FinUString const&, bool, bool, int)` | — | 1. `UTableCell const&` (layout: [UTableCell](record-layouts.md#layout-UTableCell))<br>2. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>3. `bool`<br>4. `bool`<br>5. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fdfd4` | 152 | method | hidden | `UDlgTable::SetCellText(UTableCell const&, char const*, bool, bool, int)` | — | 1. `UTableCell const&` (layout: [UTableCell](record-layouts.md#layout-UTableCell))<br>2. `char const*`<br>3. `bool`<br>4. `bool`<br>5. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fe06c` | 152 | method | hidden | `UDlgTable::SetCellText(UTableCell const&, icu::UnicodeString const&, bool, bool, int)` | — | 1. `UTableCell const&` (layout: [UTableCell](record-layouts.md#layout-UTableCell))<br>2. `icu::UnicodeString const&`<br>3. `bool`<br>4. `bool`<br>5. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fe104` | 192 | method | hidden | `UDlgTable::SetCellText(UTableCell const&, __CFString const*, bool, bool, int)` | — | 1. `UTableCell const&` (layout: [UTableCell](record-layouts.md#layout-UTableCell))<br>2. `__CFString const*`<br>3. `bool`<br>4. `bool`<br>5. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fe1c4` | 88 | method | hidden | `UDlgTable::SetCellItalic(UTableCell const&, bool)` | — | 1. `UTableCell const&` (layout: [UTableCell](record-layouts.md#layout-UTableCell))<br>2. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fe21c` | 108 | method | hidden | `UDlgTable::SetCellCheckbox(int, int, bool)` | — | 1. `int`<br>2. `int`<br>3. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fe288` | 228 | method | hidden | `UDlgTable::AddAllCheckbox(short, short)` | — | 1. `short`<br>2. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fe36c` | 144 | method | hidden | `UDlgTable::AppendRow(short)` | — | 1. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fe3fc` | 88 | method | hidden | `UDlgTable::SetColumnWidth(short, short)` | — | 1. `short`<br>2. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fe454` | 124 | method | hidden | `UDlgTable::SetColumnTitleText(short, char const*)` | — | 1. `short`<br>2. `char const*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fe4d0` | 64 | method | hidden | `UDlgTable::SetHeaderRowHeight(unsigned short)` | — | 1. `unsigned short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fe510` | 144 | method | hidden | `UDlgTable::SetColumnTitleText(short, int)` | — | 1. `short`<br>2. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fe5a0` | 80 | method | hidden | `UDlgTable::SetRowHeight(short) const` | — | 1. `short`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fe5f0` | 68 | method | hidden | `UDlgTable::DeleteRow(short, bool)` | — | 1. `short`<br>2. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fe634` | 48 | method | hidden | `UDlgTable::DeleteAllRows()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fe664` | 64 | method | hidden | `UDlgTable::GetSelectionCount() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fe6a4` | 68 | method | hidden | `UDlgTable::GetSelection() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fe6e8` | 64 | method | hidden | `UDlgTable::SetSelection(short, bool, bool, bool)` | — | 1. `short`<br>2. `bool`<br>3. `bool`<br>4. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fe728` | 60 | method | hidden | `UDlgTable::SetSelectRows()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fe764` | 4 | method | hidden | `UDlgTable::SetHaveCheckboxes()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fe768` | 88 | method | hidden | `UDlgTable::SetCellUserData(UTableCell const&, void*, int)` | — | 1. `UTableCell const&` (layout: [UTableCell](record-layouts.md#layout-UTableCell))<br>2. `void*`<br>3. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fe7c0` | 88 | method | hidden | `UDlgTable::GetCellUserData(UTableCell const&, void*, int*) const` | — | 1. `UTableCell const&` (layout: [UTableCell](record-layouts.md#layout-UTableCell))<br>2. `void*`<br>3. `int*`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fe818` | 16 | method | hidden | `UDlgTable::CalcInitialSize(short&, short&) const` | — | 1. `short&`<br>2. `short&`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fe828` | 160 | method | hidden | `UDlgTable::CanEditSubItem(int, int)` | — | 1. `int`<br>2. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fe8c8` | 4 | method | hidden | `FCTreeControl::SetInitialOptions()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fe8cc` | 520 | method | hidden | `FCTreeControl::InsertItemAtEnd(FCTreeControlItem&, FinUString const&, long, bool, bool)` | — | 1. `FCTreeControlItem&` (layout: [FCTreeControlItem](record-layouts.md#layout-FCTreeControlItem))<br>2. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>3. `long`<br>4. `bool`<br>5. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fead4` | 128 | template instantiation | hidden | `FinVector<Column1Data>::FindItem(Column1Data const&, Column1Data*) const` | — | 1. `Column1Data const&`<br>2. `Column1Data*`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004feb54` | 404 | template instantiation | hidden | `FinVector<Column1Data>::AddItem(Column1Data const&)` | — | 1. `Column1Data const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fece8` | 120 | method | hidden | `FCTreeControl::GetColumn1Data(FCTreeControlItem const&, long*) const` | — | 1. `FCTreeControlItem const&` (layout: [FCTreeControlItem](record-layouts.md#layout-FCTreeControlItem))<br>2. `long*`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fed60` | 188 | method | hidden | `FCTreeControl::SetColumn1Data(FCTreeControlItem&, long&)` | — | 1. `FCTreeControlItem&` (layout: [FCTreeControlItem](record-layouts.md#layout-FCTreeControlItem))<br>2. `long&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fee1c` | 104 | method | hidden | `FCTreeControl::IsParentItem(FCTreeControlItem&, short) const` | — | 1. `FCTreeControlItem&` (layout: [FCTreeControlItem](record-layouts.md#layout-FCTreeControlItem))<br>2. `short`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fee84` | 108 | method | hidden | `FCTreeControl::GetNextItem(FCTreeControlItem&, int&, bool) const` | — | 1. `FCTreeControlItem&` (layout: [FCTreeControlItem](record-layouts.md#layout-FCTreeControlItem))<br>2. `int&`<br>3. `bool`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004feef0` | 104 | method | hidden | `FCTreeControl::ExpandGroup(FCTreeControlItem&, short, bool)` | — | 1. `FCTreeControlItem&` (layout: [FCTreeControlItem](record-layouts.md#layout-FCTreeControlItem))<br>2. `short`<br>3. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fef58` | 92 | method | hidden | `FCTreeControl::IsGroupExpanded(FCTreeControlItem&, short) const` | — | 1. `FCTreeControlItem&` (layout: [FCTreeControlItem](record-layouts.md#layout-FCTreeControlItem))<br>2. `short`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fefb4` | 540 | method | hidden | `FCTreeControl::SaveExpandedGroupState()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004ff1d0` | 64 | method | hidden | `FCTreeControl::GetItemData(FCTreeControlItem const&, bool&) const` | — | 1. `FCTreeControlItem const&` (layout: [FCTreeControlItem](record-layouts.md#layout-FCTreeControlItem))<br>2. `bool&`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004ff210` | 424 | method | hidden | `FCTreeControl::RestoreExpandedGroups()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004ff3b8` | 272 | method | hidden | `FCTreeControl::ExpandAllGroups()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004ff4c8` | 52 | method | hidden | `FCTreeControl::SelectFirstItem()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004ff4fc` | 144 | method | hidden | `FCTreeControl::GetSelection(FCTreeControlItem&, UTableCell&) const` | — | 1. `FCTreeControlItem&` (layout: [FCTreeControlItem](record-layouts.md#layout-FCTreeControlItem))<br>2. `UTableCell&` (layout: [UTableCell](record-layouts.md#layout-UTableCell))<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004ff58c` | 144 | method | hidden | `FCTreeControl::IsSelectionHighest() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004ff61c` | 144 | method | hidden | `FCTreeControl::IsSelectionLowest() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004ff6ac` | 128 | method | hidden | `FCTreeControl::MoveSelectedItem(bool)` | — | 1. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004ff72c` | 3,092 | method | hidden | `FCTreeControl::MoveDataBrowserItem(FCTreeControlItem const&, UTableCell const&, bool)` | — | 1. `FCTreeControlItem const&` (layout: [FCTreeControlItem](record-layouts.md#layout-FCTreeControlItem))<br>2. `UTableCell const&` (layout: [UTableCell](record-layouts.md#layout-UTableCell))<br>3. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x100500340` | 436 | template instantiation | hidden | `FinVector<FCTreeControlItemToInsert>::AddItem(FCTreeControlItemToInsert const&)` | — | 1. `FCTreeControlItemToInsert const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1005004f4` | 52 | destructor | hidden | `FCTreeControlItemToInsert::~FCTreeControlItemToInsert()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x100500528` | 140 | template instantiation | hidden | `FinVector<FCTreeControlItemToInsert>::GetItem(int, FCTreeControlItemToInsert&) const` | — | 1. `int`<br>2. `FCTreeControlItemToInsert&`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1005005b4` | 140 | template instantiation | hidden | `FinVector<FCTreeControlItemToInsert>::PutItem(int, FCTreeControlItemToInsert const&)` | — | 1. `int`<br>2. `FCTreeControlItemToInsert const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x100500640` | 52 | destructor | hidden | `FinVector<FCTreeControlItemToInsert>::~FinVector()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x100500674` | 156 | method | hidden | `FCTreeControl::CopyItemAcrossTrees(FCTreeControl*)` | — | 1. `FCTreeControl*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x100500710` | 172 | method | hidden | `FCTreeControl::CopyAndInsertSelectedItem(FCTreeControl*, FCTreeControlItem&, FCTreeControlItem&, short)` | — | 1. `FCTreeControl*`<br>2. `FCTreeControlItem&` (layout: [FCTreeControlItem](record-layouts.md#layout-FCTreeControlItem))<br>3. `FCTreeControlItem&` (layout: [FCTreeControlItem](record-layouts.md#layout-FCTreeControlItem))<br>4. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1005007bc` | 456 | method | hidden | `FCTreeControl::CopyAndInsertItem(FCTreeControl*, FCTreeControlItem&, UTableCell&, FCTreeControlItem&, FCTreeControlItem&)` | — | 1. `FCTreeControl*`<br>2. `FCTreeControlItem&` (layout: [FCTreeControlItem](record-layouts.md#layout-FCTreeControlItem))<br>3. `UTableCell&` (layout: [UTableCell](record-layouts.md#layout-UTableCell))<br>4. `FCTreeControlItem&` (layout: [FCTreeControlItem](record-layouts.md#layout-FCTreeControlItem))<br>5. `FCTreeControlItem&` (layout: [FCTreeControlItem](record-layouts.md#layout-FCTreeControlItem)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x100500984` | 376 | method | hidden | `FCTreeControl::DeleteSelectedItem(bool)` | — | 1. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x100500afc` | 440 | method | hidden | `FCTreeControl::DeleteItemAndChildren(FCTreeControlItem&, int&)` | — | 1. `FCTreeControlItem&` (layout: [FCTreeControlItem](record-layouts.md#layout-FCTreeControlItem))<br>2. `int&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x100500cb4` | 108 | method | hidden | `FCTreeControl::FindItem(FCTreeControlItem&, bool (*)(FCTreeControl const&, FCTreeControlItem const&, void*), void*) const` | — | 1. `FCTreeControlItem&` (layout: [FCTreeControlItem](record-layouts.md#layout-FCTreeControlItem))<br>2. `bool (*)(FCTreeControl const&, FCTreeControlItem const&, void*)` (layout: [FCTreeControlItem](record-layouts.md#layout-FCTreeControlItem))<br>3. `void*`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x100500d20` | 200 | method | hidden | `FCTreeControl::MoveItemData(FCTreeControlItem&, FCTreeControlItem&) const` | — | 1. `FCTreeControlItem&` (layout: [FCTreeControlItem](record-layouts.md#layout-FCTreeControlItem))<br>2. `FCTreeControlItem&` (layout: [FCTreeControlItem](record-layouts.md#layout-FCTreeControlItem))<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x100500de8` | 112 | template instantiation | hidden | `FinVector<Column1Data>::DeleteItem(int)` | — | 1. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x100500e58` | 4 | method | hidden | `FCTreeControl::SetItemData(FCTreeControlItem&, long&)` | — | 1. `FCTreeControlItem&` (layout: [FCTreeControlItem](record-layouts.md#layout-FCTreeControlItem))<br>2. `long&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x100500e5c` | 88 | method | hidden | `FCTreeControl::DeleteRow(short, bool)` | — | 1. `short`<br>2. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x100500eb4` | 48 | method | hidden | `FCTreeControl::DeleteAll()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x100500ee4` | 4 | destructor | hidden | `FCTreeControl::~FCTreeControl()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x100500ee8` | 20 | destructor | hidden | `FCTreeControl::~FCTreeControl()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x100500efc` | 52 | destructor | hidden | `FCTreeControlItemToInsert::~FCTreeControlItemToInsert()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x100500f30` | 80 | destructor | hidden | `FCTreeControl::~FCTreeControl()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x100500f80` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` | — | 1. `char const*` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100500fc8` | 44 | library | file-local | `std::length_error::length_error(char const*)` | — | 1. `char const*` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100500ff4` | 64 | destructor | hidden | `FinVector<Column1Data>::~FinVector()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x100501034` | 64 | destructor | hidden | `FinVector<Column1Data>::~FinVector()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x100501074` | 12 | template instantiation | hidden | `FinVector<Column1Data>::SetSize(int)` | — | 1. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x100501080` | 60 | library | hidden | `std::__1::vector<Column1Data, std::__1::allocator<Column1Data>>::resize(unsigned long)` | — | 1. `unsigned long` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1005010bc` | 460 | library | hidden | `std::__1::vector<Column1Data, std::__1::allocator<Column1Data>>::__append(unsigned long)` | — | 1. `unsigned long` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100501288` | 120 | library | hidden | `std::__1::__split_buffer<Column1Data, std::__1::allocator<Column1Data>&>::__split_buffer(unsigned long, unsigned long, std::__1::allocator<Column1Data>&)` | — | 1. `unsigned long`<br>2. `unsigned long`<br>3. `std::__1::allocator<Column1Data>&` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100501300` | 52 | destructor | hidden | `FinVector<FCTreeControlItemToInsert>::~FinVector()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x100501334` | 12 | template instantiation | hidden | `FinVector<FCTreeControlItemToInsert>::SetSize(int)` | — | 1. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x100501340` | 148 | library | hidden | `std::__1::vector<FCTreeControlItemToInsert, std::__1::allocator<FCTreeControlItemToInsert>>::resize(unsigned long)` | — | 1. `unsigned long` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1005013d4` | 284 | library | hidden | `std::__1::vector<FCTreeControlItemToInsert, std::__1::allocator<FCTreeControlItemToInsert>>::__append(unsigned long)` | — | 1. `unsigned long` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1005014f0` | 184 | library | hidden | `std::__1::vector<FCTreeControlItemToInsert, std::__1::allocator<FCTreeControlItemToInsert>>::__construct_at_end(unsigned long)` | — | 1. `unsigned long` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1005015a8` | 184 | library | hidden | `std::__1::__split_buffer<FCTreeControlItemToInsert, std::__1::allocator<FCTreeControlItemToInsert>&>::__construct_at_end(unsigned long)` | — | 1. `unsigned long` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100501660` | 232 | library | hidden | `std::__1::vector<FCTreeControlItemToInsert, std::__1::allocator<FCTreeControlItemToInsert>>::__swap_out_circular_buffer(std::__1::__split_buffer<FCTreeControlItemToInsert, std::__1::allocator<FCTreeControlItemToInsert>&>&)` | — | 1. `std::__1::__split_buffer<FCTreeControlItemToInsert, std::__1::allocator<FCTreeControlItemToInsert>&>&` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100501748` | 124 | library | hidden | `std::__1::__split_buffer<FCTreeControlItemToInsert, std::__1::allocator<FCTreeControlItemToInsert>&>::__split_buffer(unsigned long, unsigned long, std::__1::allocator<FCTreeControlItemToInsert>&)` | — | 1. `unsigned long`<br>2. `unsigned long`<br>3. `std::__1::allocator<FCTreeControlItemToInsert>&` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1005017c4` | 52 | Objective-C method | file-local | `-[FCChangeNoteSizeDlgController initWithWindow:]` | `id` | initWithWindow: `id` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1005017f8` | 516 | Objective-C method | file-local | `-[FCChangeNoteSizeDlgController windowDidLoad]` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1005019fc` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100501a98` | 16 | Objective-C method | file-local | `-[FCChangeNoteSizeDlgController setPercentage:]` | `void` | setPercentage: `short *` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x100501aa8` | 148 | Objective-C method | file-local | `-[FCChangeNoteSizeDlgController dealloc]` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x100501b3c` | 16 | Objective-C method | file-local | `-[FCChangeNoteSizeDlgController onCancel:]` | `void` | onCancel: `id` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x100501b4c` | 480 | Objective-C method | file-local | `-[FCChangeNoteSizeDlgController onOK:]` | `void` | onOK: `id` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x100501d2c` | 12 | Objective-C method | file-local | `-[FCChangeNoteSizeDlgController onHelp:]` | `void` | onHelp: `id` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x100501d38` | 240 | Objective-C method | file-local | `-[FCChangeNoteSizeDlgController controlTextDidChange:]` | `void` | controlTextDidChange: `id` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x100501e28` | 16 | Objective-C method | file-local | `-[FCChangeNoteSizeDlgController lastValidPercentageValue]` | `id` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x100501e38` | 12 | Objective-C method | file-local | `-[FCChangeNoteSizeDlgController setLastValidPercentageValue:]` | `void` | setLastValidPercentageValue: `id` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x100501e44` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x100501e54` | 24 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x100501e6c` | 12 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x100501e78` | 240 | method | hidden | `edraw::EPageMgr::DrawPage(short, PartExtractMode, ERECT const*, bool, RECALC_MODE, EPAGERANGE const*, bool)` | — | 1. `short`<br>2. `PartExtractMode`<br>3. `ERECT const*`<br>4. `bool`<br>5. `RECALC_MODE`<br>6. `EPAGERANGE const*` (layout: [EPAGERANGE](record-layouts.md#layout-EPAGERANGE))<br>7. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x100501f68` | 792 | method | hidden | `edraw::EPageMgr::DrawPage(short, PartExtractMode, ERECT const*, EHRECT const&, bool, RECALC_MODE, EPAGERANGE const*, bool)` | — | 1. `short`<br>2. `PartExtractMode`<br>3. `ERECT const*`<br>4. `EHRECT const&` (layout: [EHRECT](record-layouts.md#layout-EHRECT))<br>5. `bool`<br>6. `RECALC_MODE`<br>7. `EPAGERANGE const*` (layout: [EPAGERANGE](record-layouts.md#layout-EPAGERANGE))<br>8. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x100502280` | 396 | method | hidden | `edraw::EPageMgr::GoToPage(short, short&, short&, PartExtractMode, EHRECT const&, PAGELAYOUT_STUFF&, EPAGERANGE const*, bool)` | — | 1. `short`<br>2. `short&`<br>3. `short&`<br>4. `PartExtractMode`<br>5. `EHRECT const&` (layout: [EHRECT](record-layouts.md#layout-EHRECT))<br>6. `PAGELAYOUT_STUFF&`<br>7. `EPAGERANGE const*` (layout: [EPAGERANGE](record-layouts.md#layout-EPAGERANGE))<br>8. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x10050240c` | 4,348 | method | hidden | `edraw::EPageMgr::DoDrawPage(short, short&, short&, PartExtractMode, ERECT const*, EHRECT const&, bool, RECALC_MODE, PAGELAYOUT_STUFF&, EPAGERANGE const*, bool, Efix32BoundRect&)` | — | 1. `short`<br>2. `short&`<br>3. `short&`<br>4. `PartExtractMode`<br>5. `ERECT const*`<br>6. `EHRECT const&` (layout: [EHRECT](record-layouts.md#layout-EHRECT))<br>7. `bool`<br>8. `RECALC_MODE`<br>9. `PAGELAYOUT_STUFF&`<br>10. `EPAGERANGE const*` (layout: [EPAGERANGE](record-layouts.md#layout-EPAGERANGE))<br>11. `bool`<br>12. `Efix32BoundRect&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x100503508` | 880 | method | hidden | `edraw::EPageMgr::DrawPageInit(short, short&, short, ERECT const*, bool, ERECT&, ERECT&, EPAGERANGE const*, bool) const` | — | 1. `short`<br>2. `short&`<br>3. `short`<br>4. `ERECT const*`<br>5. `bool`<br>6. `ERECT&`<br>7. `ERECT&`<br>8. `EPAGERANGE const*` (layout: [EPAGERANGE](record-layouts.md#layout-EPAGERANGE))<br>9. `bool`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x100503878` | 568 | method | hidden | `edraw::EPageMgr::DrawPageEdges(ERECT const&, EHRECT const&) const` | — | 1. `ERECT const&`<br>2. `EHRECT const&` (layout: [EHRECT](record-layouts.md#layout-EHRECT))<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x100503ab0` | 296 | template instantiation | hidden | `FinVector<edraw::StaffSystemInfo>::AddItem(edraw::StaffSystemInfo const&)` | — | 1. `edraw::StaffSystemInfo const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x100503bd8` | 1,892 | method | hidden | `edraw::StaffSystemInfo::DrawStaffSystemInit(short, short&, int, int&, ERECT const&, ERECT&, PartExtractMode, RECALC_MODE, bool)` | — | 1. `short`<br>2. `short&`<br>3. `int`<br>4. `int&`<br>5. `ERECT const&`<br>6. `ERECT&`<br>7. `PartExtractMode`<br>8. `RECALC_MODE`<br>9. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x10050433c` | 188 | template instantiation | hidden | `FinVector<edraw::StaffSystemInfo>::DeleteItem(int)` | — | 1. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1005043f8` | 1,484 | method | hidden | `edraw::StaffSystemInfo::DrawSystemRectsAndAddStaffHandles(ERECT const&, EHRECT const&) const` | — | 1. `ERECT const&`<br>2. `EHRECT const&` (layout: [EHRECT](record-layouts.md#layout-EHRECT))<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1005049c4` | 72 | method | hidden | `edraw::EPageMgr::DrawPageItems(ERECT const&, ERECT const&)` | — | 1. `ERECT const&`<br>2. `ERECT const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x100504a0c` | 12 | namespace function | hidden | `edraw::GetDrawFlags()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x100504a18` | 2,236 | method | hidden | `edraw::FinaleInitPageLayoutHandleTest::run(TestResult&)` | — | 1. `TestResult&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1005052d4` | 320 | method | hidden | `edraw::EPageMgr::DrawPageBasedTextBlocks(ERECT const&, ERECT const&)` | — | 1. `ERECT const&`<br>2. `ERECT const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x100505414` | 144 | method | hidden | `edraw::EPageMgr::DrawPageBasedGraphics(ERECT const&, ERECT const&)` | — | 1. `ERECT const&`<br>2. `ERECT const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1005054a4` | 628 | method | hidden | `edraw::EPageMgr::DrawPageBasedOssias(short, ERECT const&)` | — | 1. `short`<br>2. `ERECT const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x100505718` | 20 | namespace function | hidden | `edraw::SetDrawFlags(unsigned short)` | — | 1. `unsigned short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x10050572c` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` | — | 1. `char const*` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100505774` | 44 | library | file-local | `std::length_error::length_error(char const*)` | — | 1. `char const*` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1005057a0` | 108 | constructor | hidden | `edraw::FinaleInitPageLayoutHandleTest::FinaleInitPageLayoutHandleTest()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x10050580c` | 144 | library | hidden | `std::__1::vector<edraw::StaffSystemInfo, std::__1::allocator<edraw::StaffSystemInfo>>::__swap_out_circular_buffer(std::__1::__split_buffer<edraw::StaffSystemInfo, std::__1::allocator<edraw::StaffSystemInfo>&>&)` | — | 1. `std::__1::__split_buffer<edraw::StaffSystemInfo, std::__1::allocator<edraw::StaffSystemInfo>&>&` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x10050589c` | 124 | library | hidden | `std::__1::__split_buffer<edraw::StaffSystemInfo, std::__1::allocator<edraw::StaffSystemInfo>&>::__split_buffer(unsigned long, unsigned long, std::__1::allocator<edraw::StaffSystemInfo>&)` | — | 1. `unsigned long`<br>2. `unsigned long`<br>3. `std::__1::allocator<edraw::StaffSystemInfo>&` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100505918` | 76 | library | hidden | `std::__1::__split_buffer<edraw::StaffSystemInfo, std::__1::allocator<edraw::StaffSystemInfo>&>::~__split_buffer()` | — | none | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100505964` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x100505974` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x100505984` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x10050598c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x100505994` | 580 | static initializer | file-local | `__GLOBAL__sub_I_DRAWPAGE.CPP` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:296` |
 
 ## Cold parts at the end of the code
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol and parent function |
-| --- | ---: | --- | --- | --- |
-| `0x100b12810` | 80 | cold clone | file-local | `-[FCChangeNoteSizeDlgController windowDidLoad].cold.1`<br>part of `0x1005017f8` |
-| `0x100b12860` | 52 | cold clone | file-local | `-[FCChangeNoteSizeDlgController windowDidLoad].cold.2`<br>part of `0x1005017f8` |
-| `0x100b12894` | 80 | cold clone | file-local | `-[FCChangeNoteSizeDlgController onOK:].cold.1`<br>part of `0x100501b4c` |
-| `0x100b128e4` | 52 | cold clone | file-local | `-[FCChangeNoteSizeDlgController onOK:].cold.2`<br>part of `0x100501b4c` |
-| `0x100b12918` | 36 | cold clone | file-local | `edraw::EPageMgr::DrawPage(short, PartExtractMode, ERECT const*, bool, RECALC_MODE, EPAGERANGE const*, bool) (.cold.1)`<br>part of `0x100501e78` |
-| `0x100b1293c` | 36 | cold clone | file-local | `edraw::EPageMgr::DrawPageInit(short, short&, short, ERECT const*, bool, ERECT&, ERECT&, EPAGERANGE const*, bool) const (.cold.1)`<br>part of `0x100503508` |
-| `0x100b12960` | 36 | cold clone | file-local | `edraw::StaffSystemInfo::DrawStaffSystemInit(short, short&, int, int&, ERECT const&, ERECT&, PartExtractMode, RECALC_MODE, bool) (.cold.1)`<br>part of `0x100503bd8` |
+| Address | Size | Type | Linkage | Symbol and parent function | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100b12810` | 80 | cold clone | file-local | `-[FCChangeNoteSizeDlgController windowDidLoad].cold.1`<br>part of `0x1005017f8` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1005017f8; range-inference:296` |
+| `0x100b12860` | 52 | cold clone | file-local | `-[FCChangeNoteSizeDlgController windowDidLoad].cold.2`<br>part of `0x1005017f8` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1005017f8; range-inference:296` |
+| `0x100b12894` | 80 | cold clone | file-local | `-[FCChangeNoteSizeDlgController onOK:].cold.1`<br>part of `0x100501b4c` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100501b4c; range-inference:296` |
+| `0x100b128e4` | 52 | cold clone | file-local | `-[FCChangeNoteSizeDlgController onOK:].cold.2`<br>part of `0x100501b4c` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100501b4c; range-inference:296` |
+| `0x100b12918` | 36 | cold clone | file-local | `edraw::EPageMgr::DrawPage(short, PartExtractMode, ERECT const*, bool, RECALC_MODE, EPAGERANGE const*, bool) (.cold.1)`<br>part of `0x100501e78` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100501e78; range-inference:296` |
+| `0x100b1293c` | 36 | cold clone | file-local | `edraw::EPageMgr::DrawPageInit(short, short&, short, ERECT const*, bool, ERECT&, ERECT&, EPAGERANGE const*, bool) const (.cold.1)`<br>part of `0x100503508` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100503508; range-inference:296` |
+| `0x100b12960` | 36 | cold clone | file-local | `edraw::StaffSystemInfo::DrawStaffSystemInit(short, short&, int, int&, ERECT const&, ERECT&, PartExtractMode, RECALC_MODE, bool) (.cold.1)`<br>part of `0x100503bd8` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100503bd8; range-inference:296` |
 
 ## Data in binary order
 

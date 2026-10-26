@@ -1,10 +1,14 @@
 # `ftool::chord_tool::ChordDragHelper`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 3, destructor 3 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028eb3f8`, 4 slots in its first group | decoded vtable |
 | Base classes | `FinDragHelper` (public) | typeinfo |
@@ -27,12 +31,12 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10048c738` | `ftool::chord_tool::ChordDragHelper::UpdateStartDrag()` | method | `unknown_return_t` **slot** | none | [271](../../source-files/271-ChordMouse.cpp.md) |
-| `0x10048c7f4` | `ftool::chord_tool::ChordDragHelper::UpdateTrackMouseCallback(EHPOINT const&, EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [271](../../source-files/271-ChordMouse.cpp.md) |
-| `0x10048c89c` | `ftool::chord_tool::ChordDragHelper::UpdateEndDrag()` | method | `unknown_return_t` **slot** | none | [271](../../source-files/271-ChordMouse.cpp.md) |
-| `0x10048d740` | `ftool::chord_tool::ChordDragHelper::~ChordDragHelper()` | destructor | none | none | [271](../../source-files/271-ChordMouse.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10048c738` | `ftool::chord_tool::ChordDragHelper::UpdateStartDrag()` | method | `unknown_return_t` **slot** | none | [271](../../source-files/271-ChordMouse.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:271` |
+| `0x10048c7f4` | `ftool::chord_tool::ChordDragHelper::UpdateTrackMouseCallback(EHPOINT const&, EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [271](../../source-files/271-ChordMouse.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:271` |
+| `0x10048c89c` | `ftool::chord_tool::ChordDragHelper::UpdateEndDrag()` | method | `unknown_return_t` **slot** | none | [271](../../source-files/271-ChordMouse.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:271` |
+| `0x10048d740` | `ftool::chord_tool::ChordDragHelper::~ChordDragHelper()` | destructor | none | none | [271](../../source-files/271-ChordMouse.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:271` |
 
 <a id="header"></a>
 

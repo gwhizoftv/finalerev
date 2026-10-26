@@ -1,10 +1,14 @@
 # `EFONTINFO`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 56 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 108 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -35,64 +39,64 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1002729fc` | `EFONTINFO::GetEnigmaFontName(short, FinUString&, edb::OtherRecClassicMgr const*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [146](../../../source-files/146-EFONT.CPP.md) |
-| `0x100272f04` | `EFONTINFO::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [146](../../../source-files/146-EFONT.CPP.md) |
-| `0x100272f48` | `EFONTINFO::LoadEnigmaFontInfo(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [146](../../../source-files/146-EFONT.CPP.md) |
-| `0x100272f6c` | `EFONTINFO::LoadEnigmaFontInfo(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [146](../../../source-files/146-EFONT.CPP.md) |
-| `0x100272f84` | `EFONTINFO::ExistEnigmaFontInfo(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [146](../../../source-files/146-EFONT.CPP.md) |
-| `0x100272f94` | `EFONTINFO::GetNewEnigmaFontID(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [146](../../../source-files/146-EFONT.CPP.md) |
-| `0x100272fbc` | `EFONTINFO::SetEnigmaFontName(short, FinUString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [146](../../../source-files/146-EFONT.CPP.md) |
-| `0x100272fe4` | `EFONTINFO::GetECharSet() const` | method | `unknown_return_t` **slot** | none | [146](../../../source-files/146-EFONT.CPP.md) |
-| `0x100272fec` | `EFONTINFO::SetECharSet(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [146](../../../source-files/146-EFONT.CPP.md) |
-| `0x100272ff4` | `EFONTINFO::GetOSCharSet() const` | method | `unknown_return_t` **slot** | none | [146](../../../source-files/146-EFONT.CPP.md) |
-| `0x1002730b4` | `EFONTINFO::GetOSBank() const` | method | `unknown_return_t` **slot** | none | [146](../../../source-files/146-EFONT.CPP.md) |
-| `0x1002730c0` | `EFONTINFO::SetOSBank(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [146](../../../source-files/146-EFONT.CPP.md) |
-| `0x1002730d0` | `EFONTINFO::GetECharSetVal() const` | method | `unknown_return_t` **slot** | none | [146](../../../source-files/146-EFONT.CPP.md) |
-| `0x1002730dc` | `EFONTINFO::GetWinCharSetVal() const` | method | `unknown_return_t` **slot** | none | [146](../../../source-files/146-EFONT.CPP.md) |
-| `0x1002730e8` | `EFONTINFO::GetMacCharSetVal() const` | method | `unknown_return_t` **slot** | none | [146](../../../source-files/146-EFONT.CPP.md) |
-| `0x1002730f4` | `EFONTINFO::SetMacCharSetVal(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [146](../../../source-files/146-EFONT.CPP.md) |
-| `0x100273104` | `EFONTINFO::SetECharSetVal(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [146](../../../source-files/146-EFONT.CPP.md) |
-| `0x100273114` | `EFONTINFO::SetWinCharSetVal(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [146](../../../source-files/146-EFONT.CPP.md) |
-| `0x100273124` | `EFONTINFO::MatchEnigmaFontNameAndCharSet(FinUString const&, unsigned short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [146](../../../source-files/146-EFONT.CPP.md) |
-| `0x100273248` | `EFONTINFO::Sweep(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [146](../../../source-files/146-EFONT.CPP.md) |
-| `0x1002732b8` | `EFONTINFO::DeleteEnigmaFontAndFromMacMenu(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [146](../../../source-files/146-EFONT.CPP.md) |
-| `0x10027330c` | `EFONTINFO::AddEnigmaFont(FinUString const&, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [146](../../../source-files/146-EFONT.CPP.md) |
-| `0x100273408` | `EFONTINFO::SaveEnigmaFontInfoAndName(short, FinUString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [146](../../../source-files/146-EFONT.CPP.md) |
-| `0x1002736ac` | `EFONTINFO::GetEnigmaFontInfo(short, FinUString&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [146](../../../source-files/146-EFONT.CPP.md) |
-| `0x10027370c` | `EFONTINFO::GetOSFontInfo(FinUString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [146](../../../source-files/146-EFONT.CPP.md) |
-| `0x1002737c8` | `EFONTINFO::CreateMissingFontInfo(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [146](../../../source-files/146-EFONT.CPP.md) |
-| `0x1002738a0` | `EFONTINFO::ReplaceEnigmaFontInfo(short, FinUString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [146](../../../source-files/146-EFONT.CPP.md) |
-| `0x100273930` | `EFONTINFO::ReplaceLibAssign(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [146](../../../source-files/146-EFONT.CPP.md) |
-| `0x100273a34` | `EFONTINFO::SearchLibAssign(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [146](../../../source-files/146-EFONT.CPP.md) |
-| `0x100273afc` | `EFONTINFO::MarkFontsInUse(BitVector&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [146](../../../source-files/146-EFONT.CPP.md) |
-| `0x100273b80` | `EFONTINFO::CanDeleteLibAssign(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [146](../../../source-files/146-EFONT.CPP.md) |
-| `0x100273b84` | `EFONTINFO::DeleteLibAssign(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [146](../../../source-files/146-EFONT.CPP.md) |
-| `0x100273c48` | `EFONTINFO::SweepBack(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [146](../../../source-files/146-EFONT.CPP.md) |
-| `0x100273ca8` | `EFONTINFO::FX_LoadEData(EDataID const&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [146](../../../source-files/146-EFONT.CPP.md) |
-| `0x100273f28` | `EFONTINFO::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [146](../../../source-files/146-EFONT.CPP.md) |
-| `0x100274170` | `EFONTINFO::FX_CreateEData(EDataID&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [146](../../../source-files/146-EFONT.CPP.md) |
-| `0x1002741d4` | `EFONTINFO::FX_DeleteEData(EDataID const&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [146](../../../source-files/146-EFONT.CPP.md) |
-| `0x100274204` | `EFONTINFO::FX_PreviousEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [146](../../../source-files/146-EFONT.CPP.md) |
-| `0x100274268` | `EFONTINFO::FX_NextEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [146](../../../source-files/146-EFONT.CPP.md) |
-| `0x10027435c` | `EFONTINFO::HighestEnigmaFontID()` | method | `unknown_return_t` **slot** | none | [146](../../../source-files/146-EFONT.CPP.md) |
-| `0x100274388` | `EFONTINFO::CountEnigmaFontNameMatches(FinUString const&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [146](../../../source-files/146-EFONT.CPP.md) |
-| `0x1002743f0` | `EFONTINFO::MatchEnigmaFontName(FinUString const&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [146](../../../source-files/146-EFONT.CPP.md) |
-| `0x1002744c4` | `EFONTINFO::AddEnigmaFontMatchName(FinUString const&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [146](../../../source-files/146-EFONT.CPP.md) |
-| `0x1002745bc` | `EFONTINFO::AddEnigmaFontMatchNameOSCharSet(FinUString const&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [146](../../../source-files/146-EFONT.CPP.md) |
-| `0x1002745fc` | `EFONTINFO::GetNonZeroFontID(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [146](../../../source-files/146-EFONT.CPP.md) |
-| `0x1005fac28` | `EFONTINFO::GetEnigmaFontInfoSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) |
-| `0x1005fac6c` | `EFONTINFO::SetCharsetBank(EFONTINFO&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) |
-| `0x1005facec` | `EFONTINFO::SetCharsetVal(EFONTINFO&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) |
-| `0x1005fad1c` | `EFONTINFO::SetPitch(EFONTINFO&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) |
-| `0x1005fad50` | `EFONTINFO::SetFamily(EFONTINFO&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) |
-| `0x1005fad8c` | `EFONTINFO::SetName(EFONTINFO&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) |
-| `0x1005fadf0` | `EFONTINFO::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) |
-| `0x1005fb028` | `EFONTINFO::CreateEnigmaFontInfo(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) |
-| `0x1005fb1ec` | `EFONTINFO::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) |
-| `0x1005fb240` | `EFONTINFO::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) |
-| `0x1005fb480` | `EFONTINFO::GetFontName(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1002729fc` | `EFONTINFO::GetEnigmaFontName(short, FinUString&, edb::OtherRecClassicMgr const*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [146](../../../source-files/146-EFONT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:146` |
+| `0x100272f04` | `EFONTINFO::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [146](../../../source-files/146-EFONT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:146` |
+| `0x100272f48` | `EFONTINFO::LoadEnigmaFontInfo(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [146](../../../source-files/146-EFONT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:146` |
+| `0x100272f6c` | `EFONTINFO::LoadEnigmaFontInfo(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [146](../../../source-files/146-EFONT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:146` |
+| `0x100272f84` | `EFONTINFO::ExistEnigmaFontInfo(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [146](../../../source-files/146-EFONT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:146` |
+| `0x100272f94` | `EFONTINFO::GetNewEnigmaFontID(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [146](../../../source-files/146-EFONT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:146` |
+| `0x100272fbc` | `EFONTINFO::SetEnigmaFontName(short, FinUString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [146](../../../source-files/146-EFONT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:146` |
+| `0x100272fe4` | `EFONTINFO::GetECharSet() const` | method | `unknown_return_t` **slot** | none | [146](../../../source-files/146-EFONT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:146` |
+| `0x100272fec` | `EFONTINFO::SetECharSet(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [146](../../../source-files/146-EFONT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:146` |
+| `0x100272ff4` | `EFONTINFO::GetOSCharSet() const` | method | `unknown_return_t` **slot** | none | [146](../../../source-files/146-EFONT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:146` |
+| `0x1002730b4` | `EFONTINFO::GetOSBank() const` | method | `unknown_return_t` **slot** | none | [146](../../../source-files/146-EFONT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:146` |
+| `0x1002730c0` | `EFONTINFO::SetOSBank(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [146](../../../source-files/146-EFONT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:146` |
+| `0x1002730d0` | `EFONTINFO::GetECharSetVal() const` | method | `unknown_return_t` **slot** | none | [146](../../../source-files/146-EFONT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:146` |
+| `0x1002730dc` | `EFONTINFO::GetWinCharSetVal() const` | method | `unknown_return_t` **slot** | none | [146](../../../source-files/146-EFONT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:146` |
+| `0x1002730e8` | `EFONTINFO::GetMacCharSetVal() const` | method | `unknown_return_t` **slot** | none | [146](../../../source-files/146-EFONT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:146` |
+| `0x1002730f4` | `EFONTINFO::SetMacCharSetVal(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [146](../../../source-files/146-EFONT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:146` |
+| `0x100273104` | `EFONTINFO::SetECharSetVal(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [146](../../../source-files/146-EFONT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:146` |
+| `0x100273114` | `EFONTINFO::SetWinCharSetVal(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [146](../../../source-files/146-EFONT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:146` |
+| `0x100273124` | `EFONTINFO::MatchEnigmaFontNameAndCharSet(FinUString const&, unsigned short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [146](../../../source-files/146-EFONT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:146` |
+| `0x100273248` | `EFONTINFO::Sweep(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [146](../../../source-files/146-EFONT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:146` |
+| `0x1002732b8` | `EFONTINFO::DeleteEnigmaFontAndFromMacMenu(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [146](../../../source-files/146-EFONT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:146` |
+| `0x10027330c` | `EFONTINFO::AddEnigmaFont(FinUString const&, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [146](../../../source-files/146-EFONT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:146` |
+| `0x100273408` | `EFONTINFO::SaveEnigmaFontInfoAndName(short, FinUString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [146](../../../source-files/146-EFONT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:146` |
+| `0x1002736ac` | `EFONTINFO::GetEnigmaFontInfo(short, FinUString&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [146](../../../source-files/146-EFONT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:146` |
+| `0x10027370c` | `EFONTINFO::GetOSFontInfo(FinUString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [146](../../../source-files/146-EFONT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:146` |
+| `0x1002737c8` | `EFONTINFO::CreateMissingFontInfo(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [146](../../../source-files/146-EFONT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:146` |
+| `0x1002738a0` | `EFONTINFO::ReplaceEnigmaFontInfo(short, FinUString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [146](../../../source-files/146-EFONT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:146` |
+| `0x100273930` | `EFONTINFO::ReplaceLibAssign(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [146](../../../source-files/146-EFONT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:146` |
+| `0x100273a34` | `EFONTINFO::SearchLibAssign(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [146](../../../source-files/146-EFONT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:146` |
+| `0x100273afc` | `EFONTINFO::MarkFontsInUse(BitVector&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [146](../../../source-files/146-EFONT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:146` |
+| `0x100273b80` | `EFONTINFO::CanDeleteLibAssign(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [146](../../../source-files/146-EFONT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:146` |
+| `0x100273b84` | `EFONTINFO::DeleteLibAssign(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [146](../../../source-files/146-EFONT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:146` |
+| `0x100273c48` | `EFONTINFO::SweepBack(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [146](../../../source-files/146-EFONT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:146` |
+| `0x100273ca8` | `EFONTINFO::FX_LoadEData(EDataID const&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [146](../../../source-files/146-EFONT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:146` |
+| `0x100273f28` | `EFONTINFO::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [146](../../../source-files/146-EFONT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:146` |
+| `0x100274170` | `EFONTINFO::FX_CreateEData(EDataID&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [146](../../../source-files/146-EFONT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:146` |
+| `0x1002741d4` | `EFONTINFO::FX_DeleteEData(EDataID const&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [146](../../../source-files/146-EFONT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:146` |
+| `0x100274204` | `EFONTINFO::FX_PreviousEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [146](../../../source-files/146-EFONT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:146` |
+| `0x100274268` | `EFONTINFO::FX_NextEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [146](../../../source-files/146-EFONT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:146` |
+| `0x10027435c` | `EFONTINFO::HighestEnigmaFontID()` | method | `unknown_return_t` **slot** | none | [146](../../../source-files/146-EFONT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:146` |
+| `0x100274388` | `EFONTINFO::CountEnigmaFontNameMatches(FinUString const&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [146](../../../source-files/146-EFONT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:146` |
+| `0x1002743f0` | `EFONTINFO::MatchEnigmaFontName(FinUString const&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [146](../../../source-files/146-EFONT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:146` |
+| `0x1002744c4` | `EFONTINFO::AddEnigmaFontMatchName(FinUString const&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [146](../../../source-files/146-EFONT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:146` |
+| `0x1002745bc` | `EFONTINFO::AddEnigmaFontMatchNameOSCharSet(FinUString const&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [146](../../../source-files/146-EFONT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:146` |
+| `0x1002745fc` | `EFONTINFO::GetNonZeroFontID(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [146](../../../source-files/146-EFONT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:146` |
+| `0x1005fac28` | `EFONTINFO::GetEnigmaFontInfoSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:343` |
+| `0x1005fac6c` | `EFONTINFO::SetCharsetBank(EFONTINFO&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:343` |
+| `0x1005facec` | `EFONTINFO::SetCharsetVal(EFONTINFO&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:343` |
+| `0x1005fad1c` | `EFONTINFO::SetPitch(EFONTINFO&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:343` |
+| `0x1005fad50` | `EFONTINFO::SetFamily(EFONTINFO&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:343` |
+| `0x1005fad8c` | `EFONTINFO::SetName(EFONTINFO&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:343` |
+| `0x1005fadf0` | `EFONTINFO::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:343` |
+| `0x1005fb028` | `EFONTINFO::CreateEnigmaFontInfo(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:343` |
+| `0x1005fb1ec` | `EFONTINFO::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:343` |
+| `0x1005fb240` | `EFONTINFO::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:343` |
+| `0x1005fb480` | `EFONTINFO::GetFontName(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [343](../../../source-files/343-EnigmaFontInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:343` |
 
 ## Static members
 

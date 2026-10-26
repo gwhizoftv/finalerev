@@ -1,10 +1,14 @@
 # `eplay::FinPlayList`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 3, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 32 bytes | |
 | Polymorphic | yes: vtable `0x1028f28f0`, 2 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -32,12 +36,12 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1005ba338` | `eplay::FinPlayList::~FinPlayList()` | destructor | none | none | [327](../../source-files/327-EdbPlay.CPP.md) |
-| `0x1005ba404` | `eplay::FinPlayList::LogPacketToPlayList(eplay::PLAYPACKET const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [327](../../source-files/327-EdbPlay.CPP.md) |
-| `0x1005ba5c0` | `eplay::FinPlayList::DeletePacketFromPlayList(eplay::PLAYPACKET const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [327](../../source-files/327-EdbPlay.CPP.md) |
-| `0x1005ba75c` | `eplay::FinPlayList::GetNextPlayRecord(std::__1::__map_const_iterator<std::__1::__tree_const_iterator<std::__1::__value_type<eplay::FinPlayKey, eplay::FinPlayback>, std::__1::__tree_node<std::__1::__value_type<eplay::FinPlayKey, eplay::FinPlayback>, void*>*, long>>&, eplay::FinPlayback&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [327](../../source-files/327-EdbPlay.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1005ba338` | `eplay::FinPlayList::~FinPlayList()` | destructor | none | none | [327](../../source-files/327-EdbPlay.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:327` |
+| `0x1005ba404` | `eplay::FinPlayList::LogPacketToPlayList(eplay::PLAYPACKET const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [327](../../source-files/327-EdbPlay.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:327` |
+| `0x1005ba5c0` | `eplay::FinPlayList::DeletePacketFromPlayList(eplay::PLAYPACKET const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [327](../../source-files/327-EdbPlay.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:327` |
+| `0x1005ba75c` | `eplay::FinPlayList::GetNextPlayRecord(std::__1::__map_const_iterator<std::__1::__tree_const_iterator<std::__1::__value_type<eplay::FinPlayKey, eplay::FinPlayback>, std::__1::__tree_node<std::__1::__value_type<eplay::FinPlayKey, eplay::FinPlayback>, void*>*, long>>&, eplay::FinPlayback&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [327](../../source-files/327-EdbPlay.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:327` |
 
 <a id="header"></a>
 

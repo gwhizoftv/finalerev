@@ -1,10 +1,14 @@
 # `TEXTEXPRLIB`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 13, constructor 2, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 680 bytes (allocation) | `operator new(680)` before its constructor |
 | Polymorphic | yes: vtable `0x10290da70`, 6 slots in its first group | decoded vtable |
 | Base classes | `LIBPACKET` (public) | typeinfo |
@@ -38,24 +42,24 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1003e0368` | `TEXTEXPRLIB::TEXTEXPRLIB(unsigned short)` | constructor | none | `a1` **slots** | [224](../../../source-files/224-CCPIROTS.CPP.md) |
-| `0x1009c3080` | `TEXTEXPRLIB::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) |
-| `0x1009c3508` | `TEXTEXPRLIB::CloneLibPacket() const` | method | `unknown_return_t` **slot** | none | [584](../../../source-files/584-LibPacket.CPP.md) |
-| `0x1009c35e4` | `TEXTEXPRLIB::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [584](../../../source-files/584-LibPacket.CPP.md) |
-| `0x1009c3614` | `TEXTEXPRLIB::ReadCategoryBlock(LIBFILE&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) |
-| `0x1009c3744` | `TEXTEXPRLIB::ReadOldTextExprBlock(LIBFILE&, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) |
-| `0x1009c384c` | `TEXTEXPRLIB::ReadTextBlock(LIBFILE&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) |
-| `0x1009c3cb8` | `TEXTEXPRLIB::ReadEnclosureBlock(LIBFILE&, bool, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) |
-| `0x1009c3d74` | `TEXTEXPRLIB::ReadPlaydumpTextBlock(LIBFILE&, bool, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) |
-| `0x1009c3e8c` | `TEXTEXPRLIB::ReadExecShapeBlock(LIBFILE&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) |
-| `0x1009c3fd4` | `TEXTEXPRLIB::ReadPercMapRefBlock(LIBFILE&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) |
-| `0x1009c416c` | `TEXTEXPRLIB::ConvertExpressionFont(LIBFILE&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) |
-| `0x1009c41c8` | `TEXTEXPRLIB::ReadLibDependencies(LIBFILE&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) |
-| `0x1009c4348` | `TEXTEXPRLIB::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) |
-| `0x1009c5f30` | `TEXTEXPRLIB::~TEXTEXPRLIB()` | destructor | none | none | [584](../../../source-files/584-LibPacket.CPP.md) |
-| `0x1009c603c` | `TEXTEXPRLIB::TEXTEXPRLIB()` | constructor | none | none | [584](../../../source-files/584-LibPacket.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1003e0368` | `TEXTEXPRLIB::TEXTEXPRLIB(unsigned short)` | constructor | none | `a1` **slots** | [224](../../../source-files/224-CCPIROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:224` |
+| `0x1009c3080` | `TEXTEXPRLIB::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:584` |
+| `0x1009c3508` | `TEXTEXPRLIB::CloneLibPacket() const` | method | `unknown_return_t` **slot** | none | [584](../../../source-files/584-LibPacket.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:584` |
+| `0x1009c35e4` | `TEXTEXPRLIB::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [584](../../../source-files/584-LibPacket.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:584` |
+| `0x1009c3614` | `TEXTEXPRLIB::ReadCategoryBlock(LIBFILE&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:584` |
+| `0x1009c3744` | `TEXTEXPRLIB::ReadOldTextExprBlock(LIBFILE&, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:584` |
+| `0x1009c384c` | `TEXTEXPRLIB::ReadTextBlock(LIBFILE&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:584` |
+| `0x1009c3cb8` | `TEXTEXPRLIB::ReadEnclosureBlock(LIBFILE&, bool, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:584` |
+| `0x1009c3d74` | `TEXTEXPRLIB::ReadPlaydumpTextBlock(LIBFILE&, bool, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:584` |
+| `0x1009c3e8c` | `TEXTEXPRLIB::ReadExecShapeBlock(LIBFILE&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:584` |
+| `0x1009c3fd4` | `TEXTEXPRLIB::ReadPercMapRefBlock(LIBFILE&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:584` |
+| `0x1009c416c` | `TEXTEXPRLIB::ConvertExpressionFont(LIBFILE&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:584` |
+| `0x1009c41c8` | `TEXTEXPRLIB::ReadLibDependencies(LIBFILE&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:584` |
+| `0x1009c4348` | `TEXTEXPRLIB::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:584` |
+| `0x1009c5f30` | `TEXTEXPRLIB::~TEXTEXPRLIB()` | destructor | none | none | [584](../../../source-files/584-LibPacket.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:584` |
+| `0x1009c603c` | `TEXTEXPRLIB::TEXTEXPRLIB()` | constructor | none | none | [584](../../../source-files/584-LibPacket.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:584` |
 
 <a id="header"></a>
 

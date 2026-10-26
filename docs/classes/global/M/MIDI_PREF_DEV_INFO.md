@@ -1,10 +1,14 @@
 # `MIDI_PREF_DEV_INFO`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 3, constructor 1, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 536 bytes (exact) | `std::vector<MIDI_PREF_DEV_INFO>` holds `SIZE_MAX / 536` |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -31,13 +35,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100036be0` | `MIDI_PREF_DEV_INFO::MIDI_PREF_DEV_INFO(MIDI_PREF_DEV_INFO const&)` | constructor | none | `a1` **slots** | [14](../../../source-files/014-GeneralMessageBoxImpl.cpp.md) |
-| `0x100036c48` | `MIDI_PREF_DEV_INFO::operator=(MIDI_PREF_DEV_INFO const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [14](../../../source-files/014-GeneralMessageBoxImpl.cpp.md) |
-| `0x100036cb8` | `MIDI_PREF_DEV_INFO::SetName(char const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [14](../../../source-files/014-GeneralMessageBoxImpl.cpp.md) |
-| `0x100036ce4` | `MIDI_PREF_DEV_INFO::SetName(__CFString const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [14](../../../source-files/014-GeneralMessageBoxImpl.cpp.md) |
-| `0x100036da4` | `MIDI_PREF_DEV_INFO::CopyName() const` | method | `unknown_return_t` **slot** | none | [14](../../../source-files/014-GeneralMessageBoxImpl.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100036be0` | `MIDI_PREF_DEV_INFO::MIDI_PREF_DEV_INFO(MIDI_PREF_DEV_INFO const&)` | constructor | none | `a1` **slots** | [14](../../../source-files/014-GeneralMessageBoxImpl.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:14` |
+| `0x100036c48` | `MIDI_PREF_DEV_INFO::operator=(MIDI_PREF_DEV_INFO const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [14](../../../source-files/014-GeneralMessageBoxImpl.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:14` |
+| `0x100036cb8` | `MIDI_PREF_DEV_INFO::SetName(char const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [14](../../../source-files/014-GeneralMessageBoxImpl.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:14` |
+| `0x100036ce4` | `MIDI_PREF_DEV_INFO::SetName(__CFString const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [14](../../../source-files/014-GeneralMessageBoxImpl.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:14` |
+| `0x100036da4` | `MIDI_PREF_DEV_INFO::CopyName() const` | method | `unknown_return_t` **slot** | none | [14](../../../source-files/014-GeneralMessageBoxImpl.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:14` |
 
 <a id="header"></a>
 

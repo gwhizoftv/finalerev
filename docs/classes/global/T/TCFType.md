@@ -1,10 +1,14 @@
 # `TCFType`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 5, destructor 3, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028d14f8`, 6 slots in its first group | decoded vtable |
 | Base classes | `TBase` (public) | typeinfo |
@@ -29,15 +33,15 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10001d030` | `TCFType::CopyDescription() const` | method | `unknown_return_t` **slot** | none | [9](../../../source-files/009-FINFOCUS.CPP.md) |
-| `0x10001d038` | `TCFType::GetRetainCount() const` | method | `unknown_return_t` **slot** | none | [9](../../../source-files/009-FINFOCUS.CPP.md) |
-| `0x10001d040` | `TCFType::Release()` | method | `unknown_return_t` **slot** | none | [9](../../../source-files/009-FINFOCUS.CPP.md) |
-| `0x1000d01f4` | `TCFType::TCFType()` | constructor | none | none | [46](../../../source-files/046-ENIGMAMIDI.CPP.md) |
-| `0x1000d0204` | `TCFType::SetCFRef(void const*, CFOwnership)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [46](../../../source-files/046-ENIGMAMIDI.CPP.md) |
-| `0x1000d025c` | `TCFType::~TCFType()` | destructor | none | none | [46](../../../source-files/046-ENIGMAMIDI.CPP.md) |
-| `0x1000d02b0` | `TCFType::Retain()` | method | `unknown_return_t` **slot** | none | [46](../../../source-files/046-ENIGMAMIDI.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10001d030` | `TCFType::CopyDescription() const` | method | `unknown_return_t` **slot** | none | [9](../../../source-files/009-FINFOCUS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:9` |
+| `0x10001d038` | `TCFType::GetRetainCount() const` | method | `unknown_return_t` **slot** | none | [9](../../../source-files/009-FINFOCUS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:9` |
+| `0x10001d040` | `TCFType::Release()` | method | `unknown_return_t` **slot** | none | [9](../../../source-files/009-FINFOCUS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:9` |
+| `0x1000d01f4` | `TCFType::TCFType()` | constructor | none | none | [46](../../../source-files/046-ENIGMAMIDI.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:46` |
+| `0x1000d0204` | `TCFType::SetCFRef(void const*, CFOwnership)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [46](../../../source-files/046-ENIGMAMIDI.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:46` |
+| `0x1000d025c` | `TCFType::~TCFType()` | destructor | none | none | [46](../../../source-files/046-ENIGMAMIDI.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:46` |
+| `0x1000d02b0` | `TCFType::Retain()` | method | `unknown_return_t` **slot** | none | [46](../../../source-files/046-ENIGMAMIDI.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:46` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `edraw::NOTEREPORT`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 5, destructor 3, constructor 2, template instantiation 1, operator 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 104 bytes (exact) | `std::vector<edraw::NOTEREPORT>` holds `SIZE_MAX / 104` |
 | Polymorphic | yes: vtable `0x1028f6e18`, 20 slots in its first group | decoded vtable |
 | Base classes | `edraw::Entry_Attached_Report_Obj` (public) | typeinfo |
@@ -59,17 +63,17 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1001e0c58` | `edraw::NOTEREPORT::~NOTEREPORT()` | destructor | none | none | [107](../../source-files/107-FINEXMAN.CPP.md) |
-| `0x1003e9470` | `edraw::NOTEREPORT::GetObjectTool() const` | template instantiation | `unknown_return_t` **slot** | none | [224](../../source-files/224-CCPIROTS.CPP.md) |
-| `0x100651830` | `edraw::NOTEREPORT::SetStaffLocation(StaffLocation)` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x1006542e8` | `edraw::NOTEREPORT::NOTEREPORT(edraw::NOTEREPORT const&)` | constructor | none | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x1006543c4` | `edraw::NOTEREPORT::operator=(edraw::NOTEREPORT const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x1006544b8` | `edraw::NOTEREPORT::ReportObjEquivalent(edraw::Report_Object const*) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x1006545bc` | `edraw::NOTEREPORT::IsOnLine() const` | method | `unknown_return_t` **slot** | none | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100655758` | `edraw::NOTEREPORT::IsTypeInLineage(ReportObjectType) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x10065577c` | `edraw::NOTEREPORT::Clone() const` | method | `unknown_return_t` **slot** | none | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1001e0c58` | `edraw::NOTEREPORT::~NOTEREPORT()` | destructor | none | none | [107](../../source-files/107-FINEXMAN.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:107` |
+| `0x1003e9470` | `edraw::NOTEREPORT::GetObjectTool() const` | template instantiation | `unknown_return_t` **slot** | none | [224](../../source-files/224-CCPIROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:224` |
+| `0x100651830` | `edraw::NOTEREPORT::SetStaffLocation(StaffLocation)` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x1006542e8` | `edraw::NOTEREPORT::NOTEREPORT(edraw::NOTEREPORT const&)` | constructor | none | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x1006543c4` | `edraw::NOTEREPORT::operator=(edraw::NOTEREPORT const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x1006544b8` | `edraw::NOTEREPORT::ReportObjEquivalent(edraw::Report_Object const*) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x1006545bc` | `edraw::NOTEREPORT::IsOnLine() const` | method | `unknown_return_t` **slot** | none | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100655758` | `edraw::NOTEREPORT::IsTypeInLineage(ReportObjectType) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x10065577c` | `edraw::NOTEREPORT::Clone() const` | method | `unknown_return_t` **slot** | none | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
 
 <a id="header"></a>
 

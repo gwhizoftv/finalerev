@@ -1,10 +1,14 @@
 # `CombineRestsOptionInactivater`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | constructor 2, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 1 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -24,10 +28,10 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10042c174` | `CombineRestsOptionInactivater::CombineRestsOptionInactivater()` | constructor | none | none | [241](../../../source-files/241-LAYERS.CPP.md) |
-| `0x10042c244` | `CombineRestsOptionInactivater::~CombineRestsOptionInactivater()` | destructor | none | none | [241](../../../source-files/241-LAYERS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10042c174` | `CombineRestsOptionInactivater::CombineRestsOptionInactivater()` | constructor | none | none | [241](../../../source-files/241-LAYERS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:241` |
+| `0x10042c244` | `CombineRestsOptionInactivater::~CombineRestsOptionInactivater()` | destructor | none | none | [241](../../../source-files/241-LAYERS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:241` |
 
 <a id="header"></a>
 

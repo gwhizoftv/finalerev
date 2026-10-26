@@ -1,10 +1,14 @@
 # `FCGrid`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 19 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 36 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -27,27 +31,27 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10077f280` | `FCGrid::SnapTest(SNAP_ITEM)` | method | `unknown_return_t` **slot** | `a1` **slots** | [456](../../../source-files/456-LyricOnPageEdit.cpp.md) |
-| `0x10077f438` | `FCGrid::SnapHWPoint(SNAP_ITEM, int, int, int*, int*, short, int*, int*, int*, int*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9`, `a10` **slots** | [456](../../../source-files/456-LyricOnPageEdit.cpp.md) |
-| `0x10077f9f0` | `FCGrid::FindNearestGuide(int, GuideList const*, int, bool, bool*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [456](../../../source-files/456-LyricOnPageEdit.cpp.md) |
-| `0x10077fe78` | `FCGrid::ProcKeyDown(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [456](../../../source-files/456-LyricOnPageEdit.cpp.md) |
-| `0x10078005c` | `FCGrid::ClearAllGuideSel(GuideList*, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [456](../../../source-files/456-LyricOnPageEdit.cpp.md) |
-| `0x100780110` | `FCGrid::MoveSelGuides(GUIDE_ORIENT, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [456](../../../source-files/456-LyricOnPageEdit.cpp.md) |
-| `0x10078064c` | `FCGrid::ActivateRulersForMessageProcessing(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [456](../../../source-files/456-LyricOnPageEdit.cpp.md) |
-| `0x100780690` | `FCGrid::RulerLeftButton(ECNTL, EHPOINT, GUIDE_ORIENT, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [456](../../../source-files/456-LyricOnPageEdit.cpp.md) |
-| `0x100780bb0` | `FCGrid::UpdateRuler(GUIDE_ORIENT, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [456](../../../source-files/456-LyricOnPageEdit.cpp.md) |
-| `0x100780fd0` | `FCGrid::RulerDoubleButton(EHPOINT, GUIDE_ORIENT, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [456](../../../source-files/456-LyricOnPageEdit.cpp.md) |
-| `0x100781428` | `FCGrid::CreateNewGuide(short, int, GuideList*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [456](../../../source-files/456-LyricOnPageEdit.cpp.md) |
-| `0x100781668` | `FCGrid::DeleteGuide(GuideLine*, GuideLine*, GuideList*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [456](../../../source-files/456-LyricOnPageEdit.cpp.md) |
-| `0x10078180c` | `FCGrid::RulerRightButtonUp(EWND, EHPOINT const&, GUIDE_ORIENT)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [456](../../../source-files/456-LyricOnPageEdit.cpp.md) |
-| `0x1007821b4` | `FCGrid::DrawGuideLine(short, GuideLine const*, GUIDE_ORIENT)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [456](../../../source-files/456-LyricOnPageEdit.cpp.md) |
-| `0x100782b08` | `FCGrid::OrderGuides(GuideList*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [456](../../../source-files/456-LyricOnPageEdit.cpp.md) |
-| `0x100782f3c` | `FCGrid::DrawGridAndGuides(ERECT const*, short, EPAGERANGE const*, edraw::EPageMgr const*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [456](../../../source-files/456-LyricOnPageEdit.cpp.md) |
-| `0x100783b10` | `FCGrid::InitCoordinatesForDrawing(egraf::GScaling const&, EHRECT const&, int&, int&, int&, int&, int&, int&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8` **slots** | [456](../../../source-files/456-LyricOnPageEdit.cpp.md) |
-| `0x100783bcc` | `FCGrid::DrawAllGuideLines(short, EPAGERANGE const*, int, int, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [456](../../../source-files/456-LyricOnPageEdit.cpp.md) |
-| `0x100784024` | `FCGrid::DrawGuideSelects(CQuartzContext*, GUIDE_ORIENT, int, int, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [456](../../../source-files/456-LyricOnPageEdit.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10077f280` | `FCGrid::SnapTest(SNAP_ITEM)` | method | `unknown_return_t` **slot** | `a1` **slots** | [456](../../../source-files/456-LyricOnPageEdit.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:456` |
+| `0x10077f438` | `FCGrid::SnapHWPoint(SNAP_ITEM, int, int, int*, int*, short, int*, int*, int*, int*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9`, `a10` **slots** | [456](../../../source-files/456-LyricOnPageEdit.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:456` |
+| `0x10077f9f0` | `FCGrid::FindNearestGuide(int, GuideList const*, int, bool, bool*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [456](../../../source-files/456-LyricOnPageEdit.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:456` |
+| `0x10077fe78` | `FCGrid::ProcKeyDown(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [456](../../../source-files/456-LyricOnPageEdit.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:456` |
+| `0x10078005c` | `FCGrid::ClearAllGuideSel(GuideList*, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [456](../../../source-files/456-LyricOnPageEdit.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:456` |
+| `0x100780110` | `FCGrid::MoveSelGuides(GUIDE_ORIENT, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [456](../../../source-files/456-LyricOnPageEdit.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:456` |
+| `0x10078064c` | `FCGrid::ActivateRulersForMessageProcessing(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [456](../../../source-files/456-LyricOnPageEdit.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:456` |
+| `0x100780690` | `FCGrid::RulerLeftButton(ECNTL, EHPOINT, GUIDE_ORIENT, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [456](../../../source-files/456-LyricOnPageEdit.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:456` |
+| `0x100780bb0` | `FCGrid::UpdateRuler(GUIDE_ORIENT, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [456](../../../source-files/456-LyricOnPageEdit.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:456` |
+| `0x100780fd0` | `FCGrid::RulerDoubleButton(EHPOINT, GUIDE_ORIENT, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [456](../../../source-files/456-LyricOnPageEdit.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:456` |
+| `0x100781428` | `FCGrid::CreateNewGuide(short, int, GuideList*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [456](../../../source-files/456-LyricOnPageEdit.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:456` |
+| `0x100781668` | `FCGrid::DeleteGuide(GuideLine*, GuideLine*, GuideList*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [456](../../../source-files/456-LyricOnPageEdit.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:456` |
+| `0x10078180c` | `FCGrid::RulerRightButtonUp(EWND, EHPOINT const&, GUIDE_ORIENT)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [456](../../../source-files/456-LyricOnPageEdit.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:456` |
+| `0x1007821b4` | `FCGrid::DrawGuideLine(short, GuideLine const*, GUIDE_ORIENT)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [456](../../../source-files/456-LyricOnPageEdit.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:456` |
+| `0x100782b08` | `FCGrid::OrderGuides(GuideList*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [456](../../../source-files/456-LyricOnPageEdit.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:456` |
+| `0x100782f3c` | `FCGrid::DrawGridAndGuides(ERECT const*, short, EPAGERANGE const*, edraw::EPageMgr const*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [456](../../../source-files/456-LyricOnPageEdit.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:456` |
+| `0x100783b10` | `FCGrid::InitCoordinatesForDrawing(egraf::GScaling const&, EHRECT const&, int&, int&, int&, int&, int&, int&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8` **slots** | [456](../../../source-files/456-LyricOnPageEdit.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:456` |
+| `0x100783bcc` | `FCGrid::DrawAllGuideLines(short, EPAGERANGE const*, int, int, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [456](../../../source-files/456-LyricOnPageEdit.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:456` |
+| `0x100784024` | `FCGrid::DrawGuideSelects(CQuartzContext*, GUIDE_ORIENT, int, int, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [456](../../../source-files/456-LyricOnPageEdit.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:456` |
 
 ## Static members
 

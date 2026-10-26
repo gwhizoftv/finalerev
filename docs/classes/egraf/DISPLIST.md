@@ -1,10 +1,14 @@
 # `egraf::DISPLIST`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 43, destructor 3, constructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 262 bytes | |
 | Polymorphic | yes: vtable `0x1028feba0`, 5 slots in its first group | decoded vtable |
 | Base classes | `IDrawOperationListener` (public) | typeinfo |
@@ -58,53 +62,53 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100796e5c` | `egraf::DISPLIST::DISPLIST()` | constructor | none | none | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x100796f40` | `egraf::DISPLIST::~DISPLIST()` | destructor | none | none | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x100796fd8` | `egraf::DISPLIST::NewList()` | method | `unknown_return_t` **slot** | none | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x1007974b0` | `egraf::DISPLIST::GetMode() const` | method | `unknown_return_t` **slot** | none | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x1007974b8` | `egraf::DISPLIST::StartRecording(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x100797528` | `egraf::DISPLIST::optimize()` | method | `unknown_return_t` **slot** | none | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x100797d94` | `egraf::DISPLIST::ResumeRecording()` | method | `unknown_return_t` **slot** | none | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x100797db0` | `egraf::DISPLIST::StopRecording()` | method | `unknown_return_t` **slot** | none | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x100797de0` | `egraf::DISPLIST::AddToDisplayList(egraf::DLDATA const&, EOBJID*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x100797e40` | `egraf::DISPLIST::Add(egraf::DLDATA const&, EOBJID*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x10079848c` | `egraf::DISPLIST::DeleteObject(EOBJID)` | method | `unknown_return_t` **slot** | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x1007986e0` | `egraf::DISPLIST::GetNextObjectID()` | method | `unknown_return_t` **slot** | none | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x1007986fc` | `egraf::DISPLIST::DumpDisplayListLog(char const*) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x100798784` | `egraf::DISPLIST::PlayDisplayList(PlayDisplayListContext const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x100798d08` | `egraf::DISPLIST::PlayObjectAtOffset(egraf::ObjectDisplayState const&, PDL_MODE, egraf::DLDATAPTR const*, egraf::DLDATAPTR const*, egraf::DLDATAPTR const*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x100799100` | `egraf::DISPLIST::ShouldProcessMarker(PlayDisplayListContext const&, egraf::DLDATA const*, egraf::DLDATAPTR const*, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x100799198` | `egraf::DISPLIST::IsMarkerObjectBoundsInClip(egraf::DLDATAPTR const*, PlayDisplayListContext const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x10079932c` | `egraf::DISPLIST::PlayObject(double, EOBJID, bool, ECOLOR const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x1007997f4` | `egraf::DISPLIST::SelectObject(EOBJID, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x1007998c8` | `egraf::DISPLIST::SelectObjectAtOffset(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x100799904` | `egraf::DISPLIST::DeselectObject(EOBJID)` | method | `unknown_return_t` **slot** | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x1007999d4` | `egraf::DISPLIST::FindMeasMarkerObjectOffset(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x100799a4c` | `egraf::DISPLIST::FindInstMeasMarkerObjectOffset(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x100799ac8` | `egraf::DISPLIST::FindMeasMarkerObjectInfo(short, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x100799c9c` | `egraf::DISPLIST::FindInstMeasMarkerObjectInfo(short, short, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x100799e8c` | `egraf::DISPLIST::FindInstMeasLayerMarkerObjectInfo(short, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x100799f14` | `egraf::DISPLIST::FindStaffSystemMarkerObjectInfo(short, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x10079a0e8` | `egraf::DISPLIST::FindPageMarkerObjectInfo(short, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x10079a31c` | `egraf::DISPLIST::MoveObjectIntoParentObject(EOBJID, short, short, short, short, Efix32BoundRect const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x10079a410` | `egraf::DISPLIST::GetParentObject(short, short, short, egraf::ObjInfo&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x10079a4ac` | `egraf::DISPLIST::GetObjectInfo(EOBJID, egraf::ObjInfo&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x10079a550` | `egraf::DISPLIST::MoveObjectIntoParent(egraf::ObjInfo const&, egraf::ObjInfo const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x10079a5ac` | `egraf::DISPLIST::PropagateBoundsToParents(egraf::ObjInfo const&, short, short, short, Efix32BoundRect const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x10079a6a4` | `egraf::DISPLIST::MoveRangeIntoParent(int, int, egraf::ObjInfo const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x10079a9c8` | `egraf::DISPLIST::GetAncestorObjectForHierarchy(egraf::DispListInstruction, short, short, short, egraf::ObjInfo&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x10079aaf4` | `egraf::DISPLIST::OffsetObject(int, int, int, bool, ECOLOR const*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x10079acd4` | `egraf::DISPLIST::OffsetObject(EOBJID, int, int, ECOLOR const*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x10079ae2c` | `egraf::DISPLIST::DeleteFromIndexes(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x10079b07c` | `egraf::DISPLIST::DeleteObject(egraf::ObjInfo const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x10079b32c` | `egraf::DISPLIST::DeleteObjectAtOffset(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x10079b41c` | `egraf::DISPLIST::DeleteSelectedObjects()` | method | `unknown_return_t` **slot** | none | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x10079b5c8` | `egraf::DISPLIST::GetDispListSize() const` | method | `unknown_return_t` **slot** | none | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x10079b5d0` | `egraf::DISPLIST::GetObjectIDList(int, int, FinVector<EOBJID>&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x100975668` | `egraf::DISPLIST::onNotifyAddItem(egraf::DLDATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [563](../../source-files/563-EESEARCH.CPP.md) |
-| `0x1009756b4` | `egraf::DISPLIST::onNotifyReplaceItem(egraf::DLDATA const&, EOBJID)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [563](../../source-files/563-EESEARCH.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100796e5c` | `egraf::DISPLIST::DISPLIST()` | constructor | none | none | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x100796f40` | `egraf::DISPLIST::~DISPLIST()` | destructor | none | none | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x100796fd8` | `egraf::DISPLIST::NewList()` | method | `unknown_return_t` **slot** | none | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x1007974b0` | `egraf::DISPLIST::GetMode() const` | method | `unknown_return_t` **slot** | none | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x1007974b8` | `egraf::DISPLIST::StartRecording(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x100797528` | `egraf::DISPLIST::optimize()` | method | `unknown_return_t` **slot** | none | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x100797d94` | `egraf::DISPLIST::ResumeRecording()` | method | `unknown_return_t` **slot** | none | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x100797db0` | `egraf::DISPLIST::StopRecording()` | method | `unknown_return_t` **slot** | none | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x100797de0` | `egraf::DISPLIST::AddToDisplayList(egraf::DLDATA const&, EOBJID*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x100797e40` | `egraf::DISPLIST::Add(egraf::DLDATA const&, EOBJID*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x10079848c` | `egraf::DISPLIST::DeleteObject(EOBJID)` | method | `unknown_return_t` **slot** | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x1007986e0` | `egraf::DISPLIST::GetNextObjectID()` | method | `unknown_return_t` **slot** | none | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x1007986fc` | `egraf::DISPLIST::DumpDisplayListLog(char const*) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x100798784` | `egraf::DISPLIST::PlayDisplayList(PlayDisplayListContext const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x100798d08` | `egraf::DISPLIST::PlayObjectAtOffset(egraf::ObjectDisplayState const&, PDL_MODE, egraf::DLDATAPTR const*, egraf::DLDATAPTR const*, egraf::DLDATAPTR const*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x100799100` | `egraf::DISPLIST::ShouldProcessMarker(PlayDisplayListContext const&, egraf::DLDATA const*, egraf::DLDATAPTR const*, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x100799198` | `egraf::DISPLIST::IsMarkerObjectBoundsInClip(egraf::DLDATAPTR const*, PlayDisplayListContext const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x10079932c` | `egraf::DISPLIST::PlayObject(double, EOBJID, bool, ECOLOR const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x1007997f4` | `egraf::DISPLIST::SelectObject(EOBJID, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x1007998c8` | `egraf::DISPLIST::SelectObjectAtOffset(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x100799904` | `egraf::DISPLIST::DeselectObject(EOBJID)` | method | `unknown_return_t` **slot** | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x1007999d4` | `egraf::DISPLIST::FindMeasMarkerObjectOffset(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x100799a4c` | `egraf::DISPLIST::FindInstMeasMarkerObjectOffset(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x100799ac8` | `egraf::DISPLIST::FindMeasMarkerObjectInfo(short, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x100799c9c` | `egraf::DISPLIST::FindInstMeasMarkerObjectInfo(short, short, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x100799e8c` | `egraf::DISPLIST::FindInstMeasLayerMarkerObjectInfo(short, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x100799f14` | `egraf::DISPLIST::FindStaffSystemMarkerObjectInfo(short, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x10079a0e8` | `egraf::DISPLIST::FindPageMarkerObjectInfo(short, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x10079a31c` | `egraf::DISPLIST::MoveObjectIntoParentObject(EOBJID, short, short, short, short, Efix32BoundRect const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x10079a410` | `egraf::DISPLIST::GetParentObject(short, short, short, egraf::ObjInfo&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x10079a4ac` | `egraf::DISPLIST::GetObjectInfo(EOBJID, egraf::ObjInfo&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x10079a550` | `egraf::DISPLIST::MoveObjectIntoParent(egraf::ObjInfo const&, egraf::ObjInfo const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x10079a5ac` | `egraf::DISPLIST::PropagateBoundsToParents(egraf::ObjInfo const&, short, short, short, Efix32BoundRect const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x10079a6a4` | `egraf::DISPLIST::MoveRangeIntoParent(int, int, egraf::ObjInfo const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x10079a9c8` | `egraf::DISPLIST::GetAncestorObjectForHierarchy(egraf::DispListInstruction, short, short, short, egraf::ObjInfo&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x10079aaf4` | `egraf::DISPLIST::OffsetObject(int, int, int, bool, ECOLOR const*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x10079acd4` | `egraf::DISPLIST::OffsetObject(EOBJID, int, int, ECOLOR const*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x10079ae2c` | `egraf::DISPLIST::DeleteFromIndexes(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x10079b07c` | `egraf::DISPLIST::DeleteObject(egraf::ObjInfo const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x10079b32c` | `egraf::DISPLIST::DeleteObjectAtOffset(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x10079b41c` | `egraf::DISPLIST::DeleteSelectedObjects()` | method | `unknown_return_t` **slot** | none | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x10079b5c8` | `egraf::DISPLIST::GetDispListSize() const` | method | `unknown_return_t` **slot** | none | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x10079b5d0` | `egraf::DISPLIST::GetObjectIDList(int, int, FinVector<EOBJID>&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x100975668` | `egraf::DISPLIST::onNotifyAddItem(egraf::DLDATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [563](../../source-files/563-EESEARCH.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:563` |
+| `0x1009756b4` | `egraf::DISPLIST::onNotifyReplaceItem(egraf::DLDATA const&, EOBJID)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [563](../../source-files/563-EESEARCH.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:563` |
 
 ## Static members
 

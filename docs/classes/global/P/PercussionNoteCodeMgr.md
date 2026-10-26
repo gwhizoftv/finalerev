@@ -1,10 +1,14 @@
 # `PercussionNoteCodeMgr`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 10, destructor 3 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028e7a38`, 14 slots in its first group | decoded vtable |
 | Base classes | `NoteDetailsMgr` (public) | typeinfo |
@@ -37,20 +41,20 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10013ab50` | `PercussionNoteCodeMgr::RemoveAllForPart()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10013ab50` | `PercussionNoteCodeMgr::~PercussionNoteCodeMgr()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x1001758f0` | `PercussionNoteCodeMgr::HasText()` | method | `unknown_return_t` **slot** | none | [82](../../../source-files/082-PartFormatting.cpp.md) |
-| `0x1001ee204` | `PercussionNoteCodeMgr::WhichDetailFormat(short, FinVersion const&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [112](../../../source-files/112-ETFFMTS.CPP.md) |
-| `0x1003dd5ac` | `PercussionNoteCodeMgr::ClipEntryDetails(LIBFILE&, short, short, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [224](../../../source-files/224-CCPIROTS.CPP.md) |
-| `0x1003de308` | `PercussionNoteCodeMgr::PasteEntryDetails(LIBFILE&, int, int, int, MMMem const&, bool&, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8` **slots** | [224](../../../source-files/224-CCPIROTS.CPP.md) |
-| `0x10055c764` | `PercussionNoteCodeMgr::DeleteEntryDetails(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [308](../../../source-files/308-DELTGFEN.CPP.md) |
-| `0x10055caa4` | `PercussionNoteCodeMgr::DeleteNoteDetails(int, short, unsigned int&, unsigned short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [308](../../../source-files/308-DELTGFEN.CPP.md) |
-| `0x10080ae58` | `PercussionNoteCodeMgr::CopyTGFDetails(short, short, TENTRY const*, short, short, short, LTGRAF&, bool, TENTRY const*, TENTRY*, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9`, `a10`, `a11` **slots** | [489](../../../source-files/489-MASSEDIT.CPP.md) |
-| `0x1009b8ecc` | `PercussionNoteCodeMgr::CreateLibPacket()` | method | `unknown_return_t` **slot** | none | [584](../../../source-files/584-LibPacket.CPP.md) |
-| `0x100a3bba8` | `PercussionNoteCodeMgr::CleanEntryDetails(int&, CLEANUP_STATS&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [600](../../../source-files/600-DCROTS.CPP.md) |
-| `0x100aceb30` | `PercussionNoteCodeMgr::MoveNoteDetails(int, MOVE_NOTE_DETAILS_TABLE const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [630](../../../source-files/630-TRANMASK.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10013ab50` | `PercussionNoteCodeMgr::RemoveAllForPart()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce), [TinyXML](../../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x10013ab50` | `PercussionNoteCodeMgr::~PercussionNoteCodeMgr()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce), [TinyXML](../../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x1001758f0` | `PercussionNoteCodeMgr::HasText()` | method | `unknown_return_t` **slot** | none | [82](../../../source-files/082-PartFormatting.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce) | `juce-corroborated-definition; range-inference:82; folded/shared-origins` |
+| `0x1001ee204` | `PercussionNoteCodeMgr::WhichDetailFormat(short, FinVersion const&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [112](../../../source-files/112-ETFFMTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:112` |
+| `0x1003dd5ac` | `PercussionNoteCodeMgr::ClipEntryDetails(LIBFILE&, short, short, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [224](../../../source-files/224-CCPIROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:224` |
+| `0x1003de308` | `PercussionNoteCodeMgr::PasteEntryDetails(LIBFILE&, int, int, int, MMMem const&, bool&, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8` **slots** | [224](../../../source-files/224-CCPIROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:224` |
+| `0x10055c764` | `PercussionNoteCodeMgr::DeleteEntryDetails(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [308](../../../source-files/308-DELTGFEN.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:308` |
+| `0x10055caa4` | `PercussionNoteCodeMgr::DeleteNoteDetails(int, short, unsigned int&, unsigned short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [308](../../../source-files/308-DELTGFEN.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:308` |
+| `0x10080ae58` | `PercussionNoteCodeMgr::CopyTGFDetails(short, short, TENTRY const*, short, short, short, LTGRAF&, bool, TENTRY const*, TENTRY*, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9`, `a10`, `a11` **slots** | [489](../../../source-files/489-MASSEDIT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:489` |
+| `0x1009b8ecc` | `PercussionNoteCodeMgr::CreateLibPacket()` | method | `unknown_return_t` **slot** | none | [584](../../../source-files/584-LibPacket.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:584` |
+| `0x100a3bba8` | `PercussionNoteCodeMgr::CleanEntryDetails(int&, CLEANUP_STATS&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [600](../../../source-files/600-DCROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:600` |
+| `0x100aceb30` | `PercussionNoteCodeMgr::MoveNoteDetails(int, MOVE_NOTE_DETAILS_TABLE const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [630](../../../source-files/630-TRANMASK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:630` |
 
 <a id="header"></a>
 

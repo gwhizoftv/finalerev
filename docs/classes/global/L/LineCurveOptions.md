@@ -1,10 +1,14 @@
 # `LineCurveOptions`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 26, constructor 2, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 36 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -60,36 +64,36 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100442030` | `LineCurveOptions::GetLineCurveOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [251](../../../source-files/251-LineCurveOptions.cpp.md) |
-| `0x1004423d4` | `LineCurveOptions::LineCurveOptions(LineCurveOptions const&)` | constructor | none | `a1` **slots** | [251](../../../source-files/251-LineCurveOptions.cpp.md) |
-| `0x1004424b4` | `LineCurveOptions::operator=(LineCurveOptions const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [251](../../../source-files/251-LineCurveOptions.cpp.md) |
-| `0x100442588` | `LineCurveOptions::Load()` | method | `unknown_return_t` **slot** | none | [251](../../../source-files/251-LineCurveOptions.cpp.md) |
-| `0x1004425d0` | `LineCurveOptions::Reset()` | method | `unknown_return_t` **slot** | none | [251](../../../source-files/251-LineCurveOptions.cpp.md) |
-| `0x100442688` | `LineCurveOptions::Save() const` | method | `unknown_return_t` **slot** | none | [251](../../../source-files/251-LineCurveOptions.cpp.md) |
-| `0x1004426d8` | `LineCurveOptions::InitializeLibIOList() const` | method | `unknown_return_t` **slot** | none | [251](../../../source-files/251-LineCurveOptions.cpp.md) |
-| `0x1004428d0` | `LineCurveOptions::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [251](../../../source-files/251-LineCurveOptions.cpp.md) |
-| `0x10044295c` | `LineCurveOptions::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [251](../../../source-files/251-LineCurveOptions.cpp.md) |
-| `0x1004429e8` | `LineCurveOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [251](../../../source-files/251-LineCurveOptions.cpp.md) |
-| `0x100442b50` | `LineCurveOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [251](../../../source-files/251-LineCurveOptions.cpp.md) |
-| `0x100442d20` | `LineCurveOptions::SetRestLegerFrontLength(LineCurveOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [251](../../../source-files/251-LineCurveOptions.cpp.md) |
-| `0x100442d4c` | `LineCurveOptions::SetRestLegerBackLength(LineCurveOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [251](../../../source-files/251-LineCurveOptions.cpp.md) |
-| `0x100442d78` | `LineCurveOptions::SetBezierStep(LineCurveOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [251](../../../source-files/251-LineCurveOptions.cpp.md) |
-| `0x100442dc8` | `LineCurveOptions::SetEnclosureWidth(LineCurveOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [251](../../../source-files/251-LineCurveOptions.cpp.md) |
-| `0x100442df4` | `LineCurveOptions::SetRoundEnclosureCorners(LineCurveOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [251](../../../source-files/251-LineCurveOptions.cpp.md) |
-| `0x100442e00` | `LineCurveOptions::SetEnclosureCornerRadius(LineCurveOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [251](../../../source-files/251-LineCurveOptions.cpp.md) |
-| `0x100442e2c` | `LineCurveOptions::SetStaffLineWidth(LineCurveOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [251](../../../source-files/251-LineCurveOptions.cpp.md) |
-| `0x100442e58` | `LineCurveOptions::SetLegerLineWidth(LineCurveOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [251](../../../source-files/251-LineCurveOptions.cpp.md) |
-| `0x100442e84` | `LineCurveOptions::SetLegerFrontLength(LineCurveOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [251](../../../source-files/251-LineCurveOptions.cpp.md) |
-| `0x100442eb0` | `LineCurveOptions::SetLegerBackLength(LineCurveOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [251](../../../source-files/251-LineCurveOptions.cpp.md) |
-| `0x100442edc` | `LineCurveOptions::SetUlDepthPoints(LineCurveOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [251](../../../source-files/251-LineCurveOptions.cpp.md) |
-| `0x100442f28` | `LineCurveOptions::SetUlWidthPoints(LineCurveOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [251](../../../source-files/251-LineCurveOptions.cpp.md) |
-| `0x100442f74` | `LineCurveOptions::SetPathSlurTipWidth(LineCurveOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [251](../../../source-files/251-LineCurveOptions.cpp.md) |
-| `0x100442fc0` | `LineCurveOptions::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [251](../../../source-files/251-LineCurveOptions.cpp.md) |
-| `0x100443498` | `LineCurveOptions::CreateLineCurveOptions(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [251](../../../source-files/251-LineCurveOptions.cpp.md) |
-| `0x100443664` | `LineCurveOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [251](../../../source-files/251-LineCurveOptions.cpp.md) |
-| `0x100443734` | `LineCurveOptions::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [251](../../../source-files/251-LineCurveOptions.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100442030` | `LineCurveOptions::GetLineCurveOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [251](../../../source-files/251-LineCurveOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:251` |
+| `0x1004423d4` | `LineCurveOptions::LineCurveOptions(LineCurveOptions const&)` | constructor | none | `a1` **slots** | [251](../../../source-files/251-LineCurveOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:251` |
+| `0x1004424b4` | `LineCurveOptions::operator=(LineCurveOptions const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [251](../../../source-files/251-LineCurveOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:251` |
+| `0x100442588` | `LineCurveOptions::Load()` | method | `unknown_return_t` **slot** | none | [251](../../../source-files/251-LineCurveOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:251` |
+| `0x1004425d0` | `LineCurveOptions::Reset()` | method | `unknown_return_t` **slot** | none | [251](../../../source-files/251-LineCurveOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:251` |
+| `0x100442688` | `LineCurveOptions::Save() const` | method | `unknown_return_t` **slot** | none | [251](../../../source-files/251-LineCurveOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:251` |
+| `0x1004426d8` | `LineCurveOptions::InitializeLibIOList() const` | method | `unknown_return_t` **slot** | none | [251](../../../source-files/251-LineCurveOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:251` |
+| `0x1004428d0` | `LineCurveOptions::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [251](../../../source-files/251-LineCurveOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:251` |
+| `0x10044295c` | `LineCurveOptions::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [251](../../../source-files/251-LineCurveOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:251` |
+| `0x1004429e8` | `LineCurveOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [251](../../../source-files/251-LineCurveOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:251` |
+| `0x100442b50` | `LineCurveOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [251](../../../source-files/251-LineCurveOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:251` |
+| `0x100442d20` | `LineCurveOptions::SetRestLegerFrontLength(LineCurveOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [251](../../../source-files/251-LineCurveOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:251` |
+| `0x100442d4c` | `LineCurveOptions::SetRestLegerBackLength(LineCurveOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [251](../../../source-files/251-LineCurveOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:251` |
+| `0x100442d78` | `LineCurveOptions::SetBezierStep(LineCurveOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [251](../../../source-files/251-LineCurveOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:251` |
+| `0x100442dc8` | `LineCurveOptions::SetEnclosureWidth(LineCurveOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [251](../../../source-files/251-LineCurveOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:251` |
+| `0x100442df4` | `LineCurveOptions::SetRoundEnclosureCorners(LineCurveOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [251](../../../source-files/251-LineCurveOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:251` |
+| `0x100442e00` | `LineCurveOptions::SetEnclosureCornerRadius(LineCurveOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [251](../../../source-files/251-LineCurveOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:251` |
+| `0x100442e2c` | `LineCurveOptions::SetStaffLineWidth(LineCurveOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [251](../../../source-files/251-LineCurveOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:251` |
+| `0x100442e58` | `LineCurveOptions::SetLegerLineWidth(LineCurveOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [251](../../../source-files/251-LineCurveOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:251` |
+| `0x100442e84` | `LineCurveOptions::SetLegerFrontLength(LineCurveOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [251](../../../source-files/251-LineCurveOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:251` |
+| `0x100442eb0` | `LineCurveOptions::SetLegerBackLength(LineCurveOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [251](../../../source-files/251-LineCurveOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:251` |
+| `0x100442edc` | `LineCurveOptions::SetUlDepthPoints(LineCurveOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [251](../../../source-files/251-LineCurveOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:251` |
+| `0x100442f28` | `LineCurveOptions::SetUlWidthPoints(LineCurveOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [251](../../../source-files/251-LineCurveOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:251` |
+| `0x100442f74` | `LineCurveOptions::SetPathSlurTipWidth(LineCurveOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [251](../../../source-files/251-LineCurveOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:251` |
+| `0x100442fc0` | `LineCurveOptions::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [251](../../../source-files/251-LineCurveOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:251` |
+| `0x100443498` | `LineCurveOptions::CreateLineCurveOptions(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [251](../../../source-files/251-LineCurveOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:251` |
+| `0x100443664` | `LineCurveOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [251](../../../source-files/251-LineCurveOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:251` |
+| `0x100443734` | `LineCurveOptions::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [251](../../../source-files/251-LineCurveOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:251` |
 
 ## Static members
 

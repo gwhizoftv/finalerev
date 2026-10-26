@@ -1,10 +1,14 @@
 # `edlg::TextEditDialogController`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 14, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 169 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -37,23 +41,23 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1007d4f9c` | `edlg::TextEditDialogController::SetLyricWindowBindings()` | method | `unknown_return_t` **slot** | none | [476](../../source-files/476-FlagOptions.cpp.md) |
-| `0x1007d4fa0` | `edlg::TextEditDialogController::UpdateLyricTagAndNumber()` | method | `unknown_return_t` **slot** | none | [476](../../source-files/476-FlagOptions.cpp.md) |
-| `0x1007d5014` | `edlg::TextEditDialogController::SetLyricTypePopup()` | method | `unknown_return_t` **slot** | none | [476](../../source-files/476-FlagOptions.cpp.md) |
-| `0x1007d5074` | `edlg::TextEditDialogController::UpdateSelectionToCurrentLyric(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [476](../../source-files/476-FlagOptions.cpp.md) |
-| `0x1007d50b8` | `edlg::TextEditDialogController::InitLyricTypePopup()` | method | `unknown_return_t` **slot** | none | [476](../../source-files/476-FlagOptions.cpp.md) |
-| `0x1007d50bc` | `edlg::TextEditDialogController::LoadTextEditFrame()` | method | `unknown_return_t` **slot** | none | [476](../../source-files/476-FlagOptions.cpp.md) |
-| `0x1007d5130` | `edlg::TextEditDialogController::InitTextEditFrame(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [476](../../source-files/476-FlagOptions.cpp.md) |
-| `0x1007d5218` | `edlg::TextEditDialogController::DoesEditFrameHaveFocus()` | method | `unknown_return_t` **slot** | none | [476](../../source-files/476-FlagOptions.cpp.md) |
-| `0x1007d525c` | `edlg::TextEditDialogController::SetTextEditFocus()` | method | `unknown_return_t` **slot** | none | [476](../../source-files/476-FlagOptions.cpp.md) |
-| `0x1007d52c0` | `edlg::TextEditDialogController::ProcessSpinCycle(long)` | method | `unknown_return_t` **slot** | `a1` **slots** | [476](../../source-files/476-FlagOptions.cpp.md) |
-| `0x1007d53a0` | `edlg::TextEditDialogController::ProcessVScroll(long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [476](../../source-files/476-FlagOptions.cpp.md) |
-| `0x1007d53b0` | `edlg::TextEditDialogController::ProcessCommandID(long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [476](../../source-files/476-FlagOptions.cpp.md) |
-| `0x1007d5b4c` | `edlg::TextEditDialogController::VerifyRawTextID()` | method | `unknown_return_t` **slot** | none | [476](../../source-files/476-FlagOptions.cpp.md) |
-| `0x1007d5bec` | `edlg::TextEditDialogController::InitSpinControl(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [476](../../source-files/476-FlagOptions.cpp.md) |
-| `0x1007fbec0` | `edlg::TextEditDialogController::TextEditDialogController()` | constructor | none | none | [484](../../source-files/484-HhockSpecMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1007d4f9c` | `edlg::TextEditDialogController::SetLyricWindowBindings()` | method | `unknown_return_t` **slot** | none | [476](../../source-files/476-FlagOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:476` |
+| `0x1007d4fa0` | `edlg::TextEditDialogController::UpdateLyricTagAndNumber()` | method | `unknown_return_t` **slot** | none | [476](../../source-files/476-FlagOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:476` |
+| `0x1007d5014` | `edlg::TextEditDialogController::SetLyricTypePopup()` | method | `unknown_return_t` **slot** | none | [476](../../source-files/476-FlagOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:476` |
+| `0x1007d5074` | `edlg::TextEditDialogController::UpdateSelectionToCurrentLyric(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [476](../../source-files/476-FlagOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:476` |
+| `0x1007d50b8` | `edlg::TextEditDialogController::InitLyricTypePopup()` | method | `unknown_return_t` **slot** | none | [476](../../source-files/476-FlagOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:476` |
+| `0x1007d50bc` | `edlg::TextEditDialogController::LoadTextEditFrame()` | method | `unknown_return_t` **slot** | none | [476](../../source-files/476-FlagOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:476` |
+| `0x1007d5130` | `edlg::TextEditDialogController::InitTextEditFrame(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [476](../../source-files/476-FlagOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:476` |
+| `0x1007d5218` | `edlg::TextEditDialogController::DoesEditFrameHaveFocus()` | method | `unknown_return_t` **slot** | none | [476](../../source-files/476-FlagOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:476` |
+| `0x1007d525c` | `edlg::TextEditDialogController::SetTextEditFocus()` | method | `unknown_return_t` **slot** | none | [476](../../source-files/476-FlagOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:476` |
+| `0x1007d52c0` | `edlg::TextEditDialogController::ProcessSpinCycle(long)` | method | `unknown_return_t` **slot** | `a1` **slots** | [476](../../source-files/476-FlagOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:476` |
+| `0x1007d53a0` | `edlg::TextEditDialogController::ProcessVScroll(long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [476](../../source-files/476-FlagOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:476` |
+| `0x1007d53b0` | `edlg::TextEditDialogController::ProcessCommandID(long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [476](../../source-files/476-FlagOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:476` |
+| `0x1007d5b4c` | `edlg::TextEditDialogController::VerifyRawTextID()` | method | `unknown_return_t` **slot** | none | [476](../../source-files/476-FlagOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:476` |
+| `0x1007d5bec` | `edlg::TextEditDialogController::InitSpinControl(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [476](../../source-files/476-FlagOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:476` |
+| `0x1007fbec0` | `edlg::TextEditDialogController::TextEditDialogController()` | constructor | none | none | [484](../../source-files/484-HhockSpecMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:484` |
 
 <a id="header"></a>
 

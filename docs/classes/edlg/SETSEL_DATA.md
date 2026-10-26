@@ -1,10 +1,14 @@
 # `edlg::SETSEL_DATA`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class or namespace | qualified function 6 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 29 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -33,14 +37,14 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1006c4b74` | `edlg::SETSEL_DATA::FINREGION_to_SETSEL_REGION(FINREGION const&, edlg::SETSEL_REGION&)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [403](../../source-files/403-MMBOXES.CPP.md) |
-| `0x1006c4cd8` | `edlg::SETSEL_DATA::SETSEL_REGION_to_FINREGION(edlg::SETSEL_REGION const&, FINREGION&)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [403](../../source-files/403-MMBOXES.CPP.md) |
-| `0x1006c4dfc` | `edlg::SETSEL_DATA::EDUToBeat(int, unsigned short, short, short, bool*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [403](../../source-files/403-MMBOXES.CPP.md) |
-| `0x1006c4ea4` | `edlg::SETSEL_DATA::CountPointBeats(edlg::SETSEL_POINT const&)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [403](../../source-files/403-MMBOXES.CPP.md) |
-| `0x1006c4ef8` | `edlg::SETSEL_DATA::BeatToEDU(short, unsigned short, short, short)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [403](../../source-files/403-MMBOXES.CPP.md) |
-| `0x1006c4f70` | `edlg::SETSEL_DATA::FenceCheck(FINMUSICPOINT&)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [403](../../source-files/403-MMBOXES.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1006c4b74` | `edlg::SETSEL_DATA::FINREGION_to_SETSEL_REGION(FINREGION const&, edlg::SETSEL_REGION&)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [403](../../source-files/403-MMBOXES.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:403` |
+| `0x1006c4cd8` | `edlg::SETSEL_DATA::SETSEL_REGION_to_FINREGION(edlg::SETSEL_REGION const&, FINREGION&)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [403](../../source-files/403-MMBOXES.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:403` |
+| `0x1006c4dfc` | `edlg::SETSEL_DATA::EDUToBeat(int, unsigned short, short, short, bool*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [403](../../source-files/403-MMBOXES.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:403` |
+| `0x1006c4ea4` | `edlg::SETSEL_DATA::CountPointBeats(edlg::SETSEL_POINT const&)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [403](../../source-files/403-MMBOXES.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:403` |
+| `0x1006c4ef8` | `edlg::SETSEL_DATA::BeatToEDU(short, unsigned short, short, short)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [403](../../source-files/403-MMBOXES.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:403` |
+| `0x1006c4f70` | `edlg::SETSEL_DATA::FenceCheck(FINMUSICPOINT&)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [403](../../source-files/403-MMBOXES.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:403` |
 
 <a id="header"></a>
 

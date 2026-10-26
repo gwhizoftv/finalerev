@@ -1,5 +1,7 @@
 # fontoptionspage.cpp
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 193 of 635 · previous: [PercNoteTypeMenu.cpp](192-PercNoteTypeMenu.cpp.md) · next: [PlayDefsMarkup.cpp](194-PlayDefsMarkup.cpp.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 25 (25 names) |
 | Static initializer | `__GLOBAL__sub_I_fontoptionspage.cpp` at `0x100351634`, 596 bytes |
 | Types | static initializer 1, constructor 2, destructor 4, method 13, C++ function 1, C function 4 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 28 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 20, file-local 5 |
 | Main owners | `fcdlg::FCFontOptionsPage` 14, (unqualified) 6, `MachineIDServer` 3, `ParenAcciCharsManager` 2 |
 | Cold parts at the end of the code | 3 (108 bytes) |
@@ -22,43 +26,43 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x10035057c` | 152 | C++ function | hidden | `RegisterPerformanceLoggerCategoryAppGeneralLabels()` | — | none |
-| `0x100350614` | 428 | method | hidden | `MachineIDServer::GetMachineIDsFromNICs()` | — | none |
-| `0x1003507c0` | 4 | method | hidden | `MachineIDServer::GetMachineIDsFromVolumes()` | — | none |
-| `0x1003507c4` | 240 | method | hidden | `MachineIDServer::GetMachineIDsFromSystem()` | — | none |
-| `0x1003508b4` | 100 | constructor | hidden | `fcdlg::FCFontOptionsPage::FCFontOptionsPage()` | none (constructor) | none |
-| `0x100350918` | 4 | constructor | hidden | `fcdlg::FCFontOptionsPage::FCFontOptionsPage()` | none (constructor) | none |
-| `0x10035091c` | 4 | destructor | hidden | `fcdlg::FCFontOptionsPage::~FCFontOptionsPage()` | none (destructor) | none |
-| `0x100350920` | 20 | destructor | hidden | `fcdlg::FCFontOptionsPage::~FCFontOptionsPage()` | none (destructor) | none |
-| `0x100350934` | 4 | method | hidden | `fcdlg::FCFontOptionsPage::DoDataExchange(void*)` | — | 1. `void*` |
-| `0x100350938` | 112 | method | hidden | `fcdlg::FCFontOptionsPage::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
-| `0x1003509a8` | 728 | method | hidden | `fcdlg::FCFontOptionsPage::OnFontPopupChange()` | — | none |
-| `0x100350c80` | 392 | method | hidden | `fcdlg::FCFontOptionsPage::OnFontButtonClicked(unsigned int)` | — | 1. `unsigned int` |
-| `0x100350e08` | 8 | method | hidden | `fcdlg::FCFontOptionsPage::OnKillActive()` | — | none |
-| `0x100350e10` | 476 | method | hidden | `fcdlg::FCFontOptionsPage::OnOK()` | — | none |
-| `0x100350fec` | 52 | destructor | hidden | `ParenAcciCharsManager::~ParenAcciCharsManager()` | none (destructor) | none |
-| `0x100351020` | 320 | method | hidden | `fcdlg::FCFontOptionsPage::OnSetActive()` | — | none |
-| `0x100351160` | 8 | method | hidden | `fcdlg::FCFontOptionsPage::OnInitDialog()` | — | none |
-| `0x100351168` | 24 | method | hidden | `fcdlg::FCFontOptionsPage::LoadSettings()` | — | none |
-| `0x100351180` | 1,104 | method | hidden | `fcdlg::FCFontOptionsPage::DoSetDefaultMusicFontDlg()` | — | none |
-| `0x1003515d0` | 52 | destructor | hidden | `ParenAcciCharsManager::~ParenAcciCharsManager()` | none (destructor) | none |
-| `0x100351604` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
-| `0x100351614` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
-| `0x100351624` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
-| `0x10035162c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
-| `0x100351634` | 596 | static initializer | file-local | `__GLOBAL__sub_I_fontoptionspage.cpp` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10035057c` | 152 | C++ function | hidden | `RegisterPerformanceLoggerCategoryAppGeneralLabels()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:193` |
+| `0x100350614` | 428 | method | hidden | `MachineIDServer::GetMachineIDsFromNICs()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:193` |
+| `0x1003507c0` | 4 | method | hidden | `MachineIDServer::GetMachineIDsFromVolumes()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:193` |
+| `0x1003507c4` | 240 | method | hidden | `MachineIDServer::GetMachineIDsFromSystem()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:193` |
+| `0x1003508b4` | 100 | constructor | hidden | `fcdlg::FCFontOptionsPage::FCFontOptionsPage()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:193` |
+| `0x100350918` | 4 | constructor | hidden | `fcdlg::FCFontOptionsPage::FCFontOptionsPage()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:193` |
+| `0x10035091c` | 4 | destructor | hidden | `fcdlg::FCFontOptionsPage::~FCFontOptionsPage()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:193` |
+| `0x100350920` | 20 | destructor | hidden | `fcdlg::FCFontOptionsPage::~FCFontOptionsPage()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:193` |
+| `0x100350934` | 4 | method | hidden | `fcdlg::FCFontOptionsPage::DoDataExchange(void*)` | — | 1. `void*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:193` |
+| `0x100350938` | 112 | method | hidden | `fcdlg::FCFontOptionsPage::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:193` |
+| `0x1003509a8` | 728 | method | hidden | `fcdlg::FCFontOptionsPage::OnFontPopupChange()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:193` |
+| `0x100350c80` | 392 | method | hidden | `fcdlg::FCFontOptionsPage::OnFontButtonClicked(unsigned int)` | — | 1. `unsigned int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:193` |
+| `0x100350e08` | 8 | method | hidden | `fcdlg::FCFontOptionsPage::OnKillActive()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:193` |
+| `0x100350e10` | 476 | method | hidden | `fcdlg::FCFontOptionsPage::OnOK()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:193` |
+| `0x100350fec` | 52 | destructor | hidden | `ParenAcciCharsManager::~ParenAcciCharsManager()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:193` |
+| `0x100351020` | 320 | method | hidden | `fcdlg::FCFontOptionsPage::OnSetActive()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:193` |
+| `0x100351160` | 8 | method | hidden | `fcdlg::FCFontOptionsPage::OnInitDialog()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:193` |
+| `0x100351168` | 24 | method | hidden | `fcdlg::FCFontOptionsPage::LoadSettings()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:193` |
+| `0x100351180` | 1,104 | method | hidden | `fcdlg::FCFontOptionsPage::DoSetDefaultMusicFontDlg()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:193` |
+| `0x1003515d0` | 52 | destructor | hidden | `ParenAcciCharsManager::~ParenAcciCharsManager()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:193` |
+| `0x100351604` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:193` |
+| `0x100351614` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:193` |
+| `0x100351624` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:193` |
+| `0x10035162c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:193` |
+| `0x100351634` | 596 | static initializer | file-local | `__GLOBAL__sub_I_fontoptionspage.cpp` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:193` |
 
 ## Cold parts at the end of the code
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol and parent function |
-| --- | ---: | --- | --- | --- |
-| `0x100b0d814` | 36 | cold clone | file-local | `fcdlg::FCFontOptionsPage::OnOK() (.cold.1)`<br>part of `0x100350e10` |
-| `0x100b0d838` | 36 | cold clone | file-local | `fcdlg::FCFontOptionsPage::OnOK() (.cold.2)`<br>part of `0x100350e10` |
-| `0x100b0d85c` | 36 | cold clone | file-local | `fcdlg::FCFontOptionsPage::DoSetDefaultMusicFontDlg() (.cold.1)`<br>part of `0x100351180` |
+| Address | Size | Type | Linkage | Symbol and parent function | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100b0d814` | 36 | cold clone | file-local | `fcdlg::FCFontOptionsPage::OnOK() (.cold.1)`<br>part of `0x100350e10` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100350e10; range-inference:193` |
+| `0x100b0d838` | 36 | cold clone | file-local | `fcdlg::FCFontOptionsPage::OnOK() (.cold.2)`<br>part of `0x100350e10` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100350e10; range-inference:193` |
+| `0x100b0d85c` | 36 | cold clone | file-local | `fcdlg::FCFontOptionsPage::DoSetDefaultMusicFontDlg() (.cold.1)`<br>part of `0x100351180` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100351180; range-inference:193` |
 
 ## Data in binary order
 

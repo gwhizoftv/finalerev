@@ -1,5 +1,7 @@
 # DetailsMarkup.cpp
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 586 of 635 · previous: [ScoreManagerDlgMac.mm](585-ScoreManagerDlgMac.mm.md) · next: [AudioFileSchema.cpp](587-AudioFileSchema.cpp.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 7 (7 names) |
 | Static initializer | `__GLOBAL__sub_I_DetailsMarkup.cpp` at `0x1009d6bfc`, 2,068 bytes |
 | Types | static initializer 1, constructor 2, method 2, C++ function 1, library 1 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 7 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 5, file-local 2 |
 | Main owners | `DetailsMarkupWriter` 4, (unqualified) 2, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
@@ -22,15 +26,15 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x1009d5a78` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` |
-| `0x1009d5b14` | 3,812 | constructor | hidden | `DetailsMarkupWriter::DetailsMarkupWriter()` | none (constructor) | none |
-| `0x1009d69f8` | 4 | constructor | hidden | `DetailsMarkupWriter::DetailsMarkupWriter()` | none (constructor) | none |
-| `0x1009d69fc` | 184 | method | hidden | `DetailsMarkupWriter::WriteDetails(std::__1::basic_ofstream<char, std::__1::char_traits<char>>&)` | — | 1. `std::__1::basic_ofstream<char, std::__1::char_traits<char>>&` |
-| `0x1009d6ab4` | 224 | method | hidden | `DetailsMarkupWriter::StreamTag(short, std::__1::basic_ofstream<char, std::__1::char_traits<char>>&)` | — | 1. `short`<br>2. `std::__1::basic_ofstream<char, std::__1::char_traits<char>>&` |
-| `0x1009d6b94` | 104 | C++ function | hidden | `IsEntryDetailTag(short)` | — | 1. `short` |
-| `0x1009d6bfc` | 2,068 | static initializer | file-local | `__GLOBAL__sub_I_DetailsMarkup.cpp` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1009d5a78` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1009d5b14` | 3,812 | constructor | hidden | `DetailsMarkupWriter::DetailsMarkupWriter()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:586` |
+| `0x1009d69f8` | 4 | constructor | hidden | `DetailsMarkupWriter::DetailsMarkupWriter()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:586` |
+| `0x1009d69fc` | 184 | method | hidden | `DetailsMarkupWriter::WriteDetails(std::__1::basic_ofstream<char, std::__1::char_traits<char>>&)` | — | 1. `std::__1::basic_ofstream<char, std::__1::char_traits<char>>&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:586` |
+| `0x1009d6ab4` | 224 | method | hidden | `DetailsMarkupWriter::StreamTag(short, std::__1::basic_ofstream<char, std::__1::char_traits<char>>&)` | — | 1. `short`<br>2. `std::__1::basic_ofstream<char, std::__1::char_traits<char>>&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:586` |
+| `0x1009d6b94` | 104 | C++ function | hidden | `IsEntryDetailTag(short)` | — | 1. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:586` |
+| `0x1009d6bfc` | 2,068 | static initializer | file-local | `__GLOBAL__sub_I_DetailsMarkup.cpp` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:586` |
 
 ## Data in binary order
 

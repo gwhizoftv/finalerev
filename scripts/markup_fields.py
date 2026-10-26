@@ -4,8 +4,8 @@ Modes:
   --write            regenerate docs/ENIGMAXML-FIELDS.md, docs/enigmaxml-fields/ and the generated block of
                      docs/classes/annotations.tsv from the pinned binary (via scripts/finale-env.sh); then run
                      scripts/source_files.py --write so the class pages show the new annotations
-  --corpus           decode the issue-10 corpus with scripts/fixture-decode.swift and record the observed value
-                     ranges of every mapped tag in docs/enigmaxml-fields/corpus-ranges.tsv
+  --corpus           decode the issue-10 corpus with archive/swift/tools/fixture-decode.swift and record the value
+                     ranges observed for every mapped tag in docs/enigmaxml-fields/corpus-ranges.tsv
   --structure-only   hermetic: read the committed outputs back and check them; no binary or tools
   (default)          hermetic checks, then regenerate in memory and compare with the committed outputs
 
@@ -1765,9 +1765,9 @@ def corpus_ranges(fields):
     files = defaultdict(set)
     with tempfile.TemporaryDirectory() as tmp:
         decoder = Path(tmp) / "fixture-decode"
-        sources = sorted(str(p) for p in (ROOT / "app/Sources/MusxKit").glob("*.swift"))
+        sources = sorted(str(p) for p in (ROOT / "archive/swift/Sources/MusxKit").glob("*.swift"))
         subprocess.run(["xcrun", "swiftc", "-O", "-parse-as-library", "-o", str(decoder), *sources,
-                        str(ROOT / "scripts/fixture-decode.swift")], check=True, capture_output=True)
+                        str(ROOT / "archive/swift/tools/fixture-decode.swift")], check=True, capture_output=True)
         for n, copy in enumerate(copies):
             out = Path(tmp) / f"{n}.xml"
             done = subprocess.run([str(decoder), copy, str(out)], capture_output=True, timeout=60)

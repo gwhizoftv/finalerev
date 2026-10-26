@@ -1,10 +1,14 @@
 # `EntryPartFieldDetail`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 21 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 124 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -35,29 +39,29 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1002e1af8` | `EntryPartFieldDetail::LoadMask(EntryPartFieldDetail&, int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [156](../../../source-files/156-EntryPartFieldDetailMarkup.cpp.md) |
-| `0x1002e1b88` | `EntryPartFieldDetail::GetEntryPartFieldDetailSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [156](../../../source-files/156-EntryPartFieldDetailMarkup.cpp.md) |
-| `0x1002e1bf4` | `EntryPartFieldDetail::SetPosi(EntryPartFieldDetail&, EntryPartFieldDetail&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [156](../../../source-files/156-EntryPartFieldDetailMarkup.cpp.md) |
-| `0x1002e1c28` | `EntryPartFieldDetail::SetFreezeStem(EntryPartFieldDetail&, EntryPartFieldDetail&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [156](../../../source-files/156-EntryPartFieldDetailMarkup.cpp.md) |
-| `0x1002e1c54` | `EntryPartFieldDetail::SetUpStem(EntryPartFieldDetail&, EntryPartFieldDetail&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [156](../../../source-files/156-EntryPartFieldDetailMarkup.cpp.md) |
-| `0x1002e1c84` | `EntryPartFieldDetail::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [156](../../../source-files/156-EntryPartFieldDetailMarkup.cpp.md) |
-| `0x1002e1e14` | `EntryPartFieldDetail::CreateEntryPartFieldDetail(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [156](../../../source-files/156-EntryPartFieldDetailMarkup.cpp.md) |
-| `0x1002e1fb0` | `EntryPartFieldDetail::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [156](../../../source-files/156-EntryPartFieldDetailMarkup.cpp.md) |
-| `0x1002e2014` | `EntryPartFieldDetail::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, int, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [156](../../../source-files/156-EntryPartFieldDetailMarkup.cpp.md) |
-| `0x100a595f4` | `EntryPartFieldDetail::LoadEntryPartFieldDetailPart(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a59608` | `EntryPartFieldDetail::SweepAll(int&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a5966c` | `EntryPartFieldDetail::CreateDetailKey(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a59684` | `EntryPartFieldDetail::GetLinkState(int, EntryUnlinkableItems)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a59698` | `EntryPartFieldDetail::GetLinkState(int, short, EntryUnlinkableItems)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a59780` | `EntryPartFieldDetail::SetLinkState(int, SET_LINK_STATE, EntryUnlinkableItems)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a59798` | `EntryPartFieldDetail::SetLinkState(int, short, SET_LINK_STATE, EntryUnlinkableItems)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a5993c` | `EntryPartFieldDetail::Delete(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a5994c` | `EntryPartFieldDetail::MergeUnlinkedPartData(HENTRY&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a5995c` | `EntryPartFieldDetail::MergeUnlinkedPartData(HENTRY&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a59a98` | `EntryPartFieldDetail::ProcessLinkableDataForSave(HENTRY const&, bool, EntryUnlinkableItems)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a59ab0` | `EntryPartFieldDetail::ProcessLinkableDataForSave(HENTRY const&, short, bool, EntryUnlinkableItems)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1002e1af8` | `EntryPartFieldDetail::LoadMask(EntryPartFieldDetail&, int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [156](../../../source-files/156-EntryPartFieldDetailMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:156` |
+| `0x1002e1b88` | `EntryPartFieldDetail::GetEntryPartFieldDetailSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [156](../../../source-files/156-EntryPartFieldDetailMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:156` |
+| `0x1002e1bf4` | `EntryPartFieldDetail::SetPosi(EntryPartFieldDetail&, EntryPartFieldDetail&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [156](../../../source-files/156-EntryPartFieldDetailMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:156` |
+| `0x1002e1c28` | `EntryPartFieldDetail::SetFreezeStem(EntryPartFieldDetail&, EntryPartFieldDetail&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [156](../../../source-files/156-EntryPartFieldDetailMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:156` |
+| `0x1002e1c54` | `EntryPartFieldDetail::SetUpStem(EntryPartFieldDetail&, EntryPartFieldDetail&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [156](../../../source-files/156-EntryPartFieldDetailMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:156` |
+| `0x1002e1c84` | `EntryPartFieldDetail::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [156](../../../source-files/156-EntryPartFieldDetailMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:156` |
+| `0x1002e1e14` | `EntryPartFieldDetail::CreateEntryPartFieldDetail(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [156](../../../source-files/156-EntryPartFieldDetailMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:156` |
+| `0x1002e1fb0` | `EntryPartFieldDetail::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [156](../../../source-files/156-EntryPartFieldDetailMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:156` |
+| `0x1002e2014` | `EntryPartFieldDetail::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, int, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [156](../../../source-files/156-EntryPartFieldDetailMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:156` |
+| `0x100a595f4` | `EntryPartFieldDetail::LoadEntryPartFieldDetailPart(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a59608` | `EntryPartFieldDetail::SweepAll(int&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a5966c` | `EntryPartFieldDetail::CreateDetailKey(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a59684` | `EntryPartFieldDetail::GetLinkState(int, EntryUnlinkableItems)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a59698` | `EntryPartFieldDetail::GetLinkState(int, short, EntryUnlinkableItems)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a59780` | `EntryPartFieldDetail::SetLinkState(int, SET_LINK_STATE, EntryUnlinkableItems)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a59798` | `EntryPartFieldDetail::SetLinkState(int, short, SET_LINK_STATE, EntryUnlinkableItems)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a5993c` | `EntryPartFieldDetail::Delete(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a5994c` | `EntryPartFieldDetail::MergeUnlinkedPartData(HENTRY&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a5995c` | `EntryPartFieldDetail::MergeUnlinkedPartData(HENTRY&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a59a98` | `EntryPartFieldDetail::ProcessLinkableDataForSave(HENTRY const&, bool, EntryUnlinkableItems)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a59ab0` | `EntryPartFieldDetail::ProcessLinkableDataForSave(HENTRY const&, short, bool, EntryUnlinkableItems)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
 
 ## Static members
 

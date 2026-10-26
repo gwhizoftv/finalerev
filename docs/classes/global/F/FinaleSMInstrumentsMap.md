@@ -1,10 +1,14 @@
 # `FinaleSMInstrumentsMap`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 6, destructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 24 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -26,15 +30,15 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100ad90a0` | `FinaleSMInstrumentsMap::GetSMInstrumentNameFromSMInstrumentID(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [635](../../../source-files/635-after-last-initializer.md) |
-| `0x100ad91a0` | `FinaleSMInstrumentsMap::BuildInstrumentsMap()` | method | `unknown_return_t` **slot** | none | [635](../../../source-files/635-after-last-initializer.md) |
-| `0x100ad9540` | `FinaleSMInstrumentsMap::GetSMInstrumentIDFromSMInstrumentName(FinUString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [635](../../../source-files/635-after-last-initializer.md) |
-| `0x100ad9634` | `FinaleSMInstrumentsMap::GetSMInstrumentIDFromFinaleInstrumentUUID(boost::uuids::uuid const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [635](../../../source-files/635-after-last-initializer.md) |
-| `0x100ad96f0` | `FinaleSMInstrumentsMap::GetAllUniqueSMInstruments()` | method | `unknown_return_t` **slot** | none | [635](../../../source-files/635-after-last-initializer.md) |
-| `0x100adb228` | `FinaleSMInstrumentsMap::GetInstance()` | method | `unknown_return_t` **slot** | none | [635](../../../source-files/635-after-last-initializer.md) |
-| `0x100adb29c` | `FinaleSMInstrumentsMap::~FinaleSMInstrumentsMap()` | destructor | none | none | [635](../../../source-files/635-after-last-initializer.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100ad90a0` | `FinaleSMInstrumentsMap::GetSMInstrumentNameFromSMInstrumentID(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [635](../../../source-files/635-after-last-initializer.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:635` |
+| `0x100ad91a0` | `FinaleSMInstrumentsMap::BuildInstrumentsMap()` | method | `unknown_return_t` **slot** | none | [635](../../../source-files/635-after-last-initializer.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:635` |
+| `0x100ad9540` | `FinaleSMInstrumentsMap::GetSMInstrumentIDFromSMInstrumentName(FinUString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [635](../../../source-files/635-after-last-initializer.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:635` |
+| `0x100ad9634` | `FinaleSMInstrumentsMap::GetSMInstrumentIDFromFinaleInstrumentUUID(boost::uuids::uuid const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [635](../../../source-files/635-after-last-initializer.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:635` |
+| `0x100ad96f0` | `FinaleSMInstrumentsMap::GetAllUniqueSMInstruments()` | method | `unknown_return_t` **slot** | none | [635](../../../source-files/635-after-last-initializer.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:635` |
+| `0x100adb228` | `FinaleSMInstrumentsMap::GetInstance()` | method | `unknown_return_t` **slot** | none | [635](../../../source-files/635-after-last-initializer.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:635` |
+| `0x100adb29c` | `FinaleSMInstrumentsMap::~FinaleSMInstrumentsMap()` | destructor | none | none | [635](../../../source-files/635-after-last-initializer.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:635` |
 
 <a id="header"></a>
 

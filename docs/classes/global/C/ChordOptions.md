@@ -1,10 +1,14 @@
 # `ChordOptions`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 32, constructor 2, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 34 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -67,42 +71,42 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1001fd76c` | `ChordOptions::ChordOptions(ChordOptions const&)` | constructor | none | `a1` **slots** | [117](../../../source-files/117-ChordOptions.cpp.md) |
-| `0x1001fd8fc` | `ChordOptions::SetFretPercent(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [117](../../../source-files/117-ChordOptions.cpp.md) |
-| `0x1001fd974` | `ChordOptions::GetFretPercent() const` | method | `unknown_return_t` **slot** | none | [117](../../../source-files/117-ChordOptions.cpp.md) |
-| `0x1001fd98c` | `ChordOptions::SetChordPercent(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [117](../../../source-files/117-ChordOptions.cpp.md) |
-| `0x1001fda04` | `ChordOptions::GetChordPercent() const` | method | `unknown_return_t` **slot** | none | [117](../../../source-files/117-ChordOptions.cpp.md) |
-| `0x1001fda30` | `ChordOptions::operator=(ChordOptions const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [117](../../../source-files/117-ChordOptions.cpp.md) |
-| `0x1001fdbb4` | `ChordOptions::GetChordOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [117](../../../source-files/117-ChordOptions.cpp.md) |
-| `0x1001fdbf8` | `ChordOptions::SetFretPercent(ChordOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [117](../../../source-files/117-ChordOptions.cpp.md) |
-| `0x1001fdc9c` | `ChordOptions::SetChordPercent(ChordOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [117](../../../source-files/117-ChordOptions.cpp.md) |
-| `0x1001fdd40` | `ChordOptions::SetChordSharpLift(ChordOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [117](../../../source-files/117-ChordOptions.cpp.md) |
-| `0x1001fdd6c` | `ChordOptions::SetChordFlatLift(ChordOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [117](../../../source-files/117-ChordOptions.cpp.md) |
-| `0x1001fdd98` | `ChordOptions::SetChordNaturalLift(ChordOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [117](../../../source-files/117-ChordOptions.cpp.md) |
-| `0x1001fddc4` | `ChordOptions::SetFretStyleID(ChordOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [117](../../../source-files/117-ChordOptions.cpp.md) |
-| `0x1001fddf0` | `ChordOptions::SetFretInstID(ChordOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [117](../../../source-files/117-ChordOptions.cpp.md) |
-| `0x1001fde1c` | `ChordOptions::SetChordAlignment(ChordOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [117](../../../source-files/117-ChordOptions.cpp.md) |
-| `0x1001fde8c` | `ChordOptions::SetChordStyle(ChordOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [117](../../../source-files/117-ChordOptions.cpp.md) |
-| `0x1001fdefc` | `ChordOptions::SetShowFretboards(ChordOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [117](../../../source-files/117-ChordOptions.cpp.md) |
-| `0x1001fdf08` | `ChordOptions::SetUseFretFont(ChordOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [117](../../../source-files/117-ChordOptions.cpp.md) |
-| `0x1001fdf14` | `ChordOptions::SetMultiFretItemsPerStr(ChordOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [117](../../../source-files/117-ChordOptions.cpp.md) |
-| `0x1001fdf20` | `ChordOptions::SetItalicizeCapoChords(ChordOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [117](../../../source-files/117-ChordOptions.cpp.md) |
-| `0x1001fdf2c` | `ChordOptions::SetUseSimpleChordSpelling(ChordOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [117](../../../source-files/117-ChordOptions.cpp.md) |
-| `0x1001fdf38` | `ChordOptions::SetChordPlayback(ChordOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [117](../../../source-files/117-ChordOptions.cpp.md) |
-| `0x1001fdf44` | `ChordOptions::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [117](../../../source-files/117-ChordOptions.cpp.md) |
-| `0x1001fe250` | `ChordOptions::CreateChordOptions(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [117](../../../source-files/117-ChordOptions.cpp.md) |
-| `0x1001fe47c` | `ChordOptions::Load()` | method | `unknown_return_t` **slot** | none | [117](../../../source-files/117-ChordOptions.cpp.md) |
-| `0x1001fe4c4` | `ChordOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [117](../../../source-files/117-ChordOptions.cpp.md) |
-| `0x1001fe594` | `ChordOptions::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [117](../../../source-files/117-ChordOptions.cpp.md) |
-| `0x1001fe7d8` | `ChordOptions::Reset()` | method | `unknown_return_t` **slot** | none | [117](../../../source-files/117-ChordOptions.cpp.md) |
-| `0x1001fe858` | `ChordOptions::Save() const` | method | `unknown_return_t` **slot** | none | [117](../../../source-files/117-ChordOptions.cpp.md) |
-| `0x1001fe8a8` | `ChordOptions::InitializeLibIOList() const` | method | `unknown_return_t` **slot** | none | [117](../../../source-files/117-ChordOptions.cpp.md) |
-| `0x1001feacc` | `ChordOptions::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [117](../../../source-files/117-ChordOptions.cpp.md) |
-| `0x1001feb58` | `ChordOptions::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [117](../../../source-files/117-ChordOptions.cpp.md) |
-| `0x1001febe4` | `ChordOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [117](../../../source-files/117-ChordOptions.cpp.md) |
-| `0x1001fee5c` | `ChordOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [117](../../../source-files/117-ChordOptions.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1001fd76c` | `ChordOptions::ChordOptions(ChordOptions const&)` | constructor | none | `a1` **slots** | [117](../../../source-files/117-ChordOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:117` |
+| `0x1001fd8fc` | `ChordOptions::SetFretPercent(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [117](../../../source-files/117-ChordOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:117` |
+| `0x1001fd974` | `ChordOptions::GetFretPercent() const` | method | `unknown_return_t` **slot** | none | [117](../../../source-files/117-ChordOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:117` |
+| `0x1001fd98c` | `ChordOptions::SetChordPercent(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [117](../../../source-files/117-ChordOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:117` |
+| `0x1001fda04` | `ChordOptions::GetChordPercent() const` | method | `unknown_return_t` **slot** | none | [117](../../../source-files/117-ChordOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:117` |
+| `0x1001fda30` | `ChordOptions::operator=(ChordOptions const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [117](../../../source-files/117-ChordOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:117` |
+| `0x1001fdbb4` | `ChordOptions::GetChordOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [117](../../../source-files/117-ChordOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:117` |
+| `0x1001fdbf8` | `ChordOptions::SetFretPercent(ChordOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [117](../../../source-files/117-ChordOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:117` |
+| `0x1001fdc9c` | `ChordOptions::SetChordPercent(ChordOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [117](../../../source-files/117-ChordOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:117` |
+| `0x1001fdd40` | `ChordOptions::SetChordSharpLift(ChordOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [117](../../../source-files/117-ChordOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:117` |
+| `0x1001fdd6c` | `ChordOptions::SetChordFlatLift(ChordOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [117](../../../source-files/117-ChordOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:117` |
+| `0x1001fdd98` | `ChordOptions::SetChordNaturalLift(ChordOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [117](../../../source-files/117-ChordOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:117` |
+| `0x1001fddc4` | `ChordOptions::SetFretStyleID(ChordOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [117](../../../source-files/117-ChordOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:117` |
+| `0x1001fddf0` | `ChordOptions::SetFretInstID(ChordOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [117](../../../source-files/117-ChordOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:117` |
+| `0x1001fde1c` | `ChordOptions::SetChordAlignment(ChordOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [117](../../../source-files/117-ChordOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:117` |
+| `0x1001fde8c` | `ChordOptions::SetChordStyle(ChordOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [117](../../../source-files/117-ChordOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:117` |
+| `0x1001fdefc` | `ChordOptions::SetShowFretboards(ChordOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [117](../../../source-files/117-ChordOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:117` |
+| `0x1001fdf08` | `ChordOptions::SetUseFretFont(ChordOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [117](../../../source-files/117-ChordOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:117` |
+| `0x1001fdf14` | `ChordOptions::SetMultiFretItemsPerStr(ChordOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [117](../../../source-files/117-ChordOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:117` |
+| `0x1001fdf20` | `ChordOptions::SetItalicizeCapoChords(ChordOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [117](../../../source-files/117-ChordOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:117` |
+| `0x1001fdf2c` | `ChordOptions::SetUseSimpleChordSpelling(ChordOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [117](../../../source-files/117-ChordOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:117` |
+| `0x1001fdf38` | `ChordOptions::SetChordPlayback(ChordOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [117](../../../source-files/117-ChordOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:117` |
+| `0x1001fdf44` | `ChordOptions::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [117](../../../source-files/117-ChordOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:117` |
+| `0x1001fe250` | `ChordOptions::CreateChordOptions(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [117](../../../source-files/117-ChordOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:117` |
+| `0x1001fe47c` | `ChordOptions::Load()` | method | `unknown_return_t` **slot** | none | [117](../../../source-files/117-ChordOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:117` |
+| `0x1001fe4c4` | `ChordOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [117](../../../source-files/117-ChordOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:117` |
+| `0x1001fe594` | `ChordOptions::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [117](../../../source-files/117-ChordOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:117` |
+| `0x1001fe7d8` | `ChordOptions::Reset()` | method | `unknown_return_t` **slot** | none | [117](../../../source-files/117-ChordOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:117` |
+| `0x1001fe858` | `ChordOptions::Save() const` | method | `unknown_return_t` **slot** | none | [117](../../../source-files/117-ChordOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:117` |
+| `0x1001fe8a8` | `ChordOptions::InitializeLibIOList() const` | method | `unknown_return_t` **slot** | none | [117](../../../source-files/117-ChordOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:117` |
+| `0x1001feacc` | `ChordOptions::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [117](../../../source-files/117-ChordOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:117` |
+| `0x1001feb58` | `ChordOptions::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [117](../../../source-files/117-ChordOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:117` |
+| `0x1001febe4` | `ChordOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [117](../../../source-files/117-ChordOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:117` |
+| `0x1001fee5c` | `ChordOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [117](../../../source-files/117-ChordOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:117` |
 
 ## Static members
 

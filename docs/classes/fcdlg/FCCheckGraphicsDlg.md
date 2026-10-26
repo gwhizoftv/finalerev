@@ -1,10 +1,14 @@
 # `fcdlg::FCCheckGraphicsDlg`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 11, constructor 2, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 161 bytes | |
 | Polymorphic | yes: vtable `0x10290a6f0`, 75 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinaleDialog` (public) | typeinfo |
@@ -105,21 +109,21 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100940394` | `fcdlg::FCCheckGraphicsDlg::FCCheckGraphicsDlg(EWND)` | constructor | none | `a1` **slots** | [560](../../source-files/560-DocumentOptions.cpp.md) |
-| `0x10094040c` | `fcdlg::FCCheckGraphicsDlg::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../source-files/560-DocumentOptions.cpp.md) |
-| `0x100940410` | `fcdlg::FCCheckGraphicsDlg::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [560](../../source-files/560-DocumentOptions.cpp.md) |
-| `0x100940558` | `fcdlg::FCCheckGraphicsDlg::OnAttributes()` | method | `unknown_return_t` **slot** | none | [560](../../source-files/560-DocumentOptions.cpp.md) |
-| `0x1009405c0` | `fcdlg::FCCheckGraphicsDlg::OnSelectGraphic()` | method | `unknown_return_t` **slot** | none | [560](../../source-files/560-DocumentOptions.cpp.md) |
-| `0x100940628` | `fcdlg::FCCheckGraphicsDlg::OnLinkToFile()` | method | `unknown_return_t` **slot** | none | [560](../../source-files/560-DocumentOptions.cpp.md) |
-| `0x1009406a0` | `fcdlg::FCCheckGraphicsDlg::OnEmbedAll()` | method | `unknown_return_t` **slot** | none | [560](../../source-files/560-DocumentOptions.cpp.md) |
-| `0x1009407dc` | `fcdlg::FCCheckGraphicsDlg::UpdateControls(bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [560](../../source-files/560-DocumentOptions.cpp.md) |
-| `0x100941468` | `fcdlg::FCCheckGraphicsDlg::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [560](../../source-files/560-DocumentOptions.cpp.md) |
-| `0x10094157c` | `fcdlg::FCCheckGraphicsDlg::OnOK()` | method | `unknown_return_t` **slot** | none | [560](../../source-files/560-DocumentOptions.cpp.md) |
-| `0x1009415f0` | `fcdlg::FCCheckGraphicsDlg::OnCancel()` | method | `unknown_return_t` **slot** | none | [560](../../source-files/560-DocumentOptions.cpp.md) |
-| `0x100941664` | `fcdlg::FCCheckGraphicsDlg::~FCCheckGraphicsDlg()` | destructor | none | none | [560](../../source-files/560-DocumentOptions.cpp.md) |
-| `0x10097b98c` | `fcdlg::FCCheckGraphicsDlg::ScanGraphics(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [566](../../source-files/566-XSELGRP.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100940394` | `fcdlg::FCCheckGraphicsDlg::FCCheckGraphicsDlg(EWND)` | constructor | none | `a1` **slots** | [560](../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x10094040c` | `fcdlg::FCCheckGraphicsDlg::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [560](../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x100940410` | `fcdlg::FCCheckGraphicsDlg::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [560](../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x100940558` | `fcdlg::FCCheckGraphicsDlg::OnAttributes()` | method | `unknown_return_t` **slot** | none | [560](../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x1009405c0` | `fcdlg::FCCheckGraphicsDlg::OnSelectGraphic()` | method | `unknown_return_t` **slot** | none | [560](../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x100940628` | `fcdlg::FCCheckGraphicsDlg::OnLinkToFile()` | method | `unknown_return_t` **slot** | none | [560](../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x1009406a0` | `fcdlg::FCCheckGraphicsDlg::OnEmbedAll()` | method | `unknown_return_t` **slot** | none | [560](../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x1009407dc` | `fcdlg::FCCheckGraphicsDlg::UpdateControls(bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [560](../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x100941468` | `fcdlg::FCCheckGraphicsDlg::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [560](../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x10094157c` | `fcdlg::FCCheckGraphicsDlg::OnOK()` | method | `unknown_return_t` **slot** | none | [560](../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x1009415f0` | `fcdlg::FCCheckGraphicsDlg::OnCancel()` | method | `unknown_return_t` **slot** | none | [560](../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x100941664` | `fcdlg::FCCheckGraphicsDlg::~FCCheckGraphicsDlg()` | destructor | none | none | [560](../../source-files/560-DocumentOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:560` |
+| `0x10097b98c` | `fcdlg::FCCheckGraphicsDlg::ScanGraphics(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [566](../../source-files/566-XSELGRP.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:566` |
 
 <a id="header"></a>
 

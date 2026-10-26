@@ -1,10 +1,14 @@
 # `FloatKeyTime`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 39, constructor 2, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 114 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -52,49 +56,49 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1007772e4` | `FloatKeyTime::GetFloatKeyTimeSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [451](../../../source-files/451-FloatsMarkup.cpp.md) |
-| `0x100777328` | `FloatKeyTime::SetKey(FloatKeyTime&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [451](../../../source-files/451-FloatsMarkup.cpp.md) |
-| `0x100777368` | `FloatKeyTime::SetKeySig(FloatKeyTime&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [451](../../../source-files/451-FloatsMarkup.cpp.md) |
-| `0x100777370` | `FloatKeyTime::SetBeats(FloatKeyTime&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [451](../../../source-files/451-FloatsMarkup.cpp.md) |
-| `0x10077739c` | `FloatKeyTime::SetDivBeat(FloatKeyTime&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [451](../../../source-files/451-FloatsMarkup.cpp.md) |
-| `0x1007773c8` | `FloatKeyTime::SetDispBeats(FloatKeyTime&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [451](../../../source-files/451-FloatsMarkup.cpp.md) |
-| `0x1007773f4` | `FloatKeyTime::SetDispDivBeat(FloatKeyTime&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [451](../../../source-files/451-FloatsMarkup.cpp.md) |
-| `0x100777420` | `FloatKeyTime::SetDisplayAltNumTsig(FloatKeyTime&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [451](../../../source-files/451-FloatsMarkup.cpp.md) |
-| `0x100777430` | `FloatKeyTime::SetDisplayAltDenTsig(FloatKeyTime&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [451](../../../source-files/451-FloatsMarkup.cpp.md) |
-| `0x100777440` | `FloatKeyTime::SetDisplayAbbrvTime(FloatKeyTime&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [451](../../../source-files/451-FloatsMarkup.cpp.md) |
-| `0x100777450` | `FloatKeyTime::SetAltDenTsig(FloatKeyTime&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [451](../../../source-files/451-FloatsMarkup.cpp.md) |
-| `0x100777460` | `FloatKeyTime::SetAltNumTsig(FloatKeyTime&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [451](../../../source-files/451-FloatsMarkup.cpp.md) |
-| `0x100777470` | `FloatKeyTime::SetHasDispTime(FloatKeyTime&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [451](../../../source-files/451-FloatsMarkup.cpp.md) |
-| `0x100777480` | `FloatKeyTime::SetHasTime(FloatKeyTime&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [451](../../../source-files/451-FloatsMarkup.cpp.md) |
-| `0x100777490` | `FloatKeyTime::SetHasKey(FloatKeyTime&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [451](../../../source-files/451-FloatsMarkup.cpp.md) |
-| `0x1007774a0` | `FloatKeyTime::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [451](../../../source-files/451-FloatsMarkup.cpp.md) |
-| `0x1007779cc` | `FloatKeyTime::CreateFloatKeyTime(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [451](../../../source-files/451-FloatsMarkup.cpp.md) |
-| `0x100777af0` | `FloatKeyTime::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [451](../../../source-files/451-FloatsMarkup.cpp.md) |
-| `0x100777b44` | `FloatKeyTime::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [451](../../../source-files/451-FloatsMarkup.cpp.md) |
-| `0x100a88488` | `FloatKeyTime::FloatKeyTime(FloatKeyTime const&)` | constructor | none | `a1` **slots** | [616](../../../source-files/616-USTROTS.CPP.md) |
-| `0x100a88574` | `FloatKeyTime::GetTimeSig(TIMESIG&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [616](../../../source-files/616-USTROTS.CPP.md) |
-| `0x100a885b8` | `FloatKeyTime::SetTimeSig(TIMESIG const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [616](../../../source-files/616-USTROTS.CPP.md) |
-| `0x100a885f8` | `FloatKeyTime::GetDispTimeSig(TIMESIG&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [616](../../../source-files/616-USTROTS.CPP.md) |
-| `0x100a8863c` | `FloatKeyTime::SetDispTimeSig(TIMESIG const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [616](../../../source-files/616-USTROTS.CPP.md) |
-| `0x100a886a0` | `FloatKeyTime::LoadFloatKeyTime(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [616](../../../source-files/616-USTROTS.CPP.md) |
-| `0x100a8870c` | `FloatKeyTime::operator=(FloatKeyTime const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [616](../../../source-files/616-USTROTS.CPP.md) |
-| `0x100a887f4` | `FloatKeyTime::SaveFloatKeyTime(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [616](../../../source-files/616-USTROTS.CPP.md) |
-| `0x100a88810` | `FloatKeyTime::GetTimeSig() const` | method | `unknown_return_t` **slot** | none | [616](../../../source-files/616-USTROTS.CPP.md) |
-| `0x100a88854` | `FloatKeyTime::DeleteTimeSig()` | method | `unknown_return_t` **slot** | none | [616](../../../source-files/616-USTROTS.CPP.md) |
-| `0x100a888cc` | `FloatKeyTime::DeleteDispTimeSig()` | method | `unknown_return_t` **slot** | none | [616](../../../source-files/616-USTROTS.CPP.md) |
-| `0x100a88914` | `FloatKeyTime::SweepFloatKeyTime(short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [616](../../../source-files/616-USTROTS.CPP.md) |
-| `0x100a88988` | `FloatKeyTime::SweepFloatKeyTimeBack(short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [616](../../../source-files/616-USTROTS.CPP.md) |
-| `0x100a889fc` | `FloatKeyTime::DeleteFloatKeyTime(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [616](../../../source-files/616-USTROTS.CPP.md) |
-| `0x100a88a18` | `FloatKeyTime::ExistFloatKeyTime(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [616](../../../source-files/616-USTROTS.CPP.md) |
-| `0x100a88a30` | `FloatKeyTime::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [616](../../../source-files/616-USTROTS.CPP.md) |
-| `0x100a88a78` | `FloatKeyTime::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [616](../../../source-files/616-USTROTS.CPP.md) |
-| `0x100a88c88` | `FloatKeyTime::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [616](../../../source-files/616-USTROTS.CPP.md) |
-| `0x100a88e24` | `FloatKeyTime::FX_CreateEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [616](../../../source-files/616-USTROTS.CPP.md) |
-| `0x100a88e68` | `FloatKeyTime::FX_DeleteEData(EDataID const&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [616](../../../source-files/616-USTROTS.CPP.md) |
-| `0x100a88e94` | `FloatKeyTime::FX_PreviousEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [616](../../../source-files/616-USTROTS.CPP.md) |
-| `0x100a88f20` | `FloatKeyTime::FX_NextEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [616](../../../source-files/616-USTROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1007772e4` | `FloatKeyTime::GetFloatKeyTimeSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [451](../../../source-files/451-FloatsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:451` |
+| `0x100777328` | `FloatKeyTime::SetKey(FloatKeyTime&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [451](../../../source-files/451-FloatsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:451` |
+| `0x100777368` | `FloatKeyTime::SetKeySig(FloatKeyTime&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [451](../../../source-files/451-FloatsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:451` |
+| `0x100777370` | `FloatKeyTime::SetBeats(FloatKeyTime&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [451](../../../source-files/451-FloatsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:451` |
+| `0x10077739c` | `FloatKeyTime::SetDivBeat(FloatKeyTime&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [451](../../../source-files/451-FloatsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:451` |
+| `0x1007773c8` | `FloatKeyTime::SetDispBeats(FloatKeyTime&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [451](../../../source-files/451-FloatsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:451` |
+| `0x1007773f4` | `FloatKeyTime::SetDispDivBeat(FloatKeyTime&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [451](../../../source-files/451-FloatsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:451` |
+| `0x100777420` | `FloatKeyTime::SetDisplayAltNumTsig(FloatKeyTime&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [451](../../../source-files/451-FloatsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:451` |
+| `0x100777430` | `FloatKeyTime::SetDisplayAltDenTsig(FloatKeyTime&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [451](../../../source-files/451-FloatsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:451` |
+| `0x100777440` | `FloatKeyTime::SetDisplayAbbrvTime(FloatKeyTime&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [451](../../../source-files/451-FloatsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:451` |
+| `0x100777450` | `FloatKeyTime::SetAltDenTsig(FloatKeyTime&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [451](../../../source-files/451-FloatsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:451` |
+| `0x100777460` | `FloatKeyTime::SetAltNumTsig(FloatKeyTime&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [451](../../../source-files/451-FloatsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:451` |
+| `0x100777470` | `FloatKeyTime::SetHasDispTime(FloatKeyTime&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [451](../../../source-files/451-FloatsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:451` |
+| `0x100777480` | `FloatKeyTime::SetHasTime(FloatKeyTime&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [451](../../../source-files/451-FloatsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:451` |
+| `0x100777490` | `FloatKeyTime::SetHasKey(FloatKeyTime&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [451](../../../source-files/451-FloatsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:451` |
+| `0x1007774a0` | `FloatKeyTime::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [451](../../../source-files/451-FloatsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:451` |
+| `0x1007779cc` | `FloatKeyTime::CreateFloatKeyTime(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [451](../../../source-files/451-FloatsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:451` |
+| `0x100777af0` | `FloatKeyTime::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [451](../../../source-files/451-FloatsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:451` |
+| `0x100777b44` | `FloatKeyTime::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [451](../../../source-files/451-FloatsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:451` |
+| `0x100a88488` | `FloatKeyTime::FloatKeyTime(FloatKeyTime const&)` | constructor | none | `a1` **slots** | [616](../../../source-files/616-USTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:616` |
+| `0x100a88574` | `FloatKeyTime::GetTimeSig(TIMESIG&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [616](../../../source-files/616-USTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:616` |
+| `0x100a885b8` | `FloatKeyTime::SetTimeSig(TIMESIG const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [616](../../../source-files/616-USTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:616` |
+| `0x100a885f8` | `FloatKeyTime::GetDispTimeSig(TIMESIG&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [616](../../../source-files/616-USTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:616` |
+| `0x100a8863c` | `FloatKeyTime::SetDispTimeSig(TIMESIG const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [616](../../../source-files/616-USTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:616` |
+| `0x100a886a0` | `FloatKeyTime::LoadFloatKeyTime(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [616](../../../source-files/616-USTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:616` |
+| `0x100a8870c` | `FloatKeyTime::operator=(FloatKeyTime const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [616](../../../source-files/616-USTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:616` |
+| `0x100a887f4` | `FloatKeyTime::SaveFloatKeyTime(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [616](../../../source-files/616-USTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:616` |
+| `0x100a88810` | `FloatKeyTime::GetTimeSig() const` | method | `unknown_return_t` **slot** | none | [616](../../../source-files/616-USTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:616` |
+| `0x100a88854` | `FloatKeyTime::DeleteTimeSig()` | method | `unknown_return_t` **slot** | none | [616](../../../source-files/616-USTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:616` |
+| `0x100a888cc` | `FloatKeyTime::DeleteDispTimeSig()` | method | `unknown_return_t` **slot** | none | [616](../../../source-files/616-USTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:616` |
+| `0x100a88914` | `FloatKeyTime::SweepFloatKeyTime(short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [616](../../../source-files/616-USTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:616` |
+| `0x100a88988` | `FloatKeyTime::SweepFloatKeyTimeBack(short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [616](../../../source-files/616-USTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:616` |
+| `0x100a889fc` | `FloatKeyTime::DeleteFloatKeyTime(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [616](../../../source-files/616-USTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:616` |
+| `0x100a88a18` | `FloatKeyTime::ExistFloatKeyTime(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [616](../../../source-files/616-USTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:616` |
+| `0x100a88a30` | `FloatKeyTime::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [616](../../../source-files/616-USTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:616` |
+| `0x100a88a78` | `FloatKeyTime::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [616](../../../source-files/616-USTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:616` |
+| `0x100a88c88` | `FloatKeyTime::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [616](../../../source-files/616-USTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:616` |
+| `0x100a88e24` | `FloatKeyTime::FX_CreateEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [616](../../../source-files/616-USTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:616` |
+| `0x100a88e68` | `FloatKeyTime::FX_DeleteEData(EDataID const&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [616](../../../source-files/616-USTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:616` |
+| `0x100a88e94` | `FloatKeyTime::FX_PreviousEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [616](../../../source-files/616-USTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:616` |
+| `0x100a88f20` | `FloatKeyTime::FX_NextEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [616](../../../source-files/616-USTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:616` |
 
 ## Static members
 

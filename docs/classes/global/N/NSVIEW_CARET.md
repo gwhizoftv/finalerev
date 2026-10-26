@@ -1,10 +1,14 @@
 # `NSVIEW_CARET`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | destructor 3, constructor 1, method 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 56 bytes | |
 | Polymorphic | yes: vtable `0x1028cd490`, 3 slots in its first group | decoded vtable |
 | Base classes | `CARET` (public) | typeinfo |
@@ -33,11 +37,11 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10001d5d4` | `NSVIEW_CARET::NSVIEW_CARET(ECNTL, short, short)` | constructor | none | `a1`, `a2`, `a3` **slots** | [9](../../../source-files/009-FINFOCUS.CPP.md) |
-| `0x10001d910` | `NSVIEW_CARET::~NSVIEW_CARET()` | destructor | none | none | [9](../../../source-files/009-FINFOCUS.CPP.md) |
-| `0x10001ece0` | `NSVIEW_CARET::GetControl()` | method | `unknown_return_t` **slot** | none | [9](../../../source-files/009-FINFOCUS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10001d5d4` | `NSVIEW_CARET::NSVIEW_CARET(ECNTL, short, short)` | constructor | none | `a1`, `a2`, `a3` **slots** | [9](../../../source-files/009-FINFOCUS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:9` |
+| `0x10001d910` | `NSVIEW_CARET::~NSVIEW_CARET()` | destructor | none | none | [9](../../../source-files/009-FINFOCUS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:9` |
+| `0x10001ece0` | `NSVIEW_CARET::GetControl()` | method | `unknown_return_t` **slot** | none | [9](../../../source-files/009-FINFOCUS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:9` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `fcdlg::FCSimpleTupletDialog`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 7, destructor 2, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x10290efe8`, 75 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinaleDialog` (public) | typeinfo |
@@ -98,17 +102,17 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10017eaf8` | `fcdlg::FCSimpleTupletDialog::~FCSimpleTupletDialog()` | destructor | none | none | [87](../../source-files/087-FRETITEMSDIALOG.CPP.md) |
-| `0x100a054a8` | `fcdlg::FCSimpleTupletDialog::FCSimpleTupletDialog(EWND)` | constructor | none | `a1` **slots** | [596](../../source-files/596-NumericGlobalHandler.cpp.md) |
-| `0x100a054e4` | `fcdlg::FCSimpleTupletDialog::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [596](../../source-files/596-NumericGlobalHandler.cpp.md) |
-| `0x100a054ec` | `fcdlg::FCSimpleTupletDialog::Init(TupletDef&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [596](../../source-files/596-NumericGlobalHandler.cpp.md) |
-| `0x100a054fc` | `fcdlg::FCSimpleTupletDialog::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [596](../../source-files/596-NumericGlobalHandler.cpp.md) |
-| `0x100a0563c` | `fcdlg::FCSimpleTupletDialog::DurToOffset(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [596](../../source-files/596-NumericGlobalHandler.cpp.md) |
-| `0x100a056d4` | `fcdlg::FCSimpleTupletDialog::OnOK()` | method | `unknown_return_t` **slot** | none | [596](../../source-files/596-NumericGlobalHandler.cpp.md) |
-| `0x100a058f0` | `fcdlg::FCSimpleTupletDialog::OnCancel()` | method | `unknown_return_t` **slot** | none | [596](../../source-files/596-NumericGlobalHandler.cpp.md) |
-| `0x100a05954` | `fcdlg::FCSimpleTupletDialog::SaveAsDefault()` | method | `unknown_return_t` **slot** | none | [596](../../source-files/596-NumericGlobalHandler.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10017eaf8` | `fcdlg::FCSimpleTupletDialog::~FCSimpleTupletDialog()` | destructor | none | none | [87](../../source-files/087-FRETITEMSDIALOG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:87` |
+| `0x100a054a8` | `fcdlg::FCSimpleTupletDialog::FCSimpleTupletDialog(EWND)` | constructor | none | `a1` **slots** | [596](../../source-files/596-NumericGlobalHandler.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:596` |
+| `0x100a054e4` | `fcdlg::FCSimpleTupletDialog::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [596](../../source-files/596-NumericGlobalHandler.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:596` |
+| `0x100a054ec` | `fcdlg::FCSimpleTupletDialog::Init(TupletDef&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [596](../../source-files/596-NumericGlobalHandler.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:596` |
+| `0x100a054fc` | `fcdlg::FCSimpleTupletDialog::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [596](../../source-files/596-NumericGlobalHandler.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:596` |
+| `0x100a0563c` | `fcdlg::FCSimpleTupletDialog::DurToOffset(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [596](../../source-files/596-NumericGlobalHandler.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:596` |
+| `0x100a056d4` | `fcdlg::FCSimpleTupletDialog::OnOK()` | method | `unknown_return_t` **slot** | none | [596](../../source-files/596-NumericGlobalHandler.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:596` |
+| `0x100a058f0` | `fcdlg::FCSimpleTupletDialog::OnCancel()` | method | `unknown_return_t` **slot** | none | [596](../../source-files/596-NumericGlobalHandler.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:596` |
+| `0x100a05954` | `fcdlg::FCSimpleTupletDialog::SaveAsDefault()` | method | `unknown_return_t` **slot** | none | [596](../../source-files/596-NumericGlobalHandler.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:596` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `FC_AudioPlayData`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 9 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 106 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -36,17 +40,17 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100256e30` | `FC_AudioPlayData::GetAudioPlayDataSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [133](../../../source-files/133-AudioPlayDataMarkup.cpp.md) |
-| `0x100256e74` | `FC_AudioPlayData::SetOutputLevel(FC_AudioPlayData&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [133](../../../source-files/133-AudioPlayDataMarkup.cpp.md) |
-| `0x100256ea0` | `FC_AudioPlayData::SetPan(FC_AudioPlayData&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [133](../../../source-files/133-AudioPlayDataMarkup.cpp.md) |
-| `0x100256ecc` | `FC_AudioPlayData::SetPlay(FC_AudioPlayData&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [133](../../../source-files/133-AudioPlayDataMarkup.cpp.md) |
-| `0x100256edc` | `FC_AudioPlayData::SetSolo(FC_AudioPlayData&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [133](../../../source-files/133-AudioPlayDataMarkup.cpp.md) |
-| `0x100256eec` | `FC_AudioPlayData::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [133](../../../source-files/133-AudioPlayDataMarkup.cpp.md) |
-| `0x1002570d0` | `FC_AudioPlayData::CreateAudioPlayData(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [133](../../../source-files/133-AudioPlayDataMarkup.cpp.md) |
-| `0x1002571dc` | `FC_AudioPlayData::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [133](../../../source-files/133-AudioPlayDataMarkup.cpp.md) |
-| `0x100257234` | `FC_AudioPlayData::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [133](../../../source-files/133-AudioPlayDataMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100256e30` | `FC_AudioPlayData::GetAudioPlayDataSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [133](../../../source-files/133-AudioPlayDataMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:133` |
+| `0x100256e74` | `FC_AudioPlayData::SetOutputLevel(FC_AudioPlayData&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [133](../../../source-files/133-AudioPlayDataMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:133` |
+| `0x100256ea0` | `FC_AudioPlayData::SetPan(FC_AudioPlayData&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [133](../../../source-files/133-AudioPlayDataMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:133` |
+| `0x100256ecc` | `FC_AudioPlayData::SetPlay(FC_AudioPlayData&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [133](../../../source-files/133-AudioPlayDataMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:133` |
+| `0x100256edc` | `FC_AudioPlayData::SetSolo(FC_AudioPlayData&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [133](../../../source-files/133-AudioPlayDataMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:133` |
+| `0x100256eec` | `FC_AudioPlayData::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [133](../../../source-files/133-AudioPlayDataMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:133` |
+| `0x1002570d0` | `FC_AudioPlayData::CreateAudioPlayData(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [133](../../../source-files/133-AudioPlayDataMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:133` |
+| `0x1002571dc` | `FC_AudioPlayData::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [133](../../../source-files/133-AudioPlayDataMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:133` |
+| `0x100257234` | `FC_AudioPlayData::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [133](../../../source-files/133-AudioPlayDataMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:133` |
 
 ## Static members
 

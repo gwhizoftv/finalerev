@@ -1,5 +1,7 @@
 # DirectoryContentsList.cpp
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 604 of 635 · previous: [GridGuideOptions.cpp](603-GridGuideOptions.cpp.md) · next: [CLRMIDIM.CPP](605-CLRMIDIM.CPP.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 59 (59 names) |
 | Static initializer | `__GLOBAL__sub_I_DirectoryContentsList.cpp` at `0x100a5391c`, 60 bytes |
 | Types | static initializer 1, constructor 6, destructor 11, method 14, C++ function 5, C function 15, template instantiation 2, library 5 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 44, [MiniZip](../THIRD-PARTY.md#minizip) 15 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 50, file-local 9 |
 | Main owners | (unqualified) 21, `DirectoryContentsList` 10, `CSfntCmapSubtable` 6, `FileNode` 6, `OrderedList` 5 |
 | Cold parts at the end of the code | 0 (0 bytes) |
@@ -22,67 +26,67 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x100a4fa70` | 804 | C function | hidden | `_unzOpen2` | — | — |
-| `0x100a4fd94` | 348 | C function | file-local | `_unzlocal_getLong` | — | — |
-| `0x100a4fef0` | 208 | C function | file-local | `_unzlocal_getShort` | — | — |
-| `0x100a4ffc0` | 104 | C function | hidden | `_unzGoToFirstFile` | — | — |
-| `0x100a50028` | 8 | C function | hidden | `_unzOpen` | — | — |
-| `0x100a50030` | 80 | C function | hidden | `_unzClose` | — | — |
-| `0x100a50080` | 144 | C function | hidden | `_unzCloseCurrentFile` | — | — |
-| `0x100a50110` | 32 | C function | hidden | `_unzGetGlobalInfo` | — | — |
-| `0x100a50130` | 60 | C function | hidden | `_unzGetCurrentFileInfo` | — | — |
-| `0x100a5016c` | 1,016 | C function | file-local | `_unzlocal_GetCurrentFileInfoInternal` | — | — |
-| `0x100a50564` | 176 | C function | hidden | `_unzGoToNextFile` | — | — |
-| `0x100a50614` | 1,400 | C function | hidden | `_unzOpenCurrentFile3` | — | — |
-| `0x100a50b8c` | 20 | C function | hidden | `_unzOpenCurrentFile` | — | — |
-| `0x100a50ba0` | 20 | C function | hidden | `_unzOpenCurrentFilePassword` | — | — |
-| `0x100a50bb4` | 800 | C function | hidden | `_unzReadCurrentFile` | — | — |
-| `0x100a50ed4` | 16 | constructor | hidden | `CSfntCmapSubtable::CSfntCmapSubtable()` | none (constructor) | none |
-| `0x100a50ee4` | 4 | destructor | hidden | `CSfntCmapSubtable::~CSfntCmapSubtable()` | none (destructor) | none |
-| `0x100a50ee8` | 4 | destructor | hidden | `CSfntCmapSubtable::~CSfntCmapSubtable()` | none (destructor) | none |
-| `0x100a50eec` | 4 | destructor | hidden | `CSfntCmapSubtable::~CSfntCmapSubtable()` | none (destructor) | none |
-| `0x100a50ef0` | 336 | method | hidden | `CSfntCmapSubtable::CreateFromStream(CStream*, EncodingSubtable, unsigned int)` | — | 1. `CStream*`<br>2. `EncodingSubtable`<br>3. `unsigned int` |
-| `0x100a51040` | 40 | method | hidden | `CSfntCmapSubtable::GetCmapInfo(unsigned short&, unsigned short&, unsigned short&, unsigned short&) const` | — | 1. `unsigned short&`<br>2. `unsigned short&`<br>3. `unsigned short&`<br>4. `unsigned short&`<br>qualifier `const` |
-| `0x100a51068` | 144 | C++ function | hidden | `GetBottomStaffRefLine(unsigned short, bool)` | — | 1. `unsigned short`<br>2. `bool` |
-| `0x100a510f8` | 152 | C++ function | hidden | `GetStaffSystemBottom(unsigned short, short, bool)` | — | 1. `unsigned short`<br>2. `short`<br>3. `bool` |
-| `0x100a51190` | 152 | C++ function | hidden | `GetInstAtVertPos(unsigned short, int, IU_TRACK_TYPE*)` | — | 1. `unsigned short`<br>2. `int`<br>3. `IU_TRACK_TYPE*` |
-| `0x100a51228` | 72 | destructor | hidden | `OrderedList::~OrderedList()` | none (destructor) | none |
-| `0x100a51270` | 4 | destructor | hidden | `OrderedList::~OrderedList()` | none (destructor) | none |
-| `0x100a51274` | 84 | method | hidden | `OrderedList::Append(void const*)` | — | 1. `void const*` |
-| `0x100a512c8` | 120 | method | hidden | `OrderedList::Remove(ListItem*)` | — | 1. `ListItem*` |
-| `0x100a51340` | 104 | method | hidden | `OrderedList::InsertBefore(void const*, ListItem*)` | — | 1. `void const*`<br>2. `ListItem*` |
-| `0x100a513a8` | 72 | constructor | hidden | `DirectoryContentsList::DirectoryContentsList()` | none (constructor) | none |
-| `0x100a513f0` | 336 | method | hidden | `DirectoryContentsList::Init(FinString const&, unsigned short, bool (*)(FinString const&))` | — | 1. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString))<br>2. `unsigned short`<br>3. `bool (*)(FinString const&)` (layout: [FinString](record-layouts.md#layout-FinString)) |
-| `0x100a51540` | 272 | constructor | hidden | `DirectoryContentsList::DirectoryContentsList(ENIGMAFILE const&, unsigned short, bool (*)(FinString const&))` | none (constructor) | 1. `ENIGMAFILE const&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE))<br>2. `unsigned short`<br>3. `bool (*)(FinString const&)` (layout: [FinString](record-layouts.md#layout-FinString)) |
-| `0x100a51650` | 4 | constructor | hidden | `DirectoryContentsList::DirectoryContentsList(ENIGMAFILE const&, unsigned short, bool (*)(FinString const&))` | none (constructor) | 1. `ENIGMAFILE const&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE))<br>2. `unsigned short`<br>3. `bool (*)(FinString const&)` (layout: [FinString](record-layouts.md#layout-FinString)) |
-| `0x100a51654` | 68 | destructor | hidden | `DirectoryContentsList::~DirectoryContentsList()` | none (destructor) | none |
-| `0x100a51698` | 4 | destructor | hidden | `DirectoryContentsList::~DirectoryContentsList()` | none (destructor) | none |
-| `0x100a5169c` | 20 | destructor | hidden | `DirectoryContentsList::~DirectoryContentsList()` | none (destructor) | none |
-| `0x100a516b0` | 1,384 | method | hidden | `DirectoryContentsList::FindContents(FileNode*)` | — | 1. `FileNode*` |
-| `0x100a51c18` | 476 | method | hidden | `DirectoryContentsList::DoStripEmptyDirs(FileNode*)` | — | 1. `FileNode*` |
-| `0x100a51df4` | 152 | method | hidden | `DirectoryContentsList::Init(ENIGMAFILE const&, unsigned short, bool (*)(FinString const&))` | — | 1. `ENIGMAFILE const&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE))<br>2. `unsigned short`<br>3. `bool (*)(FinString const&)` (layout: [FinString](record-layouts.md#layout-FinString)) |
-| `0x100a51e8c` | 180 | method | hidden | `FileNode::AddNewNode(FinString const&, FinString const&, bool)` | — | 1. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString))<br>2. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString))<br>3. `bool` |
-| `0x100a51f40` | 240 | template instantiation | hidden | `FinVector<FileNode*>::AddItem(FileNode* const&)` | — | 1. `FileNode* const&` |
-| `0x100a52030` | 64 | destructor | hidden | `FinVector<FileNode*>::~FinVector()` | none (destructor) | none |
-| `0x100a52070` | 112 | constructor | hidden | `FileNode::FileNode()` | none (constructor) | none |
-| `0x100a520e0` | 196 | destructor | hidden | `FileNode::~FileNode()` | none (destructor) | none |
-| `0x100a521a4` | 8 | method | hidden | `FileNode::GetName() const` | — | none<br>qualifier `const` |
-| `0x100a521ac` | 64 | method | hidden | `FileNode::GetDisplayName() const` | — | none<br>qualifier `const` |
-| `0x100a521ec` | 8 | method | hidden | `FileNode::GetPath() const` | — | none<br>qualifier `const` |
-| `0x100a521f4` | 4,636 | method | hidden | `FinaleDirectoryContentsListModesTest::run(TestResult&)` | — | 1. `TestResult&` |
-| `0x100a53410` | 128 | library | file-local | `std::__1::set<FinUString, std::__1::less<FinUString>, std::__1::allocator<FinUString>>::set(std::initializer_list<FinUString>, std::__1::less<FinUString> const&)` | — | 1. `std::initializer_list<FinUString>` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>2. `std::__1::less<FinUString> const&` (layout: [FinUString](record-layouts.md#layout-FinUString)) |
-| `0x100a53490` | 348 | C++ function | file-local | `CheckDirectoryContentsList(DirectoryContentsList const&, std::__1::set<FinUString, std::__1::less<FinUString>, std::__1::allocator<FinUString>> const&)` | — | 1. `DirectoryContentsList const&`<br>2. `std::__1::set<FinUString, std::__1::less<FinUString>, std::__1::allocator<FinUString>> const&` (layout: [FinUString](record-layouts.md#layout-FinUString)) |
-| `0x100a535ec` | 108 | constructor | hidden | `FinaleDirectoryContentsListModesTest::FinaleDirectoryContentsListModesTest()` | none (constructor) | none |
-| `0x100a53658` | 200 | C++ function | file-local | `DirectoryContentsList_AddToSet(FileNode const*, std::__1::set<FinUString, std::__1::less<FinUString>, std::__1::allocator<FinUString>>&)` | — | 1. `FileNode const*`<br>2. `std::__1::set<FinUString, std::__1::less<FinUString>, std::__1::allocator<FinUString>>&` (layout: [FinUString](record-layouts.md#layout-FinUString)) |
-| `0x100a53720` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` | — | 1. `char const*` |
-| `0x100a53768` | 44 | library | file-local | `std::length_error::length_error(char const*)` | — | 1. `char const*` |
-| `0x100a53794` | 64 | destructor | hidden | `FinVector<FileNode*>::~FinVector()` | none (destructor) | none |
-| `0x100a537d4` | 12 | template instantiation | hidden | `FinVector<FileNode*>::SetSize(int)` | — | 1. `int` |
-| `0x100a537e0` | 44 | library | hidden | `std::__1::vector<FileNode*, std::__1::allocator<FileNode*>>::resize(unsigned long)` | — | 1. `unsigned long` |
-| `0x100a5380c` | 272 | library | hidden | `std::__1::vector<FileNode*, std::__1::allocator<FileNode*>>::__append(unsigned long)` | — | 1. `unsigned long` |
-| `0x100a5391c` | 60 | static initializer | file-local | `__GLOBAL__sub_I_DirectoryContentsList.cpp` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x100a4fa70` | 804 | C function | hidden | `_unzOpen2` | — | — | [MiniZip](../THIRD-PARTY.md#minizip) | `minizip-block:0x100a4fa70-0x100a50ed4` |
+| `0x100a4fd94` | 348 | C function | file-local | `_unzlocal_getLong` | — | — | [MiniZip](../THIRD-PARTY.md#minizip) | `minizip-block:0x100a4fa70-0x100a50ed4` |
+| `0x100a4fef0` | 208 | C function | file-local | `_unzlocal_getShort` | — | — | [MiniZip](../THIRD-PARTY.md#minizip) | `minizip-block:0x100a4fa70-0x100a50ed4` |
+| `0x100a4ffc0` | 104 | C function | hidden | `_unzGoToFirstFile` | — | — | [MiniZip](../THIRD-PARTY.md#minizip) | `minizip-block:0x100a4fa70-0x100a50ed4` |
+| `0x100a50028` | 8 | C function | hidden | `_unzOpen` | — | — | [MiniZip](../THIRD-PARTY.md#minizip) | `minizip-block:0x100a4fa70-0x100a50ed4` |
+| `0x100a50030` | 80 | C function | hidden | `_unzClose` | — | — | [MiniZip](../THIRD-PARTY.md#minizip) | `minizip-block:0x100a4fa70-0x100a50ed4` |
+| `0x100a50080` | 144 | C function | hidden | `_unzCloseCurrentFile` | — | — | [MiniZip](../THIRD-PARTY.md#minizip) | `minizip-block:0x100a4fa70-0x100a50ed4` |
+| `0x100a50110` | 32 | C function | hidden | `_unzGetGlobalInfo` | — | — | [MiniZip](../THIRD-PARTY.md#minizip) | `minizip-block:0x100a4fa70-0x100a50ed4` |
+| `0x100a50130` | 60 | C function | hidden | `_unzGetCurrentFileInfo` | — | — | [MiniZip](../THIRD-PARTY.md#minizip) | `minizip-block:0x100a4fa70-0x100a50ed4` |
+| `0x100a5016c` | 1,016 | C function | file-local | `_unzlocal_GetCurrentFileInfoInternal` | — | — | [MiniZip](../THIRD-PARTY.md#minizip) | `minizip-block:0x100a4fa70-0x100a50ed4` |
+| `0x100a50564` | 176 | C function | hidden | `_unzGoToNextFile` | — | — | [MiniZip](../THIRD-PARTY.md#minizip) | `minizip-block:0x100a4fa70-0x100a50ed4` |
+| `0x100a50614` | 1,400 | C function | hidden | `_unzOpenCurrentFile3` | — | — | [MiniZip](../THIRD-PARTY.md#minizip) | `minizip-block:0x100a4fa70-0x100a50ed4` |
+| `0x100a50b8c` | 20 | C function | hidden | `_unzOpenCurrentFile` | — | — | [MiniZip](../THIRD-PARTY.md#minizip) | `minizip-block:0x100a4fa70-0x100a50ed4` |
+| `0x100a50ba0` | 20 | C function | hidden | `_unzOpenCurrentFilePassword` | — | — | [MiniZip](../THIRD-PARTY.md#minizip) | `minizip-block:0x100a4fa70-0x100a50ed4` |
+| `0x100a50bb4` | 800 | C function | hidden | `_unzReadCurrentFile` | — | — | [MiniZip](../THIRD-PARTY.md#minizip) | `minizip-block:0x100a4fa70-0x100a50ed4` |
+| `0x100a50ed4` | 16 | constructor | hidden | `CSfntCmapSubtable::CSfntCmapSubtable()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:604` |
+| `0x100a50ee4` | 4 | destructor | hidden | `CSfntCmapSubtable::~CSfntCmapSubtable()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:604` |
+| `0x100a50ee8` | 4 | destructor | hidden | `CSfntCmapSubtable::~CSfntCmapSubtable()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:604` |
+| `0x100a50eec` | 4 | destructor | hidden | `CSfntCmapSubtable::~CSfntCmapSubtable()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:604` |
+| `0x100a50ef0` | 336 | method | hidden | `CSfntCmapSubtable::CreateFromStream(CStream*, EncodingSubtable, unsigned int)` | — | 1. `CStream*`<br>2. `EncodingSubtable`<br>3. `unsigned int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:604` |
+| `0x100a51040` | 40 | method | hidden | `CSfntCmapSubtable::GetCmapInfo(unsigned short&, unsigned short&, unsigned short&, unsigned short&) const` | — | 1. `unsigned short&`<br>2. `unsigned short&`<br>3. `unsigned short&`<br>4. `unsigned short&`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:604` |
+| `0x100a51068` | 144 | C++ function | hidden | `GetBottomStaffRefLine(unsigned short, bool)` | — | 1. `unsigned short`<br>2. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:604` |
+| `0x100a510f8` | 152 | C++ function | hidden | `GetStaffSystemBottom(unsigned short, short, bool)` | — | 1. `unsigned short`<br>2. `short`<br>3. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:604` |
+| `0x100a51190` | 152 | C++ function | hidden | `GetInstAtVertPos(unsigned short, int, IU_TRACK_TYPE*)` | — | 1. `unsigned short`<br>2. `int`<br>3. `IU_TRACK_TYPE*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:604` |
+| `0x100a51228` | 72 | destructor | hidden | `OrderedList::~OrderedList()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:604` |
+| `0x100a51270` | 4 | destructor | hidden | `OrderedList::~OrderedList()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:604` |
+| `0x100a51274` | 84 | method | hidden | `OrderedList::Append(void const*)` | — | 1. `void const*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:604` |
+| `0x100a512c8` | 120 | method | hidden | `OrderedList::Remove(ListItem*)` | — | 1. `ListItem*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:604` |
+| `0x100a51340` | 104 | method | hidden | `OrderedList::InsertBefore(void const*, ListItem*)` | — | 1. `void const*`<br>2. `ListItem*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:604` |
+| `0x100a513a8` | 72 | constructor | hidden | `DirectoryContentsList::DirectoryContentsList()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:604` |
+| `0x100a513f0` | 336 | method | hidden | `DirectoryContentsList::Init(FinString const&, unsigned short, bool (*)(FinString const&))` | — | 1. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString))<br>2. `unsigned short`<br>3. `bool (*)(FinString const&)` (layout: [FinString](record-layouts.md#layout-FinString)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:604` |
+| `0x100a51540` | 272 | constructor | hidden | `DirectoryContentsList::DirectoryContentsList(ENIGMAFILE const&, unsigned short, bool (*)(FinString const&))` | none (constructor) | 1. `ENIGMAFILE const&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE))<br>2. `unsigned short`<br>3. `bool (*)(FinString const&)` (layout: [FinString](record-layouts.md#layout-FinString)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:604` |
+| `0x100a51650` | 4 | constructor | hidden | `DirectoryContentsList::DirectoryContentsList(ENIGMAFILE const&, unsigned short, bool (*)(FinString const&))` | none (constructor) | 1. `ENIGMAFILE const&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE))<br>2. `unsigned short`<br>3. `bool (*)(FinString const&)` (layout: [FinString](record-layouts.md#layout-FinString)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:604` |
+| `0x100a51654` | 68 | destructor | hidden | `DirectoryContentsList::~DirectoryContentsList()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:604` |
+| `0x100a51698` | 4 | destructor | hidden | `DirectoryContentsList::~DirectoryContentsList()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:604` |
+| `0x100a5169c` | 20 | destructor | hidden | `DirectoryContentsList::~DirectoryContentsList()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:604` |
+| `0x100a516b0` | 1,384 | method | hidden | `DirectoryContentsList::FindContents(FileNode*)` | — | 1. `FileNode*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:604` |
+| `0x100a51c18` | 476 | method | hidden | `DirectoryContentsList::DoStripEmptyDirs(FileNode*)` | — | 1. `FileNode*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:604` |
+| `0x100a51df4` | 152 | method | hidden | `DirectoryContentsList::Init(ENIGMAFILE const&, unsigned short, bool (*)(FinString const&))` | — | 1. `ENIGMAFILE const&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE))<br>2. `unsigned short`<br>3. `bool (*)(FinString const&)` (layout: [FinString](record-layouts.md#layout-FinString)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:604` |
+| `0x100a51e8c` | 180 | method | hidden | `FileNode::AddNewNode(FinString const&, FinString const&, bool)` | — | 1. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString))<br>2. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString))<br>3. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:604` |
+| `0x100a51f40` | 240 | template instantiation | hidden | `FinVector<FileNode*>::AddItem(FileNode* const&)` | — | 1. `FileNode* const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:604` |
+| `0x100a52030` | 64 | destructor | hidden | `FinVector<FileNode*>::~FinVector()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:604` |
+| `0x100a52070` | 112 | constructor | hidden | `FileNode::FileNode()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:604` |
+| `0x100a520e0` | 196 | destructor | hidden | `FileNode::~FileNode()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:604` |
+| `0x100a521a4` | 8 | method | hidden | `FileNode::GetName() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:604` |
+| `0x100a521ac` | 64 | method | hidden | `FileNode::GetDisplayName() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:604` |
+| `0x100a521ec` | 8 | method | hidden | `FileNode::GetPath() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:604` |
+| `0x100a521f4` | 4,636 | method | hidden | `FinaleDirectoryContentsListModesTest::run(TestResult&)` | — | 1. `TestResult&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:604` |
+| `0x100a53410` | 128 | library | file-local | `std::__1::set<FinUString, std::__1::less<FinUString>, std::__1::allocator<FinUString>>::set(std::initializer_list<FinUString>, std::__1::less<FinUString> const&)` | — | 1. `std::initializer_list<FinUString>` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>2. `std::__1::less<FinUString> const&` (layout: [FinUString](record-layouts.md#layout-FinUString)) | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100a53490` | 348 | C++ function | file-local | `CheckDirectoryContentsList(DirectoryContentsList const&, std::__1::set<FinUString, std::__1::less<FinUString>, std::__1::allocator<FinUString>> const&)` | — | 1. `DirectoryContentsList const&`<br>2. `std::__1::set<FinUString, std::__1::less<FinUString>, std::__1::allocator<FinUString>> const&` (layout: [FinUString](record-layouts.md#layout-FinUString)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:604` |
+| `0x100a535ec` | 108 | constructor | hidden | `FinaleDirectoryContentsListModesTest::FinaleDirectoryContentsListModesTest()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:604` |
+| `0x100a53658` | 200 | C++ function | file-local | `DirectoryContentsList_AddToSet(FileNode const*, std::__1::set<FinUString, std::__1::less<FinUString>, std::__1::allocator<FinUString>>&)` | — | 1. `FileNode const*`<br>2. `std::__1::set<FinUString, std::__1::less<FinUString>, std::__1::allocator<FinUString>>&` (layout: [FinUString](record-layouts.md#layout-FinUString)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:604` |
+| `0x100a53720` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` | — | 1. `char const*` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100a53768` | 44 | library | file-local | `std::length_error::length_error(char const*)` | — | 1. `char const*` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100a53794` | 64 | destructor | hidden | `FinVector<FileNode*>::~FinVector()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:604` |
+| `0x100a537d4` | 12 | template instantiation | hidden | `FinVector<FileNode*>::SetSize(int)` | — | 1. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:604` |
+| `0x100a537e0` | 44 | library | hidden | `std::__1::vector<FileNode*, std::__1::allocator<FileNode*>>::resize(unsigned long)` | — | 1. `unsigned long` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100a5380c` | 272 | library | hidden | `std::__1::vector<FileNode*, std::__1::allocator<FileNode*>>::__append(unsigned long)` | — | 1. `unsigned long` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100a5391c` | 60 | static initializer | file-local | `__GLOBAL__sub_I_DirectoryContentsList.cpp` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:604` |
 
 ## Data in binary order
 

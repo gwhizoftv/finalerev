@@ -1,10 +1,14 @@
 # `DRUMSTAFF`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 13, constructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 106 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -31,23 +35,23 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1003cb528` | `DRUMSTAFF::DRUMSTAFF()` | constructor | none | none | [222](../../../source-files/222-DRUMMAP.CPP.md) |
-| `0x1003cb5d8` | `DRUMSTAFF::SaveDrumStaffAssignment(short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) |
-| `0x1003cbbb0` | `DRUMSTAFF::LoadDrumStaffAssignment(StaffSpec const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) |
-| `0x1003cbbc8` | `DRUMSTAFF::DRUMSTAFF(short, bool)` | constructor | none | `a1`, `a2` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) |
-| `0x1003cbc10` | `DRUMSTAFF::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [222](../../../source-files/222-DRUMMAP.CPP.md) |
-| `0x1003cbc54` | `DRUMSTAFF::Sweep(short&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) |
-| `0x1003cbcb8` | `DRUMSTAFF::Exist(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) |
-| `0x100769154` | `DRUMSTAFF::GetDrumStaffSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [443](../../../source-files/443-DrumStaffMarkup.cpp.md) |
-| `0x100769198` | `DRUMSTAFF::SetWhichDrumLib(DRUMSTAFF&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [443](../../../source-files/443-DrumStaffMarkup.cpp.md) |
-| `0x1007691d0` | `DRUMSTAFF::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [443](../../../source-files/443-DrumStaffMarkup.cpp.md) |
-| `0x1007692ac` | `DRUMSTAFF::CreateDrumStaffStyle(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [443](../../../source-files/443-DrumStaffMarkup.cpp.md) |
-| `0x1007692b8` | `DRUMSTAFF::CreateDrumStaffOrStyle(MarkupElement const&, bool, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [443](../../../source-files/443-DrumStaffMarkup.cpp.md) |
-| `0x1007693c8` | `DRUMSTAFF::CreateDrumStaff(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [443](../../../source-files/443-DrumStaffMarkup.cpp.md) |
-| `0x1007693d4` | `DRUMSTAFF::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [443](../../../source-files/443-DrumStaffMarkup.cpp.md) |
-| `0x100769428` | `DRUMSTAFF::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [443](../../../source-files/443-DrumStaffMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1003cb528` | `DRUMSTAFF::DRUMSTAFF()` | constructor | none | none | [222](../../../source-files/222-DRUMMAP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:222` |
+| `0x1003cb5d8` | `DRUMSTAFF::SaveDrumStaffAssignment(short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:222` |
+| `0x1003cbbb0` | `DRUMSTAFF::LoadDrumStaffAssignment(StaffSpec const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:222` |
+| `0x1003cbbc8` | `DRUMSTAFF::DRUMSTAFF(short, bool)` | constructor | none | `a1`, `a2` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:222` |
+| `0x1003cbc10` | `DRUMSTAFF::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [222](../../../source-files/222-DRUMMAP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:222` |
+| `0x1003cbc54` | `DRUMSTAFF::Sweep(short&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:222` |
+| `0x1003cbcb8` | `DRUMSTAFF::Exist(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:222` |
+| `0x100769154` | `DRUMSTAFF::GetDrumStaffSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [443](../../../source-files/443-DrumStaffMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:443` |
+| `0x100769198` | `DRUMSTAFF::SetWhichDrumLib(DRUMSTAFF&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [443](../../../source-files/443-DrumStaffMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:443` |
+| `0x1007691d0` | `DRUMSTAFF::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [443](../../../source-files/443-DrumStaffMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:443` |
+| `0x1007692ac` | `DRUMSTAFF::CreateDrumStaffStyle(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [443](../../../source-files/443-DrumStaffMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:443` |
+| `0x1007692b8` | `DRUMSTAFF::CreateDrumStaffOrStyle(MarkupElement const&, bool, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [443](../../../source-files/443-DrumStaffMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:443` |
+| `0x1007693c8` | `DRUMSTAFF::CreateDrumStaff(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [443](../../../source-files/443-DrumStaffMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:443` |
+| `0x1007693d4` | `DRUMSTAFF::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [443](../../../source-files/443-DrumStaffMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:443` |
+| `0x100769428` | `DRUMSTAFF::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [443](../../../source-files/443-DrumStaffMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:443` |
 
 ## Static members
 

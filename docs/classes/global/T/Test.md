@@ -1,10 +1,14 @@
 # `Test`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 2, destructor 2, constructor 1 |
+| Origin | [CppUnitLite framework](../../../THIRD-PARTY.md#cppunitlite) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 24 bytes | |
 | Polymorphic | yes: vtable `0x1028c1c60`, 3 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -32,12 +36,12 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10050695c` | `Test::Test(SimpleString const&)` | constructor | none | `a1` **slots** | [299](../../../source-files/299-Test.cpp.md) |
-| `0x1005069b4` | `Test::getNext() const` | method | `unknown_return_t` **slot** | none | [299](../../../source-files/299-Test.cpp.md) |
-| `0x1005069bc` | `Test::setNext(Test*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [299](../../../source-files/299-Test.cpp.md) |
-| `0x100b0655c` | `Test::~Test()` | destructor | none | none | [635](../../../source-files/635-after-last-initializer.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10050695c` | `Test::Test(SimpleString const&)` | constructor | none | `a1` **slots** | [299](../../../source-files/299-Test.cpp.md) | [CppUnitLite framework](../../../THIRD-PARTY.md#cppunitlite) | `cppunitlite-corroborated-definition` |
+| `0x1005069b4` | `Test::getNext() const` | method | `unknown_return_t` **slot** | none | [299](../../../source-files/299-Test.cpp.md) | [CppUnitLite framework](../../../THIRD-PARTY.md#cppunitlite) | `cppunitlite-corroborated-definition` |
+| `0x1005069bc` | `Test::setNext(Test*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [299](../../../source-files/299-Test.cpp.md) | [CppUnitLite framework](../../../THIRD-PARTY.md#cppunitlite) | `cppunitlite-corroborated-definition` |
+| `0x100b0655c` | `Test::~Test()` | destructor | none | none | [635](../../../source-files/635-after-last-initializer.md) | [CppUnitLite framework](../../../THIRD-PARTY.md#cppunitlite) | `cppunitlite-corroborated-definition` |
 
 <a id="header"></a>
 

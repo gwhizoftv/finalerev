@@ -1,10 +1,14 @@
 # `InstalledFont::InstalledFontContext`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | destructor 3, constructor 1, method 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 40 bytes (allocation) | `operator new(40)` before its constructor |
 | Polymorphic | yes: vtable `0x1029100b0`, 2 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -35,11 +39,11 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100a670d8` | `InstalledFont::InstalledFontContext::InstalledFontContext(ENIGMAFONT const&, std::__1::weak_ptr<InstalledFontManager>)` | constructor | none | `a1`, `a2` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a671fc` | `InstalledFont::InstalledFontContext::~InstalledFontContext()` | destructor | none | none | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a67278` | `InstalledFont::InstalledFontContext::getInstalledFontManager() const` | method | `unknown_return_t` **slot** | none | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100a670d8` | `InstalledFont::InstalledFontContext::InstalledFontContext(ENIGMAFONT const&, std::__1::weak_ptr<InstalledFontManager>)` | constructor | none | `a1`, `a2` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a671fc` | `InstalledFont::InstalledFontContext::~InstalledFontContext()` | destructor | none | none | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a67278` | `InstalledFont::InstalledFontContext::getInstalledFontManager() const` | method | `unknown_return_t` **slot** | none | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
 
 <a id="header"></a>
 

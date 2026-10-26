@@ -1,10 +1,14 @@
 # `ENIGMA_DOCUMENT`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | constructor 5, method 2, destructor 2, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 10,640 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -34,15 +38,15 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10047c8a0` | `ENIGMA_DOCUMENT::ENIGMA_DOCUMENT()` | constructor | none | none | [265](../../../source-files/265-DOCUMENT.CPP.md) |
-| `0x10047c924` | `ENIGMA_DOCUMENT::ENIGMA_DOCUMENT(ENIGMA_DOCUMENT const&)` | constructor | none | `a1` **slots** | [265](../../../source-files/265-DOCUMENT.CPP.md) |
-| `0x10047cc1c` | `ENIGMA_DOCUMENT::ENIGMA_DOCUMENT(short)` | constructor | none | `a1` **slots** | [265](../../../source-files/265-DOCUMENT.CPP.md) |
-| `0x10047ccc4` | `ENIGMA_DOCUMENT::GetEnigmaDocumentRecord(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [265](../../../source-files/265-DOCUMENT.CPP.md) |
-| `0x10047cdcc` | `ENIGMA_DOCUMENT::operator=(ENIGMA_DOCUMENT const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [265](../../../source-files/265-DOCUMENT.CPP.md) |
-| `0x10047ceb8` | `ENIGMA_DOCUMENT::~ENIGMA_DOCUMENT()` | destructor | none | none | [265](../../../source-files/265-DOCUMENT.CPP.md) |
-| `0x10047cf70` | `ENIGMA_DOCUMENT::SaveEnigmaDocumentRecord(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [265](../../../source-files/265-DOCUMENT.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10047c8a0` | `ENIGMA_DOCUMENT::ENIGMA_DOCUMENT()` | constructor | none | none | [265](../../../source-files/265-DOCUMENT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:265` |
+| `0x10047c924` | `ENIGMA_DOCUMENT::ENIGMA_DOCUMENT(ENIGMA_DOCUMENT const&)` | constructor | none | `a1` **slots** | [265](../../../source-files/265-DOCUMENT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:265` |
+| `0x10047cc1c` | `ENIGMA_DOCUMENT::ENIGMA_DOCUMENT(short)` | constructor | none | `a1` **slots** | [265](../../../source-files/265-DOCUMENT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:265` |
+| `0x10047ccc4` | `ENIGMA_DOCUMENT::GetEnigmaDocumentRecord(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [265](../../../source-files/265-DOCUMENT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:265` |
+| `0x10047cdcc` | `ENIGMA_DOCUMENT::operator=(ENIGMA_DOCUMENT const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [265](../../../source-files/265-DOCUMENT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:265` |
+| `0x10047ceb8` | `ENIGMA_DOCUMENT::~ENIGMA_DOCUMENT()` | destructor | none | none | [265](../../../source-files/265-DOCUMENT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:265` |
+| `0x10047cf70` | `ENIGMA_DOCUMENT::SaveEnigmaDocumentRecord(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [265](../../../source-files/265-DOCUMENT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:265` |
 
 <a id="header"></a>
 

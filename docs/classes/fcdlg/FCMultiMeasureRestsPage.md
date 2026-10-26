@@ -1,10 +1,14 @@
 # `fcdlg::FCMultiMeasureRestsPage`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 12, destructor 3, constructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 104 bytes | |
 | Polymorphic | yes: vtable `0x102913890`, 86 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinOptionPropertyPage` (public) | typeinfo |
@@ -115,22 +119,22 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100ac3d68` | `fcdlg::FCMultiMeasureRestsPage::FCMultiMeasureRestsPage()` | constructor | none | none | [627](../../source-files/627-MultiMeasureRestsPage.cpp.md) |
-| `0x100ac3dd4` | `fcdlg::FCMultiMeasureRestsPage::LoadMultiMeasureRestsSettings()` | method | `unknown_return_t` **slot** | none | [627](../../source-files/627-MultiMeasureRestsPage.cpp.md) |
-| `0x100ac3ef8` | `fcdlg::FCMultiMeasureRestsPage::~FCMultiMeasureRestsPage()` | destructor | none | none | [627](../../source-files/627-MultiMeasureRestsPage.cpp.md) |
-| `0x100ac3f48` | `fcdlg::FCMultiMeasureRestsPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [627](../../source-files/627-MultiMeasureRestsPage.cpp.md) |
-| `0x100ac3f4c` | `fcdlg::FCMultiMeasureRestsPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [627](../../source-files/627-MultiMeasureRestsPage.cpp.md) |
-| `0x100ac3fd4` | `fcdlg::FCMultiMeasureRestsPage::OnSymbolCheckClicked()` | method | `unknown_return_t` **slot** | none | [627](../../source-files/627-MultiMeasureRestsPage.cpp.md) |
-| `0x100ac407c` | `fcdlg::FCMultiMeasureRestsPage::OnShapeSelect()` | method | `unknown_return_t` **slot** | none | [627](../../source-files/627-MultiMeasureRestsPage.cpp.md) |
-| `0x100ac413c` | `fcdlg::FCMultiMeasureRestsPage::OnOK()` | method | `unknown_return_t` **slot** | none | [627](../../source-files/627-MultiMeasureRestsPage.cpp.md) |
-| `0x100ac4140` | `fcdlg::FCMultiMeasureRestsPage::SaveSettings()` | method | `unknown_return_t` **slot** | none | [627](../../source-files/627-MultiMeasureRestsPage.cpp.md) |
-| `0x100ac4374` | `fcdlg::FCMultiMeasureRestsPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [627](../../source-files/627-MultiMeasureRestsPage.cpp.md) |
-| `0x100ac4398` | `fcdlg::FCMultiMeasureRestsPage::InstallSettings()` | method | `unknown_return_t` **slot** | none | [627](../../source-files/627-MultiMeasureRestsPage.cpp.md) |
-| `0x100ac4578` | `fcdlg::FCMultiMeasureRestsPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [627](../../source-files/627-MultiMeasureRestsPage.cpp.md) |
-| `0x100ac4590` | `fcdlg::FCMultiMeasureRestsPage::ExtractSettings()` | method | `unknown_return_t` **slot** | none | [627](../../source-files/627-MultiMeasureRestsPage.cpp.md) |
-| `0x100ac4718` | `fcdlg::FCMultiMeasureRestsPage::LoadSettings()` | method | `unknown_return_t` **slot** | none | [627](../../source-files/627-MultiMeasureRestsPage.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100ac3d68` | `fcdlg::FCMultiMeasureRestsPage::FCMultiMeasureRestsPage()` | constructor | none | none | [627](../../source-files/627-MultiMeasureRestsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:627` |
+| `0x100ac3dd4` | `fcdlg::FCMultiMeasureRestsPage::LoadMultiMeasureRestsSettings()` | method | `unknown_return_t` **slot** | none | [627](../../source-files/627-MultiMeasureRestsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:627` |
+| `0x100ac3ef8` | `fcdlg::FCMultiMeasureRestsPage::~FCMultiMeasureRestsPage()` | destructor | none | none | [627](../../source-files/627-MultiMeasureRestsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:627` |
+| `0x100ac3f48` | `fcdlg::FCMultiMeasureRestsPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [627](../../source-files/627-MultiMeasureRestsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:627` |
+| `0x100ac3f4c` | `fcdlg::FCMultiMeasureRestsPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [627](../../source-files/627-MultiMeasureRestsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:627` |
+| `0x100ac3fd4` | `fcdlg::FCMultiMeasureRestsPage::OnSymbolCheckClicked()` | method | `unknown_return_t` **slot** | none | [627](../../source-files/627-MultiMeasureRestsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:627` |
+| `0x100ac407c` | `fcdlg::FCMultiMeasureRestsPage::OnShapeSelect()` | method | `unknown_return_t` **slot** | none | [627](../../source-files/627-MultiMeasureRestsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:627` |
+| `0x100ac413c` | `fcdlg::FCMultiMeasureRestsPage::OnOK()` | method | `unknown_return_t` **slot** | none | [627](../../source-files/627-MultiMeasureRestsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:627` |
+| `0x100ac4140` | `fcdlg::FCMultiMeasureRestsPage::SaveSettings()` | method | `unknown_return_t` **slot** | none | [627](../../source-files/627-MultiMeasureRestsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:627` |
+| `0x100ac4374` | `fcdlg::FCMultiMeasureRestsPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [627](../../source-files/627-MultiMeasureRestsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:627` |
+| `0x100ac4398` | `fcdlg::FCMultiMeasureRestsPage::InstallSettings()` | method | `unknown_return_t` **slot** | none | [627](../../source-files/627-MultiMeasureRestsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:627` |
+| `0x100ac4578` | `fcdlg::FCMultiMeasureRestsPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [627](../../source-files/627-MultiMeasureRestsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:627` |
+| `0x100ac4590` | `fcdlg::FCMultiMeasureRestsPage::ExtractSettings()` | method | `unknown_return_t` **slot** | none | [627](../../source-files/627-MultiMeasureRestsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:627` |
+| `0x100ac4718` | `fcdlg::FCMultiMeasureRestsPage::LoadSettings()` | method | `unknown_return_t` **slot** | none | [627](../../source-files/627-MultiMeasureRestsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:627` |
 
 <a id="header"></a>
 

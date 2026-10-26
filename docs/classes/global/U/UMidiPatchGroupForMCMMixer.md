@@ -1,10 +1,14 @@
 # `UMidiPatchGroupForMCMMixer`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 5, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028ee080`, 7 slots in its first group | decoded vtable |
 | Base classes | `UMidiPatchGroup` (public) | typeinfo |
@@ -30,14 +34,14 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1004f2324` | `UMidiPatchGroupForMCMMixer::Init(EDLG, fcdlg::FCFinaleDialog*, short, short, short, short, short, short, short, short, short, short, short, short, short, short, short, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9`, `a10`, `a11`, `a12`, `a13`, `a14`, `a15`, `a16`, `a17`, `a18`, `a19` **slots** | [293](../../../source-files/293-Mixer.cpp.md) |
-| `0x1004f23f0` | `UMidiPatchGroupForMCMMixer::SetEDLGItemVirtualChannel(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [293](../../../source-files/293-Mixer.cpp.md) |
-| `0x1004f2524` | `UMidiPatchGroupForMCMMixer::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [293](../../../source-files/293-Mixer.cpp.md) |
-| `0x1004f28a0` | `UMidiPatchGroupForMCMMixer::UpdateCommandStatus(EHICommand const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [293](../../../source-files/293-Mixer.cpp.md) |
-| `0x1004f2a1c` | `UMidiPatchGroupForMCMMixer::SyncCoreMIDIPatchPopup()` | method | `unknown_return_t` **slot** | none | [293](../../../source-files/293-Mixer.cpp.md) |
-| `0x1004f6388` | `UMidiPatchGroupForMCMMixer::~UMidiPatchGroupForMCMMixer()` | destructor | none | none | [293](../../../source-files/293-Mixer.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1004f2324` | `UMidiPatchGroupForMCMMixer::Init(EDLG, fcdlg::FCFinaleDialog*, short, short, short, short, short, short, short, short, short, short, short, short, short, short, short, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9`, `a10`, `a11`, `a12`, `a13`, `a14`, `a15`, `a16`, `a17`, `a18`, `a19` **slots** | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
+| `0x1004f23f0` | `UMidiPatchGroupForMCMMixer::SetEDLGItemVirtualChannel(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
+| `0x1004f2524` | `UMidiPatchGroupForMCMMixer::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
+| `0x1004f28a0` | `UMidiPatchGroupForMCMMixer::UpdateCommandStatus(EHICommand const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
+| `0x1004f2a1c` | `UMidiPatchGroupForMCMMixer::SyncCoreMIDIPatchPopup()` | method | `unknown_return_t` **slot** | none | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
+| `0x1004f6388` | `UMidiPatchGroupForMCMMixer::~UMidiPatchGroupForMCMMixer()` | destructor | none | none | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
 
 <a id="header"></a>
 

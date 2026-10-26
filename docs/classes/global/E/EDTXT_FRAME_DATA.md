@@ -1,10 +1,14 @@
 # `EDTXT_FRAME_DATA`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 8, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 48 bytes (layout) | Objective-C type encoding ([record layout](../../../source-files/record-layouts.md#layout-EDTXT_FRAME_DATA)) |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -25,17 +29,17 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1006b3d1c` | `EDTXT_FRAME_DATA::InsertText(__CFAttributedString const*, CFRange&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006b3ddc` | `EDTXT_FRAME_DATA::InsertText(__CFString const*, CFRange&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006b3e9c` | `EDTXT_FRAME_DATA::DoKeyForCommand(int, bool, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006b3ed0` | `EDTXT_FRAME_DATA::UnmarkText(CFRange&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006b3ee8` | `EDTXT_FRAME_DATA::SelectedRange(CFRange&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006b3f04` | `EDTXT_FRAME_DATA::SetSelectedRange(CFRange&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006b3f1c` | `EDTXT_FRAME_DATA::CharacterIndexForPoint(EHPOINT)` | method | `unknown_return_t` **slot** | `a1` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006b3fa4` | `EDTXT_FRAME_DATA::FirstRectForCharacterRange(CFRange&, CFRange*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x100a3d618` | `EDTXT_FRAME_DATA::EDTXT_FRAME_DATA()` | constructor | none | none | [600](../../../source-files/600-DCROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1006b3d1c` | `EDTXT_FRAME_DATA::InsertText(__CFAttributedString const*, CFRange&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006b3ddc` | `EDTXT_FRAME_DATA::InsertText(__CFString const*, CFRange&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006b3e9c` | `EDTXT_FRAME_DATA::DoKeyForCommand(int, bool, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006b3ed0` | `EDTXT_FRAME_DATA::UnmarkText(CFRange&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006b3ee8` | `EDTXT_FRAME_DATA::SelectedRange(CFRange&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006b3f04` | `EDTXT_FRAME_DATA::SetSelectedRange(CFRange&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006b3f1c` | `EDTXT_FRAME_DATA::CharacterIndexForPoint(EHPOINT)` | method | `unknown_return_t` **slot** | `a1` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006b3fa4` | `EDTXT_FRAME_DATA::FirstRectForCharacterRange(CFRange&, CFRange*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x100a3d618` | `EDTXT_FRAME_DATA::EDTXT_FRAME_DATA()` | constructor | none | none | [600](../../../source-files/600-DCROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:600` |
 
 <a id="header"></a>
 

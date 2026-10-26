@@ -1,5 +1,7 @@
 # Chris.cpp
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 373 of 635 · previous: [FileAlias.cpp](372-FileAlias.cpp.md) · next: [HP_Options_Garritan.cpp](374-HP_Options_Garritan.cpp.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 19 (19 names) |
 | Static initializer | `__GLOBAL__sub_I_Chris.cpp` at `0x10065c324`, 688 bytes |
 | Types | static initializer 1, constructor 5, destructor 3, method 7, C++ function 1, library 2 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 19 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 17, file-local 2 |
 | Main owners | `fcdlg::FCPercussionInputMapsDialog` 7, (unqualified) 2, `FinaleTestPackingAndAlignment_EF_SEGMENTTest` 2, `FinaleTestPackingAndAlignment_EF_SEGMENT2Test` 2, `FinaleTestPackingAndAlignment_EF_SEGMENT3Test` 2 |
 | Cold parts at the end of the code | 0 (0 bytes) |
@@ -22,27 +26,27 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x10065be24` | 40 | library | file-local | `std::__1::multiset<FinString, std::__1::less<FinString>, std::__1::allocator<FinString>>::~multiset()` | — | none |
-| `0x10065be4c` | 172 | constructor | hidden | `fcdlg::FCPercussionInputMapsDialog::FCPercussionInputMapsDialog(EWND)` | none (constructor) | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
-| `0x10065bef8` | 4 | method | hidden | `fcdlg::FCPercussionInputMapsDialog::DoDataExchange(void*)` | — | 1. `void*` |
-| `0x10065befc` | 192 | method | hidden | `fcdlg::FCPercussionInputMapsDialog::OnInitDialog()` | — | none |
-| `0x10065bfbc` | 152 | method | hidden | `fcdlg::FCPercussionInputMapsDialog::OnOK()` | — | none |
-| `0x10065c054` | 100 | C++ function | hidden | `PercussionInputMapsDialog(EWND)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
-| `0x10065c0b8` | 4 | destructor | hidden | `fcdlg::FCPercussionInputMapsDialog::~FCPercussionInputMapsDialog()` | none (destructor) | none |
-| `0x10065c0bc` | 4 | method | hidden | `FinaleTestPackingAndAlignment_EF_SEGMENTTest::run(TestResult&)` | — | 1. `TestResult&` |
-| `0x10065c0c0` | 4 | method | hidden | `FinaleTestPackingAndAlignment_EF_SEGMENT2Test::run(TestResult&)` | — | 1. `TestResult&` |
-| `0x10065c0c4` | 4 | method | hidden | `FinaleTestPackingAndAlignment_EF_SEGMENT3Test::run(TestResult&)` | — | 1. `TestResult&` |
-| `0x10065c0c8` | 4 | method | hidden | `FinaleTestPackingAndAlignment_EF_SEGMENT4Test::run(TestResult&)` | — | 1. `TestResult&` |
-| `0x10065c0cc` | 20 | destructor | hidden | `fcdlg::FCPercussionInputMapsDialog::~FCPercussionInputMapsDialog()` | none (destructor) | none |
-| `0x10065c0e0` | 68 | destructor | hidden | `fcdlg::FCPercussionInputMapsDialog::~FCPercussionInputMapsDialog()` | none (destructor) | none |
-| `0x10065c124` | 108 | constructor | hidden | `FinaleTestPackingAndAlignment_EF_SEGMENTTest::FinaleTestPackingAndAlignment_EF_SEGMENTTest()` | none (constructor) | none |
-| `0x10065c190` | 108 | constructor | hidden | `FinaleTestPackingAndAlignment_EF_SEGMENT2Test::FinaleTestPackingAndAlignment_EF_SEGMENT2Test()` | none (constructor) | none |
-| `0x10065c1fc` | 108 | constructor | hidden | `FinaleTestPackingAndAlignment_EF_SEGMENT3Test::FinaleTestPackingAndAlignment_EF_SEGMENT3Test()` | none (constructor) | none |
-| `0x10065c268` | 108 | constructor | hidden | `FinaleTestPackingAndAlignment_EF_SEGMENT4Test::FinaleTestPackingAndAlignment_EF_SEGMENT4Test()` | none (constructor) | none |
-| `0x10065c2d4` | 80 | library | hidden | `std::__1::__tree<FinString, std::__1::less<FinString>, std::__1::allocator<FinString>>::destroy(std::__1::__tree_node<FinString, void*>*)` | — | 1. `std::__1::__tree_node<FinString, void*>*` (layout: [FinString](record-layouts.md#layout-FinString)) |
-| `0x10065c324` | 688 | static initializer | file-local | `__GLOBAL__sub_I_Chris.cpp` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10065be24` | 40 | library | file-local | `std::__1::multiset<FinString, std::__1::less<FinString>, std::__1::allocator<FinString>>::~multiset()` | — | none | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x10065be4c` | 172 | constructor | hidden | `fcdlg::FCPercussionInputMapsDialog::FCPercussionInputMapsDialog(EWND)` | none (constructor) | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:373` |
+| `0x10065bef8` | 4 | method | hidden | `fcdlg::FCPercussionInputMapsDialog::DoDataExchange(void*)` | — | 1. `void*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:373` |
+| `0x10065befc` | 192 | method | hidden | `fcdlg::FCPercussionInputMapsDialog::OnInitDialog()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:373` |
+| `0x10065bfbc` | 152 | method | hidden | `fcdlg::FCPercussionInputMapsDialog::OnOK()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:373` |
+| `0x10065c054` | 100 | C++ function | hidden | `PercussionInputMapsDialog(EWND)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:373` |
+| `0x10065c0b8` | 4 | destructor | hidden | `fcdlg::FCPercussionInputMapsDialog::~FCPercussionInputMapsDialog()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:373` |
+| `0x10065c0bc` | 4 | method | hidden | `FinaleTestPackingAndAlignment_EF_SEGMENTTest::run(TestResult&)` | — | 1. `TestResult&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:373` |
+| `0x10065c0c0` | 4 | method | hidden | `FinaleTestPackingAndAlignment_EF_SEGMENT2Test::run(TestResult&)` | — | 1. `TestResult&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:373` |
+| `0x10065c0c4` | 4 | method | hidden | `FinaleTestPackingAndAlignment_EF_SEGMENT3Test::run(TestResult&)` | — | 1. `TestResult&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:373` |
+| `0x10065c0c8` | 4 | method | hidden | `FinaleTestPackingAndAlignment_EF_SEGMENT4Test::run(TestResult&)` | — | 1. `TestResult&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:373` |
+| `0x10065c0cc` | 20 | destructor | hidden | `fcdlg::FCPercussionInputMapsDialog::~FCPercussionInputMapsDialog()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:373` |
+| `0x10065c0e0` | 68 | destructor | hidden | `fcdlg::FCPercussionInputMapsDialog::~FCPercussionInputMapsDialog()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:373` |
+| `0x10065c124` | 108 | constructor | hidden | `FinaleTestPackingAndAlignment_EF_SEGMENTTest::FinaleTestPackingAndAlignment_EF_SEGMENTTest()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:373` |
+| `0x10065c190` | 108 | constructor | hidden | `FinaleTestPackingAndAlignment_EF_SEGMENT2Test::FinaleTestPackingAndAlignment_EF_SEGMENT2Test()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:373` |
+| `0x10065c1fc` | 108 | constructor | hidden | `FinaleTestPackingAndAlignment_EF_SEGMENT3Test::FinaleTestPackingAndAlignment_EF_SEGMENT3Test()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:373` |
+| `0x10065c268` | 108 | constructor | hidden | `FinaleTestPackingAndAlignment_EF_SEGMENT4Test::FinaleTestPackingAndAlignment_EF_SEGMENT4Test()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:373` |
+| `0x10065c2d4` | 80 | library | hidden | `std::__1::__tree<FinString, std::__1::less<FinString>, std::__1::allocator<FinString>>::destroy(std::__1::__tree_node<FinString, void*>*)` | — | 1. `std::__1::__tree_node<FinString, void*>*` (layout: [FinString](record-layouts.md#layout-FinString)) | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x10065c324` | 688 | static initializer | file-local | `__GLOBAL__sub_I_Chris.cpp` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:373` |
 
 ## Data in binary order
 

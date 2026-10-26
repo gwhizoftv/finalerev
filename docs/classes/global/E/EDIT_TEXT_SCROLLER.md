@@ -1,10 +1,14 @@
 # `EDIT_TEXT_SCROLLER`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 39, destructor 3, constructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 256 bytes (allocation) | `operator new(256)` before its constructor |
 | Polymorphic | yes: vtable `0x1028f9b88`, 2 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -63,49 +67,49 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1006b176c` | `EDIT_TEXT_SCROLLER::EDIT_TEXT_SCROLLER()` | constructor | none | none | [393](../../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006b1890` | `EDIT_TEXT_SCROLLER::~EDIT_TEXT_SCROLLER()` | destructor | none | none | [393](../../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006b1908` | `EDIT_TEXT_SCROLLER::Deactivate()` | method | `unknown_return_t` **slot** | none | [393](../../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006b1990` | `EDIT_TEXT_SCROLLER::IEDIT_TEXT_SCROLLER(EDLG, short, short, ECNTL, ECNTL, bool, unsigned int, int, fcdlg::FCMarkingDesignerPage*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006b1ad0` | `EDIT_TEXT_SCROLLER::Terminate()` | method | `unknown_return_t` **slot** | none | [393](../../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006b1b14` | `EDIT_TEXT_SCROLLER::LoadScrollerTextBlock(short, short, bool, bool, TEXT_BLOCK_TYPE, TEXT_BLOCK_ENVIRON const*, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006b1d60` | `EDIT_TEXT_SCROLLER::SaveScrollerTextBlock()` | method | `unknown_return_t` **slot** | none | [393](../../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006b1df4` | `EDIT_TEXT_SCROLLER::SetupPaint(EDC)` | method | `unknown_return_t` **slot** | `a1` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006b1f3c` | `EDIT_TEXT_SCROLLER::UpdateFontDescriptionAndControls(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006b2008` | `EDIT_TEXT_SCROLLER::InitScrollBar()` | method | `unknown_return_t` **slot** | none | [393](../../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006b2038` | `EDIT_TEXT_SCROLLER::FinishPaint()` | method | `unknown_return_t` **slot** | none | [393](../../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006b2108` | `EDIT_TEXT_SCROLLER::Activate()` | method | `unknown_return_t` **slot** | none | [393](../../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006b218c` | `EDIT_TEXT_SCROLLER::LoadScrollerTextBlock(short, short, TEXT_BLOCK_TYPE, TEXT_BLOCK_ENVIRON const*, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006b23bc` | `EDIT_TEXT_SCROLLER::LoadScrollerTextBlock(unsigned short const*, short, TEXT_BLOCK_TYPE, TEXT_BLOCK_ENVIRON const*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006b25dc` | `EDIT_TEXT_SCROLLER::SetupScrollerTextBlock()` | method | `unknown_return_t` **slot** | none | [393](../../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006b2798` | `EDIT_TEXT_SCROLLER::ScaleScrollBar()` | method | `unknown_return_t` **slot** | none | [393](../../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006b2880` | `EDIT_TEXT_SCROLLER::SetScrollBarValue(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006b28cc` | `EDIT_TEXT_SCROLLER::Draw(EDC, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006b2a3c` | `EDIT_TEXT_SCROLLER::DoClick(EHPOINT const&, bool, bool, bool, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006b2b50` | `EDIT_TEXT_SCROLLER::DoKey(int, bool, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006b2c50` | `EDIT_TEXT_SCROLLER::Resize()` | method | `unknown_return_t` **slot** | none | [393](../../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006b2dd8` | `EDIT_TEXT_SCROLLER::GetScrollBarValue()` | method | `unknown_return_t` **slot** | none | [393](../../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006b2e28` | `EDIT_TEXT_SCROLLER::AdjustCursor(EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006b2e9c` | `EDIT_TEXT_SCROLLER::DoMenuCommand(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006b32f8` | `EDIT_TEXT_SCROLLER::AdjustMenus(EMENU, bool, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006b3530` | `EDIT_TEXT_SCROLLER::GetScrollMax()` | method | `unknown_return_t` **slot** | none | [393](../../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006b3590` | `EDIT_TEXT_SCROLLER::ClampScrollBar()` | method | `unknown_return_t` **slot** | none | [393](../../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006b3618` | `EDIT_TEXT_SCROLLER::AutoScrollLine(TEXT_LINE_COORDS const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006b36e0` | `EDIT_TEXT_SCROLLER::Scroll(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006b37ac` | `EDIT_TEXT_SCROLLER::TrackFilter(EHPOINT*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006b3838` | `EDIT_TEXT_SCROLLER::ScrollUpOneLine()` | method | `unknown_return_t` **slot** | none | [393](../../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006b38e4` | `EDIT_TEXT_SCROLLER::ScrollDownOneLine()` | method | `unknown_return_t` **slot** | none | [393](../../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006b39bc` | `EDIT_TEXT_SCROLLER::PageUp()` | method | `unknown_return_t` **slot** | none | [393](../../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006b3a10` | `EDIT_TEXT_SCROLLER::PageDown()` | method | `unknown_return_t` **slot** | none | [393](../../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006b3a64` | `EDIT_TEXT_SCROLLER::UpdateSelectionToCurrentLyric(bool, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006b3ba4` | `EDIT_TEXT_SCROLLER::HandleScrollBar(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006b3c78` | `EDIT_TEXT_SCROLLER::GetWordWrap() const` | method | `unknown_return_t` **slot** | none | [393](../../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006b3c88` | `EDIT_TEXT_SCROLLER::GetLineSpacing() const` | method | `unknown_return_t` **slot** | none | [393](../../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006b3c98` | `EDIT_TEXT_SCROLLER::GetLineSpacingIsPercent() const` | method | `unknown_return_t` **slot** | none | [393](../../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006b3ca8` | `EDIT_TEXT_SCROLLER::GetDlgFrameRect(EHRECT&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006b3d08` | `EDIT_TEXT_SCROLLER::CopeWithMSWControl()` | method | `unknown_return_t` **slot** | none | [393](../../../source-files/393-TXSCRLLR.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1006b176c` | `EDIT_TEXT_SCROLLER::EDIT_TEXT_SCROLLER()` | constructor | none | none | [393](../../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006b1890` | `EDIT_TEXT_SCROLLER::~EDIT_TEXT_SCROLLER()` | destructor | none | none | [393](../../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006b1908` | `EDIT_TEXT_SCROLLER::Deactivate()` | method | `unknown_return_t` **slot** | none | [393](../../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006b1990` | `EDIT_TEXT_SCROLLER::IEDIT_TEXT_SCROLLER(EDLG, short, short, ECNTL, ECNTL, bool, unsigned int, int, fcdlg::FCMarkingDesignerPage*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006b1ad0` | `EDIT_TEXT_SCROLLER::Terminate()` | method | `unknown_return_t` **slot** | none | [393](../../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006b1b14` | `EDIT_TEXT_SCROLLER::LoadScrollerTextBlock(short, short, bool, bool, TEXT_BLOCK_TYPE, TEXT_BLOCK_ENVIRON const*, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006b1d60` | `EDIT_TEXT_SCROLLER::SaveScrollerTextBlock()` | method | `unknown_return_t` **slot** | none | [393](../../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006b1df4` | `EDIT_TEXT_SCROLLER::SetupPaint(EDC)` | method | `unknown_return_t` **slot** | `a1` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006b1f3c` | `EDIT_TEXT_SCROLLER::UpdateFontDescriptionAndControls(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006b2008` | `EDIT_TEXT_SCROLLER::InitScrollBar()` | method | `unknown_return_t` **slot** | none | [393](../../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006b2038` | `EDIT_TEXT_SCROLLER::FinishPaint()` | method | `unknown_return_t` **slot** | none | [393](../../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006b2108` | `EDIT_TEXT_SCROLLER::Activate()` | method | `unknown_return_t` **slot** | none | [393](../../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006b218c` | `EDIT_TEXT_SCROLLER::LoadScrollerTextBlock(short, short, TEXT_BLOCK_TYPE, TEXT_BLOCK_ENVIRON const*, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006b23bc` | `EDIT_TEXT_SCROLLER::LoadScrollerTextBlock(unsigned short const*, short, TEXT_BLOCK_TYPE, TEXT_BLOCK_ENVIRON const*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006b25dc` | `EDIT_TEXT_SCROLLER::SetupScrollerTextBlock()` | method | `unknown_return_t` **slot** | none | [393](../../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006b2798` | `EDIT_TEXT_SCROLLER::ScaleScrollBar()` | method | `unknown_return_t` **slot** | none | [393](../../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006b2880` | `EDIT_TEXT_SCROLLER::SetScrollBarValue(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006b28cc` | `EDIT_TEXT_SCROLLER::Draw(EDC, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006b2a3c` | `EDIT_TEXT_SCROLLER::DoClick(EHPOINT const&, bool, bool, bool, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006b2b50` | `EDIT_TEXT_SCROLLER::DoKey(int, bool, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006b2c50` | `EDIT_TEXT_SCROLLER::Resize()` | method | `unknown_return_t` **slot** | none | [393](../../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006b2dd8` | `EDIT_TEXT_SCROLLER::GetScrollBarValue()` | method | `unknown_return_t` **slot** | none | [393](../../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006b2e28` | `EDIT_TEXT_SCROLLER::AdjustCursor(EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006b2e9c` | `EDIT_TEXT_SCROLLER::DoMenuCommand(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006b32f8` | `EDIT_TEXT_SCROLLER::AdjustMenus(EMENU, bool, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006b3530` | `EDIT_TEXT_SCROLLER::GetScrollMax()` | method | `unknown_return_t` **slot** | none | [393](../../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006b3590` | `EDIT_TEXT_SCROLLER::ClampScrollBar()` | method | `unknown_return_t` **slot** | none | [393](../../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006b3618` | `EDIT_TEXT_SCROLLER::AutoScrollLine(TEXT_LINE_COORDS const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006b36e0` | `EDIT_TEXT_SCROLLER::Scroll(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006b37ac` | `EDIT_TEXT_SCROLLER::TrackFilter(EHPOINT*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006b3838` | `EDIT_TEXT_SCROLLER::ScrollUpOneLine()` | method | `unknown_return_t` **slot** | none | [393](../../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006b38e4` | `EDIT_TEXT_SCROLLER::ScrollDownOneLine()` | method | `unknown_return_t` **slot** | none | [393](../../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006b39bc` | `EDIT_TEXT_SCROLLER::PageUp()` | method | `unknown_return_t` **slot** | none | [393](../../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006b3a10` | `EDIT_TEXT_SCROLLER::PageDown()` | method | `unknown_return_t` **slot** | none | [393](../../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006b3a64` | `EDIT_TEXT_SCROLLER::UpdateSelectionToCurrentLyric(bool, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006b3ba4` | `EDIT_TEXT_SCROLLER::HandleScrollBar(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006b3c78` | `EDIT_TEXT_SCROLLER::GetWordWrap() const` | method | `unknown_return_t` **slot** | none | [393](../../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006b3c88` | `EDIT_TEXT_SCROLLER::GetLineSpacing() const` | method | `unknown_return_t` **slot** | none | [393](../../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006b3c98` | `EDIT_TEXT_SCROLLER::GetLineSpacingIsPercent() const` | method | `unknown_return_t` **slot** | none | [393](../../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006b3ca8` | `EDIT_TEXT_SCROLLER::GetDlgFrameRect(EHRECT&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006b3d08` | `EDIT_TEXT_SCROLLER::CopeWithMSWControl()` | method | `unknown_return_t` **slot** | none | [393](../../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:393` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `DrumLayoutPMMRef`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 10 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 106 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -30,18 +34,18 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1003ccb3c` | `DrumLayoutPMMRef::Load(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) |
-| `0x1003ccb50` | `DrumLayoutPMMRef::Save(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) |
-| `0x1003ccb60` | `DrumLayoutPMMRef::Exist(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) |
-| `0x1003ccb70` | `DrumLayoutPMMRef::Delete(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) |
-| `0x100591934` | `DrumLayoutPMMRef::GetDrumLayoutPmmRefSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [319](../../../source-files/319-DrumLayoutPmmRefMarkup.cpp.md) |
-| `0x100591978` | `DrumLayoutPMMRef::SetPercMapRefID(DrumLayoutPMMRef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [319](../../../source-files/319-DrumLayoutPmmRefMarkup.cpp.md) |
-| `0x1005919a4` | `DrumLayoutPMMRef::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [319](../../../source-files/319-DrumLayoutPmmRefMarkup.cpp.md) |
-| `0x100591a80` | `DrumLayoutPMMRef::CreateDrumLayoutPmmRef(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [319](../../../source-files/319-DrumLayoutPmmRefMarkup.cpp.md) |
-| `0x100591b64` | `DrumLayoutPMMRef::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [319](../../../source-files/319-DrumLayoutPmmRefMarkup.cpp.md) |
-| `0x100591bb0` | `DrumLayoutPMMRef::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [319](../../../source-files/319-DrumLayoutPmmRefMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1003ccb3c` | `DrumLayoutPMMRef::Load(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:222` |
+| `0x1003ccb50` | `DrumLayoutPMMRef::Save(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:222` |
+| `0x1003ccb60` | `DrumLayoutPMMRef::Exist(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:222` |
+| `0x1003ccb70` | `DrumLayoutPMMRef::Delete(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:222` |
+| `0x100591934` | `DrumLayoutPMMRef::GetDrumLayoutPmmRefSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [319](../../../source-files/319-DrumLayoutPmmRefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:319` |
+| `0x100591978` | `DrumLayoutPMMRef::SetPercMapRefID(DrumLayoutPMMRef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [319](../../../source-files/319-DrumLayoutPmmRefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:319` |
+| `0x1005919a4` | `DrumLayoutPMMRef::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [319](../../../source-files/319-DrumLayoutPmmRefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:319` |
+| `0x100591a80` | `DrumLayoutPMMRef::CreateDrumLayoutPmmRef(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [319](../../../source-files/319-DrumLayoutPmmRefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:319` |
+| `0x100591b64` | `DrumLayoutPMMRef::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [319](../../../source-files/319-DrumLayoutPmmRefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:319` |
+| `0x100591bb0` | `DrumLayoutPMMRef::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [319](../../../source-files/319-DrumLayoutPmmRefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:319` |
 
 ## Static members
 

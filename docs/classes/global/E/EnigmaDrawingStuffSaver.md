@@ -1,10 +1,14 @@
 # `EnigmaDrawingStuffSaver`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 2, destructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 34 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -28,11 +32,11 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100073170` | `EnigmaDrawingStuffSaver::DrawingStuffSave(MusView*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [27](../../../source-files/027-MusView.mm.md) |
-| `0x10007353c` | `EnigmaDrawingStuffSaver::DrawingStuffRestore()` | method | `unknown_return_t` **slot** | none | [27](../../../source-files/027-MusView.mm.md) |
-| `0x1000fb760` | `EnigmaDrawingStuffSaver::~EnigmaDrawingStuffSaver()` | destructor | none | none | [60](../../../source-files/060-GlobalDocState.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100073170` | `EnigmaDrawingStuffSaver::DrawingStuffSave(MusView*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [27](../../../source-files/027-MusView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:27` |
+| `0x10007353c` | `EnigmaDrawingStuffSaver::DrawingStuffRestore()` | method | `unknown_return_t` **slot** | none | [27](../../../source-files/027-MusView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:27` |
+| `0x1000fb760` | `EnigmaDrawingStuffSaver::~EnigmaDrawingStuffSaver()` | destructor | none | none | [60](../../../source-files/060-GlobalDocState.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:60` |
 
 <a id="header"></a>
 

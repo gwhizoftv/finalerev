@@ -1,10 +1,14 @@
 # `fcdlg::FCMeasureExpressionPositioningPage`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 18, destructor 3, constructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 336 bytes | |
 | Polymorphic | yes: vtable `0x1028fb910`, 84 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinPropertyPage` (public) | typeinfo |
@@ -125,28 +129,28 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10070d70c` | `fcdlg::FCMeasureExpressionPositioningPage::FCMeasureExpressionPositioningPage()` | constructor | none | none | [422](../../source-files/422-MeasureExpPositioningPage.cpp.md) |
-| `0x10070d7d0` | `fcdlg::FCMeasureExpressionPositioningPage::~FCMeasureExpressionPositioningPage()` | destructor | none | none | [422](../../source-files/422-MeasureExpPositioningPage.cpp.md) |
-| `0x10070d848` | `fcdlg::FCMeasureExpressionPositioningPage::InitPage(TextExpression&, ShapeExpression&, bool&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [422](../../source-files/422-MeasureExpPositioningPage.cpp.md) |
-| `0x10070d854` | `fcdlg::FCMeasureExpressionPositioningPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [422](../../source-files/422-MeasureExpPositioningPage.cpp.md) |
-| `0x10070d858` | `fcdlg::FCMeasureExpressionPositioningPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [422](../../source-files/422-MeasureExpPositioningPage.cpp.md) |
-| `0x10070d8fc` | `fcdlg::FCMeasureExpressionPositioningPage::OnPopupSelchange()` | method | `unknown_return_t` **slot** | none | [422](../../source-files/422-MeasureExpPositioningPage.cpp.md) |
-| `0x10070d938` | `fcdlg::FCMeasureExpressionPositioningPage::OnUseCatPosition()` | method | `unknown_return_t` **slot** | none | [422](../../source-files/422-MeasureExpPositioningPage.cpp.md) |
-| `0x10070da30` | `fcdlg::FCMeasureExpressionPositioningPage::OnOK()` | method | `unknown_return_t` **slot** | none | [422](../../source-files/422-MeasureExpPositioningPage.cpp.md) |
-| `0x10070da34` | `fcdlg::FCMeasureExpressionPositioningPage::OnQueryCancel()` | method | `unknown_return_t` **slot** | none | [422](../../source-files/422-MeasureExpPositioningPage.cpp.md) |
-| `0x10070da48` | `fcdlg::FCMeasureExpressionPositioningPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [422](../../source-files/422-MeasureExpPositioningPage.cpp.md) |
-| `0x10070da68` | `fcdlg::FCMeasureExpressionPositioningPage::ExtractSettings()` | method | `unknown_return_t` **slot** | none | [422](../../source-files/422-MeasureExpPositioningPage.cpp.md) |
-| `0x10070dcac` | `fcdlg::FCMeasureExpressionPositioningPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [422](../../source-files/422-MeasureExpPositioningPage.cpp.md) |
-| `0x10070dce4` | `fcdlg::FCMeasureExpressionPositioningPage::InstallSettings()` | method | `unknown_return_t` **slot** | none | [422](../../source-files/422-MeasureExpPositioningPage.cpp.md) |
-| `0x10070df7c` | `fcdlg::FCMeasureExpressionPositioningPage::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [422](../../source-files/422-MeasureExpPositioningPage.cpp.md) |
-| `0x10070e2d8` | `fcdlg::FCMeasureExpressionPositioningPage::GetCategoryID() const` | method | `unknown_return_t` **slot** | none | [422](../../source-files/422-MeasureExpPositioningPage.cpp.md) |
-| `0x10070e2f4` | `fcdlg::FCMeasureExpressionPositioningPage::GetMeasExprAlign() const` | method | `unknown_return_t` **slot** | none | [422](../../source-files/422-MeasureExpPositioningPage.cpp.md) |
-| `0x10070e310` | `fcdlg::FCMeasureExpressionPositioningPage::SetExampleBitmap()` | method | `unknown_return_t` **slot** | none | [422](../../source-files/422-MeasureExpPositioningPage.cpp.md) |
-| `0x10070e4c4` | `fcdlg::FCMeasureExpressionPositioningPage::UpdateControlsFromCatPosCB()` | method | `unknown_return_t` **slot** | none | [422](../../source-files/422-MeasureExpPositioningPage.cpp.md) |
-| `0x10070e640` | `fcdlg::FCMeasureExpressionPositioningPage::GetNewAlignment(MeasExprAlign&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [422](../../source-files/422-MeasureExpPositioningPage.cpp.md) |
-| `0x10070e6f0` | `fcdlg::FCMeasureExpressionPositioningPage::ExpressionExistsInDocument() const` | method | `unknown_return_t` **slot** | none | [422](../../source-files/422-MeasureExpPositioningPage.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10070d70c` | `fcdlg::FCMeasureExpressionPositioningPage::FCMeasureExpressionPositioningPage()` | constructor | none | none | [422](../../source-files/422-MeasureExpPositioningPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:422` |
+| `0x10070d7d0` | `fcdlg::FCMeasureExpressionPositioningPage::~FCMeasureExpressionPositioningPage()` | destructor | none | none | [422](../../source-files/422-MeasureExpPositioningPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:422` |
+| `0x10070d848` | `fcdlg::FCMeasureExpressionPositioningPage::InitPage(TextExpression&, ShapeExpression&, bool&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [422](../../source-files/422-MeasureExpPositioningPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:422` |
+| `0x10070d854` | `fcdlg::FCMeasureExpressionPositioningPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [422](../../source-files/422-MeasureExpPositioningPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:422` |
+| `0x10070d858` | `fcdlg::FCMeasureExpressionPositioningPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [422](../../source-files/422-MeasureExpPositioningPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:422` |
+| `0x10070d8fc` | `fcdlg::FCMeasureExpressionPositioningPage::OnPopupSelchange()` | method | `unknown_return_t` **slot** | none | [422](../../source-files/422-MeasureExpPositioningPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:422` |
+| `0x10070d938` | `fcdlg::FCMeasureExpressionPositioningPage::OnUseCatPosition()` | method | `unknown_return_t` **slot** | none | [422](../../source-files/422-MeasureExpPositioningPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:422` |
+| `0x10070da30` | `fcdlg::FCMeasureExpressionPositioningPage::OnOK()` | method | `unknown_return_t` **slot** | none | [422](../../source-files/422-MeasureExpPositioningPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:422` |
+| `0x10070da34` | `fcdlg::FCMeasureExpressionPositioningPage::OnQueryCancel()` | method | `unknown_return_t` **slot** | none | [422](../../source-files/422-MeasureExpPositioningPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:422` |
+| `0x10070da48` | `fcdlg::FCMeasureExpressionPositioningPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [422](../../source-files/422-MeasureExpPositioningPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:422` |
+| `0x10070da68` | `fcdlg::FCMeasureExpressionPositioningPage::ExtractSettings()` | method | `unknown_return_t` **slot** | none | [422](../../source-files/422-MeasureExpPositioningPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:422` |
+| `0x10070dcac` | `fcdlg::FCMeasureExpressionPositioningPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [422](../../source-files/422-MeasureExpPositioningPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:422` |
+| `0x10070dce4` | `fcdlg::FCMeasureExpressionPositioningPage::InstallSettings()` | method | `unknown_return_t` **slot** | none | [422](../../source-files/422-MeasureExpPositioningPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:422` |
+| `0x10070df7c` | `fcdlg::FCMeasureExpressionPositioningPage::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [422](../../source-files/422-MeasureExpPositioningPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:422` |
+| `0x10070e2d8` | `fcdlg::FCMeasureExpressionPositioningPage::GetCategoryID() const` | method | `unknown_return_t` **slot** | none | [422](../../source-files/422-MeasureExpPositioningPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:422` |
+| `0x10070e2f4` | `fcdlg::FCMeasureExpressionPositioningPage::GetMeasExprAlign() const` | method | `unknown_return_t` **slot** | none | [422](../../source-files/422-MeasureExpPositioningPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:422` |
+| `0x10070e310` | `fcdlg::FCMeasureExpressionPositioningPage::SetExampleBitmap()` | method | `unknown_return_t` **slot** | none | [422](../../source-files/422-MeasureExpPositioningPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:422` |
+| `0x10070e4c4` | `fcdlg::FCMeasureExpressionPositioningPage::UpdateControlsFromCatPosCB()` | method | `unknown_return_t` **slot** | none | [422](../../source-files/422-MeasureExpPositioningPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:422` |
+| `0x10070e640` | `fcdlg::FCMeasureExpressionPositioningPage::GetNewAlignment(MeasExprAlign&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [422](../../source-files/422-MeasureExpPositioningPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:422` |
+| `0x10070e6f0` | `fcdlg::FCMeasureExpressionPositioningPage::ExpressionExistsInDocument() const` | method | `unknown_return_t` **slot** | none | [422](../../source-files/422-MeasureExpPositioningPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:422` |
 
 <a id="header"></a>
 

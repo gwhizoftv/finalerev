@@ -1,10 +1,14 @@
 # `MarkingCategoryName`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 8, constructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 106 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -24,17 +28,17 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1006d5ab4` | `MarkingCategoryName::SaveMarkingCategoryName(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [405](../../../source-files/405-MarkingCategories.cpp.md) |
-| `0x1006da1f8` | `MarkingCategoryName::MarkingCategoryName(short)` | constructor | none | `a1` **slots** | [405](../../../source-files/405-MarkingCategories.cpp.md) |
-| `0x1008041cc` | `MarkingCategoryName::GetMarkingCategoryNameSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) |
-| `0x100804210` | `MarkingCategoryName::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) |
-| `0x1008042c4` | `MarkingCategoryName::SetName(MarkingCategoryName&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) |
-| `0x100804350` | `MarkingCategoryName::ResetFoundNameFlag()` | method | `unknown_return_t` **slot** | none | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) |
-| `0x10080435c` | `MarkingCategoryName::CreateMarkingCategoryName(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) |
-| `0x100804450` | `MarkingCategoryName::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) |
-| `0x1008044b0` | `MarkingCategoryName::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1006d5ab4` | `MarkingCategoryName::SaveMarkingCategoryName(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [405](../../../source-files/405-MarkingCategories.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:405` |
+| `0x1006da1f8` | `MarkingCategoryName::MarkingCategoryName(short)` | constructor | none | `a1` **slots** | [405](../../../source-files/405-MarkingCategories.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:405` |
+| `0x1008041cc` | `MarkingCategoryName::GetMarkingCategoryNameSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:485` |
+| `0x100804210` | `MarkingCategoryName::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:485` |
+| `0x1008042c4` | `MarkingCategoryName::SetName(MarkingCategoryName&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:485` |
+| `0x100804350` | `MarkingCategoryName::ResetFoundNameFlag()` | method | `unknown_return_t` **slot** | none | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:485` |
+| `0x10080435c` | `MarkingCategoryName::CreateMarkingCategoryName(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:485` |
+| `0x100804450` | `MarkingCategoryName::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:485` |
+| `0x1008044b0` | `MarkingCategoryName::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:485` |
 
 ## Static members
 

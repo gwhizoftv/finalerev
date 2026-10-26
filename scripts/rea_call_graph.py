@@ -7,10 +7,13 @@ Call relationships are read exclusively from captured REA responses.
 import argparse
 from collections import Counter, defaultdict
 import csv
+import functools
 import hashlib
+import io
 import json
 import re
 import subprocess
+import tarfile
 from pathlib import Path
 
 from source_files import ROOT, read_binary, build
@@ -94,32 +97,43 @@ def cells(line):
     return [s.strip() for s in re.split(r"(?<!\\)\|", line.strip().strip("|"))]
 
 
-def verify_documentation_baseline():
+@functools.lru_cache(maxsize=1)
+def baseline_documents():
+    """Read the frozen facts from Git so later reference annotations cannot alter the graph."""
     paths = ["docs/CLASSES.md", "docs/SOURCE-FILES.md", "docs/classes", "docs/source-files"]
     tree = subprocess.check_output(["git", "ls-tree", "-r", BASELINE, "--", *paths], cwd=ROOT, text=True)
+    archive = subprocess.check_output(["git", "archive", BASELINE, "--", *paths], cwd=ROOT)
+    with tarfile.open(fileobj=io.BytesIO(archive)) as tar:
+        documents = {member.name: tar.extractfile(member).read() for member in tar if member.isfile()}
     hashes = {}
     for line in tree.splitlines():
         entry, name = line.split("\t", 1)
         expected = entry.split()[2]
-        content = (ROOT / name).read_bytes()
+        content = documents[name]
         actual = hashlib.sha1(f"blob {len(content)}\0".encode() + content).hexdigest()
         if actual != expected:
             raise ValueError(f"Documentation differs from pinned baseline: {name}")
         hashes[name] = expected
     if not hashes:
         raise ValueError("Documentation baseline unavailable")
-    return hashes
+    return documents, hashes
+
+
+def verify_documentation_baseline():
+    return baseline_documents()[1]
 
 
 def documentation():
     """Carry the existing evidence tables, including their explicit slots, without re-inferring types."""
     classes, members, signatures = {}, defaultdict(set), defaultdict(list)
-    for path in sorted((ROOT / "docs/classes").rglob("*.md")):
-        text = path.read_text()
+    documents, _ = baseline_documents()
+    for doc, content in sorted(documents.items()):
+        if not doc.startswith('docs/classes/') or not doc.endswith('.md'):
+            continue
+        text = content.decode()
         title = re.match(r"# `([^`]+)`\n", text)
         if not title:
             continue
-        doc = path.relative_to(ROOT).as_posix()
         tables = defaultdict(list)
         section = "summary"
         for line in text.split("\n<a id=\"header\"")[0].splitlines()[2:]:
@@ -141,20 +155,22 @@ def documentation():
                                             "parameter_names": row[4], "source_range": row[5]})
             else:
                 tables[section].append(row)
-        classes[doc] = {"name": title[1], "sha256": sha256(path), "tables": dict(tables)}
+        classes[doc] = {"name": title[1], "sha256": hashlib.sha256(content).hexdigest(), "tables": dict(tables)}
     # Free functions/templates/Objective-C methods also have documented signatures.
-    for path in sorted((ROOT / "docs/source-files").glob("*.md")):
+    for doc, content in sorted(documents.items()):
+        if not doc.startswith('docs/source-files/') or not doc.endswith('.md'):
+            continue
         section = ""
-        for line in path.read_text().splitlines():
+        for line in content.decode().splitlines():
             if line.startswith("## "):
                 section = line
             if section != "## Functions in binary order" or not line.startswith("| `0x"):
                 continue
             row = cells(line)
             if len(row) != 7:
-                raise ValueError(f"Unexpected function table: {path}")
+                raise ValueError(f"Unexpected function table: {doc}")
             address = row[0].strip("`")
-            signatures[address].append({"document": path.relative_to(ROOT).as_posix(),
+            signatures[address].append({"document": doc,
                                         "symbol": row[4], "kind": row[2], "return_type": row[5],
                                         "return_type_known": row[5] not in {"—", ""} and "not recorded" not in row[5] and "unknown" not in row[5],
                                         "parameters": row[6]})
@@ -415,11 +431,12 @@ def render(capture, out):
     dump(out / "annotations.json", {"baseline": BASELINE, "classes": classes, "functions": signatures,
                                     "provider_functions": {a: n["provider_metadata"] for a, n in graph.nodes.items() if "provider_metadata" in n},
                                     "reference_identities": {a: n["reference_metadata"] for a, n in graph.nodes.items() if "reference_metadata" in n},
-                                    "class_annotations": (ROOT / "docs/classes/annotations.tsv").read_text(),
+                                    "class_annotations": baseline_documents()[0]["docs/classes/annotations.tsv"].decode(),
                                     "interpretation": "Table cells retain their original evidence and slot markers; access widths and draft packing do not establish ABI types or alignment."})
     dump(out / "native-results.json", graph.focused)
     dump(out / "native-graphs.json", graph.native_graphs)
-    focused = ["# Focused REA call relationships", "", "Generated from native REA evidence. Calls describe static relationships, not runtime execution order.",
+    focused = ["# Focused REA call relationships", "", "[Component origins](../../THIRD-PARTY.md) · [Origin sidecar](../origins.tsv)",
+               "", "Generated from native REA evidence. Calls describe static relationships, not runtime execution order.",
                "", "The evidence column resolves through [evidence-index.tsv](evidence-index.tsv) to an exact response line in the capture manifest.",
                "", "Candidate jumps and provider-untyped relationships are kept distinct from verified calls."]
     for root in FOCUS:

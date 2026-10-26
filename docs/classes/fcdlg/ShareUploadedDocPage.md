@@ -1,10 +1,14 @@
 # `fcdlg::ShareUploadedDocPage`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 5, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028d0d70`, 84 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::MusicSharingPropertyPageLayout` (public) | typeinfo |
@@ -107,14 +111,14 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1000c6014` | `fcdlg::ShareUploadedDocPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [45](../../source-files/045-Test_ScoreManagerInstrumentsController.cpp.md) |
-| `0x1000c6054` | `fcdlg::ShareUploadedDocPage::OnSharePrivatelyClicked()` | method | `unknown_return_t` **slot** | none | [45](../../source-files/045-Test_ScoreManagerInstrumentsController.cpp.md) |
-| `0x1000c60b4` | `fcdlg::ShareUploadedDocPage::OnCreatePublicLinkClicked()` | method | `unknown_return_t` **slot** | none | [45](../../source-files/045-Test_ScoreManagerInstrumentsController.cpp.md) |
-| `0x1000c6118` | `fcdlg::ShareUploadedDocPage::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [45](../../source-files/045-Test_ScoreManagerInstrumentsController.cpp.md) |
-| `0x1000c6120` | `fcdlg::ShareUploadedDocPage::OnMSG(unsigned int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [45](../../source-files/045-Test_ScoreManagerInstrumentsController.cpp.md) |
-| `0x1000c61cc` | `fcdlg::ShareUploadedDocPage::~ShareUploadedDocPage()` | destructor | none | none | [45](../../source-files/045-Test_ScoreManagerInstrumentsController.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1000c6014` | `fcdlg::ShareUploadedDocPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [45](../../source-files/045-Test_ScoreManagerInstrumentsController.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:45` |
+| `0x1000c6054` | `fcdlg::ShareUploadedDocPage::OnSharePrivatelyClicked()` | method | `unknown_return_t` **slot** | none | [45](../../source-files/045-Test_ScoreManagerInstrumentsController.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:45` |
+| `0x1000c60b4` | `fcdlg::ShareUploadedDocPage::OnCreatePublicLinkClicked()` | method | `unknown_return_t` **slot** | none | [45](../../source-files/045-Test_ScoreManagerInstrumentsController.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:45` |
+| `0x1000c6118` | `fcdlg::ShareUploadedDocPage::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [45](../../source-files/045-Test_ScoreManagerInstrumentsController.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:45` |
+| `0x1000c6120` | `fcdlg::ShareUploadedDocPage::OnMSG(unsigned int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [45](../../source-files/045-Test_ScoreManagerInstrumentsController.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:45` |
+| `0x1000c61cc` | `fcdlg::ShareUploadedDocPage::~ShareUploadedDocPage()` | destructor | none | none | [45](../../source-files/045-Test_ScoreManagerInstrumentsController.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:45` |
 
 <a id="header"></a>
 

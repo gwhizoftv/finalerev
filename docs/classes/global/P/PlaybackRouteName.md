@@ -1,10 +1,14 @@
 # `PlaybackRouteName`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 10, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 106 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -24,19 +28,19 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1003be950` | `PlaybackRouteName::PlaybackRouteName(short)` | constructor | none | `a1` **slots** | [217](../../../source-files/217-LIBROTS.CPP.md) |
-| `0x1004805a4` | `PlaybackRouteName::GetPlaybackRouteNameSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [267](../../../source-files/267-PlaybackRouteNameMarkup.cpp.md) |
-| `0x1004805e8` | `PlaybackRouteName::SetName(PlaybackRouteName&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [267](../../../source-files/267-PlaybackRouteNameMarkup.cpp.md) |
-| `0x10048064c` | `PlaybackRouteName::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [267](../../../source-files/267-PlaybackRouteNameMarkup.cpp.md) |
-| `0x100480728` | `PlaybackRouteName::CreatePlaybackRouteName(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [267](../../../source-files/267-PlaybackRouteNameMarkup.cpp.md) |
-| `0x100480820` | `PlaybackRouteName::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [267](../../../source-files/267-PlaybackRouteNameMarkup.cpp.md) |
-| `0x100480888` | `PlaybackRouteName::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [267](../../../source-files/267-PlaybackRouteNameMarkup.cpp.md) |
-| `0x100a55134` | `PlaybackRouteName::LoadPlaybackRouteName(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [605](../../../source-files/605-CLRMIDIM.CPP.md) |
-| `0x100a55140` | `PlaybackRouteName::LoadPlaybackRouteNameByCmper(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [605](../../../source-files/605-CLRMIDIM.CPP.md) |
-| `0x100a55224` | `PlaybackRouteName::SavePlaybackRouteName(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [605](../../../source-files/605-CLRMIDIM.CPP.md) |
-| `0x100a5523c` | `PlaybackRouteName::SavePlaybackRouteNameByCmper(unsigned short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [605](../../../source-files/605-CLRMIDIM.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1003be950` | `PlaybackRouteName::PlaybackRouteName(short)` | constructor | none | `a1` **slots** | [217](../../../source-files/217-LIBROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:217` |
+| `0x1004805a4` | `PlaybackRouteName::GetPlaybackRouteNameSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [267](../../../source-files/267-PlaybackRouteNameMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:267` |
+| `0x1004805e8` | `PlaybackRouteName::SetName(PlaybackRouteName&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [267](../../../source-files/267-PlaybackRouteNameMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:267` |
+| `0x10048064c` | `PlaybackRouteName::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [267](../../../source-files/267-PlaybackRouteNameMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:267` |
+| `0x100480728` | `PlaybackRouteName::CreatePlaybackRouteName(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [267](../../../source-files/267-PlaybackRouteNameMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:267` |
+| `0x100480820` | `PlaybackRouteName::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [267](../../../source-files/267-PlaybackRouteNameMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:267` |
+| `0x100480888` | `PlaybackRouteName::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [267](../../../source-files/267-PlaybackRouteNameMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:267` |
+| `0x100a55134` | `PlaybackRouteName::LoadPlaybackRouteName(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [605](../../../source-files/605-CLRMIDIM.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:605` |
+| `0x100a55140` | `PlaybackRouteName::LoadPlaybackRouteNameByCmper(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [605](../../../source-files/605-CLRMIDIM.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:605` |
+| `0x100a55224` | `PlaybackRouteName::SavePlaybackRouteName(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [605](../../../source-files/605-CLRMIDIM.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:605` |
+| `0x100a5523c` | `PlaybackRouteName::SavePlaybackRouteNameByCmper(unsigned short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [605](../../../source-files/605-CLRMIDIM.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:605` |
 
 ## Static members
 

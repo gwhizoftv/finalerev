@@ -1,5 +1,7 @@
 # othertag.cpp
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 316 of 635 · previous: [HP_Options_Techniques.cpp](315-HP_Options_Techniques.cpp.md) · next: [TextOptions.cpp](317-TextOptions.cpp.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 55 (55 names) |
 | Static initializer | `__GLOBAL__sub_I_othertag.cpp` at `0x10058a4c8`, 100 bytes |
 | Types | static initializer 1, constructor 6, destructor 3, method 23, namespace function 14, C function 8 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 61 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 38, file-local 17 |
 | Main owners | `fcdlg::FCBeamOptionsPage` 14, (unqualified) 9, `USpinControl` 8, `edb` 8, `edlg` 6 |
 | Cold parts at the end of the code | 6 (216 bytes) |
@@ -22,76 +26,76 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x100586f70` | 68 | constructor | hidden | `USpinControl::USpinControl()` | none (constructor) | none |
-| `0x100586fb4` | 68 | constructor | hidden | `USpinControl::USpinControl()` | none (constructor) | none |
-| `0x100586ff8` | 172 | method | hidden | `USpinControl::Init(EDLG, short, int, int, int, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `int`<br>4. `int`<br>5. `int`<br>6. `void*` |
-| `0x1005870a4` | 56 | method | hidden | `USpinControl::DoSpin(short)` | — | 1. `short` |
-| `0x1005870dc` | 124 | method | hidden | `USpinControl::SetValue(int)` | — | 1. `int` |
-| `0x100587158` | 8 | method | hidden | `USpinControl::GetValue() const` | — | none<br>qualifier `const` |
-| `0x100587160` | 8 | method | hidden | `USpinControl::CalcNextValue(int, short)` | — | 1. `int`<br>2. `short` |
-| `0x100587168` | 184 | method | hidden | `USpinControl::ProcessMessage(EWND, unsigned int, long, long, void*)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
-| `0x100587220` | 160 | constructor | hidden | `fcdlg::FCBeamOptionsPage::FCBeamOptionsPage()` | none (constructor) | none |
-| `0x1005872c0` | 232 | method | hidden | `fcdlg::FCBeamOptionsPage::LoadBeamSettings()` | — | none |
-| `0x1005873a8` | 4 | constructor | hidden | `fcdlg::FCBeamOptionsPage::FCBeamOptionsPage()` | none (constructor) | none |
-| `0x1005873ac` | 88 | destructor | hidden | `fcdlg::FCBeamOptionsPage::~FCBeamOptionsPage()` | none (destructor) | none |
-| `0x100587404` | 4 | destructor | hidden | `fcdlg::FCBeamOptionsPage::~FCBeamOptionsPage()` | none (destructor) | none |
-| `0x100587408` | 20 | destructor | hidden | `fcdlg::FCBeamOptionsPage::~FCBeamOptionsPage()` | none (destructor) | none |
-| `0x10058741c` | 4 | method | hidden | `fcdlg::FCBeamOptionsPage::DoDataExchange(void*)` | — | 1. `void*` |
-| `0x100587420` | 224 | method | hidden | `fcdlg::FCBeamOptionsPage::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
-| `0x100587500` | 248 | method | hidden | `fcdlg::FCBeamOptionsPage::UpdateBeamingPic()` | — | none |
-| `0x1005875f8` | 544 | method | hidden | `fcdlg::FCBeamOptionsPage::OnOK()` | — | none |
-| `0x100587818` | 608 | method | hidden | `fcdlg::FCBeamOptionsPage::OnKillActive()` | — | none |
-| `0x100587a78` | 724 | method | hidden | `fcdlg::FCBeamOptionsPage::OnSetActive()` | — | none |
-| `0x100587d4c` | 8 | method | hidden | `fcdlg::FCBeamOptionsPage::OnInitDialog()` | — | none |
-| `0x100587d54` | 4 | method | hidden | `fcdlg::FCBeamOptionsPage::LoadSettings()` | — | none |
-| `0x100587d58` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
-| `0x100587d68` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
-| `0x100587d78` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
-| `0x100587d80` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
-| `0x100587d88` | 2,284 | namespace function | hidden | `edlg::TIFrameProc(ECNTL, unsigned int, long, long, void*)` | — | 1. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
-| `0x100588674` | 336 | namespace function | hidden | `edlg::CompositeTimeSigDialog(EWND, TIMESIG&)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `TIMESIG&` (layout: [TIMESIG](record-layouts.md#layout-TIMESIG)) |
-| `0x1005887c4` | 1,260 | namespace function | file-local | `edlg::CompositeTimeSigBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
-| `0x100588cb0` | 600 | method | hidden | `edlg::COMPTIStuff::BufferToTextUpper(EDLG, short) const` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>qualifier `const` |
-| `0x100588f08` | 496 | method | hidden | `edlg::COMPTIStuff::BufferToTextLower(EDLG, short) const` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>qualifier `const` |
-| `0x1005890f8` | 692 | method | hidden | `edlg::COMPTIStuff::ParseTheTextUpper(EDLG, short, short)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `short` |
-| `0x1005893ac` | 328 | namespace function | file-local | `edlg::ParseNumber(char const*, short&, int&)` | — | 1. `char const*`<br>2. `short&`<br>3. `int&` |
-| `0x1005894f4` | 604 | method | hidden | `edlg::COMPTIStuff::ParseTheTextLower(EDLG, short, short)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `short` |
-| `0x100589750` | 252 | method | hidden | `edlg::COMPTIStuff::SaveTimeUpper()` | — | none |
-| `0x10058984c` | 216 | method | hidden | `edlg::COMPTIStuff::SaveTimeLower()` | — | none |
-| `0x100589924` | 360 | namespace function | file-local | `edlg::SetDefaultAbbreviation(TIMESIG*)` | — | 1. `TIMESIG*` (layout: [TIMESIG](record-layouts.md#layout-TIMESIG)) |
-| `0x100589a8c` | 80 | namespace function | file-local | `edlg::InvalTimeSig(EDLG, short)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short` |
-| `0x100589adc` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
-| `0x100589aec` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
-| `0x100589afc` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
-| `0x100589b04` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
-| `0x100589b0c` | 200 | namespace function | hidden | `edb::OldToNewOtherTag(short, bool)` | — | 1. `short`<br>2. `bool` |
-| `0x100589bd4` | 132 | namespace function | file-local | `edb::InitOtherTagLists()` | — | none |
-| `0x100589c58` | 16 | namespace function | file-local | `edb::OldNewSearchFunc(void const*, void const*, void const*)` | — | 1. `void const*`<br>2. `void const*`<br>3. `void const*` |
-| `0x100589c68` | 156 | namespace function | hidden | `edb::GetOldOtherTag(int)` | — | 1. `int` |
-| `0x100589d04` | 116 | namespace function | hidden | `edb::GetOldOtherTagCount()` | — | none |
-| `0x100589d78` | 164 | namespace function | hidden | `edb::NewToOldOtherTag(short, bool)` | — | 1. `short`<br>2. `bool` |
-| `0x100589e1c` | 396 | method | hidden | `edb::FinaleCheckOldOtherTagsTest::run(TestResult&)` | — | 1. `TestResult&` |
-| `0x100589fa8` | 1,064 | method | hidden | `edb::FinaleCheckUniqueOldOtherAndOldDetailTagsTest::run(TestResult&)` | — | 1. `TestResult&` |
-| `0x10058a3d0` | 16 | namespace function | file-local | `edb::OldNewCmpFunc(void const*, void const*)` | — | 1. `void const*`<br>2. `void const*` |
-| `0x10058a3e0` | 16 | namespace function | file-local | `edb::NewOldCmpFunc(void const*, void const*)` | — | 1. `void const*`<br>2. `void const*` |
-| `0x10058a3f0` | 108 | constructor | hidden | `edb::FinaleCheckOldOtherTagsTest::FinaleCheckOldOtherTagsTest()` | none (constructor) | none |
-| `0x10058a45c` | 108 | constructor | hidden | `edb::FinaleCheckUniqueOldOtherAndOldDetailTagsTest::FinaleCheckUniqueOldOtherAndOldDetailTagsTest()` | none (constructor) | none |
-| `0x10058a4c8` | 100 | static initializer | file-local | `__GLOBAL__sub_I_othertag.cpp` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x100586f70` | 68 | constructor | hidden | `USpinControl::USpinControl()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x100586fb4` | 68 | constructor | hidden | `USpinControl::USpinControl()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x100586ff8` | 172 | method | hidden | `USpinControl::Init(EDLG, short, int, int, int, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `int`<br>4. `int`<br>5. `int`<br>6. `void*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x1005870a4` | 56 | method | hidden | `USpinControl::DoSpin(short)` | — | 1. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x1005870dc` | 124 | method | hidden | `USpinControl::SetValue(int)` | — | 1. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x100587158` | 8 | method | hidden | `USpinControl::GetValue() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x100587160` | 8 | method | hidden | `USpinControl::CalcNextValue(int, short)` | — | 1. `int`<br>2. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x100587168` | 184 | method | hidden | `USpinControl::ProcessMessage(EWND, unsigned int, long, long, void*)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x100587220` | 160 | constructor | hidden | `fcdlg::FCBeamOptionsPage::FCBeamOptionsPage()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x1005872c0` | 232 | method | hidden | `fcdlg::FCBeamOptionsPage::LoadBeamSettings()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x1005873a8` | 4 | constructor | hidden | `fcdlg::FCBeamOptionsPage::FCBeamOptionsPage()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x1005873ac` | 88 | destructor | hidden | `fcdlg::FCBeamOptionsPage::~FCBeamOptionsPage()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x100587404` | 4 | destructor | hidden | `fcdlg::FCBeamOptionsPage::~FCBeamOptionsPage()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x100587408` | 20 | destructor | hidden | `fcdlg::FCBeamOptionsPage::~FCBeamOptionsPage()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x10058741c` | 4 | method | hidden | `fcdlg::FCBeamOptionsPage::DoDataExchange(void*)` | — | 1. `void*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x100587420` | 224 | method | hidden | `fcdlg::FCBeamOptionsPage::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x100587500` | 248 | method | hidden | `fcdlg::FCBeamOptionsPage::UpdateBeamingPic()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x1005875f8` | 544 | method | hidden | `fcdlg::FCBeamOptionsPage::OnOK()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x100587818` | 608 | method | hidden | `fcdlg::FCBeamOptionsPage::OnKillActive()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x100587a78` | 724 | method | hidden | `fcdlg::FCBeamOptionsPage::OnSetActive()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x100587d4c` | 8 | method | hidden | `fcdlg::FCBeamOptionsPage::OnInitDialog()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x100587d54` | 4 | method | hidden | `fcdlg::FCBeamOptionsPage::LoadSettings()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x100587d58` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x100587d68` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x100587d78` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x100587d80` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x100587d88` | 2,284 | namespace function | hidden | `edlg::TIFrameProc(ECNTL, unsigned int, long, long, void*)` | — | 1. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x100588674` | 336 | namespace function | hidden | `edlg::CompositeTimeSigDialog(EWND, TIMESIG&)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `TIMESIG&` (layout: [TIMESIG](record-layouts.md#layout-TIMESIG)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x1005887c4` | 1,260 | namespace function | file-local | `edlg::CompositeTimeSigBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x100588cb0` | 600 | method | hidden | `edlg::COMPTIStuff::BufferToTextUpper(EDLG, short) const` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x100588f08` | 496 | method | hidden | `edlg::COMPTIStuff::BufferToTextLower(EDLG, short) const` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x1005890f8` | 692 | method | hidden | `edlg::COMPTIStuff::ParseTheTextUpper(EDLG, short, short)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x1005893ac` | 328 | namespace function | file-local | `edlg::ParseNumber(char const*, short&, int&)` | — | 1. `char const*`<br>2. `short&`<br>3. `int&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x1005894f4` | 604 | method | hidden | `edlg::COMPTIStuff::ParseTheTextLower(EDLG, short, short)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x100589750` | 252 | method | hidden | `edlg::COMPTIStuff::SaveTimeUpper()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x10058984c` | 216 | method | hidden | `edlg::COMPTIStuff::SaveTimeLower()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x100589924` | 360 | namespace function | file-local | `edlg::SetDefaultAbbreviation(TIMESIG*)` | — | 1. `TIMESIG*` (layout: [TIMESIG](record-layouts.md#layout-TIMESIG)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x100589a8c` | 80 | namespace function | file-local | `edlg::InvalTimeSig(EDLG, short)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x100589adc` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x100589aec` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x100589afc` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x100589b04` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x100589b0c` | 200 | namespace function | hidden | `edb::OldToNewOtherTag(short, bool)` | — | 1. `short`<br>2. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x100589bd4` | 132 | namespace function | file-local | `edb::InitOtherTagLists()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x100589c58` | 16 | namespace function | file-local | `edb::OldNewSearchFunc(void const*, void const*, void const*)` | — | 1. `void const*`<br>2. `void const*`<br>3. `void const*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x100589c68` | 156 | namespace function | hidden | `edb::GetOldOtherTag(int)` | — | 1. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x100589d04` | 116 | namespace function | hidden | `edb::GetOldOtherTagCount()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x100589d78` | 164 | namespace function | hidden | `edb::NewToOldOtherTag(short, bool)` | — | 1. `short`<br>2. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x100589e1c` | 396 | method | hidden | `edb::FinaleCheckOldOtherTagsTest::run(TestResult&)` | — | 1. `TestResult&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x100589fa8` | 1,064 | method | hidden | `edb::FinaleCheckUniqueOldOtherAndOldDetailTagsTest::run(TestResult&)` | — | 1. `TestResult&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x10058a3d0` | 16 | namespace function | file-local | `edb::OldNewCmpFunc(void const*, void const*)` | — | 1. `void const*`<br>2. `void const*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x10058a3e0` | 16 | namespace function | file-local | `edb::NewOldCmpFunc(void const*, void const*)` | — | 1. `void const*`<br>2. `void const*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x10058a3f0` | 108 | constructor | hidden | `edb::FinaleCheckOldOtherTagsTest::FinaleCheckOldOtherTagsTest()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x10058a45c` | 108 | constructor | hidden | `edb::FinaleCheckUniqueOldOtherAndOldDetailTagsTest::FinaleCheckUniqueOldOtherAndOldDetailTagsTest()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x10058a4c8` | 100 | static initializer | file-local | `__GLOBAL__sub_I_othertag.cpp` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:316` |
 
 ## Cold parts at the end of the code
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol and parent function |
-| --- | ---: | --- | --- | --- |
-| `0x100b132fc` | 36 | cold clone | file-local | `fcdlg::FCBeamOptionsPage::LoadBeamSettings() (.cold.1)`<br>part of `0x1005872c0` |
-| `0x100b13320` | 36 | cold clone | file-local | `fcdlg::FCBeamOptionsPage::OnOK() (.cold.1)`<br>part of `0x1005875f8` |
-| `0x100b13344` | 36 | cold clone | file-local | `fcdlg::FCBeamOptionsPage::OnOK() (.cold.2)`<br>part of `0x1005875f8` |
-| `0x100b13368` | 36 | cold clone | file-local | `edlg::TIFrameProc(ECNTL, unsigned int, long, long, void*) (.cold.1)`<br>part of `0x100587d88` |
-| `0x100b1338c` | 36 | cold clone | file-local | `edlg::TIFrameProc(ECNTL, unsigned int, long, long, void*) (.cold.2)`<br>part of `0x100587d88` |
-| `0x100b133b0` | 36 | cold clone | file-local | `edlg::SetDefaultAbbreviation(TIMESIG*) (.cold.1)`<br>part of `0x100589924` |
+| Address | Size | Type | Linkage | Symbol and parent function | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100b132fc` | 36 | cold clone | file-local | `fcdlg::FCBeamOptionsPage::LoadBeamSettings() (.cold.1)`<br>part of `0x1005872c0` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1005872c0; range-inference:316` |
+| `0x100b13320` | 36 | cold clone | file-local | `fcdlg::FCBeamOptionsPage::OnOK() (.cold.1)`<br>part of `0x1005875f8` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1005875f8; range-inference:316` |
+| `0x100b13344` | 36 | cold clone | file-local | `fcdlg::FCBeamOptionsPage::OnOK() (.cold.2)`<br>part of `0x1005875f8` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1005875f8; range-inference:316` |
+| `0x100b13368` | 36 | cold clone | file-local | `edlg::TIFrameProc(ECNTL, unsigned int, long, long, void*) (.cold.1)`<br>part of `0x100587d88` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100587d88; range-inference:316` |
+| `0x100b1338c` | 36 | cold clone | file-local | `edlg::TIFrameProc(ECNTL, unsigned int, long, long, void*) (.cold.2)`<br>part of `0x100587d88` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100587d88; range-inference:316` |
+| `0x100b133b0` | 36 | cold clone | file-local | `edlg::SetDefaultAbbreviation(TIMESIG*) (.cold.1)`<br>part of `0x100589924` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100589924; range-inference:316` |
 
 ## Data in binary order
 

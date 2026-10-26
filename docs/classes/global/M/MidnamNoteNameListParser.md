@@ -1,10 +1,14 @@
 # `MidnamNoteNameListParser`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | destructor 3, method 3, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x102900760`, 2 slots in its first group | decoded vtable |
 | Base classes | `PercXMLParseTemplate<MidnamNoteNameListParser>` (public) | typeinfo |
@@ -25,13 +29,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1007c41bc` | `MidnamNoteNameListParser::MidnamNoteNameListParser()` | constructor | none | none | [469](../../../source-files/469-PercussionMIDIMenus.CPP.md) |
-| `0x1007c42d0` | `MidnamNoteNameListParser::~MidnamNoteNameListParser()` | destructor | none | none | [469](../../../source-files/469-PercussionMIDIMenus.CPP.md) |
-| `0x1007c4364` | `MidnamNoteNameListParser::StartElement(char const*, char const**)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [469](../../../source-files/469-PercussionMIDIMenus.CPP.md) |
-| `0x1007c4900` | `MidnamNoteNameListParser::EndElement(char const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [469](../../../source-files/469-PercussionMIDIMenus.CPP.md) |
-| `0x1007c4948` | `MidnamNoteNameListParser::Characters(char const*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [469](../../../source-files/469-PercussionMIDIMenus.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1007c41bc` | `MidnamNoteNameListParser::MidnamNoteNameListParser()` | constructor | none | none | [469](../../../source-files/469-PercussionMIDIMenus.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:469` |
+| `0x1007c42d0` | `MidnamNoteNameListParser::~MidnamNoteNameListParser()` | destructor | none | none | [469](../../../source-files/469-PercussionMIDIMenus.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:469` |
+| `0x1007c4364` | `MidnamNoteNameListParser::StartElement(char const*, char const**)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [469](../../../source-files/469-PercussionMIDIMenus.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:469` |
+| `0x1007c4900` | `MidnamNoteNameListParser::EndElement(char const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [469](../../../source-files/469-PercussionMIDIMenus.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:469` |
+| `0x1007c4948` | `MidnamNoteNameListParser::Characters(char const*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [469](../../../source-files/469-PercussionMIDIMenus.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:469` |
 
 <a id="header"></a>
 

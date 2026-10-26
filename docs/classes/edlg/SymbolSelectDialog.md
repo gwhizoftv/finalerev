@@ -1,10 +1,14 @@
 # `edlg::SymbolSelectDialog`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 34, destructor 3, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 440 bytes | |
 | Polymorphic | yes: vtable `0x1028f4ce8`, 44 slots in its first group | decoded vtable |
 | Base classes | `edlg::SelectDialog` (public) | typeinfo |
@@ -92,44 +96,44 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10062590c` | `edlg::SymbolSelectDialog::~SymbolSelectDialog()` | destructor | none | none | [358](../../source-files/358-SymbolSelectDialog.cpp.md) |
-| `0x1006259a4` | `edlg::SymbolSelectDialog::HandleChar(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [358](../../source-files/358-SymbolSelectDialog.cpp.md) |
-| `0x100625a64` | `edlg::SymbolSelectDialog::DoCharSelect(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [358](../../source-files/358-SymbolSelectDialog.cpp.md) |
-| `0x100625bf0` | `edlg::SymbolSelectDialog::HandleCommandMessage(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [358](../../source-files/358-SymbolSelectDialog.cpp.md) |
-| `0x100625d34` | `edlg::SymbolSelectDialog::FilterRangesAndChars()` | method | `unknown_return_t` **slot** | none | [358](../../source-files/358-SymbolSelectDialog.cpp.md) |
-| `0x100625f78` | `edlg::SymbolSelectDialog::GetSMuFLCharDescription(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [358](../../source-files/358-SymbolSelectDialog.cpp.md) |
-| `0x100626034` | `edlg::SymbolSelectDialog::CharIsInRange(unsigned int, SMuFLRange)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [358](../../source-files/358-SymbolSelectDialog.cpp.md) |
-| `0x1006260a0` | `edlg::SymbolSelectDialog::FilterSymbolChars(SMuFLRange, FinUString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [358](../../source-files/358-SymbolSelectDialog.cpp.md) |
-| `0x100626454` | `edlg::SymbolSelectDialog::AddListBoxRangesBasedOnChars(std::__1::vector<unsigned int, std::__1::allocator<unsigned int>> const&, std::__1::vector<SMuFLRange, std::__1::allocator<SMuFLRange>>&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [358](../../source-files/358-SymbolSelectDialog.cpp.md) |
-| `0x100626694` | `edlg::SymbolSelectDialog::OrderListBoxRanges(std::__1::vector<SMuFLRange, std::__1::allocator<SMuFLRange>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [358](../../source-files/358-SymbolSelectDialog.cpp.md) |
-| `0x1006269f8` | `edlg::SymbolSelectDialog::PopulateSMuFLRangeListBox()` | method | `unknown_return_t` **slot** | none | [358](../../source-files/358-SymbolSelectDialog.cpp.md) |
-| `0x100626b10` | `edlg::SymbolSelectDialog::SetListBoxSelectionToSelectedRange()` | method | `unknown_return_t` **slot** | none | [358](../../source-files/358-SymbolSelectDialog.cpp.md) |
-| `0x100626bac` | `edlg::SymbolSelectDialog::InitializeSelectedSMuFLRangeBasedOnInputChar()` | method | `unknown_return_t` **slot** | none | [358](../../source-files/358-SymbolSelectDialog.cpp.md) |
-| `0x100626c54` | `edlg::SymbolSelectDialog::PopulateListBoxRangesComplete()` | method | `unknown_return_t` **slot** | none | [358](../../source-files/358-SymbolSelectDialog.cpp.md) |
-| `0x100626d44` | `edlg::SymbolSelectDialog::InitShSelDlg(EDLG, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [358](../../source-files/358-SymbolSelectDialog.cpp.md) |
-| `0x10062701c` | `edlg::SymbolSelectDialog::InitControlBindings()` | method | `unknown_return_t` **slot** | none | [358](../../source-files/358-SymbolSelectDialog.cpp.md) |
-| `0x100627020` | `edlg::SymbolSelectDialog::CmperExists(SelectionDialogItem const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [358](../../source-files/358-SymbolSelectDialog.cpp.md) |
-| `0x100627030` | `edlg::SymbolSelectDialog::GetInitialIndex(SelectionDialogItem const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [358](../../source-files/358-SymbolSelectDialog.cpp.md) |
-| `0x1006270a0` | `edlg::SymbolSelectDialog::CountObjects() const` | method | `unknown_return_t` **slot** | none | [358](../../source-files/358-SymbolSelectDialog.cpp.md) |
-| `0x1006270c0` | `edlg::SymbolSelectDialog::DrawObjectInRect(int, SelectionDialogItem const&, EHRECT&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [358](../../source-files/358-SymbolSelectDialog.cpp.md) |
-| `0x100627340` | `edlg::SymbolSelectDialog::CreateCmperListSub()` | method | `unknown_return_t` **slot** | none | [358](../../source-files/358-SymbolSelectDialog.cpp.md) |
-| `0x100627348` | `edlg::SymbolSelectDialog::IndexToCMPER(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [358](../../source-files/358-SymbolSelectDialog.cpp.md) |
-| `0x1006273ac` | `edlg::SymbolSelectDialog::CMPERToIndex(SelectionDialogItem const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [358](../../source-files/358-SymbolSelectDialog.cpp.md) |
-| `0x1006273b0` | `edlg::SymbolSelectDialog::SelectionChanged() const` | method | `unknown_return_t` **slot** | none | [358](../../source-files/358-SymbolSelectDialog.cpp.md) |
-| `0x1006277a4` | `edlg::SymbolSelectDialog::UpdateCommonControls(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [358](../../source-files/358-SymbolSelectDialog.cpp.md) |
-| `0x100627808` | `edlg::SymbolSelectDialog::GetGridSize(int&, int&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [358](../../source-files/358-SymbolSelectDialog.cpp.md) |
-| `0x100627b3c` | `edlg::SymbolSelectDialog::InitZoomSettings()` | method | `unknown_return_t` **slot** | none | [358](../../source-files/358-SymbolSelectDialog.cpp.md) |
-| `0x100627c48` | `edlg::SymbolSelectDialog::SwapMetaTools(SelectionDialogItem const&, SelectionDialogItem const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [358](../../source-files/358-SymbolSelectDialog.cpp.md) |
-| `0x100627c4c` | `edlg::SymbolSelectDialog::GetDialogID() const` | method | `unknown_return_t` **slot** | none | [358](../../source-files/358-SymbolSelectDialog.cpp.md) |
-| `0x100627c64` | `edlg::SymbolSelectDialog::GetTag() const` | method | `unknown_return_t` **slot** | none | [358](../../source-files/358-SymbolSelectDialog.cpp.md) |
-| `0x100627c6c` | `edlg::SymbolSelectDialog::DeleteMetaTool(SelectionDialogItem const&, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [358](../../source-files/358-SymbolSelectDialog.cpp.md) |
-| `0x100627c70` | `edlg::SymbolSelectDialog::SaveWindowPos()` | method | `unknown_return_t` **slot** | none | [358](../../source-files/358-SymbolSelectDialog.cpp.md) |
-| `0x100627c90` | `edlg::SymbolSelectDialog::SetWindowPos()` | method | `unknown_return_t` **slot** | none | [358](../../source-files/358-SymbolSelectDialog.cpp.md) |
-| `0x100627cb0` | `edlg::SymbolSelectDialog::SetWindowZoom(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [358](../../source-files/358-SymbolSelectDialog.cpp.md) |
-| `0x100627cd4` | `edlg::SymbolSelectDialog::GetWindowZoom() const` | method | `unknown_return_t` **slot** | none | [358](../../source-files/358-SymbolSelectDialog.cpp.md) |
-| `0x100627cf8` | `edlg::SymbolSelectDialog::SymbolSelectDialog(EWND, SelectionDialogItem&, ENIGMAFONT const&, bool, unsigned int)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [358](../../source-files/358-SymbolSelectDialog.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10062590c` | `edlg::SymbolSelectDialog::~SymbolSelectDialog()` | destructor | none | none | [358](../../source-files/358-SymbolSelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:358` |
+| `0x1006259a4` | `edlg::SymbolSelectDialog::HandleChar(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [358](../../source-files/358-SymbolSelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:358` |
+| `0x100625a64` | `edlg::SymbolSelectDialog::DoCharSelect(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [358](../../source-files/358-SymbolSelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:358` |
+| `0x100625bf0` | `edlg::SymbolSelectDialog::HandleCommandMessage(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [358](../../source-files/358-SymbolSelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:358` |
+| `0x100625d34` | `edlg::SymbolSelectDialog::FilterRangesAndChars()` | method | `unknown_return_t` **slot** | none | [358](../../source-files/358-SymbolSelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:358` |
+| `0x100625f78` | `edlg::SymbolSelectDialog::GetSMuFLCharDescription(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [358](../../source-files/358-SymbolSelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:358` |
+| `0x100626034` | `edlg::SymbolSelectDialog::CharIsInRange(unsigned int, SMuFLRange)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [358](../../source-files/358-SymbolSelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:358` |
+| `0x1006260a0` | `edlg::SymbolSelectDialog::FilterSymbolChars(SMuFLRange, FinUString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [358](../../source-files/358-SymbolSelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:358` |
+| `0x100626454` | `edlg::SymbolSelectDialog::AddListBoxRangesBasedOnChars(std::__1::vector<unsigned int, std::__1::allocator<unsigned int>> const&, std::__1::vector<SMuFLRange, std::__1::allocator<SMuFLRange>>&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [358](../../source-files/358-SymbolSelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:358` |
+| `0x100626694` | `edlg::SymbolSelectDialog::OrderListBoxRanges(std::__1::vector<SMuFLRange, std::__1::allocator<SMuFLRange>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [358](../../source-files/358-SymbolSelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:358` |
+| `0x1006269f8` | `edlg::SymbolSelectDialog::PopulateSMuFLRangeListBox()` | method | `unknown_return_t` **slot** | none | [358](../../source-files/358-SymbolSelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:358` |
+| `0x100626b10` | `edlg::SymbolSelectDialog::SetListBoxSelectionToSelectedRange()` | method | `unknown_return_t` **slot** | none | [358](../../source-files/358-SymbolSelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:358` |
+| `0x100626bac` | `edlg::SymbolSelectDialog::InitializeSelectedSMuFLRangeBasedOnInputChar()` | method | `unknown_return_t` **slot** | none | [358](../../source-files/358-SymbolSelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:358` |
+| `0x100626c54` | `edlg::SymbolSelectDialog::PopulateListBoxRangesComplete()` | method | `unknown_return_t` **slot** | none | [358](../../source-files/358-SymbolSelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:358` |
+| `0x100626d44` | `edlg::SymbolSelectDialog::InitShSelDlg(EDLG, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [358](../../source-files/358-SymbolSelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:358` |
+| `0x10062701c` | `edlg::SymbolSelectDialog::InitControlBindings()` | method | `unknown_return_t` **slot** | none | [358](../../source-files/358-SymbolSelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:358` |
+| `0x100627020` | `edlg::SymbolSelectDialog::CmperExists(SelectionDialogItem const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [358](../../source-files/358-SymbolSelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:358` |
+| `0x100627030` | `edlg::SymbolSelectDialog::GetInitialIndex(SelectionDialogItem const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [358](../../source-files/358-SymbolSelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:358` |
+| `0x1006270a0` | `edlg::SymbolSelectDialog::CountObjects() const` | method | `unknown_return_t` **slot** | none | [358](../../source-files/358-SymbolSelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:358` |
+| `0x1006270c0` | `edlg::SymbolSelectDialog::DrawObjectInRect(int, SelectionDialogItem const&, EHRECT&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [358](../../source-files/358-SymbolSelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:358` |
+| `0x100627340` | `edlg::SymbolSelectDialog::CreateCmperListSub()` | method | `unknown_return_t` **slot** | none | [358](../../source-files/358-SymbolSelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:358` |
+| `0x100627348` | `edlg::SymbolSelectDialog::IndexToCMPER(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [358](../../source-files/358-SymbolSelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:358` |
+| `0x1006273ac` | `edlg::SymbolSelectDialog::CMPERToIndex(SelectionDialogItem const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [358](../../source-files/358-SymbolSelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:358` |
+| `0x1006273b0` | `edlg::SymbolSelectDialog::SelectionChanged() const` | method | `unknown_return_t` **slot** | none | [358](../../source-files/358-SymbolSelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:358` |
+| `0x1006277a4` | `edlg::SymbolSelectDialog::UpdateCommonControls(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [358](../../source-files/358-SymbolSelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:358` |
+| `0x100627808` | `edlg::SymbolSelectDialog::GetGridSize(int&, int&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [358](../../source-files/358-SymbolSelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:358` |
+| `0x100627b3c` | `edlg::SymbolSelectDialog::InitZoomSettings()` | method | `unknown_return_t` **slot** | none | [358](../../source-files/358-SymbolSelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:358` |
+| `0x100627c48` | `edlg::SymbolSelectDialog::SwapMetaTools(SelectionDialogItem const&, SelectionDialogItem const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [358](../../source-files/358-SymbolSelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:358` |
+| `0x100627c4c` | `edlg::SymbolSelectDialog::GetDialogID() const` | method | `unknown_return_t` **slot** | none | [358](../../source-files/358-SymbolSelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:358` |
+| `0x100627c64` | `edlg::SymbolSelectDialog::GetTag() const` | method | `unknown_return_t` **slot** | none | [358](../../source-files/358-SymbolSelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:358` |
+| `0x100627c6c` | `edlg::SymbolSelectDialog::DeleteMetaTool(SelectionDialogItem const&, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [358](../../source-files/358-SymbolSelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:358` |
+| `0x100627c70` | `edlg::SymbolSelectDialog::SaveWindowPos()` | method | `unknown_return_t` **slot** | none | [358](../../source-files/358-SymbolSelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:358` |
+| `0x100627c90` | `edlg::SymbolSelectDialog::SetWindowPos()` | method | `unknown_return_t` **slot** | none | [358](../../source-files/358-SymbolSelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:358` |
+| `0x100627cb0` | `edlg::SymbolSelectDialog::SetWindowZoom(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [358](../../source-files/358-SymbolSelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:358` |
+| `0x100627cd4` | `edlg::SymbolSelectDialog::GetWindowZoom() const` | method | `unknown_return_t` **slot** | none | [358](../../source-files/358-SymbolSelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:358` |
+| `0x100627cf8` | `edlg::SymbolSelectDialog::SymbolSelectDialog(EWND, SelectionDialogItem&, ENIGMAFONT const&, bool, unsigned int)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [358](../../source-files/358-SymbolSelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:358` |
 
 ## Static members
 

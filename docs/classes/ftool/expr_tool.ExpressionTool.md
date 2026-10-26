@@ -1,10 +1,14 @@
 # `ftool::expr_tool::ExpressionTool`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 24, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028fb598`, 73 slots in its first group | decoded vtable |
 | Base classes | `ftool::FinaleTool` (public) | typeinfo |
@@ -96,33 +100,33 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10013ab50` | `ftool::expr_tool::ExpressionTool::~ExpressionTool()` | destructor | none | none | [72](../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100705a8c` | `ftool::expr_tool::ExpressionTool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [421](../../source-files/421-DYNROTS.CPP.md) |
-| `0x100706184` | `ftool::expr_tool::ExpressionTool::DoToolExitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [421](../../source-files/421-DYNROTS.CPP.md) |
-| `0x10070622c` | `ftool::expr_tool::ExpressionTool::DoKeyDownHandler(TM_KEYDOWN_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [421](../../source-files/421-DYNROTS.CPP.md) |
-| `0x1007063f4` | `ftool::expr_tool::ExpressionTool::DoKeyUpHandler(TM_KEYDOWN_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [421](../../source-files/421-DYNROTS.CPP.md) |
-| `0x10070642c` | `ftool::expr_tool::ExpressionTool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [421](../../source-files/421-DYNROTS.CPP.md) |
-| `0x100706610` | `ftool::expr_tool::ExpressionTool::DoRightMouseUpHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [421](../../source-files/421-DYNROTS.CPP.md) |
-| `0x10070672c` | `ftool::expr_tool::ExpressionTool::DoScrollHandler(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [421](../../source-files/421-DYNROTS.CPP.md) |
-| `0x1007067f8` | `ftool::expr_tool::ExpressionTool::DoLayerChangeDoneHandler(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [421](../../source-files/421-DYNROTS.CPP.md) |
-| `0x100706810` | `ftool::expr_tool::ExpressionTool::DoPreUpdateHandler(ftool::UPDATE_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [421](../../source-files/421-DYNROTS.CPP.md) |
-| `0x100706828` | `ftool::expr_tool::ExpressionTool::DoPostUpdateHandler()` | method | `unknown_return_t` **slot** | none | [421](../../source-files/421-DYNROTS.CPP.md) |
-| `0x100706958` | `ftool::expr_tool::ExpressionTool::DoSetCursorHandler(EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [421](../../source-files/421-DYNROTS.CPP.md) |
-| `0x100706a00` | `ftool::expr_tool::ExpressionTool::DoMouseExitedWindowHandler()` | method | `unknown_return_t` **slot** | none | [421](../../source-files/421-DYNROTS.CPP.md) |
-| `0x100706a54` | `ftool::expr_tool::ExpressionTool::DoAdjustMenusHandler(EMENU const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [421](../../source-files/421-DYNROTS.CPP.md) |
-| `0x100706ccc` | `ftool::expr_tool::ExpressionTool::DoMenuGetStateHandler(TM_MENU_GET_STATE_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [421](../../source-files/421-DYNROTS.CPP.md) |
-| `0x100706cf4` | `ftool::expr_tool::ExpressionTool::DoMenuHandler(TM_MENU_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [421](../../source-files/421-DYNROTS.CPP.md) |
-| `0x100706f10` | `ftool::expr_tool::ExpressionTool::DoSelectItemHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [421](../../source-files/421-DYNROTS.CPP.md) |
-| `0x1007070c0` | `ftool::expr_tool::ExpressionTool::DoDragItemPrepareHandler(TM_ITEM_DRAG_BEGIN_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [421](../../source-files/421-DYNROTS.CPP.md) |
-| `0x1007071d8` | `ftool::expr_tool::ExpressionTool::DoDragItemHandler(TM_ITEM_DRAG_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [421](../../source-files/421-DYNROTS.CPP.md) |
-| `0x1007072e8` | `ftool::expr_tool::ExpressionTool::DoDragItemDoneHandler(TM_ITEM_DRAG_END_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [421](../../source-files/421-DYNROTS.CPP.md) |
-| `0x100707368` | `ftool::expr_tool::ExpressionTool::DoNudgeItemHandler(TM_ITEM_NUDGE_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [421](../../source-files/421-DYNROTS.CPP.md) |
-| `0x100707ca4` | `ftool::expr_tool::ExpressionTool::DoItemContextMenuDisplayHandler(TM_ITEM_CONTEXTMENU_DISPLAY_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [421](../../source-files/421-DYNROTS.CPP.md) |
-| `0x100707fa0` | `ftool::expr_tool::ExpressionTool::DoItemContextMenuCommandHandler(TM_ITEM_CONTEXTMENU_COMMAND_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [421](../../source-files/421-DYNROTS.CPP.md) |
-| `0x100708344` | `ftool::expr_tool::ExpressionTool::DoDeleteHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [421](../../source-files/421-DYNROTS.CPP.md) |
-| `0x10070836c` | `ftool::expr_tool::ExpressionTool::DoClearHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [421](../../source-files/421-DYNROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10013ab50` | `ftool::expr_tool::ExpressionTool::~ExpressionTool()` | destructor | none | none | [72](../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../THIRD-PARTY.md#finale), [JUCE](../../THIRD-PARTY.md#juce), [TinyXML](../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x100705a8c` | `ftool::expr_tool::ExpressionTool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [421](../../source-files/421-DYNROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:421` |
+| `0x100706184` | `ftool::expr_tool::ExpressionTool::DoToolExitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [421](../../source-files/421-DYNROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:421` |
+| `0x10070622c` | `ftool::expr_tool::ExpressionTool::DoKeyDownHandler(TM_KEYDOWN_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [421](../../source-files/421-DYNROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:421` |
+| `0x1007063f4` | `ftool::expr_tool::ExpressionTool::DoKeyUpHandler(TM_KEYDOWN_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [421](../../source-files/421-DYNROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:421` |
+| `0x10070642c` | `ftool::expr_tool::ExpressionTool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [421](../../source-files/421-DYNROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:421` |
+| `0x100706610` | `ftool::expr_tool::ExpressionTool::DoRightMouseUpHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [421](../../source-files/421-DYNROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:421` |
+| `0x10070672c` | `ftool::expr_tool::ExpressionTool::DoScrollHandler(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [421](../../source-files/421-DYNROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:421` |
+| `0x1007067f8` | `ftool::expr_tool::ExpressionTool::DoLayerChangeDoneHandler(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [421](../../source-files/421-DYNROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:421` |
+| `0x100706810` | `ftool::expr_tool::ExpressionTool::DoPreUpdateHandler(ftool::UPDATE_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [421](../../source-files/421-DYNROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:421` |
+| `0x100706828` | `ftool::expr_tool::ExpressionTool::DoPostUpdateHandler()` | method | `unknown_return_t` **slot** | none | [421](../../source-files/421-DYNROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:421` |
+| `0x100706958` | `ftool::expr_tool::ExpressionTool::DoSetCursorHandler(EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [421](../../source-files/421-DYNROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:421` |
+| `0x100706a00` | `ftool::expr_tool::ExpressionTool::DoMouseExitedWindowHandler()` | method | `unknown_return_t` **slot** | none | [421](../../source-files/421-DYNROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:421` |
+| `0x100706a54` | `ftool::expr_tool::ExpressionTool::DoAdjustMenusHandler(EMENU const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [421](../../source-files/421-DYNROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:421` |
+| `0x100706ccc` | `ftool::expr_tool::ExpressionTool::DoMenuGetStateHandler(TM_MENU_GET_STATE_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [421](../../source-files/421-DYNROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:421` |
+| `0x100706cf4` | `ftool::expr_tool::ExpressionTool::DoMenuHandler(TM_MENU_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [421](../../source-files/421-DYNROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:421` |
+| `0x100706f10` | `ftool::expr_tool::ExpressionTool::DoSelectItemHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [421](../../source-files/421-DYNROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:421` |
+| `0x1007070c0` | `ftool::expr_tool::ExpressionTool::DoDragItemPrepareHandler(TM_ITEM_DRAG_BEGIN_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [421](../../source-files/421-DYNROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:421` |
+| `0x1007071d8` | `ftool::expr_tool::ExpressionTool::DoDragItemHandler(TM_ITEM_DRAG_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [421](../../source-files/421-DYNROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:421` |
+| `0x1007072e8` | `ftool::expr_tool::ExpressionTool::DoDragItemDoneHandler(TM_ITEM_DRAG_END_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [421](../../source-files/421-DYNROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:421` |
+| `0x100707368` | `ftool::expr_tool::ExpressionTool::DoNudgeItemHandler(TM_ITEM_NUDGE_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [421](../../source-files/421-DYNROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:421` |
+| `0x100707ca4` | `ftool::expr_tool::ExpressionTool::DoItemContextMenuDisplayHandler(TM_ITEM_CONTEXTMENU_DISPLAY_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [421](../../source-files/421-DYNROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:421` |
+| `0x100707fa0` | `ftool::expr_tool::ExpressionTool::DoItemContextMenuCommandHandler(TM_ITEM_CONTEXTMENU_COMMAND_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [421](../../source-files/421-DYNROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:421` |
+| `0x100708344` | `ftool::expr_tool::ExpressionTool::DoDeleteHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [421](../../source-files/421-DYNROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:421` |
+| `0x10070836c` | `ftool::expr_tool::ExpressionTool::DoClearHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [421](../../source-files/421-DYNROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:421` |
 
 ## Static members
 

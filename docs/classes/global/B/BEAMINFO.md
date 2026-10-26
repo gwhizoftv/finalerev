@@ -1,10 +1,14 @@
 # `BEAMINFO`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 21, operator 2, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 79 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -52,32 +56,32 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100210d4c` | `BEAMINFO::calcbeam(LTGRAF const&, short, short, bool, EKeySig const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [120](../../../source-files/120-SmartShapeOptions.cpp.md) |
-| `0x100212df8` | `BEAMINFO::GetPrimaryBeamOuterEdges(int, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [120](../../../source-files/120-SmartShapeOptions.cpp.md) |
-| `0x100214a20` | `BEAMINFO::BEAMINFO(BEAMINFO const&)` | constructor | none | `a1` **slots** | [120](../../../source-files/120-SmartShapeOptions.cpp.md) |
-| `0x100214a9c` | `BEAMINFO::operator=(BEAMINFO const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [120](../../../source-files/120-SmartShapeOptions.cpp.md) |
-| `0x100214b40` | `BEAMINFO::operator==(BEAMINFO const&) const` | operator | `unknown_return_t` **slot** | `a1` **slots** | [120](../../../source-files/120-SmartShapeOptions.cpp.md) |
-| `0x100214fd8` | `BEAMINFO::IsCrossStaffBeam(TENTRY const*) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [120](../../../source-files/120-SmartShapeOptions.cpp.md) |
-| `0x10021504c` | `BEAMINFO::ModifyBeamHeightToAvoidArtics(int&, TENTRY const*, BeamInfoType, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [120](../../../source-files/120-SmartShapeOptions.cpp.md) |
-| `0x100215168` | `BEAMINFO::AdjustWithinStaffAfterArtics(int&, BeamInfoType, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [120](../../../source-files/120-SmartShapeOptions.cpp.md) |
-| `0x100215268` | `BEAMINFO::AdjustWithinStaff(int&, BeamInfoType, TENTRY const*, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [120](../../../source-files/120-SmartShapeOptions.cpp.md) |
-| `0x10021568c` | `BEAMINFO::ApplyManualAdjustments(TENTRY const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [120](../../../source-files/120-SmartShapeOptions.cpp.md) |
-| `0x1002158b4` | `BEAMINFO::ApplyManualAdjustmentsForArtics(TENTRY const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [120](../../../source-files/120-SmartShapeOptions.cpp.md) |
-| `0x100215ab4` | `BEAMINFO::AdjustProjectedBeamToAvoidArtics(TENTRY const*, BeamInfoType, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [120](../../../source-files/120-SmartShapeOptions.cpp.md) |
-| `0x100215bc0` | `BEAMINFO::CalcProjectedInnerBeamEdge(TENTRY const&, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [120](../../../source-files/120-SmartShapeOptions.cpp.md) |
-| `0x100215c48` | `BEAMINFO::CalcInnerMostBeamEdge(short, int, bool, double) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [120](../../../source-files/120-SmartShapeOptions.cpp.md) |
-| `0x100215ca0` | `BEAMINFO::GetPrimaryBeamOuterEdgeFromHorzPos(int, bool, double) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [120](../../../source-files/120-SmartShapeOptions.cpp.md) |
-| `0x100215d1c` | `BEAMINFO::GetVertDistanceFromOuterBeamEdgeToInnerBeamEdge(short, double) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [120](../../../source-files/120-SmartShapeOptions.cpp.md) |
-| `0x100215da4` | `BEAMINFO::GetScaledBeamSeparationForScaleFactor(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [120](../../../source-files/120-SmartShapeOptions.cpp.md) |
-| `0x100215e84` | `BEAMINFO::GetScaledBeamThicknessForScaleFactor(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [120](../../../source-files/120-SmartShapeOptions.cpp.md) |
-| `0x100215ea8` | `BEAMINFO::GetScaledBeamThicknessEfix32ForScaleFactor(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [120](../../../source-files/120-SmartShapeOptions.cpp.md) |
-| `0x100215f84` | `BEAMINFO::AdjustFlatBeam(int&, BeamInfoType, int, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [120](../../../source-files/120-SmartShapeOptions.cpp.md) |
-| `0x100216038` | `BEAMINFO::AdjustUpSlopeBeam(int&, BeamInfoType, int, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [120](../../../source-files/120-SmartShapeOptions.cpp.md) |
-| `0x1002160f8` | `BEAMINFO::AdjustDownSlopeBeam(int&, BeamInfoType, int, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [120](../../../source-files/120-SmartShapeOptions.cpp.md) |
-| `0x1002161bc` | `BEAMINFO::PushOutUpSlopeBeam(int&, BeamInfoType, int, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [120](../../../source-files/120-SmartShapeOptions.cpp.md) |
-| `0x100216220` | `BEAMINFO::PushOutDownSlopeBeam(int&, BeamInfoType, int, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [120](../../../source-files/120-SmartShapeOptions.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100210d4c` | `BEAMINFO::calcbeam(LTGRAF const&, short, short, bool, EKeySig const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [120](../../../source-files/120-SmartShapeOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:120` |
+| `0x100212df8` | `BEAMINFO::GetPrimaryBeamOuterEdges(int, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [120](../../../source-files/120-SmartShapeOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:120` |
+| `0x100214a20` | `BEAMINFO::BEAMINFO(BEAMINFO const&)` | constructor | none | `a1` **slots** | [120](../../../source-files/120-SmartShapeOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:120` |
+| `0x100214a9c` | `BEAMINFO::operator=(BEAMINFO const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [120](../../../source-files/120-SmartShapeOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:120` |
+| `0x100214b40` | `BEAMINFO::operator==(BEAMINFO const&) const` | operator | `unknown_return_t` **slot** | `a1` **slots** | [120](../../../source-files/120-SmartShapeOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:120` |
+| `0x100214fd8` | `BEAMINFO::IsCrossStaffBeam(TENTRY const*) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [120](../../../source-files/120-SmartShapeOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:120` |
+| `0x10021504c` | `BEAMINFO::ModifyBeamHeightToAvoidArtics(int&, TENTRY const*, BeamInfoType, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [120](../../../source-files/120-SmartShapeOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:120` |
+| `0x100215168` | `BEAMINFO::AdjustWithinStaffAfterArtics(int&, BeamInfoType, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [120](../../../source-files/120-SmartShapeOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:120` |
+| `0x100215268` | `BEAMINFO::AdjustWithinStaff(int&, BeamInfoType, TENTRY const*, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [120](../../../source-files/120-SmartShapeOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:120` |
+| `0x10021568c` | `BEAMINFO::ApplyManualAdjustments(TENTRY const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [120](../../../source-files/120-SmartShapeOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:120` |
+| `0x1002158b4` | `BEAMINFO::ApplyManualAdjustmentsForArtics(TENTRY const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [120](../../../source-files/120-SmartShapeOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:120` |
+| `0x100215ab4` | `BEAMINFO::AdjustProjectedBeamToAvoidArtics(TENTRY const*, BeamInfoType, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [120](../../../source-files/120-SmartShapeOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:120` |
+| `0x100215bc0` | `BEAMINFO::CalcProjectedInnerBeamEdge(TENTRY const&, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [120](../../../source-files/120-SmartShapeOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:120` |
+| `0x100215c48` | `BEAMINFO::CalcInnerMostBeamEdge(short, int, bool, double) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [120](../../../source-files/120-SmartShapeOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:120` |
+| `0x100215ca0` | `BEAMINFO::GetPrimaryBeamOuterEdgeFromHorzPos(int, bool, double) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [120](../../../source-files/120-SmartShapeOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:120` |
+| `0x100215d1c` | `BEAMINFO::GetVertDistanceFromOuterBeamEdgeToInnerBeamEdge(short, double) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [120](../../../source-files/120-SmartShapeOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:120` |
+| `0x100215da4` | `BEAMINFO::GetScaledBeamSeparationForScaleFactor(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [120](../../../source-files/120-SmartShapeOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:120` |
+| `0x100215e84` | `BEAMINFO::GetScaledBeamThicknessForScaleFactor(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [120](../../../source-files/120-SmartShapeOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:120` |
+| `0x100215ea8` | `BEAMINFO::GetScaledBeamThicknessEfix32ForScaleFactor(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [120](../../../source-files/120-SmartShapeOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:120` |
+| `0x100215f84` | `BEAMINFO::AdjustFlatBeam(int&, BeamInfoType, int, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [120](../../../source-files/120-SmartShapeOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:120` |
+| `0x100216038` | `BEAMINFO::AdjustUpSlopeBeam(int&, BeamInfoType, int, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [120](../../../source-files/120-SmartShapeOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:120` |
+| `0x1002160f8` | `BEAMINFO::AdjustDownSlopeBeam(int&, BeamInfoType, int, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [120](../../../source-files/120-SmartShapeOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:120` |
+| `0x1002161bc` | `BEAMINFO::PushOutUpSlopeBeam(int&, BeamInfoType, int, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [120](../../../source-files/120-SmartShapeOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:120` |
+| `0x100216220` | `BEAMINFO::PushOutDownSlopeBeam(int&, BeamInfoType, int, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [120](../../../source-files/120-SmartShapeOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:120` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `GFHOLD`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 39, constructor 3, destructor 2, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 114 bytes | |
 | Polymorphic | yes: vtable `0x102901bb0`, 6 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -60,51 +64,51 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10013ab50` | `GFHOLD::~GFHOLD()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10045a4d0` | `GFHOLD::GetGFHoldSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x10045a514` | `GFHOLD::SetClefID(GFHOLD&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x10045a540` | `GFHOLD::SetClefListID(GFHOLD&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x10045a578` | `GFHOLD::SetMirrorFrame(GFHOLD&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x10045a5a8` | `GFHOLD::SetClefMode(GFHOLD&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x10045a620` | `GFHOLD::SetClefAfterBarline(GFHOLD&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x10045a640` | `GFHOLD::SetClefPercent(GFHOLD&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x10045a66c` | `GFHOLD::SetFrame1(GFHOLD&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x10045a698` | `GFHOLD::SetFrame2(GFHOLD&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x10045a6c4` | `GFHOLD::SetFrame3(GFHOLD&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x10045a6f0` | `GFHOLD::SetFrame4(GFHOLD&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x10045a71c` | `GFHOLD::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x10045aaf8` | `GFHOLD::CreateGFHOLD(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x10045ac0c` | `GFHOLD::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x10045ac58` | `GFHOLD::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x1007ff420` | `GFHOLD::GFHOLD()` | constructor | none | none | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) |
-| `0x1007ff4fc` | `GFHOLD::GFHOLD(short, short)` | constructor | none | `a1`, `a2` **slots** | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) |
-| `0x1007ff52c` | `GFHOLD::Reset()` | method | `unknown_return_t` **slot** | none | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) |
-| `0x1007ff5f0` | `GFHOLD::LoadGFHOLD(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) |
-| `0x1007ff6f8` | `GFHOLD::LoadGFHOLD(short, short, edb::DetailRecMgr const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) |
-| `0x1007ff878` | `GFHOLD::SaveGFHOLD(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) |
-| `0x1007ff894` | `GFHOLD::SafeSaveGFHOLD(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) |
-| `0x1007ff94c` | `GFHOLD::DeleteClefList()` | method | `unknown_return_t` **slot** | none | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) |
-| `0x1007ff998` | `GFHOLD::operator==(GFHOLD const&) const` | operator | `unknown_return_t` **slot** | `a1` **slots** | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) |
-| `0x1007ffa28` | `GFHOLD::TestClefList() const` | method | `unknown_return_t` **slot** | none | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) |
-| `0x1007ffa48` | `GFHOLD::GetMidMeasureClef(short, CLEFENUM&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) |
-| `0x1007ffa70` | `GFHOLD::GetClefMode() const` | method | `unknown_return_t` **slot** | none | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) |
-| `0x1007ffa90` | `GFHOLD::SetClefMode(CLEFMODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) |
-| `0x1007ffac4` | `GFHOLD::ExistGFHOLD(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) |
-| `0x1007ffadc` | `GFHOLD::SweepGFHOLDAll(short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) |
-| `0x1007ffb50` | `GFHOLD::SweepGFHOLDAllBack(short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) |
-| `0x1007ffbc4` | `GFHOLD::SweepGFHOLDMeas(short, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) |
-| `0x1007ffc48` | `GFHOLD::SweepGFHOLDMeasBack(short, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) |
-| `0x1007ffccc` | `GFHOLD::DeleteGFHOLD(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) |
-| `0x1007ffce8` | `GFHOLD::MoveGFHOLD(short, short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) |
-| `0x1007ffd84` | `GFHOLD::ResetClefs(short, short, short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) |
-| `0x1007ffe68` | `GFHOLD::CheckClefCorruption(bool, bool, int&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) |
-| `0x100800554` | `GFHOLD::GetDetailRecMgrConst()` | method | `unknown_return_t` **slot** | none | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) |
-| `0x1008932c0` | `GFHOLD::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x100897e54` | `GFHOLD::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x10089ead0` | `GFHOLD::FX_PreviousEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x1008a075c` | `GFHOLD::FX_NextEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10013ab50` | `GFHOLD::~GFHOLD()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce), [TinyXML](../../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x10045a4d0` | `GFHOLD::GetGFHoldSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x10045a514` | `GFHOLD::SetClefID(GFHOLD&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x10045a540` | `GFHOLD::SetClefListID(GFHOLD&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x10045a578` | `GFHOLD::SetMirrorFrame(GFHOLD&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x10045a5a8` | `GFHOLD::SetClefMode(GFHOLD&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x10045a620` | `GFHOLD::SetClefAfterBarline(GFHOLD&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x10045a640` | `GFHOLD::SetClefPercent(GFHOLD&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x10045a66c` | `GFHOLD::SetFrame1(GFHOLD&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x10045a698` | `GFHOLD::SetFrame2(GFHOLD&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x10045a6c4` | `GFHOLD::SetFrame3(GFHOLD&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x10045a6f0` | `GFHOLD::SetFrame4(GFHOLD&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x10045a71c` | `GFHOLD::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x10045aaf8` | `GFHOLD::CreateGFHOLD(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x10045ac0c` | `GFHOLD::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x10045ac58` | `GFHOLD::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x1007ff420` | `GFHOLD::GFHOLD()` | constructor | none | none | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:485` |
+| `0x1007ff4fc` | `GFHOLD::GFHOLD(short, short)` | constructor | none | `a1`, `a2` **slots** | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:485` |
+| `0x1007ff52c` | `GFHOLD::Reset()` | method | `unknown_return_t` **slot** | none | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:485` |
+| `0x1007ff5f0` | `GFHOLD::LoadGFHOLD(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:485` |
+| `0x1007ff6f8` | `GFHOLD::LoadGFHOLD(short, short, edb::DetailRecMgr const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:485` |
+| `0x1007ff878` | `GFHOLD::SaveGFHOLD(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:485` |
+| `0x1007ff894` | `GFHOLD::SafeSaveGFHOLD(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:485` |
+| `0x1007ff94c` | `GFHOLD::DeleteClefList()` | method | `unknown_return_t` **slot** | none | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:485` |
+| `0x1007ff998` | `GFHOLD::operator==(GFHOLD const&) const` | operator | `unknown_return_t` **slot** | `a1` **slots** | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:485` |
+| `0x1007ffa28` | `GFHOLD::TestClefList() const` | method | `unknown_return_t` **slot** | none | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:485` |
+| `0x1007ffa48` | `GFHOLD::GetMidMeasureClef(short, CLEFENUM&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:485` |
+| `0x1007ffa70` | `GFHOLD::GetClefMode() const` | method | `unknown_return_t` **slot** | none | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:485` |
+| `0x1007ffa90` | `GFHOLD::SetClefMode(CLEFMODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:485` |
+| `0x1007ffac4` | `GFHOLD::ExistGFHOLD(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:485` |
+| `0x1007ffadc` | `GFHOLD::SweepGFHOLDAll(short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:485` |
+| `0x1007ffb50` | `GFHOLD::SweepGFHOLDAllBack(short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:485` |
+| `0x1007ffbc4` | `GFHOLD::SweepGFHOLDMeas(short, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:485` |
+| `0x1007ffc48` | `GFHOLD::SweepGFHOLDMeasBack(short, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:485` |
+| `0x1007ffccc` | `GFHOLD::DeleteGFHOLD(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:485` |
+| `0x1007ffce8` | `GFHOLD::MoveGFHOLD(short, short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:485` |
+| `0x1007ffd84` | `GFHOLD::ResetClefs(short, short, short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:485` |
+| `0x1007ffe68` | `GFHOLD::CheckClefCorruption(bool, bool, int&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:485` |
+| `0x100800554` | `GFHOLD::GetDetailRecMgrConst()` | method | `unknown_return_t` **slot** | none | [485](../../../source-files/485-MarkingCategoryMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:485` |
+| `0x1008932c0` | `GFHOLD::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x100897e54` | `GFHOLD::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x10089ead0` | `GFHOLD::FX_PreviousEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x1008a075c` | `GFHOLD::FX_NextEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
 
 ## Static members
 

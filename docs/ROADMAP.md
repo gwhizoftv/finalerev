@@ -1,11 +1,14 @@
 # Roadmap: the `.musx` format, segment by segment
 
 This document maps each part of a Finale `.musx` file to its status in the
-app under `app/`, and gives the next implementation step for each part.
+[archived Swift prototype](../archive/swift/README.md), and preserves the
+unfinished implementation steps for reference. Issue #40 moves active
+development toward C++ and Objective-C; coord will decide the new application
+structure and implementation plan.
 [PROCESS.md](PROCESS.md) decides *whether* import, edit and create are
-feasible. This document records *what to build next*.
+feasible. The steps below describe the Swift prototype's original roadmap.
 
-The current slice is read-only.
+The archived slice is read-only.
 
 - It decodes the container and `score.dat`.
 - It builds a score model of staves, measures, layers 1–4, entries and notes.
@@ -113,8 +116,8 @@ To re-rank these steps against another corpus, run the inventory tool over
 copies kept outside the repository:
 
 ```bash
-swift build --package-path app
-app/.build/debug/musx-inventory --tsv "$FINALEREV_WORK"/corpus/owner/*.musx > "$FINALEREV_WORK/owner-inventory.tsv"
+swift build --package-path archive/swift
+archive/swift/.build/debug/musx-inventory --tsv "$FINALEREV_WORK"/corpus/owner/*.musx > "$FINALEREV_WORK/owner-inventory.tsv"
 ```
 
 Each `ignored` row is data the app does not use yet. Record only aggregate

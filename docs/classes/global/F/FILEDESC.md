@@ -1,10 +1,14 @@
 # `FILEDESC`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 18 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 12 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -41,26 +45,26 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100331204` | `FILEDESC::GetTags(OthersTagSet, short&, short&, short&, short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x1003314a8` | `FILEDESC::Delete(OthersTagSet, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x1003315e0` | `FILEDESC::Duplicate(OthersTagSet, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x100333db0` | `FILEDESC::IsRelativePath(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x1008e7b5c` | `FILEDESC::GetFileDescSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [543](../../../source-files/543-FileDescMarkup.cpp.md) |
-| `0x1008e7ba0` | `FILEDESC::SetVersion(FILEDESC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [543](../../../source-files/543-FileDescMarkup.cpp.md) |
-| `0x1008e7bcc` | `FILEDESC::SetPathType(FILEDESC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [543](../../../source-files/543-FileDescMarkup.cpp.md) |
-| `0x1008e7c48` | `FILEDESC::SetPathID(FILEDESC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [543](../../../source-files/543-FileDescMarkup.cpp.md) |
-| `0x1008e7c74` | `FILEDESC::SetVolRefNum(FILEDESC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [543](../../../source-files/543-FileDescMarkup.cpp.md) |
-| `0x1008e7ca0` | `FILEDESC::SetDirID(FILEDESC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [543](../../../source-files/543-FileDescMarkup.cpp.md) |
-| `0x1008e7ccc` | `FILEDESC::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [543](../../../source-files/543-FileDescMarkup.cpp.md) |
-| `0x1008e7f04` | `FILEDESC::CreateAudioFileDesc(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [543](../../../source-files/543-FileDescMarkup.cpp.md) |
-| `0x1008e7fa4` | `FILEDESC::CreateFileDesc(short, MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [543](../../../source-files/543-FileDescMarkup.cpp.md) |
-| `0x1008e80b8` | `FILEDESC::CreateMidiDeviceFileDesc(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [543](../../../source-files/543-FileDescMarkup.cpp.md) |
-| `0x1008e8158` | `FILEDESC::CreateGraphicsFileDesc(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [543](../../../source-files/543-FileDescMarkup.cpp.md) |
-| `0x1008e81f8` | `FILEDESC::CreateMovieFileDesc(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [543](../../../source-files/543-FileDescMarkup.cpp.md) |
-| `0x1008e8298` | `FILEDESC::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [543](../../../source-files/543-FileDescMarkup.cpp.md) |
-| `0x1008e82f4` | `FILEDESC::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [543](../../../source-files/543-FileDescMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100331204` | `FILEDESC::GetTags(OthersTagSet, short&, short&, short&, short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x1003314a8` | `FILEDESC::Delete(OthersTagSet, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x1003315e0` | `FILEDESC::Duplicate(OthersTagSet, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x100333db0` | `FILEDESC::IsRelativePath(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x1008e7b5c` | `FILEDESC::GetFileDescSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [543](../../../source-files/543-FileDescMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:543` |
+| `0x1008e7ba0` | `FILEDESC::SetVersion(FILEDESC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [543](../../../source-files/543-FileDescMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:543` |
+| `0x1008e7bcc` | `FILEDESC::SetPathType(FILEDESC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [543](../../../source-files/543-FileDescMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:543` |
+| `0x1008e7c48` | `FILEDESC::SetPathID(FILEDESC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [543](../../../source-files/543-FileDescMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:543` |
+| `0x1008e7c74` | `FILEDESC::SetVolRefNum(FILEDESC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [543](../../../source-files/543-FileDescMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:543` |
+| `0x1008e7ca0` | `FILEDESC::SetDirID(FILEDESC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [543](../../../source-files/543-FileDescMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:543` |
+| `0x1008e7ccc` | `FILEDESC::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [543](../../../source-files/543-FileDescMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:543` |
+| `0x1008e7f04` | `FILEDESC::CreateAudioFileDesc(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [543](../../../source-files/543-FileDescMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:543` |
+| `0x1008e7fa4` | `FILEDESC::CreateFileDesc(short, MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [543](../../../source-files/543-FileDescMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:543` |
+| `0x1008e80b8` | `FILEDESC::CreateMidiDeviceFileDesc(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [543](../../../source-files/543-FileDescMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:543` |
+| `0x1008e8158` | `FILEDESC::CreateGraphicsFileDesc(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [543](../../../source-files/543-FileDescMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:543` |
+| `0x1008e81f8` | `FILEDESC::CreateMovieFileDesc(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [543](../../../source-files/543-FileDescMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:543` |
+| `0x1008e8298` | `FILEDESC::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [543](../../../source-files/543-FileDescMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:543` |
+| `0x1008e82f4` | `FILEDESC::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [543](../../../source-files/543-FileDescMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:543` |
 
 ## Static members
 

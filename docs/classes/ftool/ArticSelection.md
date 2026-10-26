@@ -1,10 +1,14 @@
 # `ftool::ArticSelection`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 9 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 40 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -30,17 +34,17 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10015cffc` | `ftool::ArticSelection::PositionSelHandle(eEntryInfo const&, ftool::ArticSelection const*, edraw::IMTRACKER const&, edraw::ENTREPORT const*, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [78](../../source-files/078-IMRKROTS.CPP.md) |
-| `0x10015d454` | `ftool::ArticSelection::EditSelectedArticulationDefinition() const` | method | `unknown_return_t` **slot** | none | [78](../../source-files/078-IMRKROTS.CPP.md) |
-| `0x10015d6c4` | `ftool::ArticSelection::SetOverridePlacement(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [78](../../source-files/078-IMRKROTS.CPP.md) |
-| `0x10015d73c` | `ftool::ArticSelection::SetAboveEntry(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [78](../../source-files/078-IMRKROTS.CPP.md) |
-| `0x10015d7c0` | `ftool::ArticSelection::IsAutomaticPositionAboveEntry(ArticAssign const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [78](../../source-files/078-IMRKROTS.CPP.md) |
-| `0x10015d888` | `ftool::ArticSelection::CalcNewOffsetForAutoVertPosArtic(edraw::IMTRACKER const&, edraw::ENTREPORT const&, int, ArticAssign&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [78](../../source-files/078-IMRKROTS.CPP.md) |
-| `0x10015dbc0` | `ftool::ArticSelection::IsAboveEntry(ArticAssign const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [78](../../source-files/078-IMRKROTS.CPP.md) |
-| `0x10015dc04` | `ftool::ArticSelection::Flip() const` | method | `unknown_return_t` **slot** | none | [78](../../source-files/078-IMRKROTS.CPP.md) |
-| `0x10015dc90` | `ftool::ArticSelection::SetStackingState(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [78](../../source-files/078-IMRKROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10015cffc` | `ftool::ArticSelection::PositionSelHandle(eEntryInfo const&, ftool::ArticSelection const*, edraw::IMTRACKER const&, edraw::ENTREPORT const*, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [78](../../source-files/078-IMRKROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:78` |
+| `0x10015d454` | `ftool::ArticSelection::EditSelectedArticulationDefinition() const` | method | `unknown_return_t` **slot** | none | [78](../../source-files/078-IMRKROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:78` |
+| `0x10015d6c4` | `ftool::ArticSelection::SetOverridePlacement(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [78](../../source-files/078-IMRKROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:78` |
+| `0x10015d73c` | `ftool::ArticSelection::SetAboveEntry(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [78](../../source-files/078-IMRKROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:78` |
+| `0x10015d7c0` | `ftool::ArticSelection::IsAutomaticPositionAboveEntry(ArticAssign const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [78](../../source-files/078-IMRKROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:78` |
+| `0x10015d888` | `ftool::ArticSelection::CalcNewOffsetForAutoVertPosArtic(edraw::IMTRACKER const&, edraw::ENTREPORT const&, int, ArticAssign&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [78](../../source-files/078-IMRKROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:78` |
+| `0x10015dbc0` | `ftool::ArticSelection::IsAboveEntry(ArticAssign const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [78](../../source-files/078-IMRKROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:78` |
+| `0x10015dc04` | `ftool::ArticSelection::Flip() const` | method | `unknown_return_t` **slot** | none | [78](../../source-files/078-IMRKROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:78` |
+| `0x10015dc90` | `ftool::ArticSelection::SetStackingState(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [78](../../source-files/078-IMRKROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:78` |
 
 <a id="header"></a>
 

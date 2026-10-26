@@ -282,7 +282,13 @@ only for the Finale versions and features that were actually tested.
 
 ### Step 8: Choose the implementation path
 
-Compare three options:
+Issue #40 adopts C++ and Objective-C with CMake/Ninja; the application
+structure will be decided through coord. The earlier comparison below and the
+issue #13 proof describe the [archived Swift prototype](../archive/swift/README.md).
+The format-preservation and acceptance gates still apply to a future native
+implementation.
+
+The original comparison considered three options:
 
 1. reuse musxdom through Swift's C++ interoperability;
 2. reimplement the reader and writer in Swift, using musxdom and denigma as
@@ -296,13 +302,13 @@ Feed the decision into SETUP.md section 2.
 ### Tuplet integration proof (issue #13)
 
 The [pinned package decision and ownership boundary](SETUP.md#21-package-decision-for-tuplets-issue-13)
-retain the Swift reader. Build the existing inventory target and run its proof
+describe the archived Swift reader. Build its inventory target and run its proof
 mode on copies outside Git:
 
 ```bash
-scripts/finale-env.sh swift build --package-path app --product musx-inventory
+scripts/finale-env.sh swift build --package-path archive/swift --product musx-inventory
 RUN="$FINALEREV_WORK/issue-12/run-thki2svz"
-app/.build/debug/musx-inventory --tuplets "$RUN/I12-tutorial-baseline.musx" \
+archive/swift/.build/debug/musx-inventory --tuplets "$RUN/I12-tutorial-baseline.musx" \
   "$RUN/I12-tuplet-edited.musx"
 ```
 
@@ -320,7 +326,7 @@ For acceptance, check all six core files in **each** verified issue #12 run,
 plus all seven copies selected by the issue-10 owner manifest. Compare the
 projection's ordered identities/four fields against decoded XML and the
 continuations against the existing entry chain, and pin input/output hashes.
-Use `scripts/fixture-decode.swift` for byte extraction and the current model;
+Use `archive/swift/tools/fixture-decode.swift` for byte extraction and the archived model;
 do not introduce a second codec. Re-run `finale-fixtures.py verify` to retain
 the native pitch/key/time/tuplet pair and no-op controls.
 
@@ -490,11 +496,11 @@ Real user documents are never used as the sentinel.
 
 ```bash
 scripts/finale-env.sh python3 scripts/finale-fixtures.py verify "$RUN"
-scripts/finale-env.sh sh scripts/check.sh
+scripts/finale-env.sh sh scripts/check.sh --with-swift-archive
 ```
 
 `verify` creates a fresh `verification-*` directory, compiles
-`scripts/fixture-decode.swift` with the existing MusxKit sources (120-second
+`archive/swift/tools/fixture-decode.swift` with the archived MusxKit sources (120-second
 limit), and decodes each saved input through `MusxArchive`, `MusxFile` and
 `ScoreDatCodec` (30 seconds each). It writes raw decoded XML, reader-model logs,
 commands, all unfiltered ordered XML/container differences, and `result.json`.

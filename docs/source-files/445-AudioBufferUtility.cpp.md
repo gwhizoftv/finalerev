@@ -1,5 +1,7 @@
 # AudioBufferUtility.cpp
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 445 of 635 · previous: [MeasOssiaAssignMarkup.cpp](444-MeasOssiaAssignMarkup.cpp.md) · next: [DYNAMICS.CPP](446-DYNAMICS.CPP.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 7 (7 names) |
 | Static initializer | `__GLOBAL__sub_I_AudioBufferUtility.cpp` at `0x10076a928`, 12 bytes |
 | Types | static initializer 1, C++ function 5, library 1 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 6, [JUCE](../THIRD-PARTY.md#juce) 1 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 6, file-local 1 |
 | Main owners | (unqualified) 6, `juce::AudioBuffer<float>` 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
@@ -22,15 +26,15 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x10076a568` | 256 | C++ function | hidden | `AdditiveMix(ahLibFConv::ahAudioBuffer&, ahLibFConv::ahAudioBuffer&, int, int, int, bool)` | — | 1. `ahLibFConv::ahAudioBuffer&`<br>2. `ahLibFConv::ahAudioBuffer&`<br>3. `int`<br>4. `int`<br>5. `int`<br>6. `bool` |
-| `0x10076a668` | 112 | C++ function | hidden | `AudioBufferSilence(ahLibFConv::ahAudioBuffer&)` | — | 1. `ahLibFConv::ahAudioBuffer&` |
-| `0x10076a6d8` | 228 | C++ function | hidden | `AdditiveMix(juce::AudioBuffer<float>&, juce::AudioBuffer<float>&, int, int, int, bool)` | — | 1. `juce::AudioBuffer<float>&`<br>2. `juce::AudioBuffer<float>&`<br>3. `int`<br>4. `int`<br>5. `int`<br>6. `bool` |
-| `0x10076a7bc` | 88 | C++ function | hidden | `UnguardedCopyBufferToBuffer(juce::AudioBuffer<float>&, ahLibFConv::ahAudioBuffer&)` | — | 1. `juce::AudioBuffer<float>&`<br>2. `ahLibFConv::ahAudioBuffer&` |
-| `0x10076a814` | 100 | C++ function | hidden | `AudioBufferSilence(juce::AudioBuffer<float>&)` | — | 1. `juce::AudioBuffer<float>&` |
-| `0x10076a878` | 176 | library | hidden | `juce::AudioBuffer<float>::allocateChannels(float* const*, int)` | — | 1. `float* const*`<br>2. `int` |
-| `0x10076a928` | 12 | static initializer | file-local | `__GLOBAL__sub_I_AudioBufferUtility.cpp` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10076a568` | 256 | C++ function | hidden | `AdditiveMix(ahLibFConv::ahAudioBuffer&, ahLibFConv::ahAudioBuffer&, int, int, int, bool)` | — | 1. `ahLibFConv::ahAudioBuffer&`<br>2. `ahLibFConv::ahAudioBuffer&`<br>3. `int`<br>4. `int`<br>5. `int`<br>6. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:445` |
+| `0x10076a668` | 112 | C++ function | hidden | `AudioBufferSilence(ahLibFConv::ahAudioBuffer&)` | — | 1. `ahLibFConv::ahAudioBuffer&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:445` |
+| `0x10076a6d8` | 228 | C++ function | hidden | `AdditiveMix(juce::AudioBuffer<float>&, juce::AudioBuffer<float>&, int, int, int, bool)` | — | 1. `juce::AudioBuffer<float>&`<br>2. `juce::AudioBuffer<float>&`<br>3. `int`<br>4. `int`<br>5. `int`<br>6. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:445` |
+| `0x10076a7bc` | 88 | C++ function | hidden | `UnguardedCopyBufferToBuffer(juce::AudioBuffer<float>&, ahLibFConv::ahAudioBuffer&)` | — | 1. `juce::AudioBuffer<float>&`<br>2. `ahLibFConv::ahAudioBuffer&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:445` |
+| `0x10076a814` | 100 | C++ function | hidden | `AudioBufferSilence(juce::AudioBuffer<float>&)` | — | 1. `juce::AudioBuffer<float>&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:445` |
+| `0x10076a878` | 176 | library | hidden | `juce::AudioBuffer<float>::allocateChannels(float* const*, int)` | — | 1. `float* const*`<br>2. `int` | [JUCE](../THIRD-PARTY.md#juce) | `juce-corroborated-definition` |
+| `0x10076a928` | 12 | static initializer | file-local | `__GLOBAL__sub_I_AudioBufferUtility.cpp` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:445` |
 
 ## Data in binary order
 

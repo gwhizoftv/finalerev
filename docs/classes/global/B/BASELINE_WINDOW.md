@@ -1,10 +1,14 @@
 # `BASELINE_WINDOW`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 20, destructor 2, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 72 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -37,30 +41,30 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10073c084` | `BASELINE_WINDOW::BASELINE_WINDOW()` | constructor | none | none | [432](../../../source-files/432-EMROTS.CPP.md) |
-| `0x10073c0c8` | `BASELINE_WINDOW::~BASELINE_WINDOW()` | destructor | none | none | [432](../../../source-files/432-EMROTS.CPP.md) |
-| `0x10073c110` | `BASELINE_WINDOW::DestroyBaseLineWnd()` | method | `unknown_return_t` **slot** | none | [432](../../../source-files/432-EMROTS.CPP.md) |
-| `0x10073c154` | `BASELINE_WINDOW::CreateBaseLineWnd(EWND, int, short, short, int, int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [432](../../../source-files/432-EMROTS.CPP.md) |
-| `0x10073c2c8` | `BASELINE_WINDOW::IsOpen() const` | method | `unknown_return_t` **slot** | none | [432](../../../source-files/432-EMROTS.CPP.md) |
-| `0x10073c2d8` | `BASELINE_WINDOW::CalcBaseLineRect(EHRECT&, short&, EHRECT*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [432](../../../source-files/432-EMROTS.CPP.md) |
-| `0x10073c73c` | `BASELINE_WINDOW::UpdateBaseLineWnd(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [432](../../../source-files/432-EMROTS.CPP.md) |
-| `0x10073c78c` | `BASELINE_WINDOW::DrawRollOverIcons(EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [432](../../../source-files/432-EMROTS.CPP.md) |
-| `0x10073ca3c` | `BASELINE_WINDOW::MoveBaseLineWnd(int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [432](../../../source-files/432-EMROTS.CPP.md) |
-| `0x10073cb08` | `BASELINE_WINDOW::GetIndividualDisplacement() const` | method | `unknown_return_t` **slot** | none | [432](../../../source-files/432-EMROTS.CPP.md) |
-| `0x10073cb10` | `BASELINE_WINDOW::GetDisplacement(BASELINE_WINDOW::ARROW_INDEX) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [432](../../../source-files/432-EMROTS.CPP.md) |
-| `0x10073ce44` | `BASELINE_WINDOW::GetBaseLinePos() const` | method | `unknown_return_t` **slot** | none | [432](../../../source-files/432-EMROTS.CPP.md) |
-| `0x10073cf8c` | `BASELINE_WINDOW::HardBaseLinePos() const` | method | `unknown_return_t` **slot** | none | [432](../../../source-files/432-EMROTS.CPP.md) |
-| `0x10073d17c` | `BASELINE_WINDOW::BumpBaseLineDisp(BASELINE_WINDOW::ARROW_INDEX, int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [432](../../../source-files/432-EMROTS.CPP.md) |
-| `0x10073d74c` | `BASELINE_WINDOW::CalculateTrianglePosition(BASELINE_WINDOW::ARROW_INDEX)` | method | `unknown_return_t` **slot** | `a1` **slots** | [432](../../../source-files/432-EMROTS.CPP.md) |
-| `0x10073d944` | `BASELINE_WINDOW::DrawBaseLine(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [432](../../../source-files/432-EMROTS.CPP.md) |
-| `0x10073dc70` | `BASELINE_WINDOW::DrawBaselineGuideAtPosInContext(int, int, int, CGContext*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [432](../../../source-files/432-EMROTS.CPP.md) |
-| `0x10073dd6c` | `BASELINE_WINDOW::DisplayBaseLineMessage(BASELINE_WINDOW::ARROW_INDEX) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [432](../../../source-files/432-EMROTS.CPP.md) |
-| `0x10073e128` | `BASELINE_WINDOW::IsBaseLineWndClick(EHPOINT const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [432](../../../source-files/432-EMROTS.CPP.md) |
-| `0x10073e130` | `BASELINE_WINDOW::TrackBaseLineWnd(EHPOINT const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [432](../../../source-files/432-EMROTS.CPP.md) |
-| `0x10073e4cc` | `BASELINE_WINDOW::AdjustCursorAndDrawRollOverIcons(EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [432](../../../source-files/432-EMROTS.CPP.md) |
-| `0x10073e550` | `BASELINE_WINDOW::ContextMenu(EWND, EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [432](../../../source-files/432-EMROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10073c084` | `BASELINE_WINDOW::BASELINE_WINDOW()` | constructor | none | none | [432](../../../source-files/432-EMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:432` |
+| `0x10073c0c8` | `BASELINE_WINDOW::~BASELINE_WINDOW()` | destructor | none | none | [432](../../../source-files/432-EMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:432` |
+| `0x10073c110` | `BASELINE_WINDOW::DestroyBaseLineWnd()` | method | `unknown_return_t` **slot** | none | [432](../../../source-files/432-EMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:432` |
+| `0x10073c154` | `BASELINE_WINDOW::CreateBaseLineWnd(EWND, int, short, short, int, int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [432](../../../source-files/432-EMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:432` |
+| `0x10073c2c8` | `BASELINE_WINDOW::IsOpen() const` | method | `unknown_return_t` **slot** | none | [432](../../../source-files/432-EMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:432` |
+| `0x10073c2d8` | `BASELINE_WINDOW::CalcBaseLineRect(EHRECT&, short&, EHRECT*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [432](../../../source-files/432-EMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:432` |
+| `0x10073c73c` | `BASELINE_WINDOW::UpdateBaseLineWnd(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [432](../../../source-files/432-EMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:432` |
+| `0x10073c78c` | `BASELINE_WINDOW::DrawRollOverIcons(EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [432](../../../source-files/432-EMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:432` |
+| `0x10073ca3c` | `BASELINE_WINDOW::MoveBaseLineWnd(int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [432](../../../source-files/432-EMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:432` |
+| `0x10073cb08` | `BASELINE_WINDOW::GetIndividualDisplacement() const` | method | `unknown_return_t` **slot** | none | [432](../../../source-files/432-EMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:432` |
+| `0x10073cb10` | `BASELINE_WINDOW::GetDisplacement(BASELINE_WINDOW::ARROW_INDEX) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [432](../../../source-files/432-EMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:432` |
+| `0x10073ce44` | `BASELINE_WINDOW::GetBaseLinePos() const` | method | `unknown_return_t` **slot** | none | [432](../../../source-files/432-EMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:432` |
+| `0x10073cf8c` | `BASELINE_WINDOW::HardBaseLinePos() const` | method | `unknown_return_t` **slot** | none | [432](../../../source-files/432-EMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:432` |
+| `0x10073d17c` | `BASELINE_WINDOW::BumpBaseLineDisp(BASELINE_WINDOW::ARROW_INDEX, int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [432](../../../source-files/432-EMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:432` |
+| `0x10073d74c` | `BASELINE_WINDOW::CalculateTrianglePosition(BASELINE_WINDOW::ARROW_INDEX)` | method | `unknown_return_t` **slot** | `a1` **slots** | [432](../../../source-files/432-EMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:432` |
+| `0x10073d944` | `BASELINE_WINDOW::DrawBaseLine(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [432](../../../source-files/432-EMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:432` |
+| `0x10073dc70` | `BASELINE_WINDOW::DrawBaselineGuideAtPosInContext(int, int, int, CGContext*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [432](../../../source-files/432-EMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:432` |
+| `0x10073dd6c` | `BASELINE_WINDOW::DisplayBaseLineMessage(BASELINE_WINDOW::ARROW_INDEX) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [432](../../../source-files/432-EMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:432` |
+| `0x10073e128` | `BASELINE_WINDOW::IsBaseLineWndClick(EHPOINT const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [432](../../../source-files/432-EMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:432` |
+| `0x10073e130` | `BASELINE_WINDOW::TrackBaseLineWnd(EHPOINT const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [432](../../../source-files/432-EMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:432` |
+| `0x10073e4cc` | `BASELINE_WINDOW::AdjustCursorAndDrawRollOverIcons(EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [432](../../../source-files/432-EMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:432` |
+| `0x10073e550` | `BASELINE_WINDOW::ContextMenu(EWND, EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [432](../../../source-files/432-EMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:432` |
 
 <a id="header"></a>
 

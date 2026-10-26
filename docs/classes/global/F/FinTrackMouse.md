@@ -1,10 +1,14 @@
 # `FinTrackMouse`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 4, destructor 2, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 94 bytes | |
 | Polymorphic | yes: vtable `0x1028ce248`, 6 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -46,14 +50,14 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100039cd4` | `FinTrackMouse::FinTrackMouse(ECNTL)` | constructor | none | `a1` **slots** | [15](../../../source-files/015-FCMixerWindowController.mm.md) |
-| `0x100039d10` | `FinTrackMouse::TrackMouse(EHPOINT const&, TConstrainCode, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [15](../../../source-files/015-FCMixerWindowController.mm.md) |
-| `0x10003aaf4` | `FinTrackMouse::~FinTrackMouse()` | destructor | none | none | [15](../../../source-files/015-FCMixerWindowController.mm.md) |
-| `0x10003aafc` | `FinTrackMouse::StartDrag()` | method | `unknown_return_t` **slot** | none | [15](../../../source-files/015-FCMixerWindowController.mm.md) |
-| `0x10003ab04` | `FinTrackMouse::EndDrag()` | method | `unknown_return_t` **slot** | none | [15](../../../source-files/015-FCMixerWindowController.mm.md) |
-| `0x10003ab0c` | `FinTrackMouse::TrackCallBack()` | method | `unknown_return_t` **slot** | none | [15](../../../source-files/015-FCMixerWindowController.mm.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100039cd4` | `FinTrackMouse::FinTrackMouse(ECNTL)` | constructor | none | `a1` **slots** | [15](../../../source-files/015-FCMixerWindowController.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:15` |
+| `0x100039d10` | `FinTrackMouse::TrackMouse(EHPOINT const&, TConstrainCode, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [15](../../../source-files/015-FCMixerWindowController.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:15` |
+| `0x10003aaf4` | `FinTrackMouse::~FinTrackMouse()` | destructor | none | none | [15](../../../source-files/015-FCMixerWindowController.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:15` |
+| `0x10003aafc` | `FinTrackMouse::StartDrag()` | method | `unknown_return_t` **slot** | none | [15](../../../source-files/015-FCMixerWindowController.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:15` |
+| `0x10003ab04` | `FinTrackMouse::EndDrag()` | method | `unknown_return_t` **slot** | none | [15](../../../source-files/015-FCMixerWindowController.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:15` |
+| `0x10003ab0c` | `FinTrackMouse::TrackCallBack()` | method | `unknown_return_t` **slot** | none | [15](../../../source-files/015-FCMixerWindowController.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:15` |
 
 <a id="header"></a>
 

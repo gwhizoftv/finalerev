@@ -1,10 +1,14 @@
 # `DataBlock`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 14, constructor 3, operator 3, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 80 bytes (exact) | `std::vector<DataBlock>` holds `SIZE_MAX / 80` |
 | Polymorphic | yes: vtable `0x1028dfaa8`, 2 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -35,28 +39,28 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1002cafec` | `DataBlock::DataBlock()` | constructor | none | none | [152](../../../source-files/152-DataBlock.cpp.md) |
-| `0x1002cb024` | `DataBlock::DataBlock(DataBlock const&)` | constructor | none | `a1` **slots** | [152](../../../source-files/152-DataBlock.cpp.md) |
-| `0x1002cb0bc` | `DataBlock::~DataBlock()` | destructor | none | none | [152](../../../source-files/152-DataBlock.cpp.md) |
-| `0x1002cb13c` | `DataBlock::operator=(DataBlock const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [152](../../../source-files/152-DataBlock.cpp.md) |
-| `0x1002cb1bc` | `DataBlock::getDataSize() const` | method | `unknown_return_t` **slot** | none | [152](../../../source-files/152-DataBlock.cpp.md) |
-| `0x1002cb1c4` | `DataBlock::operator=(long const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [152](../../../source-files/152-DataBlock.cpp.md) |
-| `0x1002cb1e8` | `DataBlock::resize(long const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [152](../../../source-files/152-DataBlock.cpp.md) |
-| `0x1002cb240` | `DataBlock::operator!=(DataBlock const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [152](../../../source-files/152-DataBlock.cpp.md) |
-| `0x1002cb2b0` | `DataBlock::setData(unsigned char const*, long)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [152](../../../source-files/152-DataBlock.cpp.md) |
-| `0x1002cb328` | `DataBlock::setData(char const*, long)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [152](../../../source-files/152-DataBlock.cpp.md) |
-| `0x1002cb32c` | `DataBlock::getData()` | method | `unknown_return_t` **slot** | none | [152](../../../source-files/152-DataBlock.cpp.md) |
-| `0x1002cb334` | `DataBlock::getData() const` | method | `unknown_return_t` **slot** | none | [152](../../../source-files/152-DataBlock.cpp.md) |
-| `0x1002cb33c` | `DataBlock::getDataAsCstring()` | method | `unknown_return_t` **slot** | none | [152](../../../source-files/152-DataBlock.cpp.md) |
-| `0x1002cb344` | `DataBlock::computeCheckSum()` | method | `unknown_return_t` **slot** | none | [152](../../../source-files/152-DataBlock.cpp.md) |
-| `0x1002cb390` | `DataBlock::getCheckSum() const` | method | `unknown_return_t` **slot** | none | [152](../../../source-files/152-DataBlock.cpp.md) |
-| `0x1002cb398` | `DataBlock::setCheckSum(long long)` | method | `unknown_return_t` **slot** | `a1` **slots** | [152](../../../source-files/152-DataBlock.cpp.md) |
-| `0x1002cb3a0` | `DataBlock::addToCheckSum(long long)` | method | `unknown_return_t` **slot** | `a1` **slots** | [152](../../../source-files/152-DataBlock.cpp.md) |
-| `0x1002cb3b0` | `DataBlock::undefineCheckSum()` | method | `unknown_return_t` **slot** | none | [152](../../../source-files/152-DataBlock.cpp.md) |
-| `0x1002cb3bc` | `DataBlock::loadBlockFromEnigmaArray(unsigned int, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [152](../../../source-files/152-DataBlock.cpp.md) |
-| `0x1002cb5a8` | `DataBlock::saveEnigmaArrayFromBlock(unsigned int, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [152](../../../source-files/152-DataBlock.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1002cafec` | `DataBlock::DataBlock()` | constructor | none | none | [152](../../../source-files/152-DataBlock.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:152` |
+| `0x1002cb024` | `DataBlock::DataBlock(DataBlock const&)` | constructor | none | `a1` **slots** | [152](../../../source-files/152-DataBlock.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:152` |
+| `0x1002cb0bc` | `DataBlock::~DataBlock()` | destructor | none | none | [152](../../../source-files/152-DataBlock.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:152` |
+| `0x1002cb13c` | `DataBlock::operator=(DataBlock const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [152](../../../source-files/152-DataBlock.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:152` |
+| `0x1002cb1bc` | `DataBlock::getDataSize() const` | method | `unknown_return_t` **slot** | none | [152](../../../source-files/152-DataBlock.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:152` |
+| `0x1002cb1c4` | `DataBlock::operator=(long const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [152](../../../source-files/152-DataBlock.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:152` |
+| `0x1002cb1e8` | `DataBlock::resize(long const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [152](../../../source-files/152-DataBlock.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:152` |
+| `0x1002cb240` | `DataBlock::operator!=(DataBlock const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [152](../../../source-files/152-DataBlock.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:152` |
+| `0x1002cb2b0` | `DataBlock::setData(unsigned char const*, long)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [152](../../../source-files/152-DataBlock.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:152` |
+| `0x1002cb328` | `DataBlock::setData(char const*, long)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [152](../../../source-files/152-DataBlock.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:152` |
+| `0x1002cb32c` | `DataBlock::getData()` | method | `unknown_return_t` **slot** | none | [152](../../../source-files/152-DataBlock.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:152` |
+| `0x1002cb334` | `DataBlock::getData() const` | method | `unknown_return_t` **slot** | none | [152](../../../source-files/152-DataBlock.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:152` |
+| `0x1002cb33c` | `DataBlock::getDataAsCstring()` | method | `unknown_return_t` **slot** | none | [152](../../../source-files/152-DataBlock.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:152` |
+| `0x1002cb344` | `DataBlock::computeCheckSum()` | method | `unknown_return_t` **slot** | none | [152](../../../source-files/152-DataBlock.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:152` |
+| `0x1002cb390` | `DataBlock::getCheckSum() const` | method | `unknown_return_t` **slot** | none | [152](../../../source-files/152-DataBlock.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:152` |
+| `0x1002cb398` | `DataBlock::setCheckSum(long long)` | method | `unknown_return_t` **slot** | `a1` **slots** | [152](../../../source-files/152-DataBlock.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:152` |
+| `0x1002cb3a0` | `DataBlock::addToCheckSum(long long)` | method | `unknown_return_t` **slot** | `a1` **slots** | [152](../../../source-files/152-DataBlock.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:152` |
+| `0x1002cb3b0` | `DataBlock::undefineCheckSum()` | method | `unknown_return_t` **slot** | none | [152](../../../source-files/152-DataBlock.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:152` |
+| `0x1002cb3bc` | `DataBlock::loadBlockFromEnigmaArray(unsigned int, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [152](../../../source-files/152-DataBlock.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:152` |
+| `0x1002cb5a8` | `DataBlock::saveEnigmaArrayFromBlock(unsigned int, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [152](../../../source-files/152-DataBlock.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:152` |
 
 <a id="header"></a>
 

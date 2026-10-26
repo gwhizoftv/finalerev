@@ -1,10 +1,14 @@
 # `edlg::MeasureExpressionAssignmentStuff`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 5 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 70 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -30,13 +34,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100ab54e8` | `edlg::MeasureExpressionAssignmentStuff::SetPlayLayerPopupValue()` | method | `unknown_return_t` **slot** | none | [621](../../source-files/621-DYEXPASG.CPP.md) |
-| `0x100ab5508` | `edlg::MeasureExpressionAssignmentStuff::GetPlayLayerPopupValue()` | method | `unknown_return_t` **slot** | none | [621](../../source-files/621-DYEXPASG.CPP.md) |
-| `0x100ab55c0` | `edlg::MeasureExpressionAssignmentStuff::GetScorePartsPopupValue()` | method | `unknown_return_t` **slot** | none | [621](../../source-files/621-DYEXPASG.CPP.md) |
-| `0x100ab5628` | `edlg::MeasureExpressionAssignmentStuff::GetHorzEDUs() const` | method | `unknown_return_t` **slot** | none | [621](../../source-files/621-DYEXPASG.CPP.md) |
-| `0x100ab56c4` | `edlg::MeasureExpressionAssignmentStuff::SetHorzEDUValue(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [621](../../source-files/621-DYEXPASG.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100ab54e8` | `edlg::MeasureExpressionAssignmentStuff::SetPlayLayerPopupValue()` | method | `unknown_return_t` **slot** | none | [621](../../source-files/621-DYEXPASG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:621` |
+| `0x100ab5508` | `edlg::MeasureExpressionAssignmentStuff::GetPlayLayerPopupValue()` | method | `unknown_return_t` **slot** | none | [621](../../source-files/621-DYEXPASG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:621` |
+| `0x100ab55c0` | `edlg::MeasureExpressionAssignmentStuff::GetScorePartsPopupValue()` | method | `unknown_return_t` **slot** | none | [621](../../source-files/621-DYEXPASG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:621` |
+| `0x100ab5628` | `edlg::MeasureExpressionAssignmentStuff::GetHorzEDUs() const` | method | `unknown_return_t` **slot** | none | [621](../../source-files/621-DYEXPASG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:621` |
+| `0x100ab56c4` | `edlg::MeasureExpressionAssignmentStuff::SetHorzEDUValue(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [621](../../source-files/621-DYEXPASG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:621` |
 
 <a id="header"></a>
 

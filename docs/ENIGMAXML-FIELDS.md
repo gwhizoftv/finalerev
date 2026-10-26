@@ -95,7 +95,7 @@ is not the setter's, or a branch the linear scan merged.
 # Regenerate from the pinned binary, then the class pages that show the annotations.
 scripts/finale-env.sh python3 scripts/markup_fields.py --write
 scripts/finale-env.sh python3 scripts/source_files.py --write
-# Decode the corpus with the Swift reader and record value ranges (optional, slow).
+# Decode the corpus with the archived Swift reader (archive/swift) and record value ranges (optional, slow).
 scripts/finale-env.sh python3 scripts/markup_fields.py --corpus
 # Check: hermetic, or hermetic plus regeneration and comparison.
 python3 scripts/markup_fields.py --structure-only

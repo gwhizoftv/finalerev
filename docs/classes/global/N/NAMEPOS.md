@@ -1,10 +1,14 @@
 # `NAMEPOS`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 56, constructor 5, operator 2, destructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 16 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -35,71 +39,71 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100999380` | `NAMEPOS::NAMEPOS()` | constructor | none | none | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) |
-| `0x100999388` | `NAMEPOS::LoadNamePos(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) |
-| `0x1009993bc` | `NAMEPOS::NAMEPOS(short, short)` | constructor | none | `a1`, `a2` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) |
-| `0x100999418` | `NAMEPOS::SetOffsets(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) |
-| `0x100999424` | `NAMEPOS::SetIndivPos(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) |
-| `0x100999444` | `NAMEPOS::SetJustify(JUSTIFY)` | method | `unknown_return_t` **slot** | `a1` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) |
-| `0x100999454` | `NAMEPOS::SetAlign(HRZALIGN)` | method | `unknown_return_t` **slot** | `a1` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) |
-| `0x10099946c` | `NAMEPOS::SetExpandSingleWord(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) |
-| `0x100999488` | `NAMEPOS::LoadNamePos(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) |
-| `0x1009994b0` | `NAMEPOS::NAMEPOS(short, short, short)` | constructor | none | `a1`, `a2`, `a3` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) |
-| `0x100999500` | `NAMEPOS::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) |
-| `0x100999544` | `NAMEPOS::~NAMEPOS()` | destructor | none | none | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) |
-| `0x100999548` | `NAMEPOS::Reset(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) |
-| `0x1009996d4` | `NAMEPOS::operator=(DefStaffOrGroupNamePos const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) |
-| `0x100999760` | `NAMEPOS::operator!=(NAMEPOS const&) const` | operator | `unknown_return_t` **slot** | `a1` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) |
-| `0x10099979c` | `NAMEPOS::NAMEPOS(DefStaffOrGroupNamePos const&)` | constructor | none | `a1` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) |
-| `0x10099982c` | `NAMEPOS::SaveNamePos(short, short, bool, LINK_ITEMS_TYPE) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) |
-| `0x100999844` | `NAMEPOS::SaveNamePos(short, short, short, bool, LINK_ITEMS_TYPE) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) |
-| `0x100999a9c` | `NAMEPOS::Exist(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) |
-| `0x100999aa8` | `NAMEPOS::GetIndivPos() const` | method | `unknown_return_t` **slot** | none | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) |
-| `0x100999ab4` | `NAMEPOS::GetHidden() const` | method | `unknown_return_t` **slot** | none | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) |
-| `0x100999ac0` | `NAMEPOS::SetHidden(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) |
-| `0x100999ae0` | `NAMEPOS::SetLinkState(SET_LINK_STATE, short, unsigned short, LINK_ITEMS_TYPE)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) |
-| `0x100999c08` | `NAMEPOS::LoadNamePosFull(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) |
-| `0x100999c38` | `NAMEPOS::SaveNamePosFull(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) |
-| `0x100999c58` | `NAMEPOS::LoadNamePosAbbrv(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) |
-| `0x100999c88` | `NAMEPOS::SaveNamePosAbbrv(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) |
-| `0x100999ca8` | `NAMEPOS::LoadNamePosFullStyle(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) |
-| `0x100999cd8` | `NAMEPOS::SaveNamePosFullStyle(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) |
-| `0x100999cf8` | `NAMEPOS::LoadNamePosAbbrvStyle(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) |
-| `0x100999d28` | `NAMEPOS::SaveNamePosAbbrvStyle(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) |
-| `0x100999d48` | `NAMEPOS::GetOffsets(short&, short&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) |
-| `0x100999d5c` | `NAMEPOS::GetJustify() const` | method | `unknown_return_t` **slot** | none | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) |
-| `0x100999d68` | `NAMEPOS::GetAlign() const` | method | `unknown_return_t` **slot** | none | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) |
-| `0x100999d74` | `NAMEPOS::GetExpandSingleWord() const` | method | `unknown_return_t` **slot** | none | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) |
-| `0x100999d80` | `NAMEPOS::DeleteNamePos(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) |
-| `0x100999d8c` | `NAMEPOS::SweepAllNamePos(short, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) |
-| `0x100999dec` | `NAMEPOS::SweepBackNamePos(short, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) |
-| `0x100999e4c` | `NAMEPOS::GetLinkState(short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) |
-| `0x100999edc` | `NAMEPOS::FX_LoadEData(unsigned int, EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) |
-| `0x100999fc4` | `NAMEPOS::FX_SaveEData(unsigned int, EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) |
-| `0x10099a08c` | `NAMEPOS::FX_CreateEData(unsigned int, EDataID&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) |
-| `0x10099a0a4` | `NAMEPOS::FX_DeleteEData(unsigned int, EDataID const&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) |
-| `0x10099a128` | `NAMEPOS::FX_PreviousEData(unsigned int, EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) |
-| `0x10099a1e8` | `NAMEPOS::FX_NextEData(unsigned int, EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) |
-| `0x1009faa74` | `NAMEPOS::LoadMask(NAMEPOS&, short, unsigned short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [592](../../../source-files/592-NamePosMarkup.cpp.md) |
-| `0x1009fab20` | `NAMEPOS::GetNamePosSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [592](../../../source-files/592-NamePosMarkup.cpp.md) |
-| `0x1009fab8c` | `NAMEPOS::SetHorzOff(NAMEPOS&, NAMEPOS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [592](../../../source-files/592-NamePosMarkup.cpp.md) |
-| `0x1009fabd4` | `NAMEPOS::SetVertOff(NAMEPOS&, NAMEPOS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [592](../../../source-files/592-NamePosMarkup.cpp.md) |
-| `0x1009fac1c` | `NAMEPOS::SetJustify(NAMEPOS&, NAMEPOS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [592](../../../source-files/592-NamePosMarkup.cpp.md) |
-| `0x1009fac8c` | `NAMEPOS::SetIndivPos(NAMEPOS&, NAMEPOS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [592](../../../source-files/592-NamePosMarkup.cpp.md) |
-| `0x1009facd0` | `NAMEPOS::SetHalign(NAMEPOS&, NAMEPOS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [592](../../../source-files/592-NamePosMarkup.cpp.md) |
-| `0x1009fad40` | `NAMEPOS::SetHidden(NAMEPOS&, NAMEPOS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [592](../../../source-files/592-NamePosMarkup.cpp.md) |
-| `0x1009fad7c` | `NAMEPOS::SetExpand(NAMEPOS&, NAMEPOS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [592](../../../source-files/592-NamePosMarkup.cpp.md) |
-| `0x1009fadb8` | `NAMEPOS::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [592](../../../source-files/592-NamePosMarkup.cpp.md) |
-| `0x1009fb098` | `NAMEPOS::CreateNamePos(short, MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [592](../../../source-files/592-NamePosMarkup.cpp.md) |
-| `0x1009fb1c0` | `NAMEPOS::ProcessMarkup(short, MarkupElement const&, bool, NAMEPOS&, NAMEPOS&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [592](../../../source-files/592-NamePosMarkup.cpp.md) |
-| `0x1009fb1fc` | `NAMEPOS::CreateNamePosFull(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [592](../../../source-files/592-NamePosMarkup.cpp.md) |
-| `0x1009fb29c` | `NAMEPOS::CreateNamePosAbbrv(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [592](../../../source-files/592-NamePosMarkup.cpp.md) |
-| `0x1009fb33c` | `NAMEPOS::CreateNamePosFullStyle(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [592](../../../source-files/592-NamePosMarkup.cpp.md) |
-| `0x1009fb3dc` | `NAMEPOS::CreateNamePosAbbrvStyle(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [592](../../../source-files/592-NamePosMarkup.cpp.md) |
-| `0x1009fb47c` | `NAMEPOS::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [592](../../../source-files/592-NamePosMarkup.cpp.md) |
-| `0x1009fb4e8` | `NAMEPOS::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [592](../../../source-files/592-NamePosMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100999380` | `NAMEPOS::NAMEPOS()` | constructor | none | none | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:575` |
+| `0x100999388` | `NAMEPOS::LoadNamePos(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:575` |
+| `0x1009993bc` | `NAMEPOS::NAMEPOS(short, short)` | constructor | none | `a1`, `a2` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:575` |
+| `0x100999418` | `NAMEPOS::SetOffsets(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:575` |
+| `0x100999424` | `NAMEPOS::SetIndivPos(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:575` |
+| `0x100999444` | `NAMEPOS::SetJustify(JUSTIFY)` | method | `unknown_return_t` **slot** | `a1` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:575` |
+| `0x100999454` | `NAMEPOS::SetAlign(HRZALIGN)` | method | `unknown_return_t` **slot** | `a1` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:575` |
+| `0x10099946c` | `NAMEPOS::SetExpandSingleWord(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:575` |
+| `0x100999488` | `NAMEPOS::LoadNamePos(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:575` |
+| `0x1009994b0` | `NAMEPOS::NAMEPOS(short, short, short)` | constructor | none | `a1`, `a2`, `a3` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:575` |
+| `0x100999500` | `NAMEPOS::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:575` |
+| `0x100999544` | `NAMEPOS::~NAMEPOS()` | destructor | none | none | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:575` |
+| `0x100999548` | `NAMEPOS::Reset(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:575` |
+| `0x1009996d4` | `NAMEPOS::operator=(DefStaffOrGroupNamePos const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:575` |
+| `0x100999760` | `NAMEPOS::operator!=(NAMEPOS const&) const` | operator | `unknown_return_t` **slot** | `a1` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:575` |
+| `0x10099979c` | `NAMEPOS::NAMEPOS(DefStaffOrGroupNamePos const&)` | constructor | none | `a1` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:575` |
+| `0x10099982c` | `NAMEPOS::SaveNamePos(short, short, bool, LINK_ITEMS_TYPE) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:575` |
+| `0x100999844` | `NAMEPOS::SaveNamePos(short, short, short, bool, LINK_ITEMS_TYPE) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:575` |
+| `0x100999a9c` | `NAMEPOS::Exist(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:575` |
+| `0x100999aa8` | `NAMEPOS::GetIndivPos() const` | method | `unknown_return_t` **slot** | none | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:575` |
+| `0x100999ab4` | `NAMEPOS::GetHidden() const` | method | `unknown_return_t` **slot** | none | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:575` |
+| `0x100999ac0` | `NAMEPOS::SetHidden(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:575` |
+| `0x100999ae0` | `NAMEPOS::SetLinkState(SET_LINK_STATE, short, unsigned short, LINK_ITEMS_TYPE)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:575` |
+| `0x100999c08` | `NAMEPOS::LoadNamePosFull(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:575` |
+| `0x100999c38` | `NAMEPOS::SaveNamePosFull(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:575` |
+| `0x100999c58` | `NAMEPOS::LoadNamePosAbbrv(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:575` |
+| `0x100999c88` | `NAMEPOS::SaveNamePosAbbrv(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:575` |
+| `0x100999ca8` | `NAMEPOS::LoadNamePosFullStyle(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:575` |
+| `0x100999cd8` | `NAMEPOS::SaveNamePosFullStyle(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:575` |
+| `0x100999cf8` | `NAMEPOS::LoadNamePosAbbrvStyle(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:575` |
+| `0x100999d28` | `NAMEPOS::SaveNamePosAbbrvStyle(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:575` |
+| `0x100999d48` | `NAMEPOS::GetOffsets(short&, short&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:575` |
+| `0x100999d5c` | `NAMEPOS::GetJustify() const` | method | `unknown_return_t` **slot** | none | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:575` |
+| `0x100999d68` | `NAMEPOS::GetAlign() const` | method | `unknown_return_t` **slot** | none | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:575` |
+| `0x100999d74` | `NAMEPOS::GetExpandSingleWord() const` | method | `unknown_return_t` **slot** | none | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:575` |
+| `0x100999d80` | `NAMEPOS::DeleteNamePos(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:575` |
+| `0x100999d8c` | `NAMEPOS::SweepAllNamePos(short, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:575` |
+| `0x100999dec` | `NAMEPOS::SweepBackNamePos(short, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:575` |
+| `0x100999e4c` | `NAMEPOS::GetLinkState(short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:575` |
+| `0x100999edc` | `NAMEPOS::FX_LoadEData(unsigned int, EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:575` |
+| `0x100999fc4` | `NAMEPOS::FX_SaveEData(unsigned int, EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:575` |
+| `0x10099a08c` | `NAMEPOS::FX_CreateEData(unsigned int, EDataID&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:575` |
+| `0x10099a0a4` | `NAMEPOS::FX_DeleteEData(unsigned int, EDataID const&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:575` |
+| `0x10099a128` | `NAMEPOS::FX_PreviousEData(unsigned int, EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:575` |
+| `0x10099a1e8` | `NAMEPOS::FX_NextEData(unsigned int, EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:575` |
+| `0x1009faa74` | `NAMEPOS::LoadMask(NAMEPOS&, short, unsigned short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [592](../../../source-files/592-NamePosMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:592` |
+| `0x1009fab20` | `NAMEPOS::GetNamePosSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [592](../../../source-files/592-NamePosMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:592` |
+| `0x1009fab8c` | `NAMEPOS::SetHorzOff(NAMEPOS&, NAMEPOS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [592](../../../source-files/592-NamePosMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:592` |
+| `0x1009fabd4` | `NAMEPOS::SetVertOff(NAMEPOS&, NAMEPOS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [592](../../../source-files/592-NamePosMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:592` |
+| `0x1009fac1c` | `NAMEPOS::SetJustify(NAMEPOS&, NAMEPOS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [592](../../../source-files/592-NamePosMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:592` |
+| `0x1009fac8c` | `NAMEPOS::SetIndivPos(NAMEPOS&, NAMEPOS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [592](../../../source-files/592-NamePosMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:592` |
+| `0x1009facd0` | `NAMEPOS::SetHalign(NAMEPOS&, NAMEPOS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [592](../../../source-files/592-NamePosMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:592` |
+| `0x1009fad40` | `NAMEPOS::SetHidden(NAMEPOS&, NAMEPOS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [592](../../../source-files/592-NamePosMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:592` |
+| `0x1009fad7c` | `NAMEPOS::SetExpand(NAMEPOS&, NAMEPOS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [592](../../../source-files/592-NamePosMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:592` |
+| `0x1009fadb8` | `NAMEPOS::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [592](../../../source-files/592-NamePosMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:592` |
+| `0x1009fb098` | `NAMEPOS::CreateNamePos(short, MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [592](../../../source-files/592-NamePosMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:592` |
+| `0x1009fb1c0` | `NAMEPOS::ProcessMarkup(short, MarkupElement const&, bool, NAMEPOS&, NAMEPOS&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [592](../../../source-files/592-NamePosMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:592` |
+| `0x1009fb1fc` | `NAMEPOS::CreateNamePosFull(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [592](../../../source-files/592-NamePosMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:592` |
+| `0x1009fb29c` | `NAMEPOS::CreateNamePosAbbrv(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [592](../../../source-files/592-NamePosMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:592` |
+| `0x1009fb33c` | `NAMEPOS::CreateNamePosFullStyle(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [592](../../../source-files/592-NamePosMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:592` |
+| `0x1009fb3dc` | `NAMEPOS::CreateNamePosAbbrvStyle(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [592](../../../source-files/592-NamePosMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:592` |
+| `0x1009fb47c` | `NAMEPOS::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [592](../../../source-files/592-NamePosMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:592` |
+| `0x1009fb4e8` | `NAMEPOS::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [592](../../../source-files/592-NamePosMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:592` |
 
 ## Static members
 

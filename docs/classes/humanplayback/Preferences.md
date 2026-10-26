@@ -1,10 +1,14 @@
 # `humanplayback::Preferences`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 19, constructor 4, destructor 2, operator 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 120 bytes (exact) | `std::vector<humanplayback::Preferences>` holds `SIZE_MAX / 120` |
 | Polymorphic | yes: vtable `0x1028e4958`, 2 slots in its first group | decoded vtable |
 | Base classes | `humanplayback::PreferencesRoot` (public) | typeinfo |
@@ -41,31 +45,31 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1003729f8` | `humanplayback::Preferences::Preferences()` | constructor | none | none | [206](../../source-files/206-HPPreferences.cpp.md) |
-| `0x100372a90` | `humanplayback::Preferences::resetToDefault()` | method | `unknown_return_t` **slot** | none | [206](../../source-files/206-HPPreferences.cpp.md) |
-| `0x100372cac` | `humanplayback::Preferences::Preferences(humanplayback::Preferences const&)` | constructor | none | `a1` **slots** | [206](../../source-files/206-HPPreferences.cpp.md) |
-| `0x100372d40` | `humanplayback::Preferences::~Preferences()` | destructor | none | none | [206](../../source-files/206-HPPreferences.cpp.md) |
-| `0x100372dd8` | `humanplayback::Preferences::operator=(humanplayback::Preferences const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [206](../../source-files/206-HPPreferences.cpp.md) |
-| `0x100372f24` | `humanplayback::Preferences::getTechniqueCount() const` | method | `unknown_return_t` **slot** | none | [206](../../source-files/206-HPPreferences.cpp.md) |
-| `0x100372f48` | `humanplayback::Preferences::clearTechniques()` | method | `unknown_return_t` **slot** | none | [206](../../source-files/206-HPPreferences.cpp.md) |
-| `0x100372fa4` | `humanplayback::Preferences::save(TiXmlElement&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [206](../../source-files/206-HPPreferences.cpp.md) |
-| `0x10037373c` | `humanplayback::Preferences::getName() const` | method | `unknown_return_t` **slot** | none | [206](../../source-files/206-HPPreferences.cpp.md) |
-| `0x1003737e4` | `humanplayback::Preferences::getTechniqueLine(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [206](../../source-files/206-HPPreferences.cpp.md) |
-| `0x100373824` | `humanplayback::Preferences::load(TiXmlNode const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [206](../../source-files/206-HPPreferences.cpp.md) |
-| `0x1003740e8` | `humanplayback::Preferences::setName(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [206](../../source-files/206-HPPreferences.cpp.md) |
-| `0x100374150` | `humanplayback::Preferences::appendTechnique(humanplayback::TechniqueDefinition const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [206](../../source-files/206-HPPreferences.cpp.md) |
-| `0x1003741fc` | `humanplayback::Preferences::SaveToDataBase() const` | method | `unknown_return_t` **slot** | none | [206](../../source-files/206-HPPreferences.cpp.md) |
-| `0x1003743fc` | `humanplayback::Preferences::DeleteAttachedRecords()` | method | `unknown_return_t` **slot** | none | [206](../../source-files/206-HPPreferences.cpp.md) |
-| `0x1003744d0` | `humanplayback::Preferences::LoadFromDataBase()` | method | `unknown_return_t` **slot** | none | [206](../../source-files/206-HPPreferences.cpp.md) |
-| `0x10037473c` | `humanplayback::Preferences::setName(FinUString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [206](../../source-files/206-HPPreferences.cpp.md) |
-| `0x100374744` | `humanplayback::Preferences::getMutableTechniqueLine(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [206](../../source-files/206-HPPreferences.cpp.md) |
-| `0x1003747f4` | `humanplayback::Preferences::findAllUniversalIDs()` | method | `unknown_return_t` **slot** | none | [206](../../source-files/206-HPPreferences.cpp.md) |
-| `0x10037494c` | `humanplayback::Preferences::getUniversalTechniqueIDfromLine(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [206](../../source-files/206-HPPreferences.cpp.md) |
-| `0x100374990` | `humanplayback::Preferences::getTechniqueCustomExpression(DynString const&, UniversalInstrumentProperty const*) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [206](../../source-files/206-HPPreferences.cpp.md) |
-| `0x100374c18` | `humanplayback::Preferences::getPitchOffsetFromTechnique(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [206](../../source-files/206-HPPreferences.cpp.md) |
-| `0x100374ccc` | `humanplayback::Preferences::setPrefSetName(FinUString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [206](../../source-files/206-HPPreferences.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1003729f8` | `humanplayback::Preferences::Preferences()` | constructor | none | none | [206](../../source-files/206-HPPreferences.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:206` |
+| `0x100372a90` | `humanplayback::Preferences::resetToDefault()` | method | `unknown_return_t` **slot** | none | [206](../../source-files/206-HPPreferences.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:206` |
+| `0x100372cac` | `humanplayback::Preferences::Preferences(humanplayback::Preferences const&)` | constructor | none | `a1` **slots** | [206](../../source-files/206-HPPreferences.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:206` |
+| `0x100372d40` | `humanplayback::Preferences::~Preferences()` | destructor | none | none | [206](../../source-files/206-HPPreferences.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:206` |
+| `0x100372dd8` | `humanplayback::Preferences::operator=(humanplayback::Preferences const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [206](../../source-files/206-HPPreferences.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:206` |
+| `0x100372f24` | `humanplayback::Preferences::getTechniqueCount() const` | method | `unknown_return_t` **slot** | none | [206](../../source-files/206-HPPreferences.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:206` |
+| `0x100372f48` | `humanplayback::Preferences::clearTechniques()` | method | `unknown_return_t` **slot** | none | [206](../../source-files/206-HPPreferences.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:206` |
+| `0x100372fa4` | `humanplayback::Preferences::save(TiXmlElement&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [206](../../source-files/206-HPPreferences.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:206` |
+| `0x10037373c` | `humanplayback::Preferences::getName() const` | method | `unknown_return_t` **slot** | none | [206](../../source-files/206-HPPreferences.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:206` |
+| `0x1003737e4` | `humanplayback::Preferences::getTechniqueLine(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [206](../../source-files/206-HPPreferences.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:206` |
+| `0x100373824` | `humanplayback::Preferences::load(TiXmlNode const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [206](../../source-files/206-HPPreferences.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:206` |
+| `0x1003740e8` | `humanplayback::Preferences::setName(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [206](../../source-files/206-HPPreferences.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:206` |
+| `0x100374150` | `humanplayback::Preferences::appendTechnique(humanplayback::TechniqueDefinition const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [206](../../source-files/206-HPPreferences.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:206` |
+| `0x1003741fc` | `humanplayback::Preferences::SaveToDataBase() const` | method | `unknown_return_t` **slot** | none | [206](../../source-files/206-HPPreferences.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:206` |
+| `0x1003743fc` | `humanplayback::Preferences::DeleteAttachedRecords()` | method | `unknown_return_t` **slot** | none | [206](../../source-files/206-HPPreferences.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:206` |
+| `0x1003744d0` | `humanplayback::Preferences::LoadFromDataBase()` | method | `unknown_return_t` **slot** | none | [206](../../source-files/206-HPPreferences.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:206` |
+| `0x10037473c` | `humanplayback::Preferences::setName(FinUString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [206](../../source-files/206-HPPreferences.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:206` |
+| `0x100374744` | `humanplayback::Preferences::getMutableTechniqueLine(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [206](../../source-files/206-HPPreferences.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:206` |
+| `0x1003747f4` | `humanplayback::Preferences::findAllUniversalIDs()` | method | `unknown_return_t` **slot** | none | [206](../../source-files/206-HPPreferences.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:206` |
+| `0x10037494c` | `humanplayback::Preferences::getUniversalTechniqueIDfromLine(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [206](../../source-files/206-HPPreferences.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:206` |
+| `0x100374990` | `humanplayback::Preferences::getTechniqueCustomExpression(DynString const&, UniversalInstrumentProperty const*) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [206](../../source-files/206-HPPreferences.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:206` |
+| `0x100374c18` | `humanplayback::Preferences::getPitchOffsetFromTechnique(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [206](../../source-files/206-HPPreferences.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:206` |
+| `0x100374ccc` | `humanplayback::Preferences::setPrefSetName(FinUString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [206](../../source-files/206-HPPreferences.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:206` |
 
 <a id="header"></a>
 

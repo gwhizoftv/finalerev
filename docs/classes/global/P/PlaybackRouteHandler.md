@@ -1,10 +1,14 @@
 # `PlaybackRouteHandler`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 35, destructor 5, template instantiation 1, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 195 bytes | |
 | Polymorphic | yes: vtable `0x1028ef428`, 24 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -69,48 +73,48 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10013ab50` | `PlaybackRouteHandler::LoadSoundIntoPlayer(NamedPlaybackRoute const&)` | destructor | none | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10013ab50` | `PlaybackRouteHandler::UpdateExistingPlaybackRoute(short)` | destructor | none | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x1001758f0` | `PlaybackRouteHandler::IsEnsembleRoute() const` | method | `unknown_return_t` **slot** | none | [82](../../../source-files/082-PartFormatting.cpp.md) |
-| `0x1001758f0` | `PlaybackRouteHandler::IsSoundAnAriaEnsemble() const` | method | `unknown_return_t` **slot** | none | [82](../../../source-files/082-PartFormatting.cpp.md) |
-| `0x1003e9470` | `PlaybackRouteHandler::FindMatchingRoute(FC_PlaySpec const&, short) const` | template instantiation | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [224](../../../source-files/224-CCPIROTS.CPP.md) |
-| `0x1005171e8` | `PlaybackRouteHandler::PlaybackRouteHandler(short, bool)` | constructor | none | `a1`, `a2` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x100517334` | `PlaybackRouteHandler::MakePlaybackRouteHandler(FCInstrumentData const*, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x100517658` | `PlaybackRouteHandler::MakePlaybackRouteHandler(ScoreManagerTreeNode*, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x10051784c` | `PlaybackRouteHandler::LoadExistingSetup()` | method | `unknown_return_t` **slot** | none | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x1005179f0` | `PlaybackRouteHandler::ExtractPlaybackRouteData(FC_PlaySpec&, FinVector<short>&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x100517ce8` | `PlaybackRouteHandler::SetupNewPlaybackRoute()` | method | `unknown_return_t` **slot** | none | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x100517da0` | `PlaybackRouteHandler::FindBank(short, int&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x100517f18` | `PlaybackRouteHandler::IsBankCompatible(BankSetupData const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x100517f78` | `PlaybackRouteHandler::SetupSlotAndChannel(int, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x100518290` | `PlaybackRouteHandler::AddSlot()` | method | `unknown_return_t` **slot** | none | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x100518350` | `PlaybackRouteHandler::CreatePlaybackRoute(short&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x100518a70` | `PlaybackRouteHandler::AddBank(int&, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x100518da0` | `PlaybackRouteHandler::GetSoundUUID() const` | method | `unknown_return_t` **slot** | none | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x100518dac` | `PlaybackRouteHandler::UpdateStaffOrStylePlaybackRoute(short, bool, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x100518f98` | `PlaybackRouteHandler::GetNextAvailableChannel(BankSetupData const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x100519008` | `PlaybackRouteHandler::SetupPlaybackRoute(ScoreManagerTreeNode*, short&, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x100519230` | `PlaybackRouteHandler::UpdateNodePlaybackRoute(ScoreManagerTreeNode&, short, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x100519418` | `PlaybackRouteHandler::UpdateLayerPlaybackRoute(short&, short, short, bool, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x1005195c8` | `PlaybackRouteHandler::UpdateNodeBank(ScoreManagerTreeNode*, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x1005196bc` | `PlaybackRouteHandler::UpdateNodePercMIDIMap(ScoreManagerTreeNode*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x100519884` | `PlaybackRouteHandler::RemoveNodeDevice(ScoreManagerTreeNode*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x1005198fc` | `PlaybackRouteHandler::SetupStaffOrStylePlaybackRoute(short, bool, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x1005199c8` | `PlaybackRouteHandler::GetNeedNewRoute(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x1005199d0` | `PlaybackRouteHandler::UpdatePlaybackRoute(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x100519b80` | `PlaybackRouteHandler::SetLayerPlaybackRouteToMatching(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x100519c1c` | `PlaybackRouteHandler::SetupLayerPlaybackRoute(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x100519c94` | `PlaybackRouteHandler::CreateNewStaffOrStylePlaybackRoute(short, bool, int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x10051b3dc` | `PlaybackRouteHandler::GetMaxNumChannels() const` | method | `unknown_return_t` **slot** | none | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x10051b488` | `PlaybackRouteHandler::GetFinPatch(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x10051c00c` | `PlaybackRouteHandler::GetPercussionMapName(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x10051c00c` | `PlaybackRouteHandler::GetRouteName(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x10051c014` | `PlaybackRouteHandler::GetPercussionMapFileName(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x10051c014` | `PlaybackRouteHandler::GetSampleFileName() const` | method | `unknown_return_t` **slot** | none | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x10051c020` | `PlaybackRouteHandler::GetPluginID() const` | method | `unknown_return_t` **slot** | none | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) |
-| `0x10059ef38` | `PlaybackRouteHandler::~PlaybackRouteHandler()` | destructor | none | none | [321](../../../source-files/321-ScoreManagerInstrumentsController.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10013ab50` | `PlaybackRouteHandler::LoadSoundIntoPlayer(NamedPlaybackRoute const&)` | destructor | none | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce), [TinyXML](../../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x10013ab50` | `PlaybackRouteHandler::UpdateExistingPlaybackRoute(short)` | destructor | none | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce), [TinyXML](../../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x1001758f0` | `PlaybackRouteHandler::IsEnsembleRoute() const` | method | `unknown_return_t` **slot** | none | [82](../../../source-files/082-PartFormatting.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce) | `juce-corroborated-definition; range-inference:82; folded/shared-origins` |
+| `0x1001758f0` | `PlaybackRouteHandler::IsSoundAnAriaEnsemble() const` | method | `unknown_return_t` **slot** | none | [82](../../../source-files/082-PartFormatting.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce) | `juce-corroborated-definition; range-inference:82; folded/shared-origins` |
+| `0x1003e9470` | `PlaybackRouteHandler::FindMatchingRoute(FC_PlaySpec const&, short) const` | template instantiation | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [224](../../../source-files/224-CCPIROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:224` |
+| `0x1005171e8` | `PlaybackRouteHandler::PlaybackRouteHandler(short, bool)` | constructor | none | `a1`, `a2` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x100517334` | `PlaybackRouteHandler::MakePlaybackRouteHandler(FCInstrumentData const*, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x100517658` | `PlaybackRouteHandler::MakePlaybackRouteHandler(ScoreManagerTreeNode*, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x10051784c` | `PlaybackRouteHandler::LoadExistingSetup()` | method | `unknown_return_t` **slot** | none | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x1005179f0` | `PlaybackRouteHandler::ExtractPlaybackRouteData(FC_PlaySpec&, FinVector<short>&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x100517ce8` | `PlaybackRouteHandler::SetupNewPlaybackRoute()` | method | `unknown_return_t` **slot** | none | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x100517da0` | `PlaybackRouteHandler::FindBank(short, int&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x100517f18` | `PlaybackRouteHandler::IsBankCompatible(BankSetupData const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x100517f78` | `PlaybackRouteHandler::SetupSlotAndChannel(int, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x100518290` | `PlaybackRouteHandler::AddSlot()` | method | `unknown_return_t` **slot** | none | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x100518350` | `PlaybackRouteHandler::CreatePlaybackRoute(short&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x100518a70` | `PlaybackRouteHandler::AddBank(int&, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x100518da0` | `PlaybackRouteHandler::GetSoundUUID() const` | method | `unknown_return_t` **slot** | none | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x100518dac` | `PlaybackRouteHandler::UpdateStaffOrStylePlaybackRoute(short, bool, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x100518f98` | `PlaybackRouteHandler::GetNextAvailableChannel(BankSetupData const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x100519008` | `PlaybackRouteHandler::SetupPlaybackRoute(ScoreManagerTreeNode*, short&, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x100519230` | `PlaybackRouteHandler::UpdateNodePlaybackRoute(ScoreManagerTreeNode&, short, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x100519418` | `PlaybackRouteHandler::UpdateLayerPlaybackRoute(short&, short, short, bool, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x1005195c8` | `PlaybackRouteHandler::UpdateNodeBank(ScoreManagerTreeNode*, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x1005196bc` | `PlaybackRouteHandler::UpdateNodePercMIDIMap(ScoreManagerTreeNode*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x100519884` | `PlaybackRouteHandler::RemoveNodeDevice(ScoreManagerTreeNode*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x1005198fc` | `PlaybackRouteHandler::SetupStaffOrStylePlaybackRoute(short, bool, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x1005199c8` | `PlaybackRouteHandler::GetNeedNewRoute(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x1005199d0` | `PlaybackRouteHandler::UpdatePlaybackRoute(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x100519b80` | `PlaybackRouteHandler::SetLayerPlaybackRouteToMatching(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x100519c1c` | `PlaybackRouteHandler::SetupLayerPlaybackRoute(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x100519c94` | `PlaybackRouteHandler::CreateNewStaffOrStylePlaybackRoute(short, bool, int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x10051b3dc` | `PlaybackRouteHandler::GetMaxNumChannels() const` | method | `unknown_return_t` **slot** | none | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x10051b488` | `PlaybackRouteHandler::GetFinPatch(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x10051c00c` | `PlaybackRouteHandler::GetPercussionMapName(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x10051c00c` | `PlaybackRouteHandler::GetRouteName(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x10051c014` | `PlaybackRouteHandler::GetPercussionMapFileName(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x10051c014` | `PlaybackRouteHandler::GetSampleFileName() const` | method | `unknown_return_t` **slot** | none | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x10051c020` | `PlaybackRouteHandler::GetPluginID() const` | method | `unknown_return_t` **slot** | none | [304](../../../source-files/304-PlaybackRouteHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:304` |
+| `0x10059ef38` | `PlaybackRouteHandler::~PlaybackRouteHandler()` | destructor | none | none | [321](../../../source-files/321-ScoreManagerInstrumentsController.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:321` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `FinObjectDragger`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | constructor 4, destructor 3, method 3 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 240 bytes | |
 | Polymorphic | yes: vtable `0x102900428`, 13 slots in its first group | decoded vtable |
 | Base classes | `FinDragger` (public) | typeinfo |
@@ -44,16 +48,16 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100241ef0` | `FinObjectDragger::~FinObjectDragger()` | destructor | none | none | [129](../../../source-files/129-SMRTROTS.CPP.md) |
-| `0x100415234` | `FinObjectDragger::TrackMouse(EHPOINT const&, TConstrainCode, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [235](../../../source-files/235-StaffToolUtil.cpp.md) |
-| `0x1007bedd0` | `FinObjectDragger::FinObjectDragger()` | constructor | none | none | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) |
-| `0x1007bee48` | `FinObjectDragger::FinObjectDragger(EOBJID)` | constructor | none | `a1` **slots** | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) |
-| `0x1007beecc` | `FinObjectDragger::FinObjectDragger(FinVector<EOBJID> const&)` | constructor | none | `a1` **slots** | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) |
-| `0x1007bef30` | `FinObjectDragger::FinObjectDragger(ECNTL, double)` | constructor | none | `a1`, `a2` **slots** | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) |
-| `0x1007befc0` | `FinObjectDragger::InitDragger()` | method | `unknown_return_t` **slot** | none | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) |
-| `0x1007bf070` | `FinObjectDragger::DrawInitialBackground(EDC)` | method | `unknown_return_t` **slot** | `a1` **slots** | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100241ef0` | `FinObjectDragger::~FinObjectDragger()` | destructor | none | none | [129](../../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x100415234` | `FinObjectDragger::TrackMouse(EHPOINT const&, TConstrainCode, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [235](../../../source-files/235-StaffToolUtil.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:235` |
+| `0x1007bedd0` | `FinObjectDragger::FinObjectDragger()` | constructor | none | none | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:468` |
+| `0x1007bee48` | `FinObjectDragger::FinObjectDragger(EOBJID)` | constructor | none | `a1` **slots** | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:468` |
+| `0x1007beecc` | `FinObjectDragger::FinObjectDragger(FinVector<EOBJID> const&)` | constructor | none | `a1` **slots** | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:468` |
+| `0x1007bef30` | `FinObjectDragger::FinObjectDragger(ECNTL, double)` | constructor | none | `a1`, `a2` **slots** | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:468` |
+| `0x1007befc0` | `FinObjectDragger::InitDragger()` | method | `unknown_return_t` **slot** | none | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:468` |
+| `0x1007bf070` | `FinObjectDragger::DrawInitialBackground(EDC)` | method | `unknown_return_t` **slot** | `a1` **slots** | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:468` |
 
 <a id="header"></a>
 

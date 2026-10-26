@@ -1,10 +1,14 @@
 # `edlg::FinaleSetInitialRangeTest`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | destructor 2, method 1, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x102914380`, 3 slots in its first group | decoded vtable |
 | Base classes | `Test` (public) | typeinfo |
@@ -26,11 +30,11 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100163a60` | `edlg::FinaleSetInitialRangeTest::~FinaleSetInitialRangeTest()` | destructor | none | none | [78](../../source-files/078-IMRKROTS.CPP.md) |
-| `0x100ac934c` | `edlg::FinaleSetInitialRangeTest::run(TestResult&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [628](../../source-files/628-KEDIALOG.CPP.md) |
-| `0x100ac9350` | `edlg::FinaleSetInitialRangeTest::FinaleSetInitialRangeTest()` | constructor | none | none | [628](../../source-files/628-KEDIALOG.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100163a60` | `edlg::FinaleSetInitialRangeTest::~FinaleSetInitialRangeTest()` | destructor | none | none | [78](../../source-files/078-IMRKROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:78` |
+| `0x100ac934c` | `edlg::FinaleSetInitialRangeTest::run(TestResult&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [628](../../source-files/628-KEDIALOG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:628` |
+| `0x100ac9350` | `edlg::FinaleSetInitialRangeTest::FinaleSetInitialRangeTest()` | constructor | none | none | [628](../../source-files/628-KEDIALOG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:628` |
 
 <a id="header"></a>
 

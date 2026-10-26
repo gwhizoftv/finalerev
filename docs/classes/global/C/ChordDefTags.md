@@ -1,10 +1,14 @@
 # `ChordDefTags`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 2, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 776 bytes (allocation) | `operator new(776)` before its constructor |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -29,11 +33,11 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100abbb20` | `ChordDefTags::ChordDefTags()` | constructor | none | none | [625](../../../source-files/625-ChordDefMarkup.cpp.md) |
-| `0x100abc2f0` | `ChordDefTags::GetInstance()` | method | `unknown_return_t` **slot** | none | [625](../../../source-files/625-ChordDefMarkup.cpp.md) |
-| `0x100abc340` | `ChordDefTags::IsUnlinkableTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [625](../../../source-files/625-ChordDefMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100abbb20` | `ChordDefTags::ChordDefTags()` | constructor | none | none | [625](../../../source-files/625-ChordDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:625` |
+| `0x100abc2f0` | `ChordDefTags::GetInstance()` | method | `unknown_return_t` **slot** | none | [625](../../../source-files/625-ChordDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:625` |
+| `0x100abc340` | `ChordDefTags::IsUnlinkableTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [625](../../../source-files/625-ChordDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:625` |
 
 ## Static members
 

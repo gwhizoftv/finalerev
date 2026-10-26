@@ -1,10 +1,14 @@
 # `MarkupTagMap`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | constructor 2, destructor 2, method 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 56 bytes | |
 | Polymorphic | yes: vtable `0x102908528`, 2 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -36,11 +40,11 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1005b2d94` | `MarkupTagMap::MarkupTagMap()` | constructor | none | none | [326](../../../source-files/326-MarkupTagMap.cpp.md) |
-| `0x1005b9888` | `MarkupTagMap::IsScoreOrUnlinkable(MarkupElement const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [326](../../../source-files/326-MarkupTagMap.cpp.md) |
-| `0x100919a94` | `MarkupTagMap::~MarkupTagMap()` | destructor | none | none | [553](../../../source-files/553-MarkupFileRead.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1005b2d94` | `MarkupTagMap::MarkupTagMap()` | constructor | none | none | [326](../../../source-files/326-MarkupTagMap.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:326` |
+| `0x1005b9888` | `MarkupTagMap::IsScoreOrUnlinkable(MarkupElement const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [326](../../../source-files/326-MarkupTagMap.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:326` |
+| `0x100919a94` | `MarkupTagMap::~MarkupTagMap()` | destructor | none | none | [553](../../../source-files/553-MarkupFileRead.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:553` |
 
 <a id="header"></a>
 

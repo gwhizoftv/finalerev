@@ -1,10 +1,14 @@
 # `IntegerTextEdit`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 7, destructor 2, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 104 bytes | |
 | Polymorphic | yes: vtable `0x1028ce460`, 7 slots in its first group | decoded vtable |
 | Base classes | `TextEdit` (public) | typeinfo |
@@ -37,17 +41,17 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10003fc84` | `IntegerTextEdit::IntegerTextEdit(ECNTL, bool, long, long, long)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [16](../../../source-files/016-StudioView.mm.md) |
-| `0x10003fd08` | `IntegerTextEdit::ValueToTERec(long)` | method | `unknown_return_t` **slot** | `a1` **slots** | [16](../../../source-files/016-StudioView.mm.md) |
-| `0x10003fdc0` | `IntegerTextEdit::IsValid(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [16](../../../source-files/016-StudioView.mm.md) |
-| `0x10003fe90` | `IntegerTextEdit::RangeCheck()` | method | `unknown_return_t` **slot** | none | [16](../../../source-files/016-StudioView.mm.md) |
-| `0x10003fed0` | `IntegerTextEdit::TERecToValue()` | method | `unknown_return_t` **slot** | none | [16](../../../source-files/016-StudioView.mm.md) |
-| `0x10003ff40` | `IntegerTextEdit::InvalidAlert()` | method | `unknown_return_t` **slot** | none | [16](../../../source-files/016-StudioView.mm.md) |
-| `0x10003ff70` | `IntegerTextEdit::GetValue()` | method | `unknown_return_t` **slot** | none | [16](../../../source-files/016-StudioView.mm.md) |
-| `0x10003ff74` | `IntegerTextEdit::SetValue(long)` | method | `unknown_return_t` **slot** | `a1` **slots** | [16](../../../source-files/016-StudioView.mm.md) |
-| `0x100040344` | `IntegerTextEdit::~IntegerTextEdit()` | destructor | none | none | [16](../../../source-files/016-StudioView.mm.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10003fc84` | `IntegerTextEdit::IntegerTextEdit(ECNTL, bool, long, long, long)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [16](../../../source-files/016-StudioView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:16` |
+| `0x10003fd08` | `IntegerTextEdit::ValueToTERec(long)` | method | `unknown_return_t` **slot** | `a1` **slots** | [16](../../../source-files/016-StudioView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:16` |
+| `0x10003fdc0` | `IntegerTextEdit::IsValid(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [16](../../../source-files/016-StudioView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:16` |
+| `0x10003fe90` | `IntegerTextEdit::RangeCheck()` | method | `unknown_return_t` **slot** | none | [16](../../../source-files/016-StudioView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:16` |
+| `0x10003fed0` | `IntegerTextEdit::TERecToValue()` | method | `unknown_return_t` **slot** | none | [16](../../../source-files/016-StudioView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:16` |
+| `0x10003ff40` | `IntegerTextEdit::InvalidAlert()` | method | `unknown_return_t` **slot** | none | [16](../../../source-files/016-StudioView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:16` |
+| `0x10003ff70` | `IntegerTextEdit::GetValue()` | method | `unknown_return_t` **slot** | none | [16](../../../source-files/016-StudioView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:16` |
+| `0x10003ff74` | `IntegerTextEdit::SetValue(long)` | method | `unknown_return_t` **slot** | `a1` **slots** | [16](../../../source-files/016-StudioView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:16` |
+| `0x100040344` | `IntegerTextEdit::~IntegerTextEdit()` | destructor | none | none | [16](../../../source-files/016-StudioView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:16` |
 
 <a id="header"></a>
 

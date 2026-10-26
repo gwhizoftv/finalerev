@@ -1,10 +1,14 @@
 # `TEXT_STYLE_MASK`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 9, destructor 2, constructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1029056a0`, 2 slots in its first group | decoded vtable |
 | Base classes | `BitVector` (public) | typeinfo |
@@ -25,20 +29,20 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1004b31c0` | `TEXT_STYLE_MASK::~TEXT_STYLE_MASK()` | destructor | none | none | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004f0818` | `TEXT_STYLE_MASK::SetAllEFXFaceBits(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [292](../../../source-files/292-FrameSpecMarkup.cpp.md) |
-| `0x1004f0880` | `TEXT_STYLE_MASK::SetAllEnigmaFontBits(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [292](../../../source-files/292-FrameSpecMarkup.cpp.md) |
-| `0x1004f0924` | `TEXT_STYLE_MASK::AreAllEFXFaceBitsOn() const` | method | `unknown_return_t` **slot** | none | [292](../../../source-files/292-FrameSpecMarkup.cpp.md) |
-| `0x1004f0990` | `TEXT_STYLE_MASK::GetEFXBits() const` | method | `unknown_return_t` **slot** | none | [292](../../../source-files/292-FrameSpecMarkup.cpp.md) |
-| `0x1004f09fc` | `TEXT_STYLE_MASK::ApplyStyle(TEXTSTYLE&, TEXTSTYLE const&, APPLY_STYLE_MODE) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [292](../../../source-files/292-FrameSpecMarkup.cpp.md) |
-| `0x1004f0a14` | `TEXT_STYLE_MASK::CopyStyle(TEXTSTYLE&, TEXTSTYLE const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [292](../../../source-files/292-FrameSpecMarkup.cpp.md) |
-| `0x1004f0b74` | `TEXT_STYLE_MASK::ApplyStyleAdd(TEXTSTYLE&, TEXTSTYLE const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [292](../../../source-files/292-FrameSpecMarkup.cpp.md) |
-| `0x1004f0c14` | `TEXT_STYLE_MASK::DiffStyles(TEXTSTYLE const&, TEXTSTYLE const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [292](../../../source-files/292-FrameSpecMarkup.cpp.md) |
-| `0x1004f0d34` | `TEXT_STYLE_MASK::DiffStyles(ENIGMAFONT const&, ENIGMAFONT const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [292](../../../source-files/292-FrameSpecMarkup.cpp.md) |
-| `0x1008a5604` | `TEXT_STYLE_MASK::TEXT_STYLE_MASK()` | constructor | none | none | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x100a85a00` | `TEXT_STYLE_MASK::TEXT_STYLE_MASK(bool)` | constructor | none | `a1` **slots** | [615](../../../source-files/615-TBROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1004b31c0` | `TEXT_STYLE_MASK::~TEXT_STYLE_MASK()` | destructor | none | none | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004f0818` | `TEXT_STYLE_MASK::SetAllEFXFaceBits(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [292](../../../source-files/292-FrameSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:292` |
+| `0x1004f0880` | `TEXT_STYLE_MASK::SetAllEnigmaFontBits(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [292](../../../source-files/292-FrameSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:292` |
+| `0x1004f0924` | `TEXT_STYLE_MASK::AreAllEFXFaceBitsOn() const` | method | `unknown_return_t` **slot** | none | [292](../../../source-files/292-FrameSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:292` |
+| `0x1004f0990` | `TEXT_STYLE_MASK::GetEFXBits() const` | method | `unknown_return_t` **slot** | none | [292](../../../source-files/292-FrameSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:292` |
+| `0x1004f09fc` | `TEXT_STYLE_MASK::ApplyStyle(TEXTSTYLE&, TEXTSTYLE const&, APPLY_STYLE_MODE) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [292](../../../source-files/292-FrameSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:292` |
+| `0x1004f0a14` | `TEXT_STYLE_MASK::CopyStyle(TEXTSTYLE&, TEXTSTYLE const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [292](../../../source-files/292-FrameSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:292` |
+| `0x1004f0b74` | `TEXT_STYLE_MASK::ApplyStyleAdd(TEXTSTYLE&, TEXTSTYLE const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [292](../../../source-files/292-FrameSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:292` |
+| `0x1004f0c14` | `TEXT_STYLE_MASK::DiffStyles(TEXTSTYLE const&, TEXTSTYLE const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [292](../../../source-files/292-FrameSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:292` |
+| `0x1004f0d34` | `TEXT_STYLE_MASK::DiffStyles(ENIGMAFONT const&, ENIGMAFONT const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [292](../../../source-files/292-FrameSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:292` |
+| `0x1008a5604` | `TEXT_STYLE_MASK::TEXT_STYLE_MASK()` | constructor | none | none | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x100a85a00` | `TEXT_STYLE_MASK::TEXT_STYLE_MASK(bool)` | constructor | none | `a1` **slots** | [615](../../../source-files/615-TBROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:615` |
 
 <a id="header"></a>
 

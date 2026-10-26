@@ -1,5 +1,7 @@
 # augdotoptionspage.cpp
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 169 of 635 · previous: [FontOffsetsOverride.cpp](168-FontOffsetsOverride.cpp.md) · next: [MetaKeySigMarkup.cpp](170-MetaKeySigMarkup.cpp.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 18 (18 names) |
 | Static initializer | `__GLOBAL__sub_I_augdotoptionspage.cpp` at `0x100300924`, 592 bytes |
 | Types | static initializer 1, constructor 2, destructor 2, method 9, C function 4 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 25 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 13, file-local 5 |
 | Main owners | `fcdlg::FCAugDotOptionsPage` 13, (unqualified) 5 |
 | Cold parts at the end of the code | 7 (252 bytes) |
@@ -22,40 +26,40 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x100300138` | 92 | constructor | hidden | `fcdlg::FCAugDotOptionsPage::FCAugDotOptionsPage()` | none (constructor) | none |
-| `0x100300194` | 448 | method | hidden | `fcdlg::FCAugDotOptionsPage::LoadAugDotSettings()` | — | none |
-| `0x100300354` | 4 | constructor | hidden | `fcdlg::FCAugDotOptionsPage::FCAugDotOptionsPage()` | none (constructor) | none |
-| `0x100300358` | 4 | destructor | hidden | `fcdlg::FCAugDotOptionsPage::~FCAugDotOptionsPage()` | none (destructor) | none |
-| `0x10030035c` | 20 | destructor | hidden | `fcdlg::FCAugDotOptionsPage::~FCAugDotOptionsPage()` | none (destructor) | none |
-| `0x100300370` | 4 | method | hidden | `fcdlg::FCAugDotOptionsPage::DoDataExchange(void*)` | — | 1. `void*` |
-| `0x100300374` | 156 | method | hidden | `fcdlg::FCAugDotOptionsPage::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
-| `0x100300410` | 180 | method | hidden | `fcdlg::FCAugDotOptionsPage::OnSelectClicked()` | — | none |
-| `0x1003004c4` | 164 | method | hidden | `fcdlg::FCAugDotOptionsPage::OnKillActive()` | — | none |
-| `0x100300568` | 720 | method | hidden | `fcdlg::FCAugDotOptionsPage::OnOK()` | — | none |
-| `0x100300838` | 176 | method | hidden | `fcdlg::FCAugDotOptionsPage::OnSetActive()` | — | none |
-| `0x1003008e8` | 8 | method | hidden | `fcdlg::FCAugDotOptionsPage::OnInitDialog()` | — | none |
-| `0x1003008f0` | 4 | method | hidden | `fcdlg::FCAugDotOptionsPage::LoadSettings()` | — | none |
-| `0x1003008f4` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
-| `0x100300904` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
-| `0x100300914` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
-| `0x10030091c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
-| `0x100300924` | 592 | static initializer | file-local | `__GLOBAL__sub_I_augdotoptionspage.cpp` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x100300138` | 92 | constructor | hidden | `fcdlg::FCAugDotOptionsPage::FCAugDotOptionsPage()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:169` |
+| `0x100300194` | 448 | method | hidden | `fcdlg::FCAugDotOptionsPage::LoadAugDotSettings()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:169` |
+| `0x100300354` | 4 | constructor | hidden | `fcdlg::FCAugDotOptionsPage::FCAugDotOptionsPage()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:169` |
+| `0x100300358` | 4 | destructor | hidden | `fcdlg::FCAugDotOptionsPage::~FCAugDotOptionsPage()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:169` |
+| `0x10030035c` | 20 | destructor | hidden | `fcdlg::FCAugDotOptionsPage::~FCAugDotOptionsPage()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:169` |
+| `0x100300370` | 4 | method | hidden | `fcdlg::FCAugDotOptionsPage::DoDataExchange(void*)` | — | 1. `void*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:169` |
+| `0x100300374` | 156 | method | hidden | `fcdlg::FCAugDotOptionsPage::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:169` |
+| `0x100300410` | 180 | method | hidden | `fcdlg::FCAugDotOptionsPage::OnSelectClicked()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:169` |
+| `0x1003004c4` | 164 | method | hidden | `fcdlg::FCAugDotOptionsPage::OnKillActive()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:169` |
+| `0x100300568` | 720 | method | hidden | `fcdlg::FCAugDotOptionsPage::OnOK()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:169` |
+| `0x100300838` | 176 | method | hidden | `fcdlg::FCAugDotOptionsPage::OnSetActive()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:169` |
+| `0x1003008e8` | 8 | method | hidden | `fcdlg::FCAugDotOptionsPage::OnInitDialog()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:169` |
+| `0x1003008f0` | 4 | method | hidden | `fcdlg::FCAugDotOptionsPage::LoadSettings()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:169` |
+| `0x1003008f4` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:169` |
+| `0x100300904` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:169` |
+| `0x100300914` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:169` |
+| `0x10030091c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:169` |
+| `0x100300924` | 592 | static initializer | file-local | `__GLOBAL__sub_I_augdotoptionspage.cpp` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:169` |
 
 ## Cold parts at the end of the code
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol and parent function |
-| --- | ---: | --- | --- | --- |
-| `0x100b0ce54` | 36 | cold clone | file-local | `fcdlg::FCAugDotOptionsPage::LoadAugDotSettings() (.cold.1)`<br>part of `0x100300194` |
-| `0x100b0ce78` | 36 | cold clone | file-local | `fcdlg::FCAugDotOptionsPage::LoadAugDotSettings() (.cold.2)`<br>part of `0x100300194` |
-| `0x100b0ce9c` | 36 | cold clone | file-local | `fcdlg::FCAugDotOptionsPage::OnOK() (.cold.1)`<br>part of `0x100300568` |
-| `0x100b0cec0` | 36 | cold clone | file-local | `fcdlg::FCAugDotOptionsPage::OnOK() (.cold.2)`<br>part of `0x100300568` |
-| `0x100b0cee4` | 36 | cold clone | file-local | `fcdlg::FCAugDotOptionsPage::OnOK() (.cold.3)`<br>part of `0x100300568` |
-| `0x100b0cf08` | 36 | cold clone | file-local | `fcdlg::FCAugDotOptionsPage::OnOK() (.cold.4)`<br>part of `0x100300568` |
-| `0x100b0cf2c` | 36 | cold clone | file-local | `fcdlg::FCAugDotOptionsPage::OnOK() (.cold.5)`<br>part of `0x100300568` |
+| Address | Size | Type | Linkage | Symbol and parent function | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100b0ce54` | 36 | cold clone | file-local | `fcdlg::FCAugDotOptionsPage::LoadAugDotSettings() (.cold.1)`<br>part of `0x100300194` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100300194; range-inference:169` |
+| `0x100b0ce78` | 36 | cold clone | file-local | `fcdlg::FCAugDotOptionsPage::LoadAugDotSettings() (.cold.2)`<br>part of `0x100300194` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100300194; range-inference:169` |
+| `0x100b0ce9c` | 36 | cold clone | file-local | `fcdlg::FCAugDotOptionsPage::OnOK() (.cold.1)`<br>part of `0x100300568` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100300568; range-inference:169` |
+| `0x100b0cec0` | 36 | cold clone | file-local | `fcdlg::FCAugDotOptionsPage::OnOK() (.cold.2)`<br>part of `0x100300568` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100300568; range-inference:169` |
+| `0x100b0cee4` | 36 | cold clone | file-local | `fcdlg::FCAugDotOptionsPage::OnOK() (.cold.3)`<br>part of `0x100300568` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100300568; range-inference:169` |
+| `0x100b0cf08` | 36 | cold clone | file-local | `fcdlg::FCAugDotOptionsPage::OnOK() (.cold.4)`<br>part of `0x100300568` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100300568; range-inference:169` |
+| `0x100b0cf2c` | 36 | cold clone | file-local | `fcdlg::FCAugDotOptionsPage::OnOK() (.cold.5)`<br>part of `0x100300568` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100300568; range-inference:169` |
 
 ## Data in binary order
 

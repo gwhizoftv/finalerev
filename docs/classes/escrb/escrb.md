@@ -1,10 +1,14 @@
 # `escrb`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | namespace | namespace function 53 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Functions | 53 in 15 file ranges | [119](../../source-files/119-HYROTS.CPP.md) (31), [568](../../source-files/568-RETRANS.CPP.md) (4), [257](../../source-files/257-PerformanceLogger.cpp.md) (3), [291](../../source-files/291-TIROTS.CPP.md) (3), [448](../../source-files/448-HP_Options_Gliss.cpp.md) (2), [111](../../source-files/111-BeamMarkup.cpp.md) (1), [115](../../source-files/115-LEGALDUR.CPP.md) (1), [160](../../source-files/160-LOGINPLA.CPP.md) (1), … |
 | Declared in the header | 53 functions; 0 commented out with a reason | |
 | Static members | 95 | data placement |
@@ -14,61 +18,61 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1001ea440` | `escrb::entr(TGRAF&, escrb::ScrbList*, short, short, int, int, escrb::EntryType, escrb::TranscribeEventType, TIMESIG const&, int)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9`, `a10` **slots** | [111](../../source-files/111-BeamMarkup.cpp.md) |
-| `0x1001fa7cc` | `escrb::legaldur(int, int*, bool)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [115](../../source-files/115-LEGALDUR.CPP.md) |
-| `0x1002054fc` | `escrb::EngageHyperScribe(bool)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [119](../../source-files/119-HYROTS.CPP.md) |
-| `0x100205c64` | `escrb::GetPlaybackControlsRecordStartMeasPoint(MeasPoint&, short&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [119](../../source-files/119-HYROTS.CPP.md) |
-| `0x100205d04` | `escrb::LoadHyperStatusDialog(bool)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [119](../../source-files/119-HYROTS.CPP.md) |
-| `0x100207ec4` | `escrb::DeleteTiedNote_HyperScribe(short, short)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [119](../../source-files/119-HYROTS.CPP.md) |
-| `0x100208460` | `escrb::TestHyperTap(emidi::MIDIPACKET const&, escrb::HYPERTAP const&, bool)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [119](../../source-files/119-HYROTS.CPP.md) |
-| `0x1002089bc` | `escrb::HyperKeySig()` | namespace function | `unknown_return_t` **slot** | none | [119](../../source-files/119-HYROTS.CPP.md) |
-| `0x100208a4c` | `escrb::EndHyperScribeSession()` | namespace function | `unknown_return_t` **slot** | none | [119](../../source-files/119-HYROTS.CPP.md) |
-| `0x100208b78` | `escrb::ProcessHyperScribe(bool, EKeySig&, TIMESIG&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [119](../../source-files/119-HYROTS.CPP.md) |
-| `0x100209b8c` | `escrb::Compare_InputMapList(escrb::INPUTMAP_INFO const*, escrb::INPUTMAP_INFO const*)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [119](../../source-files/119-HYROTS.CPP.md) |
-| `0x100209ba4` | `escrb::SetHyperEnigmaVars(int, int)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [119](../../source-files/119-HYROTS.CPP.md) |
-| `0x100209d58` | `escrb::CalcHyperTempo()` | namespace function | `unknown_return_t` **slot** | none | [119](../../source-files/119-HYROTS.CPP.md) |
-| `0x100209ec0` | `escrb::CueHyperPlay(short)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [119](../../source-files/119-HYROTS.CPP.md) |
-| `0x10020a6b0` | `escrb::StartHyperPlay()` | namespace function | `unknown_return_t` **slot** | none | [119](../../source-files/119-HYROTS.CPP.md) |
-| `0x10020b870` | `escrb::HyperUpdate_Multitrack(bool)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [119](../../source-files/119-HYROTS.CPP.md) |
-| `0x10020b9a8` | `escrb::HyperUpdate(TGRAF*, int, bool, StaffSpec const*, short, short, short, EKeySig const*, TIMESIG const*)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9` **slots** | [119](../../source-files/119-HYROTS.CPP.md) |
-| `0x10020bfb8` | `escrb::CalcHyperStaffVerticalMidpoint(int)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [119](../../source-files/119-HYROTS.CPP.md) |
-| `0x10020c0bc` | `escrb::PlayCallBack()` | namespace function | `unknown_return_t` **slot** | none | [119](../../source-files/119-HYROTS.CPP.md) |
-| `0x10020c0c4` | `escrb::Recording_PlayBeatCallBack(int, int, short)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [119](../../source-files/119-HYROTS.CPP.md) |
-| `0x10020c18c` | `escrb::MeasStackCallBack()` | namespace function | `unknown_return_t` **slot** | none | [119](../../source-files/119-HYROTS.CPP.md) |
-| `0x10020c4f4` | `escrb::MuteForRecording(FC_PlaySpec&, short)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [119](../../source-files/119-HYROTS.CPP.md) |
-| `0x10020cc00` | `escrb::LogHyperTimer(int, bool)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [119](../../source-files/119-HYROTS.CPP.md) |
-| `0x10020cda4` | `escrb::PlayHyperClick(int, int, short)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [119](../../source-files/119-HYROTS.CPP.md) |
-| `0x10020cfa4` | `escrb::IdleHyperPlay()` | namespace function | `unknown_return_t` **slot** | none | [119](../../source-files/119-HYROTS.CPP.md) |
-| `0x10020d1c8` | `escrb::HY_AddMeasure(short, short)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [119](../../source-files/119-HYROTS.CPP.md) |
-| `0x10020d324` | `escrb::HyperPlayMeasure()` | namespace function | `unknown_return_t` **slot** | none | [119](../../source-files/119-HYROTS.CPP.md) |
-| `0x10020db7c` | `escrb::TranscribeHyperMeasure(int, bool, EKeySig&, TIMESIG&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [119](../../source-files/119-HYROTS.CPP.md) |
-| `0x10020f324` | `escrb::HitHyperClick()` | namespace function | `unknown_return_t` **slot** | none | [119](../../source-files/119-HYROTS.CPP.md) |
-| `0x10020f5a8` | `escrb::LogTieEnd(int, short, int)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [119](../../source-files/119-HYROTS.CPP.md) |
-| `0x10020f67c` | `escrb::RecordContinuousData(short, short, short)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [119](../../source-files/119-HYROTS.CPP.md) |
-| `0x10020f830` | `escrb::CalcHyperTransposeAdjust(short, short)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [119](../../source-files/119-HYROTS.CPP.md) |
-| `0x10020f9c4` | `escrb::StopHyperPlay()` | namespace function | `unknown_return_t` **slot** | none | [119](../../source-files/119-HYROTS.CPP.md) |
-| `0x1002eafac` | `escrb::multSplitCmpFunc(void const*, void const*)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [160](../../source-files/160-LOGINPLA.CPP.md) |
-| `0x10045080c` | `escrb::nbpnos(escrb::SPLITINFO*, short, int, int)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [257](../../source-files/257-PerformanceLogger.cpp.md) |
-| `0x100451034` | `escrb::curhand(int, short*, short)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [257](../../source-files/257-PerformanceLogger.cpp.md) |
-| `0x1004510fc` | `escrb::killhands()` | namespace function | `unknown_return_t` **slot** | none | [257](../../source-files/257-PerformanceLogger.cpp.md) |
-| `0x100456804` | `escrb::AccidentalDensityCheck(short, bool&, EKeySig const&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [259](../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x1004ecec8` | `escrb::fqScanCmpProc(int const*, int const*)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [291](../../source-files/291-TIROTS.CPP.md) |
-| `0x1004ecee0` | `escrb::fq_tuplize(TGRAF&, short, short, short)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [291](../../source-files/291-TIROTS.CPP.md) |
-| `0x1004ed790` | `escrb::fq_intupl(escrb::FQ_BEATS const&, escrb::FQ_BEATS const&, LTGRAF&, short, short, short, short)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [291](../../source-files/291-TIROTS.CPP.md) |
-| `0x100558e30` | `escrb::harmas(LTGRAF&, short, short, int, int, EKeySig const&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [308](../../source-files/308-DELTGFEN.CPP.md) |
-| `0x1005e20e4` | `escrb::FigureStemDirection(TENTRY const*, short, short, EKeySig const&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [338](../../source-files/338-HyperContDataDlg.cpp.md) |
-| `0x10061146c` | `escrb::DeleteTieStartNote(short, short)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [353](../../source-files/353-GETKEY.CPP.md) |
-| `0x1006dd394` | `escrb::kserch(LTGRAF const&, short, short)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [407](../../source-files/407-RepeatEndingTextMarkup.cpp.md) |
-| `0x1007750c0` | `escrb::ChopCheck(int, int, int, TIMESIG const&, bool, escrb::TranscribeEventType)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [448](../../source-files/448-HP_Options_Gliss.cpp.md) |
-| `0x1007759d4` | `escrb::isSoftEvenBeat(short, int, int, TIMESIG const&, escrb::TranscribeEventType)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [448](../../source-files/448-HP_Options_Gliss.cpp.md) |
-| `0x100809a0c` | `escrb::splitCmpFunc(void const*, void const*)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [488](../../source-files/488-EntrySizeMarkup.cpp.md) |
-| `0x10085df04` | `escrb::compare_protocal(escrb::SCRBRECORD const*, escrb::SCRBRECORD const*)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [514](../../source-files/514-MSATTDLG.CPP.md) |
-| `0x10097faa8` | `escrb::retranscribe(FINREGION const&, PROGRESSDATA&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [568](../../source-files/568-RETRANS.CPP.md) |
-| `0x10098170c` | `escrb::setupFloatingQuantBeats(short, short, int, short, escrb::ScrbList const&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [568](../../source-files/568-RETRANS.CPP.md) |
-| `0x100981a3c` | `escrb::mergeScrbBufs(escrb::ScrbList&, escrb::ScrbList&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [568](../../source-files/568-RETRANS.CPP.md) |
-| `0x100981c14` | `escrb::findMaxTime(escrb::ScrbList const&)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [568](../../source-files/568-RETRANS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1001ea440` | `escrb::entr(TGRAF&, escrb::ScrbList*, short, short, int, int, escrb::EntryType, escrb::TranscribeEventType, TIMESIG const&, int)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9`, `a10` **slots** | [111](../../source-files/111-BeamMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:111` |
+| `0x1001fa7cc` | `escrb::legaldur(int, int*, bool)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [115](../../source-files/115-LEGALDUR.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:115` |
+| `0x1002054fc` | `escrb::EngageHyperScribe(bool)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
+| `0x100205c64` | `escrb::GetPlaybackControlsRecordStartMeasPoint(MeasPoint&, short&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
+| `0x100205d04` | `escrb::LoadHyperStatusDialog(bool)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
+| `0x100207ec4` | `escrb::DeleteTiedNote_HyperScribe(short, short)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
+| `0x100208460` | `escrb::TestHyperTap(emidi::MIDIPACKET const&, escrb::HYPERTAP const&, bool)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
+| `0x1002089bc` | `escrb::HyperKeySig()` | namespace function | `unknown_return_t` **slot** | none | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
+| `0x100208a4c` | `escrb::EndHyperScribeSession()` | namespace function | `unknown_return_t` **slot** | none | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
+| `0x100208b78` | `escrb::ProcessHyperScribe(bool, EKeySig&, TIMESIG&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
+| `0x100209b8c` | `escrb::Compare_InputMapList(escrb::INPUTMAP_INFO const*, escrb::INPUTMAP_INFO const*)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
+| `0x100209ba4` | `escrb::SetHyperEnigmaVars(int, int)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
+| `0x100209d58` | `escrb::CalcHyperTempo()` | namespace function | `unknown_return_t` **slot** | none | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
+| `0x100209ec0` | `escrb::CueHyperPlay(short)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
+| `0x10020a6b0` | `escrb::StartHyperPlay()` | namespace function | `unknown_return_t` **slot** | none | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
+| `0x10020b870` | `escrb::HyperUpdate_Multitrack(bool)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
+| `0x10020b9a8` | `escrb::HyperUpdate(TGRAF*, int, bool, StaffSpec const*, short, short, short, EKeySig const*, TIMESIG const*)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9` **slots** | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
+| `0x10020bfb8` | `escrb::CalcHyperStaffVerticalMidpoint(int)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
+| `0x10020c0bc` | `escrb::PlayCallBack()` | namespace function | `unknown_return_t` **slot** | none | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
+| `0x10020c0c4` | `escrb::Recording_PlayBeatCallBack(int, int, short)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
+| `0x10020c18c` | `escrb::MeasStackCallBack()` | namespace function | `unknown_return_t` **slot** | none | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
+| `0x10020c4f4` | `escrb::MuteForRecording(FC_PlaySpec&, short)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
+| `0x10020cc00` | `escrb::LogHyperTimer(int, bool)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
+| `0x10020cda4` | `escrb::PlayHyperClick(int, int, short)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
+| `0x10020cfa4` | `escrb::IdleHyperPlay()` | namespace function | `unknown_return_t` **slot** | none | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
+| `0x10020d1c8` | `escrb::HY_AddMeasure(short, short)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
+| `0x10020d324` | `escrb::HyperPlayMeasure()` | namespace function | `unknown_return_t` **slot** | none | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
+| `0x10020db7c` | `escrb::TranscribeHyperMeasure(int, bool, EKeySig&, TIMESIG&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
+| `0x10020f324` | `escrb::HitHyperClick()` | namespace function | `unknown_return_t` **slot** | none | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
+| `0x10020f5a8` | `escrb::LogTieEnd(int, short, int)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
+| `0x10020f67c` | `escrb::RecordContinuousData(short, short, short)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
+| `0x10020f830` | `escrb::CalcHyperTransposeAdjust(short, short)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
+| `0x10020f9c4` | `escrb::StopHyperPlay()` | namespace function | `unknown_return_t` **slot** | none | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
+| `0x1002eafac` | `escrb::multSplitCmpFunc(void const*, void const*)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [160](../../source-files/160-LOGINPLA.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:160` |
+| `0x10045080c` | `escrb::nbpnos(escrb::SPLITINFO*, short, int, int)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [257](../../source-files/257-PerformanceLogger.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:257` |
+| `0x100451034` | `escrb::curhand(int, short*, short)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [257](../../source-files/257-PerformanceLogger.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:257` |
+| `0x1004510fc` | `escrb::killhands()` | namespace function | `unknown_return_t` **slot** | none | [257](../../source-files/257-PerformanceLogger.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:257` |
+| `0x100456804` | `escrb::AccidentalDensityCheck(short, bool&, EKeySig const&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [259](../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x1004ecec8` | `escrb::fqScanCmpProc(int const*, int const*)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [291](../../source-files/291-TIROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:291` |
+| `0x1004ecee0` | `escrb::fq_tuplize(TGRAF&, short, short, short)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [291](../../source-files/291-TIROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:291` |
+| `0x1004ed790` | `escrb::fq_intupl(escrb::FQ_BEATS const&, escrb::FQ_BEATS const&, LTGRAF&, short, short, short, short)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [291](../../source-files/291-TIROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:291` |
+| `0x100558e30` | `escrb::harmas(LTGRAF&, short, short, int, int, EKeySig const&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [308](../../source-files/308-DELTGFEN.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:308` |
+| `0x1005e20e4` | `escrb::FigureStemDirection(TENTRY const*, short, short, EKeySig const&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [338](../../source-files/338-HyperContDataDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:338` |
+| `0x10061146c` | `escrb::DeleteTieStartNote(short, short)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [353](../../source-files/353-GETKEY.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:353` |
+| `0x1006dd394` | `escrb::kserch(LTGRAF const&, short, short)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [407](../../source-files/407-RepeatEndingTextMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:407` |
+| `0x1007750c0` | `escrb::ChopCheck(int, int, int, TIMESIG const&, bool, escrb::TranscribeEventType)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [448](../../source-files/448-HP_Options_Gliss.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:448` |
+| `0x1007759d4` | `escrb::isSoftEvenBeat(short, int, int, TIMESIG const&, escrb::TranscribeEventType)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [448](../../source-files/448-HP_Options_Gliss.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:448` |
+| `0x100809a0c` | `escrb::splitCmpFunc(void const*, void const*)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [488](../../source-files/488-EntrySizeMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:488` |
+| `0x10085df04` | `escrb::compare_protocal(escrb::SCRBRECORD const*, escrb::SCRBRECORD const*)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [514](../../source-files/514-MSATTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:514` |
+| `0x10097faa8` | `escrb::retranscribe(FINREGION const&, PROGRESSDATA&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [568](../../source-files/568-RETRANS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:568` |
+| `0x10098170c` | `escrb::setupFloatingQuantBeats(short, short, int, short, escrb::ScrbList const&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [568](../../source-files/568-RETRANS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:568` |
+| `0x100981a3c` | `escrb::mergeScrbBufs(escrb::ScrbList&, escrb::ScrbList&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [568](../../source-files/568-RETRANS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:568` |
+| `0x100981c14` | `escrb::findMaxTime(escrb::ScrbList const&)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [568](../../source-files/568-RETRANS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:568` |
 
 ## Static members
 

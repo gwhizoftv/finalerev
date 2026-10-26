@@ -1,10 +1,14 @@
 # `HyphenWextBuilder`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 34, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 172 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -48,43 +52,43 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1007b13b0` | `HyphenWextBuilder::~HyphenWextBuilder()` | destructor | none | none | [465](../../../source-files/465-WordExtensions.cpp.md) |
-| `0x1007b144c` | `HyphenWextBuilder::UpdateHyphensAndWordExtensions(bool, bool, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [465](../../../source-files/465-WordExtensions.cpp.md) |
-| `0x1007b16f8` | `HyphenWextBuilder::UpdateLyricShapeAtEntry(short, int, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [465](../../../source-files/465-WordExtensions.cpp.md) |
-| `0x1007b1c2c` | `HyphenWextBuilder::UpdateLyricShapeBeforeEntry(short, int, short, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [465](../../../source-files/465-WordExtensions.cpp.md) |
-| `0x1007b2128` | `HyphenWextBuilder::DeleteExistingLyricShapes()` | method | `unknown_return_t` **slot** | none | [465](../../../source-files/465-WordExtensions.cpp.md) |
-| `0x1007b21a0` | `HyphenWextBuilder::LookForLyrics()` | method | `unknown_return_t` **slot** | none | [465](../../../source-files/465-WordExtensions.cpp.md) |
-| `0x1007b2228` | `HyphenWextBuilder::Clear()` | method | `unknown_return_t` **slot** | none | [465](../../../source-files/465-WordExtensions.cpp.md) |
-| `0x1007b22c0` | `HyphenWextBuilder::MakeLyricShapeList(bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [465](../../../source-files/465-WordExtensions.cpp.md) |
-| `0x1007b260c` | `HyphenWextBuilder::DeleteRemainingShapes(bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [465](../../../source-files/465-WordExtensions.cpp.md) |
-| `0x1007b275c` | `HyphenWextBuilder::CreateHyphensAndWordExtensions(bool, bool, bool&, bool&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [465](../../../source-files/465-WordExtensions.cpp.md) |
-| `0x1007b2b94` | `HyphenWextBuilder::CheckLyricShapeOnEntry(short, short, TENTRY const*, int, bool&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [465](../../../source-files/465-WordExtensions.cpp.md) |
-| `0x1007b2eec` | `HyphenWextBuilder::DoesEntryHaveLyric(TENTRY const*, LYRDATA*, short*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [465](../../../source-files/465-WordExtensions.cpp.md) |
-| `0x1007b2fbc` | `HyphenWextBuilder::DoesLyricHaveHyphen(short, LYRDATA const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [465](../../../source-files/465-WordExtensions.cpp.md) |
-| `0x1007b3074` | `HyphenWextBuilder::CreateHyphenOnLyric(short, short, int, int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [465](../../../source-files/465-WordExtensions.cpp.md) |
-| `0x1007b311c` | `HyphenWextBuilder::CanLyricHaveWordExtension(std::__1::shared_ptr<LyricOptions const>, short, LYRDATA const&, TLyricInfo&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [465](../../../source-files/465-WordExtensions.cpp.md) |
-| `0x1007b31d8` | `HyphenWextBuilder::DeleteShapeOnLyric(int, int, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [465](../../../source-files/465-WordExtensions.cpp.md) |
-| `0x1007b32f4` | `HyphenWextBuilder::CreateWordExtensionOnLyric(short, short, int, int, short, TLyricInfo const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [465](../../../source-files/465-WordExtensions.cpp.md) |
-| `0x1007b3644` | `HyphenWextBuilder::FindLyricOnEntry(short, int, short, LYRDATA&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [465](../../../source-files/465-WordExtensions.cpp.md) |
-| `0x1007b36e8` | `HyphenWextBuilder::CheckPassedTargetEntry(short, short, int, int, short, bool, bool, bool&, bool&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9` **slots** | [465](../../../source-files/465-WordExtensions.cpp.md) |
-| `0x1007b3788` | `HyphenWextBuilder::InitLyricTagList()` | method | `unknown_return_t` **slot** | none | [465](../../../source-files/465-WordExtensions.cpp.md) |
-| `0x1007b3894` | `HyphenWextBuilder::BuildSyllableList()` | method | `unknown_return_t` **slot** | none | [465](../../../source-files/465-WordExtensions.cpp.md) |
-| `0x1007b3980` | `HyphenWextBuilder::BuildSystemList()` | method | `unknown_return_t` **slot** | none | [465](../../../source-files/465-WordExtensions.cpp.md) |
-| `0x1007b3a58` | `HyphenWextBuilder::ProcessEntryForHyphens(TGRAF const&, short, short, short, int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [465](../../../source-files/465-WordExtensions.cpp.md) |
-| `0x1007b3b30` | `HyphenWextBuilder::ProcessEntryForWordExtensions(TGRAF const&, short, short, short, int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [465](../../../source-files/465-WordExtensions.cpp.md) |
-| `0x1007b3da0` | `HyphenWextBuilder::RemoveWordExtensionFromLyricData(SmartShape const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [465](../../../source-files/465-WordExtensions.cpp.md) |
-| `0x1007b3f3c` | `HyphenWextBuilder::DoWordExtensionsByTag(TGRAF const&, short, short, short, int, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [465](../../../source-files/465-WordExtensions.cpp.md) |
-| `0x1007b44b8` | `HyphenWextBuilder::FindLyricsOnEntry(short, int, FinVector<TLyricInfo>&, bool&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [465](../../../source-files/465-WordExtensions.cpp.md) |
-| `0x1007b46d8` | `HyphenWextBuilder::AssignWordExtensions(short, short, int, int, short, FinVector<TLyricInfo>&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [465](../../../source-files/465-WordExtensions.cpp.md) |
-| `0x1007b485c` | `HyphenWextBuilder::FindMatchingLyric(bool, short, int, bool, short, short&, bool&, int&, FinVector<TLyricInfo> const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9` **slots** | [465](../../../source-files/465-WordExtensions.cpp.md) |
-| `0x1007b4c40` | `HyphenWextBuilder::DoHyphensByTag(TGRAF const&, short, short, short, int, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [465](../../../source-files/465-WordExtensions.cpp.md) |
-| `0x1007b4fe8` | `HyphenWextBuilder::SyllableContainsHyphen(short, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [465](../../../source-files/465-WordExtensions.cpp.md) |
-| `0x1007b51c4` | `HyphenWextBuilder::AssignHyphens(short, short, int, int, short, short, FinVector<TLyricInfo>&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8` **slots** | [465](../../../source-files/465-WordExtensions.cpp.md) |
-| `0x1007b5500` | `HyphenWextBuilder::SyllableIsHardSpace(short, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [465](../../../source-files/465-WordExtensions.cpp.md) |
-| `0x1007b58b0` | `HyphenWextBuilder::SyllableContainsUnderscore(short, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [465](../../../source-files/465-WordExtensions.cpp.md) |
-| `0x1007b5920` | `HyphenWextBuilder::BuildSyllableList(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [465](../../../source-files/465-WordExtensions.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1007b13b0` | `HyphenWextBuilder::~HyphenWextBuilder()` | destructor | none | none | [465](../../../source-files/465-WordExtensions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:465` |
+| `0x1007b144c` | `HyphenWextBuilder::UpdateHyphensAndWordExtensions(bool, bool, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [465](../../../source-files/465-WordExtensions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:465` |
+| `0x1007b16f8` | `HyphenWextBuilder::UpdateLyricShapeAtEntry(short, int, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [465](../../../source-files/465-WordExtensions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:465` |
+| `0x1007b1c2c` | `HyphenWextBuilder::UpdateLyricShapeBeforeEntry(short, int, short, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [465](../../../source-files/465-WordExtensions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:465` |
+| `0x1007b2128` | `HyphenWextBuilder::DeleteExistingLyricShapes()` | method | `unknown_return_t` **slot** | none | [465](../../../source-files/465-WordExtensions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:465` |
+| `0x1007b21a0` | `HyphenWextBuilder::LookForLyrics()` | method | `unknown_return_t` **slot** | none | [465](../../../source-files/465-WordExtensions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:465` |
+| `0x1007b2228` | `HyphenWextBuilder::Clear()` | method | `unknown_return_t` **slot** | none | [465](../../../source-files/465-WordExtensions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:465` |
+| `0x1007b22c0` | `HyphenWextBuilder::MakeLyricShapeList(bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [465](../../../source-files/465-WordExtensions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:465` |
+| `0x1007b260c` | `HyphenWextBuilder::DeleteRemainingShapes(bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [465](../../../source-files/465-WordExtensions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:465` |
+| `0x1007b275c` | `HyphenWextBuilder::CreateHyphensAndWordExtensions(bool, bool, bool&, bool&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [465](../../../source-files/465-WordExtensions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:465` |
+| `0x1007b2b94` | `HyphenWextBuilder::CheckLyricShapeOnEntry(short, short, TENTRY const*, int, bool&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [465](../../../source-files/465-WordExtensions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:465` |
+| `0x1007b2eec` | `HyphenWextBuilder::DoesEntryHaveLyric(TENTRY const*, LYRDATA*, short*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [465](../../../source-files/465-WordExtensions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:465` |
+| `0x1007b2fbc` | `HyphenWextBuilder::DoesLyricHaveHyphen(short, LYRDATA const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [465](../../../source-files/465-WordExtensions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:465` |
+| `0x1007b3074` | `HyphenWextBuilder::CreateHyphenOnLyric(short, short, int, int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [465](../../../source-files/465-WordExtensions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:465` |
+| `0x1007b311c` | `HyphenWextBuilder::CanLyricHaveWordExtension(std::__1::shared_ptr<LyricOptions const>, short, LYRDATA const&, TLyricInfo&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [465](../../../source-files/465-WordExtensions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:465` |
+| `0x1007b31d8` | `HyphenWextBuilder::DeleteShapeOnLyric(int, int, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [465](../../../source-files/465-WordExtensions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:465` |
+| `0x1007b32f4` | `HyphenWextBuilder::CreateWordExtensionOnLyric(short, short, int, int, short, TLyricInfo const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [465](../../../source-files/465-WordExtensions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:465` |
+| `0x1007b3644` | `HyphenWextBuilder::FindLyricOnEntry(short, int, short, LYRDATA&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [465](../../../source-files/465-WordExtensions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:465` |
+| `0x1007b36e8` | `HyphenWextBuilder::CheckPassedTargetEntry(short, short, int, int, short, bool, bool, bool&, bool&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9` **slots** | [465](../../../source-files/465-WordExtensions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:465` |
+| `0x1007b3788` | `HyphenWextBuilder::InitLyricTagList()` | method | `unknown_return_t` **slot** | none | [465](../../../source-files/465-WordExtensions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:465` |
+| `0x1007b3894` | `HyphenWextBuilder::BuildSyllableList()` | method | `unknown_return_t` **slot** | none | [465](../../../source-files/465-WordExtensions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:465` |
+| `0x1007b3980` | `HyphenWextBuilder::BuildSystemList()` | method | `unknown_return_t` **slot** | none | [465](../../../source-files/465-WordExtensions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:465` |
+| `0x1007b3a58` | `HyphenWextBuilder::ProcessEntryForHyphens(TGRAF const&, short, short, short, int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [465](../../../source-files/465-WordExtensions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:465` |
+| `0x1007b3b30` | `HyphenWextBuilder::ProcessEntryForWordExtensions(TGRAF const&, short, short, short, int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [465](../../../source-files/465-WordExtensions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:465` |
+| `0x1007b3da0` | `HyphenWextBuilder::RemoveWordExtensionFromLyricData(SmartShape const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [465](../../../source-files/465-WordExtensions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:465` |
+| `0x1007b3f3c` | `HyphenWextBuilder::DoWordExtensionsByTag(TGRAF const&, short, short, short, int, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [465](../../../source-files/465-WordExtensions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:465` |
+| `0x1007b44b8` | `HyphenWextBuilder::FindLyricsOnEntry(short, int, FinVector<TLyricInfo>&, bool&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [465](../../../source-files/465-WordExtensions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:465` |
+| `0x1007b46d8` | `HyphenWextBuilder::AssignWordExtensions(short, short, int, int, short, FinVector<TLyricInfo>&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [465](../../../source-files/465-WordExtensions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:465` |
+| `0x1007b485c` | `HyphenWextBuilder::FindMatchingLyric(bool, short, int, bool, short, short&, bool&, int&, FinVector<TLyricInfo> const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9` **slots** | [465](../../../source-files/465-WordExtensions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:465` |
+| `0x1007b4c40` | `HyphenWextBuilder::DoHyphensByTag(TGRAF const&, short, short, short, int, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [465](../../../source-files/465-WordExtensions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:465` |
+| `0x1007b4fe8` | `HyphenWextBuilder::SyllableContainsHyphen(short, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [465](../../../source-files/465-WordExtensions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:465` |
+| `0x1007b51c4` | `HyphenWextBuilder::AssignHyphens(short, short, int, int, short, short, FinVector<TLyricInfo>&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8` **slots** | [465](../../../source-files/465-WordExtensions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:465` |
+| `0x1007b5500` | `HyphenWextBuilder::SyllableIsHardSpace(short, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [465](../../../source-files/465-WordExtensions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:465` |
+| `0x1007b58b0` | `HyphenWextBuilder::SyllableContainsUnderscore(short, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [465](../../../source-files/465-WordExtensions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:465` |
+| `0x1007b5920` | `HyphenWextBuilder::BuildSyllableList(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [465](../../../source-files/465-WordExtensions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:465` |
 
 <a id="header"></a>
 

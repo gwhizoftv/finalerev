@@ -1,10 +1,14 @@
 # `BRACKSPEC`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 14 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 134 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -43,22 +47,22 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1007bfb98` | `BRACKSPEC::DrawBracket(int, int, int, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) |
-| `0x1007cf8e0` | `BRACKSPEC::SetOnSingle(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1008b895c` | `BRACKSPEC::GetBrackSpecSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [533](../../../source-files/533-BrackSpecMarkup.cpp.md) |
-| `0x1008b89a0` | `BRACKSPEC::SetId(BRACKSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [533](../../../source-files/533-BrackSpecMarkup.cpp.md) |
-| `0x1008b89cc` | `BRACKSPEC::SetBracPos(BRACKSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [533](../../../source-files/533-BrackSpecMarkup.cpp.md) |
-| `0x1008b89f8` | `BRACKSPEC::SetBracTop(BRACKSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [533](../../../source-files/533-BrackSpecMarkup.cpp.md) |
-| `0x1008b8a24` | `BRACKSPEC::SetBracBot(BRACKSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [533](../../../source-files/533-BrackSpecMarkup.cpp.md) |
-| `0x1008b8a50` | `BRACKSPEC::SetOnSingle(BRACKSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [533](../../../source-files/533-BrackSpecMarkup.cpp.md) |
-| `0x1008b8a58` | `BRACKSPEC::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [533](../../../source-files/533-BrackSpecMarkup.cpp.md) |
-| `0x1008b8c90` | `BRACKSPEC::CreateBrackSpec(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [533](../../../source-files/533-BrackSpecMarkup.cpp.md) |
-| `0x1008b8db4` | `BRACKSPEC::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [533](../../../source-files/533-BrackSpecMarkup.cpp.md) |
-| `0x1008b8e48` | `BRACKSPEC::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [533](../../../source-files/533-BrackSpecMarkup.cpp.md) |
-| `0x1008b8f18` | `BRACKSPEC::AddToMarkup(MarkupElement&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [533](../../../source-files/533-BrackSpecMarkup.cpp.md) |
-| `0x1008b905c` | `BRACKSPEC::PopulateFromMarkup(MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [533](../../../source-files/533-BrackSpecMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1007bfb98` | `BRACKSPEC::DrawBracket(int, int, int, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:468` |
+| `0x1007cf8e0` | `BRACKSPEC::SetOnSingle(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1008b895c` | `BRACKSPEC::GetBrackSpecSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [533](../../../source-files/533-BrackSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:533` |
+| `0x1008b89a0` | `BRACKSPEC::SetId(BRACKSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [533](../../../source-files/533-BrackSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:533` |
+| `0x1008b89cc` | `BRACKSPEC::SetBracPos(BRACKSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [533](../../../source-files/533-BrackSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:533` |
+| `0x1008b89f8` | `BRACKSPEC::SetBracTop(BRACKSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [533](../../../source-files/533-BrackSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:533` |
+| `0x1008b8a24` | `BRACKSPEC::SetBracBot(BRACKSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [533](../../../source-files/533-BrackSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:533` |
+| `0x1008b8a50` | `BRACKSPEC::SetOnSingle(BRACKSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [533](../../../source-files/533-BrackSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:533` |
+| `0x1008b8a58` | `BRACKSPEC::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [533](../../../source-files/533-BrackSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:533` |
+| `0x1008b8c90` | `BRACKSPEC::CreateBrackSpec(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [533](../../../source-files/533-BrackSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:533` |
+| `0x1008b8db4` | `BRACKSPEC::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [533](../../../source-files/533-BrackSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:533` |
+| `0x1008b8e48` | `BRACKSPEC::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [533](../../../source-files/533-BrackSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:533` |
+| `0x1008b8f18` | `BRACKSPEC::AddToMarkup(MarkupElement&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [533](../../../source-files/533-BrackSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:533` |
+| `0x1008b905c` | `BRACKSPEC::PopulateFromMarkup(MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [533](../../../source-files/533-BrackSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:533` |
 
 ## Static members
 

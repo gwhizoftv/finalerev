@@ -1,10 +1,14 @@
 # `fcdlg::PrivateShareDocInfoPage`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 7, constructor 2, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 224 bytes | |
 | Polymorphic | yes: vtable `0x1028fd468`, 84 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::MusicSharingCopyLinkPage` (public) | typeinfo |
@@ -113,17 +117,17 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10074e4f4` | `fcdlg::PrivateShareDocInfoPage::PrivateShareDocInfoPage()` | constructor | none | none | [440](../../source-files/440-ChordAssignMarkup.cpp.md) |
-| `0x10074e55c` | `fcdlg::PrivateShareDocInfoPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [440](../../source-files/440-ChordAssignMarkup.cpp.md) |
-| `0x10074e604` | `fcdlg::PrivateShareDocInfoPage::OnContentManagerClicked()` | method | `unknown_return_t` **slot** | none | [440](../../source-files/440-ChordAssignMarkup.cpp.md) |
-| `0x10074e828` | `fcdlg::PrivateShareDocInfoPage::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [440](../../source-files/440-ChordAssignMarkup.cpp.md) |
-| `0x10074e884` | `fcdlg::PrivateShareDocInfoPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [440](../../source-files/440-ChordAssignMarkup.cpp.md) |
-| `0x10074e888` | `fcdlg::PrivateShareDocInfoPage::PopulateRecipientsList(std::__1::vector<std::__1::basic_string<char16_t, std::__1::char_traits<char16_t>, std::__1::allocator<char16_t>>, std::__1::allocator<std::__1::basic_string<char16_t, std::__1::char_traits<char16_t>, std::__1::allocator<char16_t>>>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [440](../../source-files/440-ChordAssignMarkup.cpp.md) |
-| `0x10074e950` | `fcdlg::PrivateShareDocInfoPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [440](../../source-files/440-ChordAssignMarkup.cpp.md) |
-| `0x10074ec00` | `fcdlg::PrivateShareDocInfoPage::HandleSharingException(std::exception const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [440](../../source-files/440-ChordAssignMarkup.cpp.md) |
-| `0x10074ec64` | `fcdlg::PrivateShareDocInfoPage::~PrivateShareDocInfoPage()` | destructor | none | none | [440](../../source-files/440-ChordAssignMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10074e4f4` | `fcdlg::PrivateShareDocInfoPage::PrivateShareDocInfoPage()` | constructor | none | none | [440](../../source-files/440-ChordAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:440` |
+| `0x10074e55c` | `fcdlg::PrivateShareDocInfoPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [440](../../source-files/440-ChordAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:440` |
+| `0x10074e604` | `fcdlg::PrivateShareDocInfoPage::OnContentManagerClicked()` | method | `unknown_return_t` **slot** | none | [440](../../source-files/440-ChordAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:440` |
+| `0x10074e828` | `fcdlg::PrivateShareDocInfoPage::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [440](../../source-files/440-ChordAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:440` |
+| `0x10074e884` | `fcdlg::PrivateShareDocInfoPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [440](../../source-files/440-ChordAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:440` |
+| `0x10074e888` | `fcdlg::PrivateShareDocInfoPage::PopulateRecipientsList(std::__1::vector<std::__1::basic_string<char16_t, std::__1::char_traits<char16_t>, std::__1::allocator<char16_t>>, std::__1::allocator<std::__1::basic_string<char16_t, std::__1::char_traits<char16_t>, std::__1::allocator<char16_t>>>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [440](../../source-files/440-ChordAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:440` |
+| `0x10074e950` | `fcdlg::PrivateShareDocInfoPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [440](../../source-files/440-ChordAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:440` |
+| `0x10074ec00` | `fcdlg::PrivateShareDocInfoPage::HandleSharingException(std::exception const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [440](../../source-files/440-ChordAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:440` |
+| `0x10074ec64` | `fcdlg::PrivateShareDocInfoPage::~PrivateShareDocInfoPage()` | destructor | none | none | [440](../../source-files/440-ChordAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:440` |
 
 <a id="header"></a>
 

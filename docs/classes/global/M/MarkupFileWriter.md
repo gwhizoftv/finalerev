@@ -1,10 +1,14 @@
 # `MarkupFileWriter`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 29, destructor 3, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 1,560 bytes (allocation) | `operator new(1560)` before its constructor |
 | Polymorphic | yes: vtable `0x1028e0a38`, 2 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -51,39 +55,39 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1002f1918` | `MarkupFileWriter::VerifyMusxFileIsValidZip(ENIGMAFILE const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002f1a48` | `MarkupFileWriter::~MarkupFileWriter()` | destructor | none | none | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002f1bac` | `MarkupFileWriter::InitializeContainerElement(MarkupElement&, SMP_OPTIONS*) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002f1f7c` | `MarkupFileWriter::CreateContainerFile()` | method | `unknown_return_t` **slot** | none | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002f2048` | `MarkupFileWriter::WriteContainer(ENIGMAFILE const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002f21d0` | `MarkupFileWriter::CreateMimeTypeFile()` | method | `unknown_return_t` **slot** | none | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002f22d4` | `MarkupFileWriter::OpenStream(ENIGMAFILE const&, unsigned long)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002f250c` | `MarkupFileWriter::CloseStream(ENIGMAFILE const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002f25f8` | `MarkupFileWriter::CreateScoreFile(bool, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002f27b0` | `MarkupFileWriter::WriteMarkup(ENIGMAFILE const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002f2948` | `MarkupFileWriter::ZipMarkup(ENIGMAFILE&, ENIGMAFILE const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002f2b98` | `MarkupFileWriter::EncryptFile(ENIGMAFILE&, ENIGMAFILE&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002f2d80` | `MarkupFileWriter::CreatePresetFiles()` | method | `unknown_return_t` **slot** | none | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002f2f10` | `MarkupFileWriter::CreateGraphicsFiles()` | method | `unknown_return_t` **slot** | none | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002f3118` | `MarkupFileWriter::CreateFolder(ENIGMAFILE&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002f3340` | `MarkupFileWriter::CompressFile(ENIGMAFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002f3a34` | `MarkupFileWriter::AddFilesToArchive(FinString const&, FinString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002f3b30` | `MarkupFileWriter::StreamAllData()` | method | `unknown_return_t` **slot** | none | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002f3bc8` | `MarkupFileWriter::StreamHeader()` | method | `unknown_return_t` **slot** | none | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002f3cb0` | `MarkupFileWriter::StreamEntries()` | method | `unknown_return_t` **slot** | none | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002f3d94` | `MarkupFileWriter::UpdateHeader(ENIGMAFILE const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002f3e50` | `MarkupFileWriter::GetVersionAttributeValue() const` | method | `unknown_return_t` **slot** | none | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002f3f5c` | `MarkupFileWriter::PrepCurrentFileForSave()` | method | `unknown_return_t` **slot** | none | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002f3fa8` | `MarkupFileWriter::WriteFinaleFile(ENIGMAFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002f4038` | `MarkupFileWriter::WriteCompressedFile(ENIGMAFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002f4224` | `MarkupFileWriter::StartProgressBar()` | method | `unknown_return_t` **slot** | none | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002f426c` | `MarkupFileWriter::CreateNotationMetadataFile()` | method | `unknown_return_t` **slot** | none | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002f42fc` | `MarkupFileWriter::WriteUncompressedFile(ENIGMAFILE const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002f43a4` | `MarkupFileWriter::DeleteInstance()` | method | `unknown_return_t` **slot** | none | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002f43d8` | `MarkupFileWriter::WriteNotationMetadata(ENIGMAFILE const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002f44e8` | `MarkupFileWriter::MarkupFileWriter()` | constructor | none | none | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1002f1918` | `MarkupFileWriter::VerifyMusxFileIsValidZip(ENIGMAFILE const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002f1a48` | `MarkupFileWriter::~MarkupFileWriter()` | destructor | none | none | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002f1bac` | `MarkupFileWriter::InitializeContainerElement(MarkupElement&, SMP_OPTIONS*) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002f1f7c` | `MarkupFileWriter::CreateContainerFile()` | method | `unknown_return_t` **slot** | none | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002f2048` | `MarkupFileWriter::WriteContainer(ENIGMAFILE const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002f21d0` | `MarkupFileWriter::CreateMimeTypeFile()` | method | `unknown_return_t` **slot** | none | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002f22d4` | `MarkupFileWriter::OpenStream(ENIGMAFILE const&, unsigned long)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002f250c` | `MarkupFileWriter::CloseStream(ENIGMAFILE const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002f25f8` | `MarkupFileWriter::CreateScoreFile(bool, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002f27b0` | `MarkupFileWriter::WriteMarkup(ENIGMAFILE const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002f2948` | `MarkupFileWriter::ZipMarkup(ENIGMAFILE&, ENIGMAFILE const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002f2b98` | `MarkupFileWriter::EncryptFile(ENIGMAFILE&, ENIGMAFILE&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002f2d80` | `MarkupFileWriter::CreatePresetFiles()` | method | `unknown_return_t` **slot** | none | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002f2f10` | `MarkupFileWriter::CreateGraphicsFiles()` | method | `unknown_return_t` **slot** | none | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002f3118` | `MarkupFileWriter::CreateFolder(ENIGMAFILE&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002f3340` | `MarkupFileWriter::CompressFile(ENIGMAFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002f3a34` | `MarkupFileWriter::AddFilesToArchive(FinString const&, FinString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002f3b30` | `MarkupFileWriter::StreamAllData()` | method | `unknown_return_t` **slot** | none | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002f3bc8` | `MarkupFileWriter::StreamHeader()` | method | `unknown_return_t` **slot** | none | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002f3cb0` | `MarkupFileWriter::StreamEntries()` | method | `unknown_return_t` **slot** | none | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002f3d94` | `MarkupFileWriter::UpdateHeader(ENIGMAFILE const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002f3e50` | `MarkupFileWriter::GetVersionAttributeValue() const` | method | `unknown_return_t` **slot** | none | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002f3f5c` | `MarkupFileWriter::PrepCurrentFileForSave()` | method | `unknown_return_t` **slot** | none | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002f3fa8` | `MarkupFileWriter::WriteFinaleFile(ENIGMAFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002f4038` | `MarkupFileWriter::WriteCompressedFile(ENIGMAFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002f4224` | `MarkupFileWriter::StartProgressBar()` | method | `unknown_return_t` **slot** | none | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002f426c` | `MarkupFileWriter::CreateNotationMetadataFile()` | method | `unknown_return_t` **slot** | none | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002f42fc` | `MarkupFileWriter::WriteUncompressedFile(ENIGMAFILE const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002f43a4` | `MarkupFileWriter::DeleteInstance()` | method | `unknown_return_t` **slot** | none | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002f43d8` | `MarkupFileWriter::WriteNotationMetadata(ENIGMAFILE const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002f44e8` | `MarkupFileWriter::MarkupFileWriter()` | constructor | none | none | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
 
 ## Static members
 

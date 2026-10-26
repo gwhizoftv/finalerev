@@ -1,10 +1,14 @@
 # `MeasNumbDragHelper`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 3, destructor 3 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028f4a20`, 4 slots in its first group | decoded vtable |
 | Base classes | `FinDragHelper` (public) | typeinfo |
@@ -27,12 +31,12 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1006214e0` | `MeasNumbDragHelper::UpdateTrackMouseCallback(EHPOINT const&, EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [357](../../../source-files/357-MSROTS.CPP.md) |
-| `0x1006216c8` | `MeasNumbDragHelper::UpdateStartDrag()` | method | `unknown_return_t` **slot** | none | [357](../../../source-files/357-MSROTS.CPP.md) |
-| `0x1006226ac` | `MeasNumbDragHelper::UpdateEndDrag()` | method | `unknown_return_t` **slot** | none | [357](../../../source-files/357-MSROTS.CPP.md) |
-| `0x100623e64` | `MeasNumbDragHelper::~MeasNumbDragHelper()` | destructor | none | none | [357](../../../source-files/357-MSROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1006214e0` | `MeasNumbDragHelper::UpdateTrackMouseCallback(EHPOINT const&, EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [357](../../../source-files/357-MSROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:357` |
+| `0x1006216c8` | `MeasNumbDragHelper::UpdateStartDrag()` | method | `unknown_return_t` **slot** | none | [357](../../../source-files/357-MSROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:357` |
+| `0x1006226ac` | `MeasNumbDragHelper::UpdateEndDrag()` | method | `unknown_return_t` **slot** | none | [357](../../../source-files/357-MSROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:357` |
+| `0x100623e64` | `MeasNumbDragHelper::~MeasNumbDragHelper()` | destructor | none | none | [357](../../../source-files/357-MSROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:357` |
 
 <a id="header"></a>
 

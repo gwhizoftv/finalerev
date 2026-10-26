@@ -1,10 +1,14 @@
 # `fcdlg::MusicSharingCopyLinkPage`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 210 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | `fcdlg::MusicSharingPropertyPageLayout` (public) | typeinfo |
@@ -24,10 +28,10 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10042b6f4` | `fcdlg::MusicSharingCopyLinkPage::OnMSG(unsigned int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [241](../../source-files/241-LAYERS.CPP.md) |
-| `0x10042b824` | `fcdlg::MusicSharingCopyLinkPage::OnCopyPublicLinkClicked()` | method | `unknown_return_t` **slot** | none | [241](../../source-files/241-LAYERS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10042b6f4` | `fcdlg::MusicSharingCopyLinkPage::OnMSG(unsigned int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [241](../../source-files/241-LAYERS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:241` |
+| `0x10042b824` | `fcdlg::MusicSharingCopyLinkPage::OnCopyPublicLinkClicked()` | method | `unknown_return_t` **slot** | none | [241](../../source-files/241-LAYERS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:241` |
 
 <a id="header"></a>
 

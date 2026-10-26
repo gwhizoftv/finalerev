@@ -1,10 +1,14 @@
 # `SOFTSYNTH_MIDI_PREF`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 10, constructor 3, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 48 bytes (allocation) | `operator new(48)` before its constructor |
 | Polymorphic | yes: vtable `0x1028d1988`, 10 slots in its first group | decoded vtable |
 | Base classes | `MIDI_PREF` (public) | typeinfo |
@@ -33,21 +37,21 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1000f2608` | `SOFTSYNTH_MIDI_PREF::GetOutputSourceName(FinString&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [59](../../../source-files/059-FOND_UTILS.CPP.md) |
-| `0x1000f26a0` | `SOFTSYNTH_MIDI_PREF::SetOutputSourceName(char const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [59](../../../source-files/059-FOND_UTILS.CPP.md) |
-| `0x1000f2750` | `SOFTSYNTH_MIDI_PREF::SOFTSYNTH_MIDI_PREF()` | constructor | none | none | [59](../../../source-files/059-FOND_UTILS.CPP.md) |
-| `0x1000f2774` | `SOFTSYNTH_MIDI_PREF::SOFTSYNTH_MIDI_PREF(SOFTSYNTH_MIDI_PREF const&)` | constructor | none | `a1` **slots** | [59](../../../source-files/059-FOND_UTILS.CPP.md) |
-| `0x1000f27d4` | `SOFTSYNTH_MIDI_PREF::~SOFTSYNTH_MIDI_PREF()` | destructor | none | none | [59](../../../source-files/059-FOND_UTILS.CPP.md) |
-| `0x1000f27ec` | `SOFTSYNTH_MIDI_PREF::ISOFTSYNTH_MIDI_PREF()` | method | `unknown_return_t` **slot** | none | [59](../../../source-files/059-FOND_UTILS.CPP.md) |
-| `0x1000f27f8` | `SOFTSYNTH_MIDI_PREF::SetDefaultPref()` | method | `unknown_return_t` **slot** | none | [59](../../../source-files/059-FOND_UTILS.CPP.md) |
-| `0x1000f2a3c` | `SOFTSYNTH_MIDI_PREF::MergeAvailableDevices()` | method | `unknown_return_t` **slot** | none | [59](../../../source-files/059-FOND_UTILS.CPP.md) |
-| `0x1000f2b50` | `SOFTSYNTH_MIDI_PREF::CanStripDevice(MIDI_PREF_DEV_INFO*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [59](../../../source-files/059-FOND_UTILS.CPP.md) |
-| `0x1000f2b7c` | `SOFTSYNTH_MIDI_PREF::UsePrefResource(MIDI_PREF_RES**)` | method | `unknown_return_t` **slot** | `a1` **slots** | [59](../../../source-files/059-FOND_UTILS.CPP.md) |
-| `0x1000f2bb4` | `SOFTSYNTH_MIDI_PREF::CopyPrefs(MIDI_PREF const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [59](../../../source-files/059-FOND_UTILS.CPP.md) |
-| `0x1000f2be0` | `SOFTSYNTH_MIDI_PREF::GetMIDISystemID() const` | method | `unknown_return_t` **slot** | none | [59](../../../source-files/059-FOND_UTILS.CPP.md) |
-| `0x1001206dc` | `SOFTSYNTH_MIDI_PREF::UpdateOutputSource()` | method | `unknown_return_t` **slot** | none | [67](../../../source-files/067-midisetp.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1000f2608` | `SOFTSYNTH_MIDI_PREF::GetOutputSourceName(FinString&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [59](../../../source-files/059-FOND_UTILS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:59` |
+| `0x1000f26a0` | `SOFTSYNTH_MIDI_PREF::SetOutputSourceName(char const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [59](../../../source-files/059-FOND_UTILS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:59` |
+| `0x1000f2750` | `SOFTSYNTH_MIDI_PREF::SOFTSYNTH_MIDI_PREF()` | constructor | none | none | [59](../../../source-files/059-FOND_UTILS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:59` |
+| `0x1000f2774` | `SOFTSYNTH_MIDI_PREF::SOFTSYNTH_MIDI_PREF(SOFTSYNTH_MIDI_PREF const&)` | constructor | none | `a1` **slots** | [59](../../../source-files/059-FOND_UTILS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:59` |
+| `0x1000f27d4` | `SOFTSYNTH_MIDI_PREF::~SOFTSYNTH_MIDI_PREF()` | destructor | none | none | [59](../../../source-files/059-FOND_UTILS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:59` |
+| `0x1000f27ec` | `SOFTSYNTH_MIDI_PREF::ISOFTSYNTH_MIDI_PREF()` | method | `unknown_return_t` **slot** | none | [59](../../../source-files/059-FOND_UTILS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:59` |
+| `0x1000f27f8` | `SOFTSYNTH_MIDI_PREF::SetDefaultPref()` | method | `unknown_return_t` **slot** | none | [59](../../../source-files/059-FOND_UTILS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:59` |
+| `0x1000f2a3c` | `SOFTSYNTH_MIDI_PREF::MergeAvailableDevices()` | method | `unknown_return_t` **slot** | none | [59](../../../source-files/059-FOND_UTILS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:59` |
+| `0x1000f2b50` | `SOFTSYNTH_MIDI_PREF::CanStripDevice(MIDI_PREF_DEV_INFO*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [59](../../../source-files/059-FOND_UTILS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:59` |
+| `0x1000f2b7c` | `SOFTSYNTH_MIDI_PREF::UsePrefResource(MIDI_PREF_RES**)` | method | `unknown_return_t` **slot** | `a1` **slots** | [59](../../../source-files/059-FOND_UTILS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:59` |
+| `0x1000f2bb4` | `SOFTSYNTH_MIDI_PREF::CopyPrefs(MIDI_PREF const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [59](../../../source-files/059-FOND_UTILS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:59` |
+| `0x1000f2be0` | `SOFTSYNTH_MIDI_PREF::GetMIDISystemID() const` | method | `unknown_return_t` **slot** | none | [59](../../../source-files/059-FOND_UTILS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:59` |
+| `0x1001206dc` | `SOFTSYNTH_MIDI_PREF::UpdateOutputSource()` | method | `unknown_return_t` **slot** | none | [67](../../../source-files/067-midisetp.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:67` |
 
 <a id="header"></a>
 

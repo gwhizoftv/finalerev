@@ -1,10 +1,14 @@
 # `ftool::chord_tool::EDIT_CHORD_INFO`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 18, destructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 48 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -28,27 +32,27 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100926bb8` | `ftool::chord_tool::EDIT_CHORD_INFO::~EDIT_CHORD_INFO()` | destructor | none | none | [558](../../source-files/558-ChordKeydown.cpp.md) |
-| `0x100926bf4` | `ftool::chord_tool::EDIT_CHORD_INFO::OpenEditText(edraw::IMTRACKER const&, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [558](../../source-files/558-ChordKeydown.cpp.md) |
-| `0x100926c54` | `ftool::chord_tool::EDIT_CHORD_INFO::OpenEditText(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [558](../../source-files/558-ChordKeydown.cpp.md) |
-| `0x100926ed8` | `ftool::chord_tool::EDIT_CHORD_INFO::InsertText(__CFAttributedString const*, CFRange&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [558](../../source-files/558-ChordKeydown.cpp.md) |
-| `0x100926f50` | `ftool::chord_tool::EDIT_CHORD_INFO::InsertText(__CFString const*, CFRange&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [558](../../source-files/558-ChordKeydown.cpp.md) |
-| `0x100926fbc` | `ftool::chord_tool::EDIT_CHORD_INFO::SetupInitialChordText(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [558](../../source-files/558-ChordKeydown.cpp.md) |
-| `0x100927388` | `ftool::chord_tool::EDIT_CHORD_INFO::ReHighlightEditText(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [558](../../source-files/558-ChordKeydown.cpp.md) |
-| `0x1009273f0` | `ftool::chord_tool::EDIT_CHORD_INFO::SetupEditTextPaint()` | method | `unknown_return_t` **slot** | none | [558](../../source-files/558-ChordKeydown.cpp.md) |
-| `0x100927470` | `ftool::chord_tool::EDIT_CHORD_INFO::CloseEditText(bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [558](../../source-files/558-ChordKeydown.cpp.md) |
-| `0x100927564` | `ftool::chord_tool::EDIT_CHORD_INFO::SaveEditText(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [558](../../source-files/558-ChordKeydown.cpp.md) |
-| `0x100927840` | `ftool::chord_tool::EDIT_CHORD_INFO::DoEditTextClick(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [558](../../source-files/558-ChordKeydown.cpp.md) |
-| `0x1009278b4` | `ftool::chord_tool::EDIT_CHORD_INFO::DoCloseByKey(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [558](../../source-files/558-ChordKeydown.cpp.md) |
-| `0x1009278e8` | `ftool::chord_tool::EDIT_CHORD_INFO::MoveEditChordHorizontally(TM_KEYDOWN_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [558](../../source-files/558-ChordKeydown.cpp.md) |
-| `0x100927964` | `ftool::chord_tool::EDIT_CHORD_INFO::MoveEditChord(bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [558](../../source-files/558-ChordKeydown.cpp.md) |
-| `0x1009279c8` | `ftool::chord_tool::EDIT_CHORD_INFO::GetCurrentChordYPos(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [558](../../source-files/558-ChordKeydown.cpp.md) |
-| `0x100927a14` | `ftool::chord_tool::EDIT_CHORD_INFO::MoveEditChordVertically(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [558](../../source-files/558-ChordKeydown.cpp.md) |
-| `0x100927b28` | `ftool::chord_tool::EDIT_CHORD_INFO::UpdateCursor()` | method | `unknown_return_t` **slot** | none | [558](../../source-files/558-ChordKeydown.cpp.md) |
-| `0x100927c5c` | `ftool::chord_tool::EDIT_CHORD_INFO::InterceptSpecialKeydown(TM_KEYDOWN_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [558](../../source-files/558-ChordKeydown.cpp.md) |
-| `0x100927d44` | `ftool::chord_tool::EDIT_CHORD_INFO::DoEditTextKey(TM_KEYDOWN_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [558](../../source-files/558-ChordKeydown.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100926bb8` | `ftool::chord_tool::EDIT_CHORD_INFO::~EDIT_CHORD_INFO()` | destructor | none | none | [558](../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:558` |
+| `0x100926bf4` | `ftool::chord_tool::EDIT_CHORD_INFO::OpenEditText(edraw::IMTRACKER const&, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [558](../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:558` |
+| `0x100926c54` | `ftool::chord_tool::EDIT_CHORD_INFO::OpenEditText(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [558](../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:558` |
+| `0x100926ed8` | `ftool::chord_tool::EDIT_CHORD_INFO::InsertText(__CFAttributedString const*, CFRange&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [558](../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:558` |
+| `0x100926f50` | `ftool::chord_tool::EDIT_CHORD_INFO::InsertText(__CFString const*, CFRange&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [558](../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:558` |
+| `0x100926fbc` | `ftool::chord_tool::EDIT_CHORD_INFO::SetupInitialChordText(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [558](../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:558` |
+| `0x100927388` | `ftool::chord_tool::EDIT_CHORD_INFO::ReHighlightEditText(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [558](../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:558` |
+| `0x1009273f0` | `ftool::chord_tool::EDIT_CHORD_INFO::SetupEditTextPaint()` | method | `unknown_return_t` **slot** | none | [558](../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:558` |
+| `0x100927470` | `ftool::chord_tool::EDIT_CHORD_INFO::CloseEditText(bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [558](../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:558` |
+| `0x100927564` | `ftool::chord_tool::EDIT_CHORD_INFO::SaveEditText(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [558](../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:558` |
+| `0x100927840` | `ftool::chord_tool::EDIT_CHORD_INFO::DoEditTextClick(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [558](../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:558` |
+| `0x1009278b4` | `ftool::chord_tool::EDIT_CHORD_INFO::DoCloseByKey(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [558](../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:558` |
+| `0x1009278e8` | `ftool::chord_tool::EDIT_CHORD_INFO::MoveEditChordHorizontally(TM_KEYDOWN_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [558](../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:558` |
+| `0x100927964` | `ftool::chord_tool::EDIT_CHORD_INFO::MoveEditChord(bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [558](../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:558` |
+| `0x1009279c8` | `ftool::chord_tool::EDIT_CHORD_INFO::GetCurrentChordYPos(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [558](../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:558` |
+| `0x100927a14` | `ftool::chord_tool::EDIT_CHORD_INFO::MoveEditChordVertically(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [558](../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:558` |
+| `0x100927b28` | `ftool::chord_tool::EDIT_CHORD_INFO::UpdateCursor()` | method | `unknown_return_t` **slot** | none | [558](../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:558` |
+| `0x100927c5c` | `ftool::chord_tool::EDIT_CHORD_INFO::InterceptSpecialKeydown(TM_KEYDOWN_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [558](../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:558` |
+| `0x100927d44` | `ftool::chord_tool::EDIT_CHORD_INFO::DoEditTextKey(TM_KEYDOWN_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [558](../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:558` |
 
 <a id="header"></a>
 

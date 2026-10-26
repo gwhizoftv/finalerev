@@ -1,10 +1,14 @@
 # `SoundmapPriorityWriter`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | constructor 1, method 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 112 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -24,10 +28,10 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10071921c` | `SoundmapPriorityWriter::SoundmapPriorityWriter(std::__1::deque<SoundmapPriority*, std::__1::allocator<SoundmapPriority*>> const&)` | constructor | none | `a1` **slots** | [426](../../../source-files/426-GRAFPROC.CPP.md) |
-| `0x100719240` | `SoundmapPriorityWriter::StartDocument()` | method | `unknown_return_t` **slot** | none | [426](../../../source-files/426-GRAFPROC.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10071921c` | `SoundmapPriorityWriter::SoundmapPriorityWriter(std::__1::deque<SoundmapPriority*, std::__1::allocator<SoundmapPriority*>> const&)` | constructor | none | `a1` **slots** | [426](../../../source-files/426-GRAFPROC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:426` |
+| `0x100719240` | `SoundmapPriorityWriter::StartDocument()` | method | `unknown_return_t` **slot** | none | [426](../../../source-files/426-GRAFPROC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:426` |
 
 <a id="header"></a>
 

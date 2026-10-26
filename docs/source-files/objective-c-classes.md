@@ -1,5 +1,7 @@
 # Objective-C classes
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md#signatures-and-layouts) · [record layouts](record-layouts.md)
 
 Each class with methods or instance variables in Finale's binary: its superclass, the ranges holding its methods, its instance variables with their recorded offsets and sizes, and its properties.

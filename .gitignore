@@ -1,2 +1,7 @@
+# Local caches left by checkouts before the Swift archive move.
 app/.build/
 app/.swiftpm/
+archive/swift/.build/
+archive/swift/.swiftpm/
+/build/
+/CMakeUserPresets.json

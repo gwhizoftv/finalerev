@@ -1,10 +1,14 @@
 # `ftool::SelectionTool`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 18, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x102910ca8`, 73 slots in its first group | decoded vtable |
 | Base classes | `ftool::EditSelectTool` (public) | typeinfo |
@@ -96,27 +100,27 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10013ab50` | `ftool::SelectionTool::~SelectionTool()` | destructor | none | none | [72](../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100a89350` | `ftool::SelectionTool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [616](../../source-files/616-USTROTS.CPP.md) |
-| `0x100a89354` | `ftool::SelectionTool::DoToolExitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [616](../../source-files/616-USTROTS.CPP.md) |
-| `0x100a893d0` | `ftool::SelectionTool::DoKeyDownHandler(TM_KEYDOWN_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [616](../../source-files/616-USTROTS.CPP.md) |
-| `0x100a89cc8` | `ftool::SelectionTool::DoRightMouseUpHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [616](../../source-files/616-USTROTS.CPP.md) |
-| `0x100a8a7a8` | `ftool::SelectionTool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [616](../../source-files/616-USTROTS.CPP.md) |
-| `0x100a8ae80` | `ftool::SelectionTool::DoPreUpdateHandler(ftool::UPDATE_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [616](../../source-files/616-USTROTS.CPP.md) |
-| `0x100a8ae98` | `ftool::SelectionTool::DoPostUpdateHandler()` | method | `unknown_return_t` **slot** | none | [616](../../source-files/616-USTROTS.CPP.md) |
-| `0x100a8b078` | `ftool::SelectionTool::DoUndoDoneHandler(edb::DocUndoInfo const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [616](../../source-files/616-USTROTS.CPP.md) |
-| `0x100a8b0a0` | `ftool::SelectionTool::DoRedoDoneHandler(edb::DocUndoInfo const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [616](../../source-files/616-USTROTS.CPP.md) |
-| `0x100a8b0c8` | `ftool::SelectionTool::DoScrollHandler(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [616](../../source-files/616-USTROTS.CPP.md) |
-| `0x100a8b168` | `ftool::SelectionTool::DoSetCursorHandler(EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [616](../../source-files/616-USTROTS.CPP.md) |
-| `0x100a8b4d4` | `ftool::SelectionTool::DoAltToolInitHandler()` | method | `unknown_return_t` **slot** | none | [616](../../source-files/616-USTROTS.CPP.md) |
-| `0x100a8b4e8` | `ftool::SelectionTool::DoAltToolExitHandler()` | method | `unknown_return_t` **slot** | none | [616](../../source-files/616-USTROTS.CPP.md) |
-| `0x100a8b4fc` | `ftool::SelectionTool::DoLayerChangeDoneHandler(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [616](../../source-files/616-USTROTS.CPP.md) |
-| `0x100a8b5dc` | `ftool::SelectionTool::DoDeleteHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [616](../../source-files/616-USTROTS.CPP.md) |
-| `0x100a8b728` | `ftool::SelectionTool::DoNudgeItemHandler(TM_ITEM_NUDGE_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [616](../../source-files/616-USTROTS.CPP.md) |
-| `0x100a8b730` | `ftool::SelectionTool::DoItemContextMenuDisplayHandler(TM_ITEM_CONTEXTMENU_DISPLAY_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [616](../../source-files/616-USTROTS.CPP.md) |
-| `0x100a8b874` | `ftool::SelectionTool::DoItemContextMenuCommandHandler(TM_ITEM_CONTEXTMENU_COMMAND_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [616](../../source-files/616-USTROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10013ab50` | `ftool::SelectionTool::~SelectionTool()` | destructor | none | none | [72](../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../THIRD-PARTY.md#finale), [JUCE](../../THIRD-PARTY.md#juce), [TinyXML](../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x100a89350` | `ftool::SelectionTool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [616](../../source-files/616-USTROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:616` |
+| `0x100a89354` | `ftool::SelectionTool::DoToolExitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [616](../../source-files/616-USTROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:616` |
+| `0x100a893d0` | `ftool::SelectionTool::DoKeyDownHandler(TM_KEYDOWN_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [616](../../source-files/616-USTROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:616` |
+| `0x100a89cc8` | `ftool::SelectionTool::DoRightMouseUpHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [616](../../source-files/616-USTROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:616` |
+| `0x100a8a7a8` | `ftool::SelectionTool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [616](../../source-files/616-USTROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:616` |
+| `0x100a8ae80` | `ftool::SelectionTool::DoPreUpdateHandler(ftool::UPDATE_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [616](../../source-files/616-USTROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:616` |
+| `0x100a8ae98` | `ftool::SelectionTool::DoPostUpdateHandler()` | method | `unknown_return_t` **slot** | none | [616](../../source-files/616-USTROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:616` |
+| `0x100a8b078` | `ftool::SelectionTool::DoUndoDoneHandler(edb::DocUndoInfo const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [616](../../source-files/616-USTROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:616` |
+| `0x100a8b0a0` | `ftool::SelectionTool::DoRedoDoneHandler(edb::DocUndoInfo const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [616](../../source-files/616-USTROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:616` |
+| `0x100a8b0c8` | `ftool::SelectionTool::DoScrollHandler(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [616](../../source-files/616-USTROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:616` |
+| `0x100a8b168` | `ftool::SelectionTool::DoSetCursorHandler(EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [616](../../source-files/616-USTROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:616` |
+| `0x100a8b4d4` | `ftool::SelectionTool::DoAltToolInitHandler()` | method | `unknown_return_t` **slot** | none | [616](../../source-files/616-USTROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:616` |
+| `0x100a8b4e8` | `ftool::SelectionTool::DoAltToolExitHandler()` | method | `unknown_return_t` **slot** | none | [616](../../source-files/616-USTROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:616` |
+| `0x100a8b4fc` | `ftool::SelectionTool::DoLayerChangeDoneHandler(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [616](../../source-files/616-USTROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:616` |
+| `0x100a8b5dc` | `ftool::SelectionTool::DoDeleteHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [616](../../source-files/616-USTROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:616` |
+| `0x100a8b728` | `ftool::SelectionTool::DoNudgeItemHandler(TM_ITEM_NUDGE_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [616](../../source-files/616-USTROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:616` |
+| `0x100a8b730` | `ftool::SelectionTool::DoItemContextMenuDisplayHandler(TM_ITEM_CONTEXTMENU_DISPLAY_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [616](../../source-files/616-USTROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:616` |
+| `0x100a8b874` | `ftool::SelectionTool::DoItemContextMenuCommandHandler(TM_ITEM_CONTEXTMENU_COMMAND_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [616](../../source-files/616-USTROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:616` |
 
 <a id="header"></a>
 

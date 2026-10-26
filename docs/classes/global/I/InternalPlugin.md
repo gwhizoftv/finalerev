@@ -1,10 +1,14 @@
 # `InternalPlugin`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class or namespace | qualified function 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 40 bytes (exact) | `std::vector<InternalPlugin>` holds `SIZE_MAX / 40` |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -24,10 +28,10 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1001cfda8` | `InternalPlugin::DeletePluginPtr()` | qualified function | `unknown_return_t` **slot** | none | [104](../../../source-files/104-InternalPlugins.cpp.md) |
-| `0x1001cfdd8` | `InternalPlugin::Initialize()` | qualified function | `unknown_return_t` **slot** | none | [104](../../../source-files/104-InternalPlugins.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1001cfda8` | `InternalPlugin::DeletePluginPtr()` | qualified function | `unknown_return_t` **slot** | none | [104](../../../source-files/104-InternalPlugins.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:104` |
+| `0x1001cfdd8` | `InternalPlugin::Initialize()` | qualified function | `unknown_return_t` **slot** | none | [104](../../../source-files/104-InternalPlugins.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:104` |
 
 <a id="header"></a>
 

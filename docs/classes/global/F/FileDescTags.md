@@ -1,10 +1,14 @@
 # `FileDescTags`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 5, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 144 bytes (allocation) | `operator new(144)` before its constructor |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -28,14 +32,14 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1008e7648` | `FileDescTags::FileDescTags()` | constructor | none | none | [543](../../../source-files/543-FileDescMarkup.cpp.md) |
-| `0x1008e77e0` | `FileDescTags::GetInstance()` | method | `unknown_return_t` **slot** | none | [543](../../../source-files/543-FileDescMarkup.cpp.md) |
-| `0x1008e7830` | `FileDescTags::GetTPathTypeForPathID(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [543](../../../source-files/543-FileDescMarkup.cpp.md) |
-| `0x1008e78a8` | `FileDescTags::AddEncodingForPathID(short, TPathType, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [543](../../../source-files/543-FileDescMarkup.cpp.md) |
-| `0x1008e792c` | `FileDescTags::ClearMap()` | method | `unknown_return_t` **slot** | none | [543](../../../source-files/543-FileDescMarkup.cpp.md) |
-| `0x1008e7960` | `FileDescTags::GetPathTypeEncoding(TPathType)` | method | `unknown_return_t` **slot** | `a1` **slots** | [543](../../../source-files/543-FileDescMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1008e7648` | `FileDescTags::FileDescTags()` | constructor | none | none | [543](../../../source-files/543-FileDescMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:543` |
+| `0x1008e77e0` | `FileDescTags::GetInstance()` | method | `unknown_return_t` **slot** | none | [543](../../../source-files/543-FileDescMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:543` |
+| `0x1008e7830` | `FileDescTags::GetTPathTypeForPathID(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [543](../../../source-files/543-FileDescMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:543` |
+| `0x1008e78a8` | `FileDescTags::AddEncodingForPathID(short, TPathType, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [543](../../../source-files/543-FileDescMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:543` |
+| `0x1008e792c` | `FileDescTags::ClearMap()` | method | `unknown_return_t` **slot** | none | [543](../../../source-files/543-FileDescMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:543` |
+| `0x1008e7960` | `FileDescTags::GetPathTypeEncoding(TPathType)` | method | `unknown_return_t` **slot** | `a1` **slots** | [543](../../../source-files/543-FileDescMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:543` |
 
 ## Static members
 

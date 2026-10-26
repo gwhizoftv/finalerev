@@ -1,10 +1,14 @@
 # `METATIMESIG`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 19, constructor 3, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028fff68`, 4 slots in its first group | decoded vtable |
 | Base classes | `METATOOL` (public) | typeinfo |
@@ -27,30 +31,30 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10030e79c` | `METATIMESIG::GetMetaTimeSigSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) |
-| `0x10030e7e0` | `METATIMESIG::GetTimeSigSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) |
-| `0x10030e824` | `METATIMESIG::SetBeats(TIMESIG&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) |
-| `0x10030e850` | `METATIMESIG::SetDivBeat(TIMESIG&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) |
-| `0x10030e87c` | `METATIMESIG::SetCompositeUpper(TIMESIG&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) |
-| `0x10030e88c` | `METATIMESIG::SetCompositeLower(TIMESIG&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) |
-| `0x10030e89c` | `METATIMESIG::SetAbbreviateTimeSig(TIMESIG&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) |
-| `0x10030e8ac` | `METATIMESIG::CreateTimeSigMarkupMap()` | method | `unknown_return_t` **slot** | none | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) |
-| `0x10030eae4` | `METATIMESIG::SetTimeSig(METATIMESIG&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) |
-| `0x10030eb3c` | `METATIMESIG::SetDispSig(METATIMESIG&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) |
-| `0x10030eb94` | `METATIMESIG::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) |
-| `0x10030ecd0` | `METATIMESIG::CreateMetaTimeSig(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) |
-| `0x10030edec` | `METATIMESIG::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) |
-| `0x10030ee5c` | `METATIMESIG::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) |
-| `0x10030efb4` | `METATIMESIG::CreateMarkupFromTimeSig(TIMESIG const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, MarkupElement&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) |
-| `0x1007af804` | `METATIMESIG::METATIMESIG()` | constructor | none | none | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) |
-| `0x1007af880` | `METATIMESIG::METATIMESIG(char const*)` | constructor | none | `a1` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) |
-| `0x1007af894` | `METATIMESIG::~METATIMESIG()` | destructor | none | none | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) |
-| `0x1007af89c` | `METATIMESIG::LoadMetaToolRecord(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) |
-| `0x1007af918` | `METATIMESIG::SaveMetaToolRecord(unsigned short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) |
-| `0x1007af9a8` | `METATIMESIG::DeleteMetaToolRecord(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) |
-| `0x1007afa3c` | `METATIMESIG::SearchForMetaTool(TIMESIG const&, TIMESIG const&, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10030e79c` | `METATIMESIG::GetMetaTimeSigSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:172` |
+| `0x10030e7e0` | `METATIMESIG::GetTimeSigSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:172` |
+| `0x10030e824` | `METATIMESIG::SetBeats(TIMESIG&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:172` |
+| `0x10030e850` | `METATIMESIG::SetDivBeat(TIMESIG&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:172` |
+| `0x10030e87c` | `METATIMESIG::SetCompositeUpper(TIMESIG&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:172` |
+| `0x10030e88c` | `METATIMESIG::SetCompositeLower(TIMESIG&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:172` |
+| `0x10030e89c` | `METATIMESIG::SetAbbreviateTimeSig(TIMESIG&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:172` |
+| `0x10030e8ac` | `METATIMESIG::CreateTimeSigMarkupMap()` | method | `unknown_return_t` **slot** | none | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:172` |
+| `0x10030eae4` | `METATIMESIG::SetTimeSig(METATIMESIG&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:172` |
+| `0x10030eb3c` | `METATIMESIG::SetDispSig(METATIMESIG&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:172` |
+| `0x10030eb94` | `METATIMESIG::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:172` |
+| `0x10030ecd0` | `METATIMESIG::CreateMetaTimeSig(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:172` |
+| `0x10030edec` | `METATIMESIG::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:172` |
+| `0x10030ee5c` | `METATIMESIG::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:172` |
+| `0x10030efb4` | `METATIMESIG::CreateMarkupFromTimeSig(TIMESIG const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, MarkupElement&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [172](../../../source-files/172-MetaTimeSigMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:172` |
+| `0x1007af804` | `METATIMESIG::METATIMESIG()` | constructor | none | none | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:464` |
+| `0x1007af880` | `METATIMESIG::METATIMESIG(char const*)` | constructor | none | `a1` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:464` |
+| `0x1007af894` | `METATIMESIG::~METATIMESIG()` | destructor | none | none | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:464` |
+| `0x1007af89c` | `METATIMESIG::LoadMetaToolRecord(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:464` |
+| `0x1007af918` | `METATIMESIG::SaveMetaToolRecord(unsigned short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:464` |
+| `0x1007af9a8` | `METATIMESIG::DeleteMetaToolRecord(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:464` |
+| `0x1007afa3c` | `METATIMESIG::SearchForMetaTool(TIMESIG const&, TIMESIG const&, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:464` |
 
 ## Static members
 

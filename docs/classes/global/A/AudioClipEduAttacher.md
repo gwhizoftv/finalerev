@@ -1,10 +1,14 @@
 # `AudioClipEduAttacher`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 17, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 134 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -44,26 +48,26 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1002edb48` | `AudioClipEduAttacher::AudioClipEduAttacher()` | constructor | none | none | [162](../../../source-files/162-AudioClip.cpp.md) |
-| `0x1002edb6c` | `AudioClipEduAttacher::LoadAudioClipEduAttacher(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [162](../../../source-files/162-AudioClip.cpp.md) |
-| `0x1002edba0` | `AudioClipEduAttacher::SaveAudioClipEduAttacher()` | method | `unknown_return_t` **slot** | none | [162](../../../source-files/162-AudioClip.cpp.md) |
-| `0x1002edbb0` | `AudioClipEduAttacher::SaveAudioClipEduAttacher(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [162](../../../source-files/162-AudioClip.cpp.md) |
-| `0x1002edc58` | `AudioClipEduAttacher::Delete(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [162](../../../source-files/162-AudioClip.cpp.md) |
-| `0x1002edc70` | `AudioClipEduAttacher::SetAttachmentMeasPoint(MeasPoint const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [162](../../../source-files/162-AudioClip.cpp.md) |
-| `0x1002edc84` | `AudioClipEduAttacher::GetAttachmentMeasPoint(MeasPoint&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [162](../../../source-files/162-AudioClip.cpp.md) |
-| `0x1002edc98` | `AudioClipEduAttacher::Delete(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [162](../../../source-files/162-AudioClip.cpp.md) |
-| `0x1002edcac` | `AudioClipEduAttacher::Sweep(short, short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [162](../../../source-files/162-AudioClip.cpp.md) |
-| `0x1002edd2c` | `AudioClipEduAttacher::SweepAll(short&, short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [162](../../../source-files/162-AudioClip.cpp.md) |
-| `0x1004c66e0` | `AudioClipEduAttacher::GetAudioClipEduAttacherSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [282](../../../source-files/282-AudioClipMarkup.cpp.md) |
-| `0x1004c6724` | `AudioClipEduAttacher::SetAudioClipID(AudioClipEduAttacher&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [282](../../../source-files/282-AudioClipMarkup.cpp.md) |
-| `0x1004c675c` | `AudioClipEduAttacher::SetEldur(AudioClipEduAttacher&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [282](../../../source-files/282-AudioClipMarkup.cpp.md) |
-| `0x1004c6788` | `AudioClipEduAttacher::SetRepeatPass(AudioClipEduAttacher&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [282](../../../source-files/282-AudioClipMarkup.cpp.md) |
-| `0x1004c67b4` | `AudioClipEduAttacher::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [282](../../../source-files/282-AudioClipMarkup.cpp.md) |
-| `0x1004c6944` | `AudioClipEduAttacher::CreateAudioClipEduAttacher(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [282](../../../source-files/282-AudioClipMarkup.cpp.md) |
-| `0x1004c6a74` | `AudioClipEduAttacher::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [282](../../../source-files/282-AudioClipMarkup.cpp.md) |
-| `0x1004c6afc` | `AudioClipEduAttacher::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [282](../../../source-files/282-AudioClipMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1002edb48` | `AudioClipEduAttacher::AudioClipEduAttacher()` | constructor | none | none | [162](../../../source-files/162-AudioClip.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:162` |
+| `0x1002edb6c` | `AudioClipEduAttacher::LoadAudioClipEduAttacher(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [162](../../../source-files/162-AudioClip.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:162` |
+| `0x1002edba0` | `AudioClipEduAttacher::SaveAudioClipEduAttacher()` | method | `unknown_return_t` **slot** | none | [162](../../../source-files/162-AudioClip.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:162` |
+| `0x1002edbb0` | `AudioClipEduAttacher::SaveAudioClipEduAttacher(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [162](../../../source-files/162-AudioClip.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:162` |
+| `0x1002edc58` | `AudioClipEduAttacher::Delete(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [162](../../../source-files/162-AudioClip.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:162` |
+| `0x1002edc70` | `AudioClipEduAttacher::SetAttachmentMeasPoint(MeasPoint const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [162](../../../source-files/162-AudioClip.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:162` |
+| `0x1002edc84` | `AudioClipEduAttacher::GetAttachmentMeasPoint(MeasPoint&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [162](../../../source-files/162-AudioClip.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:162` |
+| `0x1002edc98` | `AudioClipEduAttacher::Delete(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [162](../../../source-files/162-AudioClip.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:162` |
+| `0x1002edcac` | `AudioClipEduAttacher::Sweep(short, short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [162](../../../source-files/162-AudioClip.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:162` |
+| `0x1002edd2c` | `AudioClipEduAttacher::SweepAll(short&, short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [162](../../../source-files/162-AudioClip.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:162` |
+| `0x1004c66e0` | `AudioClipEduAttacher::GetAudioClipEduAttacherSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [282](../../../source-files/282-AudioClipMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:282` |
+| `0x1004c6724` | `AudioClipEduAttacher::SetAudioClipID(AudioClipEduAttacher&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [282](../../../source-files/282-AudioClipMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:282` |
+| `0x1004c675c` | `AudioClipEduAttacher::SetEldur(AudioClipEduAttacher&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [282](../../../source-files/282-AudioClipMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:282` |
+| `0x1004c6788` | `AudioClipEduAttacher::SetRepeatPass(AudioClipEduAttacher&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [282](../../../source-files/282-AudioClipMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:282` |
+| `0x1004c67b4` | `AudioClipEduAttacher::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [282](../../../source-files/282-AudioClipMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:282` |
+| `0x1004c6944` | `AudioClipEduAttacher::CreateAudioClipEduAttacher(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [282](../../../source-files/282-AudioClipMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:282` |
+| `0x1004c6a74` | `AudioClipEduAttacher::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [282](../../../source-files/282-AudioClipMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:282` |
+| `0x1004c6afc` | `AudioClipEduAttacher::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [282](../../../source-files/282-AudioClipMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:282` |
 
 ## Static members
 

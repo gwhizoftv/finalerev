@@ -1,10 +1,14 @@
 # `humanplayback::NoteCollisionTracker`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 3, destructor 2, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 40 bytes | |
 | Polymorphic | yes: vtable `0x1028e3a00`, 2 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -35,13 +39,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10034c648` | `humanplayback::NoteCollisionTracker::NoteCollisionTracker()` | constructor | none | none | [191](../../source-files/191-TMOPTDLG.CPP.md) |
-| `0x10034c674` | `humanplayback::NoteCollisionTracker::~NoteCollisionTracker()` | destructor | none | none | [191](../../source-files/191-TMOPTDLG.CPP.md) |
-| `0x10034c6dc` | `humanplayback::NoteCollisionTracker::AddPerfData(PERFDATA const&, int, short, humanplayback::InfoNote const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [191](../../source-files/191-TMOPTDLG.CPP.md) |
-| `0x10034c7a0` | `humanplayback::NoteCollisionTracker::ProcessSlot()` | method | `unknown_return_t` **slot** | none | [191](../../source-files/191-TMOPTDLG.CPP.md) |
-| `0x10034ca24` | `humanplayback::NoteCollisionTracker::Finalize()` | method | `unknown_return_t` **slot** | none | [191](../../source-files/191-TMOPTDLG.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10034c648` | `humanplayback::NoteCollisionTracker::NoteCollisionTracker()` | constructor | none | none | [191](../../source-files/191-TMOPTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:191` |
+| `0x10034c674` | `humanplayback::NoteCollisionTracker::~NoteCollisionTracker()` | destructor | none | none | [191](../../source-files/191-TMOPTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:191` |
+| `0x10034c6dc` | `humanplayback::NoteCollisionTracker::AddPerfData(PERFDATA const&, int, short, humanplayback::InfoNote const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [191](../../source-files/191-TMOPTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:191` |
+| `0x10034c7a0` | `humanplayback::NoteCollisionTracker::ProcessSlot()` | method | `unknown_return_t` **slot** | none | [191](../../source-files/191-TMOPTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:191` |
+| `0x10034ca24` | `humanplayback::NoteCollisionTracker::Finalize()` | method | `unknown_return_t` **slot** | none | [191](../../source-files/191-TMOPTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:191` |
 
 <a id="header"></a>
 

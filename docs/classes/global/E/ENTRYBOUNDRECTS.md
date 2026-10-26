@@ -1,10 +1,14 @@
 # `ENTRYBOUNDRECTS`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | constructor 3, method 1, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 720 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -27,12 +31,12 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1001ac1f8` | `ENTRYBOUNDRECTS::ENTRYBOUNDRECTS()` | constructor | none | none | [91](../../../source-files/091-MetatoolOptions.cpp.md) |
-| `0x10055aba4` | `ENTRYBOUNDRECTS::ENTRYBOUNDRECTS(ENTRYBOUNDRECTS const&)` | constructor | none | `a1` **slots** | [308](../../../source-files/308-DELTGFEN.CPP.md) |
-| `0x10055acac` | `ENTRYBOUNDRECTS::FScaleRects(double, double)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [308](../../../source-files/308-DELTGFEN.CPP.md) |
-| `0x10055adf8` | `ENTRYBOUNDRECTS::operator=(ENTRYBOUNDRECTS const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [308](../../../source-files/308-DELTGFEN.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1001ac1f8` | `ENTRYBOUNDRECTS::ENTRYBOUNDRECTS()` | constructor | none | none | [91](../../../source-files/091-MetatoolOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:91` |
+| `0x10055aba4` | `ENTRYBOUNDRECTS::ENTRYBOUNDRECTS(ENTRYBOUNDRECTS const&)` | constructor | none | `a1` **slots** | [308](../../../source-files/308-DELTGFEN.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:308` |
+| `0x10055acac` | `ENTRYBOUNDRECTS::FScaleRects(double, double)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [308](../../../source-files/308-DELTGFEN.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:308` |
+| `0x10055adf8` | `ENTRYBOUNDRECTS::operator=(ENTRYBOUNDRECTS const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [308](../../../source-files/308-DELTGFEN.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:308` |
 
 <a id="header"></a>
 

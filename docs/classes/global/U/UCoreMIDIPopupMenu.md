@@ -1,10 +1,14 @@
 # `UCoreMIDIPopupMenu`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | destructor 3 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 24 bytes | |
 | Polymorphic | yes: vtable `0x1028ce648`, 4 slots in its first group | decoded vtable |
 | Base classes | `PopupMenuCommandable` (public) | typeinfo |
@@ -33,9 +37,9 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1000489ac` | `UCoreMIDIPopupMenu::~UCoreMIDIPopupMenu()` | destructor | none | none | [18](../../../source-files/018-CMSERVC.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1000489ac` | `UCoreMIDIPopupMenu::~UCoreMIDIPopupMenu()` | destructor | none | none | [18](../../../source-files/018-CMSERVC.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:18` |
 
 <a id="header"></a>
 

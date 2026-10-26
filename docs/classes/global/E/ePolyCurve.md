@@ -1,10 +1,14 @@
 # `ePolyCurve`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 14, destructor 2, constructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 48 bytes | |
 | Polymorphic | yes: vtable `0x102906c88`, 14 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -47,24 +51,24 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1008eff6c` | `ePolyCurve::SetStartPoint(DPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008f0428` | `ePolyCurve::AddMoveTo(DPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008f04c4` | `ePolyCurve::AddCurveTo(DPOINT const&, DPOINT const&, DPOINT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008f0538` | `ePolyCurve::AddLineTo(DPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008f0574` | `ePolyCurve::~ePolyCurve()` | destructor | none | none | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008f0964` | `ePolyCurve::ePolyCurve(FinVector<DPOINT> const&)` | constructor | none | `a1` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008f0a3c` | `ePolyCurve::TrimCurve()` | method | `unknown_return_t` **slot** | none | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008f0ae8` | `ePolyCurve::GetEndPoint() const` | method | `unknown_return_t` **slot** | none | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008f0d64` | `ePolyCurve::AddCurveTo(FBezier const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008f0dc0` | `ePolyCurve::GetControlPointBoundRect() const` | method | `unknown_return_t` **slot** | none | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008f123c` | `ePolyCurve::CalcBoundRect(double, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008f15c8` | `ePolyCurve::UpdateBoundRectForPenWidth(double, bool, EDRECT&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008f2264` | `ePolyCurve::Clear()` | method | `unknown_return_t` **slot** | none | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008f2274` | `ePolyCurve::GetSize() const` | method | `unknown_return_t` **slot** | none | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008f2290` | `ePolyCurve::OffsetCurve(double, double)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008f2390` | `ePolyCurve::CreateOpListForRoundedCornerRectangle(EDRECT, double)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1008eff6c` | `ePolyCurve::SetStartPoint(DPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008f0428` | `ePolyCurve::AddMoveTo(DPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008f04c4` | `ePolyCurve::AddCurveTo(DPOINT const&, DPOINT const&, DPOINT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008f0538` | `ePolyCurve::AddLineTo(DPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008f0574` | `ePolyCurve::~ePolyCurve()` | destructor | none | none | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008f0964` | `ePolyCurve::ePolyCurve(FinVector<DPOINT> const&)` | constructor | none | `a1` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008f0a3c` | `ePolyCurve::TrimCurve()` | method | `unknown_return_t` **slot** | none | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008f0ae8` | `ePolyCurve::GetEndPoint() const` | method | `unknown_return_t` **slot** | none | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008f0d64` | `ePolyCurve::AddCurveTo(FBezier const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008f0dc0` | `ePolyCurve::GetControlPointBoundRect() const` | method | `unknown_return_t` **slot** | none | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008f123c` | `ePolyCurve::CalcBoundRect(double, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008f15c8` | `ePolyCurve::UpdateBoundRectForPenWidth(double, bool, EDRECT&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008f2264` | `ePolyCurve::Clear()` | method | `unknown_return_t` **slot** | none | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008f2274` | `ePolyCurve::GetSize() const` | method | `unknown_return_t` **slot** | none | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008f2290` | `ePolyCurve::OffsetCurve(double, double)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008f2390` | `ePolyCurve::CreateOpListForRoundedCornerRectangle(EDRECT, double)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
 
 <a id="header"></a>
 

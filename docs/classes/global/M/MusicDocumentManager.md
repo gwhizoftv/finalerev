@@ -1,10 +1,14 @@
 # `MusicDocumentManager`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 9 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -18,17 +22,17 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10008a50c` | `MusicDocumentManager::GetManager()` | method | `unknown_return_t` **slot** | none | [30](../../../source-files/030-MusicDocumentManager.cpp.md) |
-| `0x10008a608` | `MusicDocumentManager::GetActiveView() const` | method | `unknown_return_t` **slot** | none | [30](../../../source-files/030-MusicDocumentManager.cpp.md) |
-| `0x10008a62c` | `MusicDocumentManager::GetViewPercentLegacy()` | method | `unknown_return_t` **slot** | none | [30](../../../source-files/030-MusicDocumentManager.cpp.md) |
-| `0x10008a640` | `MusicDocumentManager::GetMusicRectLegacy(EHRECT&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [30](../../../source-files/030-MusicDocumentManager.cpp.md) |
-| `0x10008a68c` | `MusicDocumentManager::AddDocument(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [30](../../../source-files/030-MusicDocumentManager.cpp.md) |
-| `0x10008a690` | `MusicDocumentManager::RemoveDocument(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [30](../../../source-files/030-MusicDocumentManager.cpp.md) |
-| `0x10008a694` | `MusicDocumentManager::SetActiveDocument(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [30](../../../source-files/030-MusicDocumentManager.cpp.md) |
-| `0x10008a698` | `MusicDocumentManager::ClearActiveDocument()` | method | `unknown_return_t` **slot** | none | [30](../../../source-files/030-MusicDocumentManager.cpp.md) |
-| `0x10008a69c` | `MusicDocumentManager::GetCurrentLayerLegacy() const` | method | `unknown_return_t` **slot** | none | [30](../../../source-files/030-MusicDocumentManager.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10008a50c` | `MusicDocumentManager::GetManager()` | method | `unknown_return_t` **slot** | none | [30](../../../source-files/030-MusicDocumentManager.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:30` |
+| `0x10008a608` | `MusicDocumentManager::GetActiveView() const` | method | `unknown_return_t` **slot** | none | [30](../../../source-files/030-MusicDocumentManager.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:30` |
+| `0x10008a62c` | `MusicDocumentManager::GetViewPercentLegacy()` | method | `unknown_return_t` **slot** | none | [30](../../../source-files/030-MusicDocumentManager.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:30` |
+| `0x10008a640` | `MusicDocumentManager::GetMusicRectLegacy(EHRECT&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [30](../../../source-files/030-MusicDocumentManager.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:30` |
+| `0x10008a68c` | `MusicDocumentManager::AddDocument(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [30](../../../source-files/030-MusicDocumentManager.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:30` |
+| `0x10008a690` | `MusicDocumentManager::RemoveDocument(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [30](../../../source-files/030-MusicDocumentManager.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:30` |
+| `0x10008a694` | `MusicDocumentManager::SetActiveDocument(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [30](../../../source-files/030-MusicDocumentManager.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:30` |
+| `0x10008a698` | `MusicDocumentManager::ClearActiveDocument()` | method | `unknown_return_t` **slot** | none | [30](../../../source-files/030-MusicDocumentManager.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:30` |
+| `0x10008a69c` | `MusicDocumentManager::GetCurrentLayerLegacy() const` | method | `unknown_return_t` **slot** | none | [30](../../../source-files/030-MusicDocumentManager.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:30` |
 
 ## Static members
 

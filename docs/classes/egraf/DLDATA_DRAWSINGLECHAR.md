@@ -1,10 +1,14 @@
 # `egraf::DLDATA_DRAWSINGLECHAR`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 4, constructor 2, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 112 bytes (allocation) | `operator new(112)` before its constructor |
 | Polymorphic | yes: vtable `0x1028feda8`, 6 slots in its first group | decoded vtable |
 | Base classes | `egraf::DLDATA` (public) | typeinfo |
@@ -44,15 +48,15 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10011aba4` | `egraf::DLDATA_DRAWSINGLECHAR::DLDATA_DRAWSINGLECHAR(Efix32BoundRect const&, unsigned int, bool, double, double, REALFONT const&, EROTATION const&)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) |
-| `0x10079b768` | `egraf::DLDATA_DRAWSINGLECHAR::PlayObject(egraf::EGraphicsContextHard&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x10079b828` | `egraf::DLDATA_DRAWSINGLECHAR::OffsetObject(double, double)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x10079c92c` | `egraf::DLDATA_DRAWSINGLECHAR::LogDispListInfo(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x10079de38` | `egraf::DLDATA_DRAWSINGLECHAR::~DLDATA_DRAWSINGLECHAR()` | destructor | none | none | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x10079de98` | `egraf::DLDATA_DRAWSINGLECHAR::Clone() const` | method | `unknown_return_t` **slot** | none | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x10079ee78` | `egraf::DLDATA_DRAWSINGLECHAR::DLDATA_DRAWSINGLECHAR(egraf::DLDATA_DRAWSINGLECHAR const&)` | constructor | none | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10011aba4` | `egraf::DLDATA_DRAWSINGLECHAR::DLDATA_DRAWSINGLECHAR(Efix32BoundRect const&, unsigned int, bool, double, double, REALFONT const&, EROTATION const&)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:66` |
+| `0x10079b768` | `egraf::DLDATA_DRAWSINGLECHAR::PlayObject(egraf::EGraphicsContextHard&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x10079b828` | `egraf::DLDATA_DRAWSINGLECHAR::OffsetObject(double, double)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x10079c92c` | `egraf::DLDATA_DRAWSINGLECHAR::LogDispListInfo(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x10079de38` | `egraf::DLDATA_DRAWSINGLECHAR::~DLDATA_DRAWSINGLECHAR()` | destructor | none | none | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x10079de98` | `egraf::DLDATA_DRAWSINGLECHAR::Clone() const` | method | `unknown_return_t` **slot** | none | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x10079ee78` | `egraf::DLDATA_DRAWSINGLECHAR::DLDATA_DRAWSINGLECHAR(egraf::DLDATA_DRAWSINGLECHAR const&)` | constructor | none | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
 
 <a id="header"></a>
 

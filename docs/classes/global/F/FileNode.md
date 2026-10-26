@@ -1,10 +1,14 @@
 # `FileNode`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 4, constructor 1, destructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 24 bytes (allocation) | `operator new(24)` before its constructor |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -26,14 +30,14 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100a51e8c` | `FileNode::AddNewNode(FinString const&, FinString const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [604](../../../source-files/604-DirectoryContentsList.cpp.md) |
-| `0x100a52070` | `FileNode::FileNode()` | constructor | none | none | [604](../../../source-files/604-DirectoryContentsList.cpp.md) |
-| `0x100a520e0` | `FileNode::~FileNode()` | destructor | none | none | [604](../../../source-files/604-DirectoryContentsList.cpp.md) |
-| `0x100a521a4` | `FileNode::GetName() const` | method | `unknown_return_t` **slot** | none | [604](../../../source-files/604-DirectoryContentsList.cpp.md) |
-| `0x100a521ac` | `FileNode::GetDisplayName() const` | method | `unknown_return_t` **slot** | none | [604](../../../source-files/604-DirectoryContentsList.cpp.md) |
-| `0x100a521ec` | `FileNode::GetPath() const` | method | `unknown_return_t` **slot** | none | [604](../../../source-files/604-DirectoryContentsList.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100a51e8c` | `FileNode::AddNewNode(FinString const&, FinString const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [604](../../../source-files/604-DirectoryContentsList.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:604` |
+| `0x100a52070` | `FileNode::FileNode()` | constructor | none | none | [604](../../../source-files/604-DirectoryContentsList.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:604` |
+| `0x100a520e0` | `FileNode::~FileNode()` | destructor | none | none | [604](../../../source-files/604-DirectoryContentsList.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:604` |
+| `0x100a521a4` | `FileNode::GetName() const` | method | `unknown_return_t` **slot** | none | [604](../../../source-files/604-DirectoryContentsList.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:604` |
+| `0x100a521ac` | `FileNode::GetDisplayName() const` | method | `unknown_return_t` **slot** | none | [604](../../../source-files/604-DirectoryContentsList.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:604` |
+| `0x100a521ec` | `FileNode::GetPath() const` | method | `unknown_return_t` **slot** | none | [604](../../../source-files/604-DirectoryContentsList.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:604` |
 
 <a id="header"></a>
 

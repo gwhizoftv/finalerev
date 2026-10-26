@@ -1,10 +1,14 @@
 # `TempoDef`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 26, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 136 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -40,35 +44,35 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10048f77c` | `TempoDef::GetTempoDefSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [273](../../../source-files/273-TempoDefMarkup.cpp.md) |
-| `0x10048f7c0` | `TempoDef::SetEldur(TempoDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [273](../../../source-files/273-TempoDefMarkup.cpp.md) |
-| `0x10048f7ec` | `TempoDef::SetRelativeRatio(TempoDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [273](../../../source-files/273-TempoDefMarkup.cpp.md) |
-| `0x10048f834` | `TempoDef::SetAbsoluteRatio(TempoDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [273](../../../source-files/273-TempoDefMarkup.cpp.md) |
-| `0x10048f86c` | `TempoDef::SetUnit(TempoDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [273](../../../source-files/273-TempoDefMarkup.cpp.md) |
-| `0x10048f898` | `TempoDef::SetReservedForHP(TempoDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [273](../../../source-files/273-TempoDefMarkup.cpp.md) |
-| `0x10048f8a8` | `TempoDef::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [273](../../../source-files/273-TempoDefMarkup.cpp.md) |
-| `0x10048fa08` | `TempoDef::CreateTempoDef(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [273](../../../source-files/273-TempoDefMarkup.cpp.md) |
-| `0x10048fb48` | `TempoDef::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [273](../../../source-files/273-TempoDefMarkup.cpp.md) |
-| `0x10048fbc4` | `TempoDef::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [273](../../../source-files/273-TempoDefMarkup.cpp.md) |
-| `0x1004c01e0` | `TempoDef::LoadTempoDef(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [277](../../../source-files/277-MIDIEDIT.CPP.md) |
-| `0x1004c01f4` | `TempoDef::InsertTempoDef(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [277](../../../source-files/277-MIDIEDIT.CPP.md) |
-| `0x1004c033c` | `TempoDef::TempoDef(short, short)` | constructor | none | `a1`, `a2` **slots** | [277](../../../source-files/277-MIDIEDIT.CPP.md) |
-| `0x1004c0378` | `TempoDef::SaveTempoDef(short, short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [277](../../../source-files/277-MIDIEDIT.CPP.md) |
-| `0x1004c03d0` | `TempoDef::Count(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [277](../../../source-files/277-MIDIEDIT.CPP.md) |
-| `0x1004c03dc` | `TempoDef::CheckTempoOrder(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [277](../../../source-files/277-MIDIEDIT.CPP.md) |
-| `0x1004c03e4` | `TempoDef::Delete(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [277](../../../source-files/277-MIDIEDIT.CPP.md) |
-| `0x1004c0428` | `TempoDef::Delete(FINREGION const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [277](../../../source-files/277-MIDIEDIT.CPP.md) |
-| `0x1004c05a0` | `TempoDef::Delete(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [277](../../../source-files/277-MIDIEDIT.CPP.md) |
-| `0x1004c05e0` | `TempoDef::DeleteAll()` | method | `unknown_return_t` **slot** | none | [277](../../../source-files/277-MIDIEDIT.CPP.md) |
-| `0x1004c0600` | `TempoDef::Copy(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [277](../../../source-files/277-MIDIEDIT.CPP.md) |
-| `0x1004c0644` | `TempoDef::Sweep(short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [277](../../../source-files/277-MIDIEDIT.CPP.md) |
-| `0x1004c06a8` | `TempoDef::Exist(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [277](../../../source-files/277-MIDIEDIT.CPP.md) |
-| `0x1009c2ab4` | `TempoDef::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) |
-| `0x1009c2bc4` | `TempoDef::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) |
-| `0x1009c2ccc` | `TempoDef::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [584](../../../source-files/584-LibPacket.CPP.md) |
-| `0x100a3947c` | `TempoDef::DoTempoDataCheck()` | method | `unknown_return_t` **slot** | none | [600](../../../source-files/600-DCROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10048f77c` | `TempoDef::GetTempoDefSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [273](../../../source-files/273-TempoDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:273` |
+| `0x10048f7c0` | `TempoDef::SetEldur(TempoDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [273](../../../source-files/273-TempoDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:273` |
+| `0x10048f7ec` | `TempoDef::SetRelativeRatio(TempoDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [273](../../../source-files/273-TempoDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:273` |
+| `0x10048f834` | `TempoDef::SetAbsoluteRatio(TempoDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [273](../../../source-files/273-TempoDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:273` |
+| `0x10048f86c` | `TempoDef::SetUnit(TempoDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [273](../../../source-files/273-TempoDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:273` |
+| `0x10048f898` | `TempoDef::SetReservedForHP(TempoDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [273](../../../source-files/273-TempoDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:273` |
+| `0x10048f8a8` | `TempoDef::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [273](../../../source-files/273-TempoDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:273` |
+| `0x10048fa08` | `TempoDef::CreateTempoDef(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [273](../../../source-files/273-TempoDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:273` |
+| `0x10048fb48` | `TempoDef::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [273](../../../source-files/273-TempoDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:273` |
+| `0x10048fbc4` | `TempoDef::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [273](../../../source-files/273-TempoDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:273` |
+| `0x1004c01e0` | `TempoDef::LoadTempoDef(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [277](../../../source-files/277-MIDIEDIT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:277` |
+| `0x1004c01f4` | `TempoDef::InsertTempoDef(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [277](../../../source-files/277-MIDIEDIT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:277` |
+| `0x1004c033c` | `TempoDef::TempoDef(short, short)` | constructor | none | `a1`, `a2` **slots** | [277](../../../source-files/277-MIDIEDIT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:277` |
+| `0x1004c0378` | `TempoDef::SaveTempoDef(short, short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [277](../../../source-files/277-MIDIEDIT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:277` |
+| `0x1004c03d0` | `TempoDef::Count(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [277](../../../source-files/277-MIDIEDIT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:277` |
+| `0x1004c03dc` | `TempoDef::CheckTempoOrder(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [277](../../../source-files/277-MIDIEDIT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:277` |
+| `0x1004c03e4` | `TempoDef::Delete(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [277](../../../source-files/277-MIDIEDIT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:277` |
+| `0x1004c0428` | `TempoDef::Delete(FINREGION const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [277](../../../source-files/277-MIDIEDIT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:277` |
+| `0x1004c05a0` | `TempoDef::Delete(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [277](../../../source-files/277-MIDIEDIT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:277` |
+| `0x1004c05e0` | `TempoDef::DeleteAll()` | method | `unknown_return_t` **slot** | none | [277](../../../source-files/277-MIDIEDIT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:277` |
+| `0x1004c0600` | `TempoDef::Copy(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [277](../../../source-files/277-MIDIEDIT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:277` |
+| `0x1004c0644` | `TempoDef::Sweep(short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [277](../../../source-files/277-MIDIEDIT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:277` |
+| `0x1004c06a8` | `TempoDef::Exist(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [277](../../../source-files/277-MIDIEDIT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:277` |
+| `0x1009c2ab4` | `TempoDef::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:584` |
+| `0x1009c2bc4` | `TempoDef::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:584` |
+| `0x1009c2ccc` | `TempoDef::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [584](../../../source-files/584-LibPacket.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:584` |
+| `0x100a3947c` | `TempoDef::DoTempoDataCheck()` | method | `unknown_return_t` **slot** | none | [600](../../../source-files/600-DCROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:600` |
 
 ## Static members
 

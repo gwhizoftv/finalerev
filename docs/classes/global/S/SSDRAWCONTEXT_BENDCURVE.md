@@ -1,10 +1,14 @@
 # `SSDRAWCONTEXT_BENDCURVE`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 4, destructor 2, constructor 2, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 872 bytes (allocation) | `operator new(872)` before its constructor |
 | Polymorphic | yes: vtable `0x1028ead00`, 4 slots in its first group | decoded vtable |
 | Base classes | `SSDRAWCONTEXT` (public) | typeinfo |
@@ -36,16 +40,16 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100467a64` | `SSDRAWCONTEXT_BENDCURVE::SmartShapeAdjContext(SS_CONTEXT&, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) |
-| `0x10046fe90` | `SSDRAWCONTEXT_BENDCURVE::CalcBendCurveDrawContext(SmartShape const&, StaffSpec const&, StaffSpec const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) |
-| `0x10047055c` | `SSDRAWCONTEXT_BENDCURVE::BuildBendCurveDrawContext(CALCBENDCURVESTATE const&, SSENDPT const&, SSENDPT const&, StaffSpec const&, StaffSpec const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) |
-| `0x100477168` | `SSDRAWCONTEXT_BENDCURVE::~SSDRAWCONTEXT_BENDCURVE()` | destructor | none | none | [263](../../../source-files/263-MergerReportDialog.cpp.md) |
-| `0x1004771f0` | `SSDRAWCONTEXT_BENDCURVE::Clear()` | method | `unknown_return_t` **slot** | none | [263](../../../source-files/263-MergerReportDialog.cpp.md) |
-| `0x100477ac4` | `SSDRAWCONTEXT_BENDCURVE::SSDRAWCONTEXT_BENDCURVE()` | constructor | none | none | [263](../../../source-files/263-MergerReportDialog.cpp.md) |
-| `0x10047832c` | `SSDRAWCONTEXT_BENDCURVE::operator=(SSDRAWCONTEXT_BENDCURVE const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) |
-| `0x1004bd12c` | `SSDRAWCONTEXT_BENDCURVE::SSDRAWCONTEXT_BENDCURVE(SMARTDIR, BENDCURVE_CONNECT_IDX, BENDCURVE_CONNECT_IDX)` | constructor | none | `a1`, `a2`, `a3` **slots** | [277](../../../source-files/277-MIDIEDIT.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100467a64` | `SSDRAWCONTEXT_BENDCURVE::SmartShapeAdjContext(SS_CONTEXT&, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:263` |
+| `0x10046fe90` | `SSDRAWCONTEXT_BENDCURVE::CalcBendCurveDrawContext(SmartShape const&, StaffSpec const&, StaffSpec const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:263` |
+| `0x10047055c` | `SSDRAWCONTEXT_BENDCURVE::BuildBendCurveDrawContext(CALCBENDCURVESTATE const&, SSENDPT const&, SSENDPT const&, StaffSpec const&, StaffSpec const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:263` |
+| `0x100477168` | `SSDRAWCONTEXT_BENDCURVE::~SSDRAWCONTEXT_BENDCURVE()` | destructor | none | none | [263](../../../source-files/263-MergerReportDialog.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:263` |
+| `0x1004771f0` | `SSDRAWCONTEXT_BENDCURVE::Clear()` | method | `unknown_return_t` **slot** | none | [263](../../../source-files/263-MergerReportDialog.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:263` |
+| `0x100477ac4` | `SSDRAWCONTEXT_BENDCURVE::SSDRAWCONTEXT_BENDCURVE()` | constructor | none | none | [263](../../../source-files/263-MergerReportDialog.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:263` |
+| `0x10047832c` | `SSDRAWCONTEXT_BENDCURVE::operator=(SSDRAWCONTEXT_BENDCURVE const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:263` |
+| `0x1004bd12c` | `SSDRAWCONTEXT_BENDCURVE::SSDRAWCONTEXT_BENDCURVE(SMARTDIR, BENDCURVE_CONNECT_IDX, BENDCURVE_CONNECT_IDX)` | constructor | none | `a1`, `a2`, `a3` **slots** | [277](../../../source-files/277-MIDIEDIT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:277` |
 
 <a id="header"></a>
 

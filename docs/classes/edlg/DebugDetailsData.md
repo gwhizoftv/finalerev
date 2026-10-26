@@ -1,10 +1,14 @@
 # `edlg::DebugDetailsData`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 8 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 89 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -35,16 +39,16 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10069b368` | `edlg::DebugDetailsData::DebugDetailsBoxProc(unsigned int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [389](../../source-files/389-FDEBUG.CPP.md) |
-| `0x10069b534` | `edlg::DebugDetailsData::RestoreState()` | method | `unknown_return_t` **slot** | none | [389](../../source-files/389-FDEBUG.CPP.md) |
-| `0x10069b5c8` | `edlg::DebugDetailsData::PutDebugDialogData()` | method | `unknown_return_t` **slot** | none | [389](../../source-files/389-FDEBUG.CPP.md) |
-| `0x10069bdc4` | `edlg::DebugDetailsData::GetDebugDialogData()` | method | `unknown_return_t` **slot** | none | [389](../../source-files/389-FDEBUG.CPP.md) |
-| `0x10069bf74` | `edlg::DebugDetailsData::SaveState() const` | method | `unknown_return_t` **slot** | none | [389](../../source-files/389-FDEBUG.CPP.md) |
-| `0x10069c010` | `edlg::DebugDetailsData::NextDebugDialogData()` | method | `unknown_return_t` **slot** | none | [389](../../source-files/389-FDEBUG.CPP.md) |
-| `0x10069c094` | `edlg::DebugDetailsData::PrevDebugDialogData()` | method | `unknown_return_t` **slot** | none | [389](../../source-files/389-FDEBUG.CPP.md) |
-| `0x10069c13c` | `edlg::DebugDetailsData::Clear()` | method | `unknown_return_t` **slot** | none | [389](../../source-files/389-FDEBUG.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10069b368` | `edlg::DebugDetailsData::DebugDetailsBoxProc(unsigned int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [389](../../source-files/389-FDEBUG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:389` |
+| `0x10069b534` | `edlg::DebugDetailsData::RestoreState()` | method | `unknown_return_t` **slot** | none | [389](../../source-files/389-FDEBUG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:389` |
+| `0x10069b5c8` | `edlg::DebugDetailsData::PutDebugDialogData()` | method | `unknown_return_t` **slot** | none | [389](../../source-files/389-FDEBUG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:389` |
+| `0x10069bdc4` | `edlg::DebugDetailsData::GetDebugDialogData()` | method | `unknown_return_t` **slot** | none | [389](../../source-files/389-FDEBUG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:389` |
+| `0x10069bf74` | `edlg::DebugDetailsData::SaveState() const` | method | `unknown_return_t` **slot** | none | [389](../../source-files/389-FDEBUG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:389` |
+| `0x10069c010` | `edlg::DebugDetailsData::NextDebugDialogData()` | method | `unknown_return_t` **slot** | none | [389](../../source-files/389-FDEBUG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:389` |
+| `0x10069c094` | `edlg::DebugDetailsData::PrevDebugDialogData()` | method | `unknown_return_t` **slot** | none | [389](../../source-files/389-FDEBUG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:389` |
+| `0x10069c13c` | `edlg::DebugDetailsData::Clear()` | method | `unknown_return_t` **slot** | none | [389](../../source-files/389-FDEBUG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:389` |
 
 ## Static members
 

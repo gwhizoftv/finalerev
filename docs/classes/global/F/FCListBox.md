@@ -1,10 +1,14 @@
 # `FCListBox`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 18, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 48 bytes (allocation) | `operator new(48)` before its constructor |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -28,27 +32,27 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1005a9e88` | `FCListBox::InitListBox()` | method | `unknown_return_t` **slot** | none | [325](../../../source-files/325-GraceNoteOptions.cpp.md) |
-| `0x1005a9ec8` | `FCListBox::FCListBox(EDLG, short)` | constructor | none | `a1`, `a2` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) |
-| `0x1005a9f30` | `FCListBox::InitListBox(EDLG, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) |
-| `0x1005a9f84` | `FCListBox::AddListBoxText(char const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) |
-| `0x1005a9fc8` | `FCListBox::AddListBoxText(FinUString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) |
-| `0x1005aa00c` | `FCListBox::GetListBoxCount() const` | method | `unknown_return_t` **slot** | none | [325](../../../source-files/325-GraceNoteOptions.cpp.md) |
-| `0x1005aa054` | `FCListBox::GetListBoxItemData(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) |
-| `0x1005aa0ac` | `FCListBox::GetListBoxSelItems(int, int*) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) |
-| `0x1005aa0f8` | `FCListBox::GetListBoxSelection() const` | method | `unknown_return_t` **slot** | none | [325](../../../source-files/325-GraceNoteOptions.cpp.md) |
-| `0x1005aa138` | `FCListBox::GetListBoxString(short, FinUString&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) |
-| `0x1005aa180` | `FCListBox::ListBoxSelItemRange(int, int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) |
-| `0x1005aa1d4` | `FCListBox::ListBoxSetRedraw(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) |
-| `0x1005aa218` | `FCListBox::ResetListBox()` | method | `unknown_return_t` **slot** | none | [325](../../../source-files/325-GraceNoteOptions.cpp.md) |
-| `0x1005aa260` | `FCListBox::SetListBoxItemData(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) |
-| `0x1005aa2bc` | `FCListBox::SetListBoxSelection(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) |
-| `0x1005aa304` | `FCListBox::ListBoxDelete(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) |
-| `0x1005aa354` | `FCListBox::InsertListBoxText(FinUString const&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) |
-| `0x1005aa39c` | `FCListBox::GetListBoxSelCount() const` | method | `unknown_return_t` **slot** | none | [325](../../../source-files/325-GraceNoteOptions.cpp.md) |
-| `0x1005aa3e8` | `FCListBox::ListBoxDeselectAll()` | method | `unknown_return_t` **slot** | none | [325](../../../source-files/325-GraceNoteOptions.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1005a9e88` | `FCListBox::InitListBox()` | method | `unknown_return_t` **slot** | none | [325](../../../source-files/325-GraceNoteOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:325` |
+| `0x1005a9ec8` | `FCListBox::FCListBox(EDLG, short)` | constructor | none | `a1`, `a2` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:325` |
+| `0x1005a9f30` | `FCListBox::InitListBox(EDLG, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:325` |
+| `0x1005a9f84` | `FCListBox::AddListBoxText(char const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:325` |
+| `0x1005a9fc8` | `FCListBox::AddListBoxText(FinUString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:325` |
+| `0x1005aa00c` | `FCListBox::GetListBoxCount() const` | method | `unknown_return_t` **slot** | none | [325](../../../source-files/325-GraceNoteOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:325` |
+| `0x1005aa054` | `FCListBox::GetListBoxItemData(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:325` |
+| `0x1005aa0ac` | `FCListBox::GetListBoxSelItems(int, int*) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:325` |
+| `0x1005aa0f8` | `FCListBox::GetListBoxSelection() const` | method | `unknown_return_t` **slot** | none | [325](../../../source-files/325-GraceNoteOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:325` |
+| `0x1005aa138` | `FCListBox::GetListBoxString(short, FinUString&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:325` |
+| `0x1005aa180` | `FCListBox::ListBoxSelItemRange(int, int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:325` |
+| `0x1005aa1d4` | `FCListBox::ListBoxSetRedraw(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:325` |
+| `0x1005aa218` | `FCListBox::ResetListBox()` | method | `unknown_return_t` **slot** | none | [325](../../../source-files/325-GraceNoteOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:325` |
+| `0x1005aa260` | `FCListBox::SetListBoxItemData(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:325` |
+| `0x1005aa2bc` | `FCListBox::SetListBoxSelection(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:325` |
+| `0x1005aa304` | `FCListBox::ListBoxDelete(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:325` |
+| `0x1005aa354` | `FCListBox::InsertListBoxText(FinUString const&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [325](../../../source-files/325-GraceNoteOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:325` |
+| `0x1005aa39c` | `FCListBox::GetListBoxSelCount() const` | method | `unknown_return_t` **slot** | none | [325](../../../source-files/325-GraceNoteOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:325` |
+| `0x1005aa3e8` | `FCListBox::ListBoxDeselectAll()` | method | `unknown_return_t` **slot** | none | [325](../../../source-files/325-GraceNoteOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:325` |
 
 <a id="header"></a>
 

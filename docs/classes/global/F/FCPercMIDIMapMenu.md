@@ -1,10 +1,14 @@
 # `FCPercMIDIMapMenu`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 3, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028fde98`, 5 slots in its first group | decoded vtable |
 | Base classes | `UFCMenuPopupMenu` (public) | typeinfo |
@@ -28,12 +32,12 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10076d67c` | `FCPercMIDIMapMenu::Set(int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [446](../../../source-files/446-DYNAMICS.CPP.md) |
-| `0x10076d68c` | `FCPercMIDIMapMenu::SetByPercMap(int, unsigned short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [446](../../../source-files/446-DYNAMICS.CPP.md) |
-| `0x10076d7b4` | `FCPercMIDIMapMenu::GetPercMapIndex()` | method | `unknown_return_t` **slot** | none | [446](../../../source-files/446-DYNAMICS.CPP.md) |
-| `0x10076d7d4` | `FCPercMIDIMapMenu::~FCPercMIDIMapMenu()` | destructor | none | none | [446](../../../source-files/446-DYNAMICS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10076d67c` | `FCPercMIDIMapMenu::Set(int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [446](../../../source-files/446-DYNAMICS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x10076d68c` | `FCPercMIDIMapMenu::SetByPercMap(int, unsigned short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [446](../../../source-files/446-DYNAMICS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x10076d7b4` | `FCPercMIDIMapMenu::GetPercMapIndex()` | method | `unknown_return_t` **slot** | none | [446](../../../source-files/446-DYNAMICS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:446` |
+| `0x10076d7d4` | `FCPercMIDIMapMenu::~FCPercMIDIMapMenu()` | destructor | none | none | [446](../../../source-files/446-DYNAMICS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:446` |
 
 <a id="header"></a>
 

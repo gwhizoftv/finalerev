@@ -1,10 +1,14 @@
 # `UMidiControllerPopup`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class or namespace | qualified function 4 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 82 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -27,12 +31,12 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100885108` | `UMidiControllerPopup::Init(EDLG, short, short)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [524](../../../source-files/524-MIDIDLGS.CPP.md) |
-| `0x100885430` | `UMidiControllerPopup::SetPopup(unsigned char)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [524](../../../source-files/524-MIDIDLGS.CPP.md) |
-| `0x10088824c` | `UMidiControllerPopup::SetFromPopup()` | qualified function | `unknown_return_t` **slot** | none | [524](../../../source-files/524-MIDIDLGS.CPP.md) |
-| `0x1008882b4` | `UMidiControllerPopup::SetFromEdit()` | qualified function | `unknown_return_t` **slot** | none | [524](../../../source-files/524-MIDIDLGS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100885108` | `UMidiControllerPopup::Init(EDLG, short, short)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [524](../../../source-files/524-MIDIDLGS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:524` |
+| `0x100885430` | `UMidiControllerPopup::SetPopup(unsigned char)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [524](../../../source-files/524-MIDIDLGS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:524` |
+| `0x10088824c` | `UMidiControllerPopup::SetFromPopup()` | qualified function | `unknown_return_t` **slot** | none | [524](../../../source-files/524-MIDIDLGS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:524` |
+| `0x1008882b4` | `UMidiControllerPopup::SetFromEdit()` | qualified function | `unknown_return_t` **slot** | none | [524](../../../source-files/524-MIDIDLGS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:524` |
 
 <a id="header"></a>
 

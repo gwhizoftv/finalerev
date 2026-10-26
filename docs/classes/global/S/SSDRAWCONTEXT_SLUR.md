@@ -1,10 +1,14 @@
 # `SSDRAWCONTEXT_SLUR`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 19, destructor 3, constructor 2, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 1,280 bytes (allocation) | `operator new(1280)` before its constructor |
 | Polymorphic | yes: vtable `0x1028f2830`, 4 slots in its first group | decoded vtable |
 | Base classes | `SSDRAWCONTEXT` (public) | typeinfo |
@@ -52,31 +56,31 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100477c34` | `SSDRAWCONTEXT_SLUR::SSDRAWCONTEXT_SLUR()` | constructor | none | none | [263](../../../source-files/263-MergerReportDialog.cpp.md) |
-| `0x1004bcf14` | `SSDRAWCONTEXT_SLUR::SSDRAWCONTEXT_SLUR(SMARTDIR, SLUR_CONNECT_IDX, SLUR_CONNECT_IDX)` | constructor | none | `a1`, `a2`, `a3` **slots** | [277](../../../source-files/277-MIDIEDIT.CPP.md) |
-| `0x1005adf28` | `SSDRAWCONTEXT_SLUR::BuildSlurDrawContext(CALCSLURSTATE const&, SMARTDIR)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [326](../../../source-files/326-MarkupTagMap.cpp.md) |
-| `0x1005adff0` | `SSDRAWCONTEXT_SLUR::SlurCtxt_Tablature()` | method | `unknown_return_t` **slot** | none | [326](../../../source-files/326-MarkupTagMap.cpp.md) |
-| `0x1005ae0bc` | `SSDRAWCONTEXT_SLUR::SlurCtxt_UpstemGraceToDownstem(CALCSLURSTATE const&, SMARTDIR)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [326](../../../source-files/326-MarkupTagMap.cpp.md) |
-| `0x1005ae130` | `SSDRAWCONTEXT_SLUR::SlurCtxt_UpstemGraceToUpstem(CALCSLURSTATE const&, SMARTDIR)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [326](../../../source-files/326-MarkupTagMap.cpp.md) |
-| `0x1005ae1b4` | `SSDRAWCONTEXT_SLUR::SlurCtxt_DownstemGraceToDownstem(CALCSLURSTATE const&, SMARTDIR)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [326](../../../source-files/326-MarkupTagMap.cpp.md) |
-| `0x1005ae234` | `SSDRAWCONTEXT_SLUR::SlurCtxt_UpstemLayer(CALCSLURSTATE const&, SMARTDIR)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [326](../../../source-files/326-MarkupTagMap.cpp.md) |
-| `0x1005ae32c` | `SSDRAWCONTEXT_SLUR::SlurCtxt_DownstemLayer(CALCSLURSTATE const&, SMARTDIR)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [326](../../../source-files/326-MarkupTagMap.cpp.md) |
-| `0x1005ae420` | `SSDRAWCONTEXT_SLUR::SlurCtxt_MixedStems(CALCSLURSTATE const&, SMARTDIR)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [326](../../../source-files/326-MarkupTagMap.cpp.md) |
-| `0x1005ae53c` | `SSDRAWCONTEXT_SLUR::SlurCtxt_Default(CALCSLURSTATE const&, SMARTDIR)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [326](../../../source-files/326-MarkupTagMap.cpp.md) |
-| `0x1005ae944` | `SSDRAWCONTEXT_SLUR::CalcSlurDrawContext(SMARTDIR, SmartShape const&, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [326](../../../source-files/326-MarkupTagMap.cpp.md) |
-| `0x1005af0a0` | `SSDRAWCONTEXT_SLUR::AddBoundRect(BoundRectType, Efix32BoundRect const&, STAFF_ASPECT const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [326](../../../source-files/326-MarkupTagMap.cpp.md) |
-| `0x1005af558` | `SSDRAWCONTEXT_SLUR::FilterPointList(EPOINT const&, EPOINT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [326](../../../source-files/326-MarkupTagMap.cpp.md) |
-| `0x1005af8d4` | `SSDRAWCONTEXT_SLUR::FindControlPoints(FBezier&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [326](../../../source-files/326-MarkupTagMap.cpp.md) |
-| `0x1005af96c` | `SSDRAWCONTEXT_SLUR::GenerateCtrlPoints(int, int, EPOINT const*, FBezier&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [326](../../../source-files/326-MarkupTagMap.cpp.md) |
-| `0x1005affb4` | `SSDRAWCONTEXT_SLUR::SmartShapeAdjContext(SS_CONTEXT&, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [326](../../../source-files/326-MarkupTagMap.cpp.md) |
-| `0x1005b00b8` | `SSDRAWCONTEXT_SLUR::AdjustSlurAngle(FBezier&, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [326](../../../source-files/326-MarkupTagMap.cpp.md) |
-| `0x1005b0650` | `SSDRAWCONTEXT_SLUR::ApplyStretch(FBezier&, EPOINT const*, int, int, FinVector<DPOINT>&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [326](../../../source-files/326-MarkupTagMap.cpp.md) |
-| `0x1005b1068` | `SSDRAWCONTEXT_SLUR::ApplyLift(FBezier&, EPOINT const*, int, int, FinVector<DPOINT>&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [326](../../../source-files/326-MarkupTagMap.cpp.md) |
-| `0x1005b18c0` | `SSDRAWCONTEXT_SLUR::~SSDRAWCONTEXT_SLUR()` | destructor | none | none | [326](../../../source-files/326-MarkupTagMap.cpp.md) |
-| `0x1005b18d8` | `SSDRAWCONTEXT_SLUR::Clear()` | method | `unknown_return_t` **slot** | none | [326](../../../source-files/326-MarkupTagMap.cpp.md) |
-| `0x1005b1de0` | `SSDRAWCONTEXT_SLUR::operator=(SSDRAWCONTEXT_SLUR const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [326](../../../source-files/326-MarkupTagMap.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100477c34` | `SSDRAWCONTEXT_SLUR::SSDRAWCONTEXT_SLUR()` | constructor | none | none | [263](../../../source-files/263-MergerReportDialog.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:263` |
+| `0x1004bcf14` | `SSDRAWCONTEXT_SLUR::SSDRAWCONTEXT_SLUR(SMARTDIR, SLUR_CONNECT_IDX, SLUR_CONNECT_IDX)` | constructor | none | `a1`, `a2`, `a3` **slots** | [277](../../../source-files/277-MIDIEDIT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:277` |
+| `0x1005adf28` | `SSDRAWCONTEXT_SLUR::BuildSlurDrawContext(CALCSLURSTATE const&, SMARTDIR)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [326](../../../source-files/326-MarkupTagMap.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:326` |
+| `0x1005adff0` | `SSDRAWCONTEXT_SLUR::SlurCtxt_Tablature()` | method | `unknown_return_t` **slot** | none | [326](../../../source-files/326-MarkupTagMap.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:326` |
+| `0x1005ae0bc` | `SSDRAWCONTEXT_SLUR::SlurCtxt_UpstemGraceToDownstem(CALCSLURSTATE const&, SMARTDIR)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [326](../../../source-files/326-MarkupTagMap.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:326` |
+| `0x1005ae130` | `SSDRAWCONTEXT_SLUR::SlurCtxt_UpstemGraceToUpstem(CALCSLURSTATE const&, SMARTDIR)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [326](../../../source-files/326-MarkupTagMap.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:326` |
+| `0x1005ae1b4` | `SSDRAWCONTEXT_SLUR::SlurCtxt_DownstemGraceToDownstem(CALCSLURSTATE const&, SMARTDIR)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [326](../../../source-files/326-MarkupTagMap.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:326` |
+| `0x1005ae234` | `SSDRAWCONTEXT_SLUR::SlurCtxt_UpstemLayer(CALCSLURSTATE const&, SMARTDIR)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [326](../../../source-files/326-MarkupTagMap.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:326` |
+| `0x1005ae32c` | `SSDRAWCONTEXT_SLUR::SlurCtxt_DownstemLayer(CALCSLURSTATE const&, SMARTDIR)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [326](../../../source-files/326-MarkupTagMap.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:326` |
+| `0x1005ae420` | `SSDRAWCONTEXT_SLUR::SlurCtxt_MixedStems(CALCSLURSTATE const&, SMARTDIR)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [326](../../../source-files/326-MarkupTagMap.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:326` |
+| `0x1005ae53c` | `SSDRAWCONTEXT_SLUR::SlurCtxt_Default(CALCSLURSTATE const&, SMARTDIR)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [326](../../../source-files/326-MarkupTagMap.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:326` |
+| `0x1005ae944` | `SSDRAWCONTEXT_SLUR::CalcSlurDrawContext(SMARTDIR, SmartShape const&, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [326](../../../source-files/326-MarkupTagMap.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:326` |
+| `0x1005af0a0` | `SSDRAWCONTEXT_SLUR::AddBoundRect(BoundRectType, Efix32BoundRect const&, STAFF_ASPECT const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [326](../../../source-files/326-MarkupTagMap.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:326` |
+| `0x1005af558` | `SSDRAWCONTEXT_SLUR::FilterPointList(EPOINT const&, EPOINT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [326](../../../source-files/326-MarkupTagMap.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:326` |
+| `0x1005af8d4` | `SSDRAWCONTEXT_SLUR::FindControlPoints(FBezier&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [326](../../../source-files/326-MarkupTagMap.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:326` |
+| `0x1005af96c` | `SSDRAWCONTEXT_SLUR::GenerateCtrlPoints(int, int, EPOINT const*, FBezier&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [326](../../../source-files/326-MarkupTagMap.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:326` |
+| `0x1005affb4` | `SSDRAWCONTEXT_SLUR::SmartShapeAdjContext(SS_CONTEXT&, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [326](../../../source-files/326-MarkupTagMap.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:326` |
+| `0x1005b00b8` | `SSDRAWCONTEXT_SLUR::AdjustSlurAngle(FBezier&, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [326](../../../source-files/326-MarkupTagMap.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:326` |
+| `0x1005b0650` | `SSDRAWCONTEXT_SLUR::ApplyStretch(FBezier&, EPOINT const*, int, int, FinVector<DPOINT>&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [326](../../../source-files/326-MarkupTagMap.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:326` |
+| `0x1005b1068` | `SSDRAWCONTEXT_SLUR::ApplyLift(FBezier&, EPOINT const*, int, int, FinVector<DPOINT>&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [326](../../../source-files/326-MarkupTagMap.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:326` |
+| `0x1005b18c0` | `SSDRAWCONTEXT_SLUR::~SSDRAWCONTEXT_SLUR()` | destructor | none | none | [326](../../../source-files/326-MarkupTagMap.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:326` |
+| `0x1005b18d8` | `SSDRAWCONTEXT_SLUR::Clear()` | method | `unknown_return_t` **slot** | none | [326](../../../source-files/326-MarkupTagMap.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:326` |
+| `0x1005b1de0` | `SSDRAWCONTEXT_SLUR::operator=(SSDRAWCONTEXT_SLUR const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [326](../../../source-files/326-MarkupTagMap.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:326` |
 
 <a id="header"></a>
 

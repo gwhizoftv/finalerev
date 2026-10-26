@@ -1,5 +1,7 @@
 # dtailtag.cpp
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 428 of 635 · previous: [FDLGUTIL.CPP](427-FDLGUTIL.CPP.md) · next: [JuceAudioRecorder.cpp](429-JuceAudioRecorder.cpp.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 21 (21 names) |
 | Static initializer | `__GLOBAL__sub_I_dtailtag.cpp` at `0x10072624c`, 60 bytes |
 | Types | static initializer 1, constructor 2, destructor 1, method 9, namespace function 8 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 21 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 16, file-local 5 |
 | Main owners | `ahLibFConv::MMFile` 10, `edb` 8, `edb::FinaleCheckOldDetailTagsTest` 2, (unqualified) 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
@@ -22,29 +26,29 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x100725690` | 56 | constructor | hidden | `ahLibFConv::MMFile::MMFile(ahLibFConv::ahFile&)` | none (constructor) | 1. `ahLibFConv::ahFile&` |
-| `0x1007256c8` | 48 | destructor | hidden | `ahLibFConv::MMFile::~MMFile()` | none (destructor) | none |
-| `0x1007256f8` | 248 | method | hidden | `ahLibFConv::MMFile::CreateChunk(ahLibFConv::MMFILEHDR*, int)` | — | 1. `ahLibFConv::MMFILEHDR*`<br>2. `int` |
-| `0x1007257f0` | 56 | method | hidden | `ahLibFConv::MMFile::GetPos()` | — | none |
-| `0x100725828` | 284 | method | hidden | `ahLibFConv::MMFile::Ascend(ahLibFConv::MMFILEHDR*, int)` | — | 1. `ahLibFConv::MMFILEHDR*`<br>2. `int` |
-| `0x100725944` | 120 | method | hidden | `ahLibFConv::MMFile::BufferRead(ahLibFConv::MMFILEHDR*)` | — | 1. `ahLibFConv::MMFILEHDR*` |
-| `0x1007259bc` | 124 | method | hidden | `ahLibFConv::MMFile::SetPos(int)` | — | 1. `int` |
-| `0x100725a38` | 592 | method | hidden | `ahLibFConv::MMFile::Descend(ahLibFConv::MMFILEHDR*, ahLibFConv::MMFILEHDR*, int)` | — | 1. `ahLibFConv::MMFILEHDR*`<br>2. `ahLibFConv::MMFILEHDR*`<br>3. `int` |
-| `0x100725c88` | 136 | method | hidden | `ahLibFConv::MMFile::Read(void*, int)` | — | 1. `void*`<br>2. `int` |
-| `0x100725d10` | 8 | method | hidden | `ahLibFConv::MMFile::Write(void const*, int)` | — | 1. `void const*`<br>2. `int` |
-| `0x100725d18` | 212 | namespace function | hidden | `edb::OldToNewDetailTag(short, bool)` | — | 1. `short`<br>2. `bool` |
-| `0x100725dec` | 132 | namespace function | file-local | `edb::InitDetailTagLists()` | — | none |
-| `0x100725e70` | 16 | namespace function | file-local | `edb::OldNewSearchFunc(void const*, void const*, void const*)` | — | 1. `void const*`<br>2. `void const*`<br>3. `void const*` |
-| `0x100725e80` | 156 | namespace function | hidden | `edb::GetOldDetailTag(int)` | — | 1. `int` |
-| `0x100725f1c` | 116 | namespace function | hidden | `edb::GetOldDetailTagCount()` | — | none |
-| `0x100725f90` | 156 | namespace function | hidden | `edb::NewToOldDetailTag(short, bool)` | — | 1. `short`<br>2. `bool` |
-| `0x10072602c` | 404 | method | hidden | `edb::FinaleCheckOldDetailTagsTest::run(TestResult&)` | — | 1. `TestResult&` |
-| `0x1007261c0` | 16 | namespace function | file-local | `edb::OldNewCmpFunc(void const*, void const*)` | — | 1. `void const*`<br>2. `void const*` |
-| `0x1007261d0` | 16 | namespace function | file-local | `edb::NewOldCmpFunc(void const*, void const*)` | — | 1. `void const*`<br>2. `void const*` |
-| `0x1007261e0` | 108 | constructor | hidden | `edb::FinaleCheckOldDetailTagsTest::FinaleCheckOldDetailTagsTest()` | none (constructor) | none |
-| `0x10072624c` | 60 | static initializer | file-local | `__GLOBAL__sub_I_dtailtag.cpp` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x100725690` | 56 | constructor | hidden | `ahLibFConv::MMFile::MMFile(ahLibFConv::ahFile&)` | none (constructor) | 1. `ahLibFConv::ahFile&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:428` |
+| `0x1007256c8` | 48 | destructor | hidden | `ahLibFConv::MMFile::~MMFile()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:428` |
+| `0x1007256f8` | 248 | method | hidden | `ahLibFConv::MMFile::CreateChunk(ahLibFConv::MMFILEHDR*, int)` | — | 1. `ahLibFConv::MMFILEHDR*`<br>2. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:428` |
+| `0x1007257f0` | 56 | method | hidden | `ahLibFConv::MMFile::GetPos()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:428` |
+| `0x100725828` | 284 | method | hidden | `ahLibFConv::MMFile::Ascend(ahLibFConv::MMFILEHDR*, int)` | — | 1. `ahLibFConv::MMFILEHDR*`<br>2. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:428` |
+| `0x100725944` | 120 | method | hidden | `ahLibFConv::MMFile::BufferRead(ahLibFConv::MMFILEHDR*)` | — | 1. `ahLibFConv::MMFILEHDR*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:428` |
+| `0x1007259bc` | 124 | method | hidden | `ahLibFConv::MMFile::SetPos(int)` | — | 1. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:428` |
+| `0x100725a38` | 592 | method | hidden | `ahLibFConv::MMFile::Descend(ahLibFConv::MMFILEHDR*, ahLibFConv::MMFILEHDR*, int)` | — | 1. `ahLibFConv::MMFILEHDR*`<br>2. `ahLibFConv::MMFILEHDR*`<br>3. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:428` |
+| `0x100725c88` | 136 | method | hidden | `ahLibFConv::MMFile::Read(void*, int)` | — | 1. `void*`<br>2. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:428` |
+| `0x100725d10` | 8 | method | hidden | `ahLibFConv::MMFile::Write(void const*, int)` | — | 1. `void const*`<br>2. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:428` |
+| `0x100725d18` | 212 | namespace function | hidden | `edb::OldToNewDetailTag(short, bool)` | — | 1. `short`<br>2. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:428` |
+| `0x100725dec` | 132 | namespace function | file-local | `edb::InitDetailTagLists()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:428` |
+| `0x100725e70` | 16 | namespace function | file-local | `edb::OldNewSearchFunc(void const*, void const*, void const*)` | — | 1. `void const*`<br>2. `void const*`<br>3. `void const*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:428` |
+| `0x100725e80` | 156 | namespace function | hidden | `edb::GetOldDetailTag(int)` | — | 1. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:428` |
+| `0x100725f1c` | 116 | namespace function | hidden | `edb::GetOldDetailTagCount()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:428` |
+| `0x100725f90` | 156 | namespace function | hidden | `edb::NewToOldDetailTag(short, bool)` | — | 1. `short`<br>2. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:428` |
+| `0x10072602c` | 404 | method | hidden | `edb::FinaleCheckOldDetailTagsTest::run(TestResult&)` | — | 1. `TestResult&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:428` |
+| `0x1007261c0` | 16 | namespace function | file-local | `edb::OldNewCmpFunc(void const*, void const*)` | — | 1. `void const*`<br>2. `void const*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:428` |
+| `0x1007261d0` | 16 | namespace function | file-local | `edb::NewOldCmpFunc(void const*, void const*)` | — | 1. `void const*`<br>2. `void const*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:428` |
+| `0x1007261e0` | 108 | constructor | hidden | `edb::FinaleCheckOldDetailTagsTest::FinaleCheckOldDetailTagsTest()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:428` |
+| `0x10072624c` | 60 | static initializer | file-local | `__GLOBAL__sub_I_dtailtag.cpp` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:428` |
 
 ## Data in binary order
 

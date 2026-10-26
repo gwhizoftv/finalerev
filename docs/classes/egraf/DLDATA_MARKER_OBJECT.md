@@ -1,10 +1,14 @@
 # `egraf::DLDATA_MARKER_OBJECT`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | destructor 4, method 3, constructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 56 bytes (at most) | `operator new(56)` before its constructor (smallest of 56, 64, 72: larger ones allocate derived objects) |
 | Polymorphic | yes: vtable `0x1028fed08`, 7 slots in its first group | decoded vtable |
 | Base classes | `egraf::DLDATA` (public) | typeinfo |
@@ -41,16 +45,16 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10013ab50` | `egraf::DLDATA_MARKER_OBJECT::OffsetObject(double, double)` | destructor | none | `a1`, `a2` **slots** | [72](../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10013ab50` | `egraf::DLDATA_MARKER_OBJECT::PlayObject(egraf::EGraphicsContextHard&) const` | destructor | none | `a1` **slots** | [72](../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10013ab50` | `egraf::DLDATA_MARKER_OBJECT::~DLDATA_MARKER_OBJECT()` | destructor | none | none | [72](../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x1004df348` | `egraf::DLDATA_MARKER_OBJECT::FindMarkerObjectInfo(egraf::DISPLIST const&, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [287](../../source-files/287-FRETEDITDLG.CPP.md) |
-| `0x10079c33c` | `egraf::DLDATA_MARKER_OBJECT::DLDATA_MARKER_OBJECT(egraf::DispListInstruction)` | constructor | none | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x10079d3e0` | `egraf::DLDATA_MARKER_OBJECT::LogDispListInfo(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x10079e7e4` | `egraf::DLDATA_MARKER_OBJECT::Clone() const` | method | `unknown_return_t` **slot** | none | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x10079f468` | `egraf::DLDATA_MARKER_OBJECT::DLDATA_MARKER_OBJECT(egraf::DLDATA_MARKER_OBJECT const&)` | constructor | none | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10013ab50` | `egraf::DLDATA_MARKER_OBJECT::OffsetObject(double, double)` | destructor | none | `a1`, `a2` **slots** | [72](../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../THIRD-PARTY.md#finale), [JUCE](../../THIRD-PARTY.md#juce), [TinyXML](../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x10013ab50` | `egraf::DLDATA_MARKER_OBJECT::PlayObject(egraf::EGraphicsContextHard&) const` | destructor | none | `a1` **slots** | [72](../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../THIRD-PARTY.md#finale), [JUCE](../../THIRD-PARTY.md#juce), [TinyXML](../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x10013ab50` | `egraf::DLDATA_MARKER_OBJECT::~DLDATA_MARKER_OBJECT()` | destructor | none | none | [72](../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../THIRD-PARTY.md#finale), [JUCE](../../THIRD-PARTY.md#juce), [TinyXML](../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x1004df348` | `egraf::DLDATA_MARKER_OBJECT::FindMarkerObjectInfo(egraf::DISPLIST const&, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [287](../../source-files/287-FRETEDITDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale), [JUCE](../../THIRD-PARTY.md#juce), [TinyXML](../../THIRD-PARTY.md#tinyxml) | `juce-corroborated-definition; tinyxml-corroborated-definition; range-inference:287; folded/shared-origins` |
+| `0x10079c33c` | `egraf::DLDATA_MARKER_OBJECT::DLDATA_MARKER_OBJECT(egraf::DispListInstruction)` | constructor | none | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x10079d3e0` | `egraf::DLDATA_MARKER_OBJECT::LogDispListInfo(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x10079e7e4` | `egraf::DLDATA_MARKER_OBJECT::Clone() const` | method | `unknown_return_t` **slot** | none | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x10079f468` | `egraf::DLDATA_MARKER_OBJECT::DLDATA_MARKER_OBJECT(egraf::DLDATA_MARKER_OBJECT const&)` | constructor | none | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
 
 <a id="header"></a>
 

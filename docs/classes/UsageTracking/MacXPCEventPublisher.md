@@ -1,10 +1,14 @@
 # `UsageTracking::MacXPCEventPublisher`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 11, constructor 2, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028d3880`, 10 slots in its first group | decoded vtable |
 | Base classes | `UsageTracking::IEventPublisher` (public) | typeinfo |
@@ -33,21 +37,21 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10013ad9c` | `UsageTracking::MacXPCEventPublisher::MacXPCEventPublisher()` | constructor | none | none | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) |
-| `0x10013aec0` | `UsageTracking::MacXPCEventPublisher::~MacXPCEventPublisher()` | destructor | none | none | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) |
-| `0x10013af20` | `UsageTracking::MacXPCEventPublisher::PublishEvent(UsageTracking::Event const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) |
-| `0x10013af98` | `UsageTracking::MacXPCEventPublisher::SetupLoggerType(XPCEvent&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) |
-| `0x10013b00c` | `UsageTracking::MacXPCEventPublisher::SetupNameAndCategory(UsageTracking::Event const&, XPCEvent&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) |
-| `0x10013b104` | `UsageTracking::MacXPCEventPublisher::SetupEventType(XPCEvent&, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) |
-| `0x10013b17c` | `UsageTracking::MacXPCEventPublisher::PublishEventValue(UsageTracking::Event const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) |
-| `0x10013b258` | `UsageTracking::MacXPCEventPublisher::PublishEventStart(UsageTracking::Event const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) |
-| `0x10013b2d0` | `UsageTracking::MacXPCEventPublisher::PublishEventStop(UsageTracking::Event const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) |
-| `0x10013b348` | `UsageTracking::MacXPCEventPublisher::PublishEventCancel(UsageTracking::Event const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) |
-| `0x10013b3c0` | `UsageTracking::MacXPCEventPublisher::PublishException(UsageTracking::UsageTrackingException const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) |
-| `0x10013b4f8` | `UsageTracking::MacXPCEventPublisher::Initialize(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) |
-| `0x10013b5fc` | `UsageTracking::MacXPCEventPublisher::Teardown()` | method | `unknown_return_t` **slot** | none | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10013ad9c` | `UsageTracking::MacXPCEventPublisher::MacXPCEventPublisher()` | constructor | none | none | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `debug-map:MacXPCEventPublisher.cpp; range-inference:73` |
+| `0x10013aec0` | `UsageTracking::MacXPCEventPublisher::~MacXPCEventPublisher()` | destructor | none | none | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `debug-map:MacXPCEventPublisher.cpp; range-inference:73` |
+| `0x10013af20` | `UsageTracking::MacXPCEventPublisher::PublishEvent(UsageTracking::Event const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `debug-map:MacXPCEventPublisher.cpp; range-inference:73` |
+| `0x10013af98` | `UsageTracking::MacXPCEventPublisher::SetupLoggerType(XPCEvent&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `debug-map:MacXPCEventPublisher.cpp; range-inference:73` |
+| `0x10013b00c` | `UsageTracking::MacXPCEventPublisher::SetupNameAndCategory(UsageTracking::Event const&, XPCEvent&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `debug-map:MacXPCEventPublisher.cpp; range-inference:73` |
+| `0x10013b104` | `UsageTracking::MacXPCEventPublisher::SetupEventType(XPCEvent&, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `debug-map:MacXPCEventPublisher.cpp; range-inference:73` |
+| `0x10013b17c` | `UsageTracking::MacXPCEventPublisher::PublishEventValue(UsageTracking::Event const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `debug-map:MacXPCEventPublisher.cpp; range-inference:73` |
+| `0x10013b258` | `UsageTracking::MacXPCEventPublisher::PublishEventStart(UsageTracking::Event const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `debug-map:MacXPCEventPublisher.cpp; range-inference:73` |
+| `0x10013b2d0` | `UsageTracking::MacXPCEventPublisher::PublishEventStop(UsageTracking::Event const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `debug-map:MacXPCEventPublisher.cpp; range-inference:73` |
+| `0x10013b348` | `UsageTracking::MacXPCEventPublisher::PublishEventCancel(UsageTracking::Event const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `debug-map:MacXPCEventPublisher.cpp; range-inference:73` |
+| `0x10013b3c0` | `UsageTracking::MacXPCEventPublisher::PublishException(UsageTracking::UsageTrackingException const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `debug-map:MacXPCEventPublisher.cpp; range-inference:73` |
+| `0x10013b4f8` | `UsageTracking::MacXPCEventPublisher::Initialize(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `debug-map:MacXPCEventPublisher.cpp; range-inference:73` |
+| `0x10013b5fc` | `UsageTracking::MacXPCEventPublisher::Teardown()` | method | `unknown_return_t` **slot** | none | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `debug-map:MacXPCEventPublisher.cpp; range-inference:73` |
 
 <a id="header"></a>
 

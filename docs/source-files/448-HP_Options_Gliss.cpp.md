@@ -1,5 +1,7 @@
 # HP_Options_Gliss.cpp
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 448 of 635 · previous: [CrossChordMarkup.cpp](447-CrossChordMarkup.cpp.md) · next: [DYDMPDLG.CPP](449-DYDMPDLG.CPP.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 16 (16 names) |
 | Static initializer | `__GLOBAL__sub_I_HP_Options_Gliss.cpp` at `0x100775de4`, 536 bytes |
 | Types | static initializer 1, namespace function 2, Objective-C method 13 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 16 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 1, file-local 15 |
 | Main owners | `HP_Gliss_Tab_Controller` 13, `escrb` 2, (unqualified) 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
@@ -24,24 +28,24 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x1007750c0` | 2,324 | namespace function | hidden | `escrb::ChopCheck(int, int, int, TIMESIG const&, bool, escrb::TranscribeEventType)` | — | 1. `int`<br>2. `int`<br>3. `int`<br>4. `TIMESIG const&` (layout: [TIMESIG](record-layouts.md#layout-TIMESIG))<br>5. `bool`<br>6. `escrb::TranscribeEventType` |
-| `0x1007759d4` | 180 | namespace function | file-local | `escrb::isSoftEvenBeat(short, int, int, TIMESIG const&, escrb::TranscribeEventType)` | — | 1. `short`<br>2. `int`<br>3. `int`<br>4. `TIMESIG const&` (layout: [TIMESIG](record-layouts.md#layout-TIMESIG))<br>5. `escrb::TranscribeEventType` |
-| `0x100775a88` | 64 | Objective-C method | file-local | `-[HP_Gliss_Tab_Controller init]` | `id` | none |
-| `0x100775ac8` | 144 | Objective-C method | file-local | `-[HP_Gliss_Tab_Controller dealloc]` | `void` | none |
-| `0x100775b58` | 220 | Objective-C method | file-local | `-[HP_Gliss_Tab_Controller SetPrefs:]` | `void` | SetPrefs: `void *` |
-| `0x100775c34` | 136 | Objective-C method | file-local | `-[HP_Gliss_Tab_Controller LockPref:]` | `void` | LockPref: `bool` |
-| `0x100775cbc` | 184 | Objective-C method | file-local | `-[HP_Gliss_Tab_Controller UpdatePref]` | `void` | none |
-| `0x100775d74` | 16 | Objective-C method | file-local | `-[HP_Gliss_Tab_Controller glissTypeButton]` | `id` | none |
-| `0x100775d84` | 12 | Objective-C method | file-local | `-[HP_Gliss_Tab_Controller setGlissTypeButton:]` | `void` | setGlissTypeButton: `id` |
-| `0x100775d90` | 16 | Objective-C method | file-local | `-[HP_Gliss_Tab_Controller glissCurveButton]` | `id` | none |
-| `0x100775da0` | 12 | Objective-C method | file-local | `-[HP_Gliss_Tab_Controller setGlissCurveButton:]` | `void` | setGlissCurveButton: `id` |
-| `0x100775dac` | 16 | Objective-C method | file-local | `-[HP_Gliss_Tab_Controller glissMaxButton]` | `id` | none |
-| `0x100775dbc` | 12 | Objective-C method | file-local | `-[HP_Gliss_Tab_Controller setGlissMaxButton:]` | `void` | setGlissMaxButton: `id` |
-| `0x100775dc8` | 16 | Objective-C method | file-local | `-[HP_Gliss_Tab_Controller delayButton]` | `id` | none |
-| `0x100775dd8` | 12 | Objective-C method | file-local | `-[HP_Gliss_Tab_Controller setDelayButton:]` | `void` | setDelayButton: `id` |
-| `0x100775de4` | 536 | static initializer | file-local | `__GLOBAL__sub_I_HP_Options_Gliss.cpp` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1007750c0` | 2,324 | namespace function | hidden | `escrb::ChopCheck(int, int, int, TIMESIG const&, bool, escrb::TranscribeEventType)` | — | 1. `int`<br>2. `int`<br>3. `int`<br>4. `TIMESIG const&` (layout: [TIMESIG](record-layouts.md#layout-TIMESIG))<br>5. `bool`<br>6. `escrb::TranscribeEventType` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:448` |
+| `0x1007759d4` | 180 | namespace function | file-local | `escrb::isSoftEvenBeat(short, int, int, TIMESIG const&, escrb::TranscribeEventType)` | — | 1. `short`<br>2. `int`<br>3. `int`<br>4. `TIMESIG const&` (layout: [TIMESIG](record-layouts.md#layout-TIMESIG))<br>5. `escrb::TranscribeEventType` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:448` |
+| `0x100775a88` | 64 | Objective-C method | file-local | `-[HP_Gliss_Tab_Controller init]` | `id` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:448` |
+| `0x100775ac8` | 144 | Objective-C method | file-local | `-[HP_Gliss_Tab_Controller dealloc]` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:448` |
+| `0x100775b58` | 220 | Objective-C method | file-local | `-[HP_Gliss_Tab_Controller SetPrefs:]` | `void` | SetPrefs: `void *` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:448` |
+| `0x100775c34` | 136 | Objective-C method | file-local | `-[HP_Gliss_Tab_Controller LockPref:]` | `void` | LockPref: `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:448` |
+| `0x100775cbc` | 184 | Objective-C method | file-local | `-[HP_Gliss_Tab_Controller UpdatePref]` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:448` |
+| `0x100775d74` | 16 | Objective-C method | file-local | `-[HP_Gliss_Tab_Controller glissTypeButton]` | `id` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:448` |
+| `0x100775d84` | 12 | Objective-C method | file-local | `-[HP_Gliss_Tab_Controller setGlissTypeButton:]` | `void` | setGlissTypeButton: `id` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:448` |
+| `0x100775d90` | 16 | Objective-C method | file-local | `-[HP_Gliss_Tab_Controller glissCurveButton]` | `id` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:448` |
+| `0x100775da0` | 12 | Objective-C method | file-local | `-[HP_Gliss_Tab_Controller setGlissCurveButton:]` | `void` | setGlissCurveButton: `id` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:448` |
+| `0x100775dac` | 16 | Objective-C method | file-local | `-[HP_Gliss_Tab_Controller glissMaxButton]` | `id` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:448` |
+| `0x100775dbc` | 12 | Objective-C method | file-local | `-[HP_Gliss_Tab_Controller setGlissMaxButton:]` | `void` | setGlissMaxButton: `id` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:448` |
+| `0x100775dc8` | 16 | Objective-C method | file-local | `-[HP_Gliss_Tab_Controller delayButton]` | `id` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:448` |
+| `0x100775dd8` | 12 | Objective-C method | file-local | `-[HP_Gliss_Tab_Controller setDelayButton:]` | `void` | setDelayButton: `id` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:448` |
+| `0x100775de4` | 536 | static initializer | file-local | `__GLOBAL__sub_I_HP_Options_Gliss.cpp` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:448` |
 
 ## Data in binary order
 

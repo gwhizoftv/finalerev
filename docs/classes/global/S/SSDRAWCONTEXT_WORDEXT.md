@@ -1,10 +1,14 @@
 # `SSDRAWCONTEXT_WORDEXT`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 3, destructor 2, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 28 bytes | |
 | Polymorphic | yes: vtable `0x1028ead30`, 4 slots in its first group | decoded vtable |
 | Base classes | `SSDRAWCONTEXT` (public) | typeinfo |
@@ -34,13 +38,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100467b7c` | `SSDRAWCONTEXT_WORDEXT::SmartShapeAdjContext(SS_CONTEXT&, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) |
-| `0x1004700dc` | `SSDRAWCONTEXT_WORDEXT::CalcWordExtDrawContext(SmartShape const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) |
-| `0x100477288` | `SSDRAWCONTEXT_WORDEXT::~SSDRAWCONTEXT_WORDEXT()` | destructor | none | none | [263](../../../source-files/263-MergerReportDialog.cpp.md) |
-| `0x1004772e8` | `SSDRAWCONTEXT_WORDEXT::Clear()` | method | `unknown_return_t` **slot** | none | [263](../../../source-files/263-MergerReportDialog.cpp.md) |
-| `0x1004783a0` | `SSDRAWCONTEXT_WORDEXT::operator=(SSDRAWCONTEXT_WORDEXT const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100467b7c` | `SSDRAWCONTEXT_WORDEXT::SmartShapeAdjContext(SS_CONTEXT&, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:263` |
+| `0x1004700dc` | `SSDRAWCONTEXT_WORDEXT::CalcWordExtDrawContext(SmartShape const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:263` |
+| `0x100477288` | `SSDRAWCONTEXT_WORDEXT::~SSDRAWCONTEXT_WORDEXT()` | destructor | none | none | [263](../../../source-files/263-MergerReportDialog.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:263` |
+| `0x1004772e8` | `SSDRAWCONTEXT_WORDEXT::Clear()` | method | `unknown_return_t` **slot** | none | [263](../../../source-files/263-MergerReportDialog.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:263` |
+| `0x1004783a0` | `SSDRAWCONTEXT_WORDEXT::operator=(SSDRAWCONTEXT_WORDEXT const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:263` |
 
 <a id="header"></a>
 

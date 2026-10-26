@@ -1,10 +1,14 @@
 # `fcdlg::SetupWizardTemplate`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 28, destructor 3, constructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 352 bytes | |
 | Polymorphic | yes: vtable `0x1028e5dc0`, 84 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCWizardPage` (public) | typeinfo |
@@ -122,38 +126,38 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1003926a4` | `fcdlg::SetupWizardTemplate::SetupWizardTemplate(FinINIFile const&, FinINIFile&, DirectoryContentsList*)` | constructor | none | `a1`, `a2`, `a3` **slots** | [211](../../source-files/211-SetupWizardTemplate.cpp.md) |
-| `0x1003927f4` | `fcdlg::SetupWizardTemplate::~SetupWizardTemplate()` | destructor | none | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) |
-| `0x10039288c` | `fcdlg::SetupWizardTemplate::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [211](../../source-files/211-SetupWizardTemplate.cpp.md) |
-| `0x100392890` | `fcdlg::SetupWizardTemplate::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) |
-| `0x1003928c8` | `fcdlg::SetupWizardTemplate::InitPageControls()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) |
-| `0x100392a10` | `fcdlg::SetupWizardTemplate::InitDocStyleList()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) |
-| `0x100392a9c` | `fcdlg::SetupWizardTemplate::OnSetActive()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) |
-| `0x100392b58` | `fcdlg::SetupWizardTemplate::InitEnsembleList()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) |
-| `0x100392cf0` | `fcdlg::SetupWizardTemplate::OnSelchangeDocStyle()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) |
-| `0x100392d74` | `fcdlg::SetupWizardTemplate::OnKillActive()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) |
-| `0x100392e38` | `fcdlg::SetupWizardTemplate::GetDocStyleRelativePath() const` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) |
-| `0x100392eb4` | `fcdlg::SetupWizardTemplate::GetDocStyleAbsolutePath() const` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) |
-| `0x100392fa8` | `fcdlg::SetupWizardTemplate::OnWizardNext()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) |
-| `0x100392ff8` | `fcdlg::SetupWizardTemplate::GetSelectedDocumentStyle() const` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) |
-| `0x100393074` | `fcdlg::SetupWizardTemplate::LoadEnsembleData()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) |
-| `0x10039324c` | `fcdlg::SetupWizardTemplate::ResetSelectedEnsemble()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) |
-| `0x100393348` | `fcdlg::SetupWizardTemplate::OnSelchangeEnsemble()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) |
-| `0x100393460` | `fcdlg::SetupWizardTemplate::UpdatePartPageRadios(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [211](../../source-files/211-SetupWizardTemplate.cpp.md) |
-| `0x1003934cc` | `fcdlg::SetupWizardTemplate::UpdateScorePageRadios(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [211](../../source-files/211-SetupWizardTemplate.cpp.md) |
-| `0x100393538` | `fcdlg::SetupWizardTemplate::OnDeleteEnsembleClicked()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) |
-| `0x10039367c` | `fcdlg::SetupWizardTemplate::GetEnsembleDocStyle() const` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) |
-| `0x100393760` | `fcdlg::SetupWizardTemplate::SaveEnsembleDocStyle(FinUString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [211](../../source-files/211-SetupWizardTemplate.cpp.md) |
-| `0x100393838` | `fcdlg::SetupWizardTemplate::SetShowAsterisk(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [211](../../source-files/211-SetupWizardTemplate.cpp.md) |
-| `0x100393af8` | `fcdlg::SetupWizardTemplate::OnAssociateDocStyleClicked()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) |
-| `0x100393bb0` | `fcdlg::SetupWizardTemplate::UpdateAssociateButton()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) |
-| `0x100393c84` | `fcdlg::SetupWizardTemplate::UpdateForDocStyle(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [211](../../source-files/211-SetupWizardTemplate.cpp.md) |
-| `0x100393d70` | `fcdlg::SetupWizardTemplate::OpenDocStyleFile(bool*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [211](../../source-files/211-SetupWizardTemplate.cpp.md) |
-| `0x100393dd0` | `fcdlg::SetupWizardTemplate::SetPageControlValues()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) |
-| `0x100393e5c` | `fcdlg::SetupWizardTemplate::SetDocStyleDescription()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) |
-| `0x100393ec0` | `fcdlg::SetupWizardTemplate::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [211](../../source-files/211-SetupWizardTemplate.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1003926a4` | `fcdlg::SetupWizardTemplate::SetupWizardTemplate(FinINIFile const&, FinINIFile&, DirectoryContentsList*)` | constructor | none | `a1`, `a2`, `a3` **slots** | [211](../../source-files/211-SetupWizardTemplate.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:211` |
+| `0x1003927f4` | `fcdlg::SetupWizardTemplate::~SetupWizardTemplate()` | destructor | none | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:211` |
+| `0x10039288c` | `fcdlg::SetupWizardTemplate::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [211](../../source-files/211-SetupWizardTemplate.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:211` |
+| `0x100392890` | `fcdlg::SetupWizardTemplate::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:211` |
+| `0x1003928c8` | `fcdlg::SetupWizardTemplate::InitPageControls()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:211` |
+| `0x100392a10` | `fcdlg::SetupWizardTemplate::InitDocStyleList()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:211` |
+| `0x100392a9c` | `fcdlg::SetupWizardTemplate::OnSetActive()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:211` |
+| `0x100392b58` | `fcdlg::SetupWizardTemplate::InitEnsembleList()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:211` |
+| `0x100392cf0` | `fcdlg::SetupWizardTemplate::OnSelchangeDocStyle()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:211` |
+| `0x100392d74` | `fcdlg::SetupWizardTemplate::OnKillActive()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:211` |
+| `0x100392e38` | `fcdlg::SetupWizardTemplate::GetDocStyleRelativePath() const` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:211` |
+| `0x100392eb4` | `fcdlg::SetupWizardTemplate::GetDocStyleAbsolutePath() const` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:211` |
+| `0x100392fa8` | `fcdlg::SetupWizardTemplate::OnWizardNext()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:211` |
+| `0x100392ff8` | `fcdlg::SetupWizardTemplate::GetSelectedDocumentStyle() const` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:211` |
+| `0x100393074` | `fcdlg::SetupWizardTemplate::LoadEnsembleData()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:211` |
+| `0x10039324c` | `fcdlg::SetupWizardTemplate::ResetSelectedEnsemble()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:211` |
+| `0x100393348` | `fcdlg::SetupWizardTemplate::OnSelchangeEnsemble()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:211` |
+| `0x100393460` | `fcdlg::SetupWizardTemplate::UpdatePartPageRadios(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [211](../../source-files/211-SetupWizardTemplate.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:211` |
+| `0x1003934cc` | `fcdlg::SetupWizardTemplate::UpdateScorePageRadios(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [211](../../source-files/211-SetupWizardTemplate.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:211` |
+| `0x100393538` | `fcdlg::SetupWizardTemplate::OnDeleteEnsembleClicked()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:211` |
+| `0x10039367c` | `fcdlg::SetupWizardTemplate::GetEnsembleDocStyle() const` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:211` |
+| `0x100393760` | `fcdlg::SetupWizardTemplate::SaveEnsembleDocStyle(FinUString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [211](../../source-files/211-SetupWizardTemplate.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:211` |
+| `0x100393838` | `fcdlg::SetupWizardTemplate::SetShowAsterisk(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [211](../../source-files/211-SetupWizardTemplate.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:211` |
+| `0x100393af8` | `fcdlg::SetupWizardTemplate::OnAssociateDocStyleClicked()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:211` |
+| `0x100393bb0` | `fcdlg::SetupWizardTemplate::UpdateAssociateButton()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:211` |
+| `0x100393c84` | `fcdlg::SetupWizardTemplate::UpdateForDocStyle(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [211](../../source-files/211-SetupWizardTemplate.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:211` |
+| `0x100393d70` | `fcdlg::SetupWizardTemplate::OpenDocStyleFile(bool*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [211](../../source-files/211-SetupWizardTemplate.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:211` |
+| `0x100393dd0` | `fcdlg::SetupWizardTemplate::SetPageControlValues()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:211` |
+| `0x100393e5c` | `fcdlg::SetupWizardTemplate::SetDocStyleDescription()` | method | `unknown_return_t` **slot** | none | [211](../../source-files/211-SetupWizardTemplate.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:211` |
+| `0x100393ec0` | `fcdlg::SetupWizardTemplate::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [211](../../source-files/211-SetupWizardTemplate.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:211` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `FINREGION`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 66, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 32 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -27,75 +31,75 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10058dbec` | `FINREGION::SetEnigmaRegionByInst(unsigned short, short, short, int, short, short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x10058dce8` | `FINREGION::FINREGION(unsigned short, short, short, int, short, short, int)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x10058dd1c` | `FINREGION::GetStartPoint() const` | method | `unknown_return_t` **slot** | none | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x10058dd38` | `FINREGION::GetIUList() const` | method | `unknown_return_t` **slot** | none | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x10058dd40` | `FINREGION::GetStartSlot() const` | method | `unknown_return_t` **slot** | none | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x10058dd48` | `FINREGION::GetStartMeas() const` | method | `unknown_return_t` **slot** | none | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x10058dd50` | `FINREGION::GetStartEDU() const` | method | `unknown_return_t` **slot** | none | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x10058dd58` | `FINREGION::SetStartPoint(short, short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x10058dd68` | `FINREGION::GetEndPoint() const` | method | `unknown_return_t` **slot** | none | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x10058dd8c` | `FINREGION::GetEndSlot() const` | method | `unknown_return_t` **slot** | none | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x10058dd94` | `FINREGION::GetEndMeas() const` | method | `unknown_return_t` **slot** | none | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x10058dd9c` | `FINREGION::GetEndEDU() const` | method | `unknown_return_t` **slot** | none | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x10058dda4` | `FINREGION::SetEndPoint(short, short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x10058ddb4` | `FINREGION::GetStartSlotInIUList(unsigned short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x10058def8` | `FINREGION::SetIUList(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x10058df04` | `FINREGION::SetStartSlot(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x10058df0c` | `FINREGION::ConvertToMasterIUList(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x10058df98` | `FINREGION::ConvertToPageIUMasterIfNeeded()` | method | `unknown_return_t` **slot** | none | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x10058e0ec` | `FINREGION::IsEnigmaRegionValid(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x10058e1c4` | `FINREGION::IsEnigmaRegionEmpty() const` | method | `unknown_return_t` **slot** | none | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x10058e240` | `FINREGION::SetStartMeas(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x10058e248` | `FINREGION::SetStartEDU(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x10058e250` | `FINREGION::GetEndSlotInIUList(unsigned short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x10058e394` | `FINREGION::SetEndSlot(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x10058e39c` | `FINREGION::SetEndMeas(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x10058e3a4` | `FINREGION::SetEndEDU(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x10058e3ac` | `FINREGION::ExtendRight(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x10058e534` | `FINREGION::ExtendRightByOneEntry()` | method | `unknown_return_t` **slot** | none | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x10058e780` | `FINREGION::ContractFromRight(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x10058e7fc` | `FINREGION::ExtendLeft(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x10058e98c` | `FINREGION::ContractFromRightByOneEntry()` | method | `unknown_return_t` **slot** | none | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x10058ecc0` | `FINREGION::ExtendLeftByOneEntry()` | method | `unknown_return_t` **slot** | none | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x10058eec8` | `FINREGION::ContractFromLeft(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x10058ef50` | `FINREGION::ContractFromLeftByOneEntry()` | method | `unknown_return_t` **slot** | none | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x10058f118` | `FINREGION::ContractFromTop()` | method | `unknown_return_t` **slot** | none | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x10058f17c` | `FINREGION::ExtendDown(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x10058f1d8` | `FINREGION::ContractFromBottom()` | method | `unknown_return_t` **slot** | none | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x10058f264` | `FINREGION::ExtendMassSelect(TM_KEYDOWN_DATA const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x10058f5cc` | `FINREGION::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x10058f5f0` | `FINREGION::ConvertToEREGION(EREGION&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x10058f634` | `FINREGION::IsMusicPointInRegion(FINMUSICPOINT const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x10058f6c8` | `FINREGION::RegionIntersectsSlotRange(unsigned short, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x10058f93c` | `FINREGION::RegionIntersectsMeasRange(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x10058f990` | `FINREGION::NextMeasInRegion(FINMUSICPOINT const&, short&, short&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x10058fa5c` | `FINREGION::NextSlotInRegion(short, short, short, short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x10058fb00` | `FINREGION::GetIUStartEndDestSlots(FINMUSICPOINT const&, unsigned short&, short&, short&, unsigned short&, short&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x10058fb5c` | `FINREGION::GetStartEndSlots(short&, short&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x10058fbc0` | `FINREGION::GetIUStartEndSlots(unsigned short&, short&, short&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x10058fbd4` | `FINREGION::GetIUStartEndSlotsFromGIU(unsigned short&, short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x10058fc10` | `FINREGION::IntersectEnigmaRegion(FINREGION const&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x10058fca0` | `FINREGION::SetToStackSelection()` | method | `unknown_return_t` **slot** | none | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x10058fcdc` | `FINREGION::ForceFullMeasureSelection()` | method | `unknown_return_t` **slot** | none | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x10058fd44` | `FINREGION::GetTopInstrumentSlot() const` | method | `unknown_return_t` **slot** | none | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x10058fdfc` | `FINREGION::NormalizeMusicRegion()` | method | `unknown_return_t` **slot** | none | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x10058fec0` | `FINREGION::IsInRegion(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x10058ffd4` | `FINREGION::IsSlotMeasInRegion(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x1005901c4` | `FINREGION::SetRegionToEntireDocument(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x1005902b0` | `FINREGION::SetRegionToEntireDocument(unsigned short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x100590344` | `FINREGION::CalcRegionDuration() const` | method | `unknown_return_t` **slot** | none | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x100590370` | `FINREGION::CalcMusicRegion(FINMUSICPOINT const&, int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x100590498` | `FINREGION::AddToRegion(unsigned short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x100590528` | `FINREGION::AddToRegion(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x1005905b0` | `FINREGION::AddToRegion(FINREGION const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x1005908e0` | `FINREGION::IsFullMeasureSelection() const` | method | `unknown_return_t` **slot** | none | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x100590928` | `FINREGION::RemoveStudioOnlyStavesFromRegion(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x100590a3c` | `FINREGION::IsStackSelection() const` | method | `unknown_return_t` **slot** | none | [318](../../../source-files/318-eregion.cpp.md) |
-| `0x100590adc` | `FINREGION::IsStackSelection(FINMUSICPOINT const&, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [318](../../../source-files/318-eregion.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10058dbec` | `FINREGION::SetEnigmaRegionByInst(unsigned short, short, short, int, short, short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x10058dce8` | `FINREGION::FINREGION(unsigned short, short, short, int, short, short, int)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x10058dd1c` | `FINREGION::GetStartPoint() const` | method | `unknown_return_t` **slot** | none | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x10058dd38` | `FINREGION::GetIUList() const` | method | `unknown_return_t` **slot** | none | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x10058dd40` | `FINREGION::GetStartSlot() const` | method | `unknown_return_t` **slot** | none | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x10058dd48` | `FINREGION::GetStartMeas() const` | method | `unknown_return_t` **slot** | none | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x10058dd50` | `FINREGION::GetStartEDU() const` | method | `unknown_return_t` **slot** | none | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x10058dd58` | `FINREGION::SetStartPoint(short, short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x10058dd68` | `FINREGION::GetEndPoint() const` | method | `unknown_return_t` **slot** | none | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x10058dd8c` | `FINREGION::GetEndSlot() const` | method | `unknown_return_t` **slot** | none | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x10058dd94` | `FINREGION::GetEndMeas() const` | method | `unknown_return_t` **slot** | none | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x10058dd9c` | `FINREGION::GetEndEDU() const` | method | `unknown_return_t` **slot** | none | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x10058dda4` | `FINREGION::SetEndPoint(short, short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x10058ddb4` | `FINREGION::GetStartSlotInIUList(unsigned short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x10058def8` | `FINREGION::SetIUList(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x10058df04` | `FINREGION::SetStartSlot(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x10058df0c` | `FINREGION::ConvertToMasterIUList(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x10058df98` | `FINREGION::ConvertToPageIUMasterIfNeeded()` | method | `unknown_return_t` **slot** | none | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x10058e0ec` | `FINREGION::IsEnigmaRegionValid(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x10058e1c4` | `FINREGION::IsEnigmaRegionEmpty() const` | method | `unknown_return_t` **slot** | none | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x10058e240` | `FINREGION::SetStartMeas(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x10058e248` | `FINREGION::SetStartEDU(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x10058e250` | `FINREGION::GetEndSlotInIUList(unsigned short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x10058e394` | `FINREGION::SetEndSlot(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x10058e39c` | `FINREGION::SetEndMeas(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x10058e3a4` | `FINREGION::SetEndEDU(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x10058e3ac` | `FINREGION::ExtendRight(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x10058e534` | `FINREGION::ExtendRightByOneEntry()` | method | `unknown_return_t` **slot** | none | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x10058e780` | `FINREGION::ContractFromRight(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x10058e7fc` | `FINREGION::ExtendLeft(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x10058e98c` | `FINREGION::ContractFromRightByOneEntry()` | method | `unknown_return_t` **slot** | none | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x10058ecc0` | `FINREGION::ExtendLeftByOneEntry()` | method | `unknown_return_t` **slot** | none | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x10058eec8` | `FINREGION::ContractFromLeft(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x10058ef50` | `FINREGION::ContractFromLeftByOneEntry()` | method | `unknown_return_t` **slot** | none | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x10058f118` | `FINREGION::ContractFromTop()` | method | `unknown_return_t` **slot** | none | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x10058f17c` | `FINREGION::ExtendDown(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x10058f1d8` | `FINREGION::ContractFromBottom()` | method | `unknown_return_t` **slot** | none | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x10058f264` | `FINREGION::ExtendMassSelect(TM_KEYDOWN_DATA const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x10058f5cc` | `FINREGION::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x10058f5f0` | `FINREGION::ConvertToEREGION(EREGION&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x10058f634` | `FINREGION::IsMusicPointInRegion(FINMUSICPOINT const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x10058f6c8` | `FINREGION::RegionIntersectsSlotRange(unsigned short, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x10058f93c` | `FINREGION::RegionIntersectsMeasRange(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x10058f990` | `FINREGION::NextMeasInRegion(FINMUSICPOINT const&, short&, short&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x10058fa5c` | `FINREGION::NextSlotInRegion(short, short, short, short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x10058fb00` | `FINREGION::GetIUStartEndDestSlots(FINMUSICPOINT const&, unsigned short&, short&, short&, unsigned short&, short&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x10058fb5c` | `FINREGION::GetStartEndSlots(short&, short&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x10058fbc0` | `FINREGION::GetIUStartEndSlots(unsigned short&, short&, short&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x10058fbd4` | `FINREGION::GetIUStartEndSlotsFromGIU(unsigned short&, short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x10058fc10` | `FINREGION::IntersectEnigmaRegion(FINREGION const&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x10058fca0` | `FINREGION::SetToStackSelection()` | method | `unknown_return_t` **slot** | none | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x10058fcdc` | `FINREGION::ForceFullMeasureSelection()` | method | `unknown_return_t` **slot** | none | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x10058fd44` | `FINREGION::GetTopInstrumentSlot() const` | method | `unknown_return_t` **slot** | none | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x10058fdfc` | `FINREGION::NormalizeMusicRegion()` | method | `unknown_return_t` **slot** | none | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x10058fec0` | `FINREGION::IsInRegion(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x10058ffd4` | `FINREGION::IsSlotMeasInRegion(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x1005901c4` | `FINREGION::SetRegionToEntireDocument(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x1005902b0` | `FINREGION::SetRegionToEntireDocument(unsigned short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x100590344` | `FINREGION::CalcRegionDuration() const` | method | `unknown_return_t` **slot** | none | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x100590370` | `FINREGION::CalcMusicRegion(FINMUSICPOINT const&, int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x100590498` | `FINREGION::AddToRegion(unsigned short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x100590528` | `FINREGION::AddToRegion(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x1005905b0` | `FINREGION::AddToRegion(FINREGION const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x1005908e0` | `FINREGION::IsFullMeasureSelection() const` | method | `unknown_return_t` **slot** | none | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x100590928` | `FINREGION::RemoveStudioOnlyStavesFromRegion(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x100590a3c` | `FINREGION::IsStackSelection() const` | method | `unknown_return_t` **slot** | none | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
+| `0x100590adc` | `FINREGION::IsStackSelection(FINMUSICPOINT const&, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [318](../../../source-files/318-eregion.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:318` |
 
 <a id="header"></a>
 

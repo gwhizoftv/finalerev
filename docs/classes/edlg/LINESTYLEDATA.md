@@ -1,10 +1,14 @@
 # `edlg::LINESTYLEDATA`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 92 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -37,10 +41,10 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10035d01c` | `edlg::LINESTYLEDATA::SetDlgItemsSmartLineStyle(EDLG) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [196](../../source-files/196-SSOPTDLG.CPP.md) |
-| `0x10035d960` | `edlg::LINESTYLEDATA::GetDlgItemsSmartLineStyle(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [196](../../source-files/196-SSOPTDLG.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10035d01c` | `edlg::LINESTYLEDATA::SetDlgItemsSmartLineStyle(EDLG) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [196](../../source-files/196-SSOPTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:196` |
+| `0x10035d960` | `edlg::LINESTYLEDATA::GetDlgItemsSmartLineStyle(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [196](../../source-files/196-SSOPTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:196` |
 
 <a id="header"></a>
 

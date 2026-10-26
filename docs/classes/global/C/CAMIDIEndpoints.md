@@ -1,10 +1,14 @@
 # `CAMIDIEndpoints`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 5, destructor 3, constructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 48 bytes | |
 | Polymorphic | yes: vtable `0x1028d22f8`, 2 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -34,15 +38,15 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1001075dc` | `CAMIDIEndpoints::CAMIDIEndpoints(bool)` | constructor | none | `a1` **slots** | [63](../../../source-files/063-MusicDocument.mm.md) |
-| `0x100107668` | `CAMIDIEndpoints::UpdateFromCurrentState()` | method | `unknown_return_t` **slot** | none | [63](../../../source-files/063-MusicDocument.mm.md) |
-| `0x100107790` | `CAMIDIEndpoints::Clear()` | method | `unknown_return_t` **slot** | none | [63](../../../source-files/063-MusicDocument.mm.md) |
-| `0x100107818` | `CAMIDIEndpoints::~CAMIDIEndpoints()` | destructor | none | none | [63](../../../source-files/063-MusicDocument.mm.md) |
-| `0x100107928` | `CAMIDIEndpoints::AddEndpoints(unsigned int, std::__1::vector<CAMIDIEndpoints::Endpoint*, std::__1::allocator<CAMIDIEndpoints::Endpoint*>>&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [63](../../../source-files/063-MusicDocument.mm.md) |
-| `0x100107d70` | `CAMIDIEndpoints::GetEndpoints(CAMIDIEndpoints::EMode, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [63](../../../source-files/063-MusicDocument.mm.md) |
-| `0x1001080b4` | `CAMIDIEndpoints::FindEndpoint(CAMIDIEndpoints::EMode, CAMIDIEndpoints::EndpointInfo&, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [63](../../../source-files/063-MusicDocument.mm.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1001075dc` | `CAMIDIEndpoints::CAMIDIEndpoints(bool)` | constructor | none | `a1` **slots** | [63](../../../source-files/063-MusicDocument.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:63` |
+| `0x100107668` | `CAMIDIEndpoints::UpdateFromCurrentState()` | method | `unknown_return_t` **slot** | none | [63](../../../source-files/063-MusicDocument.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:63` |
+| `0x100107790` | `CAMIDIEndpoints::Clear()` | method | `unknown_return_t` **slot** | none | [63](../../../source-files/063-MusicDocument.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:63` |
+| `0x100107818` | `CAMIDIEndpoints::~CAMIDIEndpoints()` | destructor | none | none | [63](../../../source-files/063-MusicDocument.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:63` |
+| `0x100107928` | `CAMIDIEndpoints::AddEndpoints(unsigned int, std::__1::vector<CAMIDIEndpoints::Endpoint*, std::__1::allocator<CAMIDIEndpoints::Endpoint*>>&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [63](../../../source-files/063-MusicDocument.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:63` |
+| `0x100107d70` | `CAMIDIEndpoints::GetEndpoints(CAMIDIEndpoints::EMode, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [63](../../../source-files/063-MusicDocument.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:63` |
+| `0x1001080b4` | `CAMIDIEndpoints::FindEndpoint(CAMIDIEndpoints::EMode, CAMIDIEndpoints::EndpointInfo&, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [63](../../../source-files/063-MusicDocument.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:63` |
 
 <a id="header"></a>
 

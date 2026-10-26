@@ -1,10 +1,14 @@
 # `fcdlg::FCChangeNoteTypesDlg`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 6, destructor 3, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 306 bytes | |
 | Polymorphic | yes: vtable `0x102900dd8`, 75 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinaleDialog` (public) | typeinfo |
@@ -110,16 +114,16 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1007d22c0` | `fcdlg::FCChangeNoteTypesDlg::~FCChangeNoteTypesDlg()` | destructor | none | none | [476](../../source-files/476-FlagOptions.cpp.md) |
-| `0x1007d22c4` | `fcdlg::FCChangeNoteTypesDlg::FCChangeNoteTypesDlg(EWND, std::__1::set<PercussionTableEntry, std::__1::less<PercussionTableEntry>, std::__1::allocator<PercussionTableEntry>> const&, short, PercussionTransposeInfo&, bool&)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [476](../../source-files/476-FlagOptions.cpp.md) |
-| `0x1007d23a4` | `fcdlg::FCChangeNoteTypesDlg::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [476](../../source-files/476-FlagOptions.cpp.md) |
-| `0x1007d23e4` | `fcdlg::FCChangeNoteTypesDlg::OnSelchangeNoteType()` | method | `unknown_return_t` **slot** | none | [476](../../source-files/476-FlagOptions.cpp.md) |
-| `0x1007d2570` | `fcdlg::FCChangeNoteTypesDlg::OnSelchangeList()` | method | `unknown_return_t` **slot** | none | [476](../../source-files/476-FlagOptions.cpp.md) |
-| `0x1007d268c` | `fcdlg::FCChangeNoteTypesDlg::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [476](../../source-files/476-FlagOptions.cpp.md) |
-| `0x1007d2ad8` | `fcdlg::FCChangeNoteTypesDlg::OnOK()` | method | `unknown_return_t` **slot** | none | [476](../../source-files/476-FlagOptions.cpp.md) |
-| `0x1007d2cf8` | `fcdlg::FCChangeNoteTypesDlg::OnCancel()` | method | `unknown_return_t` **slot** | none | [476](../../source-files/476-FlagOptions.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1007d22c0` | `fcdlg::FCChangeNoteTypesDlg::~FCChangeNoteTypesDlg()` | destructor | none | none | [476](../../source-files/476-FlagOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:476` |
+| `0x1007d22c4` | `fcdlg::FCChangeNoteTypesDlg::FCChangeNoteTypesDlg(EWND, std::__1::set<PercussionTableEntry, std::__1::less<PercussionTableEntry>, std::__1::allocator<PercussionTableEntry>> const&, short, PercussionTransposeInfo&, bool&)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [476](../../source-files/476-FlagOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:476` |
+| `0x1007d23a4` | `fcdlg::FCChangeNoteTypesDlg::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [476](../../source-files/476-FlagOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:476` |
+| `0x1007d23e4` | `fcdlg::FCChangeNoteTypesDlg::OnSelchangeNoteType()` | method | `unknown_return_t` **slot** | none | [476](../../source-files/476-FlagOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:476` |
+| `0x1007d2570` | `fcdlg::FCChangeNoteTypesDlg::OnSelchangeList()` | method | `unknown_return_t` **slot** | none | [476](../../source-files/476-FlagOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:476` |
+| `0x1007d268c` | `fcdlg::FCChangeNoteTypesDlg::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [476](../../source-files/476-FlagOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:476` |
+| `0x1007d2ad8` | `fcdlg::FCChangeNoteTypesDlg::OnOK()` | method | `unknown_return_t` **slot** | none | [476](../../source-files/476-FlagOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:476` |
+| `0x1007d2cf8` | `fcdlg::FCChangeNoteTypesDlg::OnCancel()` | method | `unknown_return_t` **slot** | none | [476](../../source-files/476-FlagOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:476` |
 
 <a id="header"></a>
 

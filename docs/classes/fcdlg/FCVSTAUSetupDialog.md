@@ -1,10 +1,14 @@
 # `fcdlg::FCVSTAUSetupDialog`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 24, destructor 3, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 1,536 bytes | |
 | Polymorphic | yes: vtable `0x1028fbd28`, 75 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinaleDialog` (public) | typeinfo |
@@ -107,34 +111,34 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100712320` | `fcdlg::FCVSTAUSetupDialog::GetInstance()` | method | `unknown_return_t` **slot** | none | [425](../../source-files/425-VSTAUSetupDlg.cpp.md) |
-| `0x1007123b0` | `fcdlg::FCVSTAUSetupDialog::~FCVSTAUSetupDialog()` | destructor | none | none | [425](../../source-files/425-VSTAUSetupDlg.cpp.md) |
-| `0x100712cdc` | `fcdlg::FCVSTAUSetupDialog::FCVSTAUSetupDialog()` | constructor | none | none | [425](../../source-files/425-VSTAUSetupDlg.cpp.md) |
-| `0x100712e18` | `fcdlg::FCVSTAUSetupDialog::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [425](../../source-files/425-VSTAUSetupDlg.cpp.md) |
-| `0x1007130ec` | `fcdlg::FCVSTAUSetupDialog::OnBankInstPopup(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [425](../../source-files/425-VSTAUSetupDlg.cpp.md) |
-| `0x1007132bc` | `fcdlg::FCVSTAUSetupDialog::OnBankFxPopup(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [425](../../source-files/425-VSTAUSetupDlg.cpp.md) |
-| `0x100713498` | `fcdlg::FCVSTAUSetupDialog::OnBankVolumeSlider(short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [425](../../source-files/425-VSTAUSetupDlg.cpp.md) |
-| `0x100713564` | `fcdlg::FCVSTAUSetupDialog::OnBankClip(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [425](../../source-files/425-VSTAUSetupDlg.cpp.md) |
-| `0x1007135d0` | `fcdlg::FCVSTAUSetupDialog::OnFinalFxPopup(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [425](../../source-files/425-VSTAUSetupDlg.cpp.md) |
-| `0x1007137b8` | `fcdlg::FCVSTAUSetupDialog::OnFinalMixVolumeSlider(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [425](../../source-files/425-VSTAUSetupDlg.cpp.md) |
-| `0x100713888` | `fcdlg::FCVSTAUSetupDialog::OnFinalMixClip()` | method | `unknown_return_t` **slot** | none | [425](../../source-files/425-VSTAUSetupDlg.cpp.md) |
-| `0x1007138c8` | `fcdlg::FCVSTAUSetupDialog::OnMSG(unsigned int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [425](../../source-files/425-VSTAUSetupDlg.cpp.md) |
-| `0x10071391c` | `fcdlg::FCVSTAUSetupDialog::CheckClipping()` | method | `unknown_return_t` **slot** | none | [425](../../source-files/425-VSTAUSetupDlg.cpp.md) |
-| `0x1007139f8` | `fcdlg::FCVSTAUSetupDialog::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [425](../../source-files/425-VSTAUSetupDlg.cpp.md) |
-| `0x100713ba0` | `fcdlg::FCVSTAUSetupDialog::EmptyAllPopups()` | method | `unknown_return_t` **slot** | none | [425](../../source-files/425-VSTAUSetupDlg.cpp.md) |
-| `0x100713c58` | `fcdlg::FCVSTAUSetupDialog::SetupDialog()` | method | `unknown_return_t` **slot** | none | [425](../../source-files/425-VSTAUSetupDlg.cpp.md) |
-| `0x100713d70` | `fcdlg::FCVSTAUSetupDialog::SetupPlugListFromGlue()` | method | `unknown_return_t` **slot** | none | [425](../../source-files/425-VSTAUSetupDlg.cpp.md) |
-| `0x100713ee8` | `fcdlg::FCVSTAUSetupDialog::SetupFromInternalState()` | method | `unknown_return_t` **slot** | none | [425](../../source-files/425-VSTAUSetupDlg.cpp.md) |
-| `0x10071414c` | `fcdlg::FCVSTAUSetupDialog::SetupDialogGlue(VSTAUSetupGlue*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [425](../../source-files/425-VSTAUSetupDlg.cpp.md) |
-| `0x100714154` | `fcdlg::FCVSTAUSetupDialog::SetMasterVolumeSlider(float)` | method | `unknown_return_t` **slot** | `a1` **slots** | [425](../../source-files/425-VSTAUSetupDlg.cpp.md) |
-| `0x100714268` | `fcdlg::FCVSTAUSetupDialog::RemoteSetMasterVolume(float)` | method | `unknown_return_t` **slot** | `a1` **slots** | [425](../../source-files/425-VSTAUSetupDlg.cpp.md) |
-| `0x100714324` | `fcdlg::FCVSTAUSetupDialog::UpdateDependencies()` | method | `unknown_return_t` **slot** | none | [425](../../source-files/425-VSTAUSetupDlg.cpp.md) |
-| `0x100714414` | `fcdlg::FCVSTAUSetupDialog::OnOK()` | method | `unknown_return_t` **slot** | none | [425](../../source-files/425-VSTAUSetupDlg.cpp.md) |
-| `0x1007144a8` | `fcdlg::FCVSTAUSetupDialog::OnCancel()` | method | `unknown_return_t` **slot** | none | [425](../../source-files/425-VSTAUSetupDlg.cpp.md) |
-| `0x1007144ac` | `fcdlg::FCVSTAUSetupDialog::SetImageViewImage(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [425](../../source-files/425-VSTAUSetupDlg.cpp.md) |
-| `0x100714558` | `fcdlg::FCVSTAUSetupDialog::Synchronize()` | method | `unknown_return_t` **slot** | none | [425](../../source-files/425-VSTAUSetupDlg.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100712320` | `fcdlg::FCVSTAUSetupDialog::GetInstance()` | method | `unknown_return_t` **slot** | none | [425](../../source-files/425-VSTAUSetupDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:425` |
+| `0x1007123b0` | `fcdlg::FCVSTAUSetupDialog::~FCVSTAUSetupDialog()` | destructor | none | none | [425](../../source-files/425-VSTAUSetupDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:425` |
+| `0x100712cdc` | `fcdlg::FCVSTAUSetupDialog::FCVSTAUSetupDialog()` | constructor | none | none | [425](../../source-files/425-VSTAUSetupDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:425` |
+| `0x100712e18` | `fcdlg::FCVSTAUSetupDialog::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [425](../../source-files/425-VSTAUSetupDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:425` |
+| `0x1007130ec` | `fcdlg::FCVSTAUSetupDialog::OnBankInstPopup(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [425](../../source-files/425-VSTAUSetupDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:425` |
+| `0x1007132bc` | `fcdlg::FCVSTAUSetupDialog::OnBankFxPopup(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [425](../../source-files/425-VSTAUSetupDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:425` |
+| `0x100713498` | `fcdlg::FCVSTAUSetupDialog::OnBankVolumeSlider(short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [425](../../source-files/425-VSTAUSetupDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:425` |
+| `0x100713564` | `fcdlg::FCVSTAUSetupDialog::OnBankClip(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [425](../../source-files/425-VSTAUSetupDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:425` |
+| `0x1007135d0` | `fcdlg::FCVSTAUSetupDialog::OnFinalFxPopup(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [425](../../source-files/425-VSTAUSetupDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:425` |
+| `0x1007137b8` | `fcdlg::FCVSTAUSetupDialog::OnFinalMixVolumeSlider(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [425](../../source-files/425-VSTAUSetupDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:425` |
+| `0x100713888` | `fcdlg::FCVSTAUSetupDialog::OnFinalMixClip()` | method | `unknown_return_t` **slot** | none | [425](../../source-files/425-VSTAUSetupDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:425` |
+| `0x1007138c8` | `fcdlg::FCVSTAUSetupDialog::OnMSG(unsigned int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [425](../../source-files/425-VSTAUSetupDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:425` |
+| `0x10071391c` | `fcdlg::FCVSTAUSetupDialog::CheckClipping()` | method | `unknown_return_t` **slot** | none | [425](../../source-files/425-VSTAUSetupDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:425` |
+| `0x1007139f8` | `fcdlg::FCVSTAUSetupDialog::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [425](../../source-files/425-VSTAUSetupDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:425` |
+| `0x100713ba0` | `fcdlg::FCVSTAUSetupDialog::EmptyAllPopups()` | method | `unknown_return_t` **slot** | none | [425](../../source-files/425-VSTAUSetupDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:425` |
+| `0x100713c58` | `fcdlg::FCVSTAUSetupDialog::SetupDialog()` | method | `unknown_return_t` **slot** | none | [425](../../source-files/425-VSTAUSetupDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:425` |
+| `0x100713d70` | `fcdlg::FCVSTAUSetupDialog::SetupPlugListFromGlue()` | method | `unknown_return_t` **slot** | none | [425](../../source-files/425-VSTAUSetupDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:425` |
+| `0x100713ee8` | `fcdlg::FCVSTAUSetupDialog::SetupFromInternalState()` | method | `unknown_return_t` **slot** | none | [425](../../source-files/425-VSTAUSetupDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:425` |
+| `0x10071414c` | `fcdlg::FCVSTAUSetupDialog::SetupDialogGlue(VSTAUSetupGlue*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [425](../../source-files/425-VSTAUSetupDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:425` |
+| `0x100714154` | `fcdlg::FCVSTAUSetupDialog::SetMasterVolumeSlider(float)` | method | `unknown_return_t` **slot** | `a1` **slots** | [425](../../source-files/425-VSTAUSetupDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:425` |
+| `0x100714268` | `fcdlg::FCVSTAUSetupDialog::RemoteSetMasterVolume(float)` | method | `unknown_return_t` **slot** | `a1` **slots** | [425](../../source-files/425-VSTAUSetupDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:425` |
+| `0x100714324` | `fcdlg::FCVSTAUSetupDialog::UpdateDependencies()` | method | `unknown_return_t` **slot** | none | [425](../../source-files/425-VSTAUSetupDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:425` |
+| `0x100714414` | `fcdlg::FCVSTAUSetupDialog::OnOK()` | method | `unknown_return_t` **slot** | none | [425](../../source-files/425-VSTAUSetupDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:425` |
+| `0x1007144a8` | `fcdlg::FCVSTAUSetupDialog::OnCancel()` | method | `unknown_return_t` **slot** | none | [425](../../source-files/425-VSTAUSetupDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:425` |
+| `0x1007144ac` | `fcdlg::FCVSTAUSetupDialog::SetImageViewImage(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [425](../../source-files/425-VSTAUSetupDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:425` |
+| `0x100714558` | `fcdlg::FCVSTAUSetupDialog::Synchronize()` | method | `unknown_return_t` **slot** | none | [425](../../source-files/425-VSTAUSetupDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:425` |
 
 <a id="header"></a>
 

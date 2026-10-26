@@ -1,10 +1,14 @@
 # `fcdlg::FCSaveOptionsPage`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 9, destructor 3, constructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 104 bytes | |
 | Polymorphic | yes: vtable `0x102911fc0`, 86 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinOptionPropertyPage` (public) | typeinfo |
@@ -117,19 +121,19 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100aa136c` | `fcdlg::FCSaveOptionsPage::FCSaveOptionsPage()` | constructor | none | none | [620](../../source-files/620-VolumeValueMarkup.cpp.md) |
-| `0x100aa1400` | `fcdlg::FCSaveOptionsPage::~FCSaveOptionsPage()` | destructor | none | none | [620](../../source-files/620-VolumeValueMarkup.cpp.md) |
-| `0x100aa1450` | `fcdlg::FCSaveOptionsPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [620](../../source-files/620-VolumeValueMarkup.cpp.md) |
-| `0x100aa1454` | `fcdlg::FCSaveOptionsPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [620](../../source-files/620-VolumeValueMarkup.cpp.md) |
-| `0x100aa14b0` | `fcdlg::FCSaveOptionsPage::OnAutosaveClicked()` | method | `unknown_return_t` **slot** | none | [620](../../source-files/620-VolumeValueMarkup.cpp.md) |
-| `0x100aa1520` | `fcdlg::FCSaveOptionsPage::LoadSettings()` | method | `unknown_return_t` **slot** | none | [620](../../source-files/620-VolumeValueMarkup.cpp.md) |
-| `0x100aa1564` | `fcdlg::FCSaveOptionsPage::OnOK()` | method | `unknown_return_t` **slot** | none | [620](../../source-files/620-VolumeValueMarkup.cpp.md) |
-| `0x100aa15d0` | `fcdlg::FCSaveOptionsPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [620](../../source-files/620-VolumeValueMarkup.cpp.md) |
-| `0x100aa16a4` | `fcdlg::FCSaveOptionsPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [620](../../source-files/620-VolumeValueMarkup.cpp.md) |
-| `0x100aa1730` | `fcdlg::FCSaveOptionsPage::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [620](../../source-files/620-VolumeValueMarkup.cpp.md) |
-| `0x100aa1738` | `fcdlg::FCSaveOptionsPage::OnValueModified()` | method | `unknown_return_t` **slot** | none | [620](../../source-files/620-VolumeValueMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100aa136c` | `fcdlg::FCSaveOptionsPage::FCSaveOptionsPage()` | constructor | none | none | [620](../../source-files/620-VolumeValueMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:620` |
+| `0x100aa1400` | `fcdlg::FCSaveOptionsPage::~FCSaveOptionsPage()` | destructor | none | none | [620](../../source-files/620-VolumeValueMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:620` |
+| `0x100aa1450` | `fcdlg::FCSaveOptionsPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [620](../../source-files/620-VolumeValueMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:620` |
+| `0x100aa1454` | `fcdlg::FCSaveOptionsPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [620](../../source-files/620-VolumeValueMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:620` |
+| `0x100aa14b0` | `fcdlg::FCSaveOptionsPage::OnAutosaveClicked()` | method | `unknown_return_t` **slot** | none | [620](../../source-files/620-VolumeValueMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:620` |
+| `0x100aa1520` | `fcdlg::FCSaveOptionsPage::LoadSettings()` | method | `unknown_return_t` **slot** | none | [620](../../source-files/620-VolumeValueMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:620` |
+| `0x100aa1564` | `fcdlg::FCSaveOptionsPage::OnOK()` | method | `unknown_return_t` **slot** | none | [620](../../source-files/620-VolumeValueMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:620` |
+| `0x100aa15d0` | `fcdlg::FCSaveOptionsPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [620](../../source-files/620-VolumeValueMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:620` |
+| `0x100aa16a4` | `fcdlg::FCSaveOptionsPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [620](../../source-files/620-VolumeValueMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:620` |
+| `0x100aa1730` | `fcdlg::FCSaveOptionsPage::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [620](../../source-files/620-VolumeValueMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:620` |
+| `0x100aa1738` | `fcdlg::FCSaveOptionsPage::OnValueModified()` | method | `unknown_return_t` **slot** | none | [620](../../source-files/620-VolumeValueMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:620` |
 
 <a id="header"></a>
 

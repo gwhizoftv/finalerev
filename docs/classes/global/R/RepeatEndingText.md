@@ -1,10 +1,14 @@
 # `RepeatEndingText`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 8, constructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 108 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -31,17 +35,17 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1006dd5b8` | `RepeatEndingText::GetRepeatEndingTextSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [407](../../../source-files/407-RepeatEndingTextMarkup.cpp.md) |
-| `0x1006dd5fc` | `RepeatEndingText::SetRptText(RepeatEndingText&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [407](../../../source-files/407-RepeatEndingTextMarkup.cpp.md) |
-| `0x1006dd668` | `RepeatEndingText::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [407](../../../source-files/407-RepeatEndingTextMarkup.cpp.md) |
-| `0x1006dd744` | `RepeatEndingText::CreateRepeatEndingText(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [407](../../../source-files/407-RepeatEndingTextMarkup.cpp.md) |
-| `0x1006dd8c4` | `RepeatEndingText::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [407](../../../source-files/407-RepeatEndingTextMarkup.cpp.md) |
-| `0x1006dd950` | `RepeatEndingText::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [407](../../../source-files/407-RepeatEndingTextMarkup.cpp.md) |
-| `0x10088ea1c` | `RepeatEndingText::RepeatEndingText(short)` | constructor | none | `a1` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x10088ea70` | `RepeatEndingText::LoadRepeatEndingText(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x10088eafc` | `RepeatEndingText::SaveRepeatEndingText(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1006dd5b8` | `RepeatEndingText::GetRepeatEndingTextSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [407](../../../source-files/407-RepeatEndingTextMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:407` |
+| `0x1006dd5fc` | `RepeatEndingText::SetRptText(RepeatEndingText&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [407](../../../source-files/407-RepeatEndingTextMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:407` |
+| `0x1006dd668` | `RepeatEndingText::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [407](../../../source-files/407-RepeatEndingTextMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:407` |
+| `0x1006dd744` | `RepeatEndingText::CreateRepeatEndingText(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [407](../../../source-files/407-RepeatEndingTextMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:407` |
+| `0x1006dd8c4` | `RepeatEndingText::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [407](../../../source-files/407-RepeatEndingTextMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:407` |
+| `0x1006dd950` | `RepeatEndingText::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [407](../../../source-files/407-RepeatEndingTextMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:407` |
+| `0x10088ea1c` | `RepeatEndingText::RepeatEndingText(short)` | constructor | none | `a1` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x10088ea70` | `RepeatEndingText::LoadRepeatEndingText(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x10088eafc` | `RepeatEndingText::SaveRepeatEndingText(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
 
 ## Static members
 

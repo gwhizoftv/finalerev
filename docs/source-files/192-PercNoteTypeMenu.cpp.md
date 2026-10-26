@@ -1,5 +1,7 @@
 # PercNoteTypeMenu.cpp
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 192 of 635 · previous: [TMOPTDLG.CPP](191-TMOPTDLG.CPP.md) · next: [fontoptionspage.cpp](193-fontoptionspage.cpp.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 43 (45 names) |
 | Static initializer | `__GLOBAL__sub_I_PercNoteTypeMenu.cpp` at `0x1003502dc`, 672 bytes |
 | Types | static initializer 1, constructor 4, destructor 7, method 18, operator 2, C++ function 5, C function 4, template instantiation 1, library 1 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 46 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 36, file-local 7 |
 | Main owners | `fcdlg::FCMusicSpacingPage` 18, (unqualified) 10, `FCPercNoteTypeMenu` 6, `FCSubMenu` 3, `MasterTime` 2 |
 | Cold parts at the end of the code | 3 (108 bytes) |
@@ -22,61 +26,61 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x10034e750` | 220 | constructor | hidden | `fcdlg::FCMusicSpacingPage::FCMusicSpacingPage()` | none (constructor) | none |
-| `0x10034e82c` | 324 | method | hidden | `fcdlg::FCMusicSpacingPage::LoadMusicSpacingSettings()` | — | none |
-| `0x10034e970` | 4 | constructor | hidden | `fcdlg::FCMusicSpacingPage::FCMusicSpacingPage()` | none (constructor) | none |
-| `0x10034e974` | 56 | destructor | hidden | `fcdlg::FCMusicSpacingPage::~FCMusicSpacingPage()` | none (destructor) | none |
-| `0x10034e9ac` | 4 | destructor | hidden | `fcdlg::FCMusicSpacingPage::~FCMusicSpacingPage()` | none (destructor) | none |
-| `0x10034e9b0` | 20 | destructor | hidden | `fcdlg::FCMusicSpacingPage::~FCMusicSpacingPage()` | none (destructor) | none |
-| `0x10034e9c4` | 4 | method | hidden | `fcdlg::FCMusicSpacingPage::DoDataExchange(void*)` | — | 1. `void*` |
-| `0x10034e9c8` | 136 | method | hidden | `fcdlg::FCMusicSpacingPage::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
-| `0x10034ea50` | 188 | method | hidden | `fcdlg::FCMusicSpacingPage::OnSpacingWidthsBtn()` | — | none |
-| `0x10034eb0c` | 176 | method | hidden | `fcdlg::FCMusicSpacingPage::OnChangePositioning()` | — | none |
-| `0x10034ebbc` | 168 | method | hidden | `fcdlg::FCMusicSpacingPage::OnChangeGracePositioning()` | — | none |
-| `0x10034ec64` | 4 | method | hidden | `fcdlg::FCMusicSpacingPage::OnOK()` | — | none |
-| `0x10034ec68` | 304 | method | hidden | `fcdlg::FCMusicSpacingPage::SaveSettings()` | — | none |
-| `0x10034ed98` | 36 | method | hidden | `fcdlg::FCMusicSpacingPage::OnSetActive()` | — | none |
-| `0x10034edbc` | 840 | method | hidden | `fcdlg::FCMusicSpacingPage::InstallSettings()` | — | none |
-| `0x10034f104` | 24 | method | hidden | `fcdlg::FCMusicSpacingPage::OnKillActive()` | — | none |
-| `0x10034f11c` | 956 | method | hidden | `fcdlg::FCMusicSpacingPage::ExtractSettings()` | — | none |
-| `0x10034f4d8` | 4 | method | hidden | `fcdlg::FCMusicSpacingPage::LoadSettings()` | — | none |
-| `0x10034f4dc` | 508 | operator | hidden | `fcdlg::operator==(fcdlg::MusicSpacingData const&, fcdlg::MusicSpacingData const&)` | — | 1. `fcdlg::MusicSpacingData const&`<br>2. `fcdlg::MusicSpacingData const&` |
-| `0x10034f6d8` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
-| `0x10034f6e8` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
-| `0x10034f6f8` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
-| `0x10034f700` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
-| `0x10034f708` | 40 | method | hidden | `MasterTime::SetSampleRate(double)` | — | 1. `double` |
-| `0x10034f730` | 68 | constructor | hidden | `MasterTime::MasterTime(double)` | none (constructor) | 1. `double` |
-| `0x10034f774` | 204 | C++ function | hidden | `GetPercNoteTypesMenu(int)` | — | 1. `int` |
-| `0x10034f840` | 188 | C++ function | file-local | `PopulateNoteTypesMenu(FinVector<PercGroupNode> const&, FCMenu&, int)` | — | 1. `FinVector<PercGroupNode> const&`<br>2. `FCMenu&`<br>3. `int` |
-| `0x10034f8fc` | 32 | C++ function | hidden | `GetNoteTypesInCurrentPercMap()` | — | none |
-| `0x10034f91c` | 16 | C++ function | hidden | `PopulateNoteTypesMenu(FinVector<PercGroupNode> const&)` | — | 1. `FinVector<PercGroupNode> const&` |
-| `0x10034f92c` | 148 | method | hidden | `FCPercNoteTypeMenu::Init(EDLG, short, FCMenu&, fcdlg::FCMacDialog*, short, bool, int, bool)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `FCMenu&`<br>4. `fcdlg::FCMacDialog*`<br>5. `short`<br>6. `bool`<br>7. `int`<br>8. `bool` |
-| `0x10034f9c0` | 384 | method | hidden | `FCPercNoteTypeMenu::InitSavedCustomNotes(short, bool, FCMenu&, int, bool)` | — | 1. `short`<br>2. `bool`<br>3. `FCMenu&`<br>4. `int`<br>5. `bool` |
-| `0x10034fb40` | 52 | destructor | hidden | `FCPercNoteTypeMenu::~FCPercNoteTypeMenu()` | none (destructor) | none |
-| `0x10034fb74` | 56 | destructor | hidden | `FCPercNoteTypeMenu::~FCPercNoteTypeMenu()` | none (destructor) | none |
-| `0x10034fbac` | 260 | method | hidden | `FCPercNoteTypeMenu::Set(int, bool)` | — | 1. `int`<br>2. `bool` |
-| `0x10034fcb0` | 180 | method | hidden | `FCPercNoteTypeMenu::RevertSavedCustomNotes()` | — | none |
-| `0x10034fd64` | 312 | operator | hidden | `FinVector<PercGroupNode>::operator[](int) const` | — | 1. `int`<br>qualifier `const` |
-| `0x10034fe9c` | 632 | C++ function | file-local | `AddGroupNodeToMenu(unsigned short, FCMenu*, FCSubMenu*, FinVector<PercGroupNode> const&, int)` | — | 1. `unsigned short`<br>2. `FCMenu*`<br>3. `FCSubMenu*`<br>4. `FinVector<PercGroupNode> const&`<br>5. `int` |
-| `0x100350114` | 152 | template instantiation | hidden | `FinVector<PercGroupNode>::GetItem(int, PercGroupNode&) const` | — | 1. `int`<br>2. `PercGroupNode&`<br>qualifier `const` |
-| `0x1003501ac` | 52 | destructor | hidden | `FCSubMenu::~FCSubMenu()` | none (destructor) | none |
-| `0x1003501e0` | 124 | constructor | hidden | `FCSubMenu::FCSubMenu(short, FCMenu*, FCSubMenu*, FinUString const&)` | none (constructor) | 1. `short`<br>2. `FCMenu*`<br>3. `FCSubMenu*`<br>4. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString)) |
-| `0x10035025c` | 56 | destructor | hidden | `FCSubMenu::~FCSubMenu()` | none (destructor) | none |
-| `0x100350294` | 72 | library | hidden | `std::__1::__tree<std::__1::__value_type<PerformanceLogger::SubCategoryKey, FinUString>, std::__1::__map_value_compare<PerformanceLogger::SubCategoryKey, std::__1::__value_type<PerformanceLogger::SubCategoryKey, FinUString>, std::__1::less<PerformanceLogger::SubCategoryKey>, true>, std::__1::allocator<std::__1::__value_type<PerformanceLogger::SubCategoryKey, FinUString>>>::destroy(std::__1::__tree_node<std::__1::__value_type<PerformanceLogger::SubCategoryKey, FinUString>, void*>*)`<br>also `std::__1::__tree<std::__1::__value_type<PerformanceLoggerCategory, FinUString>, std::__1::__map_value_compare<PerformanceLoggerCategory, std::__1::__value_type<PerformanceLoggerCategory, FinUString>, std::__1::less<PerformanceLoggerCategory>, true>, std::__1::allocator<std::__1::__value_type<PerformanceLoggerCategory, FinUString>>>::destroy(std::__1::__tree_node<std::__1::__value_type<PerformanceLoggerCategory, FinUString>, void*>*)`<br>also `std::__1::__tree<std::__1::__value_type<unsigned short, FinUString>, std::__1::__map_value_compare<unsigned short, std::__1::__value_type<unsigned short, FinUString>, std::__1::less<unsigned short>, true>, std::__1::allocator<std::__1::__value_type<unsigned short, FinUString>>>::destroy(std::__1::__tree_node<std::__1::__value_type<unsigned short, FinUString>, void*>*)` | — | 1. `std::__1::__tree_node<std::__1::__value_type<PerformanceLogger::SubCategoryKey, FinUString>, void*>*` (layout: [FinUString](record-layouts.md#layout-FinUString)) |
-| `0x1003502dc` | 672 | static initializer | file-local | `__GLOBAL__sub_I_PercNoteTypeMenu.cpp` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10034e750` | 220 | constructor | hidden | `fcdlg::FCMusicSpacingPage::FCMusicSpacingPage()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:192` |
+| `0x10034e82c` | 324 | method | hidden | `fcdlg::FCMusicSpacingPage::LoadMusicSpacingSettings()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:192` |
+| `0x10034e970` | 4 | constructor | hidden | `fcdlg::FCMusicSpacingPage::FCMusicSpacingPage()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:192` |
+| `0x10034e974` | 56 | destructor | hidden | `fcdlg::FCMusicSpacingPage::~FCMusicSpacingPage()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:192` |
+| `0x10034e9ac` | 4 | destructor | hidden | `fcdlg::FCMusicSpacingPage::~FCMusicSpacingPage()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:192` |
+| `0x10034e9b0` | 20 | destructor | hidden | `fcdlg::FCMusicSpacingPage::~FCMusicSpacingPage()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:192` |
+| `0x10034e9c4` | 4 | method | hidden | `fcdlg::FCMusicSpacingPage::DoDataExchange(void*)` | — | 1. `void*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:192` |
+| `0x10034e9c8` | 136 | method | hidden | `fcdlg::FCMusicSpacingPage::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:192` |
+| `0x10034ea50` | 188 | method | hidden | `fcdlg::FCMusicSpacingPage::OnSpacingWidthsBtn()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:192` |
+| `0x10034eb0c` | 176 | method | hidden | `fcdlg::FCMusicSpacingPage::OnChangePositioning()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:192` |
+| `0x10034ebbc` | 168 | method | hidden | `fcdlg::FCMusicSpacingPage::OnChangeGracePositioning()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:192` |
+| `0x10034ec64` | 4 | method | hidden | `fcdlg::FCMusicSpacingPage::OnOK()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:192` |
+| `0x10034ec68` | 304 | method | hidden | `fcdlg::FCMusicSpacingPage::SaveSettings()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:192` |
+| `0x10034ed98` | 36 | method | hidden | `fcdlg::FCMusicSpacingPage::OnSetActive()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:192` |
+| `0x10034edbc` | 840 | method | hidden | `fcdlg::FCMusicSpacingPage::InstallSettings()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:192` |
+| `0x10034f104` | 24 | method | hidden | `fcdlg::FCMusicSpacingPage::OnKillActive()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:192` |
+| `0x10034f11c` | 956 | method | hidden | `fcdlg::FCMusicSpacingPage::ExtractSettings()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:192` |
+| `0x10034f4d8` | 4 | method | hidden | `fcdlg::FCMusicSpacingPage::LoadSettings()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:192` |
+| `0x10034f4dc` | 508 | operator | hidden | `fcdlg::operator==(fcdlg::MusicSpacingData const&, fcdlg::MusicSpacingData const&)` | — | 1. `fcdlg::MusicSpacingData const&`<br>2. `fcdlg::MusicSpacingData const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:192` |
+| `0x10034f6d8` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:192` |
+| `0x10034f6e8` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:192` |
+| `0x10034f6f8` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:192` |
+| `0x10034f700` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:192` |
+| `0x10034f708` | 40 | method | hidden | `MasterTime::SetSampleRate(double)` | — | 1. `double` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:192` |
+| `0x10034f730` | 68 | constructor | hidden | `MasterTime::MasterTime(double)` | none (constructor) | 1. `double` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:192` |
+| `0x10034f774` | 204 | C++ function | hidden | `GetPercNoteTypesMenu(int)` | — | 1. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:192` |
+| `0x10034f840` | 188 | C++ function | file-local | `PopulateNoteTypesMenu(FinVector<PercGroupNode> const&, FCMenu&, int)` | — | 1. `FinVector<PercGroupNode> const&`<br>2. `FCMenu&`<br>3. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:192` |
+| `0x10034f8fc` | 32 | C++ function | hidden | `GetNoteTypesInCurrentPercMap()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:192` |
+| `0x10034f91c` | 16 | C++ function | hidden | `PopulateNoteTypesMenu(FinVector<PercGroupNode> const&)` | — | 1. `FinVector<PercGroupNode> const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:192` |
+| `0x10034f92c` | 148 | method | hidden | `FCPercNoteTypeMenu::Init(EDLG, short, FCMenu&, fcdlg::FCMacDialog*, short, bool, int, bool)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `FCMenu&`<br>4. `fcdlg::FCMacDialog*`<br>5. `short`<br>6. `bool`<br>7. `int`<br>8. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:192` |
+| `0x10034f9c0` | 384 | method | hidden | `FCPercNoteTypeMenu::InitSavedCustomNotes(short, bool, FCMenu&, int, bool)` | — | 1. `short`<br>2. `bool`<br>3. `FCMenu&`<br>4. `int`<br>5. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:192` |
+| `0x10034fb40` | 52 | destructor | hidden | `FCPercNoteTypeMenu::~FCPercNoteTypeMenu()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:192` |
+| `0x10034fb74` | 56 | destructor | hidden | `FCPercNoteTypeMenu::~FCPercNoteTypeMenu()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:192` |
+| `0x10034fbac` | 260 | method | hidden | `FCPercNoteTypeMenu::Set(int, bool)` | — | 1. `int`<br>2. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:192` |
+| `0x10034fcb0` | 180 | method | hidden | `FCPercNoteTypeMenu::RevertSavedCustomNotes()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:192` |
+| `0x10034fd64` | 312 | operator | hidden | `FinVector<PercGroupNode>::operator[](int) const` | — | 1. `int`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:192` |
+| `0x10034fe9c` | 632 | C++ function | file-local | `AddGroupNodeToMenu(unsigned short, FCMenu*, FCSubMenu*, FinVector<PercGroupNode> const&, int)` | — | 1. `unsigned short`<br>2. `FCMenu*`<br>3. `FCSubMenu*`<br>4. `FinVector<PercGroupNode> const&`<br>5. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:192` |
+| `0x100350114` | 152 | template instantiation | hidden | `FinVector<PercGroupNode>::GetItem(int, PercGroupNode&) const` | — | 1. `int`<br>2. `PercGroupNode&`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:192` |
+| `0x1003501ac` | 52 | destructor | hidden | `FCSubMenu::~FCSubMenu()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:192` |
+| `0x1003501e0` | 124 | constructor | hidden | `FCSubMenu::FCSubMenu(short, FCMenu*, FCSubMenu*, FinUString const&)` | none (constructor) | 1. `short`<br>2. `FCMenu*`<br>3. `FCSubMenu*`<br>4. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:192` |
+| `0x10035025c` | 56 | destructor | hidden | `FCSubMenu::~FCSubMenu()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:192` |
+| `0x100350294` | 72 | library | hidden | `std::__1::__tree<std::__1::__value_type<PerformanceLogger::SubCategoryKey, FinUString>, std::__1::__map_value_compare<PerformanceLogger::SubCategoryKey, std::__1::__value_type<PerformanceLogger::SubCategoryKey, FinUString>, std::__1::less<PerformanceLogger::SubCategoryKey>, true>, std::__1::allocator<std::__1::__value_type<PerformanceLogger::SubCategoryKey, FinUString>>>::destroy(std::__1::__tree_node<std::__1::__value_type<PerformanceLogger::SubCategoryKey, FinUString>, void*>*)`<br>also `std::__1::__tree<std::__1::__value_type<PerformanceLoggerCategory, FinUString>, std::__1::__map_value_compare<PerformanceLoggerCategory, std::__1::__value_type<PerformanceLoggerCategory, FinUString>, std::__1::less<PerformanceLoggerCategory>, true>, std::__1::allocator<std::__1::__value_type<PerformanceLoggerCategory, FinUString>>>::destroy(std::__1::__tree_node<std::__1::__value_type<PerformanceLoggerCategory, FinUString>, void*>*)`<br>also `std::__1::__tree<std::__1::__value_type<unsigned short, FinUString>, std::__1::__map_value_compare<unsigned short, std::__1::__value_type<unsigned short, FinUString>, std::__1::less<unsigned short>, true>, std::__1::allocator<std::__1::__value_type<unsigned short, FinUString>>>::destroy(std::__1::__tree_node<std::__1::__value_type<unsigned short, FinUString>, void*>*)` | — | 1. `std::__1::__tree_node<std::__1::__value_type<PerformanceLogger::SubCategoryKey, FinUString>, void*>*` (layout: [FinUString](record-layouts.md#layout-FinUString)) | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1003502dc` | 672 | static initializer | file-local | `__GLOBAL__sub_I_PercNoteTypeMenu.cpp` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:192` |
 
 ## Cold parts at the end of the code
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol and parent function |
-| --- | ---: | --- | --- | --- |
-| `0x100b0d7a8` | 36 | cold clone | file-local | `fcdlg::FCMusicSpacingPage::LoadMusicSpacingSettings() (.cold.1)`<br>part of `0x10034e82c` |
-| `0x100b0d7cc` | 36 | cold clone | file-local | `fcdlg::FCMusicSpacingPage::SaveSettings() (.cold.1)`<br>part of `0x10034ec68` |
-| `0x100b0d7f0` | 36 | cold clone | file-local | `fcdlg::FCMusicSpacingPage::SaveSettings() (.cold.2)`<br>part of `0x10034ec68` |
+| Address | Size | Type | Linkage | Symbol and parent function | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100b0d7a8` | 36 | cold clone | file-local | `fcdlg::FCMusicSpacingPage::LoadMusicSpacingSettings() (.cold.1)`<br>part of `0x10034e82c` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10034e82c; range-inference:192` |
+| `0x100b0d7cc` | 36 | cold clone | file-local | `fcdlg::FCMusicSpacingPage::SaveSettings() (.cold.1)`<br>part of `0x10034ec68` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10034ec68; range-inference:192` |
+| `0x100b0d7f0` | 36 | cold clone | file-local | `fcdlg::FCMusicSpacingPage::SaveSettings() (.cold.2)`<br>part of `0x10034ec68` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10034ec68; range-inference:192` |
 
 ## Data in binary order
 

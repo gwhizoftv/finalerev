@@ -1,10 +1,14 @@
 # `NoteShapes`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 17 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 16 bytes (exact) | `std::vector<NoteShapes>` holds `SIZE_MAX / 16` |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -38,25 +42,25 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1002adc48` | `NoteShapes::GetQuarterNoteHead() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002adc50` | `NoteShapes::SetQuarterNoteHead(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002adc58` | `NoteShapes::GetHalfNoteHead() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002adc60` | `NoteShapes::SetHalfNoteHead(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002adc68` | `NoteShapes::GetWholeNoteHead() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002adc70` | `NoteShapes::SetWholeNoteHead(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002adc78` | `NoteShapes::GetDoubleWholeNoteHead() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002adc80` | `NoteShapes::SetDoubleWholeNoteHead(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x100404dd4` | `NoteShapes::AddToMarkup(MarkupElement&, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [231](../../../source-files/231-NoteShapesListMarkup.cpp.md) |
-| `0x100404f7c` | `NoteShapes::GetNoteShapesSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [231](../../../source-files/231-NoteShapesListMarkup.cpp.md) |
-| `0x100404fc0` | `NoteShapes::SetD(NoteShapes&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [231](../../../source-files/231-NoteShapesListMarkup.cpp.md) |
-| `0x100404fec` | `NoteShapes::SetW(NoteShapes&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [231](../../../source-files/231-NoteShapesListMarkup.cpp.md) |
-| `0x100405018` | `NoteShapes::SetH(NoteShapes&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [231](../../../source-files/231-NoteShapesListMarkup.cpp.md) |
-| `0x100405044` | `NoteShapes::SetQ(NoteShapes&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [231](../../../source-files/231-NoteShapesListMarkup.cpp.md) |
-| `0x100405070` | `NoteShapes::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [231](../../../source-files/231-NoteShapesListMarkup.cpp.md) |
-| `0x10045be90` | `NoteShapes::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x10045bec4` | `NoteShapes::SetNoteHead(int, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1002adc48` | `NoteShapes::GetQuarterNoteHead() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002adc50` | `NoteShapes::SetQuarterNoteHead(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002adc58` | `NoteShapes::GetHalfNoteHead() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002adc60` | `NoteShapes::SetHalfNoteHead(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002adc68` | `NoteShapes::GetWholeNoteHead() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002adc70` | `NoteShapes::SetWholeNoteHead(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002adc78` | `NoteShapes::GetDoubleWholeNoteHead() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002adc80` | `NoteShapes::SetDoubleWholeNoteHead(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x100404dd4` | `NoteShapes::AddToMarkup(MarkupElement&, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [231](../../../source-files/231-NoteShapesListMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:231` |
+| `0x100404f7c` | `NoteShapes::GetNoteShapesSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [231](../../../source-files/231-NoteShapesListMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:231` |
+| `0x100404fc0` | `NoteShapes::SetD(NoteShapes&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [231](../../../source-files/231-NoteShapesListMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:231` |
+| `0x100404fec` | `NoteShapes::SetW(NoteShapes&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [231](../../../source-files/231-NoteShapesListMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:231` |
+| `0x100405018` | `NoteShapes::SetH(NoteShapes&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [231](../../../source-files/231-NoteShapesListMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:231` |
+| `0x100405044` | `NoteShapes::SetQ(NoteShapes&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [231](../../../source-files/231-NoteShapesListMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:231` |
+| `0x100405070` | `NoteShapes::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [231](../../../source-files/231-NoteShapesListMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:231` |
+| `0x10045be90` | `NoteShapes::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x10045bec4` | `NoteShapes::SetNoteHead(int, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:260` |
 
 ## Static members
 

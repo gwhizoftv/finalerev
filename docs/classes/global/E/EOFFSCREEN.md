@@ -1,10 +1,14 @@
 # `EOFFSCREEN`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 12, constructor 4, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 56 bytes (allocation) | `operator new(56)` before its constructor |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -30,25 +34,25 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1004eac9c` | `EOFFSCREEN::EOFFSCREEN(EDC, int, int, EOFFSCREEN_DEPTH, bool)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [291](../../../source-files/291-TIROTS.CPP.md) |
-| `0x1004eacdc` | `EOFFSCREEN::EOFFSCREEN(EDC, int, int, int, int, EOFFSCREEN_DEPTH)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [291](../../../source-files/291-TIROTS.CPP.md) |
-| `0x1004ead20` | `EOFFSCREEN::InitCGBitmapContext(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [291](../../../source-files/291-TIROTS.CPP.md) |
-| `0x1004eae04` | `EOFFSCREEN::EOFFSCREEN(int, int, bool)` | constructor | none | `a1`, `a2`, `a3` **slots** | [291](../../../source-files/291-TIROTS.CPP.md) |
-| `0x1004eae44` | `EOFFSCREEN::CopyImage(EOFFSCREEN&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [291](../../../source-files/291-TIROTS.CPP.md) |
-| `0x1004eae94` | `EOFFSCREEN::EOFFSCREEN(EOFFSCREEN const&)` | constructor | none | `a1` **slots** | [291](../../../source-files/291-TIROTS.CPP.md) |
-| `0x1004eaeec` | `EOFFSCREEN::~EOFFSCREEN()` | destructor | none | none | [291](../../../source-files/291-TIROTS.CPP.md) |
-| `0x1004eaf34` | `EOFFSCREEN::IsValid()` | method | `unknown_return_t` **slot** | none | [291](../../../source-files/291-TIROTS.CPP.md) |
-| `0x1004eaf44` | `EOFFSCREEN::BeginDrawing(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [291](../../../source-files/291-TIROTS.CPP.md) |
-| `0x1004eb0c8` | `EOFFSCREEN::EndDrawing()` | method | `unknown_return_t` **slot** | none | [291](../../../source-files/291-TIROTS.CPP.md) |
-| `0x1004eb144` | `EOFFSCREEN::CopyImage(EDC, EHRECT const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [291](../../../source-files/291-TIROTS.CPP.md) |
-| `0x1004eb1c4` | `EOFFSCREEN::CopyImage(EDC, int, int, int, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [291](../../../source-files/291-TIROTS.CPP.md) |
-| `0x1004eb208` | `EOFFSCREEN::CopyImage(EDC, EHRECT const&, EHPOINT const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [291](../../../source-files/291-TIROTS.CPP.md) |
-| `0x1004eb2c0` | `EOFFSCREEN::CopyImage(EOFFSCREEN&, EHRECT const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [291](../../../source-files/291-TIROTS.CPP.md) |
-| `0x1004eb36c` | `EOFFSCREEN::GetDrawingContext() const` | method | `unknown_return_t` **slot** | none | [291](../../../source-files/291-TIROTS.CPP.md) |
-| `0x1004eb3a4` | `EOFFSCREEN::SetupEnigmaPaint(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [291](../../../source-files/291-TIROTS.CPP.md) |
-| `0x1004eb3ec` | `EOFFSCREEN::FinishEnigmaPaint()` | method | `unknown_return_t` **slot** | none | [291](../../../source-files/291-TIROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1004eac9c` | `EOFFSCREEN::EOFFSCREEN(EDC, int, int, EOFFSCREEN_DEPTH, bool)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [291](../../../source-files/291-TIROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:291` |
+| `0x1004eacdc` | `EOFFSCREEN::EOFFSCREEN(EDC, int, int, int, int, EOFFSCREEN_DEPTH)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [291](../../../source-files/291-TIROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:291` |
+| `0x1004ead20` | `EOFFSCREEN::InitCGBitmapContext(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [291](../../../source-files/291-TIROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:291` |
+| `0x1004eae04` | `EOFFSCREEN::EOFFSCREEN(int, int, bool)` | constructor | none | `a1`, `a2`, `a3` **slots** | [291](../../../source-files/291-TIROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:291` |
+| `0x1004eae44` | `EOFFSCREEN::CopyImage(EOFFSCREEN&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [291](../../../source-files/291-TIROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:291` |
+| `0x1004eae94` | `EOFFSCREEN::EOFFSCREEN(EOFFSCREEN const&)` | constructor | none | `a1` **slots** | [291](../../../source-files/291-TIROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:291` |
+| `0x1004eaeec` | `EOFFSCREEN::~EOFFSCREEN()` | destructor | none | none | [291](../../../source-files/291-TIROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:291` |
+| `0x1004eaf34` | `EOFFSCREEN::IsValid()` | method | `unknown_return_t` **slot** | none | [291](../../../source-files/291-TIROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:291` |
+| `0x1004eaf44` | `EOFFSCREEN::BeginDrawing(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [291](../../../source-files/291-TIROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:291` |
+| `0x1004eb0c8` | `EOFFSCREEN::EndDrawing()` | method | `unknown_return_t` **slot** | none | [291](../../../source-files/291-TIROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:291` |
+| `0x1004eb144` | `EOFFSCREEN::CopyImage(EDC, EHRECT const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [291](../../../source-files/291-TIROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:291` |
+| `0x1004eb1c4` | `EOFFSCREEN::CopyImage(EDC, int, int, int, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [291](../../../source-files/291-TIROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:291` |
+| `0x1004eb208` | `EOFFSCREEN::CopyImage(EDC, EHRECT const&, EHPOINT const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [291](../../../source-files/291-TIROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:291` |
+| `0x1004eb2c0` | `EOFFSCREEN::CopyImage(EOFFSCREEN&, EHRECT const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [291](../../../source-files/291-TIROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:291` |
+| `0x1004eb36c` | `EOFFSCREEN::GetDrawingContext() const` | method | `unknown_return_t` **slot** | none | [291](../../../source-files/291-TIROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:291` |
+| `0x1004eb3a4` | `EOFFSCREEN::SetupEnigmaPaint(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [291](../../../source-files/291-TIROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:291` |
+| `0x1004eb3ec` | `EOFFSCREEN::FinishEnigmaPaint()` | method | `unknown_return_t` **slot** | none | [291](../../../source-files/291-TIROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:291` |
 
 <a id="header"></a>
 

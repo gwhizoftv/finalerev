@@ -1,10 +1,14 @@
 # `EngineInterface::GeneralMessageBoxImpl`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 24, destructor 3, constructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028ce188`, 14 slots in its first group | decoded vtable |
 | Base classes | `EngineInterface::GeneralMessageBox` (public) | typeinfo |
@@ -37,34 +41,34 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100038eb8` | `EngineInterface::GeneralMessageBoxImpl::GeneralMessageBoxImpl()` | constructor | none | none | [14](../../source-files/014-GeneralMessageBoxImpl.cpp.md) |
-| `0x100038fe8` | `EngineInterface::GeneralMessageBoxImpl::~GeneralMessageBoxImpl()` | destructor | none | none | [14](../../source-files/014-GeneralMessageBoxImpl.cpp.md) |
-| `0x100039050` | `EngineInterface::GeneralMessageBoxImpl::SetMessageStr(unsigned int, ...)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [14](../../source-files/014-GeneralMessageBoxImpl.cpp.md) |
-| `0x1000390b8` | `EngineInterface::GeneralMessageBoxImpl::SetTitle(unsigned int, ...)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [14](../../source-files/014-GeneralMessageBoxImpl.cpp.md) |
-| `0x100039120` | `EngineInterface::GeneralMessageBoxImpl::SetSuppressionStr(unsigned int, ...)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [14](../../source-files/014-GeneralMessageBoxImpl.cpp.md) |
-| `0x100039188` | `EngineInterface::GeneralMessageBoxImpl::SetHelpID(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [14](../../source-files/014-GeneralMessageBoxImpl.cpp.md) |
-| `0x100039190` | `EngineInterface::GeneralMessageBoxImpl::SetHelpBaseUrlType(HelpBaseUrl)` | method | `unknown_return_t` **slot** | `a1` **slots** | [14](../../source-files/014-GeneralMessageBoxImpl.cpp.md) |
-| `0x100039198` | `EngineInterface::GeneralMessageBoxImpl::SetSuppressValue(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [14](../../source-files/014-GeneralMessageBoxImpl.cpp.md) |
-| `0x1000391a0` | `EngineInterface::GeneralMessageBoxImpl::GetMessageText() const` | method | `unknown_return_t` **slot** | none | [14](../../source-files/014-GeneralMessageBoxImpl.cpp.md) |
-| `0x1000391ac` | `EngineInterface::GeneralMessageBoxImpl::GetTitle() const` | method | `unknown_return_t` **slot** | none | [14](../../source-files/014-GeneralMessageBoxImpl.cpp.md) |
-| `0x1000391b8` | `EngineInterface::GeneralMessageBoxImpl::GetSuppressionStr() const` | method | `unknown_return_t` **slot** | none | [14](../../source-files/014-GeneralMessageBoxImpl.cpp.md) |
-| `0x1000391c4` | `EngineInterface::GeneralMessageBoxImpl::GetHelpID() const` | method | `unknown_return_t` **slot** | none | [14](../../source-files/014-GeneralMessageBoxImpl.cpp.md) |
-| `0x1000391cc` | `EngineInterface::GeneralMessageBoxImpl::GetHelpBaseUrlType() const` | method | `unknown_return_t` **slot** | none | [14](../../source-files/014-GeneralMessageBoxImpl.cpp.md) |
-| `0x1000391d4` | `EngineInterface::GeneralMessageBoxImpl::GetSuppressValue() const` | method | `unknown_return_t` **slot** | none | [14](../../source-files/014-GeneralMessageBoxImpl.cpp.md) |
-| `0x1000391dc` | `EngineInterface::GeneralMessageBoxImpl::GetButtonList() const` | method | `unknown_return_t` **slot** | none | [14](../../source-files/014-GeneralMessageBoxImpl.cpp.md) |
-| `0x1000391e8` | `EngineInterface::GeneralMessageBoxImpl::GetHasButtonRole(EngineInterface::MB_ButtonRole) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [14](../../source-files/014-GeneralMessageBoxImpl.cpp.md) |
-| `0x100039280` | `EngineInterface::GeneralMessageBoxImpl::GetHasSuppression() const` | method | `unknown_return_t` **slot** | none | [14](../../source-files/014-GeneralMessageBoxImpl.cpp.md) |
-| `0x100039288` | `EngineInterface::GeneralMessageBoxImpl::AddButton(EngineInterface::MB_ButtonRole)` | method | `unknown_return_t` **slot** | `a1` **slots** | [14](../../source-files/014-GeneralMessageBoxImpl.cpp.md) |
-| `0x100039290` | `EngineInterface::GeneralMessageBoxImpl::SetHasSuppression(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [14](../../source-files/014-GeneralMessageBoxImpl.cpp.md) |
-| `0x100039298` | `EngineInterface::GeneralMessageBoxImpl::GetIcon() const` | method | `unknown_return_t` **slot** | none | [14](../../source-files/014-GeneralMessageBoxImpl.cpp.md) |
-| `0x1000392a0` | `EngineInterface::GeneralMessageBoxImpl::SetIcon(EngineInterface::MB_Icon)` | method | `unknown_return_t` **slot** | `a1` **slots** | [14](../../source-files/014-GeneralMessageBoxImpl.cpp.md) |
-| `0x1000392a8` | `EngineInterface::GeneralMessageBoxImpl::Run(EngineInterface::DialogResult)` | method | `unknown_return_t` **slot** | `a1` **slots** | [14](../../source-files/014-GeneralMessageBoxImpl.cpp.md) |
-| `0x100565438` | `EngineInterface::GeneralMessageBoxImpl::GetFormattedString(unsigned int, char*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [312](../../source-files/312-MusicSharingDlg.cpp.md) |
-| `0x100565520` | `EngineInterface::GeneralMessageBoxImpl::GetDefaultTitleString()` | method | `unknown_return_t` **slot** | none | [312](../../source-files/312-MusicSharingDlg.cpp.md) |
-| `0x10056557c` | `EngineInterface::GeneralMessageBoxImpl::GetDefaultSuppressionString()` | method | `unknown_return_t` **slot** | none | [312](../../source-files/312-MusicSharingDlg.cpp.md) |
-| `0x1005655d8` | `EngineInterface::GeneralMessageBoxImpl::GetDefaultButtonTextForRole(EngineInterface::MB_ButtonRole)` | method | `unknown_return_t` **slot** | `a1` **slots** | [312](../../source-files/312-MusicSharingDlg.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100038eb8` | `EngineInterface::GeneralMessageBoxImpl::GeneralMessageBoxImpl()` | constructor | none | none | [14](../../source-files/014-GeneralMessageBoxImpl.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:14` |
+| `0x100038fe8` | `EngineInterface::GeneralMessageBoxImpl::~GeneralMessageBoxImpl()` | destructor | none | none | [14](../../source-files/014-GeneralMessageBoxImpl.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:14` |
+| `0x100039050` | `EngineInterface::GeneralMessageBoxImpl::SetMessageStr(unsigned int, ...)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [14](../../source-files/014-GeneralMessageBoxImpl.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:14` |
+| `0x1000390b8` | `EngineInterface::GeneralMessageBoxImpl::SetTitle(unsigned int, ...)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [14](../../source-files/014-GeneralMessageBoxImpl.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:14` |
+| `0x100039120` | `EngineInterface::GeneralMessageBoxImpl::SetSuppressionStr(unsigned int, ...)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [14](../../source-files/014-GeneralMessageBoxImpl.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:14` |
+| `0x100039188` | `EngineInterface::GeneralMessageBoxImpl::SetHelpID(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [14](../../source-files/014-GeneralMessageBoxImpl.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:14` |
+| `0x100039190` | `EngineInterface::GeneralMessageBoxImpl::SetHelpBaseUrlType(HelpBaseUrl)` | method | `unknown_return_t` **slot** | `a1` **slots** | [14](../../source-files/014-GeneralMessageBoxImpl.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:14` |
+| `0x100039198` | `EngineInterface::GeneralMessageBoxImpl::SetSuppressValue(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [14](../../source-files/014-GeneralMessageBoxImpl.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:14` |
+| `0x1000391a0` | `EngineInterface::GeneralMessageBoxImpl::GetMessageText() const` | method | `unknown_return_t` **slot** | none | [14](../../source-files/014-GeneralMessageBoxImpl.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:14` |
+| `0x1000391ac` | `EngineInterface::GeneralMessageBoxImpl::GetTitle() const` | method | `unknown_return_t` **slot** | none | [14](../../source-files/014-GeneralMessageBoxImpl.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:14` |
+| `0x1000391b8` | `EngineInterface::GeneralMessageBoxImpl::GetSuppressionStr() const` | method | `unknown_return_t` **slot** | none | [14](../../source-files/014-GeneralMessageBoxImpl.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:14` |
+| `0x1000391c4` | `EngineInterface::GeneralMessageBoxImpl::GetHelpID() const` | method | `unknown_return_t` **slot** | none | [14](../../source-files/014-GeneralMessageBoxImpl.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:14` |
+| `0x1000391cc` | `EngineInterface::GeneralMessageBoxImpl::GetHelpBaseUrlType() const` | method | `unknown_return_t` **slot** | none | [14](../../source-files/014-GeneralMessageBoxImpl.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:14` |
+| `0x1000391d4` | `EngineInterface::GeneralMessageBoxImpl::GetSuppressValue() const` | method | `unknown_return_t` **slot** | none | [14](../../source-files/014-GeneralMessageBoxImpl.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:14` |
+| `0x1000391dc` | `EngineInterface::GeneralMessageBoxImpl::GetButtonList() const` | method | `unknown_return_t` **slot** | none | [14](../../source-files/014-GeneralMessageBoxImpl.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:14` |
+| `0x1000391e8` | `EngineInterface::GeneralMessageBoxImpl::GetHasButtonRole(EngineInterface::MB_ButtonRole) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [14](../../source-files/014-GeneralMessageBoxImpl.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:14` |
+| `0x100039280` | `EngineInterface::GeneralMessageBoxImpl::GetHasSuppression() const` | method | `unknown_return_t` **slot** | none | [14](../../source-files/014-GeneralMessageBoxImpl.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:14` |
+| `0x100039288` | `EngineInterface::GeneralMessageBoxImpl::AddButton(EngineInterface::MB_ButtonRole)` | method | `unknown_return_t` **slot** | `a1` **slots** | [14](../../source-files/014-GeneralMessageBoxImpl.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:14` |
+| `0x100039290` | `EngineInterface::GeneralMessageBoxImpl::SetHasSuppression(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [14](../../source-files/014-GeneralMessageBoxImpl.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:14` |
+| `0x100039298` | `EngineInterface::GeneralMessageBoxImpl::GetIcon() const` | method | `unknown_return_t` **slot** | none | [14](../../source-files/014-GeneralMessageBoxImpl.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:14` |
+| `0x1000392a0` | `EngineInterface::GeneralMessageBoxImpl::SetIcon(EngineInterface::MB_Icon)` | method | `unknown_return_t` **slot** | `a1` **slots** | [14](../../source-files/014-GeneralMessageBoxImpl.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:14` |
+| `0x1000392a8` | `EngineInterface::GeneralMessageBoxImpl::Run(EngineInterface::DialogResult)` | method | `unknown_return_t` **slot** | `a1` **slots** | [14](../../source-files/014-GeneralMessageBoxImpl.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:14` |
+| `0x100565438` | `EngineInterface::GeneralMessageBoxImpl::GetFormattedString(unsigned int, char*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [312](../../source-files/312-MusicSharingDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:312` |
+| `0x100565520` | `EngineInterface::GeneralMessageBoxImpl::GetDefaultTitleString()` | method | `unknown_return_t` **slot** | none | [312](../../source-files/312-MusicSharingDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:312` |
+| `0x10056557c` | `EngineInterface::GeneralMessageBoxImpl::GetDefaultSuppressionString()` | method | `unknown_return_t` **slot** | none | [312](../../source-files/312-MusicSharingDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:312` |
+| `0x1005655d8` | `EngineInterface::GeneralMessageBoxImpl::GetDefaultButtonTextForRole(EngineInterface::MB_ButtonRole)` | method | `unknown_return_t` **slot** | `a1` **slots** | [312](../../source-files/312-MusicSharingDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:312` |
 
 ## Static members
 

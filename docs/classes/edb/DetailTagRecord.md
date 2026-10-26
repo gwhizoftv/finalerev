@@ -1,10 +1,14 @@
 # `edb::DetailTagRecord`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 7, constructor 2, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 24 bytes (exact) | `std::vector<edb::DetailTagRecord>` holds `SIZE_MAX / 24` |
 | Polymorphic | yes: vtable `0x1028f8b50`, 8 slots in its first group | decoded vtable |
 | Base classes | `edb::eDatabaseObject` (public) | typeinfo |
@@ -31,18 +35,18 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10028f5f4` | `edb::DetailTagRecord::GetObjectCount() const` | method | `unknown_return_t` **slot** | none | [147](../../source-files/147-MarkupMaps.cpp.md) |
-| `0x10028f61c` | `edb::DetailTagRecord::GetRecordCount() const` | method | `unknown_return_t` **slot** | none | [147](../../source-files/147-MarkupMaps.cpp.md) |
-| `0x10028f634` | `edb::DetailTagRecord::GetObjectSlack() const` | method | `unknown_return_t` **slot** | none | [147](../../source-files/147-MarkupMaps.cpp.md) |
-| `0x100490bd0` | `edb::DetailTagRecord::AllocMgr(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [274](../../source-files/274-edbDetails.cpp.md) |
-| `0x100490dd8` | `edb::DetailTagRecord::DetailTagRecord()` | constructor | none | none | [274](../../source-files/274-edbDetails.cpp.md) |
-| `0x100691da0` | `edb::DetailTagRecord::DetailTagRecord(edb::DetailTagRecord const&)` | constructor | none | `a1` **slots** | [388](../../source-files/388-edbDocList.cpp.md) |
-| `0x100691ee8` | `edb::DetailTagRecord::~DetailTagRecord()` | destructor | none | none | [388](../../source-files/388-edbDocList.cpp.md) |
-| `0x100691f70` | `edb::DetailTagRecord::GetObjectSize() const` | method | `unknown_return_t` **slot** | none | [388](../../source-files/388-edbDocList.cpp.md) |
-| `0x100691f98` | `edb::DetailTagRecord::GetDataPtr(unsigned short, unsigned short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [388](../../source-files/388-edbDocList.cpp.md) |
-| `0x100691fc0` | `edb::DetailTagRecord::GetEntryDetailDataPtr(int, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [388](../../source-files/388-edbDocList.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10028f5f4` | `edb::DetailTagRecord::GetObjectCount() const` | method | `unknown_return_t` **slot** | none | [147](../../source-files/147-MarkupMaps.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:147` |
+| `0x10028f61c` | `edb::DetailTagRecord::GetRecordCount() const` | method | `unknown_return_t` **slot** | none | [147](../../source-files/147-MarkupMaps.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:147` |
+| `0x10028f634` | `edb::DetailTagRecord::GetObjectSlack() const` | method | `unknown_return_t` **slot** | none | [147](../../source-files/147-MarkupMaps.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:147` |
+| `0x100490bd0` | `edb::DetailTagRecord::AllocMgr(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [274](../../source-files/274-edbDetails.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:274` |
+| `0x100490dd8` | `edb::DetailTagRecord::DetailTagRecord()` | constructor | none | none | [274](../../source-files/274-edbDetails.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:274` |
+| `0x100691da0` | `edb::DetailTagRecord::DetailTagRecord(edb::DetailTagRecord const&)` | constructor | none | `a1` **slots** | [388](../../source-files/388-edbDocList.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:388` |
+| `0x100691ee8` | `edb::DetailTagRecord::~DetailTagRecord()` | destructor | none | none | [388](../../source-files/388-edbDocList.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:388` |
+| `0x100691f70` | `edb::DetailTagRecord::GetObjectSize() const` | method | `unknown_return_t` **slot** | none | [388](../../source-files/388-edbDocList.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:388` |
+| `0x100691f98` | `edb::DetailTagRecord::GetDataPtr(unsigned short, unsigned short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [388](../../source-files/388-edbDocList.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:388` |
+| `0x100691fc0` | `edb::DetailTagRecord::GetEntryDetailDataPtr(int, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [388](../../source-files/388-edbDocList.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:388` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `MIDI_NONE_SYS`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | destructor 3, method 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028d0a18`, 7 slots in its first group | decoded vtable |
 | Base classes | `MIDI_SYS` (public) | typeinfo |
@@ -30,10 +34,10 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1000b66e0` | `MIDI_NONE_SYS::~MIDI_NONE_SYS()` | destructor | none | none | [38](../../../source-files/038-CMSYS.cpp.md) |
-| `0x1000b673c` | `MIDI_NONE_SYS::IMIDI_NONE_SYS()` | method | `unknown_return_t` **slot** | none | [38](../../../source-files/038-CMSYS.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1000b66e0` | `MIDI_NONE_SYS::~MIDI_NONE_SYS()` | destructor | none | none | [38](../../../source-files/038-CMSYS.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:38` |
+| `0x1000b673c` | `MIDI_NONE_SYS::IMIDI_NONE_SYS()` | method | `unknown_return_t` **slot** | none | [38](../../../source-files/038-CMSYS.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:38` |
 
 <a id="header"></a>
 

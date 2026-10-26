@@ -1,10 +1,14 @@
 # `BOOKMARK`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 37, constructor 3, destructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 106 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -51,48 +55,48 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100674df4` | `BOOKMARK::BOOKMARK()` | constructor | none | none | [382](../../../source-files/382-MARKERS.CPP.md) |
-| `0x100674e24` | `BOOKMARK::~BOOKMARK()` | destructor | none | none | [382](../../../source-files/382-MARKERS.CPP.md) |
-| `0x1006763d8` | `BOOKMARK::Load(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [382](../../../source-files/382-MARKERS.CPP.md) |
-| `0x100676a04` | `BOOKMARK::SetFromCurrentViewStyle()` | method | `unknown_return_t` **slot** | none | [382](../../../source-files/382-MARKERS.CPP.md) |
-| `0x100676c6c` | `BOOKMARK::BOOKMARK(unsigned short)` | constructor | none | `a1` **slots** | [382](../../../source-files/382-MARKERS.CPP.md) |
-| `0x100676cd0` | `BOOKMARK::DoBookmark() const` | method | `unknown_return_t` **slot** | none | [382](../../../source-files/382-MARKERS.CPP.md) |
-| `0x100677498` | `BOOKMARK::SaveBookmark(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [382](../../../source-files/382-MARKERS.CPP.md) |
-| `0x100677658` | `BOOKMARK::CreateBookmark()` | method | `unknown_return_t` **slot** | none | [382](../../../source-files/382-MARKERS.CPP.md) |
-| `0x1006776c4` | `BOOKMARK::Save(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [382](../../../source-files/382-MARKERS.CPP.md) |
-| `0x100677768` | `BOOKMARK::ExistBookmark(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [382](../../../source-files/382-MARKERS.CPP.md) |
-| `0x100677778` | `BOOKMARK::DeleteBookmark(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [382](../../../source-files/382-MARKERS.CPP.md) |
-| `0x100677830` | `BOOKMARK::SweepBookmarks(unsigned short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [382](../../../source-files/382-MARKERS.CPP.md) |
-| `0x10067788c` | `BOOKMARK::SweepBookmarksBack(unsigned short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [382](../../../source-files/382-MARKERS.CPP.md) |
-| `0x1006778e8` | `BOOKMARK::FX_LoadEData(EDataID const&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [382](../../../source-files/382-MARKERS.CPP.md) |
-| `0x100677abc` | `BOOKMARK::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [382](../../../source-files/382-MARKERS.CPP.md) |
-| `0x100677c4c` | `BOOKMARK::FX_CreateEData(EDataID&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [382](../../../source-files/382-MARKERS.CPP.md) |
-| `0x100677cb0` | `BOOKMARK::FX_DeleteEData(EDataID const&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [382](../../../source-files/382-MARKERS.CPP.md) |
-| `0x100677cec` | `BOOKMARK::FX_PreviousEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [382](../../../source-files/382-MARKERS.CPP.md) |
-| `0x100677d54` | `BOOKMARK::FX_NextEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [382](../../../source-files/382-MARKERS.CPP.md) |
-| `0x100a77ea4` | `BOOKMARK::GetBookmarkSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [611](../../../source-files/611-BookmarkMarkup.cpp.md) |
-| `0x100a77ee8` | `BOOKMARK::SetPageViewStyle(BOOKMARK&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [611](../../../source-files/611-BookmarkMarkup.cpp.md) |
-| `0x100a77f10` | `BOOKMARK::SetScrollViewStyle(BOOKMARK&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [611](../../../source-files/611-BookmarkMarkup.cpp.md) |
-| `0x100a77f38` | `BOOKMARK::SetViewPerc(BOOKMARK&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [611](../../../source-files/611-BookmarkMarkup.cpp.md) |
-| `0x100a77f64` | `BOOKMARK::SetChangePercent(BOOKMARK&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [611](../../../source-files/611-BookmarkMarkup.cpp.md) |
-| `0x100a77f74` | `BOOKMARK::SetNameRawTextID(BOOKMARK&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [611](../../../source-files/611-BookmarkMarkup.cpp.md) |
-| `0x100a77fa0` | `BOOKMARK::SetPage(BOOKMARK&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [611](../../../source-files/611-BookmarkMarkup.cpp.md) |
-| `0x100a77fcc` | `BOOKMARK::SetHorz(BOOKMARK&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [611](../../../source-files/611-BookmarkMarkup.cpp.md) |
-| `0x100a77ff8` | `BOOKMARK::SetVert(BOOKMARK&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [611](../../../source-files/611-BookmarkMarkup.cpp.md) |
-| `0x100a78024` | `BOOKMARK::SetChangeHorz(BOOKMARK&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [611](../../../source-files/611-BookmarkMarkup.cpp.md) |
-| `0x100a78034` | `BOOKMARK::SetChangeVert(BOOKMARK&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [611](../../../source-files/611-BookmarkMarkup.cpp.md) |
-| `0x100a78044` | `BOOKMARK::SetMeas(BOOKMARK&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [611](../../../source-files/611-BookmarkMarkup.cpp.md) |
-| `0x100a78070` | `BOOKMARK::SetInst(BOOKMARK&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [611](../../../source-files/611-BookmarkMarkup.cpp.md) |
-| `0x100a7809c` | `BOOKMARK::SetStaffSet(BOOKMARK&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [611](../../../source-files/611-BookmarkMarkup.cpp.md) |
-| `0x100a780c8` | `BOOKMARK::SetChangeInst(BOOKMARK&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [611](../../../source-files/611-BookmarkMarkup.cpp.md) |
-| `0x100a780d8` | `BOOKMARK::SetChangeSset(BOOKMARK&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [611](../../../source-files/611-BookmarkMarkup.cpp.md) |
-| `0x100a780e8` | `BOOKMARK::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [611](../../../source-files/611-BookmarkMarkup.cpp.md) |
-| `0x100a78668` | `BOOKMARK::CreateBookmark(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [611](../../../source-files/611-BookmarkMarkup.cpp.md) |
-| `0x100a787c8` | `BOOKMARK::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [611](../../../source-files/611-BookmarkMarkup.cpp.md) |
-| `0x100a78834` | `BOOKMARK::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [611](../../../source-files/611-BookmarkMarkup.cpp.md) |
-| `0x100a789b0` | `BOOKMARK::AddBookmarkTypeMarkup(MarkupElement&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [611](../../../source-files/611-BookmarkMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100674df4` | `BOOKMARK::BOOKMARK()` | constructor | none | none | [382](../../../source-files/382-MARKERS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:382` |
+| `0x100674e24` | `BOOKMARK::~BOOKMARK()` | destructor | none | none | [382](../../../source-files/382-MARKERS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:382` |
+| `0x1006763d8` | `BOOKMARK::Load(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [382](../../../source-files/382-MARKERS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:382` |
+| `0x100676a04` | `BOOKMARK::SetFromCurrentViewStyle()` | method | `unknown_return_t` **slot** | none | [382](../../../source-files/382-MARKERS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:382` |
+| `0x100676c6c` | `BOOKMARK::BOOKMARK(unsigned short)` | constructor | none | `a1` **slots** | [382](../../../source-files/382-MARKERS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:382` |
+| `0x100676cd0` | `BOOKMARK::DoBookmark() const` | method | `unknown_return_t` **slot** | none | [382](../../../source-files/382-MARKERS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:382` |
+| `0x100677498` | `BOOKMARK::SaveBookmark(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [382](../../../source-files/382-MARKERS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:382` |
+| `0x100677658` | `BOOKMARK::CreateBookmark()` | method | `unknown_return_t` **slot** | none | [382](../../../source-files/382-MARKERS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:382` |
+| `0x1006776c4` | `BOOKMARK::Save(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [382](../../../source-files/382-MARKERS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:382` |
+| `0x100677768` | `BOOKMARK::ExistBookmark(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [382](../../../source-files/382-MARKERS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:382` |
+| `0x100677778` | `BOOKMARK::DeleteBookmark(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [382](../../../source-files/382-MARKERS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:382` |
+| `0x100677830` | `BOOKMARK::SweepBookmarks(unsigned short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [382](../../../source-files/382-MARKERS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:382` |
+| `0x10067788c` | `BOOKMARK::SweepBookmarksBack(unsigned short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [382](../../../source-files/382-MARKERS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:382` |
+| `0x1006778e8` | `BOOKMARK::FX_LoadEData(EDataID const&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [382](../../../source-files/382-MARKERS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:382` |
+| `0x100677abc` | `BOOKMARK::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [382](../../../source-files/382-MARKERS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:382` |
+| `0x100677c4c` | `BOOKMARK::FX_CreateEData(EDataID&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [382](../../../source-files/382-MARKERS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:382` |
+| `0x100677cb0` | `BOOKMARK::FX_DeleteEData(EDataID const&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [382](../../../source-files/382-MARKERS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:382` |
+| `0x100677cec` | `BOOKMARK::FX_PreviousEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [382](../../../source-files/382-MARKERS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:382` |
+| `0x100677d54` | `BOOKMARK::FX_NextEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [382](../../../source-files/382-MARKERS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:382` |
+| `0x100a77ea4` | `BOOKMARK::GetBookmarkSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [611](../../../source-files/611-BookmarkMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:611` |
+| `0x100a77ee8` | `BOOKMARK::SetPageViewStyle(BOOKMARK&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [611](../../../source-files/611-BookmarkMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:611` |
+| `0x100a77f10` | `BOOKMARK::SetScrollViewStyle(BOOKMARK&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [611](../../../source-files/611-BookmarkMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:611` |
+| `0x100a77f38` | `BOOKMARK::SetViewPerc(BOOKMARK&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [611](../../../source-files/611-BookmarkMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:611` |
+| `0x100a77f64` | `BOOKMARK::SetChangePercent(BOOKMARK&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [611](../../../source-files/611-BookmarkMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:611` |
+| `0x100a77f74` | `BOOKMARK::SetNameRawTextID(BOOKMARK&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [611](../../../source-files/611-BookmarkMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:611` |
+| `0x100a77fa0` | `BOOKMARK::SetPage(BOOKMARK&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [611](../../../source-files/611-BookmarkMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:611` |
+| `0x100a77fcc` | `BOOKMARK::SetHorz(BOOKMARK&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [611](../../../source-files/611-BookmarkMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:611` |
+| `0x100a77ff8` | `BOOKMARK::SetVert(BOOKMARK&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [611](../../../source-files/611-BookmarkMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:611` |
+| `0x100a78024` | `BOOKMARK::SetChangeHorz(BOOKMARK&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [611](../../../source-files/611-BookmarkMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:611` |
+| `0x100a78034` | `BOOKMARK::SetChangeVert(BOOKMARK&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [611](../../../source-files/611-BookmarkMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:611` |
+| `0x100a78044` | `BOOKMARK::SetMeas(BOOKMARK&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [611](../../../source-files/611-BookmarkMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:611` |
+| `0x100a78070` | `BOOKMARK::SetInst(BOOKMARK&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [611](../../../source-files/611-BookmarkMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:611` |
+| `0x100a7809c` | `BOOKMARK::SetStaffSet(BOOKMARK&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [611](../../../source-files/611-BookmarkMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:611` |
+| `0x100a780c8` | `BOOKMARK::SetChangeInst(BOOKMARK&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [611](../../../source-files/611-BookmarkMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:611` |
+| `0x100a780d8` | `BOOKMARK::SetChangeSset(BOOKMARK&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [611](../../../source-files/611-BookmarkMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:611` |
+| `0x100a780e8` | `BOOKMARK::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [611](../../../source-files/611-BookmarkMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:611` |
+| `0x100a78668` | `BOOKMARK::CreateBookmark(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [611](../../../source-files/611-BookmarkMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:611` |
+| `0x100a787c8` | `BOOKMARK::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [611](../../../source-files/611-BookmarkMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:611` |
+| `0x100a78834` | `BOOKMARK::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [611](../../../source-files/611-BookmarkMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:611` |
+| `0x100a789b0` | `BOOKMARK::AddBookmarkTypeMarkup(MarkupElement&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [611](../../../source-files/611-BookmarkMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:611` |
 
 ## Static members
 

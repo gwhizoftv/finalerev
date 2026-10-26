@@ -1,10 +1,14 @@
 # `LearnedChordDef`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 36, constructor 4, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 26 bytes (exact) | `std::vector<LearnedChordDef>` holds `SIZE_MAX / 26` |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -55,48 +59,48 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100a9fc28` | `LearnedChordDef::GetLearnedChordDefSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [619](../../../source-files/619-LearnedChordDefMarkup.cpp.md) |
-| `0x100a9fc6c` | `LearnedChordDef::SetSuffix(LearnedChordDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [619](../../../source-files/619-LearnedChordDefMarkup.cpp.md) |
-| `0x100a9fc98` | `LearnedChordDef::SetFbStyleID(LearnedChordDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [619](../../../source-files/619-LearnedChordDefMarkup.cpp.md) |
-| `0x100a9fcc4` | `LearnedChordDef::SetRootScaleNum(LearnedChordDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [619](../../../source-files/619-LearnedChordDefMarkup.cpp.md) |
-| `0x100a9fcf8` | `LearnedChordDef::SetRootAlter(LearnedChordDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [619](../../../source-files/619-LearnedChordDefMarkup.cpp.md) |
-| `0x100a9fd34` | `LearnedChordDef::SetRootLowerCase(LearnedChordDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [619](../../../source-files/619-LearnedChordDefMarkup.cpp.md) |
-| `0x100a9fd44` | `LearnedChordDef::SetPlaySuffix(LearnedChordDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [619](../../../source-files/619-LearnedChordDefMarkup.cpp.md) |
-| `0x100a9fd54` | `LearnedChordDef::SetShowRoot(LearnedChordDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [619](../../../source-files/619-LearnedChordDefMarkup.cpp.md) |
-| `0x100a9fd64` | `LearnedChordDef::SetPlayRoot(LearnedChordDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [619](../../../source-files/619-LearnedChordDefMarkup.cpp.md) |
-| `0x100a9fd74` | `LearnedChordDef::SetShowFretboard(LearnedChordDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [619](../../../source-files/619-LearnedChordDefMarkup.cpp.md) |
-| `0x100a9fd84` | `LearnedChordDef::SetShowSuffix(LearnedChordDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [619](../../../source-files/619-LearnedChordDefMarkup.cpp.md) |
-| `0x100a9fd94` | `LearnedChordDef::SetPlayFretboard(LearnedChordDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [619](../../../source-files/619-LearnedChordDefMarkup.cpp.md) |
-| `0x100a9fda4` | `LearnedChordDef::SetBassScaleNum(LearnedChordDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [619](../../../source-files/619-LearnedChordDefMarkup.cpp.md) |
-| `0x100a9fdd8` | `LearnedChordDef::SetBassAlter(LearnedChordDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [619](../../../source-files/619-LearnedChordDefMarkup.cpp.md) |
-| `0x100a9fe14` | `LearnedChordDef::SetBassLowerCase(LearnedChordDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [619](../../../source-files/619-LearnedChordDefMarkup.cpp.md) |
-| `0x100a9fe24` | `LearnedChordDef::SetBassPosition(LearnedChordDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [619](../../../source-files/619-LearnedChordDefMarkup.cpp.md) |
-| `0x100a9febc` | `LearnedChordDef::SetShowAltBass(LearnedChordDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [619](../../../source-files/619-LearnedChordDefMarkup.cpp.md) |
-| `0x100a9fecc` | `LearnedChordDef::SetPlayAltBass(LearnedChordDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [619](../../../source-files/619-LearnedChordDefMarkup.cpp.md) |
-| `0x100a9fedc` | `LearnedChordDef::SetCapoValue(LearnedChordDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [619](../../../source-files/619-LearnedChordDefMarkup.cpp.md) |
-| `0x100a9ff20` | `LearnedChordDef::SetUseLocalCapo(LearnedChordDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [619](../../../source-files/619-LearnedChordDefMarkup.cpp.md) |
-| `0x100a9ff30` | `LearnedChordDef::SetHidden(LearnedChordDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [619](../../../source-files/619-LearnedChordDefMarkup.cpp.md) |
-| `0x100a9ff40` | `LearnedChordDef::SetNoChord(LearnedChordDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [619](../../../source-files/619-LearnedChordDefMarkup.cpp.md) |
-| `0x100a9ff50` | `LearnedChordDef::SetFretInci(LearnedChordDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [619](../../../source-files/619-LearnedChordDefMarkup.cpp.md) |
-| `0x100a9ff8c` | `LearnedChordDef::SetUseFretFont(LearnedChordDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [619](../../../source-files/619-LearnedChordDefMarkup.cpp.md) |
-| `0x100a9ff9c` | `LearnedChordDef::SetHashValue(LearnedChordDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [619](../../../source-files/619-LearnedChordDefMarkup.cpp.md) |
-| `0x100a9ffc8` | `LearnedChordDef::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [619](../../../source-files/619-LearnedChordDefMarkup.cpp.md) |
-| `0x100aa083c` | `LearnedChordDef::CreateLearnedChordDef(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [619](../../../source-files/619-LearnedChordDefMarkup.cpp.md) |
-| `0x100aa0958` | `LearnedChordDef::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [619](../../../source-files/619-LearnedChordDefMarkup.cpp.md) |
-| `0x100aa09e0` | `LearnedChordDef::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short, unsigned short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [619](../../../source-files/619-LearnedChordDefMarkup.cpp.md) |
-| `0x100ad0440` | `LearnedChordDef::LearnedChordDef()` | constructor | none | none | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad0460` | `LearnedChordDef::LearnedChordDef(char const*)` | constructor | none | `a1` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad0470` | `LearnedChordDef::LearnedChordDef(LearnedChordDef const&)` | constructor | none | `a1` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad04b8` | `LearnedChordDef::operator=(LearnedChordDef const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad04fc` | `LearnedChordDef::LoadLearnedChord(edb::eDetailKey const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad0574` | `LearnedChordDef::LoadLearnedChord(unsigned short, unsigned short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad05e4` | `LearnedChordDef::SaveLearnedChord(unsigned short, unsigned short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad0604` | `LearnedChordDef::CreateLearnedChord(unsigned short, unsigned short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad0668` | `LearnedChordDef::Exist(unsigned short, unsigned short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad068c` | `LearnedChordDef::Sweep(edb::eDetailKey&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad06e8` | `LearnedChordDef::Delete(unsigned short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100a9fc28` | `LearnedChordDef::GetLearnedChordDefSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [619](../../../source-files/619-LearnedChordDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:619` |
+| `0x100a9fc6c` | `LearnedChordDef::SetSuffix(LearnedChordDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [619](../../../source-files/619-LearnedChordDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:619` |
+| `0x100a9fc98` | `LearnedChordDef::SetFbStyleID(LearnedChordDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [619](../../../source-files/619-LearnedChordDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:619` |
+| `0x100a9fcc4` | `LearnedChordDef::SetRootScaleNum(LearnedChordDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [619](../../../source-files/619-LearnedChordDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:619` |
+| `0x100a9fcf8` | `LearnedChordDef::SetRootAlter(LearnedChordDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [619](../../../source-files/619-LearnedChordDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:619` |
+| `0x100a9fd34` | `LearnedChordDef::SetRootLowerCase(LearnedChordDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [619](../../../source-files/619-LearnedChordDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:619` |
+| `0x100a9fd44` | `LearnedChordDef::SetPlaySuffix(LearnedChordDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [619](../../../source-files/619-LearnedChordDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:619` |
+| `0x100a9fd54` | `LearnedChordDef::SetShowRoot(LearnedChordDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [619](../../../source-files/619-LearnedChordDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:619` |
+| `0x100a9fd64` | `LearnedChordDef::SetPlayRoot(LearnedChordDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [619](../../../source-files/619-LearnedChordDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:619` |
+| `0x100a9fd74` | `LearnedChordDef::SetShowFretboard(LearnedChordDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [619](../../../source-files/619-LearnedChordDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:619` |
+| `0x100a9fd84` | `LearnedChordDef::SetShowSuffix(LearnedChordDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [619](../../../source-files/619-LearnedChordDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:619` |
+| `0x100a9fd94` | `LearnedChordDef::SetPlayFretboard(LearnedChordDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [619](../../../source-files/619-LearnedChordDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:619` |
+| `0x100a9fda4` | `LearnedChordDef::SetBassScaleNum(LearnedChordDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [619](../../../source-files/619-LearnedChordDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:619` |
+| `0x100a9fdd8` | `LearnedChordDef::SetBassAlter(LearnedChordDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [619](../../../source-files/619-LearnedChordDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:619` |
+| `0x100a9fe14` | `LearnedChordDef::SetBassLowerCase(LearnedChordDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [619](../../../source-files/619-LearnedChordDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:619` |
+| `0x100a9fe24` | `LearnedChordDef::SetBassPosition(LearnedChordDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [619](../../../source-files/619-LearnedChordDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:619` |
+| `0x100a9febc` | `LearnedChordDef::SetShowAltBass(LearnedChordDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [619](../../../source-files/619-LearnedChordDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:619` |
+| `0x100a9fecc` | `LearnedChordDef::SetPlayAltBass(LearnedChordDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [619](../../../source-files/619-LearnedChordDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:619` |
+| `0x100a9fedc` | `LearnedChordDef::SetCapoValue(LearnedChordDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [619](../../../source-files/619-LearnedChordDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:619` |
+| `0x100a9ff20` | `LearnedChordDef::SetUseLocalCapo(LearnedChordDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [619](../../../source-files/619-LearnedChordDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:619` |
+| `0x100a9ff30` | `LearnedChordDef::SetHidden(LearnedChordDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [619](../../../source-files/619-LearnedChordDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:619` |
+| `0x100a9ff40` | `LearnedChordDef::SetNoChord(LearnedChordDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [619](../../../source-files/619-LearnedChordDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:619` |
+| `0x100a9ff50` | `LearnedChordDef::SetFretInci(LearnedChordDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [619](../../../source-files/619-LearnedChordDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:619` |
+| `0x100a9ff8c` | `LearnedChordDef::SetUseFretFont(LearnedChordDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [619](../../../source-files/619-LearnedChordDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:619` |
+| `0x100a9ff9c` | `LearnedChordDef::SetHashValue(LearnedChordDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [619](../../../source-files/619-LearnedChordDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:619` |
+| `0x100a9ffc8` | `LearnedChordDef::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [619](../../../source-files/619-LearnedChordDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:619` |
+| `0x100aa083c` | `LearnedChordDef::CreateLearnedChordDef(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [619](../../../source-files/619-LearnedChordDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:619` |
+| `0x100aa0958` | `LearnedChordDef::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [619](../../../source-files/619-LearnedChordDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:619` |
+| `0x100aa09e0` | `LearnedChordDef::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short, unsigned short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [619](../../../source-files/619-LearnedChordDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:619` |
+| `0x100ad0440` | `LearnedChordDef::LearnedChordDef()` | constructor | none | none | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad0460` | `LearnedChordDef::LearnedChordDef(char const*)` | constructor | none | `a1` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad0470` | `LearnedChordDef::LearnedChordDef(LearnedChordDef const&)` | constructor | none | `a1` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad04b8` | `LearnedChordDef::operator=(LearnedChordDef const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad04fc` | `LearnedChordDef::LoadLearnedChord(edb::eDetailKey const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad0574` | `LearnedChordDef::LoadLearnedChord(unsigned short, unsigned short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad05e4` | `LearnedChordDef::SaveLearnedChord(unsigned short, unsigned short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad0604` | `LearnedChordDef::CreateLearnedChord(unsigned short, unsigned short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad0668` | `LearnedChordDef::Exist(unsigned short, unsigned short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad068c` | `LearnedChordDef::Sweep(edb::eDetailKey&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad06e8` | `LearnedChordDef::Delete(unsigned short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
 
 ## Static members
 

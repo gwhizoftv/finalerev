@@ -1,10 +1,14 @@
 # `EDIT_TEXT_BLOCK_SESSION`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 19, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x102910b70`, 24 slots in its first group | decoded vtable |
 | Base classes | `EDIT_TEXT_BLOCK` (public) | typeinfo |
@@ -47,28 +51,28 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1006fdfd8` | `EDIT_TEXT_BLOCK_SESSION::StartEdit(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [418](../../../source-files/418-EDTEXT.CPP.md) |
-| `0x1006fe044` | `EDIT_TEXT_BLOCK_SESSION::EndEdit(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [418](../../../source-files/418-EDTEXT.CPP.md) |
-| `0x1007024b0` | `EDIT_TEXT_BLOCK_SESSION::Reset()` | method | `unknown_return_t` **slot** | none | [418](../../../source-files/418-EDTEXT.CPP.md) |
-| `0x1007024f4` | `EDIT_TEXT_BLOCK_SESSION::UndoEdit(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [418](../../../source-files/418-EDTEXT.CPP.md) |
-| `0x1007025a0` | `EDIT_TEXT_BLOCK_SESSION::RedoEdit(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [418](../../../source-files/418-EDTEXT.CPP.md) |
-| `0x10070264c` | `EDIT_TEXT_BLOCK_SESSION::DoKey(TM_KEYDOWN_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [418](../../../source-files/418-EDTEXT.CPP.md) |
-| `0x100702668` | `EDIT_TEXT_BLOCK_SESSION::DoKey(int, bool, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [418](../../../source-files/418-EDTEXT.CPP.md) |
-| `0x100702670` | `EDIT_TEXT_BLOCK_SESSION::DoKey(unsigned short const*, EGC_TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [418](../../../source-files/418-EDTEXT.CPP.md) |
-| `0x100702678` | `EDIT_TEXT_BLOCK_SESSION::DoCut()` | method | `unknown_return_t` **slot** | none | [418](../../../source-files/418-EDTEXT.CPP.md) |
-| `0x1007026e8` | `EDIT_TEXT_BLOCK_SESSION::DoPaste(NSPasteboard*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [418](../../../source-files/418-EDTEXT.CPP.md) |
-| `0x100702760` | `EDIT_TEXT_BLOCK_SESSION::DoPasteSpecial(unsigned short const*, EGC_TEXT_ENCODING, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [418](../../../source-files/418-EDTEXT.CPP.md) |
-| `0x100a81364` | `EDIT_TEXT_BLOCK_SESSION::InsertText(__CFAttributedString const*, CFRange&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [615](../../../source-files/615-TBROTS.CPP.md) |
-| `0x100a81694` | `EDIT_TEXT_BLOCK_SESSION::InsertText(__CFString const*, CFRange&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [615](../../../source-files/615-TBROTS.CPP.md) |
-| `0x100a81900` | `EDIT_TEXT_BLOCK_SESSION::DoKeyForCommand(int, bool, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [615](../../../source-files/615-TBROTS.CPP.md) |
-| `0x100a81960` | `EDIT_TEXT_BLOCK_SESSION::UnmarkText(CFRange&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [615](../../../source-files/615-TBROTS.CPP.md) |
-| `0x100a81a1c` | `EDIT_TEXT_BLOCK_SESSION::SelectedRange(CFRange&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [615](../../../source-files/615-TBROTS.CPP.md) |
-| `0x100a81a44` | `EDIT_TEXT_BLOCK_SESSION::SetSelectedRange(CFRange&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [615](../../../source-files/615-TBROTS.CPP.md) |
-| `0x100a81a68` | `EDIT_TEXT_BLOCK_SESSION::CharacterIndexForPoint(EHPOINT)` | method | `unknown_return_t` **slot** | `a1` **slots** | [615](../../../source-files/615-TBROTS.CPP.md) |
-| `0x100a81a90` | `EDIT_TEXT_BLOCK_SESSION::FirstRectForCharacterRange(CFRange&, CFRange*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [615](../../../source-files/615-TBROTS.CPP.md) |
-| `0x100a85ab4` | `EDIT_TEXT_BLOCK_SESSION::~EDIT_TEXT_BLOCK_SESSION()` | destructor | none | none | [615](../../../source-files/615-TBROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1006fdfd8` | `EDIT_TEXT_BLOCK_SESSION::StartEdit(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [418](../../../source-files/418-EDTEXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:418` |
+| `0x1006fe044` | `EDIT_TEXT_BLOCK_SESSION::EndEdit(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [418](../../../source-files/418-EDTEXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:418` |
+| `0x1007024b0` | `EDIT_TEXT_BLOCK_SESSION::Reset()` | method | `unknown_return_t` **slot** | none | [418](../../../source-files/418-EDTEXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:418` |
+| `0x1007024f4` | `EDIT_TEXT_BLOCK_SESSION::UndoEdit(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [418](../../../source-files/418-EDTEXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:418` |
+| `0x1007025a0` | `EDIT_TEXT_BLOCK_SESSION::RedoEdit(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [418](../../../source-files/418-EDTEXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:418` |
+| `0x10070264c` | `EDIT_TEXT_BLOCK_SESSION::DoKey(TM_KEYDOWN_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [418](../../../source-files/418-EDTEXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:418` |
+| `0x100702668` | `EDIT_TEXT_BLOCK_SESSION::DoKey(int, bool, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [418](../../../source-files/418-EDTEXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:418` |
+| `0x100702670` | `EDIT_TEXT_BLOCK_SESSION::DoKey(unsigned short const*, EGC_TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [418](../../../source-files/418-EDTEXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:418` |
+| `0x100702678` | `EDIT_TEXT_BLOCK_SESSION::DoCut()` | method | `unknown_return_t` **slot** | none | [418](../../../source-files/418-EDTEXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:418` |
+| `0x1007026e8` | `EDIT_TEXT_BLOCK_SESSION::DoPaste(NSPasteboard*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [418](../../../source-files/418-EDTEXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:418` |
+| `0x100702760` | `EDIT_TEXT_BLOCK_SESSION::DoPasteSpecial(unsigned short const*, EGC_TEXT_ENCODING, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [418](../../../source-files/418-EDTEXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:418` |
+| `0x100a81364` | `EDIT_TEXT_BLOCK_SESSION::InsertText(__CFAttributedString const*, CFRange&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [615](../../../source-files/615-TBROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:615` |
+| `0x100a81694` | `EDIT_TEXT_BLOCK_SESSION::InsertText(__CFString const*, CFRange&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [615](../../../source-files/615-TBROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:615` |
+| `0x100a81900` | `EDIT_TEXT_BLOCK_SESSION::DoKeyForCommand(int, bool, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [615](../../../source-files/615-TBROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:615` |
+| `0x100a81960` | `EDIT_TEXT_BLOCK_SESSION::UnmarkText(CFRange&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [615](../../../source-files/615-TBROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:615` |
+| `0x100a81a1c` | `EDIT_TEXT_BLOCK_SESSION::SelectedRange(CFRange&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [615](../../../source-files/615-TBROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:615` |
+| `0x100a81a44` | `EDIT_TEXT_BLOCK_SESSION::SetSelectedRange(CFRange&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [615](../../../source-files/615-TBROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:615` |
+| `0x100a81a68` | `EDIT_TEXT_BLOCK_SESSION::CharacterIndexForPoint(EHPOINT)` | method | `unknown_return_t` **slot** | `a1` **slots** | [615](../../../source-files/615-TBROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:615` |
+| `0x100a81a90` | `EDIT_TEXT_BLOCK_SESSION::FirstRectForCharacterRange(CFRange&, CFRange*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [615](../../../source-files/615-TBROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:615` |
+| `0x100a85ab4` | `EDIT_TEXT_BLOCK_SESSION::~EDIT_TEXT_BLOCK_SESSION()` | destructor | none | none | [615](../../../source-files/615-TBROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:615` |
 
 <a id="header"></a>
 

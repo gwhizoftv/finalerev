@@ -1,10 +1,14 @@
 # `TM_MOUSECLICK_DATA`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | destructor 2, method 1, constructor 1, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 72 bytes (allocation) | `operator new(72)` before its constructor |
 | Polymorphic | yes: vtable `0x1028cf698`, 3 slots in its first group | decoded vtable |
 | Base classes | `TM_DATA` (public) | typeinfo |
@@ -26,12 +30,12 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100077a74` | `TM_MOUSECLICK_DATA::~TM_MOUSECLICK_DATA()` | destructor | none | none | [27](../../../source-files/027-MusView.mm.md) |
-| `0x10007d1dc` | `TM_MOUSECLICK_DATA::Clone() const` | method | `unknown_return_t` **slot** | none | [27](../../../source-files/027-MusView.mm.md) |
-| `0x10007d224` | `TM_MOUSECLICK_DATA::TM_MOUSECLICK_DATA(TM_MOUSECLICK_DATA const&)` | constructor | none | `a1` **slots** | [27](../../../source-files/027-MusView.mm.md) |
-| `0x100241a8c` | `TM_MOUSECLICK_DATA::operator=(TM_MOUSECLICK_DATA const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [129](../../../source-files/129-SMRTROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100077a74` | `TM_MOUSECLICK_DATA::~TM_MOUSECLICK_DATA()` | destructor | none | none | [27](../../../source-files/027-MusView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:27` |
+| `0x10007d1dc` | `TM_MOUSECLICK_DATA::Clone() const` | method | `unknown_return_t` **slot** | none | [27](../../../source-files/027-MusView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:27` |
+| `0x10007d224` | `TM_MOUSECLICK_DATA::TM_MOUSECLICK_DATA(TM_MOUSECLICK_DATA const&)` | constructor | none | `a1` **slots** | [27](../../../source-files/027-MusView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:27` |
+| `0x100241a8c` | `TM_MOUSECLICK_DATA::operator=(TM_MOUSECLICK_DATA const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [129](../../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:129` |
 
 <a id="header"></a>
 

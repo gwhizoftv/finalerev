@@ -1,10 +1,14 @@
 # `RECORD_SPEC`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 5 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 4 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -24,13 +28,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10050619c` | `RECORD_SPEC::SaveRecordSpec(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [298](../../../source-files/298-STAFFLST.CPP.md) |
-| `0x1005061b0` | `RECORD_SPEC::LoadRecordSpec(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [298](../../../source-files/298-STAFFLST.CPP.md) |
-| `0x1005061c8` | `RECORD_SPEC::SetRecordSpec(RECORD_SETTING const&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [298](../../../source-files/298-STAFFLST.CPP.md) |
-| `0x1005062a0` | `RECORD_SPEC::GetRecordSetting(RECORD_SETTING&, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [298](../../../source-files/298-STAFFLST.CPP.md) |
-| `0x1005063ec` | `RECORD_SPEC::SetRecordSpec_NonMultiTrack(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [298](../../../source-files/298-STAFFLST.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10050619c` | `RECORD_SPEC::SaveRecordSpec(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [298](../../../source-files/298-STAFFLST.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:298` |
+| `0x1005061b0` | `RECORD_SPEC::LoadRecordSpec(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [298](../../../source-files/298-STAFFLST.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:298` |
+| `0x1005061c8` | `RECORD_SPEC::SetRecordSpec(RECORD_SETTING const&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [298](../../../source-files/298-STAFFLST.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:298` |
+| `0x1005062a0` | `RECORD_SPEC::GetRecordSetting(RECORD_SETTING&, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [298](../../../source-files/298-STAFFLST.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:298` |
+| `0x1005063ec` | `RECORD_SPEC::SetRecordSpec_NonMultiTrack(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [298](../../../source-files/298-STAFFLST.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:298` |
 
 <a id="header"></a>
 

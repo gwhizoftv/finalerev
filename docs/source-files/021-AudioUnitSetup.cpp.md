@@ -1,5 +1,7 @@
 # AudioUnitSetup.cpp
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 21 of 635 · previous: [FCMacDocumentController.mm](020-FCMacDocumentController.mm.md) · next: [UMUSICGLOBALS.CPP](022-UMUSICGLOBALS.CPP.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 4 (4 names) |
 | Static initializer | `__GLOBAL__sub_I_AudioUnitSetup.cpp` at `0x100057af0`, 548 bytes |
 | Types | static initializer 1, C++ function 3 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 4 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 3, file-local 1 |
 | Main owners | (unqualified) 4 |
 | Cold parts at the end of the code | 0 (0 bytes) |
@@ -22,12 +26,12 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x100057960` | 224 | C++ function | hidden | `AudioUnitSetupDialog()` | — | none |
-| `0x100057a40` | 148 | C++ function | hidden | `IsAudioUnitSetupDialogVisible()` | — | none |
-| `0x100057ad4` | 28 | C++ function | hidden | `HideAudioUnitSetupDialog()` | — | none |
-| `0x100057af0` | 548 | static initializer | file-local | `__GLOBAL__sub_I_AudioUnitSetup.cpp` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x100057960` | 224 | C++ function | hidden | `AudioUnitSetupDialog()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:21` |
+| `0x100057a40` | 148 | C++ function | hidden | `IsAudioUnitSetupDialogVisible()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:21` |
+| `0x100057ad4` | 28 | C++ function | hidden | `HideAudioUnitSetupDialog()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:21` |
+| `0x100057af0` | 548 | static initializer | file-local | `__GLOBAL__sub_I_AudioUnitSetup.cpp` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:21` |
 
 ## Data in binary order
 

@@ -1,10 +1,14 @@
 # `eedit::AcciAlterEdit`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 18 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 6 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -25,26 +29,26 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10074391c` | `eedit::AcciAlterEdit::Delete(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [433](../../source-files/433-AcciAlter.cpp.md) |
-| `0x100743930` | `eedit::AcciAlterEdit::Delete(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [433](../../source-files/433-AcciAlter.cpp.md) |
-| `0x10074399c` | `eedit::AcciAlterEdit::DeleteByIncident(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [433](../../source-files/433-AcciAlter.cpp.md) |
-| `0x100743c14` | `eedit::AcciAlterEdit::ReplaceFontID(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [433](../../source-files/433-AcciAlter.cpp.md) |
-| `0x100743cf8` | `eedit::AcciAlterEdit::SearchFontID(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [433](../../source-files/433-AcciAlter.cpp.md) |
-| `0x100743d94` | `eedit::AcciAlterEdit::DeleteFontID(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [433](../../source-files/433-AcciAlter.cpp.md) |
-| `0x100743e70` | `eedit::AcciAlterEdit::MarkFontsInUse(BitVector&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [433](../../source-files/433-AcciAlter.cpp.md) |
-| `0x100743f00` | `eedit::AcciAlterEdit::ReplaceFonts(ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [433](../../source-files/433-AcciAlter.cpp.md) |
-| `0x100744010` | `eedit::AcciAlterEdit::ScaleFonts(ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [433](../../source-files/433-AcciAlter.cpp.md) |
-| `0x100744138` | `eedit::AcciAlterEdit::FX_LoadEData(EDataID const&, void*, int const&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [433](../../source-files/433-AcciAlter.cpp.md) |
-| `0x10074428c` | `eedit::AcciAlterEdit::FX_SaveEData(EDataID&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [433](../../source-files/433-AcciAlter.cpp.md) |
-| `0x1007443b4` | `eedit::AcciAlterEdit::FX_CreateEData(EDataID&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [433](../../source-files/433-AcciAlter.cpp.md) |
-| `0x1007443c8` | `eedit::AcciAlterEdit::FX_DeleteEData(EDataID const&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [433](../../source-files/433-AcciAlter.cpp.md) |
-| `0x1007443fc` | `eedit::AcciAlterEdit::FX_PreviousEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [433](../../source-files/433-AcciAlter.cpp.md) |
-| `0x100744470` | `eedit::AcciAlterEdit::FX_NextEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [433](../../source-files/433-AcciAlter.cpp.md) |
-| `0x1009c1108` | `eedit::AcciAlterEdit::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../source-files/584-LibPacket.CPP.md) |
-| `0x1009c1370` | `eedit::AcciAlterEdit::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../source-files/584-LibPacket.CPP.md) |
-| `0x1009c15a0` | `eedit::AcciAlterEdit::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [584](../../source-files/584-LibPacket.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10074391c` | `eedit::AcciAlterEdit::Delete(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [433](../../source-files/433-AcciAlter.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:433` |
+| `0x100743930` | `eedit::AcciAlterEdit::Delete(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [433](../../source-files/433-AcciAlter.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:433` |
+| `0x10074399c` | `eedit::AcciAlterEdit::DeleteByIncident(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [433](../../source-files/433-AcciAlter.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:433` |
+| `0x100743c14` | `eedit::AcciAlterEdit::ReplaceFontID(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [433](../../source-files/433-AcciAlter.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:433` |
+| `0x100743cf8` | `eedit::AcciAlterEdit::SearchFontID(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [433](../../source-files/433-AcciAlter.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:433` |
+| `0x100743d94` | `eedit::AcciAlterEdit::DeleteFontID(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [433](../../source-files/433-AcciAlter.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:433` |
+| `0x100743e70` | `eedit::AcciAlterEdit::MarkFontsInUse(BitVector&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [433](../../source-files/433-AcciAlter.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:433` |
+| `0x100743f00` | `eedit::AcciAlterEdit::ReplaceFonts(ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [433](../../source-files/433-AcciAlter.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:433` |
+| `0x100744010` | `eedit::AcciAlterEdit::ScaleFonts(ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [433](../../source-files/433-AcciAlter.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:433` |
+| `0x100744138` | `eedit::AcciAlterEdit::FX_LoadEData(EDataID const&, void*, int const&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [433](../../source-files/433-AcciAlter.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:433` |
+| `0x10074428c` | `eedit::AcciAlterEdit::FX_SaveEData(EDataID&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [433](../../source-files/433-AcciAlter.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:433` |
+| `0x1007443b4` | `eedit::AcciAlterEdit::FX_CreateEData(EDataID&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [433](../../source-files/433-AcciAlter.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:433` |
+| `0x1007443c8` | `eedit::AcciAlterEdit::FX_DeleteEData(EDataID const&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [433](../../source-files/433-AcciAlter.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:433` |
+| `0x1007443fc` | `eedit::AcciAlterEdit::FX_PreviousEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [433](../../source-files/433-AcciAlter.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:433` |
+| `0x100744470` | `eedit::AcciAlterEdit::FX_NextEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [433](../../source-files/433-AcciAlter.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:433` |
+| `0x1009c1108` | `eedit::AcciAlterEdit::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../source-files/584-LibPacket.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:584` |
+| `0x1009c1370` | `eedit::AcciAlterEdit::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../source-files/584-LibPacket.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:584` |
+| `0x1009c15a0` | `eedit::AcciAlterEdit::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [584](../../source-files/584-LibPacket.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:584` |
 
 <a id="header"></a>
 

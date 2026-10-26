@@ -1,10 +1,14 @@
 # `ScoreManagerOptions`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 14, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 32 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -32,23 +36,23 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1005a53ec` | `ScoreManagerOptions::ScoreManagerOptions()` | constructor | none | none | [323](../../../source-files/323-ScoreManagerOptions.cpp.md) |
-| `0x1005a53f8` | `ScoreManagerOptions::Load()` | method | `unknown_return_t` **slot** | none | [323](../../../source-files/323-ScoreManagerOptions.cpp.md) |
-| `0x1005a5440` | `ScoreManagerOptions::Reset()` | method | `unknown_return_t` **slot** | none | [323](../../../source-files/323-ScoreManagerOptions.cpp.md) |
-| `0x1005a5494` | `ScoreManagerOptions::Save() const` | method | `unknown_return_t` **slot** | none | [323](../../../source-files/323-ScoreManagerOptions.cpp.md) |
-| `0x1005a54e4` | `ScoreManagerOptions::GetScoreManagerOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [323](../../../source-files/323-ScoreManagerOptions.cpp.md) |
-| `0x1005a5528` | `ScoreManagerOptions::SetScoreOrder(ScoreManagerOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [323](../../../source-files/323-ScoreManagerOptions.cpp.md) |
-| `0x1005a5554` | `ScoreManagerOptions::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [323](../../../source-files/323-ScoreManagerOptions.cpp.md) |
-| `0x1005a5630` | `ScoreManagerOptions::CreateScoreManagerOptions(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [323](../../../source-files/323-ScoreManagerOptions.cpp.md) |
-| `0x1005a57fc` | `ScoreManagerOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [323](../../../source-files/323-ScoreManagerOptions.cpp.md) |
-| `0x1005a58cc` | `ScoreManagerOptions::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [323](../../../source-files/323-ScoreManagerOptions.cpp.md) |
-| `0x1005a59b8` | `ScoreManagerOptions::InitializeLibIOList() const` | method | `unknown_return_t` **slot** | none | [323](../../../source-files/323-ScoreManagerOptions.cpp.md) |
-| `0x1005a5a58` | `ScoreManagerOptions::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [323](../../../source-files/323-ScoreManagerOptions.cpp.md) |
-| `0x1005a5ae4` | `ScoreManagerOptions::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [323](../../../source-files/323-ScoreManagerOptions.cpp.md) |
-| `0x1005a5b70` | `ScoreManagerOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [323](../../../source-files/323-ScoreManagerOptions.cpp.md) |
-| `0x1005a5c48` | `ScoreManagerOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [323](../../../source-files/323-ScoreManagerOptions.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1005a53ec` | `ScoreManagerOptions::ScoreManagerOptions()` | constructor | none | none | [323](../../../source-files/323-ScoreManagerOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:323` |
+| `0x1005a53f8` | `ScoreManagerOptions::Load()` | method | `unknown_return_t` **slot** | none | [323](../../../source-files/323-ScoreManagerOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:323` |
+| `0x1005a5440` | `ScoreManagerOptions::Reset()` | method | `unknown_return_t` **slot** | none | [323](../../../source-files/323-ScoreManagerOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:323` |
+| `0x1005a5494` | `ScoreManagerOptions::Save() const` | method | `unknown_return_t` **slot** | none | [323](../../../source-files/323-ScoreManagerOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:323` |
+| `0x1005a54e4` | `ScoreManagerOptions::GetScoreManagerOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [323](../../../source-files/323-ScoreManagerOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:323` |
+| `0x1005a5528` | `ScoreManagerOptions::SetScoreOrder(ScoreManagerOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [323](../../../source-files/323-ScoreManagerOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:323` |
+| `0x1005a5554` | `ScoreManagerOptions::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [323](../../../source-files/323-ScoreManagerOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:323` |
+| `0x1005a5630` | `ScoreManagerOptions::CreateScoreManagerOptions(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [323](../../../source-files/323-ScoreManagerOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:323` |
+| `0x1005a57fc` | `ScoreManagerOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [323](../../../source-files/323-ScoreManagerOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:323` |
+| `0x1005a58cc` | `ScoreManagerOptions::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [323](../../../source-files/323-ScoreManagerOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:323` |
+| `0x1005a59b8` | `ScoreManagerOptions::InitializeLibIOList() const` | method | `unknown_return_t` **slot** | none | [323](../../../source-files/323-ScoreManagerOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:323` |
+| `0x1005a5a58` | `ScoreManagerOptions::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [323](../../../source-files/323-ScoreManagerOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:323` |
+| `0x1005a5ae4` | `ScoreManagerOptions::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [323](../../../source-files/323-ScoreManagerOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:323` |
+| `0x1005a5b70` | `ScoreManagerOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [323](../../../source-files/323-ScoreManagerOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:323` |
+| `0x1005a5c48` | `ScoreManagerOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [323](../../../source-files/323-ScoreManagerOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:323` |
 
 ## Static members
 

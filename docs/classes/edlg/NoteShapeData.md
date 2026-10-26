@@ -1,10 +1,14 @@
 # `edlg::NoteShapeData`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 11, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 58 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -32,20 +36,20 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10067059c` | `edlg::NoteShapeData::InitNoteShapeDialog(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [380](../../source-files/380-NTSHPDLG.CPP.md) |
-| `0x1006706fc` | `edlg::NoteShapeData::UpdateRadioButtons(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [380](../../source-files/380-NTSHPDLG.CPP.md) |
-| `0x1006707f0` | `edlg::NoteShapeData::InstallSymbol(EDLG, edlg::NoteheadIdx, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [380](../../source-files/380-NTSHPDLG.CPP.md) |
-| `0x100670a08` | `edlg::NoteShapeData::DoOKButton(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [380](../../source-files/380-NTSHPDLG.CPP.md) |
-| `0x100670a80` | `edlg::NoteShapeData::ExtractSymbol(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [380](../../source-files/380-NTSHPDLG.CPP.md) |
-| `0x100670b24` | `edlg::NoteShapeData::DoNoteheadPopup(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [380](../../source-files/380-NTSHPDLG.CPP.md) |
-| `0x100670ba4` | `edlg::NoteShapeData::DoScaleDegreeText(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [380](../../source-files/380-NTSHPDLG.CPP.md) |
-| `0x100670ca8` | `edlg::NoteShapeData::DoSpin(EDLG, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [380](../../source-files/380-NTSHPDLG.CPP.md) |
-| `0x100670d48` | `edlg::NoteShapeData::DoSymbolButton(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [380](../../source-files/380-NTSHPDLG.CPP.md) |
-| `0x100670e08` | `edlg::NoteShapeData::GetScaleDegreeFromPitchPopup(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [380](../../source-files/380-NTSHPDLG.CPP.md) |
-| `0x100670e70` | `edlg::NoteShapeData::DoPitchPopup(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [380](../../source-files/380-NTSHPDLG.CPP.md) |
-| `0x100670eec` | `edlg::NoteShapeData::NoteShapeData()` | constructor | none | none | [380](../../source-files/380-NTSHPDLG.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10067059c` | `edlg::NoteShapeData::InitNoteShapeDialog(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [380](../../source-files/380-NTSHPDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:380` |
+| `0x1006706fc` | `edlg::NoteShapeData::UpdateRadioButtons(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [380](../../source-files/380-NTSHPDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:380` |
+| `0x1006707f0` | `edlg::NoteShapeData::InstallSymbol(EDLG, edlg::NoteheadIdx, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [380](../../source-files/380-NTSHPDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:380` |
+| `0x100670a08` | `edlg::NoteShapeData::DoOKButton(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [380](../../source-files/380-NTSHPDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:380` |
+| `0x100670a80` | `edlg::NoteShapeData::ExtractSymbol(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [380](../../source-files/380-NTSHPDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:380` |
+| `0x100670b24` | `edlg::NoteShapeData::DoNoteheadPopup(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [380](../../source-files/380-NTSHPDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:380` |
+| `0x100670ba4` | `edlg::NoteShapeData::DoScaleDegreeText(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [380](../../source-files/380-NTSHPDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:380` |
+| `0x100670ca8` | `edlg::NoteShapeData::DoSpin(EDLG, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [380](../../source-files/380-NTSHPDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:380` |
+| `0x100670d48` | `edlg::NoteShapeData::DoSymbolButton(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [380](../../source-files/380-NTSHPDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:380` |
+| `0x100670e08` | `edlg::NoteShapeData::GetScaleDegreeFromPitchPopup(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [380](../../source-files/380-NTSHPDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:380` |
+| `0x100670e70` | `edlg::NoteShapeData::DoPitchPopup(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [380](../../source-files/380-NTSHPDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:380` |
+| `0x100670eec` | `edlg::NoteShapeData::NoteShapeData()` | constructor | none | none | [380](../../source-files/380-NTSHPDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:380` |
 
 <a id="header"></a>
 

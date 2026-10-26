@@ -1,10 +1,14 @@
 # `ACTIVEFONT`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 18, constructor 4, operator 1, destructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 148 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -41,30 +45,30 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100093d0c` | `ACTIVEFONT::RequestFont(REALFONT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [34](../../../source-files/034-FINALEFILER.CPP.md) |
-| `0x100093d54` | `ACTIVEFONT::CheckFontRealized() const` | method | `unknown_return_t` **slot** | none | [34](../../../source-files/034-FINALEFILER.CPP.md) |
-| `0x100093e1c` | `ACTIVEFONT::SetActiveFontStats(float, float, float, float, EDRECT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [34](../../../source-files/034-FINALEFILER.CPP.md) |
-| `0x10009400c` | `ACTIVEFONT::SetDeviceFont(egraf::EGraphicsContext&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [34](../../../source-files/034-FINALEFILER.CPP.md) |
-| `0x100094270` | `ACTIVEFONT::setscreenfont(REALFONT const&, FinUString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [34](../../../source-files/034-FINALEFILER.CPP.md) |
-| `0x100113258` | `ACTIVEFONT::SetActiveEncoding(FinUString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [66](../../../source-files/066-HardwareRoutines.mm.md) |
-| `0x100113610` | `ACTIVEFONT::GetTextEncoding(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [66](../../../source-files/066-HardwareRoutines.mm.md) |
-| `0x100113618` | `ACTIVEFONT::IsMacSymbolFont() const` | method | `unknown_return_t` **slot** | none | [66](../../../source-files/066-HardwareRoutines.mm.md) |
-| `0x10074d6b8` | `ACTIVEFONT::SetFont(ENIGMAFONT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) |
-| `0x10074d7f8` | `ACTIVEFONT::SetFont(EFONTIDX)` | method | `unknown_return_t` **slot** | `a1` **slots** | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) |
-| `0x10074d88c` | `ACTIVEFONT::RealizeFont(egraf::EGraphicsContext&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) |
-| `0x10074d8fc` | `ACTIVEFONT::ClearFont()` | method | `unknown_return_t` **slot** | none | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) |
-| `0x10074d964` | `ACTIVEFONT::ACTIVEFONT()` | constructor | none | none | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) |
-| `0x10074d968` | `ACTIVEFONT::operator=(ACTIVEFONT const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) |
-| `0x10074da14` | `ACTIVEFONT::~ACTIVEFONT()` | destructor | none | none | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) |
-| `0x10074da44` | `ACTIVEFONT::SetFont(FinUString const&, short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) |
-| `0x10074dc78` | `ACTIVEFONT::ACTIVEFONT(ACTIVEFONT const&)` | constructor | none | `a1` **slots** | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) |
-| `0x10074dd50` | `ACTIVEFONT::GetRequestedFontID() const` | method | `unknown_return_t` **slot** | none | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) |
-| `0x10074dd58` | `ACTIVEFONT::GetRequestedScaledFont() const` | method | `unknown_return_t` **slot** | none | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) |
-| `0x10074dd5c` | `ACTIVEFONT::GetRealizedFont() const` | method | `unknown_return_t` **slot** | none | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) |
-| `0x10074dd64` | `ACTIVEFONT::GetAnnotationTableOffset()` | method | `unknown_return_t` **slot** | none | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) |
-| `0x10074dda4` | `ACTIVEFONT::ResetFont()` | method | `unknown_return_t` **slot** | none | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100093d0c` | `ACTIVEFONT::RequestFont(REALFONT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [34](../../../source-files/034-FINALEFILER.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:34` |
+| `0x100093d54` | `ACTIVEFONT::CheckFontRealized() const` | method | `unknown_return_t` **slot** | none | [34](../../../source-files/034-FINALEFILER.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:34` |
+| `0x100093e1c` | `ACTIVEFONT::SetActiveFontStats(float, float, float, float, EDRECT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [34](../../../source-files/034-FINALEFILER.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:34` |
+| `0x10009400c` | `ACTIVEFONT::SetDeviceFont(egraf::EGraphicsContext&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [34](../../../source-files/034-FINALEFILER.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:34` |
+| `0x100094270` | `ACTIVEFONT::setscreenfont(REALFONT const&, FinUString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [34](../../../source-files/034-FINALEFILER.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:34` |
+| `0x100113258` | `ACTIVEFONT::SetActiveEncoding(FinUString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [66](../../../source-files/066-HardwareRoutines.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:66` |
+| `0x100113610` | `ACTIVEFONT::GetTextEncoding(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [66](../../../source-files/066-HardwareRoutines.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:66` |
+| `0x100113618` | `ACTIVEFONT::IsMacSymbolFont() const` | method | `unknown_return_t` **slot** | none | [66](../../../source-files/066-HardwareRoutines.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:66` |
+| `0x10074d6b8` | `ACTIVEFONT::SetFont(ENIGMAFONT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:440` |
+| `0x10074d7f8` | `ACTIVEFONT::SetFont(EFONTIDX)` | method | `unknown_return_t` **slot** | `a1` **slots** | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:440` |
+| `0x10074d88c` | `ACTIVEFONT::RealizeFont(egraf::EGraphicsContext&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:440` |
+| `0x10074d8fc` | `ACTIVEFONT::ClearFont()` | method | `unknown_return_t` **slot** | none | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:440` |
+| `0x10074d964` | `ACTIVEFONT::ACTIVEFONT()` | constructor | none | none | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:440` |
+| `0x10074d968` | `ACTIVEFONT::operator=(ACTIVEFONT const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:440` |
+| `0x10074da14` | `ACTIVEFONT::~ACTIVEFONT()` | destructor | none | none | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:440` |
+| `0x10074da44` | `ACTIVEFONT::SetFont(FinUString const&, short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:440` |
+| `0x10074dc78` | `ACTIVEFONT::ACTIVEFONT(ACTIVEFONT const&)` | constructor | none | `a1` **slots** | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:440` |
+| `0x10074dd50` | `ACTIVEFONT::GetRequestedFontID() const` | method | `unknown_return_t` **slot** | none | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:440` |
+| `0x10074dd58` | `ACTIVEFONT::GetRequestedScaledFont() const` | method | `unknown_return_t` **slot** | none | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:440` |
+| `0x10074dd5c` | `ACTIVEFONT::GetRealizedFont() const` | method | `unknown_return_t` **slot** | none | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:440` |
+| `0x10074dd64` | `ACTIVEFONT::GetAnnotationTableOffset()` | method | `unknown_return_t` **slot** | none | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:440` |
+| `0x10074dda4` | `ACTIVEFONT::ResetFont()` | method | `unknown_return_t` **slot** | none | [440](../../../source-files/440-ChordAssignMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:440` |
 
 <a id="header"></a>
 

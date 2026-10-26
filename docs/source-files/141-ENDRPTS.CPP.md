@@ -1,5 +1,7 @@
 # ENDRPTS.CPP
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 141 of 635 · previous: [DynString.cpp](140-DynString.cpp.md) · next: [ExpPlaybackPage.cpp](142-ExpPlaybackPage.cpp.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 8 (8 names) |
 | Static initializer | `__GLOBAL__sub_I_ENDRPTS.CPP` at `0x10026ae1c`, 592 bytes |
 | Types | static initializer 1, namespace function 3, C function 4 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 11 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 1, file-local 7 |
 | Main owners | (unqualified) 5, `edlg` 3 |
 | Cold parts at the end of the code | 3 (108 bytes) |
@@ -22,26 +26,26 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x10026a604` | 128 | namespace function | hidden | `edlg::RepeatEndingDialog(EWND)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
-| `0x10026a684` | 968 | namespace function | file-local | `edlg::RepeatEndingBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
-| `0x10026aa4c` | 928 | namespace function | file-local | `edlg::InitRepeatEndingDialog(EDLG, bool)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `bool` |
-| `0x10026adec` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
-| `0x10026adfc` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
-| `0x10026ae0c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
-| `0x10026ae14` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
-| `0x10026ae1c` | 592 | static initializer | file-local | `__GLOBAL__sub_I_ENDRPTS.CPP` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10026a604` | 128 | namespace function | hidden | `edlg::RepeatEndingDialog(EWND)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:141` |
+| `0x10026a684` | 968 | namespace function | file-local | `edlg::RepeatEndingBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:141` |
+| `0x10026aa4c` | 928 | namespace function | file-local | `edlg::InitRepeatEndingDialog(EDLG, bool)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:141` |
+| `0x10026adec` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:141` |
+| `0x10026adfc` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:141` |
+| `0x10026ae0c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:141` |
+| `0x10026ae14` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:141` |
+| `0x10026ae1c` | 592 | static initializer | file-local | `__GLOBAL__sub_I_ENDRPTS.CPP` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:141` |
 
 ## Cold parts at the end of the code
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol and parent function |
-| --- | ---: | --- | --- | --- |
-| `0x100b0bd84` | 36 | cold clone | file-local | `edlg::RepeatEndingBoxProc(EDLG, unsigned int, long, long, void*) (.cold.1)`<br>part of `0x10026a684` |
-| `0x100b0bda8` | 36 | cold clone | file-local | `edlg::RepeatEndingBoxProc(EDLG, unsigned int, long, long, void*) (.cold.2)`<br>part of `0x10026a684` |
-| `0x100b0bdcc` | 36 | cold clone | file-local | `edlg::InitRepeatEndingDialog(EDLG, bool) (.cold.1)`<br>part of `0x10026aa4c` |
+| Address | Size | Type | Linkage | Symbol and parent function | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100b0bd84` | 36 | cold clone | file-local | `edlg::RepeatEndingBoxProc(EDLG, unsigned int, long, long, void*) (.cold.1)`<br>part of `0x10026a684` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10026a684; range-inference:141` |
+| `0x100b0bda8` | 36 | cold clone | file-local | `edlg::RepeatEndingBoxProc(EDLG, unsigned int, long, long, void*) (.cold.2)`<br>part of `0x10026a684` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10026a684; range-inference:141` |
+| `0x100b0bdcc` | 36 | cold clone | file-local | `edlg::InitRepeatEndingDialog(EDLG, bool) (.cold.1)`<br>part of `0x10026aa4c` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10026aa4c; range-inference:141` |
 
 ## Data in binary order
 

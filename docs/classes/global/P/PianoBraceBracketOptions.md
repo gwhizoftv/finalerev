@@ -1,10 +1,14 @@
 # `PianoBraceBracketOptions`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 28, constructor 2, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 48 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -57,38 +61,38 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10043107c` | `PianoBraceBracketOptions::PianoBraceBracketOptions(PianoBraceBracketOptions const&)` | constructor | none | `a1` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) |
-| `0x1004311ac` | `PianoBraceBracketOptions::operator=(PianoBraceBracketOptions const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) |
-| `0x1004312cc` | `PianoBraceBracketOptions::Load()` | method | `unknown_return_t` **slot** | none | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) |
-| `0x100431314` | `PianoBraceBracketOptions::Reset()` | method | `unknown_return_t` **slot** | none | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) |
-| `0x100431398` | `PianoBraceBracketOptions::Save() const` | method | `unknown_return_t` **slot** | none | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) |
-| `0x1004313e8` | `PianoBraceBracketOptions::ResetData()` | method | `unknown_return_t` **slot** | none | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) |
-| `0x100431420` | `PianoBraceBracketOptions::GetPianoBraceBracketOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) |
-| `0x100431464` | `PianoBraceBracketOptions::SetDefBracketPos(PianoBraceBracketOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) |
-| `0x100431490` | `PianoBraceBracketOptions::SetCenterThickness(PianoBraceBracketOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) |
-| `0x1004314dc` | `PianoBraceBracketOptions::SetEndThickness(PianoBraceBracketOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) |
-| `0x100431528` | `PianoBraceBracketOptions::SetOuterWingY(PianoBraceBracketOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) |
-| `0x100431574` | `PianoBraceBracketOptions::SetInnerTipY(PianoBraceBracketOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) |
-| `0x1004315c0` | `PianoBraceBracketOptions::SetInnerWingY(PianoBraceBracketOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) |
-| `0x10043160c` | `PianoBraceBracketOptions::SetOuterTipX(PianoBraceBracketOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) |
-| `0x100431658` | `PianoBraceBracketOptions::SetOuterTipY(PianoBraceBracketOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) |
-| `0x1004316a4` | `PianoBraceBracketOptions::SetOuterWingX(PianoBraceBracketOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) |
-| `0x1004316f0` | `PianoBraceBracketOptions::SetWidth(PianoBraceBracketOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) |
-| `0x10043173c` | `PianoBraceBracketOptions::SetInnerTipX(PianoBraceBracketOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) |
-| `0x100431788` | `PianoBraceBracketOptions::SetInnerWingX(PianoBraceBracketOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) |
-| `0x1004317d4` | `PianoBraceBracketOptions::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) |
-| `0x100431c58` | `PianoBraceBracketOptions::CreatePianoBraceBracketOptions(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) |
-| `0x100431e24` | `PianoBraceBracketOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) |
-| `0x100431ef4` | `PianoBraceBracketOptions::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) |
-| `0x100432288` | `PianoBraceBracketOptions::GetPianoBrace() const` | method | `unknown_return_t` **slot** | none | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) |
-| `0x100432320` | `PianoBraceBracketOptions::SetFromPianoBrace(PIANO_BRACE const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) |
-| `0x100432434` | `PianoBraceBracketOptions::InitializeLibIOList() const` | method | `unknown_return_t` **slot** | none | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) |
-| `0x10043261c` | `PianoBraceBracketOptions::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) |
-| `0x1004326a8` | `PianoBraceBracketOptions::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) |
-| `0x100432734` | `PianoBraceBracketOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) |
-| `0x100432980` | `PianoBraceBracketOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10043107c` | `PianoBraceBracketOptions::PianoBraceBracketOptions(PianoBraceBracketOptions const&)` | constructor | none | `a1` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:246` |
+| `0x1004311ac` | `PianoBraceBracketOptions::operator=(PianoBraceBracketOptions const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:246` |
+| `0x1004312cc` | `PianoBraceBracketOptions::Load()` | method | `unknown_return_t` **slot** | none | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:246` |
+| `0x100431314` | `PianoBraceBracketOptions::Reset()` | method | `unknown_return_t` **slot** | none | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:246` |
+| `0x100431398` | `PianoBraceBracketOptions::Save() const` | method | `unknown_return_t` **slot** | none | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:246` |
+| `0x1004313e8` | `PianoBraceBracketOptions::ResetData()` | method | `unknown_return_t` **slot** | none | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:246` |
+| `0x100431420` | `PianoBraceBracketOptions::GetPianoBraceBracketOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:246` |
+| `0x100431464` | `PianoBraceBracketOptions::SetDefBracketPos(PianoBraceBracketOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:246` |
+| `0x100431490` | `PianoBraceBracketOptions::SetCenterThickness(PianoBraceBracketOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:246` |
+| `0x1004314dc` | `PianoBraceBracketOptions::SetEndThickness(PianoBraceBracketOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:246` |
+| `0x100431528` | `PianoBraceBracketOptions::SetOuterWingY(PianoBraceBracketOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:246` |
+| `0x100431574` | `PianoBraceBracketOptions::SetInnerTipY(PianoBraceBracketOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:246` |
+| `0x1004315c0` | `PianoBraceBracketOptions::SetInnerWingY(PianoBraceBracketOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:246` |
+| `0x10043160c` | `PianoBraceBracketOptions::SetOuterTipX(PianoBraceBracketOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:246` |
+| `0x100431658` | `PianoBraceBracketOptions::SetOuterTipY(PianoBraceBracketOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:246` |
+| `0x1004316a4` | `PianoBraceBracketOptions::SetOuterWingX(PianoBraceBracketOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:246` |
+| `0x1004316f0` | `PianoBraceBracketOptions::SetWidth(PianoBraceBracketOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:246` |
+| `0x10043173c` | `PianoBraceBracketOptions::SetInnerTipX(PianoBraceBracketOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:246` |
+| `0x100431788` | `PianoBraceBracketOptions::SetInnerWingX(PianoBraceBracketOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:246` |
+| `0x1004317d4` | `PianoBraceBracketOptions::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:246` |
+| `0x100431c58` | `PianoBraceBracketOptions::CreatePianoBraceBracketOptions(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:246` |
+| `0x100431e24` | `PianoBraceBracketOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:246` |
+| `0x100431ef4` | `PianoBraceBracketOptions::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:246` |
+| `0x100432288` | `PianoBraceBracketOptions::GetPianoBrace() const` | method | `unknown_return_t` **slot** | none | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:246` |
+| `0x100432320` | `PianoBraceBracketOptions::SetFromPianoBrace(PIANO_BRACE const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:246` |
+| `0x100432434` | `PianoBraceBracketOptions::InitializeLibIOList() const` | method | `unknown_return_t` **slot** | none | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:246` |
+| `0x10043261c` | `PianoBraceBracketOptions::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:246` |
+| `0x1004326a8` | `PianoBraceBracketOptions::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:246` |
+| `0x100432734` | `PianoBraceBracketOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:246` |
+| `0x100432980` | `PianoBraceBracketOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [246](../../../source-files/246-PianoBraceBracketOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:246` |
 
 ## Static members
 

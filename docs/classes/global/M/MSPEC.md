@@ -1,10 +1,14 @@
 # `MSPEC`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 72 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 34 bytes (layout) | Objective-C type encoding ([record layout](../../../source-files/record-layouts.md#layout-MSPEC)) |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -25,80 +29,80 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1001573c4` | `MSPEC::GetMspecSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x100157408` | `MSPEC::SetWidth(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x100157434` | `MSPEC::SetKeyPre18(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x100157474` | `MSPEC::SetKeySig(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x1001574b4` | `MSPEC::SetTimeSigBeats(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x1001574e0` | `MSPEC::SetTimeSigDivbeat(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x10015750c` | `MSPEC::SetDispTimeSigBeats(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x100157538` | `MSPEC::SetDispTimeSigDivbeat(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x100157564` | `MSPEC::SetPosMode(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x1001575c8` | `MSPEC::SetCustomBarShape(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x1001575f4` | `MSPEC::SetCustomLeftBarShape(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x100157620` | `MSPEC::SetFrontSpaceExtra(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x10015764c` | `MSPEC::SetBackSpaceExtra(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x100157678` | `MSPEC::SetBreakWordExtensions(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x100157694` | `MSPEC::SetHideCautionaries(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x1001576b4` | `MSPEC::SetHasSmartShapes(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x1001576d4` | `MSPEC::SetGroupBarOverride(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x1001576f4` | `MSPEC::SetShowFullNames(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x100157714` | `MSPEC::SetMeasNumbSepPlace(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x100157734` | `MSPEC::SetHasSplitPoints(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x100157754` | `MSPEC::SetAltNumTsig(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x100157774` | `MSPEC::SetAltDenTsig(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x100157794` | `MSPEC::SetShowKey(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x100157848` | `MSPEC::SetShowTime(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x1001578fc` | `MSPEC::SetIndivPosDef(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x10015791c` | `MSPEC::SetLineBreak(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x100157938` | `MSPEC::SetHasExpr(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x100157958` | `MSPEC::SetBreakRest(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x100157978` | `MSPEC::SetNoMeasNum(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x100157988` | `MSPEC::SetArbitMusic(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x1001579a8` | `MSPEC::SetHasTextBlock(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x1001579c8` | `MSPEC::SetBarline(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x100157a2c` | `MSPEC::SetForRepBar(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x100157a40` | `MSPEC::SetBacRepBar(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x100157a54` | `MSPEC::SetBarEnding(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x100157a74` | `MSPEC::SetTxtRepeats(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x100157a94` | `MSPEC::SetAbbrvTime(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x100157ab4` | `MSPEC::SetUseDisplayTimesig(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x100157ad4` | `MSPEC::SetHasChord(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x100157af4` | `MSPEC::SetLeftBarline(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x100157b58` | `MSPEC::SetDisplayAltNumTsig(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x100157b78` | `MSPEC::SetDisplayAltDenTsig(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x100157b98` | `MSPEC::SetPageBreak(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x100157bb8` | `MSPEC::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x100158a14` | `MSPEC::CreateMSPEC(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x100158cd8` | `MSPEC::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x100158d38` | `MSPEC::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x100842afc` | `MSPEC::LoadMSPEC(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) |
-| `0x100842b3c` | `MSPEC::LoadMSPEC(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) |
-| `0x100842c0c` | `MSPEC::LoadMSPEC(short, edb::MeasSpecListMgr const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) |
-| `0x100842cb8` | `MSPEC::SaveMSPEC() const` | method | `unknown_return_t` **slot** | none | [502](../../../source-files/502-MSPEC.CPP.md) |
-| `0x100842d54` | `MSPEC::SaveMSPEC(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) |
-| `0x100842d60` | `MSPEC::CreateMSPEC() const` | method | `unknown_return_t` **slot** | none | [502](../../../source-files/502-MSPEC.CPP.md) |
-| `0x100842d94` | `MSPEC::CreateMSPEC(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) |
-| `0x100842e10` | `MSPEC::InsertMSPEC(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) |
-| `0x100842e6c` | `MSPEC::DeepCopy(MSPEC const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) |
-| `0x100842fa4` | `MSPEC::CountMeasures()` | method | `unknown_return_t` **slot** | none | [502](../../../source-files/502-MSPEC.CPP.md) |
-| `0x100842fc4` | `MSPEC::GetMgrConst()` | method | `unknown_return_t` **slot** | none | [502](../../../source-files/502-MSPEC.CPP.md) |
-| `0x100842fc8` | `MSPEC::Exist(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) |
-| `0x100843010` | `MSPEC::ExistPart(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) |
-| `0x1008430a4` | `MSPEC::Delete(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) |
-| `0x100843164` | `MSPEC::Copy(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) |
-| `0x1008431cc` | `MSPEC::MeasureHasBackRepeatAndEnding(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) |
-| `0x10084320c` | `MSPEC::GetDataPtrConst(short, edb::MeasSpecListMgr const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) |
-| `0x100843258` | `MSPEC::ReplaceShapes(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) |
-| `0x100843364` | `MSPEC::SearchShapes(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) |
-| `0x100843400` | `MSPEC::ModifyShapes(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) |
-| `0x100843510` | `MSPEC::DeleteShapes(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) |
-| `0x1008946a8` | `MSPEC::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x100898e60` | `MSPEC::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x10089bfb0` | `MSPEC::FX_CreateEData(EDataID&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x1008a0ac0` | `MSPEC::FX_NextEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1001573c4` | `MSPEC::GetMspecSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x100157408` | `MSPEC::SetWidth(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x100157434` | `MSPEC::SetKeyPre18(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x100157474` | `MSPEC::SetKeySig(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x1001574b4` | `MSPEC::SetTimeSigBeats(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x1001574e0` | `MSPEC::SetTimeSigDivbeat(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x10015750c` | `MSPEC::SetDispTimeSigBeats(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x100157538` | `MSPEC::SetDispTimeSigDivbeat(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x100157564` | `MSPEC::SetPosMode(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x1001575c8` | `MSPEC::SetCustomBarShape(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x1001575f4` | `MSPEC::SetCustomLeftBarShape(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x100157620` | `MSPEC::SetFrontSpaceExtra(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x10015764c` | `MSPEC::SetBackSpaceExtra(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x100157678` | `MSPEC::SetBreakWordExtensions(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x100157694` | `MSPEC::SetHideCautionaries(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x1001576b4` | `MSPEC::SetHasSmartShapes(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x1001576d4` | `MSPEC::SetGroupBarOverride(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x1001576f4` | `MSPEC::SetShowFullNames(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x100157714` | `MSPEC::SetMeasNumbSepPlace(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x100157734` | `MSPEC::SetHasSplitPoints(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x100157754` | `MSPEC::SetAltNumTsig(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x100157774` | `MSPEC::SetAltDenTsig(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x100157794` | `MSPEC::SetShowKey(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x100157848` | `MSPEC::SetShowTime(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x1001578fc` | `MSPEC::SetIndivPosDef(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x10015791c` | `MSPEC::SetLineBreak(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x100157938` | `MSPEC::SetHasExpr(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x100157958` | `MSPEC::SetBreakRest(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x100157978` | `MSPEC::SetNoMeasNum(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x100157988` | `MSPEC::SetArbitMusic(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x1001579a8` | `MSPEC::SetHasTextBlock(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x1001579c8` | `MSPEC::SetBarline(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x100157a2c` | `MSPEC::SetForRepBar(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x100157a40` | `MSPEC::SetBacRepBar(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x100157a54` | `MSPEC::SetBarEnding(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x100157a74` | `MSPEC::SetTxtRepeats(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x100157a94` | `MSPEC::SetAbbrvTime(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x100157ab4` | `MSPEC::SetUseDisplayTimesig(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x100157ad4` | `MSPEC::SetHasChord(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x100157af4` | `MSPEC::SetLeftBarline(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x100157b58` | `MSPEC::SetDisplayAltNumTsig(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x100157b78` | `MSPEC::SetDisplayAltDenTsig(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x100157b98` | `MSPEC::SetPageBreak(MSPEC&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x100157bb8` | `MSPEC::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x100158a14` | `MSPEC::CreateMSPEC(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x100158cd8` | `MSPEC::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x100158d38` | `MSPEC::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x100842afc` | `MSPEC::LoadMSPEC(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:502` |
+| `0x100842b3c` | `MSPEC::LoadMSPEC(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:502` |
+| `0x100842c0c` | `MSPEC::LoadMSPEC(short, edb::MeasSpecListMgr const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:502` |
+| `0x100842cb8` | `MSPEC::SaveMSPEC() const` | method | `unknown_return_t` **slot** | none | [502](../../../source-files/502-MSPEC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:502` |
+| `0x100842d54` | `MSPEC::SaveMSPEC(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:502` |
+| `0x100842d60` | `MSPEC::CreateMSPEC() const` | method | `unknown_return_t` **slot** | none | [502](../../../source-files/502-MSPEC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:502` |
+| `0x100842d94` | `MSPEC::CreateMSPEC(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:502` |
+| `0x100842e10` | `MSPEC::InsertMSPEC(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:502` |
+| `0x100842e6c` | `MSPEC::DeepCopy(MSPEC const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:502` |
+| `0x100842fa4` | `MSPEC::CountMeasures()` | method | `unknown_return_t` **slot** | none | [502](../../../source-files/502-MSPEC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:502` |
+| `0x100842fc4` | `MSPEC::GetMgrConst()` | method | `unknown_return_t` **slot** | none | [502](../../../source-files/502-MSPEC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:502` |
+| `0x100842fc8` | `MSPEC::Exist(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:502` |
+| `0x100843010` | `MSPEC::ExistPart(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:502` |
+| `0x1008430a4` | `MSPEC::Delete(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:502` |
+| `0x100843164` | `MSPEC::Copy(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:502` |
+| `0x1008431cc` | `MSPEC::MeasureHasBackRepeatAndEnding(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:502` |
+| `0x10084320c` | `MSPEC::GetDataPtrConst(short, edb::MeasSpecListMgr const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:502` |
+| `0x100843258` | `MSPEC::ReplaceShapes(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:502` |
+| `0x100843364` | `MSPEC::SearchShapes(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:502` |
+| `0x100843400` | `MSPEC::ModifyShapes(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:502` |
+| `0x100843510` | `MSPEC::DeleteShapes(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:502` |
+| `0x1008946a8` | `MSPEC::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x100898e60` | `MSPEC::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x10089bfb0` | `MSPEC::FX_CreateEData(EDataID&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x1008a0ac0` | `MSPEC::FX_NextEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
 
 ## Static members
 

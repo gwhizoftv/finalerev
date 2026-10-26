@@ -1,10 +1,14 @@
 # `BypassFxValue`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 6 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 106 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -30,14 +34,14 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10099a3d8` | `BypassFxValue::GetBypassFxValueSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) |
-| `0x10099a41c` | `BypassFxValue::SetBypass(BypassFxValue&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) |
-| `0x10099a428` | `BypassFxValue::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) |
-| `0x10099a504` | `BypassFxValue::CreateBypassFxValue(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) |
-| `0x10099a5dc` | `BypassFxValue::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) |
-| `0x10099a634` | `BypassFxValue::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10099a3d8` | `BypassFxValue::GetBypassFxValueSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:575` |
+| `0x10099a41c` | `BypassFxValue::SetBypass(BypassFxValue&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:575` |
+| `0x10099a428` | `BypassFxValue::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:575` |
+| `0x10099a504` | `BypassFxValue::CreateBypassFxValue(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:575` |
+| `0x10099a5dc` | `BypassFxValue::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:575` |
+| `0x10099a634` | `BypassFxValue::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [575](../../../source-files/575-BypassFxValueMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:575` |
 
 ## Static members
 

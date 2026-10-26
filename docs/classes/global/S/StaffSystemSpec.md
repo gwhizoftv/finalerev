@@ -1,10 +1,14 @@
 # `StaffSystemSpec`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 59, constructor 2, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 106 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -67,70 +71,70 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10051fe78` | `StaffSystemSpec::SetStaffHeight(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [306](../../../source-files/306-ScoreCanvas.cpp.md) |
-| `0x10051feb0` | `StaffSystemSpec::StaffSystemSpec()` | constructor | none | none | [306](../../../source-files/306-ScoreCanvas.cpp.md) |
-| `0x10051fecc` | `StaffSystemSpec::Reset()` | method | `unknown_return_t` **slot** | none | [306](../../../source-files/306-ScoreCanvas.cpp.md) |
-| `0x10051ff04` | `StaffSystemSpec::operator=(StaffSystemSpec const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [306](../../../source-files/306-ScoreCanvas.cpp.md) |
-| `0x10051ff30` | `StaffSystemSpec::LoadStaffSystemSpec(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [306](../../../source-files/306-ScoreCanvas.cpp.md) |
-| `0x10051ff40` | `StaffSystemSpec::StaffSystemSpec(short)` | constructor | none | `a1` **slots** | [306](../../../source-files/306-ScoreCanvas.cpp.md) |
-| `0x10051ff88` | `StaffSystemSpec::LoadStaffSystemSpec(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [306](../../../source-files/306-ScoreCanvas.cpp.md) |
-| `0x100520010` | `StaffSystemSpec::SaveStaffSystemSpec() const` | method | `unknown_return_t` **slot** | none | [306](../../../source-files/306-ScoreCanvas.cpp.md) |
-| `0x100520058` | `StaffSystemSpec::SaveStaffSystemSpec(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [306](../../../source-files/306-ScoreCanvas.cpp.md) |
-| `0x100520090` | `StaffSystemSpec::SaveStaffSystemSpec(short, PartExtractMode) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [306](../../../source-files/306-ScoreCanvas.cpp.md) |
-| `0x1005200cc` | `StaffSystemSpec::CreateIUListIfNecessary() const` | method | `unknown_return_t` **slot** | none | [306](../../../source-files/306-ScoreCanvas.cpp.md) |
-| `0x1005201ac` | `StaffSystemSpec::SaveStaffSystemSpec(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [306](../../../source-files/306-ScoreCanvas.cpp.md) |
-| `0x1005201c4` | `StaffSystemSpec::CreateIUListIfNecessary(PartExtractMode) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [306](../../../source-files/306-ScoreCanvas.cpp.md) |
-| `0x10052020c` | `StaffSystemSpec::HasIUList() const` | method | `unknown_return_t` **slot** | none | [306](../../../source-files/306-ScoreCanvas.cpp.md) |
-| `0x100520214` | `StaffSystemSpec::CreateIUList(unsigned short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [306](../../../source-files/306-ScoreCanvas.cpp.md) |
-| `0x100520284` | `StaffSystemSpec::Exist(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [306](../../../source-files/306-ScoreCanvas.cpp.md) |
-| `0x1005202a0` | `StaffSystemSpec::SystemShowsFullStaffAndGroupNames(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [306](../../../source-files/306-ScoreCanvas.cpp.md) |
-| `0x100520330` | `StaffSystemSpec::SystemShowsFullStaffAndGroupNames(short, StaffSystemSpec const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [306](../../../source-files/306-ScoreCanvas.cpp.md) |
-| `0x100520394` | `StaffSystemSpec::LoadByMeas(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [306](../../../source-files/306-ScoreCanvas.cpp.md) |
-| `0x100520440` | `StaffSystemSpec::Sweep(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [306](../../../source-files/306-ScoreCanvas.cpp.md) |
-| `0x10052049c` | `StaffSystemSpec::ContainsMeasure(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [306](../../../source-files/306-ScoreCanvas.cpp.md) |
-| `0x1005204c0` | `StaffSystemSpec::GetStaffPerc(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [306](../../../source-files/306-ScoreCanvas.cpp.md) |
-| `0x10052051c` | `StaffSystemSpec::InitToDefault(short, short, short, PAGEFORMAT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [306](../../../source-files/306-ScoreCanvas.cpp.md) |
-| `0x1005205c4` | `StaffSystemSpec::GetSystemHeight(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [306](../../../source-files/306-ScoreCanvas.cpp.md) |
-| `0x100520708` | `StaffSystemSpec::GetIUList() const` | method | `unknown_return_t` **slot** | none | [306](../../../source-files/306-ScoreCanvas.cpp.md) |
-| `0x1005207f8` | `StaffSystemSpec::ComputeSystemScaling() const` | method | `unknown_return_t` **slot** | none | [306](../../../source-files/306-ScoreCanvas.cpp.md) |
-| `0x100520844` | `StaffSystemSpec::SetStaffPerc(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [306](../../../source-files/306-ScoreCanvas.cpp.md) |
-| `0x100520954` | `StaffSystemSpec::GetStaffHeight() const` | method | `unknown_return_t` **slot** | none | [306](../../../source-files/306-ScoreCanvas.cpp.md) |
-| `0x10052096c` | `StaffSystemSpec::SweepBack(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [306](../../../source-files/306-ScoreCanvas.cpp.md) |
-| `0x1005209c8` | `StaffSystemSpec::Delete(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [306](../../../source-files/306-ScoreCanvas.cpp.md) |
-| `0x100520a00` | `StaffSystemSpec::ExistPart(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [306](../../../source-files/306-ScoreCanvas.cpp.md) |
-| `0x100520a14` | `StaffSystemSpec::GetNewStaffSystemID(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [306](../../../source-files/306-ScoreCanvas.cpp.md) |
-| `0x100520a3c` | `StaffSystemSpec::ClearTrailingSystems()` | method | `unknown_return_t` **slot** | none | [306](../../../source-files/306-ScoreCanvas.cpp.md) |
-| `0x100520b30` | `StaffSystemSpec::FixDiscontiguousSystems()` | method | `unknown_return_t` **slot** | none | [306](../../../source-files/306-ScoreCanvas.cpp.md) |
-| `0x10074c404` | `StaffSystemSpec::GetStaffSystemSpecSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) |
-| `0x10074c448` | `StaffSystemSpec::SetStartMeas(StaffSystemSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) |
-| `0x10074c480` | `StaffSystemSpec::SetEndMeas(StaffSystemSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) |
-| `0x10074c4b8` | `StaffSystemSpec::SetHorzPercent(StaffSystemSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) |
-| `0x10074c4f4` | `StaffSystemSpec::SetSsysPercent(StaffSystemSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) |
-| `0x10074c52c` | `StaffSystemSpec::SetStaffHeight(StaffSystemSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) |
-| `0x10074c56c` | `StaffSystemSpec::SetTop(StaffSystemSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) |
-| `0x10074c598` | `StaffSystemSpec::SetLeft(StaffSystemSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) |
-| `0x10074c5c4` | `StaffSystemSpec::SetRight(StaffSystemSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) |
-| `0x10074c5f0` | `StaffSystemSpec::SetBottom(StaffSystemSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) |
-| `0x10074c61c` | `StaffSystemSpec::SetNoNames(StaffSystemSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) |
-| `0x10074c62c` | `StaffSystemSpec::SetHasStaffScaling(StaffSystemSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) |
-| `0x10074c63c` | `StaffSystemSpec::SetPlaceEndSpaceBeforeBarline(StaffSystemSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) |
-| `0x10074c64c` | `StaffSystemSpec::SetDoFreezeSplit(StaffSystemSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) |
-| `0x10074c65c` | `StaffSystemSpec::SetScaleVert(StaffSystemSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) |
-| `0x10074c66c` | `StaffSystemSpec::SetScaleContentOnly(StaffSystemSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) |
-| `0x10074c67c` | `StaffSystemSpec::SetDistanceToPrev(StaffSystemSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) |
-| `0x10074c6a8` | `StaffSystemSpec::SetExtraStartSystemSpace(StaffSystemSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) |
-| `0x10074c6d4` | `StaffSystemSpec::SetExtraEndSystemSpace(StaffSystemSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) |
-| `0x10074c700` | `StaffSystemSpec::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) |
-| `0x10074cd7c` | `StaffSystemSpec::CreateStaffSystemSpec(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) |
-| `0x10074cf18` | `StaffSystemSpec::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) |
-| `0x10074cf70` | `StaffSystemSpec::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) |
-| `0x1008949f0` | `StaffSystemSpec::FX_LoadEData(bool, EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x100899154` | `StaffSystemSpec::FX_SaveEData(bool, EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x10089c030` | `StaffSystemSpec::FX_CreateEData(bool, EDataID&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x10089ee34` | `StaffSystemSpec::FX_PreviousEData(bool, EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x1008a0b3c` | `StaffSystemSpec::FX_NextEData(bool, EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10051fe78` | `StaffSystemSpec::SetStaffHeight(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [306](../../../source-files/306-ScoreCanvas.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:306` |
+| `0x10051feb0` | `StaffSystemSpec::StaffSystemSpec()` | constructor | none | none | [306](../../../source-files/306-ScoreCanvas.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:306` |
+| `0x10051fecc` | `StaffSystemSpec::Reset()` | method | `unknown_return_t` **slot** | none | [306](../../../source-files/306-ScoreCanvas.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:306` |
+| `0x10051ff04` | `StaffSystemSpec::operator=(StaffSystemSpec const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [306](../../../source-files/306-ScoreCanvas.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:306` |
+| `0x10051ff30` | `StaffSystemSpec::LoadStaffSystemSpec(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [306](../../../source-files/306-ScoreCanvas.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:306` |
+| `0x10051ff40` | `StaffSystemSpec::StaffSystemSpec(short)` | constructor | none | `a1` **slots** | [306](../../../source-files/306-ScoreCanvas.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:306` |
+| `0x10051ff88` | `StaffSystemSpec::LoadStaffSystemSpec(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [306](../../../source-files/306-ScoreCanvas.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:306` |
+| `0x100520010` | `StaffSystemSpec::SaveStaffSystemSpec() const` | method | `unknown_return_t` **slot** | none | [306](../../../source-files/306-ScoreCanvas.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:306` |
+| `0x100520058` | `StaffSystemSpec::SaveStaffSystemSpec(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [306](../../../source-files/306-ScoreCanvas.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:306` |
+| `0x100520090` | `StaffSystemSpec::SaveStaffSystemSpec(short, PartExtractMode) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [306](../../../source-files/306-ScoreCanvas.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:306` |
+| `0x1005200cc` | `StaffSystemSpec::CreateIUListIfNecessary() const` | method | `unknown_return_t` **slot** | none | [306](../../../source-files/306-ScoreCanvas.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:306` |
+| `0x1005201ac` | `StaffSystemSpec::SaveStaffSystemSpec(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [306](../../../source-files/306-ScoreCanvas.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:306` |
+| `0x1005201c4` | `StaffSystemSpec::CreateIUListIfNecessary(PartExtractMode) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [306](../../../source-files/306-ScoreCanvas.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:306` |
+| `0x10052020c` | `StaffSystemSpec::HasIUList() const` | method | `unknown_return_t` **slot** | none | [306](../../../source-files/306-ScoreCanvas.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:306` |
+| `0x100520214` | `StaffSystemSpec::CreateIUList(unsigned short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [306](../../../source-files/306-ScoreCanvas.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:306` |
+| `0x100520284` | `StaffSystemSpec::Exist(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [306](../../../source-files/306-ScoreCanvas.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:306` |
+| `0x1005202a0` | `StaffSystemSpec::SystemShowsFullStaffAndGroupNames(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [306](../../../source-files/306-ScoreCanvas.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:306` |
+| `0x100520330` | `StaffSystemSpec::SystemShowsFullStaffAndGroupNames(short, StaffSystemSpec const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [306](../../../source-files/306-ScoreCanvas.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:306` |
+| `0x100520394` | `StaffSystemSpec::LoadByMeas(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [306](../../../source-files/306-ScoreCanvas.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:306` |
+| `0x100520440` | `StaffSystemSpec::Sweep(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [306](../../../source-files/306-ScoreCanvas.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:306` |
+| `0x10052049c` | `StaffSystemSpec::ContainsMeasure(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [306](../../../source-files/306-ScoreCanvas.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:306` |
+| `0x1005204c0` | `StaffSystemSpec::GetStaffPerc(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [306](../../../source-files/306-ScoreCanvas.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:306` |
+| `0x10052051c` | `StaffSystemSpec::InitToDefault(short, short, short, PAGEFORMAT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [306](../../../source-files/306-ScoreCanvas.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:306` |
+| `0x1005205c4` | `StaffSystemSpec::GetSystemHeight(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [306](../../../source-files/306-ScoreCanvas.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:306` |
+| `0x100520708` | `StaffSystemSpec::GetIUList() const` | method | `unknown_return_t` **slot** | none | [306](../../../source-files/306-ScoreCanvas.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:306` |
+| `0x1005207f8` | `StaffSystemSpec::ComputeSystemScaling() const` | method | `unknown_return_t` **slot** | none | [306](../../../source-files/306-ScoreCanvas.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:306` |
+| `0x100520844` | `StaffSystemSpec::SetStaffPerc(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [306](../../../source-files/306-ScoreCanvas.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:306` |
+| `0x100520954` | `StaffSystemSpec::GetStaffHeight() const` | method | `unknown_return_t` **slot** | none | [306](../../../source-files/306-ScoreCanvas.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:306` |
+| `0x10052096c` | `StaffSystemSpec::SweepBack(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [306](../../../source-files/306-ScoreCanvas.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:306` |
+| `0x1005209c8` | `StaffSystemSpec::Delete(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [306](../../../source-files/306-ScoreCanvas.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:306` |
+| `0x100520a00` | `StaffSystemSpec::ExistPart(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [306](../../../source-files/306-ScoreCanvas.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:306` |
+| `0x100520a14` | `StaffSystemSpec::GetNewStaffSystemID(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [306](../../../source-files/306-ScoreCanvas.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:306` |
+| `0x100520a3c` | `StaffSystemSpec::ClearTrailingSystems()` | method | `unknown_return_t` **slot** | none | [306](../../../source-files/306-ScoreCanvas.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:306` |
+| `0x100520b30` | `StaffSystemSpec::FixDiscontiguousSystems()` | method | `unknown_return_t` **slot** | none | [306](../../../source-files/306-ScoreCanvas.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:306` |
+| `0x10074c404` | `StaffSystemSpec::GetStaffSystemSpecSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:439` |
+| `0x10074c448` | `StaffSystemSpec::SetStartMeas(StaffSystemSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:439` |
+| `0x10074c480` | `StaffSystemSpec::SetEndMeas(StaffSystemSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:439` |
+| `0x10074c4b8` | `StaffSystemSpec::SetHorzPercent(StaffSystemSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:439` |
+| `0x10074c4f4` | `StaffSystemSpec::SetSsysPercent(StaffSystemSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:439` |
+| `0x10074c52c` | `StaffSystemSpec::SetStaffHeight(StaffSystemSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:439` |
+| `0x10074c56c` | `StaffSystemSpec::SetTop(StaffSystemSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:439` |
+| `0x10074c598` | `StaffSystemSpec::SetLeft(StaffSystemSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:439` |
+| `0x10074c5c4` | `StaffSystemSpec::SetRight(StaffSystemSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:439` |
+| `0x10074c5f0` | `StaffSystemSpec::SetBottom(StaffSystemSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:439` |
+| `0x10074c61c` | `StaffSystemSpec::SetNoNames(StaffSystemSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:439` |
+| `0x10074c62c` | `StaffSystemSpec::SetHasStaffScaling(StaffSystemSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:439` |
+| `0x10074c63c` | `StaffSystemSpec::SetPlaceEndSpaceBeforeBarline(StaffSystemSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:439` |
+| `0x10074c64c` | `StaffSystemSpec::SetDoFreezeSplit(StaffSystemSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:439` |
+| `0x10074c65c` | `StaffSystemSpec::SetScaleVert(StaffSystemSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:439` |
+| `0x10074c66c` | `StaffSystemSpec::SetScaleContentOnly(StaffSystemSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:439` |
+| `0x10074c67c` | `StaffSystemSpec::SetDistanceToPrev(StaffSystemSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:439` |
+| `0x10074c6a8` | `StaffSystemSpec::SetExtraStartSystemSpace(StaffSystemSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:439` |
+| `0x10074c6d4` | `StaffSystemSpec::SetExtraEndSystemSpace(StaffSystemSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:439` |
+| `0x10074c700` | `StaffSystemSpec::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:439` |
+| `0x10074cd7c` | `StaffSystemSpec::CreateStaffSystemSpec(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:439` |
+| `0x10074cf18` | `StaffSystemSpec::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:439` |
+| `0x10074cf70` | `StaffSystemSpec::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:439` |
+| `0x1008949f0` | `StaffSystemSpec::FX_LoadEData(bool, EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x100899154` | `StaffSystemSpec::FX_SaveEData(bool, EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x10089c030` | `StaffSystemSpec::FX_CreateEData(bool, EDataID&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x10089ee34` | `StaffSystemSpec::FX_PreviousEData(bool, EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x1008a0b3c` | `StaffSystemSpec::FX_NextEData(bool, EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
 
 ## Static members
 

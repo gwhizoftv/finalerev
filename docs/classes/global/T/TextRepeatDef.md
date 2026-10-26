@@ -1,10 +1,14 @@
 # `TextRepeatDef`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 51, constructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 106 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -34,61 +38,61 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1003f62e4` | `TextRepeatDef::GetTextRepeatDefSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [227](../../../source-files/227-TextRepeatDefMarkup.cpp.md) |
-| `0x1003f6328` | `TextRepeatDef::SetEfx(TextRepeatDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [227](../../../source-files/227-TextRepeatDefMarkup.cpp.md) |
-| `0x1003f6358` | `TextRepeatDef::SetFontID(TextRepeatDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [227](../../../source-files/227-TextRepeatDefMarkup.cpp.md) |
-| `0x1003f6384` | `TextRepeatDef::SetFontSize(TextRepeatDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [227](../../../source-files/227-TextRepeatDefMarkup.cpp.md) |
-| `0x1003f63b0` | `TextRepeatDef::SetNewEnclosure(TextRepeatDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [227](../../../source-files/227-TextRepeatDefMarkup.cpp.md) |
-| `0x1003f63b8` | `TextRepeatDef::SetPoundReplace(TextRepeatDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [227](../../../source-files/227-TextRepeatDefMarkup.cpp.md) |
-| `0x1003f6430` | `TextRepeatDef::SetUseThisFont(TextRepeatDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [227](../../../source-files/227-TextRepeatDefMarkup.cpp.md) |
-| `0x1003f6438` | `TextRepeatDef::SetJustify(TextRepeatDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [227](../../../source-files/227-TextRepeatDefMarkup.cpp.md) |
-| `0x1003f649c` | `TextRepeatDef::SetAct(TextRepeatDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [227](../../../source-files/227-TextRepeatDefMarkup.cpp.md) |
-| `0x1003f64ac` | `TextRepeatDef::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [227](../../../source-files/227-TextRepeatDefMarkup.cpp.md) |
-| `0x1003f67e0` | `TextRepeatDef::CreateTextRepeatDef(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [227](../../../source-files/227-TextRepeatDefMarkup.cpp.md) |
-| `0x1003f68fc` | `TextRepeatDef::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [227](../../../source-files/227-TextRepeatDefMarkup.cpp.md) |
-| `0x1003f6994` | `TextRepeatDef::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, short const*, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [227](../../../source-files/227-TextRepeatDefMarkup.cpp.md) |
-| `0x100883738` | `TextRepeatDef::TextRepeatDef()` | constructor | none | none | [523](../../../source-files/523-TextRepeatDef.cpp.md) |
-| `0x100883744` | `TextRepeatDef::LoadTextRepeatDef(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) |
-| `0x10088375c` | `TextRepeatDef::TextRepeatDef(short)` | constructor | none | `a1` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) |
-| `0x10088379c` | `TextRepeatDef::SaveTextRepeatDef(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) |
-| `0x1008837b8` | `TextRepeatDef::GetJustification() const` | method | `unknown_return_t` **slot** | none | [523](../../../source-files/523-TextRepeatDef.cpp.md) |
-| `0x1008837c4` | `TextRepeatDef::SetJustification(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) |
-| `0x1008837d8` | `TextRepeatDef::UseEnclosure() const` | method | `unknown_return_t` **slot** | none | [523](../../../source-files/523-TextRepeatDef.cpp.md) |
-| `0x1008837e4` | `TextRepeatDef::SetUseEnclosure(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) |
-| `0x100883804` | `TextRepeatDef::UseRepeatFont() const` | method | `unknown_return_t` **slot** | none | [523](../../../source-files/523-TextRepeatDef.cpp.md) |
-| `0x100883810` | `TextRepeatDef::SetUseRepeatFont(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) |
-| `0x100883830` | `TextRepeatDef::GetPoundReplace() const` | method | `unknown_return_t` **slot** | none | [523](../../../source-files/523-TextRepeatDef.cpp.md) |
-| `0x100883850` | `TextRepeatDef::SetPoundReplace(RptPoundReplace)` | method | `unknown_return_t` **slot** | `a1` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) |
-| `0x100883884` | `TextRepeatDef::GetNewCmper()` | method | `unknown_return_t` **slot** | none | [523](../../../source-files/523-TextRepeatDef.cpp.md) |
-| `0x1008838ac` | `TextRepeatDef::GetLastCmper()` | method | `unknown_return_t` **slot** | none | [523](../../../source-files/523-TextRepeatDef.cpp.md) |
-| `0x1008838e0` | `TextRepeatDef::Exist(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) |
-| `0x1008838f0` | `TextRepeatDef::DeleteShallow(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) |
-| `0x100883904` | `TextRepeatDef::DeleteDeep(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) |
-| `0x100883964` | `TextRepeatDef::Sweep(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) |
-| `0x1008839c8` | `TextRepeatDef::IsEquivalent(short, TextRepeatDef const&, short, TextRepeatDef const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) |
-| `0x100883c60` | `TextRepeatDef::Copy(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) |
-| `0x100883cd0` | `TextRepeatDef::Move(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) |
-| `0x100883d40` | `TextRepeatDef::Duplicate(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) |
-| `0x100883d9c` | `TextRepeatDef::DeleteLibraryElementAndClose(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) |
-| `0x100883e18` | `TextRepeatDef::ModifyLibAssign(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) |
-| `0x100883eb8` | `TextRepeatDef::ReplaceLibAssign(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) |
-| `0x100883f54` | `TextRepeatDef::SearchLibAssign(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) |
-| `0x100883fe0` | `TextRepeatDef::CanDeleteLibAssign()` | method | `unknown_return_t` **slot** | none | [523](../../../source-files/523-TextRepeatDef.cpp.md) |
-| `0x100883fe8` | `TextRepeatDef::DeleteLibAssign(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) |
-| `0x1008840c4` | `TextRepeatDef::ReplaceFontID(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) |
-| `0x10088417c` | `TextRepeatDef::SearchFontID(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) |
-| `0x1008841e4` | `TextRepeatDef::MarkFontsInUse(BitVector&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) |
-| `0x100884258` | `TextRepeatDef::DeleteFontID(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) |
-| `0x100884308` | `TextRepeatDef::ReplaceFonts(ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) |
-| `0x1008843ec` | `TextRepeatDef::GetEnigmaFont() const` | method | `unknown_return_t` **slot** | none | [523](../../../source-files/523-TextRepeatDef.cpp.md) |
-| `0x100884400` | `TextRepeatDef::SetEnigmaFont(ENIGMAFONT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) |
-| `0x10088441c` | `TextRepeatDef::ScaleFonts(ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) |
-| `0x100884518` | `TextRepeatDef::Swap(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) |
-| `0x100884824` | `TextRepeatDef::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) |
-| `0x100884908` | `TextRepeatDef::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) |
-| `0x1008849d4` | `TextRepeatDef::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [523](../../../source-files/523-TextRepeatDef.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1003f62e4` | `TextRepeatDef::GetTextRepeatDefSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [227](../../../source-files/227-TextRepeatDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:227` |
+| `0x1003f6328` | `TextRepeatDef::SetEfx(TextRepeatDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [227](../../../source-files/227-TextRepeatDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:227` |
+| `0x1003f6358` | `TextRepeatDef::SetFontID(TextRepeatDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [227](../../../source-files/227-TextRepeatDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:227` |
+| `0x1003f6384` | `TextRepeatDef::SetFontSize(TextRepeatDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [227](../../../source-files/227-TextRepeatDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:227` |
+| `0x1003f63b0` | `TextRepeatDef::SetNewEnclosure(TextRepeatDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [227](../../../source-files/227-TextRepeatDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:227` |
+| `0x1003f63b8` | `TextRepeatDef::SetPoundReplace(TextRepeatDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [227](../../../source-files/227-TextRepeatDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:227` |
+| `0x1003f6430` | `TextRepeatDef::SetUseThisFont(TextRepeatDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [227](../../../source-files/227-TextRepeatDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:227` |
+| `0x1003f6438` | `TextRepeatDef::SetJustify(TextRepeatDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [227](../../../source-files/227-TextRepeatDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:227` |
+| `0x1003f649c` | `TextRepeatDef::SetAct(TextRepeatDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [227](../../../source-files/227-TextRepeatDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:227` |
+| `0x1003f64ac` | `TextRepeatDef::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [227](../../../source-files/227-TextRepeatDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:227` |
+| `0x1003f67e0` | `TextRepeatDef::CreateTextRepeatDef(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [227](../../../source-files/227-TextRepeatDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:227` |
+| `0x1003f68fc` | `TextRepeatDef::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [227](../../../source-files/227-TextRepeatDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:227` |
+| `0x1003f6994` | `TextRepeatDef::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, short const*, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [227](../../../source-files/227-TextRepeatDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:227` |
+| `0x100883738` | `TextRepeatDef::TextRepeatDef()` | constructor | none | none | [523](../../../source-files/523-TextRepeatDef.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:523` |
+| `0x100883744` | `TextRepeatDef::LoadTextRepeatDef(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:523` |
+| `0x10088375c` | `TextRepeatDef::TextRepeatDef(short)` | constructor | none | `a1` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:523` |
+| `0x10088379c` | `TextRepeatDef::SaveTextRepeatDef(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:523` |
+| `0x1008837b8` | `TextRepeatDef::GetJustification() const` | method | `unknown_return_t` **slot** | none | [523](../../../source-files/523-TextRepeatDef.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:523` |
+| `0x1008837c4` | `TextRepeatDef::SetJustification(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:523` |
+| `0x1008837d8` | `TextRepeatDef::UseEnclosure() const` | method | `unknown_return_t` **slot** | none | [523](../../../source-files/523-TextRepeatDef.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:523` |
+| `0x1008837e4` | `TextRepeatDef::SetUseEnclosure(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:523` |
+| `0x100883804` | `TextRepeatDef::UseRepeatFont() const` | method | `unknown_return_t` **slot** | none | [523](../../../source-files/523-TextRepeatDef.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:523` |
+| `0x100883810` | `TextRepeatDef::SetUseRepeatFont(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:523` |
+| `0x100883830` | `TextRepeatDef::GetPoundReplace() const` | method | `unknown_return_t` **slot** | none | [523](../../../source-files/523-TextRepeatDef.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:523` |
+| `0x100883850` | `TextRepeatDef::SetPoundReplace(RptPoundReplace)` | method | `unknown_return_t` **slot** | `a1` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:523` |
+| `0x100883884` | `TextRepeatDef::GetNewCmper()` | method | `unknown_return_t` **slot** | none | [523](../../../source-files/523-TextRepeatDef.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:523` |
+| `0x1008838ac` | `TextRepeatDef::GetLastCmper()` | method | `unknown_return_t` **slot** | none | [523](../../../source-files/523-TextRepeatDef.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:523` |
+| `0x1008838e0` | `TextRepeatDef::Exist(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:523` |
+| `0x1008838f0` | `TextRepeatDef::DeleteShallow(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:523` |
+| `0x100883904` | `TextRepeatDef::DeleteDeep(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:523` |
+| `0x100883964` | `TextRepeatDef::Sweep(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:523` |
+| `0x1008839c8` | `TextRepeatDef::IsEquivalent(short, TextRepeatDef const&, short, TextRepeatDef const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:523` |
+| `0x100883c60` | `TextRepeatDef::Copy(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:523` |
+| `0x100883cd0` | `TextRepeatDef::Move(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:523` |
+| `0x100883d40` | `TextRepeatDef::Duplicate(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:523` |
+| `0x100883d9c` | `TextRepeatDef::DeleteLibraryElementAndClose(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:523` |
+| `0x100883e18` | `TextRepeatDef::ModifyLibAssign(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:523` |
+| `0x100883eb8` | `TextRepeatDef::ReplaceLibAssign(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:523` |
+| `0x100883f54` | `TextRepeatDef::SearchLibAssign(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:523` |
+| `0x100883fe0` | `TextRepeatDef::CanDeleteLibAssign()` | method | `unknown_return_t` **slot** | none | [523](../../../source-files/523-TextRepeatDef.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:523` |
+| `0x100883fe8` | `TextRepeatDef::DeleteLibAssign(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:523` |
+| `0x1008840c4` | `TextRepeatDef::ReplaceFontID(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:523` |
+| `0x10088417c` | `TextRepeatDef::SearchFontID(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:523` |
+| `0x1008841e4` | `TextRepeatDef::MarkFontsInUse(BitVector&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:523` |
+| `0x100884258` | `TextRepeatDef::DeleteFontID(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:523` |
+| `0x100884308` | `TextRepeatDef::ReplaceFonts(ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:523` |
+| `0x1008843ec` | `TextRepeatDef::GetEnigmaFont() const` | method | `unknown_return_t` **slot** | none | [523](../../../source-files/523-TextRepeatDef.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:523` |
+| `0x100884400` | `TextRepeatDef::SetEnigmaFont(ENIGMAFONT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:523` |
+| `0x10088441c` | `TextRepeatDef::ScaleFonts(ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:523` |
+| `0x100884518` | `TextRepeatDef::Swap(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:523` |
+| `0x100884824` | `TextRepeatDef::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:523` |
+| `0x100884908` | `TextRepeatDef::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [523](../../../source-files/523-TextRepeatDef.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:523` |
+| `0x1008849d4` | `TextRepeatDef::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [523](../../../source-files/523-TextRepeatDef.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:523` |
 
 ## Static members
 

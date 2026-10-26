@@ -1,10 +1,14 @@
 # `fcdlg::StopShareController`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 4, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x10290fe60`, 5 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::UpdateControllerBase` (public) | typeinfo |
@@ -28,13 +32,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10013ab50` | `fcdlg::StopShareController::~StopShareController()` | destructor | none | none | [72](../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100a5a52c` | `fcdlg::StopShareController::SetupLayout(fcdlg::MusicSharingPropertyPageLayout&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a5a588` | `fcdlg::StopShareController::GetNextForNo(std::__1::shared_ptr<MusicSharing>) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a5a638` | `fcdlg::StopShareController::DoActionForYes(std::__1::shared_ptr<MusicSharing>, unsigned int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [606](../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a5a6d0` | `fcdlg::StopShareController::HandleStopShareException(std::exception const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../source-files/606-TextRepeatAssign.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10013ab50` | `fcdlg::StopShareController::~StopShareController()` | destructor | none | none | [72](../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../THIRD-PARTY.md#finale), [JUCE](../../THIRD-PARTY.md#juce), [TinyXML](../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x100a5a52c` | `fcdlg::StopShareController::SetupLayout(fcdlg::MusicSharingPropertyPageLayout&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a5a588` | `fcdlg::StopShareController::GetNextForNo(std::__1::shared_ptr<MusicSharing>) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a5a638` | `fcdlg::StopShareController::DoActionForYes(std::__1::shared_ptr<MusicSharing>, unsigned int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [606](../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a5a6d0` | `fcdlg::StopShareController::HandleStopShareException(std::exception const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:606` |
 
 <a id="header"></a>
 

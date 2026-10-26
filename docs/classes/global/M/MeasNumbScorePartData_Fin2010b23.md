@@ -1,10 +1,14 @@
 # `MeasNumbScorePartData_Fin2010b23`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 7, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 90 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -39,16 +43,16 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10028f8f0` | `MeasNumbScorePartData_Fin2010b23::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [147](../../../source-files/147-MarkupMaps.cpp.md) |
-| `0x10075f0a4` | `MeasNumbScorePartData_Fin2010b23::MeasNumbScorePartData_Fin2010b23(MeasNumbScorePartData const&)` | constructor | none | `a1` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
-| `0x100763054` | `MeasNumbScorePartData_Fin2010b23::SetStartAlign(HRZALIGN)` | method | `unknown_return_t` **slot** | `a1` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
-| `0x100763064` | `MeasNumbScorePartData_Fin2010b23::SetMultipleAlign(HRZALIGN)` | method | `unknown_return_t` **slot** | `a1` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
-| `0x10076307c` | `MeasNumbScorePartData_Fin2010b23::SetMMRestAlign(HRZALIGN)` | method | `unknown_return_t` **slot** | `a1` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
-| `0x100763094` | `MeasNumbScorePartData_Fin2010b23::SetStartJustify(JUSTIFY)` | method | `unknown_return_t` **slot** | `a1` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
-| `0x1007630ac` | `MeasNumbScorePartData_Fin2010b23::SetMultipleJustify(JUSTIFY)` | method | `unknown_return_t` **slot** | `a1` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
-| `0x1007630c4` | `MeasNumbScorePartData_Fin2010b23::SetMMRestJustify(JUSTIFY)` | method | `unknown_return_t` **slot** | `a1` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10028f8f0` | `MeasNumbScorePartData_Fin2010b23::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [147](../../../source-files/147-MarkupMaps.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:147` |
+| `0x10075f0a4` | `MeasNumbScorePartData_Fin2010b23::MeasNumbScorePartData_Fin2010b23(MeasNumbScorePartData const&)` | constructor | none | `a1` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
+| `0x100763054` | `MeasNumbScorePartData_Fin2010b23::SetStartAlign(HRZALIGN)` | method | `unknown_return_t` **slot** | `a1` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
+| `0x100763064` | `MeasNumbScorePartData_Fin2010b23::SetMultipleAlign(HRZALIGN)` | method | `unknown_return_t` **slot** | `a1` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
+| `0x10076307c` | `MeasNumbScorePartData_Fin2010b23::SetMMRestAlign(HRZALIGN)` | method | `unknown_return_t` **slot** | `a1` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
+| `0x100763094` | `MeasNumbScorePartData_Fin2010b23::SetStartJustify(JUSTIFY)` | method | `unknown_return_t` **slot** | `a1` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
+| `0x1007630ac` | `MeasNumbScorePartData_Fin2010b23::SetMultipleJustify(JUSTIFY)` | method | `unknown_return_t` **slot** | `a1` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
+| `0x1007630c4` | `MeasNumbScorePartData_Fin2010b23::SetMMRestJustify(JUSTIFY)` | method | `unknown_return_t` **slot** | `a1` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `MultiStaffInstGroup`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 35, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 106 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -37,44 +41,44 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1002e58b8` | `MultiStaffInstGroup::LoadMultiStaffInstGroup(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [159](../../../source-files/159-CHRDPROC.CPP.md) |
-| `0x1002e592c` | `MultiStaffInstGroup::SaveMultiStaffInstGroup(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [159](../../../source-files/159-CHRDPROC.CPP.md) |
-| `0x1002e59f4` | `MultiStaffInstGroup::IsEmpty() const` | method | `unknown_return_t` **slot** | none | [159](../../../source-files/159-CHRDPROC.CPP.md) |
-| `0x1002e5a2c` | `MultiStaffInstGroup::Delete(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [159](../../../source-files/159-CHRDPROC.CPP.md) |
-| `0x1002e5a58` | `MultiStaffInstGroup::AddStaff(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [159](../../../source-files/159-CHRDPROC.CPP.md) |
-| `0x1002e5a84` | `MultiStaffInstGroup::RemoveStaff(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [159](../../../source-files/159-CHRDPROC.CPP.md) |
-| `0x1002e5abc` | `MultiStaffInstGroup::ContainsStaff(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [159](../../../source-files/159-CHRDPROC.CPP.md) |
-| `0x1002e5afc` | `MultiStaffInstGroup::CountStaves() const` | method | `unknown_return_t` **slot** | none | [159](../../../source-files/159-CHRDPROC.CPP.md) |
-| `0x1002e5b2c` | `MultiStaffInstGroup::operator[](int) const` | operator | `unknown_return_t` **slot** | `a1` **slots** | [159](../../../source-files/159-CHRDPROC.CPP.md) |
-| `0x1002e5bac` | `MultiStaffInstGroup::FindMultiStaffInstGroup(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [159](../../../source-files/159-CHRDPROC.CPP.md) |
-| `0x1002e5c44` | `MultiStaffInstGroup::Sweep(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [159](../../../source-files/159-CHRDPROC.CPP.md) |
-| `0x1002e5ca4` | `MultiStaffInstGroup::FindMultiStaffInstGroupWithStaffGroup(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [159](../../../source-files/159-CHRDPROC.CPP.md) |
-| `0x1002e5d0c` | `MultiStaffInstGroup::GetNewGroupID()` | method | `unknown_return_t` **slot** | none | [159](../../../source-files/159-CHRDPROC.CPP.md) |
-| `0x1002e5dc8` | `MultiStaffInstGroup::SweepBack(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [159](../../../source-files/159-CHRDPROC.CPP.md) |
-| `0x1002e5e28` | `MultiStaffInstGroup::RecalcStaffGroupIDForAllParts(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [159](../../../source-files/159-CHRDPROC.CPP.md) |
-| `0x1002e5ec4` | `MultiStaffInstGroup::RecalcStaffGroupID(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [159](../../../source-files/159-CHRDPROC.CPP.md) |
-| `0x1002e60e8` | `MultiStaffInstGroup::RecalcAllStaffGroupIDsForPart()` | method | `unknown_return_t` **slot** | none | [159](../../../source-files/159-CHRDPROC.CPP.md) |
-| `0x1002e615c` | `MultiStaffInstGroup::CalculateSlotRange(IULIST const&, short&, short&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [159](../../../source-files/159-CHRDPROC.CPP.md) |
-| `0x1002e6260` | `MultiStaffInstGroup::GetStaffGroupsForMeasRange(MeasRange, FinVector<short>&, bool, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [159](../../../source-files/159-CHRDPROC.CPP.md) |
-| `0x1002e6470` | `MultiStaffInstGroup::GetTopIUMasterSlot() const` | method | `unknown_return_t` **slot** | none | [159](../../../source-files/159-CHRDPROC.CPP.md) |
-| `0x1002e6514` | `MultiStaffInstGroup::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [159](../../../source-files/159-CHRDPROC.CPP.md) |
-| `0x1002e6598` | `MultiStaffInstGroup::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [159](../../../source-files/159-CHRDPROC.CPP.md) |
-| `0x1002e65fc` | `MultiStaffInstGroup::FX_CreateEData(EDataID&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [159](../../../source-files/159-CHRDPROC.CPP.md) |
-| `0x1002e667c` | `MultiStaffInstGroup::FX_DeleteEData(EDataID const&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [159](../../../source-files/159-CHRDPROC.CPP.md) |
-| `0x1002e66b0` | `MultiStaffInstGroup::FX_PreviousEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [159](../../../source-files/159-CHRDPROC.CPP.md) |
-| `0x1002e6720` | `MultiStaffInstGroup::FX_NextEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [159](../../../source-files/159-CHRDPROC.CPP.md) |
-| `0x1002e6790` | `MultiStaffInstGroup::UpdateStaffNums(std::__1::map<short, short, std::__1::less<short>, std::__1::allocator<std::__1::pair<short const, short>>>)` | method | `unknown_return_t` **slot** | `a1` **slots** | [159](../../../source-files/159-CHRDPROC.CPP.md) |
-| `0x1002e69ac` | `MultiStaffInstGroup::DeleteUnused()` | method | `unknown_return_t` **slot** | none | [159](../../../source-files/159-CHRDPROC.CPP.md) |
-| `0x10034be08` | `MultiStaffInstGroup::GetMultiStaffInstGroupSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [190](../../../source-files/190-MultiStaffInstGroupMarkup.cpp.md) |
-| `0x10034be4c` | `MultiStaffInstGroup::SetStaffNum1(MultiStaffInstGroup&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [190](../../../source-files/190-MultiStaffInstGroupMarkup.cpp.md) |
-| `0x10034be78` | `MultiStaffInstGroup::SetStaffNum2(MultiStaffInstGroup&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [190](../../../source-files/190-MultiStaffInstGroupMarkup.cpp.md) |
-| `0x10034bea4` | `MultiStaffInstGroup::SetStaffNum3(MultiStaffInstGroup&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [190](../../../source-files/190-MultiStaffInstGroupMarkup.cpp.md) |
-| `0x10034bed0` | `MultiStaffInstGroup::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [190](../../../source-files/190-MultiStaffInstGroupMarkup.cpp.md) |
-| `0x10034c060` | `MultiStaffInstGroup::CreateMultiStaffInstGroup(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [190](../../../source-files/190-MultiStaffInstGroupMarkup.cpp.md) |
-| `0x10034c158` | `MultiStaffInstGroup::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [190](../../../source-files/190-MultiStaffInstGroupMarkup.cpp.md) |
-| `0x10034c1a4` | `MultiStaffInstGroup::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [190](../../../source-files/190-MultiStaffInstGroupMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1002e58b8` | `MultiStaffInstGroup::LoadMultiStaffInstGroup(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [159](../../../source-files/159-CHRDPROC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:159` |
+| `0x1002e592c` | `MultiStaffInstGroup::SaveMultiStaffInstGroup(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [159](../../../source-files/159-CHRDPROC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:159` |
+| `0x1002e59f4` | `MultiStaffInstGroup::IsEmpty() const` | method | `unknown_return_t` **slot** | none | [159](../../../source-files/159-CHRDPROC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:159` |
+| `0x1002e5a2c` | `MultiStaffInstGroup::Delete(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [159](../../../source-files/159-CHRDPROC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:159` |
+| `0x1002e5a58` | `MultiStaffInstGroup::AddStaff(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [159](../../../source-files/159-CHRDPROC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:159` |
+| `0x1002e5a84` | `MultiStaffInstGroup::RemoveStaff(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [159](../../../source-files/159-CHRDPROC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:159` |
+| `0x1002e5abc` | `MultiStaffInstGroup::ContainsStaff(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [159](../../../source-files/159-CHRDPROC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:159` |
+| `0x1002e5afc` | `MultiStaffInstGroup::CountStaves() const` | method | `unknown_return_t` **slot** | none | [159](../../../source-files/159-CHRDPROC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:159` |
+| `0x1002e5b2c` | `MultiStaffInstGroup::operator[](int) const` | operator | `unknown_return_t` **slot** | `a1` **slots** | [159](../../../source-files/159-CHRDPROC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:159` |
+| `0x1002e5bac` | `MultiStaffInstGroup::FindMultiStaffInstGroup(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [159](../../../source-files/159-CHRDPROC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:159` |
+| `0x1002e5c44` | `MultiStaffInstGroup::Sweep(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [159](../../../source-files/159-CHRDPROC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:159` |
+| `0x1002e5ca4` | `MultiStaffInstGroup::FindMultiStaffInstGroupWithStaffGroup(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [159](../../../source-files/159-CHRDPROC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:159` |
+| `0x1002e5d0c` | `MultiStaffInstGroup::GetNewGroupID()` | method | `unknown_return_t` **slot** | none | [159](../../../source-files/159-CHRDPROC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:159` |
+| `0x1002e5dc8` | `MultiStaffInstGroup::SweepBack(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [159](../../../source-files/159-CHRDPROC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:159` |
+| `0x1002e5e28` | `MultiStaffInstGroup::RecalcStaffGroupIDForAllParts(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [159](../../../source-files/159-CHRDPROC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:159` |
+| `0x1002e5ec4` | `MultiStaffInstGroup::RecalcStaffGroupID(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [159](../../../source-files/159-CHRDPROC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:159` |
+| `0x1002e60e8` | `MultiStaffInstGroup::RecalcAllStaffGroupIDsForPart()` | method | `unknown_return_t` **slot** | none | [159](../../../source-files/159-CHRDPROC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:159` |
+| `0x1002e615c` | `MultiStaffInstGroup::CalculateSlotRange(IULIST const&, short&, short&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [159](../../../source-files/159-CHRDPROC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:159` |
+| `0x1002e6260` | `MultiStaffInstGroup::GetStaffGroupsForMeasRange(MeasRange, FinVector<short>&, bool, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [159](../../../source-files/159-CHRDPROC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:159` |
+| `0x1002e6470` | `MultiStaffInstGroup::GetTopIUMasterSlot() const` | method | `unknown_return_t` **slot** | none | [159](../../../source-files/159-CHRDPROC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:159` |
+| `0x1002e6514` | `MultiStaffInstGroup::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [159](../../../source-files/159-CHRDPROC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:159` |
+| `0x1002e6598` | `MultiStaffInstGroup::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [159](../../../source-files/159-CHRDPROC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:159` |
+| `0x1002e65fc` | `MultiStaffInstGroup::FX_CreateEData(EDataID&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [159](../../../source-files/159-CHRDPROC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:159` |
+| `0x1002e667c` | `MultiStaffInstGroup::FX_DeleteEData(EDataID const&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [159](../../../source-files/159-CHRDPROC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:159` |
+| `0x1002e66b0` | `MultiStaffInstGroup::FX_PreviousEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [159](../../../source-files/159-CHRDPROC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:159` |
+| `0x1002e6720` | `MultiStaffInstGroup::FX_NextEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [159](../../../source-files/159-CHRDPROC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:159` |
+| `0x1002e6790` | `MultiStaffInstGroup::UpdateStaffNums(std::__1::map<short, short, std::__1::less<short>, std::__1::allocator<std::__1::pair<short const, short>>>)` | method | `unknown_return_t` **slot** | `a1` **slots** | [159](../../../source-files/159-CHRDPROC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:159` |
+| `0x1002e69ac` | `MultiStaffInstGroup::DeleteUnused()` | method | `unknown_return_t` **slot** | none | [159](../../../source-files/159-CHRDPROC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:159` |
+| `0x10034be08` | `MultiStaffInstGroup::GetMultiStaffInstGroupSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [190](../../../source-files/190-MultiStaffInstGroupMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:190` |
+| `0x10034be4c` | `MultiStaffInstGroup::SetStaffNum1(MultiStaffInstGroup&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [190](../../../source-files/190-MultiStaffInstGroupMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:190` |
+| `0x10034be78` | `MultiStaffInstGroup::SetStaffNum2(MultiStaffInstGroup&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [190](../../../source-files/190-MultiStaffInstGroupMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:190` |
+| `0x10034bea4` | `MultiStaffInstGroup::SetStaffNum3(MultiStaffInstGroup&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [190](../../../source-files/190-MultiStaffInstGroupMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:190` |
+| `0x10034bed0` | `MultiStaffInstGroup::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [190](../../../source-files/190-MultiStaffInstGroupMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:190` |
+| `0x10034c060` | `MultiStaffInstGroup::CreateMultiStaffInstGroup(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [190](../../../source-files/190-MultiStaffInstGroupMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:190` |
+| `0x10034c158` | `MultiStaffInstGroup::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [190](../../../source-files/190-MultiStaffInstGroupMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:190` |
+| `0x10034c1a4` | `MultiStaffInstGroup::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [190](../../../source-files/190-MultiStaffInstGroupMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:190` |
 
 ## Static members
 

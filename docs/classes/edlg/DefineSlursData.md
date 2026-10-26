@@ -1,10 +1,14 @@
 # `edlg::DefineSlursData`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 9, constructor 1, destructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 316 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -37,19 +41,19 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100abe038` | `edlg::DefineSlursData::RestoreDefaultSlurDefinitions() const` | method | `unknown_return_t` **slot** | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100abe154` | `edlg::DefineSlursData::PaintSlurShowFrame(ECNTL)` | method | `unknown_return_t` **slot** | `a1` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100abea18` | `edlg::DefineSlursData::PaintSlurEditFrame(ECNTL)` | method | `unknown_return_t` **slot** | `a1` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100abeac8` | `edlg::DefineSlursData::PaintSlurEditFrameGuts()` | method | `unknown_return_t` **slot** | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100abed00` | `edlg::DefineSlursData::SetupEditFrame()` | method | `unknown_return_t` **slot** | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100abf024` | `edlg::DefineSlursData::UpdateSlurPath()` | method | `unknown_return_t` **slot** | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100abf1d8` | `edlg::DefineSlursData::PositionSelectionHandles()` | method | `unknown_return_t` **slot** | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100abf3f0` | `edlg::DefineSlursData::CommitEditText(EDLG, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100abf80c` | `edlg::DefineSlursData::DragHandle(ECNTL, EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100abfca8` | `edlg::DefineSlursData::DefineSlursData()` | constructor | none | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100abfddc` | `edlg::DefineSlursData::~DefineSlursData()` | destructor | none | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100abe038` | `edlg::DefineSlursData::RestoreDefaultSlurDefinitions() const` | method | `unknown_return_t` **slot** | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abe154` | `edlg::DefineSlursData::PaintSlurShowFrame(ECNTL)` | method | `unknown_return_t` **slot** | `a1` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abea18` | `edlg::DefineSlursData::PaintSlurEditFrame(ECNTL)` | method | `unknown_return_t` **slot** | `a1` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abeac8` | `edlg::DefineSlursData::PaintSlurEditFrameGuts()` | method | `unknown_return_t` **slot** | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abed00` | `edlg::DefineSlursData::SetupEditFrame()` | method | `unknown_return_t` **slot** | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abf024` | `edlg::DefineSlursData::UpdateSlurPath()` | method | `unknown_return_t` **slot** | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abf1d8` | `edlg::DefineSlursData::PositionSelectionHandles()` | method | `unknown_return_t` **slot** | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abf3f0` | `edlg::DefineSlursData::CommitEditText(EDLG, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abf80c` | `edlg::DefineSlursData::DragHandle(ECNTL, EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abfca8` | `edlg::DefineSlursData::DefineSlursData()` | constructor | none | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100abfddc` | `edlg::DefineSlursData::~DefineSlursData()` | destructor | none | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
 
 <a id="header"></a>
 

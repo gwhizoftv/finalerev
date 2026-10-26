@@ -1,10 +1,14 @@
 # `fcdlg::FCProgramOptionsDlg`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 6, destructor 3, constructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028eed88`, 46 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinListPropertySheet` (public) | typeinfo |
@@ -69,16 +73,16 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100505bd8` | `fcdlg::FCProgramOptionsDlg::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [297](../../source-files/297-ProgramOptionsDlg.cpp.md) |
-| `0x100505c0c` | `fcdlg::FCProgramOptionsDlg::FCProgramOptionsDlg(short)` | constructor | none | `a1` **slots** | [297](../../source-files/297-ProgramOptionsDlg.cpp.md) |
-| `0x100505df0` | `fcdlg::FCProgramOptionsDlg::~FCProgramOptionsDlg()` | destructor | none | none | [297](../../source-files/297-ProgramOptionsDlg.cpp.md) |
-| `0x100505e80` | `fcdlg::FCProgramOptionsDlg::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [297](../../source-files/297-ProgramOptionsDlg.cpp.md) |
-| `0x100505f2c` | `fcdlg::FCProgramOptionsDlg::OnSelChangePageList()` | method | `unknown_return_t` **slot** | none | [297](../../source-files/297-ProgramOptionsDlg.cpp.md) |
-| `0x100505f30` | `fcdlg::FCProgramOptionsDlg::SetActivePage(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [297](../../source-files/297-ProgramOptionsDlg.cpp.md) |
-| `0x100505f60` | `fcdlg::FCProgramOptionsDlg::SaveOptions()` | method | `unknown_return_t` **slot** | none | [297](../../source-files/297-ProgramOptionsDlg.cpp.md) |
-| `0x100505f64` | `fcdlg::FCProgramOptionsDlg::SetActivePage(fcdlg::FCFinPropertyPage*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [297](../../source-files/297-ProgramOptionsDlg.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100505bd8` | `fcdlg::FCProgramOptionsDlg::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [297](../../source-files/297-ProgramOptionsDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:297` |
+| `0x100505c0c` | `fcdlg::FCProgramOptionsDlg::FCProgramOptionsDlg(short)` | constructor | none | `a1` **slots** | [297](../../source-files/297-ProgramOptionsDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:297` |
+| `0x100505df0` | `fcdlg::FCProgramOptionsDlg::~FCProgramOptionsDlg()` | destructor | none | none | [297](../../source-files/297-ProgramOptionsDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:297` |
+| `0x100505e80` | `fcdlg::FCProgramOptionsDlg::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [297](../../source-files/297-ProgramOptionsDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:297` |
+| `0x100505f2c` | `fcdlg::FCProgramOptionsDlg::OnSelChangePageList()` | method | `unknown_return_t` **slot** | none | [297](../../source-files/297-ProgramOptionsDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:297` |
+| `0x100505f30` | `fcdlg::FCProgramOptionsDlg::SetActivePage(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [297](../../source-files/297-ProgramOptionsDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:297` |
+| `0x100505f60` | `fcdlg::FCProgramOptionsDlg::SaveOptions()` | method | `unknown_return_t` **slot** | none | [297](../../source-files/297-ProgramOptionsDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:297` |
+| `0x100505f64` | `fcdlg::FCProgramOptionsDlg::SetActivePage(fcdlg::FCFinPropertyPage*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [297](../../source-files/297-ProgramOptionsDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:297` |
 
 ## Static members
 

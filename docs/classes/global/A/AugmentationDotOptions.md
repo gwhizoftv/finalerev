@@ -1,10 +1,14 @@
 # `AugmentationDotOptions`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 19, constructor 1, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 32 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -46,29 +50,29 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100ab60d4` | `AugmentationDotOptions::AugmentationDotOptions(AugmentationDotOptions const&)` | constructor | none | `a1` **slots** | [622](../../../source-files/622-AugmentationDotOptions.cpp.md) |
-| `0x100ab6120` | `AugmentationDotOptions::operator=(AugmentationDotOptions const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [622](../../../source-files/622-AugmentationDotOptions.cpp.md) |
-| `0x100ab6164` | `AugmentationDotOptions::Load()` | method | `unknown_return_t` **slot** | none | [622](../../../source-files/622-AugmentationDotOptions.cpp.md) |
-| `0x100ab61a8` | `AugmentationDotOptions::Reset()` | method | `unknown_return_t` **slot** | none | [622](../../../source-files/622-AugmentationDotOptions.cpp.md) |
-| `0x100ab6228` | `AugmentationDotOptions::Save() const` | method | `unknown_return_t` **slot** | none | [622](../../../source-files/622-AugmentationDotOptions.cpp.md) |
-| `0x100ab6274` | `AugmentationDotOptions::GetAugmentationDotOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [622](../../../source-files/622-AugmentationDotOptions.cpp.md) |
-| `0x100ab62b8` | `AugmentationDotOptions::SetDotUpFlagOffset(AugmentationDotOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [622](../../../source-files/622-AugmentationDotOptions.cpp.md) |
-| `0x100ab62e4` | `AugmentationDotOptions::SetDotOffset(AugmentationDotOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [622](../../../source-files/622-AugmentationDotOptions.cpp.md) |
-| `0x100ab6310` | `AugmentationDotOptions::SetDoDotDownAdjust(AugmentationDotOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [622](../../../source-files/622-AugmentationDotOptions.cpp.md) |
-| `0x100ab631c` | `AugmentationDotOptions::SetDotFirstOffset(AugmentationDotOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [622](../../../source-files/622-AugmentationDotOptions.cpp.md) |
-| `0x100ab6348` | `AugmentationDotOptions::SetDotLift(AugmentationDotOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [622](../../../source-files/622-AugmentationDotOptions.cpp.md) |
-| `0x100ab6374` | `AugmentationDotOptions::SetSkip27_4DotDownAdjust(AugmentationDotOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [622](../../../source-files/622-AugmentationDotOptions.cpp.md) |
-| `0x100ab6380` | `AugmentationDotOptions::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [622](../../../source-files/622-AugmentationDotOptions.cpp.md) |
-| `0x100ab660c` | `AugmentationDotOptions::CreateAugmentationDotOptions(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [622](../../../source-files/622-AugmentationDotOptions.cpp.md) |
-| `0x100ab6808` | `AugmentationDotOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [622](../../../source-files/622-AugmentationDotOptions.cpp.md) |
-| `0x100ab68cc` | `AugmentationDotOptions::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [622](../../../source-files/622-AugmentationDotOptions.cpp.md) |
-| `0x100ab6af8` | `AugmentationDotOptions::InitializeLibIOList() const` | method | `unknown_return_t` **slot** | none | [622](../../../source-files/622-AugmentationDotOptions.cpp.md) |
-| `0x100ab6c40` | `AugmentationDotOptions::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [622](../../../source-files/622-AugmentationDotOptions.cpp.md) |
-| `0x100ab6db8` | `AugmentationDotOptions::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [622](../../../source-files/622-AugmentationDotOptions.cpp.md) |
-| `0x100ab6e44` | `AugmentationDotOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [622](../../../source-files/622-AugmentationDotOptions.cpp.md) |
-| `0x100ab6f40` | `AugmentationDotOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [622](../../../source-files/622-AugmentationDotOptions.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100ab60d4` | `AugmentationDotOptions::AugmentationDotOptions(AugmentationDotOptions const&)` | constructor | none | `a1` **slots** | [622](../../../source-files/622-AugmentationDotOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:622` |
+| `0x100ab6120` | `AugmentationDotOptions::operator=(AugmentationDotOptions const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [622](../../../source-files/622-AugmentationDotOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:622` |
+| `0x100ab6164` | `AugmentationDotOptions::Load()` | method | `unknown_return_t` **slot** | none | [622](../../../source-files/622-AugmentationDotOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:622` |
+| `0x100ab61a8` | `AugmentationDotOptions::Reset()` | method | `unknown_return_t` **slot** | none | [622](../../../source-files/622-AugmentationDotOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:622` |
+| `0x100ab6228` | `AugmentationDotOptions::Save() const` | method | `unknown_return_t` **slot** | none | [622](../../../source-files/622-AugmentationDotOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:622` |
+| `0x100ab6274` | `AugmentationDotOptions::GetAugmentationDotOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [622](../../../source-files/622-AugmentationDotOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:622` |
+| `0x100ab62b8` | `AugmentationDotOptions::SetDotUpFlagOffset(AugmentationDotOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [622](../../../source-files/622-AugmentationDotOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:622` |
+| `0x100ab62e4` | `AugmentationDotOptions::SetDotOffset(AugmentationDotOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [622](../../../source-files/622-AugmentationDotOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:622` |
+| `0x100ab6310` | `AugmentationDotOptions::SetDoDotDownAdjust(AugmentationDotOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [622](../../../source-files/622-AugmentationDotOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:622` |
+| `0x100ab631c` | `AugmentationDotOptions::SetDotFirstOffset(AugmentationDotOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [622](../../../source-files/622-AugmentationDotOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:622` |
+| `0x100ab6348` | `AugmentationDotOptions::SetDotLift(AugmentationDotOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [622](../../../source-files/622-AugmentationDotOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:622` |
+| `0x100ab6374` | `AugmentationDotOptions::SetSkip27_4DotDownAdjust(AugmentationDotOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [622](../../../source-files/622-AugmentationDotOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:622` |
+| `0x100ab6380` | `AugmentationDotOptions::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [622](../../../source-files/622-AugmentationDotOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:622` |
+| `0x100ab660c` | `AugmentationDotOptions::CreateAugmentationDotOptions(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [622](../../../source-files/622-AugmentationDotOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:622` |
+| `0x100ab6808` | `AugmentationDotOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [622](../../../source-files/622-AugmentationDotOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:622` |
+| `0x100ab68cc` | `AugmentationDotOptions::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [622](../../../source-files/622-AugmentationDotOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:622` |
+| `0x100ab6af8` | `AugmentationDotOptions::InitializeLibIOList() const` | method | `unknown_return_t` **slot** | none | [622](../../../source-files/622-AugmentationDotOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:622` |
+| `0x100ab6c40` | `AugmentationDotOptions::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [622](../../../source-files/622-AugmentationDotOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:622` |
+| `0x100ab6db8` | `AugmentationDotOptions::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [622](../../../source-files/622-AugmentationDotOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:622` |
+| `0x100ab6e44` | `AugmentationDotOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [622](../../../source-files/622-AugmentationDotOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:622` |
+| `0x100ab6f40` | `AugmentationDotOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [622](../../../source-files/622-AugmentationDotOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:622` |
 
 ## Static members
 

@@ -1,5 +1,7 @@
 # FitSystems.cpp
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 493 of 635 · previous: [PercMapRefMarkup.cpp](492-PercMapRefMarkup.cpp.md) · next: [PBCNTLS.CPP](494-PBCNTLS.CPP.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 11 (11 names) |
 | Static initializer | `__GLOBAL__sub_I_FitSystems.cpp` at `0x10081d690`, 616 bytes |
 | Types | static initializer 1, constructor 1, method 1, C++ function 4, C function 4 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 19 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 3, file-local 8 |
 | Main owners | (unqualified) 9, `FinaleAutoAdjustStaffSeparTest` 2 |
 | Cold parts at the end of the code | 8 (288 bytes) |
@@ -22,34 +26,34 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x10081c908` | 820 | C++ function | hidden | `FitSystemsToPage()` | — | none |
-| `0x10081cc3c` | 1,136 | C++ function | file-local | `GetNeedAdjustment(short&, bool)` | — | 1. `short&`<br>2. `bool` |
-| `0x10081d0ac` | 460 | C++ function | file-local | `AdjustStaffSpace()` | — | none |
-| `0x10081d278` | 668 | method | hidden | `FinaleAutoAdjustStaffSeparTest::run(TestResult&)` | — | 1. `TestResult&` |
-| `0x10081d514` | 224 | C++ function | file-local | `GetNeedAdjustment(PageSpec const&, short&, int, int, int&, bool)` | — | 1. `PageSpec const&`<br>2. `short&`<br>3. `int`<br>4. `int`<br>5. `int&`<br>6. `bool` |
-| `0x10081d5f4` | 108 | constructor | hidden | `FinaleAutoAdjustStaffSeparTest::FinaleAutoAdjustStaffSeparTest()` | none (constructor) | none |
-| `0x10081d660` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
-| `0x10081d670` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
-| `0x10081d680` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
-| `0x10081d688` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
-| `0x10081d690` | 616 | static initializer | file-local | `__GLOBAL__sub_I_FitSystems.cpp` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10081c908` | 820 | C++ function | hidden | `FitSystemsToPage()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:493` |
+| `0x10081cc3c` | 1,136 | C++ function | file-local | `GetNeedAdjustment(short&, bool)` | — | 1. `short&`<br>2. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:493` |
+| `0x10081d0ac` | 460 | C++ function | file-local | `AdjustStaffSpace()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:493` |
+| `0x10081d278` | 668 | method | hidden | `FinaleAutoAdjustStaffSeparTest::run(TestResult&)` | — | 1. `TestResult&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:493` |
+| `0x10081d514` | 224 | C++ function | file-local | `GetNeedAdjustment(PageSpec const&, short&, int, int, int&, bool)` | — | 1. `PageSpec const&`<br>2. `short&`<br>3. `int`<br>4. `int`<br>5. `int&`<br>6. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:493` |
+| `0x10081d5f4` | 108 | constructor | hidden | `FinaleAutoAdjustStaffSeparTest::FinaleAutoAdjustStaffSeparTest()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:493` |
+| `0x10081d660` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:493` |
+| `0x10081d670` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:493` |
+| `0x10081d680` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:493` |
+| `0x10081d688` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:493` |
+| `0x10081d690` | 616 | static initializer | file-local | `__GLOBAL__sub_I_FitSystems.cpp` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:493` |
 
 ## Cold parts at the end of the code
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol and parent function |
-| --- | ---: | --- | --- | --- |
-| `0x100b19e30` | 36 | cold clone | file-local | `FitSystemsToPage() (.cold.1)`<br>part of `0x10081c908` |
-| `0x100b19e54` | 36 | cold clone | file-local | `FitSystemsToPage() (.cold.2)`<br>part of `0x10081c908` |
-| `0x100b19e78` | 36 | cold clone | file-local | `GetNeedAdjustment(short&, bool) (.cold.1)`<br>part of `0x10081cc3c` |
-| `0x100b19e9c` | 36 | cold clone | file-local | `GetNeedAdjustment(short&, bool) (.cold.2)`<br>part of `0x10081cc3c` |
-| `0x100b19ec0` | 36 | cold clone | file-local | `GetNeedAdjustment(short&, bool) (.cold.3)`<br>part of `0x10081cc3c` |
-| `0x100b19ee4` | 36 | cold clone | file-local | `GetNeedAdjustment(short&, bool) (.cold.4)`<br>part of `0x10081cc3c` |
-| `0x100b19f08` | 36 | cold clone | file-local | `AdjustStaffSpace() (.cold.1)`<br>part of `0x10081d0ac` |
-| `0x100b19f2c` | 36 | cold clone | file-local | `FinaleAutoAdjustStaffSeparTest::run(TestResult&) (.cold.1)`<br>part of `0x10081d278` |
+| Address | Size | Type | Linkage | Symbol and parent function | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100b19e30` | 36 | cold clone | file-local | `FitSystemsToPage() (.cold.1)`<br>part of `0x10081c908` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10081c908; range-inference:493` |
+| `0x100b19e54` | 36 | cold clone | file-local | `FitSystemsToPage() (.cold.2)`<br>part of `0x10081c908` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10081c908; range-inference:493` |
+| `0x100b19e78` | 36 | cold clone | file-local | `GetNeedAdjustment(short&, bool) (.cold.1)`<br>part of `0x10081cc3c` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10081cc3c; range-inference:493` |
+| `0x100b19e9c` | 36 | cold clone | file-local | `GetNeedAdjustment(short&, bool) (.cold.2)`<br>part of `0x10081cc3c` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10081cc3c; range-inference:493` |
+| `0x100b19ec0` | 36 | cold clone | file-local | `GetNeedAdjustment(short&, bool) (.cold.3)`<br>part of `0x10081cc3c` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10081cc3c; range-inference:493` |
+| `0x100b19ee4` | 36 | cold clone | file-local | `GetNeedAdjustment(short&, bool) (.cold.4)`<br>part of `0x10081cc3c` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10081cc3c; range-inference:493` |
+| `0x100b19f08` | 36 | cold clone | file-local | `AdjustStaffSpace() (.cold.1)`<br>part of `0x10081d0ac` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10081d0ac; range-inference:493` |
+| `0x100b19f2c` | 36 | cold clone | file-local | `FinaleAutoAdjustStaffSeparTest::run(TestResult&) (.cold.1)`<br>part of `0x10081d278` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10081d278; range-inference:493` |
 
 ## Data in binary order
 

@@ -1,10 +1,14 @@
 # `RawCharGlyphInfo`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 9, destructor 2, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028ea5a0`, 11 slots in its first group | decoded vtable |
 | Base classes | `IRawCharGlyphInfo` (public) | typeinfo |
@@ -34,19 +38,19 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100459d20` | `RawCharGlyphInfo::RawCharGlyphInfo(CodePointDetails const&, std::__1::weak_ptr<RealizedInstalledFont const> const&)` | constructor | none | `a1`, `a2` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100459d70` | `RawCharGlyphInfo::getCodePoint() const` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100459d78` | `RawCharGlyphInfo::isUnicode() const` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100459d80` | `RawCharGlyphInfo::getLegacyASCIICodePoint() const` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100459d88` | `RawCharGlyphInfo::getOwningEnigmaFont() const` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100459e18` | `RawCharGlyphInfo::isOwningEnigmaFontHidden() const` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100459eb8` | `RawCharGlyphInfo::getIdealBaselineAdjustment() const` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100459ec0` | `RawCharGlyphInfo::getRawWidth() const` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100459ec8` | `RawCharGlyphInfo::setIdealBaselineAdjustment(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100459ed0` | `RawCharGlyphInfo::setRawWidth(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100459ed8` | `RawCharGlyphInfo::~RawCharGlyphInfo()` | destructor | none | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100459d20` | `RawCharGlyphInfo::RawCharGlyphInfo(CodePointDetails const&, std::__1::weak_ptr<RealizedInstalledFont const> const&)` | constructor | none | `a1`, `a2` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100459d70` | `RawCharGlyphInfo::getCodePoint() const` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100459d78` | `RawCharGlyphInfo::isUnicode() const` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100459d80` | `RawCharGlyphInfo::getLegacyASCIICodePoint() const` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100459d88` | `RawCharGlyphInfo::getOwningEnigmaFont() const` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100459e18` | `RawCharGlyphInfo::isOwningEnigmaFontHidden() const` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100459eb8` | `RawCharGlyphInfo::getIdealBaselineAdjustment() const` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100459ec0` | `RawCharGlyphInfo::getRawWidth() const` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100459ec8` | `RawCharGlyphInfo::setIdealBaselineAdjustment(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100459ed0` | `RawCharGlyphInfo::setRawWidth(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100459ed8` | `RawCharGlyphInfo::~RawCharGlyphInfo()` | destructor | none | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
 
 <a id="header"></a>
 

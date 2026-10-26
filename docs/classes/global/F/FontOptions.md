@@ -1,10 +1,14 @@
 # `FontOptions`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 15, constructor 1, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 32 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -28,25 +32,25 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1008d36ec` | `FontOptions::GetFontOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [540](../../../source-files/540-FontOptions.cpp.md) |
-| `0x1008d3730` | `FontOptions::FontOptions(FontOptions const&)` | constructor | none | `a1` **slots** | [540](../../../source-files/540-FontOptions.cpp.md) |
-| `0x1008d378c` | `FontOptions::operator=(FontOptions const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [540](../../../source-files/540-FontOptions.cpp.md) |
-| `0x1008d37c0` | `FontOptions::Load()` | method | `unknown_return_t` **slot** | none | [540](../../../source-files/540-FontOptions.cpp.md) |
-| `0x1008d37fc` | `FontOptions::LoadFont(EFONTIDX)` | method | `unknown_return_t` **slot** | `a1` **slots** | [540](../../../source-files/540-FontOptions.cpp.md) |
-| `0x1008d3894` | `FontOptions::Save() const` | method | `unknown_return_t` **slot** | none | [540](../../../source-files/540-FontOptions.cpp.md) |
-| `0x1008d3900` | `FontOptions::SaveFont(EFONTIDX) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [540](../../../source-files/540-FontOptions.cpp.md) |
-| `0x1008d391c` | `FontOptions::Reset()` | method | `unknown_return_t` **slot** | none | [540](../../../source-files/540-FontOptions.cpp.md) |
-| `0x1008d3998` | `FontOptions::SetFont(FontOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [540](../../../source-files/540-FontOptions.cpp.md) |
-| `0x1008d3a0c` | `FontOptions::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [540](../../../source-files/540-FontOptions.cpp.md) |
-| `0x1008d3ae8` | `FontOptions::CreateFontOptions(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [540](../../../source-files/540-FontOptions.cpp.md) |
-| `0x1008d3cfc` | `FontOptions::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [540](../../../source-files/540-FontOptions.cpp.md) |
-| `0x1008d3e7c` | `FontOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [540](../../../source-files/540-FontOptions.cpp.md) |
-| `0x1008d3f4c` | `FontOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [540](../../../source-files/540-FontOptions.cpp.md) |
-| `0x1008d4018` | `FontOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [540](../../../source-files/540-FontOptions.cpp.md) |
-| `0x1008d4168` | `FontOptions::LoadEnigmaFontList(ENIGMAFONT*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [540](../../../source-files/540-FontOptions.cpp.md) |
-| `0x1008d41f0` | `FontOptions::SaveEnigmaFontList(ENIGMAFONT const*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [540](../../../source-files/540-FontOptions.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1008d36ec` | `FontOptions::GetFontOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [540](../../../source-files/540-FontOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:540` |
+| `0x1008d3730` | `FontOptions::FontOptions(FontOptions const&)` | constructor | none | `a1` **slots** | [540](../../../source-files/540-FontOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:540` |
+| `0x1008d378c` | `FontOptions::operator=(FontOptions const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [540](../../../source-files/540-FontOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:540` |
+| `0x1008d37c0` | `FontOptions::Load()` | method | `unknown_return_t` **slot** | none | [540](../../../source-files/540-FontOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:540` |
+| `0x1008d37fc` | `FontOptions::LoadFont(EFONTIDX)` | method | `unknown_return_t` **slot** | `a1` **slots** | [540](../../../source-files/540-FontOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:540` |
+| `0x1008d3894` | `FontOptions::Save() const` | method | `unknown_return_t` **slot** | none | [540](../../../source-files/540-FontOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:540` |
+| `0x1008d3900` | `FontOptions::SaveFont(EFONTIDX) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [540](../../../source-files/540-FontOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:540` |
+| `0x1008d391c` | `FontOptions::Reset()` | method | `unknown_return_t` **slot** | none | [540](../../../source-files/540-FontOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:540` |
+| `0x1008d3998` | `FontOptions::SetFont(FontOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [540](../../../source-files/540-FontOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:540` |
+| `0x1008d3a0c` | `FontOptions::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [540](../../../source-files/540-FontOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:540` |
+| `0x1008d3ae8` | `FontOptions::CreateFontOptions(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [540](../../../source-files/540-FontOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:540` |
+| `0x1008d3cfc` | `FontOptions::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [540](../../../source-files/540-FontOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:540` |
+| `0x1008d3e7c` | `FontOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [540](../../../source-files/540-FontOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:540` |
+| `0x1008d3f4c` | `FontOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [540](../../../source-files/540-FontOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:540` |
+| `0x1008d4018` | `FontOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [540](../../../source-files/540-FontOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:540` |
+| `0x1008d4168` | `FontOptions::LoadEnigmaFontList(ENIGMAFONT*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [540](../../../source-files/540-FontOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:540` |
+| `0x1008d41f0` | `FontOptions::SaveEnigmaFontList(ENIGMAFONT const*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [540](../../../source-files/540-FontOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:540` |
 
 ## Static members
 

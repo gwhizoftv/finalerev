@@ -1,10 +1,14 @@
 # `FinaleAppGlobals`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | destructor 2, method 1, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 41 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -28,11 +32,11 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100506b1c` | `FinaleAppGlobals::~FinaleAppGlobals()` | destructor | none | none | [300](../../../source-files/300-FinaleAppGlobals.cpp.md) |
-| `0x100506b20` | `FinaleAppGlobals::init()` | method | `unknown_return_t` **slot** | none | [300](../../../source-files/300-FinaleAppGlobals.cpp.md) |
-| `0x100506c9c` | `FinaleAppGlobals::FinaleAppGlobals()` | constructor | none | none | [300](../../../source-files/300-FinaleAppGlobals.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100506b1c` | `FinaleAppGlobals::~FinaleAppGlobals()` | destructor | none | none | [300](../../../source-files/300-FinaleAppGlobals.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:300` |
+| `0x100506b20` | `FinaleAppGlobals::init()` | method | `unknown_return_t` **slot** | none | [300](../../../source-files/300-FinaleAppGlobals.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:300` |
+| `0x100506c9c` | `FinaleAppGlobals::FinaleAppGlobals()` | constructor | none | none | [300](../../../source-files/300-FinaleAppGlobals.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:300` |
 
 <a id="header"></a>
 

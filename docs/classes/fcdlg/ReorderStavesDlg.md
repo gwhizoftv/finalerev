@@ -1,10 +1,14 @@
 # `fcdlg::ReorderStavesDlg`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 5, destructor 3 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028f72a0`, 75 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinaleDialog` (public) | typeinfo |
@@ -98,14 +102,14 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10065dd50` | `fcdlg::ReorderStavesDlg::~ReorderStavesDlg()` | destructor | none | none | [375](../../source-files/375-BeamChartMarkup.cpp.md) |
-| `0x10065ddf0` | `fcdlg::ReorderStavesDlg::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [375](../../source-files/375-BeamChartMarkup.cpp.md) |
-| `0x10065de88` | `fcdlg::ReorderStavesDlg::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [375](../../source-files/375-BeamChartMarkup.cpp.md) |
-| `0x10065e004` | `fcdlg::ReorderStavesDlg::UpdateArrows()` | method | `unknown_return_t` **slot** | none | [375](../../source-files/375-BeamChartMarkup.cpp.md) |
-| `0x10065e0d8` | `fcdlg::ReorderStavesDlg::OnOK()` | method | `unknown_return_t` **slot** | none | [375](../../source-files/375-BeamChartMarkup.cpp.md) |
-| `0x10065e16c` | `fcdlg::ReorderStavesDlg::OnCancel()` | method | `unknown_return_t` **slot** | none | [375](../../source-files/375-BeamChartMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10065dd50` | `fcdlg::ReorderStavesDlg::~ReorderStavesDlg()` | destructor | none | none | [375](../../source-files/375-BeamChartMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:375` |
+| `0x10065ddf0` | `fcdlg::ReorderStavesDlg::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [375](../../source-files/375-BeamChartMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:375` |
+| `0x10065de88` | `fcdlg::ReorderStavesDlg::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [375](../../source-files/375-BeamChartMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:375` |
+| `0x10065e004` | `fcdlg::ReorderStavesDlg::UpdateArrows()` | method | `unknown_return_t` **slot** | none | [375](../../source-files/375-BeamChartMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:375` |
+| `0x10065e0d8` | `fcdlg::ReorderStavesDlg::OnOK()` | method | `unknown_return_t` **slot** | none | [375](../../source-files/375-BeamChartMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:375` |
+| `0x10065e16c` | `fcdlg::ReorderStavesDlg::OnCancel()` | method | `unknown_return_t` **slot** | none | [375](../../source-files/375-BeamChartMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:375` |
 
 <a id="header"></a>
 

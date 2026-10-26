@@ -1,10 +1,14 @@
 # `fcdlg::FCMacDialog`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 33, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 64 bytes | |
 | Polymorphic | yes: vtable `0x1028e34d0`, 35 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -69,42 +73,42 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100007880` | `fcdlg::FCMacDialog::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [2](../../source-files/002-findata.cpp.md) |
-| `0x100007888` | `fcdlg::FCMacDialog::OnMSG(unsigned int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x1000078b0` | `fcdlg::FCMacDialog::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100007964` | `fcdlg::FCMacDialog::GetFCDlgButton3State(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x100007da8` | `fcdlg::FCMacDialog::GetFCDlgItemText(short, unsigned short*, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [2](../../source-files/002-findata.cpp.md) |
-| `0x10008da94` | `fcdlg::FCMacDialog::OnMacPreDestroy(long)` | method | `unknown_return_t` **slot** | `a1` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x10008da9c` | `fcdlg::FCMacDialog::IsCheckboxChecked(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x10008dad8` | `fcdlg::FCMacDialog::IsRadioButtonChecked(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x10008db14` | `fcdlg::FCMacDialog::CheckFCDlgRadioButton(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x10008db50` | `fcdlg::FCMacDialog::CheckFCDlgButton(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x10008df90` | `fcdlg::FCMacDialog::EnableFCDlgItem(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) |
-| `0x1001758f0` | `fcdlg::FCMacDialog::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [82](../../source-files/082-PartFormatting.cpp.md) |
-| `0x10034261c` | `fcdlg::FCMacDialog::~FCMacDialog()` | destructor | none | none | [188](../../source-files/188-ExprAssignMarkup.cpp.md) |
-| `0x100342624` | `fcdlg::FCMacDialog::DoModal()` | method | `unknown_return_t` **slot** | none | [188](../../source-files/188-ExprAssignMarkup.cpp.md) |
-| `0x100342780` | `fcdlg::FCMacDialog::DoModeless(EWND)` | method | `unknown_return_t` **slot** | `a1` **slots** | [188](../../source-files/188-ExprAssignMarkup.cpp.md) |
-| `0x1003427c8` | `fcdlg::FCMacDialog::EndModeless()` | method | `unknown_return_t` **slot** | none | [188](../../source-files/188-ExprAssignMarkup.cpp.md) |
-| `0x100342e2c` | `fcdlg::FCMacDialog::OnOK()` | method | `unknown_return_t` **slot** | none | [188](../../source-files/188-ExprAssignMarkup.cpp.md) |
-| `0x1006a6ec4` | `fcdlg::FCMacDialog::OnCancel()` | method | `unknown_return_t` **slot** | none | [389](../../source-files/389-FDEBUG.CPP.md) |
-| `0x1006a6f28` | `fcdlg::FCMacDialog::SetFCDlgItemText(short, char const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [389](../../source-files/389-FDEBUG.CPP.md) |
-| `0x1006a6f64` | `fcdlg::FCMacDialog::SetFCDlgItemText(short, char const*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [389](../../source-files/389-FDEBUG.CPP.md) |
-| `0x1006a6fa0` | `fcdlg::FCMacDialog::SetFCDlgItemText(short, FinString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [389](../../source-files/389-FDEBUG.CPP.md) |
-| `0x1006a6fdc` | `fcdlg::FCMacDialog::SetFCDlgItemText(short, FinUString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [389](../../source-files/389-FDEBUG.CPP.md) |
-| `0x1006a7018` | `fcdlg::FCMacDialog::SetFCDlgItemText(short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [389](../../source-files/389-FDEBUG.CPP.md) |
-| `0x1006a7054` | `fcdlg::FCMacDialog::SetFCDlgItemText(short, icu::UnicodeString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [389](../../source-files/389-FDEBUG.CPP.md) |
-| `0x1006a7090` | `fcdlg::FCMacDialog::SetFCDlgItemText(short, __CFString const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [389](../../source-files/389-FDEBUG.CPP.md) |
-| `0x1006a70d4` | `fcdlg::FCMacDialog::GetFCDlgItem(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [389](../../source-files/389-FDEBUG.CPP.md) |
-| `0x1006a7110` | `fcdlg::FCMacDialog::GetFCDlgItemText(short, char*, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [389](../../source-files/389-FDEBUG.CPP.md) |
-| `0x1006a714c` | `fcdlg::FCMacDialog::GetFCDlgItemText(short, FinString&, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [389](../../source-files/389-FDEBUG.CPP.md) |
-| `0x1006a7188` | `fcdlg::FCMacDialog::GetFCDlgItemText(short, FinUString&, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [389](../../source-files/389-FDEBUG.CPP.md) |
-| `0x1006a71c4` | `fcdlg::FCMacDialog::GetFCDlgItemText(short, icu::UnicodeString&, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [389](../../source-files/389-FDEBUG.CPP.md) |
-| `0x1006a7200` | `fcdlg::FCMacDialog::GetFCDlgItemChar(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [389](../../source-files/389-FDEBUG.CPP.md) |
-| `0x1006a723c` | `fcdlg::FCMacDialog::GetFCDlgItemCharForFont(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [389](../../source-files/389-FDEBUG.CPP.md) |
-| `0x1006a7278` | `fcdlg::FCMacDialog::SetFCDlgItemChar(short, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [389](../../source-files/389-FDEBUG.CPP.md) |
-| `0x1006a72b4` | `fcdlg::FCMacDialog::SetFCDlgItemCharForFont(short, unsigned int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [389](../../source-files/389-FDEBUG.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100007880` | `fcdlg::FCMacDialog::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100007888` | `fcdlg::FCMacDialog::OnMSG(unsigned int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x1000078b0` | `fcdlg::FCMacDialog::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100007964` | `fcdlg::FCMacDialog::GetFCDlgButton3State(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100007da8` | `fcdlg::FCMacDialog::GetFCDlgItemText(short, unsigned short*, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x10008da94` | `fcdlg::FCMacDialog::OnMacPreDestroy(long)` | method | `unknown_return_t` **slot** | `a1` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x10008da9c` | `fcdlg::FCMacDialog::IsCheckboxChecked(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x10008dad8` | `fcdlg::FCMacDialog::IsRadioButtonChecked(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x10008db14` | `fcdlg::FCMacDialog::CheckFCDlgRadioButton(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x10008db50` | `fcdlg::FCMacDialog::CheckFCDlgButton(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x10008df90` | `fcdlg::FCMacDialog::EnableFCDlgItem(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [32](../../source-files/032-UDOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:32` |
+| `0x1001758f0` | `fcdlg::FCMacDialog::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [82](../../source-files/082-PartFormatting.cpp.md) | [Finale](../../THIRD-PARTY.md#finale), [JUCE](../../THIRD-PARTY.md#juce) | `juce-corroborated-definition; range-inference:82; folded/shared-origins` |
+| `0x10034261c` | `fcdlg::FCMacDialog::~FCMacDialog()` | destructor | none | none | [188](../../source-files/188-ExprAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:188` |
+| `0x100342624` | `fcdlg::FCMacDialog::DoModal()` | method | `unknown_return_t` **slot** | none | [188](../../source-files/188-ExprAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:188` |
+| `0x100342780` | `fcdlg::FCMacDialog::DoModeless(EWND)` | method | `unknown_return_t` **slot** | `a1` **slots** | [188](../../source-files/188-ExprAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:188` |
+| `0x1003427c8` | `fcdlg::FCMacDialog::EndModeless()` | method | `unknown_return_t` **slot** | none | [188](../../source-files/188-ExprAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:188` |
+| `0x100342e2c` | `fcdlg::FCMacDialog::OnOK()` | method | `unknown_return_t` **slot** | none | [188](../../source-files/188-ExprAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:188` |
+| `0x1006a6ec4` | `fcdlg::FCMacDialog::OnCancel()` | method | `unknown_return_t` **slot** | none | [389](../../source-files/389-FDEBUG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:389` |
+| `0x1006a6f28` | `fcdlg::FCMacDialog::SetFCDlgItemText(short, char const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [389](../../source-files/389-FDEBUG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:389` |
+| `0x1006a6f64` | `fcdlg::FCMacDialog::SetFCDlgItemText(short, char const*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [389](../../source-files/389-FDEBUG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:389` |
+| `0x1006a6fa0` | `fcdlg::FCMacDialog::SetFCDlgItemText(short, FinString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [389](../../source-files/389-FDEBUG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:389` |
+| `0x1006a6fdc` | `fcdlg::FCMacDialog::SetFCDlgItemText(short, FinUString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [389](../../source-files/389-FDEBUG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:389` |
+| `0x1006a7018` | `fcdlg::FCMacDialog::SetFCDlgItemText(short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [389](../../source-files/389-FDEBUG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:389` |
+| `0x1006a7054` | `fcdlg::FCMacDialog::SetFCDlgItemText(short, icu::UnicodeString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [389](../../source-files/389-FDEBUG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:389` |
+| `0x1006a7090` | `fcdlg::FCMacDialog::SetFCDlgItemText(short, __CFString const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [389](../../source-files/389-FDEBUG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:389` |
+| `0x1006a70d4` | `fcdlg::FCMacDialog::GetFCDlgItem(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [389](../../source-files/389-FDEBUG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:389` |
+| `0x1006a7110` | `fcdlg::FCMacDialog::GetFCDlgItemText(short, char*, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [389](../../source-files/389-FDEBUG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:389` |
+| `0x1006a714c` | `fcdlg::FCMacDialog::GetFCDlgItemText(short, FinString&, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [389](../../source-files/389-FDEBUG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:389` |
+| `0x1006a7188` | `fcdlg::FCMacDialog::GetFCDlgItemText(short, FinUString&, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [389](../../source-files/389-FDEBUG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:389` |
+| `0x1006a71c4` | `fcdlg::FCMacDialog::GetFCDlgItemText(short, icu::UnicodeString&, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [389](../../source-files/389-FDEBUG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:389` |
+| `0x1006a7200` | `fcdlg::FCMacDialog::GetFCDlgItemChar(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [389](../../source-files/389-FDEBUG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:389` |
+| `0x1006a723c` | `fcdlg::FCMacDialog::GetFCDlgItemCharForFont(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [389](../../source-files/389-FDEBUG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:389` |
+| `0x1006a7278` | `fcdlg::FCMacDialog::SetFCDlgItemChar(short, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [389](../../source-files/389-FDEBUG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:389` |
+| `0x1006a72b4` | `fcdlg::FCMacDialog::SetFCDlgItemCharForFont(short, unsigned int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [389](../../source-files/389-FDEBUG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:389` |
 
 <a id="header"></a>
 

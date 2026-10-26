@@ -1,10 +1,14 @@
 # `METAKEYSIG`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 14, constructor 2, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028fff38`, 4 slots in its first group | decoded vtable |
 | Base classes | `METATOOL` (public) | typeinfo |
@@ -27,25 +31,25 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1003010c0` | `METAKEYSIG::GetMetaKeySigSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [170](../../../source-files/170-MetaKeySigMarkup.cpp.md) |
-| `0x100301104` | `METAKEYSIG::SetKey(METAKEYSIG&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [170](../../../source-files/170-MetaKeySigMarkup.cpp.md) |
-| `0x100301144` | `METAKEYSIG::SetKeySig(METAKEYSIG&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [170](../../../source-files/170-MetaKeySigMarkup.cpp.md) |
-| `0x10030114c` | `METAKEYSIG::SetTranspositionMode(METAKEYSIG&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [170](../../../source-files/170-MetaKeySigMarkup.cpp.md) |
-| `0x1003011bc` | `METAKEYSIG::SetDoRelativeChange(METAKEYSIG&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [170](../../../source-files/170-MetaKeySigMarkup.cpp.md) |
-| `0x1003011c8` | `METAKEYSIG::SetDoKeyWrap(METAKEYSIG&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [170](../../../source-files/170-MetaKeySigMarkup.cpp.md) |
-| `0x1003011d4` | `METAKEYSIG::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [170](../../../source-files/170-MetaKeySigMarkup.cpp.md) |
-| `0x10030140c` | `METAKEYSIG::CreateMetaKeySig(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [170](../../../source-files/170-MetaKeySigMarkup.cpp.md) |
-| `0x100301538` | `METAKEYSIG::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [170](../../../source-files/170-MetaKeySigMarkup.cpp.md) |
-| `0x1003015a0` | `METAKEYSIG::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [170](../../../source-files/170-MetaKeySigMarkup.cpp.md) |
-| `0x1007af568` | `METAKEYSIG::METAKEYSIG()` | constructor | none | none | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) |
-| `0x1007af580` | `METAKEYSIG::METAKEYSIG(char const*)` | constructor | none | `a1` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) |
-| `0x1007af594` | `METAKEYSIG::~METAKEYSIG()` | destructor | none | none | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) |
-| `0x1007af59c` | `METAKEYSIG::LoadMetaToolRecord(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) |
-| `0x1007af614` | `METAKEYSIG::SaveMetaToolRecord(unsigned short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) |
-| `0x1007af6a8` | `METAKEYSIG::DeleteMetaToolRecord(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) |
-| `0x1007af708` | `METAKEYSIG::SearchForMetaTool(KeySignature const&, short, bool, bool, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1003010c0` | `METAKEYSIG::GetMetaKeySigSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [170](../../../source-files/170-MetaKeySigMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:170` |
+| `0x100301104` | `METAKEYSIG::SetKey(METAKEYSIG&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [170](../../../source-files/170-MetaKeySigMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:170` |
+| `0x100301144` | `METAKEYSIG::SetKeySig(METAKEYSIG&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [170](../../../source-files/170-MetaKeySigMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:170` |
+| `0x10030114c` | `METAKEYSIG::SetTranspositionMode(METAKEYSIG&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [170](../../../source-files/170-MetaKeySigMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:170` |
+| `0x1003011bc` | `METAKEYSIG::SetDoRelativeChange(METAKEYSIG&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [170](../../../source-files/170-MetaKeySigMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:170` |
+| `0x1003011c8` | `METAKEYSIG::SetDoKeyWrap(METAKEYSIG&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [170](../../../source-files/170-MetaKeySigMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:170` |
+| `0x1003011d4` | `METAKEYSIG::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [170](../../../source-files/170-MetaKeySigMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:170` |
+| `0x10030140c` | `METAKEYSIG::CreateMetaKeySig(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [170](../../../source-files/170-MetaKeySigMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:170` |
+| `0x100301538` | `METAKEYSIG::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [170](../../../source-files/170-MetaKeySigMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:170` |
+| `0x1003015a0` | `METAKEYSIG::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [170](../../../source-files/170-MetaKeySigMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:170` |
+| `0x1007af568` | `METAKEYSIG::METAKEYSIG()` | constructor | none | none | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:464` |
+| `0x1007af580` | `METAKEYSIG::METAKEYSIG(char const*)` | constructor | none | `a1` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:464` |
+| `0x1007af594` | `METAKEYSIG::~METAKEYSIG()` | destructor | none | none | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:464` |
+| `0x1007af59c` | `METAKEYSIG::LoadMetaToolRecord(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:464` |
+| `0x1007af614` | `METAKEYSIG::SaveMetaToolRecord(unsigned short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:464` |
+| `0x1007af6a8` | `METAKEYSIG::DeleteMetaToolRecord(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:464` |
+| `0x1007af708` | `METAKEYSIG::SearchForMetaTool(KeySignature const&, short, bool, bool, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:464` |
 
 ## Static members
 

@@ -1,10 +1,14 @@
 # `ScoreManagerInstrumentsViewMac`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 26, destructor 3, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 56 bytes (allocation) | `operator new(56)` before its constructor |
 | Polymorphic | yes: vtable `0x1028fdb58`, 29 slots in its first group | decoded vtable |
 | Base classes | `ScoreManagerInstrumentsView` (public) | typeinfo |
@@ -52,36 +56,36 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100766b28` | `ScoreManagerInstrumentsViewMac::ScoreManagerInstrumentsViewMac()` | constructor | none | none | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
-| `0x100766bf8` | `ScoreManagerInstrumentsViewMac::~ScoreManagerInstrumentsViewMac()` | destructor | none | none | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
-| `0x100766ca4` | `ScoreManagerInstrumentsViewMac::AddScoreOrderToMenu(FinString const&, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
-| `0x100766d34` | `ScoreManagerInstrumentsViewMac::AreBankChannelColumnsVisible() const` | method | `unknown_return_t` **slot** | none | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
-| `0x100766d80` | `ScoreManagerInstrumentsViewMac::UpdateChangeMute(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
-| `0x100766d88` | `ScoreManagerInstrumentsViewMac::UpdateChangeSolo(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
-| `0x100766d90` | `ScoreManagerInstrumentsViewMac::UpdateChangeRecord(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
-| `0x100766d98` | `ScoreManagerInstrumentsViewMac::UpdateChangeChannelSpec(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
-| `0x100766da0` | `ScoreManagerInstrumentsViewMac::RefreshClefs()` | method | `unknown_return_t` **slot** | none | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
-| `0x100766db0` | `ScoreManagerInstrumentsViewMac::RefreshForMIDIOutputDevicesChange()` | method | `unknown_return_t` **slot** | none | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
-| `0x100766dc0` | `ScoreManagerInstrumentsViewMac::RefreshForSplitTypeChange()` | method | `unknown_return_t` **slot** | none | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
-| `0x100766dd0` | `ScoreManagerInstrumentsViewMac::SyncToVirtInstState()` | method | `unknown_return_t` **slot** | none | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
-| `0x100766de0` | `ScoreManagerInstrumentsViewMac::RebuildInstrumentList(PlaybackSoundsUpdateType, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
-| `0x100766f20` | `ScoreManagerInstrumentsViewMac::ResyncScoreOrderPopup()` | method | `unknown_return_t` **slot** | none | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
-| `0x10076700c` | `ScoreManagerInstrumentsViewMac::GetTreeNodeForRow(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
-| `0x1007670ac` | `ScoreManagerInstrumentsViewMac::ClearInstrumentList()` | method | `unknown_return_t` **slot** | none | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
-| `0x100767130` | `ScoreManagerInstrumentsViewMac::ProcessInstrumentItem(ScoreManagerInstrumentItem*, NSMutableDictionary*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
-| `0x100767338` | `ScoreManagerInstrumentsViewMac::ProcessStaffItem(ScoreManagerStaffItem*, NSMutableDictionary*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
-| `0x10076752c` | `ScoreManagerInstrumentsViewMac::TreeUpdated(ScoreManagerTreeNode const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
-| `0x10076779c` | `ScoreManagerInstrumentsViewMac::ShowInsertDeleteColumns(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
-| `0x100767818` | `ScoreManagerInstrumentsViewMac::RefreshInstrumentAttributeControls(FCInstAttsForView)` | method | `unknown_return_t` **slot** | `a1` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
-| `0x100767b08` | `ScoreManagerInstrumentsViewMac::EnableAttributeControls(bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
-| `0x100767e60` | `ScoreManagerInstrumentsViewMac::GetSelectedRow()` | method | `unknown_return_t` **slot** | none | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
-| `0x100767ee4` | `ScoreManagerInstrumentsViewMac::SetSelectedRow(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
-| `0x100767ff0` | `ScoreManagerInstrumentsViewMac::SaveColumnPreferences() const` | method | `unknown_return_t` **slot** | none | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
-| `0x10076802c` | `ScoreManagerInstrumentsViewMac::SelectStaff(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
-| `0x1007680b8` | `ScoreManagerInstrumentsViewMac::UpdateControlsForPlayState()` | method | `unknown_return_t` **slot** | none | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
-| `0x1007682e8` | `ScoreManagerInstrumentsViewMac::GetDisplayName(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100766b28` | `ScoreManagerInstrumentsViewMac::ScoreManagerInstrumentsViewMac()` | constructor | none | none | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
+| `0x100766bf8` | `ScoreManagerInstrumentsViewMac::~ScoreManagerInstrumentsViewMac()` | destructor | none | none | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
+| `0x100766ca4` | `ScoreManagerInstrumentsViewMac::AddScoreOrderToMenu(FinString const&, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
+| `0x100766d34` | `ScoreManagerInstrumentsViewMac::AreBankChannelColumnsVisible() const` | method | `unknown_return_t` **slot** | none | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
+| `0x100766d80` | `ScoreManagerInstrumentsViewMac::UpdateChangeMute(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
+| `0x100766d88` | `ScoreManagerInstrumentsViewMac::UpdateChangeSolo(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
+| `0x100766d90` | `ScoreManagerInstrumentsViewMac::UpdateChangeRecord(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
+| `0x100766d98` | `ScoreManagerInstrumentsViewMac::UpdateChangeChannelSpec(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
+| `0x100766da0` | `ScoreManagerInstrumentsViewMac::RefreshClefs()` | method | `unknown_return_t` **slot** | none | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
+| `0x100766db0` | `ScoreManagerInstrumentsViewMac::RefreshForMIDIOutputDevicesChange()` | method | `unknown_return_t` **slot** | none | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
+| `0x100766dc0` | `ScoreManagerInstrumentsViewMac::RefreshForSplitTypeChange()` | method | `unknown_return_t` **slot** | none | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
+| `0x100766dd0` | `ScoreManagerInstrumentsViewMac::SyncToVirtInstState()` | method | `unknown_return_t` **slot** | none | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
+| `0x100766de0` | `ScoreManagerInstrumentsViewMac::RebuildInstrumentList(PlaybackSoundsUpdateType, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
+| `0x100766f20` | `ScoreManagerInstrumentsViewMac::ResyncScoreOrderPopup()` | method | `unknown_return_t` **slot** | none | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
+| `0x10076700c` | `ScoreManagerInstrumentsViewMac::GetTreeNodeForRow(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
+| `0x1007670ac` | `ScoreManagerInstrumentsViewMac::ClearInstrumentList()` | method | `unknown_return_t` **slot** | none | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
+| `0x100767130` | `ScoreManagerInstrumentsViewMac::ProcessInstrumentItem(ScoreManagerInstrumentItem*, NSMutableDictionary*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
+| `0x100767338` | `ScoreManagerInstrumentsViewMac::ProcessStaffItem(ScoreManagerStaffItem*, NSMutableDictionary*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
+| `0x10076752c` | `ScoreManagerInstrumentsViewMac::TreeUpdated(ScoreManagerTreeNode const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
+| `0x10076779c` | `ScoreManagerInstrumentsViewMac::ShowInsertDeleteColumns(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
+| `0x100767818` | `ScoreManagerInstrumentsViewMac::RefreshInstrumentAttributeControls(FCInstAttsForView)` | method | `unknown_return_t` **slot** | `a1` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
+| `0x100767b08` | `ScoreManagerInstrumentsViewMac::EnableAttributeControls(bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
+| `0x100767e60` | `ScoreManagerInstrumentsViewMac::GetSelectedRow()` | method | `unknown_return_t` **slot** | none | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
+| `0x100767ee4` | `ScoreManagerInstrumentsViewMac::SetSelectedRow(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
+| `0x100767ff0` | `ScoreManagerInstrumentsViewMac::SaveColumnPreferences() const` | method | `unknown_return_t` **slot** | none | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
+| `0x10076802c` | `ScoreManagerInstrumentsViewMac::SelectStaff(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
+| `0x1007680b8` | `ScoreManagerInstrumentsViewMac::UpdateControlsForPlayState()` | method | `unknown_return_t` **slot** | none | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
+| `0x1007682e8` | `ScoreManagerInstrumentsViewMac::GetDisplayName(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
 
 <a id="header"></a>
 

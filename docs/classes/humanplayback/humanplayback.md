@@ -1,10 +1,14 @@
 # `humanplayback`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | namespace | namespace function 3 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Functions | 3 in 1 file range | [361](../../source-files/361-ApplyHumanPlayback.cpp.md) (3) |
 | Declared in the header | 3 functions; 0 commented out with a reason | |
 | Static members | 1 | data placement |
@@ -14,11 +18,11 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10062c83c` | `humanplayback::OpenAHPDialog(bool)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [361](../../source-files/361-ApplyHumanPlayback.cpp.md) |
-| `0x10062ca3c` | `humanplayback::ShowAHPWarningMessage()` | namespace function | `unknown_return_t` **slot** | none | [361](../../source-files/361-ApplyHumanPlayback.cpp.md) |
-| `0x10062cb20` | `humanplayback::CloseAndCleanUpAHPDialog()` | namespace function | `unknown_return_t` **slot** | none | [361](../../source-files/361-ApplyHumanPlayback.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10062c83c` | `humanplayback::OpenAHPDialog(bool)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [361](../../source-files/361-ApplyHumanPlayback.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:361` |
+| `0x10062ca3c` | `humanplayback::ShowAHPWarningMessage()` | namespace function | `unknown_return_t` **slot** | none | [361](../../source-files/361-ApplyHumanPlayback.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:361` |
+| `0x10062cb20` | `humanplayback::CloseAndCleanUpAHPDialog()` | namespace function | `unknown_return_t` **slot** | none | [361](../../source-files/361-ApplyHumanPlayback.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:361` |
 
 ## Static members
 

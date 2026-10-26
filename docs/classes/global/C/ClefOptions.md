@@ -1,10 +1,14 @@
 # `ClefOptions`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 26, constructor 2, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 456 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -44,36 +48,36 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1006bf784` | `ClefOptions::ClefOptions(ClefOptions const&)` | constructor | none | `a1` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) |
-| `0x1006bf864` | `ClefOptions::operator=(ClefOptions const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) |
-| `0x1006bf900` | `ClefOptions::Load()` | method | `unknown_return_t` **slot** | none | [401](../../../source-files/401-ClefOptions.cpp.md) |
-| `0x1006bf994` | `ClefOptions::ResetOptionsOnly()` | method | `unknown_return_t` **slot** | none | [401](../../../source-files/401-ClefOptions.cpp.md) |
-| `0x1006bf9fc` | `ClefOptions::SaveOptionsOnly() const` | method | `unknown_return_t` **slot** | none | [401](../../../source-files/401-ClefOptions.cpp.md) |
-| `0x1006bfa4c` | `ClefOptions::Save() const` | method | `unknown_return_t` **slot** | none | [401](../../../source-files/401-ClefOptions.cpp.md) |
-| `0x1006bfacc` | `ClefOptions::Reset()` | method | `unknown_return_t` **slot** | none | [401](../../../source-files/401-ClefOptions.cpp.md) |
-| `0x1006bfb28` | `ClefOptions::SaveClefDef(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) |
-| `0x1006bfb80` | `ClefOptions::GetClefOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) |
-| `0x1006bfbc4` | `ClefOptions::SetDefaultClef(ClefOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) |
-| `0x1006bfbf0` | `ClefOptions::SetEndMeasClefPercent(ClefOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) |
-| `0x1006bfc1c` | `ClefOptions::SetEndMeasClefPosAdd(ClefOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) |
-| `0x1006bfc48` | `ClefOptions::SetClefFront(ClefOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) |
-| `0x1006bfc74` | `ClefOptions::SetClefBack(ClefOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) |
-| `0x1006bfca0` | `ClefOptions::SetShowClefFirstSystemOnly(ClefOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) |
-| `0x1006bfcac` | `ClefOptions::SetClefKey(ClefOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) |
-| `0x1006bfcd8` | `ClefOptions::SetClefTime(ClefOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) |
-| `0x1006bfd04` | `ClefOptions::SetCautionaryClefChanges(ClefOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) |
-| `0x1006bfd10` | `ClefOptions::SetClefDef(ClefOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) |
-| `0x1006bfd50` | `ClefOptions::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [401](../../../source-files/401-ClefOptions.cpp.md) |
-| `0x1006c012c` | `ClefOptions::CreateClefOptions(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) |
-| `0x1006c0334` | `ClefOptions::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) |
-| `0x1006c0670` | `ClefOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) |
-| `0x1006c0740` | `ClefOptions::InitializeLibIOList() const` | method | `unknown_return_t` **slot** | none | [401](../../../source-files/401-ClefOptions.cpp.md) |
-| `0x1006c08e0` | `ClefOptions::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) |
-| `0x1006c096c` | `ClefOptions::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) |
-| `0x1006c09f8` | `ClefOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) |
-| `0x1006c0b04` | `ClefOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1006bf784` | `ClefOptions::ClefOptions(ClefOptions const&)` | constructor | none | `a1` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:401` |
+| `0x1006bf864` | `ClefOptions::operator=(ClefOptions const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:401` |
+| `0x1006bf900` | `ClefOptions::Load()` | method | `unknown_return_t` **slot** | none | [401](../../../source-files/401-ClefOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:401` |
+| `0x1006bf994` | `ClefOptions::ResetOptionsOnly()` | method | `unknown_return_t` **slot** | none | [401](../../../source-files/401-ClefOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:401` |
+| `0x1006bf9fc` | `ClefOptions::SaveOptionsOnly() const` | method | `unknown_return_t` **slot** | none | [401](../../../source-files/401-ClefOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:401` |
+| `0x1006bfa4c` | `ClefOptions::Save() const` | method | `unknown_return_t` **slot** | none | [401](../../../source-files/401-ClefOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:401` |
+| `0x1006bfacc` | `ClefOptions::Reset()` | method | `unknown_return_t` **slot** | none | [401](../../../source-files/401-ClefOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:401` |
+| `0x1006bfb28` | `ClefOptions::SaveClefDef(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:401` |
+| `0x1006bfb80` | `ClefOptions::GetClefOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:401` |
+| `0x1006bfbc4` | `ClefOptions::SetDefaultClef(ClefOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:401` |
+| `0x1006bfbf0` | `ClefOptions::SetEndMeasClefPercent(ClefOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:401` |
+| `0x1006bfc1c` | `ClefOptions::SetEndMeasClefPosAdd(ClefOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:401` |
+| `0x1006bfc48` | `ClefOptions::SetClefFront(ClefOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:401` |
+| `0x1006bfc74` | `ClefOptions::SetClefBack(ClefOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:401` |
+| `0x1006bfca0` | `ClefOptions::SetShowClefFirstSystemOnly(ClefOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:401` |
+| `0x1006bfcac` | `ClefOptions::SetClefKey(ClefOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:401` |
+| `0x1006bfcd8` | `ClefOptions::SetClefTime(ClefOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:401` |
+| `0x1006bfd04` | `ClefOptions::SetCautionaryClefChanges(ClefOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:401` |
+| `0x1006bfd10` | `ClefOptions::SetClefDef(ClefOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:401` |
+| `0x1006bfd50` | `ClefOptions::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [401](../../../source-files/401-ClefOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:401` |
+| `0x1006c012c` | `ClefOptions::CreateClefOptions(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:401` |
+| `0x1006c0334` | `ClefOptions::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:401` |
+| `0x1006c0670` | `ClefOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:401` |
+| `0x1006c0740` | `ClefOptions::InitializeLibIOList() const` | method | `unknown_return_t` **slot** | none | [401](../../../source-files/401-ClefOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:401` |
+| `0x1006c08e0` | `ClefOptions::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:401` |
+| `0x1006c096c` | `ClefOptions::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:401` |
+| `0x1006c09f8` | `ClefOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:401` |
+| `0x1006c0b04` | `ClefOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [401](../../../source-files/401-ClefOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:401` |
 
 ## Static members
 

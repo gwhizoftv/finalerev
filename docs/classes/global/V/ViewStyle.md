@@ -1,10 +1,14 @@
 # `ViewStyle`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 19, constructor 3, operator 1, destructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 8 bytes (layout) | Objective-C type encoding ([record layout](../../../source-files/record-layouts.md#layout-ViewStyle)) |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -25,32 +29,32 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1004599cc` | `ViewStyle::ViewStyle()` | constructor | none | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x1004599e8` | `ViewStyle::setStyle(ViewStyle::Style)` | method | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100459a0c` | `ViewStyle::ViewStyle(ViewStyle::Style)` | constructor | none | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100459a44` | `ViewStyle::operator=(ViewStyle const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100459a50` | `ViewStyle::ViewStyle(ViewStyle const&)` | constructor | none | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100459a5c` | `ViewStyle::~ViewStyle()` | destructor | none | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100459a60` | `ViewStyle::getNewViewDefault()` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100459a6c` | `ViewStyle::getNewViewDefaultPageSubstyle()` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100459a78` | `ViewStyle::setNewViewDefault(ViewStyle::Style, ViewStyle::Style)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100459ab4` | `ViewStyle::getPageSubstyleFromDisplayFlagsLegacy(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100459af4` | `ViewStyle::getDisplayFlagsFromPageSubstyleLegacy(ViewStyle::Style)` | method | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100459b68` | `ViewStyle::isBook() const` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100459b8c` | `ViewStyle::isHorizontal() const` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100459bb4` | `ViewStyle::isVertical() const` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100459bdc` | `ViewStyle::isTiles() const` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100459c04` | `ViewStyle::isOneOrTwoPage() const` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100459c2c` | `ViewStyle::isPageBased() const` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100459c3c` | `ViewStyle::isScrollBased() const` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100459c50` | `ViewStyle::isScrollBased(ViewStyle::Style)` | method | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100459c60` | `ViewStyle::isPageBased(ViewStyle::Style)` | method | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100459c7c` | `ViewStyle::isLooseLeaf() const` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100459ca0` | `ViewStyle::isContinuous() const` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100459cd4` | `ViewStyle::isMultiPage() const` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100459d08` | `ViewStyle::getStyle() const` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1004599cc` | `ViewStyle::ViewStyle()` | constructor | none | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x1004599e8` | `ViewStyle::setStyle(ViewStyle::Style)` | method | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100459a0c` | `ViewStyle::ViewStyle(ViewStyle::Style)` | constructor | none | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100459a44` | `ViewStyle::operator=(ViewStyle const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100459a50` | `ViewStyle::ViewStyle(ViewStyle const&)` | constructor | none | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100459a5c` | `ViewStyle::~ViewStyle()` | destructor | none | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100459a60` | `ViewStyle::getNewViewDefault()` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100459a6c` | `ViewStyle::getNewViewDefaultPageSubstyle()` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100459a78` | `ViewStyle::setNewViewDefault(ViewStyle::Style, ViewStyle::Style)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100459ab4` | `ViewStyle::getPageSubstyleFromDisplayFlagsLegacy(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100459af4` | `ViewStyle::getDisplayFlagsFromPageSubstyleLegacy(ViewStyle::Style)` | method | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100459b68` | `ViewStyle::isBook() const` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100459b8c` | `ViewStyle::isHorizontal() const` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100459bb4` | `ViewStyle::isVertical() const` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100459bdc` | `ViewStyle::isTiles() const` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100459c04` | `ViewStyle::isOneOrTwoPage() const` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100459c2c` | `ViewStyle::isPageBased() const` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100459c3c` | `ViewStyle::isScrollBased() const` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100459c50` | `ViewStyle::isScrollBased(ViewStyle::Style)` | method | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100459c60` | `ViewStyle::isPageBased(ViewStyle::Style)` | method | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100459c7c` | `ViewStyle::isLooseLeaf() const` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100459ca0` | `ViewStyle::isContinuous() const` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100459cd4` | `ViewStyle::isMultiPage() const` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100459d08` | `ViewStyle::getStyle() const` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
 
 ## Static members
 

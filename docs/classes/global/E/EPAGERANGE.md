@@ -1,10 +1,14 @@
 # `EPAGERANGE`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 1, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 4 bytes (layout) | Objective-C type encoding ([record layout](../../../source-files/record-layouts.md#layout-EPAGERANGE)) |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -25,10 +29,10 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1009fc0e0` | `EPAGERANGE::Intersect(EPAGERANGE const&, EPAGERANGE const&, EPAGERANGE*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [593](../../../source-files/593-KeysAttribMarkup.cpp.md) |
-| `0x1009fc12c` | `EPAGERANGE::operator<(EPAGERANGE const&) const` | operator | `unknown_return_t` **slot** | `a1` **slots** | [593](../../../source-files/593-KeysAttribMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1009fc0e0` | `EPAGERANGE::Intersect(EPAGERANGE const&, EPAGERANGE const&, EPAGERANGE*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [593](../../../source-files/593-KeysAttribMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:593` |
+| `0x1009fc12c` | `EPAGERANGE::operator<(EPAGERANGE const&) const` | operator | `unknown_return_t` **slot** | `a1` **slots** | [593](../../../source-files/593-KeysAttribMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:593` |
 
 <a id="header"></a>
 

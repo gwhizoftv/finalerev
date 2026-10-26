@@ -1,10 +1,14 @@
 # `AttachmentLine`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 7 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | none | typeinfo |
@@ -18,15 +22,15 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100a2d89c` | `AttachmentLine::DoShiftSelect(DeprecatedSelectionHandle&, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [597](../../../source-files/597-BeatAttachment.cpp.md) |
-| `0x100a2d8ec` | `AttachmentLine::DrawAttachmentLines(UpdateRectList*, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [597](../../../source-files/597-BeatAttachment.cpp.md) |
-| `0x100a2d944` | `AttachmentLine::StartAttachmentLines()` | method | `unknown_return_t` **slot** | none | [597](../../../source-files/597-BeatAttachment.cpp.md) |
-| `0x100a2d9f0` | `AttachmentLine::EndAttachmentLines()` | method | `unknown_return_t` **slot** | none | [597](../../../source-files/597-BeatAttachment.cpp.md) |
-| `0x100a2da30` | `AttachmentLine::ClearSelection(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [597](../../../source-files/597-BeatAttachment.cpp.md) |
-| `0x100a2da38` | `AttachmentLine::DragSelect(EWND, TM_MOUSECLICK_DATA const&, EHRECT*, bool*, ECNTL)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [597](../../../source-files/597-BeatAttachment.cpp.md) |
-| `0x100a2dac8` | `AttachmentLine::UpdateAttachmentRect(UpdateRectList*, int, int, double, double)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [597](../../../source-files/597-BeatAttachment.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100a2d89c` | `AttachmentLine::DoShiftSelect(DeprecatedSelectionHandle&, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [597](../../../source-files/597-BeatAttachment.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:597` |
+| `0x100a2d8ec` | `AttachmentLine::DrawAttachmentLines(UpdateRectList*, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [597](../../../source-files/597-BeatAttachment.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:597` |
+| `0x100a2d944` | `AttachmentLine::StartAttachmentLines()` | method | `unknown_return_t` **slot** | none | [597](../../../source-files/597-BeatAttachment.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:597` |
+| `0x100a2d9f0` | `AttachmentLine::EndAttachmentLines()` | method | `unknown_return_t` **slot** | none | [597](../../../source-files/597-BeatAttachment.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:597` |
+| `0x100a2da30` | `AttachmentLine::ClearSelection(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [597](../../../source-files/597-BeatAttachment.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:597` |
+| `0x100a2da38` | `AttachmentLine::DragSelect(EWND, TM_MOUSECLICK_DATA const&, EHRECT*, bool*, ECNTL)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [597](../../../source-files/597-BeatAttachment.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:597` |
+| `0x100a2dac8` | `AttachmentLine::UpdateAttachmentRect(UpdateRectList*, int, int, double, double)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [597](../../../source-files/597-BeatAttachment.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:597` |
 
 <a id="header"></a>
 

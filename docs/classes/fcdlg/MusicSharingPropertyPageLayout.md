@@ -1,10 +1,14 @@
 # `fcdlg::MusicSharingPropertyPageLayout`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | destructor 3, method 3, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 208 bytes | |
 | Polymorphic | yes: vtable `0x1028d6710`, 84 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinPropertyPage` (public) | typeinfo |
@@ -116,13 +120,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100179fc4` | `fcdlg::MusicSharingPropertyPageLayout::MusicSharingPropertyPageLayout(int)` | constructor | none | `a1` **slots** | [84](../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x100179ffc` | `fcdlg::MusicSharingPropertyPageLayout::~MusicSharingPropertyPageLayout()` | destructor | none | none | [84](../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x10017a0c8` | `fcdlg::MusicSharingPropertyPageLayout::GetCurrBundleID() const` | method | `unknown_return_t` **slot** | none | [84](../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x10017a180` | `fcdlg::MusicSharingPropertyPageLayout::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [84](../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x100566bbc` | `fcdlg::MusicSharingPropertyPageLayout::SetController(std::__1::shared_ptr<fcdlg::MusicSharingPageControllerBase>)` | method | `unknown_return_t` **slot** | `a1` **slots** | [312](../../source-files/312-MusicSharingDlg.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100179fc4` | `fcdlg::MusicSharingPropertyPageLayout::MusicSharingPropertyPageLayout(int)` | constructor | none | `a1` **slots** | [84](../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:84` |
+| `0x100179ffc` | `fcdlg::MusicSharingPropertyPageLayout::~MusicSharingPropertyPageLayout()` | destructor | none | none | [84](../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:84` |
+| `0x10017a0c8` | `fcdlg::MusicSharingPropertyPageLayout::GetCurrBundleID() const` | method | `unknown_return_t` **slot** | none | [84](../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:84` |
+| `0x10017a180` | `fcdlg::MusicSharingPropertyPageLayout::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [84](../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../THIRD-PARTY.md#finale), [JUCE](../../THIRD-PARTY.md#juce) | `juce-corroborated-definition; range-inference:84; folded/shared-origins` |
+| `0x100566bbc` | `fcdlg::MusicSharingPropertyPageLayout::SetController(std::__1::shared_ptr<fcdlg::MusicSharingPageControllerBase>)` | method | `unknown_return_t` **slot** | `a1` **slots** | [312](../../source-files/312-MusicSharingDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:312` |
 
 <a id="header"></a>
 

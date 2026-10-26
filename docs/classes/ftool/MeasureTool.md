@@ -1,10 +1,14 @@
 # `ftool::MeasureTool`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 30, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028f47b0`, 73 slots in its first group | decoded vtable |
 | Base classes | `ftool::EditSelectTool` (public) | typeinfo |
@@ -96,39 +100,39 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10013ab50` | `ftool::MeasureTool::~MeasureTool()` | destructor | none | none | [72](../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100619ed8` | `ftool::MeasureTool::DoAdjustMenusHandler(EMENU const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [357](../../source-files/357-MSROTS.CPP.md) |
-| `0x10061a330` | `ftool::MeasureTool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [357](../../source-files/357-MSROTS.CPP.md) |
-| `0x10061a3b8` | `ftool::MeasureTool::DoToolExitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [357](../../source-files/357-MSROTS.CPP.md) |
-| `0x10061a40c` | `ftool::MeasureTool::DoKeyDownHandler(TM_KEYDOWN_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [357](../../source-files/357-MSROTS.CPP.md) |
-| `0x10061be24` | `ftool::MeasureTool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [357](../../source-files/357-MSROTS.CPP.md) |
-| `0x10061c964` | `ftool::MeasureTool::MouseClickContentAreaHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [357](../../source-files/357-MSROTS.CPP.md) |
-| `0x10061ccb4` | `ftool::MeasureTool::DoRightMouseUpHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [357](../../source-files/357-MSROTS.CPP.md) |
-| `0x10061d308` | `ftool::MeasureTool::DoMS_ContextMenuSelectionCommand(int, DeprecatedSelectionHandle&, int, edraw::IMTRACKER const*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [357](../../source-files/357-MSROTS.CPP.md) |
-| `0x10061e020` | `ftool::MeasureTool::DoMS_ContextMenuRegionCommand(int, EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [357](../../source-files/357-MSROTS.CPP.md) |
-| `0x10061ef14` | `ftool::MeasureTool::DoMenuHandler(TM_MENU_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [357](../../source-files/357-MSROTS.CPP.md) |
-| `0x1006206c0` | `ftool::MeasureTool::DoPaletteClickHandler(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [357](../../source-files/357-MSROTS.CPP.md) |
-| `0x1006207e4` | `ftool::MeasureTool::DoPaletteDoubleClickHandler(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [357](../../source-files/357-MSROTS.CPP.md) |
-| `0x10062080c` | `ftool::MeasureTool::DoPostUpdateHandler()` | method | `unknown_return_t` **slot** | none | [357](../../source-files/357-MSROTS.CPP.md) |
-| `0x100620840` | `ftool::MeasureTool::HandleUndoRedo(edb::DocUndoInfo const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [357](../../source-files/357-MSROTS.CPP.md) |
-| `0x100620928` | `ftool::MeasureTool::DoUndoPrepareHandler(edb::DocUndoInfo const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [357](../../source-files/357-MSROTS.CPP.md) |
-| `0x100620970` | `ftool::MeasureTool::DoRedoPrepareHandler(edb::DocUndoInfo const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [357](../../source-files/357-MSROTS.CPP.md) |
-| `0x1006209bc` | `ftool::MeasureTool::DoScrollHandler(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [357](../../source-files/357-MSROTS.CPP.md) |
-| `0x100620a00` | `ftool::MeasureTool::DoRegionChangePrepareHandler()` | method | `unknown_return_t` **slot** | none | [357](../../source-files/357-MSROTS.CPP.md) |
-| `0x100620a6c` | `ftool::MeasureTool::DoRegionChangeDoneHandler()` | method | `unknown_return_t` **slot** | none | [357](../../source-files/357-MSROTS.CPP.md) |
-| `0x100620ad8` | `ftool::MeasureTool::DoSetCursorHandler(EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [357](../../source-files/357-MSROTS.CPP.md) |
-| `0x100620b08` | `ftool::MeasureTool::DoSelectItemHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [357](../../source-files/357-MSROTS.CPP.md) |
-| `0x100620c84` | `ftool::MeasureTool::DoItemContextMenuDisplayHandler(TM_ITEM_CONTEXTMENU_DISPLAY_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [357](../../source-files/357-MSROTS.CPP.md) |
-| `0x1006211d4` | `ftool::MeasureTool::DoItemContextMenuCommandHandler(TM_ITEM_CONTEXTMENU_COMMAND_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [357](../../source-files/357-MSROTS.CPP.md) |
-| `0x1006212d0` | `ftool::MeasureTool::SendToEditSelectToolMCHs(TM_ITEM_CONTEXTMENU_COMMAND_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [357](../../source-files/357-MSROTS.CPP.md) |
-| `0x100621414` | `ftool::MeasureTool::DoDragItemPrepareHandler(TM_ITEM_DRAG_BEGIN_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [357](../../source-files/357-MSROTS.CPP.md) |
-| `0x100621494` | `ftool::MeasureTool::DoDragItemHandler(TM_ITEM_DRAG_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [357](../../source-files/357-MSROTS.CPP.md) |
-| `0x1006215b4` | `ftool::MeasureTool::DoDragItemDoneHandler(TM_ITEM_DRAG_END_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [357](../../source-files/357-MSROTS.CPP.md) |
-| `0x1006215ec` | `ftool::MeasureTool::DoNudgeItemHandler(TM_ITEM_NUDGE_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [357](../../source-files/357-MSROTS.CPP.md) |
-| `0x100621620` | `ftool::MeasureTool::DoDeleteHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [357](../../source-files/357-MSROTS.CPP.md) |
-| `0x100621674` | `ftool::MeasureTool::DoClearHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [357](../../source-files/357-MSROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10013ab50` | `ftool::MeasureTool::~MeasureTool()` | destructor | none | none | [72](../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../THIRD-PARTY.md#finale), [JUCE](../../THIRD-PARTY.md#juce), [TinyXML](../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x100619ed8` | `ftool::MeasureTool::DoAdjustMenusHandler(EMENU const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [357](../../source-files/357-MSROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:357` |
+| `0x10061a330` | `ftool::MeasureTool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [357](../../source-files/357-MSROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:357` |
+| `0x10061a3b8` | `ftool::MeasureTool::DoToolExitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [357](../../source-files/357-MSROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:357` |
+| `0x10061a40c` | `ftool::MeasureTool::DoKeyDownHandler(TM_KEYDOWN_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [357](../../source-files/357-MSROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:357` |
+| `0x10061be24` | `ftool::MeasureTool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [357](../../source-files/357-MSROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:357` |
+| `0x10061c964` | `ftool::MeasureTool::MouseClickContentAreaHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [357](../../source-files/357-MSROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:357` |
+| `0x10061ccb4` | `ftool::MeasureTool::DoRightMouseUpHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [357](../../source-files/357-MSROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:357` |
+| `0x10061d308` | `ftool::MeasureTool::DoMS_ContextMenuSelectionCommand(int, DeprecatedSelectionHandle&, int, edraw::IMTRACKER const*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [357](../../source-files/357-MSROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:357` |
+| `0x10061e020` | `ftool::MeasureTool::DoMS_ContextMenuRegionCommand(int, EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [357](../../source-files/357-MSROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:357` |
+| `0x10061ef14` | `ftool::MeasureTool::DoMenuHandler(TM_MENU_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [357](../../source-files/357-MSROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:357` |
+| `0x1006206c0` | `ftool::MeasureTool::DoPaletteClickHandler(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [357](../../source-files/357-MSROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:357` |
+| `0x1006207e4` | `ftool::MeasureTool::DoPaletteDoubleClickHandler(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [357](../../source-files/357-MSROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:357` |
+| `0x10062080c` | `ftool::MeasureTool::DoPostUpdateHandler()` | method | `unknown_return_t` **slot** | none | [357](../../source-files/357-MSROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:357` |
+| `0x100620840` | `ftool::MeasureTool::HandleUndoRedo(edb::DocUndoInfo const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [357](../../source-files/357-MSROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:357` |
+| `0x100620928` | `ftool::MeasureTool::DoUndoPrepareHandler(edb::DocUndoInfo const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [357](../../source-files/357-MSROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:357` |
+| `0x100620970` | `ftool::MeasureTool::DoRedoPrepareHandler(edb::DocUndoInfo const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [357](../../source-files/357-MSROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:357` |
+| `0x1006209bc` | `ftool::MeasureTool::DoScrollHandler(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [357](../../source-files/357-MSROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:357` |
+| `0x100620a00` | `ftool::MeasureTool::DoRegionChangePrepareHandler()` | method | `unknown_return_t` **slot** | none | [357](../../source-files/357-MSROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:357` |
+| `0x100620a6c` | `ftool::MeasureTool::DoRegionChangeDoneHandler()` | method | `unknown_return_t` **slot** | none | [357](../../source-files/357-MSROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:357` |
+| `0x100620ad8` | `ftool::MeasureTool::DoSetCursorHandler(EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [357](../../source-files/357-MSROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:357` |
+| `0x100620b08` | `ftool::MeasureTool::DoSelectItemHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [357](../../source-files/357-MSROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:357` |
+| `0x100620c84` | `ftool::MeasureTool::DoItemContextMenuDisplayHandler(TM_ITEM_CONTEXTMENU_DISPLAY_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [357](../../source-files/357-MSROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:357` |
+| `0x1006211d4` | `ftool::MeasureTool::DoItemContextMenuCommandHandler(TM_ITEM_CONTEXTMENU_COMMAND_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [357](../../source-files/357-MSROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:357` |
+| `0x1006212d0` | `ftool::MeasureTool::SendToEditSelectToolMCHs(TM_ITEM_CONTEXTMENU_COMMAND_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [357](../../source-files/357-MSROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:357` |
+| `0x100621414` | `ftool::MeasureTool::DoDragItemPrepareHandler(TM_ITEM_DRAG_BEGIN_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [357](../../source-files/357-MSROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:357` |
+| `0x100621494` | `ftool::MeasureTool::DoDragItemHandler(TM_ITEM_DRAG_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [357](../../source-files/357-MSROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:357` |
+| `0x1006215b4` | `ftool::MeasureTool::DoDragItemDoneHandler(TM_ITEM_DRAG_END_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [357](../../source-files/357-MSROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:357` |
+| `0x1006215ec` | `ftool::MeasureTool::DoNudgeItemHandler(TM_ITEM_NUDGE_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [357](../../source-files/357-MSROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:357` |
+| `0x100621620` | `ftool::MeasureTool::DoDeleteHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [357](../../source-files/357-MSROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:357` |
+| `0x100621674` | `ftool::MeasureTool::DoClearHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [357](../../source-files/357-MSROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:357` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `eplay::PLAYBACK_STUFF`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 5 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 92 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -27,13 +31,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100225598` | `eplay::PLAYBACK_STUFF::GetNextRTU() const` | method | `unknown_return_t` **slot** | none | [125](../../source-files/125-PINTPROC.CPP.md) |
-| `0x1002255a0` | `eplay::PLAYBACK_STUFF::SetLastRTU(int, double)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [125](../../source-files/125-PINTPROC.CPP.md) |
-| `0x1002255b0` | `eplay::PLAYBACK_STUFF::GetLastRTU() const` | method | `unknown_return_t` **slot** | none | [125](../../source-files/125-PINTPROC.CPP.md) |
-| `0x1002255b8` | `eplay::PLAYBACK_STUFF::SetRTUOffsetFromBaseTime(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [125](../../source-files/125-PINTPROC.CPP.md) |
-| `0x1002255c0` | `eplay::PLAYBACK_STUFF::GetRTUOffsetFromBaseTime() const` | method | `unknown_return_t` **slot** | none | [125](../../source-files/125-PINTPROC.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100225598` | `eplay::PLAYBACK_STUFF::GetNextRTU() const` | method | `unknown_return_t` **slot** | none | [125](../../source-files/125-PINTPROC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:125` |
+| `0x1002255a0` | `eplay::PLAYBACK_STUFF::SetLastRTU(int, double)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [125](../../source-files/125-PINTPROC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:125` |
+| `0x1002255b0` | `eplay::PLAYBACK_STUFF::GetLastRTU() const` | method | `unknown_return_t` **slot** | none | [125](../../source-files/125-PINTPROC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:125` |
+| `0x1002255b8` | `eplay::PLAYBACK_STUFF::SetRTUOffsetFromBaseTime(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [125](../../source-files/125-PINTPROC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:125` |
+| `0x1002255c0` | `eplay::PLAYBACK_STUFF::GetRTUOffsetFromBaseTime() const` | method | `unknown_return_t` **slot** | none | [125](../../source-files/125-PINTPROC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:125` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `fcdlg::FCNotesAndRestsPage`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 28, destructor 3, constructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 106 bytes | |
 | Polymorphic | yes: vtable `0x102902c78`, 86 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinOptionPropertyPage` (public) | typeinfo |
@@ -116,38 +120,38 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10082a224` | `fcdlg::FCNotesAndRestsPage::FCNotesAndRestsPage()` | constructor | none | none | [496](../../source-files/496-NotesAndRestsPage.cpp.md) |
-| `0x10082a2b8` | `fcdlg::FCNotesAndRestsPage::LoadNotesRestsSettings()` | method | `unknown_return_t` **slot** | none | [496](../../source-files/496-NotesAndRestsPage.cpp.md) |
-| `0x10082a940` | `fcdlg::FCNotesAndRestsPage::~FCNotesAndRestsPage()` | destructor | none | none | [496](../../source-files/496-NotesAndRestsPage.cpp.md) |
-| `0x10082a9ec` | `fcdlg::FCNotesAndRestsPage::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [496](../../source-files/496-NotesAndRestsPage.cpp.md) |
-| `0x10082aa14` | `fcdlg::FCNotesAndRestsPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [496](../../source-files/496-NotesAndRestsPage.cpp.md) |
-| `0x10082aa18` | `fcdlg::FCNotesAndRestsPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [496](../../source-files/496-NotesAndRestsPage.cpp.md) |
-| `0x10082ac0c` | `fcdlg::FCNotesAndRestsPage::OnNotesCharactersBtn()` | method | `unknown_return_t` **slot** | none | [496](../../source-files/496-NotesAndRestsPage.cpp.md) |
-| `0x10082ad08` | `fcdlg::FCNotesAndRestsPage::OnRestCharactersBtn()` | method | `unknown_return_t` **slot** | none | [496](../../source-files/496-NotesAndRestsPage.cpp.md) |
-| `0x10082ae04` | `fcdlg::FCNotesAndRestsPage::OnSymbolSelect()` | method | `unknown_return_t` **slot** | none | [496](../../source-files/496-NotesAndRestsPage.cpp.md) |
-| `0x10082aec8` | `fcdlg::FCNotesAndRestsPage::OnUseNoteShapes()` | method | `unknown_return_t` **slot** | none | [496](../../source-files/496-NotesAndRestsPage.cpp.md) |
-| `0x10082b014` | `fcdlg::FCNotesAndRestsPage::OnResetNoteColors()` | method | `unknown_return_t` **slot** | none | [496](../../source-files/496-NotesAndRestsPage.cpp.md) |
-| `0x10082b064` | `fcdlg::FCNotesAndRestsPage::OnChangeReplaceCombo()` | method | `unknown_return_t` **slot** | none | [496](../../source-files/496-NotesAndRestsPage.cpp.md) |
-| `0x10082b124` | `fcdlg::FCNotesAndRestsPage::OnChangeScaleDegree()` | method | `unknown_return_t` **slot** | none | [496](../../source-files/496-NotesAndRestsPage.cpp.md) |
-| `0x10082b230` | `fcdlg::FCNotesAndRestsPage::OnNoteColorChanged(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [496](../../source-files/496-NotesAndRestsPage.cpp.md) |
-| `0x10082b314` | `fcdlg::FCNotesAndRestsPage::OnMSG(unsigned int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [496](../../source-files/496-NotesAndRestsPage.cpp.md) |
-| `0x10082b344` | `fcdlg::FCNotesAndRestsPage::DoSpin(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [496](../../source-files/496-NotesAndRestsPage.cpp.md) |
-| `0x10082b3e4` | `fcdlg::FCNotesAndRestsPage::OnOK()` | method | `unknown_return_t` **slot** | none | [496](../../source-files/496-NotesAndRestsPage.cpp.md) |
-| `0x10082b3e8` | `fcdlg::FCNotesAndRestsPage::SaveSettings()` | method | `unknown_return_t` **slot** | none | [496](../../source-files/496-NotesAndRestsPage.cpp.md) |
-| `0x10082baa4` | `fcdlg::FCNotesAndRestsPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [496](../../source-files/496-NotesAndRestsPage.cpp.md) |
-| `0x10082bac8` | `fcdlg::FCNotesAndRestsPage::InstallSettings()` | method | `unknown_return_t` **slot** | none | [496](../../source-files/496-NotesAndRestsPage.cpp.md) |
-| `0x10082be80` | `fcdlg::FCNotesAndRestsPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [496](../../source-files/496-NotesAndRestsPage.cpp.md) |
-| `0x10082be98` | `fcdlg::FCNotesAndRestsPage::ExtractSettings()` | method | `unknown_return_t` **slot** | none | [496](../../source-files/496-NotesAndRestsPage.cpp.md) |
-| `0x10082c030` | `fcdlg::FCNotesAndRestsPage::doCharSelectionDlg(unsigned int, EFONTIDX)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [496](../../source-files/496-NotesAndRestsPage.cpp.md) |
-| `0x10082c11c` | `fcdlg::FCNotesAndRestsPage::UpdateNoteShapeRBs()` | method | `unknown_return_t` **slot** | none | [496](../../source-files/496-NotesAndRestsPage.cpp.md) |
-| `0x10082c1a4` | `fcdlg::FCNotesAndRestsPage::SetPitchPopupIndexFromScaleDegree()` | method | `unknown_return_t` **slot** | none | [496](../../source-files/496-NotesAndRestsPage.cpp.md) |
-| `0x10082c214` | `fcdlg::FCNotesAndRestsPage::InstallSymbol(fcdlg::NoteHeadPopupIdx, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [496](../../source-files/496-NotesAndRestsPage.cpp.md) |
-| `0x10082c3c0` | `fcdlg::FCNotesAndRestsPage::InstallNoteColors()` | method | `unknown_return_t` **slot** | none | [496](../../source-files/496-NotesAndRestsPage.cpp.md) |
-| `0x10082c484` | `fcdlg::FCNotesAndRestsPage::ExtractSymbol()` | method | `unknown_return_t` **slot** | none | [496](../../source-files/496-NotesAndRestsPage.cpp.md) |
-| `0x10082c54c` | `fcdlg::FCNotesAndRestsPage::LoadSettings()` | method | `unknown_return_t` **slot** | none | [496](../../source-files/496-NotesAndRestsPage.cpp.md) |
-| `0x10082c550` | `fcdlg::FCNotesAndRestsPage::GetScaleDegreeFromPitchPopup()` | method | `unknown_return_t` **slot** | none | [496](../../source-files/496-NotesAndRestsPage.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10082a224` | `fcdlg::FCNotesAndRestsPage::FCNotesAndRestsPage()` | constructor | none | none | [496](../../source-files/496-NotesAndRestsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:496` |
+| `0x10082a2b8` | `fcdlg::FCNotesAndRestsPage::LoadNotesRestsSettings()` | method | `unknown_return_t` **slot** | none | [496](../../source-files/496-NotesAndRestsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:496` |
+| `0x10082a940` | `fcdlg::FCNotesAndRestsPage::~FCNotesAndRestsPage()` | destructor | none | none | [496](../../source-files/496-NotesAndRestsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:496` |
+| `0x10082a9ec` | `fcdlg::FCNotesAndRestsPage::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [496](../../source-files/496-NotesAndRestsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:496` |
+| `0x10082aa14` | `fcdlg::FCNotesAndRestsPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [496](../../source-files/496-NotesAndRestsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:496` |
+| `0x10082aa18` | `fcdlg::FCNotesAndRestsPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [496](../../source-files/496-NotesAndRestsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:496` |
+| `0x10082ac0c` | `fcdlg::FCNotesAndRestsPage::OnNotesCharactersBtn()` | method | `unknown_return_t` **slot** | none | [496](../../source-files/496-NotesAndRestsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:496` |
+| `0x10082ad08` | `fcdlg::FCNotesAndRestsPage::OnRestCharactersBtn()` | method | `unknown_return_t` **slot** | none | [496](../../source-files/496-NotesAndRestsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:496` |
+| `0x10082ae04` | `fcdlg::FCNotesAndRestsPage::OnSymbolSelect()` | method | `unknown_return_t` **slot** | none | [496](../../source-files/496-NotesAndRestsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:496` |
+| `0x10082aec8` | `fcdlg::FCNotesAndRestsPage::OnUseNoteShapes()` | method | `unknown_return_t` **slot** | none | [496](../../source-files/496-NotesAndRestsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:496` |
+| `0x10082b014` | `fcdlg::FCNotesAndRestsPage::OnResetNoteColors()` | method | `unknown_return_t` **slot** | none | [496](../../source-files/496-NotesAndRestsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:496` |
+| `0x10082b064` | `fcdlg::FCNotesAndRestsPage::OnChangeReplaceCombo()` | method | `unknown_return_t` **slot** | none | [496](../../source-files/496-NotesAndRestsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:496` |
+| `0x10082b124` | `fcdlg::FCNotesAndRestsPage::OnChangeScaleDegree()` | method | `unknown_return_t` **slot** | none | [496](../../source-files/496-NotesAndRestsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:496` |
+| `0x10082b230` | `fcdlg::FCNotesAndRestsPage::OnNoteColorChanged(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [496](../../source-files/496-NotesAndRestsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:496` |
+| `0x10082b314` | `fcdlg::FCNotesAndRestsPage::OnMSG(unsigned int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [496](../../source-files/496-NotesAndRestsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:496` |
+| `0x10082b344` | `fcdlg::FCNotesAndRestsPage::DoSpin(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [496](../../source-files/496-NotesAndRestsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:496` |
+| `0x10082b3e4` | `fcdlg::FCNotesAndRestsPage::OnOK()` | method | `unknown_return_t` **slot** | none | [496](../../source-files/496-NotesAndRestsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:496` |
+| `0x10082b3e8` | `fcdlg::FCNotesAndRestsPage::SaveSettings()` | method | `unknown_return_t` **slot** | none | [496](../../source-files/496-NotesAndRestsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:496` |
+| `0x10082baa4` | `fcdlg::FCNotesAndRestsPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [496](../../source-files/496-NotesAndRestsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:496` |
+| `0x10082bac8` | `fcdlg::FCNotesAndRestsPage::InstallSettings()` | method | `unknown_return_t` **slot** | none | [496](../../source-files/496-NotesAndRestsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:496` |
+| `0x10082be80` | `fcdlg::FCNotesAndRestsPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [496](../../source-files/496-NotesAndRestsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:496` |
+| `0x10082be98` | `fcdlg::FCNotesAndRestsPage::ExtractSettings()` | method | `unknown_return_t` **slot** | none | [496](../../source-files/496-NotesAndRestsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:496` |
+| `0x10082c030` | `fcdlg::FCNotesAndRestsPage::doCharSelectionDlg(unsigned int, EFONTIDX)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [496](../../source-files/496-NotesAndRestsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:496` |
+| `0x10082c11c` | `fcdlg::FCNotesAndRestsPage::UpdateNoteShapeRBs()` | method | `unknown_return_t` **slot** | none | [496](../../source-files/496-NotesAndRestsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:496` |
+| `0x10082c1a4` | `fcdlg::FCNotesAndRestsPage::SetPitchPopupIndexFromScaleDegree()` | method | `unknown_return_t` **slot** | none | [496](../../source-files/496-NotesAndRestsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:496` |
+| `0x10082c214` | `fcdlg::FCNotesAndRestsPage::InstallSymbol(fcdlg::NoteHeadPopupIdx, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [496](../../source-files/496-NotesAndRestsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:496` |
+| `0x10082c3c0` | `fcdlg::FCNotesAndRestsPage::InstallNoteColors()` | method | `unknown_return_t` **slot** | none | [496](../../source-files/496-NotesAndRestsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:496` |
+| `0x10082c484` | `fcdlg::FCNotesAndRestsPage::ExtractSymbol()` | method | `unknown_return_t` **slot** | none | [496](../../source-files/496-NotesAndRestsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:496` |
+| `0x10082c54c` | `fcdlg::FCNotesAndRestsPage::LoadSettings()` | method | `unknown_return_t` **slot** | none | [496](../../source-files/496-NotesAndRestsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:496` |
+| `0x10082c550` | `fcdlg::FCNotesAndRestsPage::GetScaleDegreeFromPitchPopup()` | method | `unknown_return_t` **slot** | none | [496](../../source-files/496-NotesAndRestsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:496` |
 
 ## Static members
 

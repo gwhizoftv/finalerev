@@ -1,10 +1,14 @@
 # `STRIPPED_TEXT_STREAM`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 12, destructor 2, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028d75b8`, 15 slots in its first group | decoded vtable |
 | Base classes | `RAW_TEXT_STREAM` (public) | typeinfo |
@@ -38,22 +42,22 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100183a70` | `STRIPPED_TEXT_STREAM::STRIPPED_TEXT_STREAM()` | constructor | none | none | [90](../../../source-files/090-STYTEXT.CPP.md) |
-| `0x100183a90` | `STRIPPED_TEXT_STREAM::~STRIPPED_TEXT_STREAM()` | destructor | none | none | [90](../../../source-files/090-STYTEXT.CPP.md) |
-| `0x100183b10` | `STRIPPED_TEXT_STREAM::LoadText(unsigned short const*, EGC_TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [90](../../../source-files/090-STYTEXT.CPP.md) |
-| `0x100183d3c` | `STRIPPED_TEXT_STREAM::LoadText(char const*, EGC_TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [90](../../../source-files/090-STYTEXT.CPP.md) |
-| `0x100183f84` | `STRIPPED_TEXT_STREAM::LoadText(char const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [90](../../../source-files/090-STYTEXT.CPP.md) |
-| `0x100183f94` | `STRIPPED_TEXT_STREAM::LoadText(unsigned short const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [90](../../../source-files/090-STYTEXT.CPP.md) |
-| `0x100183fa4` | `STRIPPED_TEXT_STREAM::GetText(char*, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [90](../../../source-files/090-STYTEXT.CPP.md) |
-| `0x100183fcc` | `STRIPPED_TEXT_STREAM::GetText(unsigned short*, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [90](../../../source-files/090-STYTEXT.CPP.md) |
-| `0x100183ff4` | `STRIPPED_TEXT_STREAM::GetText(FinString&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [90](../../../source-files/090-STYTEXT.CPP.md) |
-| `0x100184018` | `STRIPPED_TEXT_STREAM::GetText(FinUString&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [90](../../../source-files/090-STYTEXT.CPP.md) |
-| `0x10018403c` | `STRIPPED_TEXT_STREAM::GetText(int, int, char*, int, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [90](../../../source-files/090-STYTEXT.CPP.md) |
-| `0x1001842c0` | `STRIPPED_TEXT_STREAM::GetText(int, int, unsigned short*, int, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [90](../../../source-files/090-STYTEXT.CPP.md) |
-| `0x10018435c` | `STRIPPED_TEXT_STREAM::GetText(int, int, FinString&, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [90](../../../source-files/090-STYTEXT.CPP.md) |
-| `0x1001845d0` | `STRIPPED_TEXT_STREAM::GetText(int, int, FinUString&, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [90](../../../source-files/090-STYTEXT.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100183a70` | `STRIPPED_TEXT_STREAM::STRIPPED_TEXT_STREAM()` | constructor | none | none | [90](../../../source-files/090-STYTEXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:90` |
+| `0x100183a90` | `STRIPPED_TEXT_STREAM::~STRIPPED_TEXT_STREAM()` | destructor | none | none | [90](../../../source-files/090-STYTEXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:90` |
+| `0x100183b10` | `STRIPPED_TEXT_STREAM::LoadText(unsigned short const*, EGC_TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [90](../../../source-files/090-STYTEXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:90` |
+| `0x100183d3c` | `STRIPPED_TEXT_STREAM::LoadText(char const*, EGC_TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [90](../../../source-files/090-STYTEXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:90` |
+| `0x100183f84` | `STRIPPED_TEXT_STREAM::LoadText(char const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [90](../../../source-files/090-STYTEXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:90` |
+| `0x100183f94` | `STRIPPED_TEXT_STREAM::LoadText(unsigned short const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [90](../../../source-files/090-STYTEXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:90` |
+| `0x100183fa4` | `STRIPPED_TEXT_STREAM::GetText(char*, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [90](../../../source-files/090-STYTEXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:90` |
+| `0x100183fcc` | `STRIPPED_TEXT_STREAM::GetText(unsigned short*, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [90](../../../source-files/090-STYTEXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:90` |
+| `0x100183ff4` | `STRIPPED_TEXT_STREAM::GetText(FinString&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [90](../../../source-files/090-STYTEXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:90` |
+| `0x100184018` | `STRIPPED_TEXT_STREAM::GetText(FinUString&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [90](../../../source-files/090-STYTEXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:90` |
+| `0x10018403c` | `STRIPPED_TEXT_STREAM::GetText(int, int, char*, int, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [90](../../../source-files/090-STYTEXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:90` |
+| `0x1001842c0` | `STRIPPED_TEXT_STREAM::GetText(int, int, unsigned short*, int, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [90](../../../source-files/090-STYTEXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:90` |
+| `0x10018435c` | `STRIPPED_TEXT_STREAM::GetText(int, int, FinString&, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [90](../../../source-files/090-STYTEXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:90` |
+| `0x1001845d0` | `STRIPPED_TEXT_STREAM::GetText(int, int, FinUString&, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [90](../../../source-files/090-STYTEXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:90` |
 
 <a id="header"></a>
 

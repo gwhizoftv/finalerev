@@ -1,10 +1,14 @@
 # `ArticulationConversion`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 8, constructor 2, destructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 392 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -27,18 +31,18 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1006ad864` | `ArticulationConversion::ArticulationConversion(FinVersion const&, bool)` | constructor | none | `a1`, `a2` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006ad910` | `ArticulationConversion::GetPlacementConversion(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006ad990` | `ArticulationConversion::~ArticulationConversion()` | destructor | none | none | [393](../../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006ad9b8` | `ArticulationConversion::DoConversionIfNeeded() const` | method | `unknown_return_t` **slot** | none | [393](../../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006adabc` | `ArticulationConversion::Do_25_6_Conversion() const` | method | `unknown_return_t` **slot** | none | [393](../../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006adbac` | `ArticulationConversion::Is_26_1_ConversionOnly() const` | method | `unknown_return_t` **slot** | none | [393](../../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006adc9c` | `ArticulationConversion::FileContainsArticsAffectedBy_26_1_features() const` | method | `unknown_return_t` **slot** | none | [393](../../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006add5c` | `ArticulationConversion::GetShowEnhanceArticsFromPrompt() const` | method | `unknown_return_t` **slot** | none | [393](../../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006ae008` | `ArticulationConversion::FileContainsArticsThatNeedStemSideCenteringConversion_26_1(edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x1006ae18c` | `ArticulationConversion::FileContainsArticsThatNeedAboveNoteConversion_26_1(edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1006ad864` | `ArticulationConversion::ArticulationConversion(FinVersion const&, bool)` | constructor | none | `a1`, `a2` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006ad910` | `ArticulationConversion::GetPlacementConversion(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006ad990` | `ArticulationConversion::~ArticulationConversion()` | destructor | none | none | [393](../../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006ad9b8` | `ArticulationConversion::DoConversionIfNeeded() const` | method | `unknown_return_t` **slot** | none | [393](../../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006adabc` | `ArticulationConversion::Do_25_6_Conversion() const` | method | `unknown_return_t` **slot** | none | [393](../../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006adbac` | `ArticulationConversion::Is_26_1_ConversionOnly() const` | method | `unknown_return_t` **slot** | none | [393](../../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006adc9c` | `ArticulationConversion::FileContainsArticsAffectedBy_26_1_features() const` | method | `unknown_return_t` **slot** | none | [393](../../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006add5c` | `ArticulationConversion::GetShowEnhanceArticsFromPrompt() const` | method | `unknown_return_t` **slot** | none | [393](../../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006ae008` | `ArticulationConversion::FileContainsArticsThatNeedStemSideCenteringConversion_26_1(edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x1006ae18c` | `ArticulationConversion::FileContainsArticsThatNeedAboveNoteConversion_26_1(edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [393](../../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:393` |
 
 <a id="header"></a>
 

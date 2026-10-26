@@ -1,10 +1,14 @@
 # `SqliteDatabase`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 12, destructor 2, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 8 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -24,22 +28,22 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1002ef624` | `SqliteDatabase::SqliteDatabase()` | constructor | none | none | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002ef62c` | `SqliteDatabase::~SqliteDatabase()` | destructor | none | none | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002ef658` | `SqliteDatabase::CloseDatabaseConnection(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002ef6a8` | `SqliteDatabase::OpenDatabaseConnection(char const*, bool, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002ef718` | `SqliteDatabase::SetPageSize(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002ef79c` | `SqliteDatabase::CopyDatabase(SqliteDatabase&, char const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002ef7fc` | `SqliteDatabase::ExecuteCommand(char const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002ef810` | `SqliteDatabase::BeginTransaction()` | method | `unknown_return_t` **slot** | none | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002ef82c` | `SqliteDatabase::CommitTransaction()` | method | `unknown_return_t` **slot** | none | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002ef848` | `SqliteDatabase::RollbackTransaction()` | method | `unknown_return_t` **slot** | none | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002ef864` | `SqliteDatabase::GetLastInsertRowId()` | method | `unknown_return_t` **slot** | none | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002ef87c` | `SqliteDatabase::GetErrorCode()` | method | `unknown_return_t` **slot** | none | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002ef884` | `SqliteDatabase::GetErrorMessage()` | method | `unknown_return_t` **slot** | none | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002ef89c` | `SqliteDatabase::GetPageSize()` | method | `unknown_return_t` **slot** | none | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1002ef624` | `SqliteDatabase::SqliteDatabase()` | constructor | none | none | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002ef62c` | `SqliteDatabase::~SqliteDatabase()` | destructor | none | none | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002ef658` | `SqliteDatabase::CloseDatabaseConnection(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002ef6a8` | `SqliteDatabase::OpenDatabaseConnection(char const*, bool, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002ef718` | `SqliteDatabase::SetPageSize(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002ef79c` | `SqliteDatabase::CopyDatabase(SqliteDatabase&, char const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002ef7fc` | `SqliteDatabase::ExecuteCommand(char const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002ef810` | `SqliteDatabase::BeginTransaction()` | method | `unknown_return_t` **slot** | none | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002ef82c` | `SqliteDatabase::CommitTransaction()` | method | `unknown_return_t` **slot** | none | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002ef848` | `SqliteDatabase::RollbackTransaction()` | method | `unknown_return_t` **slot** | none | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002ef864` | `SqliteDatabase::GetLastInsertRowId()` | method | `unknown_return_t` **slot** | none | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002ef87c` | `SqliteDatabase::GetErrorCode()` | method | `unknown_return_t` **slot** | none | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002ef884` | `SqliteDatabase::GetErrorMessage()` | method | `unknown_return_t` **slot** | none | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002ef89c` | `SqliteDatabase::GetPageSize()` | method | `unknown_return_t` **slot** | none | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
 
 <a id="header"></a>
 

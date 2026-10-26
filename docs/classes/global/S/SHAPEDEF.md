@@ -1,10 +1,14 @@
 # `SHAPEDEF`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 33 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 106 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -36,41 +40,41 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1002ebea0` | `SHAPEDEF::GetShapeDefSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [161](../../../source-files/161-ShapeDefMarkup.cpp.md) |
-| `0x1002ec300` | `SHAPEDEF::SetShapeType(SHAPEDEF&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [161](../../../source-files/161-ShapeDefMarkup.cpp.md) |
-| `0x1002ec370` | `SHAPEDEF::SetInstList(SHAPEDEF&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [161](../../../source-files/161-ShapeDefMarkup.cpp.md) |
-| `0x1002ec39c` | `SHAPEDEF::SetDataList(SHAPEDEF&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [161](../../../source-files/161-ShapeDefMarkup.cpp.md) |
-| `0x1002ec3c8` | `SHAPEDEF::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [161](../../../source-files/161-ShapeDefMarkup.cpp.md) |
-| `0x1002ec558` | `SHAPEDEF::CreateShapeDef(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [161](../../../source-files/161-ShapeDefMarkup.cpp.md) |
-| `0x1002ec648` | `SHAPEDEF::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [161](../../../source-files/161-ShapeDefMarkup.cpp.md) |
-| `0x1002ec694` | `SHAPEDEF::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [161](../../../source-files/161-ShapeDefMarkup.cpp.md) |
-| `0x100377ed8` | `SHAPEDEF::GetNewShapeDefID()` | method | `unknown_return_t` **slot** | none | [209](../../../source-files/209-LOCKSYLL.CPP.md) |
-| `0x100377f00` | `SHAPEDEF::LoadShapeDef(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../../source-files/209-LOCKSYLL.CPP.md) |
-| `0x100377f18` | `SHAPEDEF::SaveShapeDef(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../../source-files/209-LOCKSYLL.CPP.md) |
-| `0x100377f2c` | `SHAPEDEF::ExistShapeDef(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../../source-files/209-LOCKSYLL.CPP.md) |
-| `0x100377f3c` | `SHAPEDEF::SweepShapeDefs(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../../source-files/209-LOCKSYLL.CPP.md) |
-| `0x100377fc8` | `SHAPEDEF::DuplicateShapeDef(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [209](../../../source-files/209-LOCKSYLL.CPP.md) |
-| `0x10037815c` | `SHAPEDEF::SwapShapeDefs(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [209](../../../source-files/209-LOCKSYLL.CPP.md) |
-| `0x100378278` | `SHAPEDEF::ReplaceLibAssign(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [209](../../../source-files/209-LOCKSYLL.CPP.md) |
-| `0x10037835c` | `SHAPEDEF::DeleteShapeDefDeep(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../../source-files/209-LOCKSYLL.CPP.md) |
-| `0x1003783dc` | `SHAPEDEF::DeleteLibraryElementAndClose(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../../source-files/209-LOCKSYLL.CPP.md) |
-| `0x10037845c` | `SHAPEDEF::ModifyLibAssign(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [209](../../../source-files/209-LOCKSYLL.CPP.md) |
-| `0x100378540` | `SHAPEDEF::ReplaceArrowhead(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [209](../../../source-files/209-LOCKSYLL.CPP.md) |
-| `0x100378804` | `SHAPEDEF::SearchLibAssign(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../../source-files/209-LOCKSYLL.CPP.md) |
-| `0x1003788b4` | `SHAPEDEF::SearchArrowhead(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../../source-files/209-LOCKSYLL.CPP.md) |
-| `0x100378ac0` | `SHAPEDEF::ModifyArrowhead(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [209](../../../source-files/209-LOCKSYLL.CPP.md) |
-| `0x100378d94` | `SHAPEDEF::CanDeleteLibAssign(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../../source-files/209-LOCKSYLL.CPP.md) |
-| `0x100378d98` | `SHAPEDEF::CanDeleteArrowhead(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../../source-files/209-LOCKSYLL.CPP.md) |
-| `0x100378fa4` | `SHAPEDEF::DeleteLibAssign(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../../source-files/209-LOCKSYLL.CPP.md) |
-| `0x100379508` | `SHAPEDEF::ReplaceFontID(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [209](../../../source-files/209-LOCKSYLL.CPP.md) |
-| `0x100379750` | `SHAPEDEF::SearchFontID(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../../source-files/209-LOCKSYLL.CPP.md) |
-| `0x10037991c` | `SHAPEDEF::MarkFontsInUse(BitVector&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../../source-files/209-LOCKSYLL.CPP.md) |
-| `0x100379aec` | `SHAPEDEF::CanDeleteFonts(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../../source-files/209-LOCKSYLL.CPP.md) |
-| `0x100379cb8` | `SHAPEDEF::DeleteFontID(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../../source-files/209-LOCKSYLL.CPP.md) |
-| `0x100379cc0` | `SHAPEDEF::ReplaceFonts(ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [209](../../../source-files/209-LOCKSYLL.CPP.md) |
-| `0x100379f78` | `SHAPEDEF::ScaleFonts(ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [209](../../../source-files/209-LOCKSYLL.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1002ebea0` | `SHAPEDEF::GetShapeDefSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [161](../../../source-files/161-ShapeDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:161` |
+| `0x1002ec300` | `SHAPEDEF::SetShapeType(SHAPEDEF&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [161](../../../source-files/161-ShapeDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:161` |
+| `0x1002ec370` | `SHAPEDEF::SetInstList(SHAPEDEF&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [161](../../../source-files/161-ShapeDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:161` |
+| `0x1002ec39c` | `SHAPEDEF::SetDataList(SHAPEDEF&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [161](../../../source-files/161-ShapeDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:161` |
+| `0x1002ec3c8` | `SHAPEDEF::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [161](../../../source-files/161-ShapeDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:161` |
+| `0x1002ec558` | `SHAPEDEF::CreateShapeDef(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [161](../../../source-files/161-ShapeDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:161` |
+| `0x1002ec648` | `SHAPEDEF::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [161](../../../source-files/161-ShapeDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:161` |
+| `0x1002ec694` | `SHAPEDEF::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [161](../../../source-files/161-ShapeDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:161` |
+| `0x100377ed8` | `SHAPEDEF::GetNewShapeDefID()` | method | `unknown_return_t` **slot** | none | [209](../../../source-files/209-LOCKSYLL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:209` |
+| `0x100377f00` | `SHAPEDEF::LoadShapeDef(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../../source-files/209-LOCKSYLL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:209` |
+| `0x100377f18` | `SHAPEDEF::SaveShapeDef(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../../source-files/209-LOCKSYLL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:209` |
+| `0x100377f2c` | `SHAPEDEF::ExistShapeDef(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../../source-files/209-LOCKSYLL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:209` |
+| `0x100377f3c` | `SHAPEDEF::SweepShapeDefs(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../../source-files/209-LOCKSYLL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:209` |
+| `0x100377fc8` | `SHAPEDEF::DuplicateShapeDef(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [209](../../../source-files/209-LOCKSYLL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:209` |
+| `0x10037815c` | `SHAPEDEF::SwapShapeDefs(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [209](../../../source-files/209-LOCKSYLL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:209` |
+| `0x100378278` | `SHAPEDEF::ReplaceLibAssign(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [209](../../../source-files/209-LOCKSYLL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:209` |
+| `0x10037835c` | `SHAPEDEF::DeleteShapeDefDeep(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../../source-files/209-LOCKSYLL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:209` |
+| `0x1003783dc` | `SHAPEDEF::DeleteLibraryElementAndClose(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../../source-files/209-LOCKSYLL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:209` |
+| `0x10037845c` | `SHAPEDEF::ModifyLibAssign(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [209](../../../source-files/209-LOCKSYLL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:209` |
+| `0x100378540` | `SHAPEDEF::ReplaceArrowhead(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [209](../../../source-files/209-LOCKSYLL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:209` |
+| `0x100378804` | `SHAPEDEF::SearchLibAssign(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../../source-files/209-LOCKSYLL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:209` |
+| `0x1003788b4` | `SHAPEDEF::SearchArrowhead(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../../source-files/209-LOCKSYLL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:209` |
+| `0x100378ac0` | `SHAPEDEF::ModifyArrowhead(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [209](../../../source-files/209-LOCKSYLL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:209` |
+| `0x100378d94` | `SHAPEDEF::CanDeleteLibAssign(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../../source-files/209-LOCKSYLL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:209` |
+| `0x100378d98` | `SHAPEDEF::CanDeleteArrowhead(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../../source-files/209-LOCKSYLL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:209` |
+| `0x100378fa4` | `SHAPEDEF::DeleteLibAssign(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../../source-files/209-LOCKSYLL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:209` |
+| `0x100379508` | `SHAPEDEF::ReplaceFontID(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [209](../../../source-files/209-LOCKSYLL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:209` |
+| `0x100379750` | `SHAPEDEF::SearchFontID(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../../source-files/209-LOCKSYLL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:209` |
+| `0x10037991c` | `SHAPEDEF::MarkFontsInUse(BitVector&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../../source-files/209-LOCKSYLL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:209` |
+| `0x100379aec` | `SHAPEDEF::CanDeleteFonts(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../../source-files/209-LOCKSYLL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:209` |
+| `0x100379cb8` | `SHAPEDEF::DeleteFontID(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../../source-files/209-LOCKSYLL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:209` |
+| `0x100379cc0` | `SHAPEDEF::ReplaceFonts(ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [209](../../../source-files/209-LOCKSYLL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:209` |
+| `0x100379f78` | `SHAPEDEF::ScaleFonts(ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [209](../../../source-files/209-LOCKSYLL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:209` |
 
 ## Static members
 

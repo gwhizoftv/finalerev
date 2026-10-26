@@ -1,5 +1,7 @@
 # DRAWDYNA.CPP
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 153 of 635 · previous: [DataBlock.cpp](152-DataBlock.cpp.md) · next: [PLAYBACK.CPP](154-PLAYBACK.CPP.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 26 (26 names) |
 | Static initializer | `__GLOBAL__sub_I_DRAWDYNA.CPP` at `0x1002ce098`, 884 bytes |
 | Types | static initializer 1, constructor 8, method 13, C function 4 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 32 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 21, file-local 5 |
 | Main owners | (unqualified) 5, `MeasExprAlign` 4, `FinaleCalcXPosFromLeftEdgeTest` 2, `FinaleCalcXPosFromStartOfTimeSigTest` 2, `FinaleCalcXPosFromAfterClefKeyTimeTest` 2 |
 | Cold parts at the end of the code | 6 (216 bytes) |
@@ -22,47 +26,47 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x1002cb860` | 112 | method | hidden | `MeasExprAlign::CalcExpressionXPos(edraw::IMTRACKER const&, FinVector<edraw::ENTREPORT> const&) const` | — | 1. `edraw::IMTRACKER const&`<br>2. `FinVector<edraw::ENTREPORT> const&`<br>qualifier `const` |
-| `0x1002cb8d0` | 1,176 | method | hidden | `MeasExprAlign::CalcExpressionXPos(int, int, double, int, short, int, FinVector<edraw::ENTREPORT> const&) const` | — | 1. `int`<br>2. `int`<br>3. `double`<br>4. `int`<br>5. `short`<br>6. `int`<br>7. `FinVector<edraw::ENTREPORT> const&`<br>qualifier `const` |
-| `0x1002cbd68` | 416 | method | hidden | `FinaleCalcXPosFromLeftEdgeTest::run(TestResult&)` | — | 1. `TestResult&` |
-| `0x1002cbf08` | 1,100 | method | hidden | `FinaleCalcXPosFromStartOfTimeSigTest::run(TestResult&)` | — | 1. `TestResult&` |
-| `0x1002cc354` | 660 | method | hidden | `FinaleCalcXPosFromAfterClefKeyTimeTest::run(TestResult&)` | — | 1. `TestResult&` |
-| `0x1002cc5e8` | 424 | method | hidden | `FinaleCalcXPosFromBarlineCenterTest::run(TestResult&)` | — | 1. `TestResult&` |
-| `0x1002cc790` | 752 | method | hidden | `FinaleCalcXPosFromMusicCenterTest::run(TestResult&)` | — | 1. `TestResult&` |
-| `0x1002cca80` | 424 | method | hidden | `FinaleCalcXPosFromRightEdgeTest::run(TestResult&)` | — | 1. `TestResult&` |
-| `0x1002ccc28` | 728 | method | hidden | `FinaleCalcXPosFromStartOfMusicOrManualTest::run(TestResult&)` | — | 1. `TestResult&` |
-| `0x1002ccf00` | 956 | method | hidden | `MeasExprAlign::CalcExpressionYPos(short, short, int, int, FinVector<edraw::ENTREPORT> const&) const` | — | 1. `short`<br>2. `short`<br>3. `int`<br>4. `int`<br>5. `FinVector<edraw::ENTREPORT> const&`<br>qualifier `const` |
-| `0x1002cd2bc` | 1,132 | method | hidden | `FinaleCalcYPos_AboveStaffTest::run(TestResult&)` | — | 1. `TestResult&` |
-| `0x1002cd728` | 36 | method | hidden | `MeasExprAlign::IsEDUBased() const` | — | none<br>qualifier `const` |
-| `0x1002cd74c` | 1,468 | method | hidden | `MeasExprAssign::DrawMeasExpr(ShapeExprDef const*, TextExpression const*, short, short, int, bool, int, int, int, double, double, unsigned short, short, EGraphicsPath*, int, double, int, int, int, int, ObjectPosition*, short, EOBJID*) const` | — | 1. `ShapeExprDef const*`<br>2. `TextExpression const*`<br>3. `short`<br>4. `short`<br>5. `int`<br>6. `bool`<br>7. `int`<br>8. `int`<br>9. `int`<br>10. `double`<br>11. `double`<br>12. `unsigned short`<br>13. `short`<br>14. `EGraphicsPath*`<br>15. `int`<br>16. `double`<br>17. `int`<br>18. `int`<br>19. `int`<br>20. `int`<br>21. `ObjectPosition*`<br>22. `short`<br>23. `EOBJID*`<br>qualifier `const` |
-| `0x1002cdd08` | 108 | constructor | hidden | `FinaleCalcXPosFromLeftEdgeTest::FinaleCalcXPosFromLeftEdgeTest()` | none (constructor) | none |
-| `0x1002cdd74` | 108 | constructor | hidden | `FinaleCalcXPosFromStartOfTimeSigTest::FinaleCalcXPosFromStartOfTimeSigTest()` | none (constructor) | none |
-| `0x1002cdde0` | 108 | constructor | hidden | `FinaleCalcXPosFromAfterClefKeyTimeTest::FinaleCalcXPosFromAfterClefKeyTimeTest()` | none (constructor) | none |
-| `0x1002cde4c` | 108 | constructor | hidden | `FinaleCalcXPosFromBarlineCenterTest::FinaleCalcXPosFromBarlineCenterTest()` | none (constructor) | none |
-| `0x1002cdeb8` | 108 | constructor | hidden | `FinaleCalcXPosFromMusicCenterTest::FinaleCalcXPosFromMusicCenterTest()` | none (constructor) | none |
-| `0x1002cdf24` | 108 | constructor | hidden | `FinaleCalcXPosFromRightEdgeTest::FinaleCalcXPosFromRightEdgeTest()` | none (constructor) | none |
-| `0x1002cdf90` | 108 | constructor | hidden | `FinaleCalcXPosFromStartOfMusicOrManualTest::FinaleCalcXPosFromStartOfMusicOrManualTest()` | none (constructor) | none |
-| `0x1002cdffc` | 108 | constructor | hidden | `FinaleCalcYPos_AboveStaffTest::FinaleCalcYPos_AboveStaffTest()` | none (constructor) | none |
-| `0x1002ce068` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
-| `0x1002ce078` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
-| `0x1002ce088` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
-| `0x1002ce090` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
-| `0x1002ce098` | 884 | static initializer | file-local | `__GLOBAL__sub_I_DRAWDYNA.CPP` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1002cb860` | 112 | method | hidden | `MeasExprAlign::CalcExpressionXPos(edraw::IMTRACKER const&, FinVector<edraw::ENTREPORT> const&) const` | — | 1. `edraw::IMTRACKER const&`<br>2. `FinVector<edraw::ENTREPORT> const&`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:153` |
+| `0x1002cb8d0` | 1,176 | method | hidden | `MeasExprAlign::CalcExpressionXPos(int, int, double, int, short, int, FinVector<edraw::ENTREPORT> const&) const` | — | 1. `int`<br>2. `int`<br>3. `double`<br>4. `int`<br>5. `short`<br>6. `int`<br>7. `FinVector<edraw::ENTREPORT> const&`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:153` |
+| `0x1002cbd68` | 416 | method | hidden | `FinaleCalcXPosFromLeftEdgeTest::run(TestResult&)` | — | 1. `TestResult&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:153` |
+| `0x1002cbf08` | 1,100 | method | hidden | `FinaleCalcXPosFromStartOfTimeSigTest::run(TestResult&)` | — | 1. `TestResult&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:153` |
+| `0x1002cc354` | 660 | method | hidden | `FinaleCalcXPosFromAfterClefKeyTimeTest::run(TestResult&)` | — | 1. `TestResult&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:153` |
+| `0x1002cc5e8` | 424 | method | hidden | `FinaleCalcXPosFromBarlineCenterTest::run(TestResult&)` | — | 1. `TestResult&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:153` |
+| `0x1002cc790` | 752 | method | hidden | `FinaleCalcXPosFromMusicCenterTest::run(TestResult&)` | — | 1. `TestResult&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:153` |
+| `0x1002cca80` | 424 | method | hidden | `FinaleCalcXPosFromRightEdgeTest::run(TestResult&)` | — | 1. `TestResult&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:153` |
+| `0x1002ccc28` | 728 | method | hidden | `FinaleCalcXPosFromStartOfMusicOrManualTest::run(TestResult&)` | — | 1. `TestResult&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:153` |
+| `0x1002ccf00` | 956 | method | hidden | `MeasExprAlign::CalcExpressionYPos(short, short, int, int, FinVector<edraw::ENTREPORT> const&) const` | — | 1. `short`<br>2. `short`<br>3. `int`<br>4. `int`<br>5. `FinVector<edraw::ENTREPORT> const&`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:153` |
+| `0x1002cd2bc` | 1,132 | method | hidden | `FinaleCalcYPos_AboveStaffTest::run(TestResult&)` | — | 1. `TestResult&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:153` |
+| `0x1002cd728` | 36 | method | hidden | `MeasExprAlign::IsEDUBased() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:153` |
+| `0x1002cd74c` | 1,468 | method | hidden | `MeasExprAssign::DrawMeasExpr(ShapeExprDef const*, TextExpression const*, short, short, int, bool, int, int, int, double, double, unsigned short, short, EGraphicsPath*, int, double, int, int, int, int, ObjectPosition*, short, EOBJID*) const` | — | 1. `ShapeExprDef const*`<br>2. `TextExpression const*`<br>3. `short`<br>4. `short`<br>5. `int`<br>6. `bool`<br>7. `int`<br>8. `int`<br>9. `int`<br>10. `double`<br>11. `double`<br>12. `unsigned short`<br>13. `short`<br>14. `EGraphicsPath*`<br>15. `int`<br>16. `double`<br>17. `int`<br>18. `int`<br>19. `int`<br>20. `int`<br>21. `ObjectPosition*`<br>22. `short`<br>23. `EOBJID*`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:153` |
+| `0x1002cdd08` | 108 | constructor | hidden | `FinaleCalcXPosFromLeftEdgeTest::FinaleCalcXPosFromLeftEdgeTest()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:153` |
+| `0x1002cdd74` | 108 | constructor | hidden | `FinaleCalcXPosFromStartOfTimeSigTest::FinaleCalcXPosFromStartOfTimeSigTest()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:153` |
+| `0x1002cdde0` | 108 | constructor | hidden | `FinaleCalcXPosFromAfterClefKeyTimeTest::FinaleCalcXPosFromAfterClefKeyTimeTest()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:153` |
+| `0x1002cde4c` | 108 | constructor | hidden | `FinaleCalcXPosFromBarlineCenterTest::FinaleCalcXPosFromBarlineCenterTest()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:153` |
+| `0x1002cdeb8` | 108 | constructor | hidden | `FinaleCalcXPosFromMusicCenterTest::FinaleCalcXPosFromMusicCenterTest()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:153` |
+| `0x1002cdf24` | 108 | constructor | hidden | `FinaleCalcXPosFromRightEdgeTest::FinaleCalcXPosFromRightEdgeTest()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:153` |
+| `0x1002cdf90` | 108 | constructor | hidden | `FinaleCalcXPosFromStartOfMusicOrManualTest::FinaleCalcXPosFromStartOfMusicOrManualTest()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:153` |
+| `0x1002cdffc` | 108 | constructor | hidden | `FinaleCalcYPos_AboveStaffTest::FinaleCalcYPos_AboveStaffTest()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:153` |
+| `0x1002ce068` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:153` |
+| `0x1002ce078` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:153` |
+| `0x1002ce088` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:153` |
+| `0x1002ce090` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:153` |
+| `0x1002ce098` | 884 | static initializer | file-local | `__GLOBAL__sub_I_DRAWDYNA.CPP` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:153` |
 
 ## Cold parts at the end of the code
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol and parent function |
-| --- | ---: | --- | --- | --- |
-| `0x100b0c4dc` | 36 | cold clone | file-local | `MeasExprAlign::CalcExpressionXPos(int, int, double, int, short, int, FinVector<edraw::ENTREPORT> const&) const (.cold.1)`<br>part of `0x1002cb8d0` |
-| `0x100b0c500` | 36 | cold clone | file-local | `FinaleCalcXPosFromStartOfTimeSigTest::run(TestResult&) (.cold.1)`<br>part of `0x1002cbf08` |
-| `0x100b0c524` | 36 | cold clone | file-local | `FinaleCalcXPosFromStartOfTimeSigTest::run(TestResult&) (.cold.2)`<br>part of `0x1002cbf08` |
-| `0x100b0c548` | 36 | cold clone | file-local | `FinaleCalcXPosFromMusicCenterTest::run(TestResult&) (.cold.1)`<br>part of `0x1002cc790` |
-| `0x100b0c56c` | 36 | cold clone | file-local | `FinaleCalcXPosFromStartOfMusicOrManualTest::run(TestResult&) (.cold.1)`<br>part of `0x1002ccc28` |
-| `0x100b0c590` | 36 | cold clone | file-local | `FinaleCalcYPos_AboveStaffTest::run(TestResult&) (.cold.1)`<br>part of `0x1002cd2bc` |
+| Address | Size | Type | Linkage | Symbol and parent function | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100b0c4dc` | 36 | cold clone | file-local | `MeasExprAlign::CalcExpressionXPos(int, int, double, int, short, int, FinVector<edraw::ENTREPORT> const&) const (.cold.1)`<br>part of `0x1002cb8d0` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1002cb8d0; range-inference:153` |
+| `0x100b0c500` | 36 | cold clone | file-local | `FinaleCalcXPosFromStartOfTimeSigTest::run(TestResult&) (.cold.1)`<br>part of `0x1002cbf08` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1002cbf08; range-inference:153` |
+| `0x100b0c524` | 36 | cold clone | file-local | `FinaleCalcXPosFromStartOfTimeSigTest::run(TestResult&) (.cold.2)`<br>part of `0x1002cbf08` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1002cbf08; range-inference:153` |
+| `0x100b0c548` | 36 | cold clone | file-local | `FinaleCalcXPosFromMusicCenterTest::run(TestResult&) (.cold.1)`<br>part of `0x1002cc790` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1002cc790; range-inference:153` |
+| `0x100b0c56c` | 36 | cold clone | file-local | `FinaleCalcXPosFromStartOfMusicOrManualTest::run(TestResult&) (.cold.1)`<br>part of `0x1002ccc28` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1002ccc28; range-inference:153` |
+| `0x100b0c590` | 36 | cold clone | file-local | `FinaleCalcYPos_AboveStaffTest::run(TestResult&) (.cold.1)`<br>part of `0x1002cd2bc` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1002cd2bc; range-inference:153` |
 
 ## Data in binary order
 

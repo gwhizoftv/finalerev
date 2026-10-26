@@ -1,5 +1,7 @@
 # HP_DataFetcher_Artic.cpp
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 408 of 635 · previous: [RepeatEndingTextMarkup.cpp](407-RepeatEndingTextMarkup.cpp.md) · next: [EFontManager.cpp](409-EFontManager.cpp.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 23 (23 names) |
 | Static initializer | `__GLOBAL__sub_I_HP_DataFetcher_Artic.cpp` at `0x1006df708`, 1,308 bytes |
 | Types | static initializer 1, constructor 2, destructor 2, method 13, C function 1, library 4 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 23 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 21, file-local 2 |
 | Main owners | `humanplayback::HP_DataFetcher_Artic` 17, `std::__1::__shared_ptr_emplace<humanplayback::HP_DataFetcher_Fonts, std::__1::allocator<humanplayback::HP_DataFetcher_Fonts>>` 2, `std::__1::__shared_ptr_emplace<humanplayback::HP_DataFetcher_Shape, std::__1::allocator<humanplayback::HP_DataFetcher_Shape>>` 2, (unqualified) 2 |
 | Cold parts at the end of the code | 0 (0 bytes) |
@@ -22,31 +26,31 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x1006ddce4` | 192 | constructor | hidden | `humanplayback::HP_DataFetcher_Artic::HP_DataFetcher_Artic(humanplayback::ScoreCanvas*)` | none (constructor) | 1. `humanplayback::ScoreCanvas*` |
-| `0x1006ddda4` | 4 | constructor | hidden | `humanplayback::HP_DataFetcher_Artic::HP_DataFetcher_Artic(humanplayback::ScoreCanvas*)` | none (constructor) | 1. `humanplayback::ScoreCanvas*` |
-| `0x1006ddda8` | 2,004 | method | hidden | `humanplayback::HP_DataFetcher_Artic::FetchArticulation(humanplayback::InfoNote&)` | — | 1. `humanplayback::InfoNote&` |
-| `0x1006de57c` | 168 | method | hidden | `humanplayback::HP_DataFetcher_Artic::ProcessShapeArticulationForTrills(short, HPFontID&)` | — | 1. `short`<br>2. `HPFontID&` |
-| `0x1006de624` | 436 | method | hidden | `humanplayback::HP_DataFetcher_Artic::ProcessShapeArticulation(double, HPFontID&)` | — | 1. `double`<br>2. `HPFontID&` |
-| `0x1006de7d8` | 76 | method | hidden | `humanplayback::HP_DataFetcher_Artic::SetupNotePlaybackForArticulation(eedit::ArticDefEdit const&, humanplayback::InfoNote&)` | — | 1. `eedit::ArticDefEdit const&`<br>2. `humanplayback::InfoNote&` |
-| `0x1006de824` | 1,176 | method | hidden | `humanplayback::HP_DataFetcher_Artic::SetupArticulationForSMuFLFont(humanplayback::InfoNote&, short, unsigned int, short, short, bool, bool)` | — | 1. `humanplayback::InfoNote&`<br>2. `short`<br>3. `unsigned int`<br>4. `short`<br>5. `short`<br>6. `bool`<br>7. `bool` |
-| `0x1006decbc` | 176 | method | hidden | `humanplayback::HP_DataFetcher_Artic::SetupDynamicForMaestroArticulation(unsigned int, HPFontID&)` | — | 1. `unsigned int`<br>2. `HPFontID&` |
-| `0x1006ded6c` | 244 | method | hidden | `humanplayback::HP_DataFetcher_Artic::SetupArticulationForJazzFont(humanplayback::InfoNote&, short, short)` | — | 1. `humanplayback::InfoNote&`<br>2. `short`<br>3. `short` |
-| `0x1006dee60` | 128 | method | hidden | `humanplayback::HP_DataFetcher_Artic::SetupArticulationForNovExtraFont(humanplayback::InfoNote&, short, unsigned int)` | — | 1. `humanplayback::InfoNote&`<br>2. `short`<br>3. `unsigned int` |
-| `0x1006deee0` | 248 | method | hidden | `humanplayback::HP_DataFetcher_Artic::SetupArticulationForArticFont(humanplayback::InfoNote&, short, unsigned int, HPFontID&)` | — | 1. `humanplayback::InfoNote&`<br>2. `short`<br>3. `unsigned int`<br>4. `HPFontID&` |
-| `0x1006defd8` | 140 | method | hidden | `humanplayback::HP_DataFetcher_Artic::SetupArticulationForEngraverFontSet(humanplayback::InfoNote&, short, unsigned int, HPFontID&)` | — | 1. `humanplayback::InfoNote&`<br>2. `short`<br>3. `unsigned int`<br>4. `HPFontID&` |
-| `0x1006df064` | 140 | method | hidden | `humanplayback::HP_DataFetcher_Artic::SetupArticulationForEngraverFontExtras(humanplayback::InfoNote&, short, unsigned int)` | — | 1. `humanplayback::InfoNote&`<br>2. `short`<br>3. `unsigned int` |
-| `0x1006df0f0` | 396 | method | hidden | `humanplayback::HP_DataFetcher_Artic::SetupArticulationForUnknownFont(humanplayback::InfoNote&, short, unsigned int, short, bool, bool)` | — | 1. `humanplayback::InfoNote&`<br>2. `short`<br>3. `unsigned int`<br>4. `short`<br>5. `bool`<br>6. `bool` |
-| `0x1006df27c` | 868 | method | hidden | `humanplayback::HP_DataFetcher_Artic::ProcessShapeArticulationForTrills(short, HPFontID&, short&)` | — | 1. `short`<br>2. `HPFontID&`<br>3. `short&` |
-| `0x1006df5e0` | 64 | destructor | hidden | `humanplayback::HP_DataFetcher_Artic::~HP_DataFetcher_Artic()` | none (destructor) | none |
-| `0x1006df620` | 64 | destructor | hidden | `humanplayback::HP_DataFetcher_Artic::~HP_DataFetcher_Artic()` | none (destructor) | none |
-| `0x1006df660` | 20 | library | hidden | `std::__1::__shared_ptr_emplace<humanplayback::HP_DataFetcher_Fonts, std::__1::allocator<humanplayback::HP_DataFetcher_Fonts>>::~__shared_ptr_emplace()` | — | none |
-| `0x1006df674` | 36 | library | hidden | `std::__1::__shared_ptr_emplace<humanplayback::HP_DataFetcher_Fonts, std::__1::allocator<humanplayback::HP_DataFetcher_Fonts>>::~__shared_ptr_emplace()` | — | none |
-| `0x1006df698` | 20 | library | hidden | `std::__1::__shared_ptr_emplace<humanplayback::HP_DataFetcher_Shape, std::__1::allocator<humanplayback::HP_DataFetcher_Shape>>::~__shared_ptr_emplace()` | — | none |
-| `0x1006df6ac` | 36 | library | hidden | `std::__1::__shared_ptr_emplace<humanplayback::HP_DataFetcher_Shape, std::__1::allocator<humanplayback::HP_DataFetcher_Shape>>::~__shared_ptr_emplace()` | — | none |
-| `0x1006df6d0` | 56 | C function | file-local | `___cxx_global_array_dtor` | — | — |
-| `0x1006df708` | 1,308 | static initializer | file-local | `__GLOBAL__sub_I_HP_DataFetcher_Artic.cpp` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1006ddce4` | 192 | constructor | hidden | `humanplayback::HP_DataFetcher_Artic::HP_DataFetcher_Artic(humanplayback::ScoreCanvas*)` | none (constructor) | 1. `humanplayback::ScoreCanvas*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:408` |
+| `0x1006ddda4` | 4 | constructor | hidden | `humanplayback::HP_DataFetcher_Artic::HP_DataFetcher_Artic(humanplayback::ScoreCanvas*)` | none (constructor) | 1. `humanplayback::ScoreCanvas*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:408` |
+| `0x1006ddda8` | 2,004 | method | hidden | `humanplayback::HP_DataFetcher_Artic::FetchArticulation(humanplayback::InfoNote&)` | — | 1. `humanplayback::InfoNote&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:408` |
+| `0x1006de57c` | 168 | method | hidden | `humanplayback::HP_DataFetcher_Artic::ProcessShapeArticulationForTrills(short, HPFontID&)` | — | 1. `short`<br>2. `HPFontID&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:408` |
+| `0x1006de624` | 436 | method | hidden | `humanplayback::HP_DataFetcher_Artic::ProcessShapeArticulation(double, HPFontID&)` | — | 1. `double`<br>2. `HPFontID&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:408` |
+| `0x1006de7d8` | 76 | method | hidden | `humanplayback::HP_DataFetcher_Artic::SetupNotePlaybackForArticulation(eedit::ArticDefEdit const&, humanplayback::InfoNote&)` | — | 1. `eedit::ArticDefEdit const&`<br>2. `humanplayback::InfoNote&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:408` |
+| `0x1006de824` | 1,176 | method | hidden | `humanplayback::HP_DataFetcher_Artic::SetupArticulationForSMuFLFont(humanplayback::InfoNote&, short, unsigned int, short, short, bool, bool)` | — | 1. `humanplayback::InfoNote&`<br>2. `short`<br>3. `unsigned int`<br>4. `short`<br>5. `short`<br>6. `bool`<br>7. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:408` |
+| `0x1006decbc` | 176 | method | hidden | `humanplayback::HP_DataFetcher_Artic::SetupDynamicForMaestroArticulation(unsigned int, HPFontID&)` | — | 1. `unsigned int`<br>2. `HPFontID&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:408` |
+| `0x1006ded6c` | 244 | method | hidden | `humanplayback::HP_DataFetcher_Artic::SetupArticulationForJazzFont(humanplayback::InfoNote&, short, short)` | — | 1. `humanplayback::InfoNote&`<br>2. `short`<br>3. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:408` |
+| `0x1006dee60` | 128 | method | hidden | `humanplayback::HP_DataFetcher_Artic::SetupArticulationForNovExtraFont(humanplayback::InfoNote&, short, unsigned int)` | — | 1. `humanplayback::InfoNote&`<br>2. `short`<br>3. `unsigned int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:408` |
+| `0x1006deee0` | 248 | method | hidden | `humanplayback::HP_DataFetcher_Artic::SetupArticulationForArticFont(humanplayback::InfoNote&, short, unsigned int, HPFontID&)` | — | 1. `humanplayback::InfoNote&`<br>2. `short`<br>3. `unsigned int`<br>4. `HPFontID&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:408` |
+| `0x1006defd8` | 140 | method | hidden | `humanplayback::HP_DataFetcher_Artic::SetupArticulationForEngraverFontSet(humanplayback::InfoNote&, short, unsigned int, HPFontID&)` | — | 1. `humanplayback::InfoNote&`<br>2. `short`<br>3. `unsigned int`<br>4. `HPFontID&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:408` |
+| `0x1006df064` | 140 | method | hidden | `humanplayback::HP_DataFetcher_Artic::SetupArticulationForEngraverFontExtras(humanplayback::InfoNote&, short, unsigned int)` | — | 1. `humanplayback::InfoNote&`<br>2. `short`<br>3. `unsigned int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:408` |
+| `0x1006df0f0` | 396 | method | hidden | `humanplayback::HP_DataFetcher_Artic::SetupArticulationForUnknownFont(humanplayback::InfoNote&, short, unsigned int, short, bool, bool)` | — | 1. `humanplayback::InfoNote&`<br>2. `short`<br>3. `unsigned int`<br>4. `short`<br>5. `bool`<br>6. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:408` |
+| `0x1006df27c` | 868 | method | hidden | `humanplayback::HP_DataFetcher_Artic::ProcessShapeArticulationForTrills(short, HPFontID&, short&)` | — | 1. `short`<br>2. `HPFontID&`<br>3. `short&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:408` |
+| `0x1006df5e0` | 64 | destructor | hidden | `humanplayback::HP_DataFetcher_Artic::~HP_DataFetcher_Artic()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:408` |
+| `0x1006df620` | 64 | destructor | hidden | `humanplayback::HP_DataFetcher_Artic::~HP_DataFetcher_Artic()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:408` |
+| `0x1006df660` | 20 | library | hidden | `std::__1::__shared_ptr_emplace<humanplayback::HP_DataFetcher_Fonts, std::__1::allocator<humanplayback::HP_DataFetcher_Fonts>>::~__shared_ptr_emplace()` | — | none | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1006df674` | 36 | library | hidden | `std::__1::__shared_ptr_emplace<humanplayback::HP_DataFetcher_Fonts, std::__1::allocator<humanplayback::HP_DataFetcher_Fonts>>::~__shared_ptr_emplace()` | — | none | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1006df698` | 20 | library | hidden | `std::__1::__shared_ptr_emplace<humanplayback::HP_DataFetcher_Shape, std::__1::allocator<humanplayback::HP_DataFetcher_Shape>>::~__shared_ptr_emplace()` | — | none | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1006df6ac` | 36 | library | hidden | `std::__1::__shared_ptr_emplace<humanplayback::HP_DataFetcher_Shape, std::__1::allocator<humanplayback::HP_DataFetcher_Shape>>::~__shared_ptr_emplace()` | — | none | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1006df6d0` | 56 | C function | file-local | `___cxx_global_array_dtor` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:408` |
+| `0x1006df708` | 1,308 | static initializer | file-local | `__GLOBAL__sub_I_HP_DataFetcher_Artic.cpp` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:408` |
 
 ## Data in binary order
 

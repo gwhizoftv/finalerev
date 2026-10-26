@@ -1,10 +1,14 @@
 # `MeasSpecPartData`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 10 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 8 bytes (exact) | `std::vector<MeasSpecPartData>` holds `SIZE_MAX / 8` |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -38,18 +42,18 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100158c44` | `MeasSpecPartData::PopulateFromMarkup(MarkupElement const&, MSPEC const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x10015985c` | `MeasSpecPartData::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, MarkupElement&, MSPEC const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x100159a48` | `MeasSpecPartData::GetMeasSpecPartDataSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x100159a8c` | `MeasSpecPartData::SetWidth(MeasSpecPartData&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x100159ab8` | `MeasSpecPartData::SetPosMode(MeasSpecPartData&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x100159b1c` | `MeasSpecPartData::SetPageBreak(MeasSpecPartData&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x100159b3c` | `MeasSpecPartData::SetFrontSpaceExtra(MeasSpecPartData&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x100159b68` | `MeasSpecPartData::SetBackSpaceExtra(MeasSpecPartData&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x100159b94` | `MeasSpecPartData::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) |
-| `0x100437540` | `MeasSpecPartData::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [248](../../../source-files/248-DrumLibNameMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100158c44` | `MeasSpecPartData::PopulateFromMarkup(MarkupElement const&, MSPEC const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x10015985c` | `MeasSpecPartData::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, MarkupElement&, MSPEC const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x100159a48` | `MeasSpecPartData::GetMeasSpecPartDataSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x100159a8c` | `MeasSpecPartData::SetWidth(MeasSpecPartData&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x100159ab8` | `MeasSpecPartData::SetPosMode(MeasSpecPartData&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x100159b1c` | `MeasSpecPartData::SetPageBreak(MeasSpecPartData&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x100159b3c` | `MeasSpecPartData::SetFrontSpaceExtra(MeasSpecPartData&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x100159b68` | `MeasSpecPartData::SetBackSpaceExtra(MeasSpecPartData&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x100159b94` | `MeasSpecPartData::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [76](../../../source-files/076-MeasSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:76` |
+| `0x100437540` | `MeasSpecPartData::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [248](../../../source-files/248-DrumLibNameMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:248` |
 
 ## Static members
 

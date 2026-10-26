@@ -1,10 +1,14 @@
 # `ftool::lyric_tool::LyricExtDragger`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | destructor 3, method 3, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 332 bytes | |
 | Polymorphic | yes: vtable `0x1028f1438`, 13 slots in its first group | decoded vtable |
 | Base classes | `FinObjectDragger` (public) | typeinfo |
@@ -48,13 +52,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10057027c` | `ftool::lyric_tool::LyricExtDragger::~LyricExtDragger()` | destructor | none | none | [313](../../source-files/313-LyricMouse.cpp.md) |
-| `0x1005702cc` | `ftool::lyric_tool::LyricExtDragger::LyricExtDragger(FinVector<EOBJID> const&)` | constructor | none | `a1` **slots** | [313](../../source-files/313-LyricMouse.cpp.md) |
-| `0x100570340` | `ftool::lyric_tool::LyricExtDragger::UpdateStartDrag()` | method | `unknown_return_t` **slot** | none | [313](../../source-files/313-LyricMouse.cpp.md) |
-| `0x1005703b0` | `ftool::lyric_tool::LyricExtDragger::UpdateEndDrag()` | method | `unknown_return_t` **slot** | none | [313](../../source-files/313-LyricMouse.cpp.md) |
-| `0x100570404` | `ftool::lyric_tool::LyricExtDragger::UpdateTrackMouseCallback()` | method | `unknown_return_t` **slot** | none | [313](../../source-files/313-LyricMouse.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10057027c` | `ftool::lyric_tool::LyricExtDragger::~LyricExtDragger()` | destructor | none | none | [313](../../source-files/313-LyricMouse.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:313` |
+| `0x1005702cc` | `ftool::lyric_tool::LyricExtDragger::LyricExtDragger(FinVector<EOBJID> const&)` | constructor | none | `a1` **slots** | [313](../../source-files/313-LyricMouse.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:313` |
+| `0x100570340` | `ftool::lyric_tool::LyricExtDragger::UpdateStartDrag()` | method | `unknown_return_t` **slot** | none | [313](../../source-files/313-LyricMouse.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:313` |
+| `0x1005703b0` | `ftool::lyric_tool::LyricExtDragger::UpdateEndDrag()` | method | `unknown_return_t` **slot** | none | [313](../../source-files/313-LyricMouse.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:313` |
+| `0x100570404` | `ftool::lyric_tool::LyricExtDragger::UpdateTrackMouseCallback()` | method | `unknown_return_t` **slot** | none | [313](../../source-files/313-LyricMouse.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:313` |
 
 <a id="header"></a>
 

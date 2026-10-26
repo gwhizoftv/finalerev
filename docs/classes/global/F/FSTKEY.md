@@ -1,10 +1,14 @@
 # `FSTKEY`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 9 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -18,17 +22,17 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1006f5f80` | `FSTKEY::GetFSTKeySetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [414](../../../source-files/414-FSTKeyMarkup.cpp.md) |
-| `0x1006f5fc4` | `FSTKEY::SetTcent(short*, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [414](../../../source-files/414-FSTKeyMarkup.cpp.md) |
-| `0x1006f600c` | `FSTKEY::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [414](../../../source-files/414-FSTKeyMarkup.cpp.md) |
-| `0x1006f60e8` | `FSTKEY::CreateFlatsFSTKey(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [414](../../../source-files/414-FSTKeyMarkup.cpp.md) |
-| `0x1006f6188` | `FSTKEY::CreateFSTKey(short, MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [414](../../../source-files/414-FSTKeyMarkup.cpp.md) |
-| `0x1006f6284` | `FSTKEY::CreateSharpsFSTKey(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [414](../../../source-files/414-FSTKeyMarkup.cpp.md) |
-| `0x1006f6324` | `FSTKEY::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [414](../../../source-files/414-FSTKeyMarkup.cpp.md) |
-| `0x1006f6360` | `FSTKEY::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, unsigned short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [414](../../../source-files/414-FSTKeyMarkup.cpp.md) |
-| `0x1006f64f0` | `FSTKEY::GetMarkupTextForInci(MarkupElement&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [414](../../../source-files/414-FSTKeyMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1006f5f80` | `FSTKEY::GetFSTKeySetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [414](../../../source-files/414-FSTKeyMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:414` |
+| `0x1006f5fc4` | `FSTKEY::SetTcent(short*, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [414](../../../source-files/414-FSTKeyMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:414` |
+| `0x1006f600c` | `FSTKEY::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [414](../../../source-files/414-FSTKeyMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:414` |
+| `0x1006f60e8` | `FSTKEY::CreateFlatsFSTKey(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [414](../../../source-files/414-FSTKeyMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:414` |
+| `0x1006f6188` | `FSTKEY::CreateFSTKey(short, MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [414](../../../source-files/414-FSTKeyMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:414` |
+| `0x1006f6284` | `FSTKEY::CreateSharpsFSTKey(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [414](../../../source-files/414-FSTKeyMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:414` |
+| `0x1006f6324` | `FSTKEY::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [414](../../../source-files/414-FSTKeyMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:414` |
+| `0x1006f6360` | `FSTKEY::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, unsigned short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [414](../../../source-files/414-FSTKeyMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:414` |
+| `0x1006f64f0` | `FSTKEY::GetMarkupTextForInci(MarkupElement&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [414](../../../source-files/414-FSTKeyMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:414` |
 
 ## Static members
 

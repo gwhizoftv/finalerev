@@ -1,10 +1,14 @@
 # `OssiaMusic`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 19 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 106 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -39,27 +43,27 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10036f340` | `OssiaMusic::GetMeasurePositioningMode() const` | method | `unknown_return_t` **slot** | none | [204](../../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x10036f428` | `OssiaMusic::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [204](../../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x10036f46c` | `OssiaMusic::SetMeasurePositioningMode(MS_POSMODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [204](../../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x100778474` | `OssiaMusic::GetOssiaMusicSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [452](../../../source-files/452-OssiaMusicMarkup.cpp.md) |
-| `0x1007784b8` | `OssiaMusic::SetPercent(OssiaMusic&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [452](../../../source-files/452-OssiaMusicMarkup.cpp.md) |
-| `0x1007784e4` | `OssiaMusic::SetQinst(OssiaMusic&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [452](../../../source-files/452-OssiaMusicMarkup.cpp.md) |
-| `0x100778510` | `OssiaMusic::SetQmeasure(OssiaMusic&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [452](../../../source-files/452-OssiaMusicMarkup.cpp.md) |
-| `0x10077853c` | `OssiaMusic::SetNegLeftLine(OssiaMusic&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [452](../../../source-files/452-OssiaMusicMarkup.cpp.md) |
-| `0x10077854c` | `OssiaMusic::SetNegKey(OssiaMusic&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [452](../../../source-files/452-OssiaMusicMarkup.cpp.md) |
-| `0x10077855c` | `OssiaMusic::SetNegTime(OssiaMusic&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [452](../../../source-files/452-OssiaMusicMarkup.cpp.md) |
-| `0x10077856c` | `OssiaMusic::SetNegDynamic(OssiaMusic&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [452](../../../source-files/452-OssiaMusicMarkup.cpp.md) |
-| `0x10077857c` | `OssiaMusic::SetNegStaff(OssiaMusic&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [452](../../../source-files/452-OssiaMusicMarkup.cpp.md) |
-| `0x10077858c` | `OssiaMusic::SetNegRepeat(OssiaMusic&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [452](../../../source-files/452-OssiaMusicMarkup.cpp.md) |
-| `0x10077859c` | `OssiaMusic::SetNegClef(OssiaMusic&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [452](../../../source-files/452-OssiaMusicMarkup.cpp.md) |
-| `0x1007785ac` | `OssiaMusic::SetPosMode(OssiaMusic&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [452](../../../source-files/452-OssiaMusicMarkup.cpp.md) |
-| `0x10077860c` | `OssiaMusic::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [452](../../../source-files/452-OssiaMusicMarkup.cpp.md) |
-| `0x100778a3c` | `OssiaMusic::CreateOssiaMusic(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [452](../../../source-files/452-OssiaMusicMarkup.cpp.md) |
-| `0x100778b48` | `OssiaMusic::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [452](../../../source-files/452-OssiaMusicMarkup.cpp.md) |
-| `0x100778ba0` | `OssiaMusic::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [452](../../../source-files/452-OssiaMusicMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10036f340` | `OssiaMusic::GetMeasurePositioningMode() const` | method | `unknown_return_t` **slot** | none | [204](../../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036f428` | `OssiaMusic::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [204](../../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036f46c` | `OssiaMusic::SetMeasurePositioningMode(MS_POSMODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [204](../../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x100778474` | `OssiaMusic::GetOssiaMusicSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [452](../../../source-files/452-OssiaMusicMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:452` |
+| `0x1007784b8` | `OssiaMusic::SetPercent(OssiaMusic&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [452](../../../source-files/452-OssiaMusicMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:452` |
+| `0x1007784e4` | `OssiaMusic::SetQinst(OssiaMusic&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [452](../../../source-files/452-OssiaMusicMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:452` |
+| `0x100778510` | `OssiaMusic::SetQmeasure(OssiaMusic&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [452](../../../source-files/452-OssiaMusicMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:452` |
+| `0x10077853c` | `OssiaMusic::SetNegLeftLine(OssiaMusic&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [452](../../../source-files/452-OssiaMusicMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:452` |
+| `0x10077854c` | `OssiaMusic::SetNegKey(OssiaMusic&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [452](../../../source-files/452-OssiaMusicMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:452` |
+| `0x10077855c` | `OssiaMusic::SetNegTime(OssiaMusic&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [452](../../../source-files/452-OssiaMusicMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:452` |
+| `0x10077856c` | `OssiaMusic::SetNegDynamic(OssiaMusic&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [452](../../../source-files/452-OssiaMusicMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:452` |
+| `0x10077857c` | `OssiaMusic::SetNegStaff(OssiaMusic&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [452](../../../source-files/452-OssiaMusicMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:452` |
+| `0x10077858c` | `OssiaMusic::SetNegRepeat(OssiaMusic&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [452](../../../source-files/452-OssiaMusicMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:452` |
+| `0x10077859c` | `OssiaMusic::SetNegClef(OssiaMusic&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [452](../../../source-files/452-OssiaMusicMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:452` |
+| `0x1007785ac` | `OssiaMusic::SetPosMode(OssiaMusic&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [452](../../../source-files/452-OssiaMusicMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:452` |
+| `0x10077860c` | `OssiaMusic::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [452](../../../source-files/452-OssiaMusicMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:452` |
+| `0x100778a3c` | `OssiaMusic::CreateOssiaMusic(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [452](../../../source-files/452-OssiaMusicMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:452` |
+| `0x100778b48` | `OssiaMusic::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [452](../../../source-files/452-OssiaMusicMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:452` |
+| `0x100778ba0` | `OssiaMusic::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [452](../../../source-files/452-OssiaMusicMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:452` |
 
 ## Static members
 

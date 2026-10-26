@@ -1,10 +1,14 @@
 # `edlg::BRACKETSTUFF`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 10 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 56 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -32,18 +36,18 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1002e7750` | `edlg::BRACKETSTUFF::BracketBoxProc(EDLG, unsigned int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [159](../../source-files/159-CHRDPROC.CPP.md) |
-| `0x1002e7998` | `edlg::BRACKETSTUFF::InitBracketDlg(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [159](../../source-files/159-CHRDPROC.CPP.md) |
-| `0x1002e7b34` | `edlg::BRACKETSTUFF::ExtractBracketSettings()` | method | `unknown_return_t` **slot** | none | [159](../../source-files/159-CHRDPROC.CPP.md) |
-| `0x1002e7c58` | `edlg::BRACKETSTUFF::AddBracket()` | method | `unknown_return_t` **slot** | none | [159](../../source-files/159-CHRDPROC.CPP.md) |
-| `0x1002e7d34` | `edlg::BRACKETSTUFF::DeleteBracket()` | method | `unknown_return_t` **slot** | none | [159](../../source-files/159-CHRDPROC.CPP.md) |
-| `0x1002e7e68` | `edlg::BRACKETSTUFF::DoBracketNumberText()` | method | `unknown_return_t` **slot** | none | [159](../../source-files/159-CHRDPROC.CPP.md) |
-| `0x1002e7f2c` | `edlg::BRACKETSTUFF::InstallBracketSettings()` | method | `unknown_return_t` **slot** | none | [159](../../source-files/159-CHRDPROC.CPP.md) |
-| `0x1002e8080` | `edlg::BRACKETSTUFF::UpdateBracketNum() const` | method | `unknown_return_t` **slot** | none | [159](../../source-files/159-CHRDPROC.CPP.md) |
-| `0x1002e8100` | `edlg::BRACKETSTUFF::InitBracket(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [159](../../source-files/159-CHRDPROC.CPP.md) |
-| `0x1002e81d4` | `edlg::BRACKETSTUFF::CheckDependencies() const` | method | `unknown_return_t` **slot** | none | [159](../../source-files/159-CHRDPROC.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1002e7750` | `edlg::BRACKETSTUFF::BracketBoxProc(EDLG, unsigned int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [159](../../source-files/159-CHRDPROC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:159` |
+| `0x1002e7998` | `edlg::BRACKETSTUFF::InitBracketDlg(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [159](../../source-files/159-CHRDPROC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:159` |
+| `0x1002e7b34` | `edlg::BRACKETSTUFF::ExtractBracketSettings()` | method | `unknown_return_t` **slot** | none | [159](../../source-files/159-CHRDPROC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:159` |
+| `0x1002e7c58` | `edlg::BRACKETSTUFF::AddBracket()` | method | `unknown_return_t` **slot** | none | [159](../../source-files/159-CHRDPROC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:159` |
+| `0x1002e7d34` | `edlg::BRACKETSTUFF::DeleteBracket()` | method | `unknown_return_t` **slot** | none | [159](../../source-files/159-CHRDPROC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:159` |
+| `0x1002e7e68` | `edlg::BRACKETSTUFF::DoBracketNumberText()` | method | `unknown_return_t` **slot** | none | [159](../../source-files/159-CHRDPROC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:159` |
+| `0x1002e7f2c` | `edlg::BRACKETSTUFF::InstallBracketSettings()` | method | `unknown_return_t` **slot** | none | [159](../../source-files/159-CHRDPROC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:159` |
+| `0x1002e8080` | `edlg::BRACKETSTUFF::UpdateBracketNum() const` | method | `unknown_return_t` **slot** | none | [159](../../source-files/159-CHRDPROC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:159` |
+| `0x1002e8100` | `edlg::BRACKETSTUFF::InitBracket(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [159](../../source-files/159-CHRDPROC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:159` |
+| `0x1002e81d4` | `edlg::BRACKETSTUFF::CheckDependencies() const` | method | `unknown_return_t` **slot** | none | [159](../../source-files/159-CHRDPROC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:159` |
 
 <a id="header"></a>
 

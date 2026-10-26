@@ -1,10 +1,14 @@
 # `MixerTrack`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 19, destructor 3 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 468 bytes | |
 | Polymorphic | yes: vtable `0x1028ee060`, 2 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -35,28 +39,28 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1004f3f88` | `MixerTrack::GetMixerTrackControlProperty(ECNTL)` | method | `unknown_return_t` **slot** | `a1` **slots** | [293](../../../source-files/293-Mixer.cpp.md) |
-| `0x1004f4518` | `MixerTrack::InitMidiPatchGroup(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [293](../../../source-files/293-Mixer.cpp.md) |
-| `0x1004f45b8` | `MixerTrack::SetFinPatch(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [293](../../../source-files/293-Mixer.cpp.md) |
-| `0x1004f49b0` | `MixerTrack::SetVol(short, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [293](../../../source-files/293-Mixer.cpp.md) |
-| `0x1004f4c88` | `MixerTrack::SetPan(short, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [293](../../../source-files/293-Mixer.cpp.md) |
-| `0x1004f4d84` | `MixerTrack::SetMute(EMUTE_SETTING, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [293](../../../source-files/293-Mixer.cpp.md) |
-| `0x1004f4f50` | `MixerTrack::SetSolo(ESOLO_SETTING, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [293](../../../source-files/293-Mixer.cpp.md) |
-| `0x1004f50fc` | `MixerTrack::SetRecord(ERECORD_SETTING, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [293](../../../source-files/293-Mixer.cpp.md) |
-| `0x1004f52a0` | `MixerTrack::SetRecordVirtChannel(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [293](../../../source-files/293-Mixer.cpp.md) |
-| `0x1004f53dc` | `MixerTrack::SetData(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [293](../../../source-files/293-Mixer.cpp.md) |
-| `0x1004f5d2c` | `MixerTrack::SetMasterReverbLevel(short, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [293](../../../source-files/293-Mixer.cpp.md) |
-| `0x1004f5df8` | `MixerTrack::SetMasterReverbRoomSize(short, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [293](../../../source-files/293-Mixer.cpp.md) |
-| `0x1004f613c` | `MixerTrack::SetPlayingFlag(bool, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [293](../../../source-files/293-Mixer.cpp.md) |
-| `0x1004f62c0` | `MixerTrack::SetMixerTrackControlProperty(ECNTL, MixerTrack*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [293](../../../source-files/293-Mixer.cpp.md) |
-| `0x1004f6308` | `MixerTrack::~MixerTrack()` | destructor | none | none | [293](../../../source-files/293-Mixer.cpp.md) |
-| `0x1004f63e4` | `MixerTrack::PostCreate()` | method | `unknown_return_t` **slot** | none | [293](../../../source-files/293-Mixer.cpp.md) |
-| `0x1004f68ac` | `MixerTrack::InitReverbRoomSizePopup(EDLG&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [293](../../../source-files/293-Mixer.cpp.md) |
-| `0x1004f6d00` | `MixerTrack::SetMeterViewPlaybackRoute(short, short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [293](../../../source-files/293-Mixer.cpp.md) |
-| `0x1004f6d9c` | `MixerTrack::SetMeterViewStaffIndex(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [293](../../../source-files/293-Mixer.cpp.md) |
-| `0x1004f6e14` | `MixerTrack::SetStaffName(FinUString const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [293](../../../source-files/293-Mixer.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1004f3f88` | `MixerTrack::GetMixerTrackControlProperty(ECNTL)` | method | `unknown_return_t` **slot** | `a1` **slots** | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
+| `0x1004f4518` | `MixerTrack::InitMidiPatchGroup(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
+| `0x1004f45b8` | `MixerTrack::SetFinPatch(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
+| `0x1004f49b0` | `MixerTrack::SetVol(short, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
+| `0x1004f4c88` | `MixerTrack::SetPan(short, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
+| `0x1004f4d84` | `MixerTrack::SetMute(EMUTE_SETTING, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
+| `0x1004f4f50` | `MixerTrack::SetSolo(ESOLO_SETTING, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
+| `0x1004f50fc` | `MixerTrack::SetRecord(ERECORD_SETTING, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
+| `0x1004f52a0` | `MixerTrack::SetRecordVirtChannel(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
+| `0x1004f53dc` | `MixerTrack::SetData(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
+| `0x1004f5d2c` | `MixerTrack::SetMasterReverbLevel(short, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
+| `0x1004f5df8` | `MixerTrack::SetMasterReverbRoomSize(short, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
+| `0x1004f613c` | `MixerTrack::SetPlayingFlag(bool, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
+| `0x1004f62c0` | `MixerTrack::SetMixerTrackControlProperty(ECNTL, MixerTrack*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
+| `0x1004f6308` | `MixerTrack::~MixerTrack()` | destructor | none | none | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
+| `0x1004f63e4` | `MixerTrack::PostCreate()` | method | `unknown_return_t` **slot** | none | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
+| `0x1004f68ac` | `MixerTrack::InitReverbRoomSizePopup(EDLG&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
+| `0x1004f6d00` | `MixerTrack::SetMeterViewPlaybackRoute(short, short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
+| `0x1004f6d9c` | `MixerTrack::SetMeterViewStaffIndex(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
+| `0x1004f6e14` | `MixerTrack::SetStaffName(FinUString const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
 
 <a id="header"></a>
 

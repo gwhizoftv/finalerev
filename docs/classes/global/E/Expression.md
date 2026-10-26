@@ -1,10 +1,14 @@
 # `Expression`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 14, constructor 3, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 24 bytes | |
 | Polymorphic | yes: vtable `0x1028ef3f8`, 2 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -32,25 +36,25 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10050e17c` | `Expression::Expression()` | constructor | none | none | [302](../../../source-files/302-DRAWLINS.CPP.md) |
-| `0x10050e190` | `Expression::Expression(unsigned short, bool, short)` | constructor | none | `a1`, `a2`, `a3` **slots** | [302](../../../source-files/302-DRAWLINS.CPP.md) |
-| `0x10050e22c` | `Expression::~Expression()` | destructor | none | none | [302](../../../source-files/302-DRAWLINS.CPP.md) |
-| `0x10050e2d4` | `Expression::LoadExpression(unsigned short, bool, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [302](../../../source-files/302-DRAWLINS.CPP.md) |
-| `0x10050e3c0` | `Expression::IsTextExpression() const` | method | `unknown_return_t` **slot** | none | [302](../../../source-files/302-DRAWLINS.CPP.md) |
-| `0x10050e3d0` | `Expression::SaveExpression(unsigned short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [302](../../../source-files/302-DRAWLINS.CPP.md) |
-| `0x10050e3ec` | `Expression::UpdateCategoryFonts()` | method | `unknown_return_t` **slot** | none | [302](../../../source-files/302-DRAWLINS.CPP.md) |
-| `0x10050e3fc` | `Expression::GetCategoryID() const` | method | `unknown_return_t` **slot** | none | [302](../../../source-files/302-DRAWLINS.CPP.md) |
-| `0x10050e414` | `Expression::SetCategoryID(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [302](../../../source-files/302-DRAWLINS.CPP.md) |
-| `0x10050e434` | `Expression::SetUseCategoryFonts(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [302](../../../source-files/302-DRAWLINS.CPP.md) |
-| `0x10050e45c` | `Expression::ReplaceFontsWithCategoryFonts(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [302](../../../source-files/302-DRAWLINS.CPP.md) |
-| `0x10050e46c` | `Expression::GetUseCategoryPositioning() const` | method | `unknown_return_t` **slot** | none | [302](../../../source-files/302-DRAWLINS.CPP.md) |
-| `0x10050e488` | `Expression::SetUseCategoryPositioning(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [302](../../../source-files/302-DRAWLINS.CPP.md) |
-| `0x10050e4b0` | `Expression::GetBreakMultimeasureRest() const` | method | `unknown_return_t` **slot** | none | [302](../../../source-files/302-DRAWLINS.CPP.md) |
-| `0x10050e4e0` | `Expression::SetBreakMultimeasureRest(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [302](../../../source-files/302-DRAWLINS.CPP.md) |
-| `0x10050e520` | `Expression::GetMeasExprAlign() const` | method | `unknown_return_t` **slot** | none | [302](../../../source-files/302-DRAWLINS.CPP.md) |
-| `0x10050e538` | `Expression::SetMeasExprAlign(MeasExprAlign const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [302](../../../source-files/302-DRAWLINS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10050e17c` | `Expression::Expression()` | constructor | none | none | [302](../../../source-files/302-DRAWLINS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:302` |
+| `0x10050e190` | `Expression::Expression(unsigned short, bool, short)` | constructor | none | `a1`, `a2`, `a3` **slots** | [302](../../../source-files/302-DRAWLINS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:302` |
+| `0x10050e22c` | `Expression::~Expression()` | destructor | none | none | [302](../../../source-files/302-DRAWLINS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:302` |
+| `0x10050e2d4` | `Expression::LoadExpression(unsigned short, bool, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [302](../../../source-files/302-DRAWLINS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:302` |
+| `0x10050e3c0` | `Expression::IsTextExpression() const` | method | `unknown_return_t` **slot** | none | [302](../../../source-files/302-DRAWLINS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:302` |
+| `0x10050e3d0` | `Expression::SaveExpression(unsigned short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [302](../../../source-files/302-DRAWLINS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:302` |
+| `0x10050e3ec` | `Expression::UpdateCategoryFonts()` | method | `unknown_return_t` **slot** | none | [302](../../../source-files/302-DRAWLINS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:302` |
+| `0x10050e3fc` | `Expression::GetCategoryID() const` | method | `unknown_return_t` **slot** | none | [302](../../../source-files/302-DRAWLINS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:302` |
+| `0x10050e414` | `Expression::SetCategoryID(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [302](../../../source-files/302-DRAWLINS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:302` |
+| `0x10050e434` | `Expression::SetUseCategoryFonts(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [302](../../../source-files/302-DRAWLINS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:302` |
+| `0x10050e45c` | `Expression::ReplaceFontsWithCategoryFonts(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [302](../../../source-files/302-DRAWLINS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:302` |
+| `0x10050e46c` | `Expression::GetUseCategoryPositioning() const` | method | `unknown_return_t` **slot** | none | [302](../../../source-files/302-DRAWLINS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:302` |
+| `0x10050e488` | `Expression::SetUseCategoryPositioning(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [302](../../../source-files/302-DRAWLINS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:302` |
+| `0x10050e4b0` | `Expression::GetBreakMultimeasureRest() const` | method | `unknown_return_t` **slot** | none | [302](../../../source-files/302-DRAWLINS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:302` |
+| `0x10050e4e0` | `Expression::SetBreakMultimeasureRest(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [302](../../../source-files/302-DRAWLINS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:302` |
+| `0x10050e520` | `Expression::GetMeasExprAlign() const` | method | `unknown_return_t` **slot** | none | [302](../../../source-files/302-DRAWLINS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:302` |
+| `0x10050e538` | `Expression::SetMeasExprAlign(MeasExprAlign const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [302](../../../source-files/302-DRAWLINS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:302` |
 
 <a id="header"></a>
 

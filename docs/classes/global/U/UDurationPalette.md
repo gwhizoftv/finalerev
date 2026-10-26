@@ -1,10 +1,14 @@
 # `UDurationPalette`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 38, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 100 bytes | |
 | Polymorphic | yes: vtable `0x102913248`, 2 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -50,47 +54,47 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1003d1674` | `UDurationPalette::LoadButtonImages()` | method | `unknown_return_t` **slot** | none | [223](../../../source-files/223-DURATION.CPP.md) |
-| `0x1003d1798` | `UDurationPalette::Init(EDLG, short, short, std::__1::map<UDurationPalette::PaletteButtonKey, short, std::__1::less<UDurationPalette::PaletteButtonKey>, std::__1::allocator<std::__1::pair<UDurationPalette::PaletteButtonKey const, short>>> const&, std::__1::map<UDurationPalette::PaletteButtonKey, short, std::__1::less<UDurationPalette::PaletteButtonKey>, std::__1::allocator<std::__1::pair<UDurationPalette::PaletteButtonKey const, short>>> const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [223](../../../source-files/223-DURATION.CPP.md) |
-| `0x1003d19b4` | `UDurationPalette::setupPaletteButtons()` | method | `unknown_return_t` **slot** | none | [223](../../../source-files/223-DURATION.CPP.md) |
-| `0x1003d1b24` | `UDurationPalette::InitWithDotButton(EDLG, short, short, short, std::__1::map<UDurationPalette::PaletteButtonKey, short, std::__1::less<UDurationPalette::PaletteButtonKey>, std::__1::allocator<std::__1::pair<UDurationPalette::PaletteButtonKey const, short>>> const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [223](../../../source-files/223-DURATION.CPP.md) |
-| `0x1003d1c44` | `UDurationPalette::PreparePaletteControlArea()` | method | `unknown_return_t` **slot** | none | [223](../../../source-files/223-DURATION.CPP.md) |
-| `0x1003d1cb8` | `UDurationPalette::GetDurationButtonCount() const` | method | `unknown_return_t` **slot** | none | [223](../../../source-files/223-DURATION.CPP.md) |
-| `0x1003d1d24` | `UDurationPalette::GetBoundsRectForLocation(unsigned long, unsigned long)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [223](../../../source-files/223-DURATION.CPP.md) |
-| `0x1003d1d98` | `UDurationPalette::AddPaletteButton(Rect const&, UDurationPalette::PaletteButtonKey)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [223](../../../source-files/223-DURATION.CPP.md) |
-| `0x1003d1eac` | `UDurationPalette::GetBoundsRectForDotButton()` | method | `unknown_return_t` **slot** | none | [223](../../../source-files/223-DURATION.CPP.md) |
-| `0x1003d1fc0` | `UDurationPalette::CalculateButtonWidth()` | method | `unknown_return_t` **slot** | none | [223](../../../source-files/223-DURATION.CPP.md) |
-| `0x1003d202c` | `UDurationPalette::CalculateButtonHeight()` | method | `unknown_return_t` **slot** | none | [223](../../../source-files/223-DURATION.CPP.md) |
-| `0x1003d2090` | `UDurationPalette::GetDurationButtonColumnCount() const` | method | `unknown_return_t` **slot** | none | [223](../../../source-files/223-DURATION.CPP.md) |
-| `0x1003d2100` | `UDurationPalette::ConfigureNewButton(NSButton*, UDurationPalette::PaletteButtonKey)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [223](../../../source-files/223-DURATION.CPP.md) |
-| `0x1003d215c` | `UDurationPalette::AttachNewButtonToPaletteView(NSButton*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [223](../../../source-files/223-DURATION.CPP.md) |
-| `0x1003d2294` | `UDurationPalette::ConfigureButtonControlID(NSButton*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [223](../../../source-files/223-DURATION.CPP.md) |
-| `0x1003d2304` | `UDurationPalette::ConfigureNewButtonAppearance(NSButton*, UDurationPalette::PaletteButtonKey)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [223](../../../source-files/223-DURATION.CPP.md) |
-| `0x1003d241c` | `UDurationPalette::EDUToButtonKey(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [223](../../../source-files/223-DURATION.CPP.md) |
-| `0x1003d2438` | `UDurationPalette::FindDurationButtonForEDU(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [223](../../../source-files/223-DURATION.CPP.md) |
-| `0x1003d24c4` | `UDurationPalette::FindClosestDurationButtonForEDU(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [223](../../../source-files/223-DURATION.CPP.md) |
-| `0x1003d2610` | `UDurationPalette::SetEDUs(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [223](../../../source-files/223-DURATION.CPP.md) |
-| `0x1003d2664` | `UDurationPalette::SetPalette(UDurationPalette::PaletteButtonKey)` | method | `unknown_return_t` **slot** | `a1` **slots** | [223](../../../source-files/223-DURATION.CPP.md) |
-| `0x1003d2738` | `UDurationPalette::FindRelatedNonDottedKey(UDurationPalette::PaletteButtonKey) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [223](../../../source-files/223-DURATION.CPP.md) |
-| `0x1003d281c` | `UDurationPalette::ResetSelectedButton()` | method | `unknown_return_t` **slot** | none | [223](../../../source-files/223-DURATION.CPP.md) |
-| `0x1003d2860` | `UDurationPalette::GetButtonIDFromKey(UDurationPalette::PaletteButtonKey) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [223](../../../source-files/223-DURATION.CPP.md) |
-| `0x1003d2928` | `UDurationPalette::GetEDUs()` | method | `unknown_return_t` **slot** | none | [223](../../../source-files/223-DURATION.CPP.md) |
-| `0x1003d29ac` | `UDurationPalette::GetPalette() const` | method | `unknown_return_t` **slot** | none | [223](../../../source-files/223-DURATION.CPP.md) |
-| `0x1003d29d8` | `UDurationPalette::FindRelatedDottedKey(UDurationPalette::PaletteButtonKey) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [223](../../../source-files/223-DURATION.CPP.md) |
-| `0x1003d2ab0` | `UDurationPalette::SetPaletteByEDU(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [223](../../../source-files/223-DURATION.CPP.md) |
-| `0x1003d2ad8` | `UDurationPalette::OnWM_COMMAND(long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [223](../../../source-files/223-DURATION.CPP.md) |
-| `0x1003d2b0c` | `UDurationPalette::OnEditBoxWM_COMMAND(long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [223](../../../source-files/223-DURATION.CPP.md) |
-| `0x1003d2ca8` | `UDurationPalette::OnDotButtonWM_COMMAND()` | method | `unknown_return_t` **slot** | none | [223](../../../source-files/223-DURATION.CPP.md) |
-| `0x1003d2d8c` | `UDurationPalette::OnPaletteWM_COMMAND(long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [223](../../../source-files/223-DURATION.CPP.md) |
-| `0x1003d2e68` | `UDurationPalette::GetKeyFromButtonID(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [223](../../../source-files/223-DURATION.CPP.md) |
-| `0x1003d2f58` | `UDurationPalette::Enable(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [223](../../../source-files/223-DURATION.CPP.md) |
-| `0x1003d30b0` | `UDurationPalette::DisablePaletteButtonFromKey(UDurationPalette::PaletteButtonKey)` | method | `unknown_return_t` **slot** | `a1` **slots** | [223](../../../source-files/223-DURATION.CPP.md) |
-| `0x1003d314c` | `UDurationPalette::Disable()` | method | `unknown_return_t` **slot** | none | [223](../../../source-files/223-DURATION.CPP.md) |
-| `0x1003d31cc` | `UDurationPalette::DisableDotButton()` | method | `unknown_return_t` **slot** | none | [223](../../../source-files/223-DURATION.CPP.md) |
-| `0x1003d3224` | `UDurationPalette::ImageFromIndex(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [223](../../../source-files/223-DURATION.CPP.md) |
-| `0x100ab97ac` | `UDurationPalette::~UDurationPalette()` | destructor | none | none | [623](../../../source-files/623-SETUPWIZ.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1003d1674` | `UDurationPalette::LoadButtonImages()` | method | `unknown_return_t` **slot** | none | [223](../../../source-files/223-DURATION.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:223` |
+| `0x1003d1798` | `UDurationPalette::Init(EDLG, short, short, std::__1::map<UDurationPalette::PaletteButtonKey, short, std::__1::less<UDurationPalette::PaletteButtonKey>, std::__1::allocator<std::__1::pair<UDurationPalette::PaletteButtonKey const, short>>> const&, std::__1::map<UDurationPalette::PaletteButtonKey, short, std::__1::less<UDurationPalette::PaletteButtonKey>, std::__1::allocator<std::__1::pair<UDurationPalette::PaletteButtonKey const, short>>> const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [223](../../../source-files/223-DURATION.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:223` |
+| `0x1003d19b4` | `UDurationPalette::setupPaletteButtons()` | method | `unknown_return_t` **slot** | none | [223](../../../source-files/223-DURATION.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:223` |
+| `0x1003d1b24` | `UDurationPalette::InitWithDotButton(EDLG, short, short, short, std::__1::map<UDurationPalette::PaletteButtonKey, short, std::__1::less<UDurationPalette::PaletteButtonKey>, std::__1::allocator<std::__1::pair<UDurationPalette::PaletteButtonKey const, short>>> const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [223](../../../source-files/223-DURATION.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:223` |
+| `0x1003d1c44` | `UDurationPalette::PreparePaletteControlArea()` | method | `unknown_return_t` **slot** | none | [223](../../../source-files/223-DURATION.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:223` |
+| `0x1003d1cb8` | `UDurationPalette::GetDurationButtonCount() const` | method | `unknown_return_t` **slot** | none | [223](../../../source-files/223-DURATION.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:223` |
+| `0x1003d1d24` | `UDurationPalette::GetBoundsRectForLocation(unsigned long, unsigned long)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [223](../../../source-files/223-DURATION.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:223` |
+| `0x1003d1d98` | `UDurationPalette::AddPaletteButton(Rect const&, UDurationPalette::PaletteButtonKey)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [223](../../../source-files/223-DURATION.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:223` |
+| `0x1003d1eac` | `UDurationPalette::GetBoundsRectForDotButton()` | method | `unknown_return_t` **slot** | none | [223](../../../source-files/223-DURATION.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:223` |
+| `0x1003d1fc0` | `UDurationPalette::CalculateButtonWidth()` | method | `unknown_return_t` **slot** | none | [223](../../../source-files/223-DURATION.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:223` |
+| `0x1003d202c` | `UDurationPalette::CalculateButtonHeight()` | method | `unknown_return_t` **slot** | none | [223](../../../source-files/223-DURATION.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:223` |
+| `0x1003d2090` | `UDurationPalette::GetDurationButtonColumnCount() const` | method | `unknown_return_t` **slot** | none | [223](../../../source-files/223-DURATION.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:223` |
+| `0x1003d2100` | `UDurationPalette::ConfigureNewButton(NSButton*, UDurationPalette::PaletteButtonKey)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [223](../../../source-files/223-DURATION.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:223` |
+| `0x1003d215c` | `UDurationPalette::AttachNewButtonToPaletteView(NSButton*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [223](../../../source-files/223-DURATION.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:223` |
+| `0x1003d2294` | `UDurationPalette::ConfigureButtonControlID(NSButton*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [223](../../../source-files/223-DURATION.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:223` |
+| `0x1003d2304` | `UDurationPalette::ConfigureNewButtonAppearance(NSButton*, UDurationPalette::PaletteButtonKey)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [223](../../../source-files/223-DURATION.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:223` |
+| `0x1003d241c` | `UDurationPalette::EDUToButtonKey(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [223](../../../source-files/223-DURATION.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:223` |
+| `0x1003d2438` | `UDurationPalette::FindDurationButtonForEDU(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [223](../../../source-files/223-DURATION.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:223` |
+| `0x1003d24c4` | `UDurationPalette::FindClosestDurationButtonForEDU(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [223](../../../source-files/223-DURATION.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:223` |
+| `0x1003d2610` | `UDurationPalette::SetEDUs(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [223](../../../source-files/223-DURATION.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:223` |
+| `0x1003d2664` | `UDurationPalette::SetPalette(UDurationPalette::PaletteButtonKey)` | method | `unknown_return_t` **slot** | `a1` **slots** | [223](../../../source-files/223-DURATION.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:223` |
+| `0x1003d2738` | `UDurationPalette::FindRelatedNonDottedKey(UDurationPalette::PaletteButtonKey) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [223](../../../source-files/223-DURATION.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:223` |
+| `0x1003d281c` | `UDurationPalette::ResetSelectedButton()` | method | `unknown_return_t` **slot** | none | [223](../../../source-files/223-DURATION.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:223` |
+| `0x1003d2860` | `UDurationPalette::GetButtonIDFromKey(UDurationPalette::PaletteButtonKey) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [223](../../../source-files/223-DURATION.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:223` |
+| `0x1003d2928` | `UDurationPalette::GetEDUs()` | method | `unknown_return_t` **slot** | none | [223](../../../source-files/223-DURATION.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:223` |
+| `0x1003d29ac` | `UDurationPalette::GetPalette() const` | method | `unknown_return_t` **slot** | none | [223](../../../source-files/223-DURATION.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:223` |
+| `0x1003d29d8` | `UDurationPalette::FindRelatedDottedKey(UDurationPalette::PaletteButtonKey) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [223](../../../source-files/223-DURATION.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:223` |
+| `0x1003d2ab0` | `UDurationPalette::SetPaletteByEDU(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [223](../../../source-files/223-DURATION.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:223` |
+| `0x1003d2ad8` | `UDurationPalette::OnWM_COMMAND(long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [223](../../../source-files/223-DURATION.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:223` |
+| `0x1003d2b0c` | `UDurationPalette::OnEditBoxWM_COMMAND(long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [223](../../../source-files/223-DURATION.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:223` |
+| `0x1003d2ca8` | `UDurationPalette::OnDotButtonWM_COMMAND()` | method | `unknown_return_t` **slot** | none | [223](../../../source-files/223-DURATION.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:223` |
+| `0x1003d2d8c` | `UDurationPalette::OnPaletteWM_COMMAND(long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [223](../../../source-files/223-DURATION.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:223` |
+| `0x1003d2e68` | `UDurationPalette::GetKeyFromButtonID(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [223](../../../source-files/223-DURATION.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:223` |
+| `0x1003d2f58` | `UDurationPalette::Enable(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [223](../../../source-files/223-DURATION.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:223` |
+| `0x1003d30b0` | `UDurationPalette::DisablePaletteButtonFromKey(UDurationPalette::PaletteButtonKey)` | method | `unknown_return_t` **slot** | `a1` **slots** | [223](../../../source-files/223-DURATION.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:223` |
+| `0x1003d314c` | `UDurationPalette::Disable()` | method | `unknown_return_t` **slot** | none | [223](../../../source-files/223-DURATION.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:223` |
+| `0x1003d31cc` | `UDurationPalette::DisableDotButton()` | method | `unknown_return_t` **slot** | none | [223](../../../source-files/223-DURATION.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:223` |
+| `0x1003d3224` | `UDurationPalette::ImageFromIndex(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [223](../../../source-files/223-DURATION.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:223` |
+| `0x100ab97ac` | `UDurationPalette::~UDurationPalette()` | destructor | none | none | [623](../../../source-files/623-SETUPWIZ.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:623` |
 
 ## Static members
 

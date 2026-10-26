@@ -1,10 +1,14 @@
 # `edraw::IMT_Attached_Table`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 16, constructor 4, destructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 336 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -35,27 +39,27 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1007f6b64` | `edraw::IMT_Attached_Table::~IMT_Attached_Table()` | destructor | none | none | [482](../../source-files/482-EPageMgr.cpp.md) |
-| `0x10092c23c` | `edraw::IMT_Attached_Table::IMT_Attached_Table()` | constructor | none | none | [559](../../source-files/559-REPORTS.CPP.md) |
-| `0x10092c52c` | `edraw::IMT_Attached_Table::IMT_Attached_Table(edraw::IMT_Attached_Table const&)` | constructor | none | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) |
-| `0x10092c7bc` | `edraw::IMT_Attached_Table::HitTest(ERECT const&, unsigned int, int, edraw::IMTRACKER const&, FinVector<edraw::HitList_Item>&, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [559](../../source-files/559-REPORTS.CPP.md) |
-| `0x10092eb54` | `edraw::IMT_Attached_Table::FindReportObject(edraw::Clef_Object const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) |
-| `0x10092f530` | `edraw::IMT_Attached_Table::FindReportObject(edraw::Chord_Object const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) |
-| `0x10092f83c` | `edraw::IMT_Attached_Table::FindReportObject(edraw::IMT_Attached_Report_Obj const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) |
-| `0x10092fba0` | `edraw::IMT_Attached_Table::DeleteReportObject(edraw::IMT_Attached_Report_Obj const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) |
-| `0x100930ad0` | `edraw::IMT_Attached_Table::AddReportObject(edraw::Clef_Object const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) |
-| `0x100930d38` | `edraw::IMT_Attached_Table::AddReportObject(edraw::Key_Sig_Object const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) |
-| `0x100930f90` | `edraw::IMT_Attached_Table::AddReportObject(edraw::Time_Sig_Object const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) |
-| `0x1009311e8` | `edraw::IMT_Attached_Table::AddReportObject(edraw::Repeat_Object const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) |
-| `0x1009313e0` | `edraw::IMT_Attached_Table::AddReportObject(edraw::Meas_Att_Text_Object const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) |
-| `0x100931638` | `edraw::IMT_Attached_Table::AddReportObject(edraw::Meas_Att_Ossia_Object const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) |
-| `0x100931890` | `edraw::IMT_Attached_Table::AddReportObject(edraw::Expression_Object const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) |
-| `0x100931ab8` | `edraw::IMT_Attached_Table::AddReportObject(edraw::Meas_Number_Object const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) |
-| `0x100931d28` | `edraw::IMT_Attached_Table::AddReportObject(edraw::AudioClip_Object const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) |
-| `0x100931f68` | `edraw::IMT_Attached_Table::AddReportObject(edraw::Chord_Object const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) |
-| `0x1009321b8` | `edraw::IMT_Attached_Table::AddReportObject(edraw::Fretboard_Object const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1007f6b64` | `edraw::IMT_Attached_Table::~IMT_Attached_Table()` | destructor | none | none | [482](../../source-files/482-EPageMgr.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:482` |
+| `0x10092c23c` | `edraw::IMT_Attached_Table::IMT_Attached_Table()` | constructor | none | none | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
+| `0x10092c52c` | `edraw::IMT_Attached_Table::IMT_Attached_Table(edraw::IMT_Attached_Table const&)` | constructor | none | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
+| `0x10092c7bc` | `edraw::IMT_Attached_Table::HitTest(ERECT const&, unsigned int, int, edraw::IMTRACKER const&, FinVector<edraw::HitList_Item>&, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
+| `0x10092eb54` | `edraw::IMT_Attached_Table::FindReportObject(edraw::Clef_Object const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
+| `0x10092f530` | `edraw::IMT_Attached_Table::FindReportObject(edraw::Chord_Object const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
+| `0x10092f83c` | `edraw::IMT_Attached_Table::FindReportObject(edraw::IMT_Attached_Report_Obj const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
+| `0x10092fba0` | `edraw::IMT_Attached_Table::DeleteReportObject(edraw::IMT_Attached_Report_Obj const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
+| `0x100930ad0` | `edraw::IMT_Attached_Table::AddReportObject(edraw::Clef_Object const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
+| `0x100930d38` | `edraw::IMT_Attached_Table::AddReportObject(edraw::Key_Sig_Object const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
+| `0x100930f90` | `edraw::IMT_Attached_Table::AddReportObject(edraw::Time_Sig_Object const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
+| `0x1009311e8` | `edraw::IMT_Attached_Table::AddReportObject(edraw::Repeat_Object const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
+| `0x1009313e0` | `edraw::IMT_Attached_Table::AddReportObject(edraw::Meas_Att_Text_Object const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
+| `0x100931638` | `edraw::IMT_Attached_Table::AddReportObject(edraw::Meas_Att_Ossia_Object const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
+| `0x100931890` | `edraw::IMT_Attached_Table::AddReportObject(edraw::Expression_Object const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
+| `0x100931ab8` | `edraw::IMT_Attached_Table::AddReportObject(edraw::Meas_Number_Object const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
+| `0x100931d28` | `edraw::IMT_Attached_Table::AddReportObject(edraw::AudioClip_Object const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
+| `0x100931f68` | `edraw::IMT_Attached_Table::AddReportObject(edraw::Chord_Object const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
+| `0x1009321b8` | `edraw::IMT_Attached_Table::AddReportObject(edraw::Fretboard_Object const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
 
 <a id="header"></a>
 

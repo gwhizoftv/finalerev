@@ -1,10 +1,14 @@
 # `FileAlias`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 13 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 36 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -30,21 +34,21 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10065af3c` | `FileAlias::GetFileAliasSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [372](../../../source-files/372-FileAlias.cpp.md) |
-| `0x10065af80` | `FileAlias::Load(short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [372](../../../source-files/372-FileAlias.cpp.md) |
-| `0x10065b0c0` | `FileAlias::Save(short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [372](../../../source-files/372-FileAlias.cpp.md) |
-| `0x10065b1fc` | `FileAlias::SetLength(FileAlias&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [372](../../../source-files/372-FileAlias.cpp.md) |
-| `0x10065b234` | `FileAlias::SetAliasHandle(FileAlias&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [372](../../../source-files/372-FileAlias.cpp.md) |
-| `0x10065b298` | `FileAlias::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [372](../../../source-files/372-FileAlias.cpp.md) |
-| `0x10065b3d4` | `FileAlias::CreateAudioFileAlias(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [372](../../../source-files/372-FileAlias.cpp.md) |
-| `0x10065b474` | `FileAlias::CreateFileAlias(short, MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [372](../../../source-files/372-FileAlias.cpp.md) |
-| `0x10065b5e0` | `FileAlias::CreateMidiDeviceFileAlias(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [372](../../../source-files/372-FileAlias.cpp.md) |
-| `0x10065b680` | `FileAlias::CreateGraphicsFileAlias(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [372](../../../source-files/372-FileAlias.cpp.md) |
-| `0x10065b720` | `FileAlias::CreateMovieFileAlias(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [372](../../../source-files/372-FileAlias.cpp.md) |
-| `0x10065b7c0` | `FileAlias::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [372](../../../source-files/372-FileAlias.cpp.md) |
-| `0x10065b850` | `FileAlias::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [372](../../../source-files/372-FileAlias.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10065af3c` | `FileAlias::GetFileAliasSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [372](../../../source-files/372-FileAlias.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:372` |
+| `0x10065af80` | `FileAlias::Load(short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [372](../../../source-files/372-FileAlias.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:372` |
+| `0x10065b0c0` | `FileAlias::Save(short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [372](../../../source-files/372-FileAlias.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:372` |
+| `0x10065b1fc` | `FileAlias::SetLength(FileAlias&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [372](../../../source-files/372-FileAlias.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:372` |
+| `0x10065b234` | `FileAlias::SetAliasHandle(FileAlias&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [372](../../../source-files/372-FileAlias.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:372` |
+| `0x10065b298` | `FileAlias::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [372](../../../source-files/372-FileAlias.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:372` |
+| `0x10065b3d4` | `FileAlias::CreateAudioFileAlias(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [372](../../../source-files/372-FileAlias.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:372` |
+| `0x10065b474` | `FileAlias::CreateFileAlias(short, MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [372](../../../source-files/372-FileAlias.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:372` |
+| `0x10065b5e0` | `FileAlias::CreateMidiDeviceFileAlias(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [372](../../../source-files/372-FileAlias.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:372` |
+| `0x10065b680` | `FileAlias::CreateGraphicsFileAlias(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [372](../../../source-files/372-FileAlias.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:372` |
+| `0x10065b720` | `FileAlias::CreateMovieFileAlias(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [372](../../../source-files/372-FileAlias.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:372` |
+| `0x10065b7c0` | `FileAlias::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [372](../../../source-files/372-FileAlias.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:372` |
+| `0x10065b850` | `FileAlias::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [372](../../../source-files/372-FileAlias.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:372` |
 
 ## Static members
 

@@ -1,10 +1,14 @@
 # `fcdlg::WizardFileInfoPage`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 6, destructor 3, constructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 242 bytes | |
 | Polymorphic | yes: vtable `0x1028f8348`, 84 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCWizardPage` (public) | typeinfo |
@@ -114,16 +118,16 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10067c2e4` | `fcdlg::WizardFileInfoPage::WizardFileInfoPage(unsigned int, bool, bool)` | constructor | none | `a1`, `a2`, `a3` **slots** | [384](../../source-files/384-DRAWFRBR.CPP.md) |
-| `0x10067c448` | `fcdlg::WizardFileInfoPage::~WizardFileInfoPage()` | destructor | none | none | [384](../../source-files/384-DRAWFRBR.CPP.md) |
-| `0x10067c4c0` | `fcdlg::WizardFileInfoPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [384](../../source-files/384-DRAWFRBR.CPP.md) |
-| `0x10067c4c4` | `fcdlg::WizardFileInfoPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [384](../../source-files/384-DRAWFRBR.CPP.md) |
-| `0x10067c610` | `fcdlg::WizardFileInfoPage::OnWizardFinish()` | method | `unknown_return_t` **slot** | none | [384](../../source-files/384-DRAWFRBR.CPP.md) |
-| `0x10067c630` | `fcdlg::WizardFileInfoPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [384](../../source-files/384-DRAWFRBR.CPP.md) |
-| `0x10067c6fc` | `fcdlg::WizardFileInfoPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [384](../../source-files/384-DRAWFRBR.CPP.md) |
-| `0x10067c704` | `fcdlg::WizardFileInfoPage::OnMSG(unsigned int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [384](../../source-files/384-DRAWFRBR.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10067c2e4` | `fcdlg::WizardFileInfoPage::WizardFileInfoPage(unsigned int, bool, bool)` | constructor | none | `a1`, `a2`, `a3` **slots** | [384](../../source-files/384-DRAWFRBR.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:384` |
+| `0x10067c448` | `fcdlg::WizardFileInfoPage::~WizardFileInfoPage()` | destructor | none | none | [384](../../source-files/384-DRAWFRBR.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:384` |
+| `0x10067c4c0` | `fcdlg::WizardFileInfoPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [384](../../source-files/384-DRAWFRBR.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:384` |
+| `0x10067c4c4` | `fcdlg::WizardFileInfoPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [384](../../source-files/384-DRAWFRBR.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:384` |
+| `0x10067c610` | `fcdlg::WizardFileInfoPage::OnWizardFinish()` | method | `unknown_return_t` **slot** | none | [384](../../source-files/384-DRAWFRBR.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:384` |
+| `0x10067c630` | `fcdlg::WizardFileInfoPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [384](../../source-files/384-DRAWFRBR.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:384` |
+| `0x10067c6fc` | `fcdlg::WizardFileInfoPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [384](../../source-files/384-DRAWFRBR.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:384` |
+| `0x10067c704` | `fcdlg::WizardFileInfoPage::OnMSG(unsigned int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [384](../../source-files/384-DRAWFRBR.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:384` |
 
 <a id="header"></a>
 
